@@ -1,11 +1,11 @@
-# relu le 2026-11-19 ; texte servi de /en/what-can-france-decide-in-the-european-union/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-27 ; texte servi de /en/what-can-france-decide-in-the-european-union/, build de 58d271b9 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 What the Treaties have not conferred on the Union remains with the Member States: France decides alone there, while respecting the common rules.
 Where the Union has competence, the Commission generally proposes, and France votes with the other governments in the Council: under qualified majority, it can be outvoted; under unanimity, its single vote against can block.
 In the public votes of the Council on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times.
 These votes record its position at the last moment, not what it obtained in the negotiation that precedes them.
-Page updated 19 November 2026
+Page updated 27 November 2026
 Presidential promises
 ↓ Charts, data and citations to reuseReuse this page
 The figure is surprising: across all the public votes recorded, France has almost never opposed a European law in the Council.
@@ -461,12 +461,14 @@ The dataset compiled by the German Institute for International and Security Affa
 One act of 28 March 2023 is missing from the SWP dataset, frozen two weeks later.
 Two untitled, unanimous entries of the SWP dataset could not be corroborated; they change no count of votes against or abstentions.
 The two votes against of 17 May 2021.
-They appear only in the SWP dataset, with no title or subject, each with France alone against.
+Among the sources that can be consulted today, they appear only in the SWP dataset, with no title or subject, each with France alone against.
 They carry voting-procedure identifiers from the Council’s open files, which the Council no longer publishes.
+The dataset’s co-author, Paul Bochtler, set out their provenance to us on 23 November 2026: the Council’s linked-data service, now offline, returned these two procedures, numbered 4637 and 4782, in every download made by the SWP from December 2022 to July 2023, with an outcome, a date and each Member State’s position, but no linked document, and hence no title.
+Their presence in the Council’s historical open data is therefore established; that they represent two distinct votes is not: they bear the same date and the same pattern of votes, and the second has no metadata, so it may be a duplicate of the first.
 The Council’s monthly summary of acts for May 2021 (document ST 8962/21, published on 28 June 2021) mentions no Council meeting on that day; it lists only one act then, a common foreign and security policy decision adopted by written procedure, outside the scope of legislative acts, and no legislative written procedure in the month.
 The Council’s search of votes, read on 12 October 2026, returns votes on 10 May and then on 26 May 2021, and none in between; the Council’s document register contains no voting result in the week of 17 May 2021, while it does contain those of the previous week.
 As they could not be corroborated, the published count does not include them.
-Where these two entries come from, a data-entry error or a vote never published, none of the documents read makes it possible to say.
+Which act they concerned, and whether they reflect a data-entry error, a duplicate or a vote never published, none of the documents read makes it possible to say.
 The five acts.
 For each, the Council’s “voting result” note and the act published in the Official Journal, in French and in English, were archived on 12 October 2026.
 The count is read in the annex to the note and on the Council’s search page; the script checks in the archived documents the procedure, the date of the vote and, in the act, its number, its date and the mention of the Council’s decision on the date of the vote.
