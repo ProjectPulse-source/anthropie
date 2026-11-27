@@ -99,7 +99,8 @@ toutes la même chose (règle 14 : « mécanisme encore inconnu »).
   police lue par script, valeurs transcrites des mathématiques contrôlées par le rapport du HCSP (`VERDICT_10.md`).
 - DEPP, évaluations nationales de 2026 (DT 2026-E24, E26, E27) : valeurs lues par script dans le texte des documents,
   séries antérieures dans les tableurs des NI 26-21 et 26-22 (`VERDICT_9.md`).
-- Générateur : 138 gardes et 42 mutations à la publication du 27/11/2026, toutes vues mordre (étapes ci-dessous).
+- Générateur : 138 gardes et 42 mutations à la publication du 27/11/2026, 148 et 48 après les corrections du soir,
+  toutes vues mordre (étapes ci-dessous).
 
 ### Pouvoir discriminant
 
@@ -196,8 +197,30 @@ diagnostics, état initial, ce qui l'infirme ; relevés le 12/12/2026 et le 11/0
 
 ## Étapes de la méthode
 
-État réel de chaque étape, de la plus récente à la plus ancienne : la publication du 27/11/2026, la reprise du même
-jour (préparée), la session de publication du 12/11/2026, puis la passe du 11/11/2026 sur la branche A' du pilote.
+État réel de chaque étape, de la plus récente à la plus ancienne : les corrections du 27/11/2026 au soir, la publication
+du même jour, la reprise du même jour (préparée), la session de publication du 12/11/2026, puis la passe du 11/11/2026
+sur la branche A' du pilote.
+
+### Corrections du 27/11/2026 au soir (points laissés à l'auteur, tranchés par délégation ; contre-analyse « Arbitrage-05 »)
+
+Décisions et motifs : `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\niveau-depp-2026\A_ARBITRER.md` (dépôt de
+pilotage), section « Décisions du 27/11 au soir » ; arbitrage de la pièce externe : `ARBITRAGE_05_2026-11-27.md`.
+
+- **Sources relues** : NI 16-35, p. 2 et 3 (TIMSS Advanced : facteurs cités à la lettre ; 463 → 466 sans les redoublants) ;
+  NI 26-40, p. 2 (la comparaison « doit cependant être nuancée ») ; NI 23-21, figure 2 (PIRLS +2) ; tableaux de tendance
+  TIMSS 2023 de l'IEA (−1 et −4, conformes). Deux valeurs transcrites, bloc `TRANSCRITES` du générateur.
+- **Calcul neuf** : protocole 11 (écrit avant le calcul), effort déclaré parmi les seuls répondants : 76,3 % et 77,2 % de
+  la baisse demeurent ; non-réponse comptée comme une catégorie, 104,5 % et 106,3 %. Extrait `extrait_niveau_11.json`.
+- **Interventions** : effort (sensibilité chiffrée) ; contraste seconde / PISA ; « pas nécessairement contradictoires » ;
+  TIMSS Advanced ; quarts sociaux (les deux domaines, « sans test de la différence ») ; « PISA en lecture et en
+  mathématiques » ; figure des quatre évaluations (PIRLS +2, titre, sous-titre, note, contour des marques orange, texte
+  alternatif) ; légende de la figure de composition (sens de chaque mouvement) ; sources et méthode (onze protocoles).
+- **Générateur** : 148 gardes, 48 mutations, toutes vues mordre (dont `pirls_dif`, `timss_redoublants`, `quarts_ecart`,
+  `effort_rep`, `effort_n21`, `pro_cap_score`).
+- **Juges neufs** : tour 7 (sept passages) : aucun P0 ni P1 dans les versions nouvelles ; P0 et P1 dans la version en ligne
+  (TIMSS sans réserve, PIRLS +3, « à peu près autant »). Tour 8 (quatorze passages, état final) : voir le lot.
+- **Figure** : trois contrôleurs indépendants (géométrie et données, lecture du rendu, état final) ; `check-figures` 0.
+- **Contrôles** : `check-all --ci` 0 ; build 0 ; `typo_build` 0 ; liens, rendu, dates 0 ; `dates-affichage --ecrire` (fond).
 
 ### Publication du 27/11/2026 (`/reprise-ressource niveau-depp-2026 publier`)
 

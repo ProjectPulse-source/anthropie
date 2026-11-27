@@ -533,20 +533,21 @@ pisa_variation_percentiles_2015_2025_ocde,mathematiques,P90,-13.08,points PISA
 pisa_indice_effort_declare_france,indice (1 a 10),2018,7.16,"DEPP, NI 26-40"
 pisa_indice_effort_declare_france,indice (1 a 10),2022,7.04,"DEPP, NI 26-40"
 pisa_indice_effort_declare_france,indice (1 a 10),2025,6.43,"DEPP, NI 26-40"
-timss_france,TIMSS CM1 maths,2015,488,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS CM1 maths,2019,485,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS CM1 maths,2023,484,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS 4e maths,1995,530,points TIMSS (p : significativement au-dessus de 2023) p
-timss_france,TIMSS 4e maths,2019,483,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS 4e maths,2023,479,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS CM1 sciences,2015,487,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS CM1 sciences,2019,488,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS CM1 sciences,2023,488,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS 4e sciences,1995,488,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS 4e sciences,2019,489,points TIMSS (p : significativement au-dessus de 2023)
-timss_france,TIMSS 4e sciences,2023,486,points TIMSS (p : significativement au-dessus de 2023)
+timss_france,TIMSS CM1 maths,2015,488,points TIMSS
+timss_france,TIMSS CM1 maths,2019,485,points TIMSS
+timss_france,TIMSS CM1 maths,2023,484,points TIMSS
+timss_france,TIMSS 4e maths,1995,530,points TIMSS (significativement au-dessus de 2023)
+timss_france,TIMSS 4e maths,2019,483,points TIMSS
+timss_france,TIMSS 4e maths,2023,479,points TIMSS
+timss_france,TIMSS CM1 sciences,2015,487,points TIMSS
+timss_france,TIMSS CM1 sciences,2019,488,points TIMSS
+timss_france,TIMSS CM1 sciences,2023,488,points TIMSS
+timss_france,TIMSS 4e sciences,1995,488,points TIMSS
+timss_france,TIMSS 4e sciences,2019,489,points TIMSS
+timss_france,TIMSS 4e sciences,2023,486,points TIMSS
 pirls_france_cm1,lecture,2001,525.0,points PIRLS (significativement au-dessus de 2021)
 pirls_france_cm1,lecture,2006,522.0,points PIRLS (significativement au-dessus de 2021)
 pirls_france_cm1,lecture,2011,520.0,points PIRLS
 pirls_france_cm1,lecture,2016,511.0,points PIRLS
 pirls_france_cm1,lecture,2021,514.0,points PIRLS
+pirls_france_cm1_variation_publiee,lecture,2016-2021,2,"points PIRLS (DEPP, écart des scores non arrondis ; non significatif)"

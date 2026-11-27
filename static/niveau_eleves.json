@@ -915,6 +915,31 @@
    "1995": 469
   }
  },
+ "valeurs_transcrites": {
+  "pirls_dif_16_21": {
+   "valeur": 2,
+   "source": "DEPP, Note d'Information 23-21, figure 2 : variation du score de la France de 2016 à 2021, écart des scores non arrondis (514 et 511 une fois arrondis)",
+   "url": "https://doi.org/10.48464/ni-23-21"
+  },
+  "pirls_sig_16_21": {
+   "valeur": false,
+   "source": "DEPP, Note d'Information 23-21, figure 2 (écart 2016-2021 non significatif) et p. 1 (« le score de la France enregistre une stabilité en 2021 »)",
+   "url": "https://doi.org/10.48464/ni-23-21"
+  },
+  "timss_dif_19_23": {
+   "valeur": {
+    "TIMSS CM1 maths": -1,
+    "TIMSS 4e maths": -4
+   },
+   "source": "IEA, TIMSS 2023, exhibits 1.1.10 (CM1, mathématiques) et 1.2.10 (quatrième, mathématiques) : différence entre 2019 et 2023 publiée pour la France",
+   "url": "https://timss2023.org/wp-content/uploads/2024/11/1-1-10_ach-g4m-trend-table.xlsx"
+  },
+  "timss_adv_maths_2015_sans_redoublants": {
+   "valeur": 466,
+   "source": "DEPP, Note d'Information 16-35, p. 3 : « si on exclut de l'échantillon français de 2015 les élèves redoublant leur année de terminale, le score de la France ne gagne que trois points, passant de 463 à 466 points »",
+   "url": "https://doi.org/10.48464/ni-16-35"
+  }
+ },
  "protocole_3_timss_pisa_maths": {
   "verdict": "TIENT",
   "variantes": {
@@ -2920,6 +2945,8 @@
   "timss_phys_95": "469",
   "timss_phys_15": "373",
   "timss_phys_v": "96",
+  "timss_redoub": "3",
+  "pirls_dif": "2",
   "p1_min": "23",
   "p1_max": "35",
   "contr_a0": "2015",
@@ -2939,11 +2966,19 @@
   "p5_math_gtd": "46",
   "p5_math_q_min": "28",
   "p5_math_q_max": "31",
+  "p5_math_q4": "28",
+  "p5_math_q1": "31",
   "p5_lect_gt15": "556",
   "p5_lect_gt25": "495",
   "p5_lect_gtd": "61",
   "p5_lect_q_min": "37",
   "p5_lect_q_max": "46",
+  "p5_lect_q4": "46",
+  "p5_lect_q1": "37",
+  "eff_nr22": "11",
+  "eff_nr25": "4",
+  "eff_rep_math": "76",
+  "eff_rep_lect": "77",
   "p6_math_rec": "36",
   "p6_lect_rec": "44",
   "p6_sci_rec": "13",

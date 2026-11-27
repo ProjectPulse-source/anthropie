@@ -1,62 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 389" role="img" font-variant-numeric="tabular-nums" aria-labelledby="niv-t-t niv-t-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
-<title id="niv-t-t">Quatre évaluations, la variation comparée en France</title><desc id="niv-t-d">Tableau, variation comparée de chaque évaluation en France, dans sa propre échelle (la dernière période publiée ; pour le test de seconde, les rentrées alignées sur PISA) : PIRLS, compréhension de l'écrit (CM1, 2016-2021) +3 points, non significative ; TIMSS, mathématiques (CM1, 2019-2023) −1 points, non significative ; TIMSS, mathématiques (quatrième, 2019-2023) −4 points, non significative ; Test de positionnement, mathématiques (entrée en seconde GT, 2021-2024) +7 points, hausse observée, sans test ; Test de positionnement, français (entrée en seconde GT, 2021-2024) −4 points, baisse observée, sans test ; PISA, culture mathématique (15 ans, 2022-2025) −16 points, baisse significative ; PISA, compréhension de l'écrit (15 ans, 2022-2025) −18 points, baisse significative.</desc>
-<rect width="720" height="389" fill="#ffffff"/>
-<text x="0" y="18" font-size="14" font-weight="600" fill="#26262f">Quatre évaluations, la variation comparée en France</text>
-<text x="0" y="48" font-size="11" fill="#6f6c66" font-weight="600">Évaluation</text>
-<text x="240" y="48" font-size="11" fill="#6f6c66" font-weight="600">Élèves</text>
-<text x="395" y="48" font-size="11" fill="#6f6c66" font-weight="600">Période</text>
-<text x="480" y="48" font-size="11" fill="#6f6c66" font-weight="600">Variation</text>
-<text x="545" y="48" font-size="11" fill="#6f6c66" font-weight="600">Statut</text>
-<rect x="0" y="60" width="720" height="34" fill="#f6f4f1"/>
-<text x="6" y="81" font-size="11.5" fill="#26262f">PIRLS, compréhension de l'écrit</text>
-<text x="240" y="81" font-size="11" fill="#55524f">CM1</text>
-<text x="395" y="81" font-size="11" fill="#55524f">2016-2021</text>
-<text x="480" y="81" font-size="11.5" fill="#6f6c66" font-weight="600">+3</text>
-<rect x="545" y="72" width="10" height="10" rx="5" fill="#8a8781" stroke="#8a8781" stroke-width="1.6"/>
-<text x="561" y="81" font-size="11" fill="#26262f">non significative</text>
-<text x="6" y="115" font-size="11.5" fill="#26262f">TIMSS, mathématiques</text>
-<text x="240" y="115" font-size="11" fill="#55524f">CM1</text>
-<text x="395" y="115" font-size="11" fill="#55524f">2019-2023</text>
-<text x="480" y="115" font-size="11.5" fill="#6f6c66" font-weight="600">−1</text>
-<rect x="545" y="106" width="10" height="10" rx="5" fill="#8a8781" stroke="#8a8781" stroke-width="1.6"/>
-<text x="561" y="115" font-size="11" fill="#26262f">non significative</text>
-<rect x="0" y="128" width="720" height="34" fill="#f6f4f1"/>
-<text x="6" y="149" font-size="11.5" fill="#26262f">TIMSS, mathématiques</text>
-<text x="240" y="149" font-size="11" fill="#55524f">quatrième</text>
-<text x="395" y="149" font-size="11" fill="#55524f">2019-2023</text>
-<text x="480" y="149" font-size="11.5" fill="#6f6c66" font-weight="600">−4</text>
-<rect x="545" y="140" width="10" height="10" rx="5" fill="#8a8781" stroke="#8a8781" stroke-width="1.6"/>
-<text x="561" y="149" font-size="11" fill="#26262f">non significative</text>
-<text x="6" y="183" font-size="11.5" fill="#26262f">Test de positionnement, mathématiques</text>
-<text x="240" y="183" font-size="11" fill="#55524f">entrée en seconde GT</text>
-<text x="395" y="183" font-size="11" fill="#55524f">2021-2024</text>
-<text x="480" y="183" font-size="11.5" fill="#184f95" font-weight="600">+7</text>
-<rect x="545" y="174" width="10" height="10" rx="5" fill="#ffffff" stroke="#184f95" stroke-width="1.6"/>
-<text x="561" y="183" font-size="11" fill="#26262f">hausse observée, sans test</text>
-<rect x="0" y="196" width="720" height="34" fill="#f6f4f1"/>
-<text x="6" y="217" font-size="11.5" fill="#26262f">Test de positionnement, français</text>
-<text x="240" y="217" font-size="11" fill="#55524f">entrée en seconde GT</text>
-<text x="395" y="217" font-size="11" fill="#55524f">2021-2024</text>
-<text x="480" y="217" font-size="11.5" fill="#b8420f" font-weight="600">−4</text>
-<rect x="545" y="208" width="10" height="10" rx="5" fill="#ffffff" stroke="#eb6834" stroke-width="1.6"/>
-<text x="561" y="217" font-size="11" fill="#26262f">baisse observée, sans test</text>
-<text x="6" y="251" font-size="11.5" fill="#26262f">PISA, culture mathématique</text>
-<text x="240" y="251" font-size="11" fill="#55524f">15 ans</text>
-<text x="395" y="251" font-size="11" fill="#55524f">2022-2025</text>
-<text x="480" y="251" font-size="11.5" fill="#b8420f" font-weight="600">−16</text>
-<rect x="545" y="242" width="10" height="10" rx="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.6"/>
-<text x="561" y="251" font-size="11" fill="#26262f">baisse significative</text>
-<rect x="0" y="264" width="720" height="34" fill="#f6f4f1"/>
-<text x="6" y="285" font-size="11.5" fill="#26262f">PISA, compréhension de l'écrit</text>
-<text x="240" y="285" font-size="11" fill="#55524f">15 ans</text>
-<text x="395" y="285" font-size="11" fill="#55524f">2022-2025</text>
-<text x="480" y="285" font-size="11.5" fill="#b8420f" font-weight="600">−18</text>
-<rect x="545" y="276" width="10" height="10" rx="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.6"/>
-<text x="561" y="285" font-size="11" fill="#26262f">baisse significative</text>
-<line x1="0" y1="310.0" x2="720" y2="310.0" stroke="#dcd8d3"/>
-<text class="pied-source" x="0" y="325.0" font-size="11" fill="#55524f">IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ;</text>
-<text class="pied-source" x="0" y="339.0" font-size="11" fill="#55524f">OCDE (PISA 2025)</text>
-<text class="pied-note" x="0" y="353.0" font-size="11" fill="#55524f">Chaque évaluation a son échelle : les points ne se comparent pas d'une ligne à l'autre. Point plein : test publié,</text>
-<text class="pied-note" x="0" y="367.0" font-size="11" fill="#55524f">significatif ou non ; point creux : aucun test publié. Couleur : sens de la variation.</text>
-<text class="pied-licence" x="0" y="381.0" font-size="11" fill="#6f6c66">Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/le-niveau-des-eleves-baisse-t-il/</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 433" role="img" font-variant-numeric="tabular-nums" aria-labelledby="niv-t-t niv-t-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<title id="niv-t-t">PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France</title><desc id="niv-t-d">Tableau, variation comparée de chaque évaluation en France, dans sa propre échelle (la dernière période publiée ; pour le test de seconde, les rentrées alignées sur PISA) : PIRLS, compréhension de l'écrit (CM1, 2016-2021) +2 points, non significative ; TIMSS, mathématiques (CM1, 2019-2023) −1 point, non significative ; TIMSS, mathématiques (quatrième, 2019-2023) −4 points, non significative ; Test de positionnement, mathématiques (entrée en seconde GT, 2021-2024) +7 points, hausse observée, sans test ; Test de positionnement, français (entrée en seconde GT, 2021-2024) −4 points, baisse observée, sans test ; PISA, culture mathématique (15 ans, 2022-2025) −16 points, baisse significative ; PISA, compréhension de l'écrit (15 ans, 2022-2025) −18 points, baisse significative.</desc>
+<rect width="720" height="433" fill="#ffffff"/>
+<text x="0" y="18" font-size="14" font-weight="600" fill="#26262f">PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France</text>
+<text x="0" y="36" font-size="11" fill="#6f6c66">Chaque ligne dans sa propre échelle : lire le sens et la significativité de chaque variation, pas comparer les points de score.</text>
+<text x="6" y="64" font-size="11" fill="#6f6c66" font-weight="600">Évaluation</text>
+<text x="240" y="64" font-size="11" fill="#6f6c66" font-weight="600">Élèves</text>
+<text x="395" y="64" font-size="11" fill="#6f6c66" font-weight="600">Période</text>
+<text x="480" y="64" font-size="11" fill="#6f6c66" font-weight="600">Variation</text>
+<text x="545" y="64" font-size="11" fill="#6f6c66" font-weight="600">Statut</text>
+<rect x="0" y="76" width="720" height="34" fill="#f6f4f1"/>
+<text x="6" y="97" font-size="11.5" fill="#26262f">PIRLS, compréhension de l'écrit</text>
+<text x="240" y="97" font-size="11" fill="#55524f">CM1</text>
+<text x="395" y="97" font-size="11" fill="#55524f">2016-2021</text>
+<text x="480" y="97" font-size="11.5" fill="#6f6c66" font-weight="600">+2</text>
+<rect x="545" y="88" width="10" height="10" rx="5" fill="#8a8781" stroke="#8a8781" stroke-width="1.6"/>
+<text x="561" y="97" font-size="11" fill="#26262f">non significative</text>
+<text x="6" y="131" font-size="11.5" fill="#26262f">TIMSS, mathématiques</text>
+<text x="240" y="131" font-size="11" fill="#55524f">CM1</text>
+<text x="395" y="131" font-size="11" fill="#55524f">2019-2023</text>
+<text x="480" y="131" font-size="11.5" fill="#6f6c66" font-weight="600">−1</text>
+<rect x="545" y="122" width="10" height="10" rx="5" fill="#8a8781" stroke="#8a8781" stroke-width="1.6"/>
+<text x="561" y="131" font-size="11" fill="#26262f">non significative</text>
+<rect x="0" y="144" width="720" height="34" fill="#f6f4f1"/>
+<text x="6" y="165" font-size="11.5" fill="#26262f">TIMSS, mathématiques</text>
+<text x="240" y="165" font-size="11" fill="#55524f">quatrième</text>
+<text x="395" y="165" font-size="11" fill="#55524f">2019-2023</text>
+<text x="480" y="165" font-size="11.5" fill="#6f6c66" font-weight="600">−4</text>
+<rect x="545" y="156" width="10" height="10" rx="5" fill="#8a8781" stroke="#8a8781" stroke-width="1.6"/>
+<text x="561" y="165" font-size="11" fill="#26262f">non significative</text>
+<text x="6" y="199" font-size="11.5" fill="#26262f">Test de positionnement, mathématiques</text>
+<text x="240" y="199" font-size="11" fill="#55524f">entrée en seconde GT</text>
+<text x="395" y="199" font-size="11" fill="#55524f">2021-2024</text>
+<text x="480" y="199" font-size="11.5" fill="#184f95" font-weight="600">+7</text>
+<rect x="545" y="190" width="10" height="10" rx="5" fill="#ffffff" stroke="#184f95" stroke-width="1.6"/>
+<text x="561" y="199" font-size="11" fill="#26262f">hausse observée, sans test</text>
+<rect x="0" y="212" width="720" height="34" fill="#f6f4f1"/>
+<text x="6" y="233" font-size="11.5" fill="#26262f">Test de positionnement, français</text>
+<text x="240" y="233" font-size="11" fill="#55524f">entrée en seconde GT</text>
+<text x="395" y="233" font-size="11" fill="#55524f">2021-2024</text>
+<text x="480" y="233" font-size="11.5" fill="#b8420f" font-weight="600">−4</text>
+<rect x="545" y="224" width="10" height="10" rx="5" fill="#ffffff" stroke="#b8420f" stroke-width="1.6"/>
+<text x="561" y="233" font-size="11" fill="#26262f">baisse observée, sans test</text>
+<text x="6" y="267" font-size="11.5" fill="#26262f">PISA, culture mathématique</text>
+<text x="240" y="267" font-size="11" fill="#55524f">15 ans</text>
+<text x="395" y="267" font-size="11" fill="#55524f">2022-2025</text>
+<text x="480" y="267" font-size="11.5" fill="#b8420f" font-weight="600">−16</text>
+<rect x="545" y="258" width="10" height="10" rx="5" fill="#eb6834" stroke="#b8420f" stroke-width="1.6"/>
+<text x="561" y="267" font-size="11" fill="#26262f">baisse significative</text>
+<rect x="0" y="280" width="720" height="34" fill="#f6f4f1"/>
+<text x="6" y="301" font-size="11.5" fill="#26262f">PISA, compréhension de l'écrit</text>
+<text x="240" y="301" font-size="11" fill="#55524f">15 ans</text>
+<text x="395" y="301" font-size="11" fill="#55524f">2022-2025</text>
+<text x="480" y="301" font-size="11.5" fill="#b8420f" font-weight="600">−18</text>
+<rect x="545" y="292" width="10" height="10" rx="5" fill="#eb6834" stroke="#b8420f" stroke-width="1.6"/>
+<text x="561" y="301" font-size="11" fill="#26262f">baisse significative</text>
+<line x1="0" y1="326.0" x2="720" y2="326.0" stroke="#dcd8d3"/>
+<text class="pied-source" x="0" y="341.0" font-size="11" fill="#55524f">IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ;</text>
+<text class="pied-source" x="0" y="355.0" font-size="11" fill="#55524f">OCDE (PISA 2025)</text>
+<text class="pied-note" x="0" y="369.0" font-size="11" fill="#55524f">Sciences absentes : ni PISA (2022-2025) ni TIMSS (2019-2023) n'y varient significativement. PIRLS : +2 selon la DEPP,</text>
+<text class="pied-note" x="0" y="383.0" font-size="11" fill="#55524f">sur les scores non arrondis (511 et 514 une fois arrondis). Test de seconde : rentrées 2021 et 2024, alignées sur</text>
+<text class="pied-note" x="0" y="397.0" font-size="11" fill="#55524f">PISA 2022 et 2025 (pas les dernières publiées). Point plein : test de significativité publié ; point creux : aucun.</text>
+<text class="pied-note" x="0" y="411.0" font-size="11" fill="#55524f">Couleur : orange, baisse ; bleu, hausse ; gris, variation non significative.</text>
+<text class="pied-licence" x="0" y="425.0" font-size="11" fill="#6f6c66">Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/le-niveau-des-eleves-baisse-t-il/</text>
 </svg>

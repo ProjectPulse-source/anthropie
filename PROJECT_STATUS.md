@@ -85,6 +85,20 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-11-27 (nuit) — Niveau des élèves : points laissés à l'auteur, tranchés et appliqués (lot `niveau-depp-2026`)
+
+- Décisions déléguées par l'auteur, puis contre-analyse externe « Arbitrage-05 » arbitrée par écrit (dépôt de pilotage,
+  lot `niveau-depp-2026`, `A_ARBITRER.md` et `ARBITRAGE_05_2026-11-27.md`).
+- `/le-niveau-des-eleves-baisse-t-il/` : PIRLS +2 dans la figure des quatre évaluations (variation publiée par la DEPP ; +3
+  était l'écart des scores arrondis), titre, sous-titre et note de la figure, texte alternatif ; TIMSS Advanced avec les
+  facteurs de la DEPP et son contrôle de l'échantillon ; effort déclaré, sensibilité à la non-réponse chiffrée (protocole
+  11, `extrait_niveau_11.json`) ; quarts sociaux dans les deux domaines, sans test de la différence ; contraste seconde /
+  PISA ; légende de la figure de composition ; « PISA en lecture et en mathématiques ».
+- Générateur : bloc `TRANSCRITES` (NI 23-21, NI 16-35), 148 gardes, 48 mutations vues mordre ; CSV : significativité de
+  TIMSS ligne par ligne, variation publiée de PIRLS.
+- Contrôles : `check-all --ci` 0, build 0, `typo_build` 0, liens, rendu, dates 0 ; juges neufs (tours 7 et 8) et trois
+  contrôleurs de figure ; instantané de relecture refait.
+
 ### 2026-11-27 (soir) — Niveau des élèves : CEDRE et évaluations nationales 2026, avis externe arbitré (lot `niveau-depp-2026`)
 
 - **`/le-niveau-des-eleves-baisse-t-il/`** : la version en ligne disait que les évaluations passées en classe ne mettent

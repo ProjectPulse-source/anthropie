@@ -3,10 +3,10 @@
   {
    "id": "thermometres",
    "fichier": "niveau-thermometres",
-   "titre": "Quatre évaluations, la variation comparée en France",
-   "montre": "Sur les périodes comparées, différentes, PISA à 15 ans baisse significativement ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne mettent pas en évidence de baisse significative ; le score du test d'entrée en seconde, sans test publié, baisse en français et monte en mathématiques de 2021 à 2024. Ces écarts de significativité ne prouvent pas que les tendances diffèrent.",
-   "source": "IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)",
-   "precaution": "Chaque évaluation a son échelle : les points ne se comparent pas d'une ligne à l'autre. Point plein : test publié, significatif ou non ; point creux : aucun test publié. Couleur : sens de la variation."
+   "titre": "PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France",
+   "montre": "Sur les périodes comparées, différentes, PISA à 15 ans baisse significativement en lecture et en mathématiques ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne mettent pas en évidence de baisse significative ; le score du test d'entrée en seconde, sans test publié, baisse en français et monte en mathématiques de 2021 à 2024. Ces écarts de significativité ne prouvent pas que les tendances diffèrent.",
+   "source": "IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)",
+   "precaution": "Chaque ligne dans sa propre échelle : lire le sens et la significativité de chaque variation, pas comparer les points de score. Sciences absentes : ni PISA (2022-2025) ni TIMSS (2019-2023) n'y varient significativement. PIRLS : +2 selon la DEPP, sur les scores non arrondis (511 et 514 une fois arrondis). Test de seconde : rentrées 2021 et 2024, alignées sur PISA 2022 et 2025 (pas les dernières publiées). Point plein : test de significativité publié ; point creux : aucun. Couleur : orange, baisse ; bleu, hausse ; gris, variation non significative."
   },
   {
    "id": "baisse",
@@ -20,7 +20,7 @@
    "id": "composition",
    "fichier": "niveau-composition",
    "titre": "PISA 2015-2025 : trois mesures de la baisse, selon la composition retenue",
-   "montre": "Trois mesures de la même baisse : observée ; plus forte à la répartition entre classes de 2015, parce qu'à 15 ans moins d'élèves sont encore au collège ; non réduite à la composition de 2015 pour la classe, le sexe et la famille. Ces calculs décrivent, ils n'attribuent pas de cause.",
+   "montre": "Trois mesures de la même baisse : observée ; plus forte à la répartition entre classes de 2015, où plus d'élèves de 15 ans étaient encore au collège (ce qui accroît la baisse calculée) et moins en seconde professionnelle ou en CAP (ce qui la réduit) ; non réduite à la composition de 2015 pour la classe, le sexe et la famille. Ces calculs décrivent, ils n'attribuent pas de cause.",
    "source": "OCDE, bases PISA 2015 et 2025 (données individuelles) ; calcul de l'auteur (valeurs plausibles, poids répliqués)",
    "precaution": "Baisse du score moyen, en points. Une baisse observée et deux standardisations descriptives, trois questions : aucune n'est « la vraie baisse », aucune ne mesure l'effet du redoublement."
   },

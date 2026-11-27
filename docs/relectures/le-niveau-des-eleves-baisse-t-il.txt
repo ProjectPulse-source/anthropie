@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /le-niveau-des-eleves-baisse-t-il/, build de 0247262b + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-27 ; texte servi de /le-niveau-des-eleves-baisse-t-il/, build de 58d271b9 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
 Le niveau des élèves baisse-t-il ?
 Selon PISA, oui : de 2015 à 2025, le score moyen des jeunes de 15 ans scolarisés en France a baissé de 43 points en compréhension de l’écrit et de 35 en mathématiques, une baisse significative.
 Plusieurs évaluations passées en classe font apparaître des reculs : CEDRE, l’enquête de la DEPP sur échantillon, dont les scores tiennent compte du passage des épreuves à l’écran, en mathématiques (2014-2019) et, en fin de collège, en sciences (2018 et 2024) ; les évaluations nationales de sixième, de quatrième et de seconde, en français depuis le début des années 2020, sans test publié.
@@ -29,7 +29,7 @@ Quand une variation n’est pas significative, on ne peut conclure ni à une bai
 Une condition de la mesure a aussi changé : l’effort déclaré par les élèves
 À la fin de l’épreuve, les élèves notent de 1 à 10 l’effort qu’ils y ont mis : en France, l’indice est passé de 7,04 à 6,43 entre 2022 et 2025, la plus forte baisse, sur les estimations ponctuelles, parmi les pays de l’OCDE mesurés aux deux dates, deux fois celle de la moyenne (0,31).
 La répartition de l’effort déclaré a donc nettement changé.
-Mais si l’on repondère les élèves de 2025 pour leur donner la répartition des catégories d’effort déclarées en 2022, non-réponses comprises, plus des neuf dixièmes de la baisse des scores demeurent, en mathématiques comme en lecture ; ce résultat dépend de la façon dont on traite les élèves qui n’ont pas répondu à cette question.
+Mais si l’on repondère les élèves de 2025 pour leur donner la répartition des catégories d’effort déclarées en 2022, la plus grande partie de la baisse des scores demeure, dans une proportion qui dépend du traitement des élèves qui n’ont pas répondu à cette question (11 % en 2022, 4 % en 2025) : si on les compte comme une catégorie, la baisse demeure tout entière, en mathématiques comme en lecture ; si on les écarte, la baisse des seuls élèves qui ont répondu demeure aux trois quarts (76 % en mathématiques, 77 % en lecture).
 Ce calcul décrit un effet de composition ; l’effort étant déclaré après l’épreuve, il ne permet pas d’en mesurer l’effet causal sur le score.
 La France baisse-t-elle plus que les autres ?
 Le récit courant, « tout le monde baisse », est juste en moyenne : la moyenne de l’OCDE, celle des 35 pays comparables sur toute la période, perd 27 points en lecture, 22 en mathématiques et 7 en sciences de 2015 à 2025.
@@ -57,11 +57,11 @@ Test de positionnement (DEPP) : proposé à tous les élèves entrant en seconde
 Variation comparée de PISA, de PIRLS, de TIMSS et du test de seconde en France : la dernière période publiée et, pour le test de seconde, les rentrées 2021 et 2024, alignées sur PISA ; chacune dans sa propre échelle (IEA, DEPP, OCDE).
 Les résultats de CEDRE et des évaluations de sixième et de quatrième sont donnés plus bas.
 Le résultat en une phrase.
-Sur les intervalles comparés, qui ne sont pas les mêmes, la baisse significative est établie pour PISA ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne la mettent pas en évidence, et le score du test d’entrée en seconde, sans test publié, baisse en français et monte en mathématiques entre les rentrées 2021 et 2024.
-PIRLS en CM1 passe de 511 points en 2016 à 514 en 2021, TIMSS en CM1 de 485 en 2019 à 484 en 2023, TIMSS en quatrième de 483 à 479 en mathématiques : aucune de ces variations n’est significative, pas plus que celles des sciences de TIMSS.
+Sur les intervalles comparés, qui ne sont pas les mêmes, la baisse significative est établie pour PISA en lecture et en mathématiques ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne la mettent pas en évidence, et le score du test d’entrée en seconde, sans test publié, baisse en français et monte en mathématiques entre les rentrées 2021 et 2024.
+PIRLS en CM1 passe de 511 points en 2016 à 514 en 2021 (+2 selon la DEPP, qui calcule l’écart sur les scores non arrondis), TIMSS en CM1 de 485 en 2019 à 484 en 2023, TIMSS en quatrième de 483 à 479 en mathématiques : aucune de ces variations n’est significative, pas plus que celles des sciences de TIMSS.
 Le score du test de seconde, proposé à tous les élèves, monte en mathématiques de 2021 à 2024, sans test publié.
 PISA, lui, perd 16 points en mathématiques et 18 en lecture entre 2022 et 2025, deux baisses significatives.
-Ces résultats ne se contredisent pas pour autant.
+Ces résultats ne sont pas nécessairement contradictoires.
 Une variation non significative n’est pas une absence de variation.
 Une baisse significative d’un côté et une variation non significative de l’autre ne prouvent pas que les tendances diffèrent : il faudrait comparer directement les deux variations, avec leurs incertitudes, ce qu’aucun producteur ne publie.
 Et les périodes ne sont pas les mêmes (PIRLS s’arrête en 2021, TIMSS en 2023, PISA en 2025), ni les élèves ; chaque évaluation a son échelle, et les points bruts de ces échelles ne se comparent pas directement : les comparer demande une conversion explicite, comme celle que fait la DEPP plus bas pour le test de seconde et PISA.
@@ -109,7 +109,8 @@ En mathématiques, ils vont en sens contraire : le score du test de seconde, en 
 Une fois les écarts ramenés à une même unité (le centième d’écart-type, qui rapporte chaque écart à la dispersion des scores de son épreuve), la DEPP trouve +9 pour le test de seconde, les deux voies ensemble, et −18 pour PISA en mathématiques, et écrit que la baisse de PISA « contraste avec la légère hausse constatée par le test de positionnement en début de seconde entre les rentrées 2021 et 2024 ».
 Cette différence ne signifie pas qu’une évaluation se trompe.
 Les deux épreuves ne mesurent ni exactement les mêmes compétences, ni la même population (un âge pour PISA, une classe pour le test de seconde), ni dans le même contexte : PISA n’a aucun enjeu pour l’élève, le test de seconde sert à son professeur.
-Ces différences sont des pistes, non une explication : aucune n’est testée ici, et la DEPP constate le contraste sans l’expliquer.
+Ces différences sont des pistes, non une explication : aucune n’est testée ici.
+La DEPP, qui constate le contraste, invoque elle-même la différence des compétences évaluées pour nuancer la comparaison, sans mesurer la part de l’écart qui lui revient.
 Plus récemment, elle note une baisse en français en 2025 (score de 263 en seconde générale et technologique, retour au niveau de 2019) et, en mathématiques, un score qu’elle juge sans changement notable en voie générale et technologique, mais en baisse en voie professionnelle, tout en précisant que le renouvellement d’une partie du test empêche de le comparer strictement à celui de 2024 ; elle ne publie pas de test de significativité pour ce test, proposé à tous les élèves.
 En 2026, avec des épreuves reprises à l’identique, elle juge le score de seconde générale et technologique stable en français (262) et en baisse de 2 points en mathématiques (259) ; ces résultats excluent l’académie de Toulouse.
 Si les mesures ne montrent pas toutes le même recul récent, PISA, qui l’établit, permet au moins de voir à quels niveaux de score il se produit.
@@ -124,7 +125,7 @@ Les seuils de PISA le disent aussi, et ils mesurent autre chose : non plus une p
 La part des élèves sous le niveau 2, celui où l’OCDE situe la maîtrise de base, passe de 21,5 % à 32,7 % en lecture et de 23,5 % à 35,7 % en mathématiques, à peu près comme dans l’OCDE.
 La part des meilleurs élèves, aux niveaux 5 et 6, a été presque divisée par trois en lecture, de 12,5 % à 4,5 %, et plus que divisée par deux en mathématiques, de 11,4 % à 5,2 % ; dans la moyenne de l’OCDE, la perte au sommet est bien plus faible (de 8,1 % à 5,8 % en lecture, de 10,4 % à 8,1 % en mathématiques).
 Les meilleurs scores ne sont pas la même chose que les élèves les plus favorisés, et les deux reculent.
-Le sommet et le milieu de la distribution reculent dans tous les milieux sociaux : le 90e percentile, score au-dessus duquel se trouvent les 10 % d’élèves les plus forts, baisse dans chacun des quatre quarts de statut social (quatre groupes d’élèves de même taille, formés chaque année selon l’indice social de l’OCDE), de 37 à 46 points en lecture et de 28 à 31 en mathématiques, à peu près autant chez les favorisés que chez les défavorisés ; le score médian baisse lui aussi dans chaque quart, de 20 à 53 points en lecture et de 25 à 38 en mathématiques.
+Le sommet et le milieu de la distribution reculent dans tous les milieux sociaux : dans chacun des quatre quarts de statut social (quatre groupes d’élèves de même taille, formés chaque année selon l’indice social de l’OCDE), le 90e percentile du quart, score au-dessus duquel se trouvent ses 10 % d’élèves les plus forts, baisse de 46 points en lecture et de 28 en mathématiques chez les plus favorisés, de 37 et de 31 chez les plus défavorisés, sans test de la différence entre ces reculs ; le score médian baisse lui aussi dans chaque quart, de 20 à 53 points en lecture et de 25 à 38 en mathématiques.
 Ces variations sont calculées sans l’erreur de liaison entre les deux enquêtes, qui élargirait leur incertitude.
 Ces reculs se retrouvent quand les quarts sont formés avec la profession des parents.
 L’écart entre milieux sociaux, lui, ne se lit pas aussi simplement.
@@ -168,6 +169,8 @@ Ces élèves forment une catégorie à part dans la repondération, ce qui ne su
 Et à la fin du lycée ?
 La seule mesure internationale date, et elle porte sur une filière qui n’existe plus.
 TIMSS Advanced, l’enquête de l’IEA sur les élèves scientifiques en fin d’études secondaires, a évalué la terminale S en 1995 et en 2015 : le score moyen de la France est passé de 569 à 463 en mathématiques (107 points de moins, écart calculé par l’IEA sur des moyennes non arrondies) et de 469 à 373 en physique (96 points de moins), deux baisses significatives.
+En mathématiques, la DEPP compte, parmi les facteurs « à prendre en compte pour tenter d’expliquer la baisse », la « plus grande hétérogénéité de la filière », entre élèves de vocation scientifique et élèves moins attirés par les mathématiques, et des programmes « moins en phase avec les items de l’évaluation ».
+Elle a vérifié en revanche que la différence d’échantillon est « loin d’expliquer à elle seule » la baisse : les élèves redoublant la terminale, exclus en 1995, ne l’étaient plus en 2015, et les retirer de l’échantillon de 2015 ne relève le score que de 3 points.
 L’enquête n’a pas été refaite depuis, et la série S a disparu avec la réforme du lycée : aucune des mesures réunies ici ne suit aujourd’hui dans le temps le niveau des élèves de terminale.
 La journée défense et citoyenneté évalue chaque année la lecture des jeunes d’environ 17 ans.
 Son test a changé en 2019, et la DEPP indique que les résultats de 2024 ne se comparent pas à ceux des années précédentes ; elle compare désormais 2025 à 2024, deux années qui ne font pas une tendance.
@@ -252,7 +255,7 @@ Données individuelles.
 OCDE, bases PISA 2015, 2022 et 2025 (fichiers élèves publics) : calculs avec les dix valeurs plausibles et les 80 poids répliqués, selon la méthode de l’OCDE ; témoin : les moyennes de la France publiées par l’OCDE, retrouvées au centième pour les trois domaines et les trois années.
 Répartition par classe à partir de la classe et du programme national de chaque élève, contrôlée contre la répartition publiée par la DEPP pour 2015.
 Quarts sociaux : quarts nationaux de l’indice de statut économique, social et culturel.
-Effort : note de 1 à 10 déclarée à la fin de l’épreuve, en quatre groupes et la non-réponse.
+Effort : note de 1 à 10 déclarée à la fin de l’épreuve, en quatre groupes et la non-réponse ; variante limitée aux élèves qui ont répondu (onzième protocole).
 Composition conjointe : repondération des élèves de 2025 par une régression logistique pondérée sur la classe, le sexe, le diplôme le plus élevé des parents (trois groupes harmonisés entre les deux cycles) et l’origine migratoire, en effets principaux, chaque réponse manquante formant une catégorie ; avec la classe seule, elle redonne au centième la repondération par classe, et les répartitions de 2015 sont retrouvées à moins d’un demi-point, à moins d’un point pour les croisements de la classe, du diplôme et de l’origine ; variantes, toutes avec la classe (classe croisée avec le diplôme, diplôme en deux groupes, profession des parents ajoutée ou à la place du diplôme, poids plafonnés, élèves à la famille renseignée) : dans aucune, la baisse n’est inférieure de plus d’un point à la baisse observée ; sans la classe, la même repondération la réduit (décomposition descriptive du sixième protocole, chiffres dans la section sur la répartition entre classes).
 Quarts sociaux comparables dans le temps : « contrairement aux cycles précédents, l’indice calculé pour PISA 2025 n’est pas traité comme une échelle de tendance », en raison des changements apportés aux questions sur le diplôme, la profession et les biens du foyer (OCDE, rapport technique de PISA 2025, chapitre 22, version provisoire de septembre 2026, notre traduction) ; le volume I, lui, publie la variation 2015-2025 de l’écart entre quarts et la commente (tableaux I.B1.2b.22 à 24) ; les conséquences du changement en sont étudiées par Cobreros, Colomer, Correig-Fraga, Gortazar et Sayol (document de travail d’EsadeEcPol et de l’Innovamat Research Lab, septembre 2026, non évalué par des pairs).
 Les quarts sont refaits dans chaque année avec l’indice de profession des parents (même classification internationale des professions les deux années, questions reformulées en 2025), seul ou avec leur diplôme, et l’écart entre quarts de la France est recalculé (le même calcul sur l’indice de l’OCDE redonne ses chiffres publiés).
@@ -282,20 +285,23 @@ DEPP, Repères et références statistiques 2011 à 2013 et 2024 à 2026 (concou
 Contractuels : RERS 2026, fiche 9.02.
 Enseignants non pleinement qualifiés : OCDE, Regards sur l’éducation 2026, chapitre sur la pénurie d’enseignants, tableau 1 (France : année 2023-2024).
 Les chiffres de cette page viennent d’un calcul de l’auteur, qui lit les fichiers publiés et dont l’extrait est archivé avec ses empreintes ; le script qui écrit la page vérifie les principales affirmations chiffrées et s’arrête si l’une n’est plus vraie.
-Dix protocoles ont été écrits chacun avant son calcul, avec leurs seuils ; les deux derniers ont fait entrer les évaluations nationales de 2026 et CEDRE.
+Onze protocoles ont été écrits chacun avant son calcul, avec leurs seuils ; le neuvième et le dixième ont fait entrer les évaluations nationales de 2026 et CEDRE, le onzième la variante de l’effort déclaré limitée aux élèves qui ont répondu.
 Les scores PISA de la France, les tests de seconde, les concours, PIRLS et la composition par classe de 2015 ont été lus deux fois, par deux extractions automatiques indépendantes, et les séries de la France comparées entre l’OCDE et la DEPP ; pour PISA, les tests de seconde et les concours, ces contrôles ont détecté des erreurs introduites volontairement, et la double lecture de PIRLS et de la composition de 2015 n’a pas été éprouvée ainsi.
 Les valeurs de 2026 des évaluations nationales sont lues par le script dans les documents de la DEPP, et celles de CEDRE en mathématiques, transcrites, sont contrôlées par le rapport du HCSP ; ces deux contrôles ont arrêté le calcul sur des valeurs faussées volontairement.
-Les vérifications contradictoires de la page sont réalisées par des modèles de langage et arbitrées par écrit, point par point, avec retour aux sources : la première a fait entrer TIMSS, PIRLS et la composition par classe (deuxième protocole), la dernière, en novembre 2026, a fait préciser la repondération sans la classe et la définition de la significativité.
+Les vérifications contradictoires de la page sont réalisées par des modèles de langage et arbitrées par écrit, point par point, avec retour aux sources : la première a fait entrer TIMSS, PIRLS et la composition par classe (deuxième protocole), les deux dernières, en novembre 2026, ont fait préciser la repondération sans la classe et la définition de la significativité, puis chiffrer la part de la baisse qui demeure parmi les seuls élèves ayant déclaré leur effort.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
-Quatre évaluations, la variation comparée en France
-Sur les périodes comparées, différentes, PISA à 15 ans baisse significativement ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne mettent pas en évidence de baisse significative ; le score du test d’entrée en seconde, sans test publié, baisse en français et monte en mathématiques de 2021 à 2024.
+PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France
+Sur les périodes comparées, différentes, PISA à 15 ans baisse significativement en lecture et en mathématiques ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne mettent pas en évidence de baisse significative ; le score du test d’entrée en seconde, sans test publié, baisse en français et monte en mathématiques de 2021 à 2024.
 Ces écarts de significativité ne prouvent pas que les tendances diffèrent.
 Précaution d’interprétation.
-Chaque évaluation a son échelle : les points ne se comparent pas d’une ligne à l’autre.
-Point plein : test publié, significatif ou non ; point creux : aucun test publié.
-Couleur : sens de la variation.
+Chaque ligne dans sa propre échelle : lire le sens et la significativité de chaque variation, pas comparer les points de score.
+Sciences absentes : ni PISA (2022-2025) ni TIMSS (2019-2023) n’y varient significativement.
+PIRLS : +2 selon la DEPP, sur les scores non arrondis (511 et 514 une fois arrondis).
+Test de seconde : rentrées 2021 et 2024, alignées sur PISA 2022 et 2025 (pas les dernières publiées).
+Point plein : test de significativité publié ; point creux : aucun.
+Couleur : orange, baisse ; bleu, hausse ; gris, variation non significative.
 IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)
 Télécharger en PNG
 SVG
@@ -309,7 +315,7 @@ OCDE, PISA 2025, volume I, tableaux I.B1.2a.36 à 38 (variation du score moyen e
 Télécharger en PNG
 SVG
 PISA 2015-2025 : trois mesures de la baisse, selon la composition retenue
-Trois mesures de la même baisse : observée ; plus forte à la répartition entre classes de 2015, parce qu’à 15 ans moins d’élèves sont encore au collège ; non réduite à la composition de 2015 pour la classe, le sexe et la famille.
+Trois mesures de la même baisse : observée ; plus forte à la répartition entre classes de 2015, où plus d’élèves de 15 ans étaient encore au collège (ce qui accroît la baisse calculée) et moins en seconde professionnelle ou en CAP (ce qui la réduit) ; non réduite à la composition de 2015 pour la classe, le sexe et la famille.
 Ces calculs décrivent, ils n’attribuent pas de cause.
 Précaution d’interprétation.
 Baisse du score moyen, en points.

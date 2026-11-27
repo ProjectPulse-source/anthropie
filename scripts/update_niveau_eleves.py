@@ -58,6 +58,42 @@ DOM = ("lecture", "mathematiques", "sciences")
 LIB = {"lecture": "Compréhension de l'écrit", "mathematiques": "Culture mathématique", "sciences": "Culture scientifique"}
 COURT = {"lecture": "lect", "mathematiques": "math", "sciences": "sci"}
 OC = "OECD average-35"
+# Deux valeurs TRANSCRITES hors des extraits (27/11/2026, décisions inscrites dans A_ARBITRER.md du lot niveau-depp-2026),
+# relues ce jour dans les pièces archivées du dossier de recherche (06_PROMOTION/RECHERCHE_LYCEES_NIVEAU_2026-10-07/pieces/,
+# empreintes dans leurs SHA256SUMS.txt) ; une garde rapproche chacune de l'extrait (gardes(), mutations pirls_dif et
+# timss_redoublants).
+#  - pirls_dif_16_21 : pieces/protocole2/ni23-21_donnees.xlsx (c7763134...), feuille « Figure 2 », D4 = 2 ; la note écrit
+#    « France 511 514 2 ». L'écart des scores arrondis de l'extrait (514 - 511) donnerait 3.
+#  - timss_adv_maths_2015_sans_redoublants : pieces/depp/ni16-35_timssadv_maths.pdf (4201e4ef...), p. 3.
+TRANSCRITES = {
+    "pirls_dif_16_21": {
+        "valeur": 2,
+        "source": "DEPP, Note d'Information 23-21, figure 2 : variation du score de la France de 2016 à 2021, écart des "
+                  "scores non arrondis (514 et 511 une fois arrondis)",
+        "url": "https://doi.org/10.48464/ni-23-21"},
+    # significativité publiée de cette variation : D4 non gras (le gras code la significativité), et la note écrit que
+    # le score « enregistre une stabilité » ; le statut de la ligne PIRLS de la figure en découle (plus de silence si
+    # une mise à jour publie une variation significative)
+    "pirls_sig_16_21": {
+        "valeur": False,
+        "source": "DEPP, Note d'Information 23-21, figure 2 (écart 2016-2021 non significatif) et p. 1 (« le score de "
+                  "la France enregistre une stabilité en 2021 »)",
+        "url": "https://doi.org/10.48464/ni-23-21"},
+    # variations 2019-2023 publiées par l'IEA (colonne « Difference from TIMSS 2023 », ligne 2019 : 1 et 4, soit -1 et
+    # -4 de 2019 à 2023) ; pieces/protocole2/iea_timss2023_1-1-10_ach-g4m-trend-table.xlsx (a2fc8042...) et
+    # ..._1-2-10_ach-g8m-trend-table.xlsx (a6199ace...). Même leçon que PIRLS (doctrine R3) : la figure porte l'écart publié.
+    "timss_dif_19_23": {
+        "valeur": {"TIMSS CM1 maths": -1, "TIMSS 4e maths": -4},
+        "source": "IEA, TIMSS 2023, exhibits 1.1.10 (CM1, mathématiques) et 1.2.10 (quatrième, mathématiques) : "
+                  "différence entre 2019 et 2023 publiée pour la France",
+        "url": "https://timss2023.org/wp-content/uploads/2024/11/1-1-10_ach-g4m-trend-table.xlsx"},
+    "timss_adv_maths_2015_sans_redoublants": {
+        "valeur": 466,
+        "source": "DEPP, Note d'Information 16-35, p. 3 : « si on exclut de l'échantillon français de 2015 les élèves "
+                  "redoublant leur année de terminale, le score de la France ne gagne que trois points, passant de 463 "
+                  "à 466 points »",
+        "url": "https://doi.org/10.48464/ni-16-35"},
+}
 
 
 def log(msg: str) -> None:
@@ -96,9 +132,12 @@ def lire():
         noms.append(nom_.lstrip("*"))
         if hashlib.sha256((SRC / nom_.lstrip("*")).read_bytes()).hexdigest() != h:
             fail("empreinte de %s differente de SHA256SUMS : extrait modifie hors du depot de recherche" % nom_)
-    if sorted(noms) != ["extrait_niveau.json", "extrait_niveau_10.json", "extrait_niveau_9.json"]:
-        fail("SHA256SUMS ne couvre pas exactement les trois extraits : %s" % noms)
+    if sorted(noms) != ["extrait_niveau.json", "extrait_niveau_10.json", "extrait_niveau_11.json", "extrait_niveau_9.json"]:
+        fail("SHA256SUMS ne couvre pas exactement les quatre extraits : %s" % noms)
     X = json.loads((SRC / "extrait_niveau.json").read_text(encoding="utf-8"))
+    # Protocole 11 (27/11/2026, écrit à 20 h 31 avant le calcul) : effort déclaré et non-réponse, variante des seuls
+    # répondants (N22) sur les données individuelles ; extrait = resultat_11.json du dépôt de recherche, à l'octet.
+    X["p11"] = json.loads((SRC / "extrait_niveau_11.json").read_text(encoding="utf-8"))
     # Protocoles 9 et 10 (27/11/2026) : évaluations nationales de la DEPP au millésime 2026 (sixième, quatrième, seconde)
     # et CEDRE (mathématiques, sciences, français), extraits distincts écrits par calc_niveau_9.py et calc_niveau_10.py du
     # dépôt de recherche ; le premier extrait reste celui du 12/11/2026.
@@ -133,6 +172,7 @@ def calcul(X):
         t3=X["p3_timss_pisa_maths"], t4=X["p4_timss_pisa_facteurs"], p5=X["p5_donnees_individuelles"],
         p6=X["p6_composition_conjointe"], p7=X["p7_controles"], p8=X["p8_premiere"],
         comp=X["p2_composition_sciences"], pct=X["p2_percentiles"], eff=X["p2_effort"], ae=X["p2_autres_evaluations"],
+        tr={k: v["valeur"] for k, v in TRANSCRITES.items()}, p11=X["p11"],
     )
 
 
@@ -263,6 +303,31 @@ def mutation(c):
             c["dn"]["seconde_2v mathematiques"][2025] = c["dn"]["seconde_2v mathematiques"][2026]
         else:                       # les résultats de 2026 incluraient l'académie de Toulouse
             c["p9"]["toulouse_absente_2026"] = False
+    elif m == "pirls_dif":    # transcription fautive : la variation publiée de PIRLS s'écarterait des scores de l'extrait
+        c["tr"] = dict(c["tr"], pirls_dif_16_21=9)
+    elif m == "pirls_sig":    # la DEPP publierait la variation 2016-2021 de PIRLS comme significative
+        c["tr"] = dict(c["tr"], pirls_sig_16_21=True)
+    elif m == "timss_dif":    # transcription fautive : la variation publiée de TIMSS en CM1 s'écarterait des scores de l'extrait
+        c["tr"] = dict(c["tr"], timss_dif_19_23=dict(c["tr"]["timss_dif_19_23"], **{"TIMSS CM1 maths": -9}))
+    elif m == "timss_redoublants":  # la différence d'échantillon expliquerait une large part de la baisse de TIMSS Advanced
+        c["tr"] = dict(c["tr"], timss_adv_maths_2015_sans_redoublants=c["timss"]["maths"]["2015"] + 40)
+    elif m == "quarts_ecart":  # le 90e percentile reculerait 1,6 fois plus chez les favorisés que chez les défavorisés (lecture)
+        c["p5"] = json.loads(json.dumps(c["p5"]))
+        q = c["p5"]["N19"]["lecture"]
+        q["4"][0] = 1.6 * q["1"][0]
+    elif m == "effort_rep":   # parmi les seuls répondants, il ne demeurerait que 60 % de la baisse (« aux trois quarts » faux)
+        c["p11"] = json.loads(json.dumps(c["p11"]))
+        c["p11"]["N22"]["mathematiques"]["demeure"] = 0.60
+    elif m == "effort_n21":   # non-réponse comptée comme une catégorie, la repondération réduirait la baisse (« tout entière » faux) ;
+        # protocole 5 et témoin du protocole 11 mutés ensemble, pour que la garde de concordance passe et que celle de la phrase morde
+        c["p5"] = json.loads(json.dumps(c["p5"]))
+        c["p11"] = json.loads(json.dumps(c["p11"]))
+        c["p5"]["N21"]["lecture"] = 0.05
+        c["p11"]["N21_temoin"]["lecture"]["s"] = 0.05
+    elif m == "pro_cap_score":  # le score 2025 de la seconde pro et du CAP serait au-dessus de la moyenne (« ce qui la réduit » faux)
+        c["p5"] = json.loads(json.dumps(c["p5"]))
+        x = c["p5"]["N18"]["mathematiques"]
+        x["classes"]["c_seconde_pro_cap"][1] = x["m25"] + 5
     elif m is not None:
         fail("mutation inconnue : %s" % m)
     return m
@@ -298,6 +363,18 @@ def gardes(c):
         if not cond:
             fail("garde : " + msg)
 
+    # légende de la figure de composition (arbitrage 05, 27/11/2026) : à la répartition de 2015, plus d'élèves encore au
+    # collège, « ce qui accroît la baisse calculée », et moins en seconde pro ou en CAP, « ce qui la réduit ». Le sens de
+    # chaque effet est celui de (part 2015 - part 2025) x (score 2025 du groupe - moyenne 2025), vérifié dans les trois
+    # domaines. Placées en tête pour que la mutation pro_cap_score les voie mordre avant les gardes par catégorie.
+    pc0 = c["p6"]["compo"]["classe"]
+    g(pc0["a_troisieme_et_moins"][0] > pc0["a_troisieme_et_moins"][1] and pc0["c_seconde_pro_cap"][0] < pc0["c_seconde_pro_cap"][1],
+      "légende de composition : en 2015, plus d'élèves encore au collège et moins en seconde pro ou en CAP qu'en 2025")
+    for d in DOM:
+        n18 = c["p5"]["N18"][d]
+        g(all(n18["classes"][k][1] < n18["m25"] for k in ("a_troisieme_et_moins", "c_seconde_pro_cap")),
+          "légende de composition, %s : collège et seconde pro ou CAP sous la moyenne de 2025 (« accroît » / « réduit »)" % d)
+
     P = c["P"]
     # protocole 2, N11 : « les évaluations par classe ne montrent pas la baisse récente » ; « sur trente ans, elles baissent aussi »
     ae = c["ae"]
@@ -307,6 +384,18 @@ def gardes(c):
     g(not ae["pirls"]["2016"]["sup_2021"], "PIRLS : « aucune variation significative » de 2016 à 2021")
     g(ae["timss"]["TIMSS 4e maths"]["1995"]["sym"] == "p", "TIMSS 4e maths : 1995 significativement au-dessus de 2023")
     g(ae["pirls"]["2001"]["sup_2021"] and ae["pirls"]["2006"]["sup_2021"], "PIRLS : 2001 et 2006 significativement au-dessus de 2021")
+    # figure des quatre évaluations : PIRLS porte la variation publiée par la DEPP (TRANSCRITES), écart des scores non
+    # arrondis ; témoin : elle concorde à un point près avec les scores arrondis de l'extrait, et garde le même signe
+    pd_, pa_ = c["tr"]["pirls_dif_16_21"], ae["pirls"]["2021"]["score"] - ae["pirls"]["2016"]["score"]
+    g(abs(pd_ - pa_) <= 1 and pd_ * pa_ > 0,
+      "PIRLS : la variation publiée 2016-2021 concorde, à un point près et par le signe, avec les scores de l'extrait")
+    g(not c["tr"]["pirls_sig_16_21"],
+      "PIRLS : « aucune de ces variations n'est significative » (significativité publiée par la DEPP, NI 23-21)")
+    for k_, dp_ in c["tr"]["timss_dif_19_23"].items():
+        s_ = ae["timss"][k_]
+        da_ = s_["2023"]["score"] - s_[sorted(s_)[-2]]["score"]
+        g(abs(dp_ - da_) <= 1 and (dp_ * da_ > 0 or dp_ == da_ == 0),
+          "%s : la variation publiée par l'IEA concorde, à un point près et par le signe, avec les scores de l'extrait" % k_)
     # protocole 3, N12 : « l'un des quatre pays où l'écart TIMSS 4e / PISA est le plus défavorable » ; « ailleurs, souvent l'autre sens »
     p3 = c["t3"]
     g(p3["verdict"] == "TIENT" and all(v == "TIENT" for v in p3["variantes"].values()), "TIMSS / PISA : verdict robuste")
@@ -346,11 +435,30 @@ def gardes(c):
       and c["p6"]["compo"]["classe"]["d_premiere"][1] == min(v[1] for v in c["p6"]["compo"]["classe"].values()),
       "composition : « la petite catégorie première et après, environ 3 % des élèves »")
     g(p5["n19_tous"], "données individuelles : le haut recule « dans tous les milieux »")
+    # « sans écart établi entre favorisés et défavorisés » (27/11/2026, au lieu de « à peu près autant », que le protocole 5
+    # n'établit pas) : critère de PROTOCOLE_5.md, N19, un écart entre quart favorisé et quart défavorisé ne s'établit qu'à
+    # un facteur 1,5 ; il n'est atteint ici dans aucun sens, ni en lecture ni en mathématiques
+    # la page donne le recul du quart le plus favorisé et du plus défavorisé, « sans test de la différence entre ces
+    # reculs » (arbitrage 05, 27/11/2026) ; la garde garde le critère du protocole 5 (N19) : au-delà d'un facteur 1,5, cette
+    # phrase ne suffirait plus et la page serait à revoir
     for d in ("lecture", "mathematiques"):
         q = p5["N19"][d]
-        g(abs(q["4"][0] - q["1"][0]) < 0.5 * abs(q["tous"][0]) and all(q[k][0] < 0 for k in ("1", "2", "3", "4")),
-          "données individuelles, %s : « à peu près autant chez les favorisés que chez les défavorisés »" % d)
-    g(all(abs(v) < 0.1 for v in p5["N21"].values()), "données individuelles : l'effort ne rend compte que de « moins d'un dixième » de la baisse")
+        a4, a1 = abs(q["4"][0]), abs(q["1"][0])
+        g(all(q[k][0] < 0 for k in ("1", "2", "3", "4")) and max(a4, a1) < 1.5 * min(a4, a1),
+          "données individuelles, %s : favorisés et défavorisés « sans test de la différence » (sous le facteur 1,5 du protocole 5)" % d)
+    # protocole 11 : « la plus grande partie de la baisse demeure » (verdict TIENT) ; non-réponse comptée comme une
+    # catégorie, « la baisse demeure tout entière » (s <= 0) ; seuls répondants, « aux trois quarts » (0,70 à 0,80)
+    p11 = c["p11"]
+    g(p11["v22"] == "TIENT", "effort, protocole 11 : « la plus grande partie de la baisse des scores demeure »")
+    g(all(abs(p11["N21_temoin"][d]["s"] - p5["N21"][d]) < 1e-6 for d in ("mathematiques", "lecture")),
+      "effort, protocole 11 : son témoin reproduit N21 du protocole 5 (même calcul, mêmes données)")
+    g(all(0.70 <= p11["N22"][d]["demeure"] <= 0.80 for d in ("mathematiques", "lecture")),
+      "effort, protocole 11 : parmi les seuls répondants, la baisse « demeure aux trois quarts »")
+    g(p11["nonreponse_pct"]["2022"] > 2 * p11["nonreponse_pct"]["2025"],
+      "effort, protocole 11 : la non-réponse recule nettement de 2022 à 2025 (la proportion qui demeure en dépend)")
+    # « comptés comme une catégorie, la baisse demeure tout entière » (27/11/2026 ; remplace « plus des neuf dixièmes ») :
+    # la repondération sur l'effort de 2022, non-réponse comprise, ne réduit la baisse dans aucun des deux domaines
+    g(all(v <= 0 for v in p5["N21"].values()), "données individuelles : non-réponse comptée comme une catégorie, « la baisse demeure tout entière »")
     # contre-expertise de la page (10/10/2026, P1) : « la France perd davantage de points que la moyenne de l'OCDE »
     g(all(lg.depasse(P[d]["ocde35_dif2015"], P[d]["dif"]["2015"]["v"], 0) for d in DOM),
       "PISA 2015-2025 : la France perd davantage de points que la moyenne de l'OCDE dans les trois domaines")
@@ -502,6 +610,11 @@ def gardes(c):
     g(abs(tf["d100"]) < abs(pl["d100"]), "figure DEPP : « en français, la seconde baisse moins que PISA »")
     # TIMSS Advanced
     g(c["timss"]["maths"]["dif"] < 0 and c["timss"]["physique"]["dif"] < 0, "TIMSS Advanced : baisse")
+    # « elle a vérifié […] que la différence d'échantillon n'explique que N points de la baisse » (DEPP, NI 16-35) :
+    # au plus un dixième de la baisse publiée, et au moins deux points (accord de « points »)
+    gain = c["tr"]["timss_adv_maths_2015_sans_redoublants"] - c["timss"]["maths"]["2015"]
+    g(2 <= gain <= 0.1 * abs(c["timss"]["maths"]["dif"]),
+      "TIMSS Advanced : la différence d'échantillon « n'explique que » quelques points de la baisse (un dixième au plus)")
     # P1 : sélectivité en baisse dans les cinq disciplines, seuil d'un tiers atteint en anglais seulement
     p1 = c["p1"]
     g(all(v["var"] < 0 for v in p1.values()), "P1 : « moins de candidats par admis dans les cinq disciplines »")
@@ -684,6 +797,8 @@ def affichage(c):
         A["timss_%s_95" % d[:4]] = str(t["1995"])
         A["timss_%s_15" % d[:4]] = str(t["2015"])
         A["timss_%s_v" % d[:4]] = str(-t["dif"])
+    A["timss_redoub"] = str(c["tr"]["timss_adv_maths_2015_sans_redoublants"] - c["timss"]["maths"]["2015"])
+    A["pirls_dif"] = nb(c["tr"]["pirls_dif_16_21"], 0)   # variation publiée par la DEPP (TRANSCRITES), sans signe
     p1 = c["p1"]
     A["p1_min"] = nb(-100 * max(v["var"] for v in p1.values()), 0)
     A["p1_max"] = nb(-100 * min(v["var"] for v in p1.values()), 0)
@@ -704,6 +819,12 @@ def affichage(c):
         q = p5["N19"][d]
         vals = [-q[j][0] for j in ("1", "2", "3", "4")]
         A["p5_%s_q_min" % k], A["p5_%s_q_max" % k] = nb(min(vals), 0), nb(max(vals), 0)
+        # quart le plus favorisé (4) et le plus défavorisé (1) : calc_niveau_5.py, l. 164-165 (arbitrage 05)
+        A["p5_%s_q4" % k], A["p5_%s_q1" % k] = nb(-q["4"][0], 0), nb(-q["1"][0], 0)
+    # protocole 11 : effort déclaré et non-réponse
+    p11 = c["p11"]
+    A["eff_nr22"], A["eff_nr25"] = nb(p11["nonreponse_pct"]["2022"], 0), nb(p11["nonreponse_pct"]["2025"], 0)
+    A["eff_rep_math"], A["eff_rep_lect"] = (nb(100 * p11["N22"][d]["demeure"], 0) for d in ("mathematiques", "lecture"))
     # protocole 6
     p6 = c["p6"]
     for d, k in (("mathematiques", "math"), ("lecture", "lect"), ("sciences", "sci")):
@@ -790,12 +911,15 @@ FIG = {
         titre="PISA 2015-2025 : trois mesures de la baisse, selon la composition retenue",
         source="OCDE, bases PISA 2015 et 2025 (données individuelles) ; calcul de l'auteur (valeurs plausibles, poids répliqués)",
         note="Baisse du score moyen, en points. Une baisse observée et deux standardisations descriptives, trois questions : aucune n'est « la vraie baisse », aucune ne mesure l'effet du redoublement.",
-        montre="Trois mesures de la même baisse : observée ; plus forte à la répartition entre classes de 2015, parce qu'à 15 ans moins d'élèves sont encore au collège ; non réduite à la composition de 2015 pour la classe, le sexe et la famille. Ces calculs décrivent, ils n'attribuent pas de cause."),
+        montre="Trois mesures de la même baisse : observée ; plus forte à la répartition entre classes de 2015, où plus d'élèves de 15 ans étaient encore au collège (ce qui accroît la baisse calculée) et moins en seconde professionnelle ou en CAP (ce qui la réduit) ; non réduite à la composition de 2015 pour la classe, le sexe et la famille. Ces calculs décrivent, ils n'attribuent pas de cause."),
     "thermometres": dict(
-        titre="Quatre évaluations, la variation comparée en France",
-        source="IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)",
-        note="Chaque évaluation a son échelle : les points ne se comparent pas d'une ligne à l'autre. Point plein : test publié, significatif ou non ; point creux : aucun test publié. Couleur : sens de la variation.",
-        montre="Sur les périodes comparées, différentes, PISA à 15 ans baisse significativement ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne mettent pas en évidence de baisse significative ; le score du test d'entrée en seconde, sans test publié, baisse en français et monte en mathématiques de 2021 à 2024. Ces écarts de significativité ne prouvent pas que les tendances diffèrent."),
+        # espaces insécables dans « test de seconde » : la coupure du titre téléphone ne sépare pas le nom de l'épreuve
+        titre="PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France",
+        source="IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)",
+        sous_titre="Chaque ligne dans sa propre échelle : lire le sens et la significativité de chaque variation, pas comparer les points de score.",
+        # gabarit : valeurs posées par note_thermometres() depuis l'extrait (aucune saisie)
+        note="Sciences absentes : ni PISA ({p_sci}) ni TIMSS ({t_sci}) n'y varient significativement. PIRLS : {pirls_v} selon la DEPP, sur les scores non arrondis ({pirls_a} et {pirls_b} une fois arrondis). Test de seconde : rentrées {s0} et {s1}, alignées sur PISA 2022 et 2025{s_suite}. Point plein : test de significativité publié ; point creux : aucun. Couleur : orange, baisse ; bleu, hausse ; gris, variation non significative.",
+        montre="Sur les périodes comparées, différentes, PISA à 15 ans baisse significativement en lecture et en mathématiques ; PIRLS en CM1 et TIMSS en CM1 et en quatrième ne mettent pas en évidence de baisse significative ; le score du test d'entrée en seconde, sans test publié, baisse en français et monte en mathématiques de 2021 à 2024. Ces écarts de significativité ne prouvent pas que les tendances diffèrent."),
     "sommet": dict(
         titre="Les élèves en difficulté et les meilleurs élèves, 2015 et 2025",
         source="OCDE, PISA 2025, volume I, tableaux I.B1.2a.34 et 35 ; moyenne de l'OCDE sur 35 pays comparables",
@@ -809,6 +933,23 @@ FIG = {
 }
 
 
+def note_thermometres(c):
+    """Note de la figure des quatre évaluations, valeurs tirées de l'extrait et de TRANSCRITES. Les affirmations sur les
+    sciences sont gardées ailleurs (gardes « TIMSS … sciences : aucune variation significative » et « sciences :
+    l'évolution n'est pas significative depuis 2022 »)."""
+    ae, P = c["ae"], c["P"]
+    per_t = sorted({"%s-%s" % (sorted(ae["timss"][k])[-2], max(ae["timss"][k])) for k in ("TIMSS CM1 sciences", "TIMSS 4e sciences")})
+    if len(per_t) != 1 or P["sciences"]["dif"]["2022"]["sig"]:
+        fail("note de la figure des quatre évaluations : périodes TIMSS sciences %s, ou PISA sciences significatif" % per_t)
+    dv = c["tr"]["pirls_dif_16_21"]
+    suite = sorted(a for a in c["dn"]["seconde_gt mathematiques"] if a > 2024)
+    return FIG["thermometres"]["note"].format(
+        p_sci="2022-2025", t_sci=per_t[0],   # même période que les lignes PISA de la figure
+        pirls_v=("+" if dv > 0 else "") + nb(dv, 0), pirls_a=nb(c["ae"]["pirls"]["2016"]["score"], 0),
+        pirls_b=nb(c["ae"]["pirls"]["2021"]["score"], 0), s0="2021", s1="2024",
+        s_suite=" (pas les dernières publiées)" if suite else "")
+
+
 def fig_thermometres(c, A):
     t = FIG["thermometres"]
     ae, P, sec = c["ae"], c["P"], c["sec"]
@@ -817,12 +958,13 @@ def fig_thermometres(c, A):
                         ("TIMSS, mathématiques", "quatrième", "TIMSS 4e maths")):
         if k is None:
             a0, a1 = "2016", "2021"
-            d = ae["pirls"][a1]["score"] - ae["pirls"][a0]["score"]
-            st = "baisse significative" if ae["pirls"][a0]["sup_2021"] else "non significative"
+            d = c["tr"]["pirls_dif_16_21"]   # variation publiée par la DEPP (scores non arrondis), voir TRANSCRITES
+            sig = c["tr"]["pirls_sig_16_21"] or ae["pirls"][a0]["sup_2021"]
+            st = ("hausse significative" if d > 0 else "baisse significative") if sig else "non significative"
         else:
             s_ = ae["timss"][k]
             a0, a1 = sorted(s_)[-2], "2023"
-            d = s_[a1]["score"] - s_[a0]["score"]
+            d = c["tr"]["timss_dif_19_23"][k]   # variation publiée par l'IEA, voir TRANSCRITES
             st = "baisse significative" if s_[a0]["sym"] == "p" else ("hausse significative" if s_[a0]["sym"] == "q" else "non significative")
         lignes.append((lib, pop, "%s-%s" % (a0, a1), d, st))
     lignes.append(("Test de positionnement, mathématiques", "entrée en seconde GT", "2021-2024",
@@ -833,26 +975,32 @@ def fig_thermometres(c, A):
         x = P[d_]["dif"]["2022"]
         lignes.append((lib, "15 ans", "2022-2025", x["v"], "baisse significative" if x["sig"] and x["v"] < 0 else "non significative"))
     desc = "Tableau, variation comparée de chaque évaluation en France, dans sa propre échelle (la dernière période publiée ; pour le test de seconde, les rentrées alignées sur PISA) : " + " ; ".join(
-        "%s (%s, %s) %s%s points, %s" % (l, p, per, "+" if v > 0 else "", nb(v, 0), st) for l, p, per, v, st in lignes) + "."
-    h = 60 + 34 * len(lignes) + 10
+        "%s (%s, %s) %s%s %s, %s" % (l, p, per, "+" if v > 0 else "", nb(v, 0), "point" if abs(v) < 2 else "points", st)
+        for l, p, per, v, st in lignes) + "."
+    dy = 16   # sous-titre (mise en garde : une échelle par ligne), entre le titre et l'en-tête du tableau
+    h = 60 + dy + 34 * len(lignes) + 10
     e = tete("niv-t", t["titre"], desc, h + 52)
+    e.append('<text x="0" y="36" font-size="11" fill="%s">%s</text>' % (MUTED, esc(t["sous_titre"])))
     cols = (0, 240, 395, 480, 545)
     for x, lib in zip(cols, ("Évaluation", "Élèves", "Période", "Variation", "Statut")):
-        e.append('<text x="%d" y="48" font-size="11" fill="%s" font-weight="600">%s</text>' % (x, MUTED, esc(lib)))
+        x = x + 6 if x == cols[0] else x   # en-tête aligné sur les libellés de sa colonne
+        e.append('<text x="%d" y="%d" font-size="11" fill="%s" font-weight="600">%s</text>' % (x, 48 + dy, MUTED, esc(lib)))
     for i, (lib, pop, per, v, st) in enumerate(lignes):
-        y = 60 + 34 * i
+        y = 60 + dy + 34 * i
         if i % 2 == 0:
             e.append('<rect x="0" y="%d" width="%d" height="34" fill="#f6f4f1"/>' % (y, W))
         col = ORANGE if st.startswith("baisse") else (BLEU if st.startswith("hausse") else GRIS)
         creux = "sans test" in st
+        # contour de la marque orange en orange foncé : l'orange seul fait 2,92:1 sur la bande teintée (seuil 3:1)
+        bord = encre(col) if col == ORANGE else col
         e.append('<text x="%d" y="%d" font-size="11.5" fill="%s">%s</text>' % (cols[0] + 6, y + 21, INK, esc(lib)))
         e.append('<text x="%d" y="%d" font-size="11" fill="%s">%s</text>' % (cols[1], y + 21, INK2, esc(pop)))
         e.append('<text x="%d" y="%d" font-size="11" fill="%s">%s</text>' % (cols[2], y + 21, INK2, per))
         e.append('<text x="%d" y="%d" font-size="11.5" fill="%s" font-weight="600">%s%s</text>' % (cols[3], y + 21, encre(col), "+" if v > 0 else "", nb(v, 0)))
         e.append('<rect x="%d" y="%d" width="10" height="10" rx="5" fill="%s" stroke="%s" stroke-width="1.6"/>'
-                 % (cols[4], y + 12, "#ffffff" if creux else col, col))
+                 % (cols[4], y + 12, "#ffffff" if creux else col, bord))
         e.append('<text x="%d" y="%d" font-size="11" fill="%s">%s</text>' % (cols[4] + 16, y + 21, INK, esc(st)))
-    return pied(e, h + 2, t["source"], t["note"])
+    return pied(e, h + 2, t["source"], note_thermometres(c))
 
 
 def baisses_composition(c):
@@ -1045,7 +1193,7 @@ def fig_seconde(c, A):
 WM, FS_MIN = 300, 13.5
 LICENCE_M = "Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"
 # Figure seconde : l'écart standardisé est un calcul de la DEPP, repris tel quel (contre-expertise de la page, P2 6.2)
-CREDIT_SECONDE = "Graphique Stéphane Lalut d'après le calcul de la DEPP (NI 26-40, fig. 11 web), CC BY 4.0"
+CREDIT_SECONDE = "Graphique Stéphane Lalut d'après le calcul de la DEPP (NI 26-40, figure 11 web), CC BY 4.0"   # « fig. » coupait la ligne
 
 
 # Coupure des lignes : organe commun (03/11/2026, cinq copies locales ramenées à pied_figure.coupe ; l'une
@@ -1083,11 +1231,17 @@ def fig_thermometres_m(c, A):
     t = FIG["thermometres"]
     svg_d = fig_thermometres(c, A)
     desc = html.unescape(re.search(r"<desc[^>]*>(.*?)</desc>", svg_d).group(1))
-    lignes = [m for m in re.findall(r"([^;:]+?) \(([^,]+), (\d{4}-\d{4})\) ([+−-]?\d+) points, ([^;.]+)", desc)]
+    lignes = [m for m in re.findall(r"([^;:]+?) \(([^,]+), (\d{4}-\d{4})\) ([+−-]?\d+) points?, ([^;.]+)", desc)]
+    if len(lignes) != desc.split(") : ", 1)[1].count(" ; ") + 1:   # l'introduction de la description a son propre « ; »
+        fail("figure des quatre évaluations, version téléphone : %d lignes lues dans la description" % len(lignes))
     e, y = tete_m("niv-tm", FIG["thermometres"]["titre"], desc)
+    for ligne in coupe(t["sous_titre"], 38):
+        y += 17
+        e.append('<text x="0" y="%d" font-size="%s" fill="%s">%s</text>' % (y, FS_MIN, MUTED, esc(ligne)))
     y += 6
     for lib, pop, per, v, st in lignes:
         col = ORANGE if st.startswith("baisse") else (BLEU if st.startswith("hausse") else GRIS)
+        bord = encre(col) if col == ORANGE else col
         creux = "sans test" in st
         y += 30
         e.append('<text x="0" y="%d" font-size="14.5" fill="%s">%s</text>' % (y, INK, esc(lib.strip())))
@@ -1095,9 +1249,9 @@ def fig_thermometres_m(c, A):
         e.append('<text x="0" y="%d" font-size="%s" fill="%s">%s · %s</text>' % (y, FS_MIN, INK2, esc(pop), per))
         e.append('<text x="%d" y="%d" font-size="16" font-weight="600" fill="%s" text-anchor="end">%s</text>' % (WM, y, encre(col), v))
         y += 19
-        e.append('<circle cx="6" cy="%d" r="5" fill="%s" stroke="%s" stroke-width="1.6"/>' % (y - 5, "#ffffff" if creux else col, col))
-        e.append('<text x="18" y="%d" font-size="%s" fill="%s">%s</text>' % (y, FS_MIN, INK, esc(st)))
-    return finir_m(e, y + 16, t["source"], t["note"])
+        e.append('<circle cx="6" cy="%d" r="5" fill="%s" stroke="%s" stroke-width="1.6"/>' % (y - 5, "#ffffff" if creux else col, bord))
+        e.append('<text x="18" y="%d" font-size="%s" fill="%s">%s</text>' % (y, FS_MIN, INK, esc(st.strip())))
+    return finir_m(e, y + 16, t["source"], note_thermometres(c))
 
 
 def fig_baisse_m(c, A):
@@ -1253,7 +1407,10 @@ def fiches(figs):
         svg = figs["niveau-%s.svg" % fid]
         titre = html.unescape(re.search(r"<title[^>]*>(.*?)</title>", svg).group(1))
         cart = [pied_figure.lire(svg, "pied-source"), pied_figure.lire(svg, "pied-note")]
-        out.append(dict(id=fid, fichier="niveau-" + fid, titre=titre, montre=FIG[fid]["montre"], source=cart[0], precaution=cart[1]))
+        # la précaution de la fiche « Réutiliser » reprend le sous-titre quand la figure en a un (mise en garde sur les
+        # échelles, sortie de la note le 27/11/2026), puis la note
+        prec = " ".join(x for x in (FIG[fid].get("sous_titre"), cart[1]) if x)
+        out.append(dict(id=fid, fichier="niveau-" + fid, titre=titre, montre=FIG[fid]["montre"], source=cart[0], precaution=prec))
     return {"fr": out}
 
 
@@ -1346,9 +1503,13 @@ def csv_texte(c):
         w.writerow(["pisa_indice_effort_declare_france", "indice (1 a 10)", a, v, "DEPP, NI 26-40"])
     for lib, s_ in c["ae"]["timss"].items():
         for a, v in sorted(s_.items()):
-            w.writerow(["timss_france", lib, a, v["score"], "points TIMSS (p : significativement au-dessus de 2023)" + (" p" if v["sym"] == "p" else "")])
+            w.writerow(["timss_france", lib, a, v["score"], "points TIMSS" + {"p": " (significativement au-dessus de 2023)",
+                                                                              "q": " (significativement au-dessous de 2023)"}.get(v["sym"], "")])
     for a, v in sorted(c["ae"]["pirls"].items()):
         w.writerow(["pirls_france_cm1", "lecture", a, v["score"], "points PIRLS" + (" (significativement au-dessus de 2021)" if v["sup_2021"] else "")])
+    w.writerow(["pirls_france_cm1_variation_publiee", "lecture", "2016-2021", c["tr"]["pirls_dif_16_21"],
+                "points PIRLS (DEPP, écart des scores non arrondis ; %s)"
+                % ("significatif" if c["ae"]["pirls"]["2016"]["sup_2021"] else "non significatif")])
     return buf.getvalue()
 
 
@@ -1388,6 +1549,7 @@ def main() -> int:
                                                    "temoin_hcsp")},
                "depp_ecart_generations": c["X"]["depp_generations"],
                "timss_advanced": c["timss"],
+               "valeurs_transcrites": TRANSCRITES,
                "protocole_3_timss_pisa_maths": c["t3"],
                "protocole_5_donnees_individuelles": c["p5"],
                "protocole_6_composition_conjointe": c["p6"],
