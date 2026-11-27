@@ -463,3 +463,100 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 96 phrase(s)
+Barres à 100 % par législature, de la XIVe à la XVIIe en cours : part des lois issues d'une proposition déposée à l'Assemblée nationale, d'une proposition déposée au Sénat, d'un projet du Gouvernement ; des pointillés marquent la moitié, un triangle la borne basse quand l'origine de certaines lois ne repose que sur une source.
+La part d'origine parlementaire est sous la moitié pour la XIVe et au-dessus pour les suivantes ; à droite, la part toutes natures hors traités.
+Les valeurs sont dans le tableau sous la figure.
+Barres horizontales par législature : engagements de responsabilité sur un projet de loi de finances ou de financement de la sécurité sociale, et sur un autre projet ou une proposition, avec sous chaque barre le nombre de textes distincts et les motions de censure adoptées.
+Ceux de la XIVe et de la XVe portent sur d'autres projets ; ceux de la XVIe portent en majorité, et ceux de la XVIIe en cours en totalité, sur des projets de loi de finances ou de financement de la sécurité sociale.
+Les valeurs sont dans le tableau sous la figure.
+Couverture — Un président peut-il tenir ses promesses ?
+Qui est à l'origine des lois promulguées ?
+Engagements de responsabilité sur un texte (art.
+49, al.
+3)
+Qui est à l'origine des lois promulguées ?
+part des lois du champ étudié, par législature de promulgation ; pointillés : la moitié
+proposition déposée à l'Assemblée
+proposition déposée au Sénat
+projet du Gouvernement
+XIVe (2012-2017)
+46 % d'origine parlementaire (98 lois sur 214) au moins 41 % (87 lois) toutes natures : 42 % (110 sur 260)
+XVe (2017-2022)
+53 % d'origine parlementaire (108 lois sur 202) au moins 51 % (103 lois) toutes natures : 46 % (114 sur 249)
+XVIe (2022-2024)
+66 % d'origine parlementaire (55 lois sur 83) toutes natures : 58 % (55 sur 95)
+XVIIe (depuis 2024) *
+82 % d'origine parlementaire (78 lois sur 95) toutes natures : 76 % (85 sur 112)
+moitié
+borne basse : origine établie par les deux sources
+* en cours au 06/10/2026
+Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 06/10/2026 ; Journal officiel
+Champ : lois promulguées, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
+Origine au dépôt initial, non l'influence.
+Toutes natures : même compte, lois organiques, financières et constitutionnelles réintégrées, traités toujours exclus.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Qui est à l'origine des lois promulguées ?
+part des lois du champ étudié, par législature de promulgation ; pointillés : la moitié
+proposition déposée à l'Assemblée
+proposition déposée au Sénat
+projet du Gouvernement
+XIVe (2012-2017)
+46 % (au moins 41 %) toutes natures : 42 %
+XVe (2017-2022)
+53 % (au moins 51 %) toutes natures : 46 %
+XVIe (2022-2024)
+toutes natures : 58 %
+XVIIe (depuis 2024) *
+toutes natures : 76 %
+borne basse : origine établie par les deux sources
+* en cours au 06/10/2026
+Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 06/10/2026 ; Journal officiel
+Champ : lois promulguées, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
+Origine au dépôt initial, non l'influence.
+Toutes natures : même compte, lois organiques, financières et constitutionnelles réintégrées, traités toujours exclus.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-adopter-une-loi/
+Engagements de responsabilité sur un texte (art.
+49, al.
+3)
+nombre d'engagements, par législature ; chaque engagement est compté une fois
+projet de loi de finances ou de financement de la sécurité sociale
+autre projet ou proposition
+XIVe (2012-2017)
+6 engagements sur 2 textes aucun sur un projet de loi de finances ou de financement de la sécurité sociale
+XVe (2017-2022)
+1 engagement sur 1 texte aucun sur un projet de loi de finances ou de financement de la sécurité sociale
+XVIe (2022-2024)
+23 engagements sur 6 textes dont 21 sur un projet de loi de finances ou de financement de la sécurité sociale
+XVIIe (depuis 2024) *
+8 engagements sur 3 textes tous sur un projet de loi de finances ou de financement de la sécurité sociale 1 motion de censure adoptée
+* en cours au 06/10/2026
+Assemblée nationale : dossiers législatifs, bulletins statistiques, fiche n° 64 (engagements de responsabilité)
+Catégories de l'art.
+49, al.
+3 : la loi de programmation des finances publiques est un « autre projet ».
+Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours d'une même lecture.
+XVIIe en cours au 06/10/2026.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Engagements de responsabilité sur un texte (art.
+49, al.
+3)
+nombre d'engagements, par législature ; chaque engagement est compté une fois
+projet de loi de finances ou de financement de la sécurité sociale
+autre projet ou proposition
+XIVe (2012-2017)
+6 engagements sur 2 textes · aucun sur un projet de loi de finances ou de financement de la sécurité sociale
+XVe (2017-2022)
+1 engagement sur 1 texte · aucun sur un projet de loi de finances ou de financement de la sécurité sociale
+XVIe (2022-2024)
+23 engagements sur 6 textes · dont 21 sur un projet de loi de finances ou de financement de la sécurité sociale
+XVIIe (depuis 2024) *
+8 engagements sur 3 textes · tous sur un projet de loi de finances ou de financement de la sécurité sociale · 1 motion de censure adoptée
+* en cours au 06/10/2026
+Assemblée nationale : dossiers législatifs, bulletins statistiques, fiche n° 64 (engagements de responsabilité)
+Catégories de l'art.
+49, al.
+3 : la loi de programmation des finances publiques est un « autre projet ».
+Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours d'une même lecture.
+XVIIe en cours au 06/10/2026.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-adopter-une-loi/

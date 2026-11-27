@@ -667,3 +667,454 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+Not named for lack of space: Ireland and Latvia.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 448 phrase(s)
+Scatter plot: debt relative to GDP on the horizontal axis, interest as a percentage of public revenue on the vertical axis, for the European Union countries whose revenue Eurostat publishes.
+Euro-area countries, blue circles, line up along a gently sloping line; countries outside the euro area, orange squares, led by Hungary, Romania and Poland, sit well above it for comparable debt.
+Scatter plot: average inflation over the three previous years on the horizontal axis, the implicit interest rate on the debt on the vertical axis.
+High-inflation countries outside the euro area, Romania, Hungary, Poland, pay the most; the Baltic states, in the euro area, saw high inflation without paying as much; Sweden pays like Germany.
+Close-up of the dashed area of the previous scatter plot, same axes and same data: every country in it is named.
+Lines showing 10-year yield spreads over Germany from 1995 to the latest year of the series, for Greece, Italy, Portugal and France, euro-area members, and for Sweden and Hungary, which stayed outside.
+Before 1999, all spreads narrow, Sweden included; in 2010-2013, those of the fragile members surge, Greece going off the scale; they then narrow.
+In the latest year, Sweden's yield is below Germany's, Hungary's well above.
+Scatter plot: the share of debt maturing within the year on the horizontal axis, the gap between the 10-year yield and the implicit interest rate on the stock on the vertical axis.
+France is among the countries where the market yield most exceeds the implicit rate; Sweden and Portugal have a much larger share of their debt maturing within a year; in Denmark, the 10-year yield is below the implicit rate.
+Horizontal bars of public debt as a percentage of GDP, at the end of the year, for the 27 European Union countries, from Greece, the most indebted, to Estonia; France is third.
+Same debt, different burden: 26 EU countries in 2025
+Average interest cost and recent inflation: Europe in 2025
+Close-up of the dense area: inflation from 3.5 to 7.0%
+Refinancing pressure: maturities and rate gap, 2025
+The stock: public debt as a % of GDP, end-2025
+Thirty years of yield spreads over Germany, 1995-2025
+Overview of the dossier: the six questions and the further topics
+Year of the Eurostat data compared on this page — the vintage of the DATA, not the date the text was reviewed
+2025 revenue not published by Eurostat
+2025 revenue not published by Eurostat
+Same debt, different burden: the EU in 2025
+euro area
+outside euro area
+Burden: interest as a % of revenue
+Hungary
+Hungary
+Slovenia
+Slovenia
+France
+France
+Italy
+Italy
+Greece
+Greece
+Romania
+Romania
+Germany
+Germany
+Spain
+Spain
+Portugal
+Portugal
+Poland
+Poland
+Finland
+Finland
+Sweden
+Sweden
+Czechia
+Czechia
+Slovakia
+Slovakia
+Malta
+Malta
+Estonia
+Estonia
+Stock: debt end-2024 / 2025 GDP
+Interest as a % of revenue, 2025
+Hungary
+Slovenia
+France
+Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025; general government S.13, national currency
+Dotted line: the look-alike pair with the largest gap in burden (nearest neighbour by debt stock, gap under 10 percentage points).
+Not named for lack of space: Belgium, Netherlands, Austria, Bulgaria, Croatia, Lithuania, Latvia, Ireland, Cyprus and Luxembourg.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Same debt, different burden: 26 EU countries in 2025
+euro area
+outside euro area
+burden: interest as a % of public revenue
+stock: debt at end-2024 relative to 2025 GDP
+Belgium
+Belgium
+Bulgaria
+Bulgaria
+Germany
+Germany
+Estonia
+Estonia
+Greece
+Greece
+Spain
+Spain
+France
+France
+Croatia
+Croatia
+Italy
+Italy
+Luxembourg
+Luxembourg
+Hungary
+Hungary
+Austria
+Austria
+Poland
+Poland
+Portugal
+Portugal
+Romania
+Romania
+Slovenia
+Slovenia
+Sweden
+Sweden
+Czechia
+Czechia
+Netherlands
+Netherlands
+Finland
+Finland
+Slovakia
+Slovakia
+Malta
+Malta
+Lithuania
+Lithuania
+Cyprus
+Cyprus
+Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025; general government S.13, national currency
+Dotted lines: look-alike pairs (nearest neighbour by debt stock, gap under 10 percentage points, three largest gaps in burden).
+Not named for lack of space: Ireland and Latvia.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-international-comparison/
+Average interest cost and recent inflation, 2025
+euro area
+outside euro area
+Implicit interest rate on the stock
+Hungary
+Hungary
+Romania
+Romania
+Poland
+Poland
+Estonia
+Estonia
+Bulgaria
+Bulgaria
+Czechia
+Czechia
+Lithuania
+Lithuania
+Croatia
+Croatia
+Average inflation over the three previous years (HICP)
+Implicit interest rate, 2025
+Hungary
+France
+Germany
+Sweden
+Eurostat prc_hicp_aind (HICP), gov_10a_main, gov_10dd_edpt1, 2025
+Descriptive relationship over one year, not causal.
+Dashed box: area enlarged next.
+Not named for lack of space: Slovakia and Latvia.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Average interest cost and recent inflation: Europe in 2025
+euro area
+outside euro area
+implicit interest rate: interest 2025 / debt at end-2024
+average inflation 2022-2024 (HICP)
+Bulgaria
+Bulgaria
+Czechia
+Czechia
+Estonia
+Estonia
+France
+France
+Croatia
+Croatia
+Latvia
+Latvia
+Lithuania
+Lithuania
+Hungary
+Hungary
+Poland
+Poland
+Romania
+Romania
+Slovakia
+Slovakia
+Italy
+Italy
+Germany
+Germany
+Sweden
+Sweden
+Luxembourg
+Luxembourg
+Ireland
+Ireland
+Eurostat prc_hicp_aind (HICP), gov_10a_main, gov_10dd_edpt1, 2025
+Descriptive relationship over one year, not causal.
+Dashed box: area enlarged in the next chart.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-international-comparison/
+Close-up of the dense area, 2025: inflation from 3.5 to 7.0%
+euro area
+outside euro area
+Implicit interest rate on the stock
+France
+France
+Austria
+Austria
+Netherlands
+Netherlands
+Slovenia
+Slovenia
+Germany
+Germany
+Belgium
+Belgium
+Greece
+Greece
+Portugal
+Portugal
+Sweden
+Sweden
+Italy
+Italy
+Spain
+Spain
+Ireland
+Ireland
+Cyprus
+Cyprus
+Malta
+Malta
+Luxembourg
+Luxembourg
+Finland
+Finland
+Average inflation over the three previous years (HICP)
+Implicit interest rate, 2025
+Italy
+France
+Germany
+Sweden
+Eurostat prc_hicp_aind (HICP), gov_10a_main, gov_10dd_edpt1, 2025
+Same data as the previous chart, enlarged scales.
+Descriptive relationship, not causal.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Close-up of the dense area: inflation from 3.5 to 7.0%
+euro area
+outside euro area
+implicit interest rate: interest 2025 / debt at end-2024
+average inflation 2022-2024 (HICP)
+Belgium
+Belgium
+Germany
+Germany
+Ireland
+Ireland
+Greece
+Greece
+Spain
+Spain
+France
+France
+Italy
+Italy
+Cyprus
+Cyprus
+Luxembourg
+Luxembourg
+Malta
+Malta
+Netherlands
+Netherlands
+Austria
+Austria
+Portugal
+Portugal
+Slovenia
+Slovenia
+Finland
+Finland
+Sweden
+Sweden
+Eurostat prc_hicp_aind (HICP), gov_10a_main, gov_10dd_edpt1, 2025
+Same data as the previous chart, enlarged scales.
+Descriptive relationship, not causal.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-international-comparison/
+Thirty years of yield spreads over Germany
+euro area
+outside euro area
+10-year spread over Germany, in points · Greece off the scale in 2010-2013
+Greece: 21.0 points in 2012
+before the euro
+in 2025:
+Hungary
+4.35 pp
+Italy
+1.00 pp
+Greece
+0.78 pp
+France
+0.76 pp
+Sweden
+−0.15 pp
+Eurostat irt_lt_mcby_a (10-year convergence yields on government bonds)
+10-year market yields, not the implicit rate.
+Comparators, not a control group.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Thirty years of yield spreads over Germany, 1995-2025
+euro area
+outside euro area
+before the euro
+10-year yield spread over Germany, in percentage points
+Hungary 4.35
+Italy 1.00
+Greece 0.78
+France 0.76
+Portugal 0.48
+Sweden −0.15
+Greece: 21.0 points in 2012; ▲ off the scale
+Greece: 21.0 points in 2012; ▲ off the scale
+Eurostat irt_lt_mcby_a (10-year convergence yields on government bonds)
+10-year market yields, not the implicit interest rate on the stock.
+Comparators, not a control group.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-international-comparison/
+Refinancing pressure, 2025
+euro area
+outside euro area
+10-year yield − implicit rate
+−1.0 pp
+−0.5 pp
+0.0 pp
+0.5 pp
+1.0 pp
+1.5 pp
+2.0 pp
+France 1.36 pp
+France 1.36 pp
+Denmark
+Denmark
+Sweden
+Sweden
+Portugal
+Portugal
+Share of debt due within a year
+Eurostat gov_10dd_ggd (debt by residual maturity), irt_lt_mcby_a (10-year yields), 2025
+A marker, not a forecast.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Refinancing pressure: maturities and rate gap, 2025
+euro area
+outside euro area
+−0.5 pp
+0.0 pp
+0.5 pp
+1.0 pp
+1.5 pp
+2.0 pp
+10-year yield − implicit interest rate on the stock, in percentage points
+share of debt with a residual maturity of one year or less
+Bulgaria
+Bulgaria
+Germany
+Germany
+Ireland
+Ireland
+Greece
+Greece
+France
+France
+Italy
+Italy
+Luxembourg
+Luxembourg
+Hungary
+Hungary
+Portugal
+Portugal
+Romania
+Romania
+Sweden
+Sweden
+Denmark
+Denmark
+Eurostat gov_10dd_ggd (debt by residual maturity), irt_lt_mcby_a (10-year yields), 2025
+10-year convergence yield, not the cost of all new issuance.
+A marker, not a forecast.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-international-comparison/
+Public debt as a % of GDP, end-2025
+euro area
+outside euro area
+Greece
+Italy
+France
+Belgium
+Spain
+Portugal
+Finland
+Austria
+Hungary
+Slovenia
+Germany
+Slovakia
+Poland
+Romania
+Croatia
+Cyprus
+Malta
+Latvia
+Netherlands
+Czechia
+Lithuania
+Sweden
+Ireland
+Bulgaria
+Denmark
+Luxembourg
+Estonia
+Eurostat gov_10dd_edpt1, Maastricht debt, end-2025
+Gross stock, excluding public assets and liabilities outside debt.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+The stock: public debt as a % of GDP, end-2025
+euro area
+outside euro area
+Greece
+Italy
+France
+Belgium
+Spain
+Portugal
+Finland
+Austria
+Hungary
+Slovenia
+Germany
+Slovakia
+Poland
+Romania
+Croatia
+Cyprus
+Malta
+Latvia
+Netherlands
+Czechia
+Lithuania
+Sweden
+Ireland
+Bulgaria
+Denmark
+Luxembourg
+Estonia
+Eurostat gov_10dd_edpt1, Maastricht debt, end-2025
+Gross stock, excluding public assets and liabilities outside debt (pensions).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-international-comparison/

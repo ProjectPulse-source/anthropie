@@ -321,3 +321,142 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 138 phrase(s)
+Two curves as a percentage of GDP: above, French public debt rises almost continuously from 1995 onwards; below, the interest burden of general government falls until 2020, then climbs back.
+Stacked bars by year since 2021, in billion euros: the contribution of the larger debt stock, in blue, and of the higher implicit rate, in orange, to the change in the interest burden; the 2022 bar is dominated by the implicit rate, the following years mostly by the stock.
+Two curves in percent per year, on the same scale: the 10-year rate and the implicit interest rate on French public debt stay close until the early 2010s; then the 10-year rate falls to zero and climbs back sharply, while the implicit rate falls less far and rises more slowly.
+A single curve in percent per year: the average cost of the French public debt stock falls for nearly twenty-five years to its minimum, then climbs back, mostly through a jump in 2022.
+One curve in billion euros at current prices since 1995: the interest burden hovers for a long time, falls to its 2020 trough, then climbs steeply; two open circles, not joined to the curve, show the Government's forecast.
+Four curves in billion euros at current prices since 1995: health and education rise steadily and stay the highest; the interest burden, long flat then falling, climbs after 2020 and moves back above the public order and safety function.
+Curve of French public debt as a percentage of GDP, from 1978 to Q2 2026: 21.6% at the start, then crossing 30% in 1984, 60% in 1996, 80% in 2009, 100% in 2020, up to 119.0% today.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+Where the rise in interest comes from: debt stock or implicit rate, 2020-2025
+The scissors effect: debt stock and interest burden, 1995-Q2 2026
+The implicit interest rate, 1996-2025
+Debt since 1978, as a % of GDP
+Market rate and average cost of the stock, 1996-2025
+Interest due in billion euros, 1995-2025
+Interest due against the main public budgets, 1995-2024
+Overview of the dossier: the six questions and the further topics
+Latest quarter published by INSEE in this page's figures
+The scissors effect: debt stock and interest burden, 1995-Q2 2026
+Public debt, % of GDP
+119.0% · Q2 2026
+Interest, % of GDP
+INSEE, Maastricht debt (Q2 2026) · Eurostat gov_10a_main, interest D41PAY (2025)
+Two separate scales, one shared unit: % of GDP.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+General government debt, % of GDP (INSEE, quarterly)
+Interest due by general government, % of GDP (Eurostat, annual)
+2022: the turning point
+financial crisis
+pandemic
+1.3% in 2020
+INSEE, Maastricht debt (Q2 2026) · Eurostat gov_10a_main, interest D41PAY (2025)
+Two separate scales, one shared unit: % of GDP.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+Rise in interest: the debt stock or the implicit rate?
+billion euros, year by year
+From 2020 to 2025:
++36.0 bn
+stock +15.1 · implicit rate +20.9
+rise in the debt stock
+rise in the implicit rate
+change in interest
+Computed on Eurostat (gov_10a_main, D41PAY) and INSEE (Maastricht debt at 31 December) series, 2020-2025
+Accounting decomposition, debt stock / implicit rate (midpoint contributions, computed each year and then added up).
+The implicit-rate part mixes refinancing, the composition of the debt and the indexation of inflation-linked bonds: on its own, it does not measure the effect of market rates.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Where does the rise in interest come from: the debt stock or the implicit rate?
+Annual change in interest, billion euros, and what it is made of
+From 2020 to 2025: +36.0 bn, of which +15.1 from the stock and +20.9 from the implicit rate
+rise in the debt stock
+rise in the implicit rate
+change in interest
+Computed on Eurostat (gov_10a_main, D41PAY) and INSEE (Maastricht debt at 31 December) series, 2020-2025
+Accounting decomposition, debt stock / implicit rate (midpoint contributions, computed each year and then added up).
+The implicit-rate part mixes refinancing, the composition of the debt and the indexation of inflation-linked bonds: on its own, it does not measure the effect of market rates.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+Market rate and average cost of the stock, 1996-2025
+10-year rate 2025
+Implicit rate 2025
+Eurostat irt_lt_mcby_a (10-year yield) · implicit rate: Eurostat gov_10a_main and INSEE, 1996-2025
+The 10-year yield is a reference indicator, not the actual cost of issuance; the implicit rate, the average cost of the whole stock, follows market rates only as debt is renewed, and includes the indexation of inflation-linked bonds.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+10-year market yield and average cost of the stock, % per year
+10-year rate 3.3%
+Implicit rate 2.0%
+−0.1% in 2020
+Eurostat irt_lt_mcby_a (10-year yield) · implicit rate: Eurostat gov_10a_main and INSEE, 1996-2025
+The 10-year yield is a reference indicator, not the actual cost of issuance; the implicit rate, the average cost of the whole stock, follows market rates only as debt is renewed, and includes the indexation of inflation-linked bonds.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+The implicit interest rate, 1996-2025
+Computed on Eurostat (gov_10a_main) and INSEE series, 1996-2025
+Implicit rate = a year's interest / debt outstanding at the end of the previous year, not today's borrowing rate.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Implicit interest rate on public debt, % per year — a proxy for the average cost of the stock
+6.5% in 1996
+2.0% in 2025
+1.2% in 2020
+Computed on Eurostat (gov_10a_main) and INSEE series, 1996-2025
+Implicit rate = a year's interest / debt outstanding at the end of the previous year, not today's borrowing rate.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+Interest due in billion euros, 1995-2025
+65.7 bn
+Government forecast: 2026: 79.2 bn 2027: 91 bn
+Eurostat, interest due by general government (gov_10a_main, D41PAY), 1995-2025; Government forecast, 2027 budget bill (HCFP opinion, para.
+115)
+Billion euros at current prices, not adjusted for inflation.
+Open circles: Government forecast; the Haut Conseil's opinion gives its 2025 base only as a rounded figure, in a table that mixes national-accounts and budgetary conventions: no change can be read between the observed and the forecast values.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Interest due by general government, billion euros, current prices
+financial crisis
+pandemic
+trough of 29.7 (2020)
+bn 2027 2027 budget forecast
+bn 2025
+Eurostat, interest due by general government (gov_10a_main, D41PAY), 1995-2025; open circles: Government forecast, 2027 budget bill (HCFP opinion, para.
+115)
+Billion euros at current prices, not adjusted for inflation.
+Open circles: Government forecast; the Haut Conseil's opinion gives its 2025 base only as a rounded figure, in a table that mixes national-accounts and budgetary conventions: no change can be read between the observed and the forecast values.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+Interest due against the main public budgets, 1995-2024
+In 2024, and change since 2020:
+Health
+261 bn
+Education
+149 bn
+Interest due
+60 bn
+Public order and safety
+52 bn
+Eurostat: interest due (gov_10a_main, D41PAY) and general government expenditure by function (gov_10a_exp, COFOG), 1995-2024
+Interest is a type of spending, the other three are functions: not the same breakdown, and no transfer from one to the other is established.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Interest due compared with a few large functions of spending
+France · general government · billion euros, current prices
+Health 261 hospital 109 · outpatient 92 medical products 44 · other 16 +26% since 2020
+Education 149 secondary 64 · primary 42 tertiary 12 · ancillary 20 other 10 +24% since 2020
+Interest due 60
++102% since 2020
+Public order and safety 52 +26% since 2020
+Eurostat: interest due (gov_10a_main, D41PAY) and general government expenditure by function (gov_10a_exp, COFOG), 1995-2024
+Interest is a type of spending, the other three are functions: not the same breakdown, and no transfer from one to the other is established.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+Debt since 1978, as a % of GDP
+Q2 2026
+Thresholds crossed (year-end): 1978
+Q2 2026
+INSEE, Maastricht debt, 1978-Q2 2026
+Maastricht debt, general government. "> 80%": first year-end above the threshold; in quarterly data it may be crossed earlier.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Maastricht reference, 60%
+2027 budget path
+Q2 2026
+post-oil-shock
+recession
+financial crisis
+pandemic
+INSEE, Maastricht debt, 1978-Q2 2026
+Maastricht debt, general government. "> 80%": first year-end above the threshold; in quarterly data it may be crossed earlier.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/

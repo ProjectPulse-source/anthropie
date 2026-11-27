@@ -483,3 +483,108 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+Transfers received: from central government and social security, all grants combined; this is not the DGF grant.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 102 phrase(s)
+Two lines in percent of GDP since 1995: local government investment, fairly stable, dips sharply after 2014; the transfers it receives fall from 2013 to 2017, where their comparable series stops, after a one-off peak in 2010.
+Two waterfalls side by side, from 2013 to 2017, same items and same order.
+In billions of current euros, the rise in taxes exceeds the fall in transfers, and lower investment is offset by higher other spending.
+In points of GDP, all spending falls and taxes offset only part of the fall in transfers.
+Both waterfalls end at the same slight surplus.
+Four small charts in percent of GDP: French subnational debt rises gently; Germany's stays high, carried by the Länder; Italy's rises then falls back; Spain's more than doubles.
+Under each chart, the share held by central government: almost nil in France and Germany, about a quarter in Italy, more than half in Spain.
+Local government investment and transfers received, France, in % of GDP
+Local government balance, 2013-2017: the same change, in euros and in percentage points of GDP
+Subnational government debt and the share held by central government, in % of GDP
+Overview of the dossier: the six questions and the further topics
+Latest year of the Eurostat data on this page — the vintage of the DATA, not the date the text was reviewed
+Local investment and transfers received, in % of GDP
+Transfers received: 3.3% → 2.7%
+Investment: 2.4% → 1.9%
+From 2013 to 2017, in % of GDP.
+The transfer series stops in 2017: in 2018 a grant, then in 2021 the residence tax relief, recorded as a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes.
+Eurostat gov_10a_main, local government (S1313): investment P51G, current transfers received D73REC; France.
+Data retrieved on 18 November 2026.
+Transfers received: from central government and social security, all grants combined; this is not the DGF grant.
+Comparable series stops in 2017: in 2018 a grant, then in 2021 the residence tax relief, recorded as a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes.
+This reclassification changes the category of the revenue; on its own, it does not say whether resources rose or fell.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Local government investment and transfers received, France, in % of GDP
+grant cuts
+municipal elections 2001
+municipal elections 2008
+municipal elections 2014
+municipal elections 2020
+2010: compensation for the abolished business tax
+2017: end of the comparable series
+Transfers: series stops in 2017; in 2018 and 2021, some transfers were replaced by taxes
+transfers received
+local investment
+Eurostat gov_10a_main, local government (S1313): investment P51G, current transfers received D73REC; France.
+Data retrieved on 18 November 2026.
+Transfers received: from central government and social security, all grants combined; this is not the DGF grant.
+Comparable series stops in 2017: in 2018 a grant, then in 2021 the residence tax relief, recorded as a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes.
+This reclassification changes the category of the revenue; on its own, it does not say whether resources rose or fell.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/local-government-debt/
+Local balance 2013-2017, in euros and in percentage points of GDP
+Contribution to the change in the balance
+€ billion
+percentage points of GDP
+Balance 2013, starting point
+Transfers received
+Taxes
+Other revenue
+Spending: sign reversed, a fall improves the balance.
+Investment (lower spending)
+Other spending (higher in euros, lower as a share of GDP)
+Balance 2017, end point
+Eurostat gov_10a_main, local government (S1313), France; percentage points computed on the GDP of the same accounts.
+Data retrieved on 18 November 2026.
+Values: each item's contribution to the change in the balance; for spending, the opposite of its change.
+Other spending rose by €8.7 billion (negative contribution) and fell by 0.32 percentage points of GDP (positive contribution): nominal GDP rose by 8.1%.
+An accounting reading: the items add up to the balance; they do not say what decided it.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Local government balance, 2013-2017: the same change, in euros and in percentage points of GDP
+Balance 2013
+Transfers received
+Taxes
+Other revenue
+Investment (spending)
+Other spending
+Balance 2017
+Billions of current euros contribution to the balance
+Percentage points of GDP contribution to the balance
+Eurostat gov_10a_main, local government (S1313), France; percentage points computed on the GDP of the same accounts.
+Data retrieved on 18 November 2026.
+Bars: each item's contribution to the change in the balance; for spending, the opposite of its change.
+Other spending rose by €8.7 billion (negative bar) and fell by 0.32 percentage points of GDP (positive bar): nominal GDP rose by 8.1%.
+An accounting reading: the items add up to the balance; they do not say what decided it.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/local-government-debt/
+Subnational debt and the share held by central government, in % of GDP
+France
+2025: 9.3% of GDP held by central government: 0.1 percentage points
+Germany
+2025: 19.6% of GDP held by central government: 0.2 percentage points
+Italy
+2025: 4.7% of GDP held by central government: 1.2 percentage points
+Spain
+2025: 21.4% of GDP held by central government: 12.6 percentage points
+Eurostat gov_10q_ggdebt (4th quarter) and gov_10dd_ggd (holding sector S1311), S1312 + S1313, in % of GDP.
+Data retrieved on 18 November 2026.
+Statistical scope, not responsibilities: France and Italy have no state-government tier (S1312).
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Subnational government debt and the share held by central government, in % of GDP
+subnational government debt
+of which held by central government (published since 2020 for Spain, France and Italy)
+France
+held by central govt, 2025 0.1 percentage points
+Germany
+held by central govt, 2025 0.2 percentage points
+Italy
+held by central govt, 2025 1.2 percentage points
+Spain
+held by central govt, 2025 12.6 percentage points
+Eurostat gov_10q_ggdebt (4th quarter) and gov_10dd_ggd (holding sector S1311), S1312 + S1313, in % of GDP.
+Data retrieved on 18 November 2026.
+Statistical scope, not responsibilities: France and Italy have no state-government tier (S1312).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/local-government-debt/

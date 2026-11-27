@@ -283,3 +283,107 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 2 phrase(s)
+Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'erreur de l'enquête non publiée.
+Champ et période différents de ceux de la figure du croisement 2024.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 100 phrase(s)
+Barre en trois segments, en milliers de personnes, moyenne 2024 : à gauche les chômeurs au sens du BIT non inscrits en catégorie A, au centre les personnes comptées dans les deux mesures, à droite les inscrits en catégorie A qui ne sont pas chômeurs au sens du BIT.
+Une accolade au-dessus regroupe les chômeurs au sens du BIT, dont 62 % sont inscrits en catégorie A ; une accolade au-dessous regroupe les inscrits en catégorie A, dont 49 % sont chômeurs au sens du BIT.
+Deux courbes de 2012 à 2025, en millions de personnes : les inscrits en catégorie A, au-dessus, et les chômeurs au sens du BIT, au-dessous.
+L'écart entre elles s'élargit jusqu'en 2020, se réduit jusqu'en 2024 et augmente de nouveau en 2025.
+Quatre repères numérotés marquent les changements de règle : réforme de l'assurance chômage de 2019 à 2021, enquête Emploi rénovée en 2021, formulaire d'actualisation en 2022, formulaire de fin 2024 et loi pour le plein emploi en 2025.
+Deux panneaux sur la même échelle, de 2018 à 2026 : l'un pour la catégorie A publiée, l'autre pour la série hors bénéficiaires du RSA et hors jeunes en parcours.
+Une bande grise marque 2022, année du nouveau formulaire d'actualisation ; une ligne en pointillés marque le 1er janvier 2025.
+Les deux séries montent au premier trimestre 2025 et reculent au deuxième.
+Couverture — Un président peut-il tenir ses promesses ?
+Chômeurs au sens du BIT et inscrits en catégorie A, 2024
+Inscrits en catégorie A : série publiée et série hors bénéficiaires du RSA et hors jeunes en parcours
+Chômeurs au sens du BIT et inscrits en catégorie A, 2012-2025
+Chômeurs au sens du BIT et inscrits en catégorie A, 2024
+En milliers de personnes, moyenne 2024
+Chômeurs BIT non inscrits en A
+Dans les deux à la fois
+Inscrits en A non chômeurs BIT
+Chômeurs BIT : 2 290, dont 62 % inscrits en A
+Inscrits en A : 2 893, dont 49 % chômeurs BIT
+Insee Références, Emploi, chômage, revenus du travail, éd.
+2026, dossier 1, figures 2 et 8 (appariement Dares-Insee-France Travail)
+Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'erreur de l'enquête non publiée.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Chômeurs au sens du BIT et inscrits en catégorie A, 2024
+deux définitions, des populations qui se recoupent en partie (en milliers de personnes)
+Chômeurs au sens du BIT : 2 290, dont 62 % inscrits en A
+Inscrits en catégorie A : 2 893, dont 49 % chômeurs au sens du BIT
+dont : non inscrits 524 ; inscrits en B ou C 240 ; inscrits en D ou E 99
+dont : halo autour du chômage 727 ; inactifs hors halo 503 ; en emploi 236
+dans les deux
+Insee Références, Emploi, chômage, revenus du travail, éd.
+2026, dossier 1, figures 2 et 8 (appariement Dares-Insee-France Travail)
+Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'erreur de l'enquête non publiée.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/comment-savoir-si-une-promesse-est-tenue/
+Chômeurs au sens du BIT et inscrits en catégorie A, 2012-2025
+Inscrits en catégorie A
+Chômeurs au sens du BIT
+1 Assurance chômage, 2019-2021 (inscription) 2 Enquête Emploi rénovée, 2021 (BIT) 3 Formulaire d'actualisation, 2022 (A) 4 Formulaire fin 2024, loi 2025 (A)
+Insee Références, Emploi, chômage, revenus du travail, éd.
+2026, dossier 1, figure 1 (Insee, enquête Emploi, séries longues ; Dares-France Travail, STMT)
+Moyennes annuelles publiées, en millions, France hors Mayotte, 15-64 ans.
+Repères : Insee (1, 2) et Dares (3, 4).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Chômeurs au sens du BIT et inscrits en catégorie A, 2012-2025
+moyennes annuelles publiées par l'Insee, en millions de personnes
+Inscrits en catégorie A
+Chômeurs au sens du BIT
+1 Assurance chômage, 2019-2021 (inscription)
+2 Enquête Emploi rénovée, 2021 (BIT)
+3 Formulaire d'actualisation, 2022 (A)
+4 Formulaire fin 2024, loi 2025 (A)
+Insee Références, Emploi, chômage, revenus du travail, éd.
+2026, dossier 1, figure 1 (Insee, enquête Emploi, séries longues ; Dares-France Travail, STMT)
+Moyennes annuelles publiées, en millions, France hors Mayotte, 15-64 ans.
+Repères : Insee (1, 2) et Dares (3, 4).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/comment-savoir-si-une-promesse-est-tenue/
+Inscrits en catégorie A : série publiée et série hors bénéficiaires du RSA et hors jeunes en parcours
+Catégorie A publiée
+2,2 M
+2,6 M
+3,0 M
+3,4 M
+3,8 M
+4,2 M
+3e trimestre 2026 : 3,4 M
+Hors bénéficiaires du RSA et hors jeunes en parcours
+2,2 M
+2,6 M
+3,0 M
+3,4 M
+3,8 M
+4,2 M
+3e trimestre 2026 : 2,4 M
+Bande : nouveau formulaire d'actualisation, 2022 ; pointillé : loi pour le plein emploi, 1er janvier 2025.
+Les deux séries sautent au 1er trimestre 2025 et reculent au 2e (affectées par l'actualisation automatique de janvier à mars 2025) ; leur écart ne mesure pas l'effet de la réforme.
+Dares et France Travail, moyenne trimestrielle des inscrits en fin de mois, France hors Mayotte, données CVS-CJO (série hors bénéficiaires du RSA et hors jeunes en parcours depuis 2018)
+Jeunes en parcours : en contrat d'engagement jeune (CEJ), en parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares.
+Champ et période différents de ceux de la figure du croisement 2024.
+Séries non labellisées depuis le 01/01/2025 (label de 2021, valable jusqu'au 20/05/2026, suspendu par l'Autorité de la statistique publique).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Inscrits en catégorie A : série publiée et série hors bénéficiaires du RSA et hors jeunes en parcours
+France hors Mayotte, moyenne trimestrielle des inscrits en fin de mois, CVS-CJO ; même échelle pour les deux panneaux
+Catégorie A publiée
+2,2 M
+2,6 M
+3,0 M
+3,4 M
+3,8 M
+4,2 M
+2022 : formulaire
+2025 : loi
+Hors bénéficiaires du RSA et hors jeunes en parcours
+2022 : formulaire
+2025 : loi
+Les deux séries sautent au 1er trimestre 2025 et reculent au 2e (affectées par l'actualisation automatique de janvier à mars 2025) ; leur écart ne mesure pas l'effet de la réforme.
+Dares et France Travail, moyenne trimestrielle des inscrits en fin de mois, France hors Mayotte, données CVS-CJO (série hors bénéficiaires du RSA et hors jeunes en parcours depuis 2018)
+Jeunes en parcours : en contrat d'engagement jeune (CEJ), en parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares.
+Champ et période différents de ceux de la figure du croisement 2024.
+Séries non labellisées depuis le 01/01/2025 (label de 2021, valable jusqu'au 20/05/2026, suspendu par l'Autorité de la statistique publique).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/comment-savoir-si-une-promesse-est-tenue/

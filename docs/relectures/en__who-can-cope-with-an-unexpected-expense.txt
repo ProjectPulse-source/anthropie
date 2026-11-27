@@ -120,3 +120,44 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 40 phrase(s)
+Horizontal bars, France 2025, share of people whose household says it could not face an unexpected expense of €1,000, by the type of household they live in.
+Above the poverty threshold: two adults without children 14.0%, one adult without children 23.4%, two adults with one child 18.6%, one adult with one or more children 46.9%.
+Below the threshold, in the same order: 50.1%, 58.4%, 71.9% and 77.0%.
+Association, not cause.
+Unexpected expense: being above the poverty threshold is not enough (France, 2025)
+Unexpected expense: being above the poverty threshold is not enough (France, 2025)
+Share of people who could not face an unexpected expense, by the type of household they live in
+Above the poverty threshold
+Two adults, no children
+One adult, no children
+Two adults, one child
+One adult with children
+Below the poverty threshold
+Two adults, no children
+One adult, no children
+Two adults, one child
+One adult with children
+Eurostat, EU-SILC (ilc_mdes04), % of people
+Reported by the household; expense of €1,000 in France (2025 survey); poverty threshold: 60% of national median equivalised disposable income.
+“One adult with children”: one or more children, compared with two adults with one child.
+Association, not cause: the groups are not compared at equal income (how far incomes lie from the threshold is not taken into account).
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Unexpected expense: being above the poverty threshold is not enough (France, 2025)
+Share of people who could not face an unexpected expense, by the type of household they live in
+Above the poverty threshold
+Two adults, no children
+One adult, no children
+Two adults, one child
+One adult with children
+28.3 points
+Below the poverty threshold
+Two adults, no children
+One adult, no children
+Two adults, one child
+One adult with children
+Eurostat, EU-SILC (ilc_mdes04), % of people
+Reported by the household; expense of €1,000 in France (2025 survey); poverty threshold: 60% of national median equivalised disposable income.
+“One adult with children”: one or more children, compared with two adults with one child.
+Association, not cause: the groups are not compared at equal income (how far incomes lie from the threshold is not taken into account).
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-can-cope-with-an-unexpected-expense/

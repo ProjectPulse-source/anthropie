@@ -590,3 +590,193 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018).
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 187 phrase(s)
+Pour chacune des trois dernières décennies, quatre barres : effet des taux et de la croissance, solde primaire, autres ajustements, et la variation du ratio de dette, leur somme.
+Sur la dernière décennie, taux et croissance font baisser le ratio, les déficits primaires le font monter davantage.
+Pour chaque pays du groupe, quatre barres : effet des taux et de la croissance, solde primaire, autres ajustements, et la variation du ratio de dette, leur somme.
+L'effet des taux et de la croissance fait baisser le ratio partout ; dans les trois pays où le ratio a nettement baissé, il pèse environ deux fois plus que les excédents primaires.
+Deux courbes annuelles sur trente ans, en pourcentage du PIB : le solde primaire observé et le solde qui aurait stabilisé le ratio de dette, qui bondit l'année du recul du PIB et plonge l'année du rebond ; la dernière année, un pointillé marque l'écart entre les deux.
+Trois rangées de points, une par grandeur, en moyenne sur les dix dernières années : un point par pays de la zone euro, la France en orange, la médiane marquée d'un trait.
+Taux implicite de la dette : la France parmi les plus bas.
+Croissance du PIB nominal : la France parmi les plus faibles.
+Solde primaire : la France la plus basse.
+Couverture — Dette Publique : Qui paie vraiment ?
+France : ce qui a fait monter ou baisser le poids de la dette, décennie par décennie
+Sept pays à plus de 90 % de dette fin 2015 : ce qui a fait bouger leur ratio en dix ans
+France : le solde primaire observé et celui qui aurait stabilisé la dette
+Zone euro, 2016-2025 : taux, croissance et solde primaire de la France
+Vue d'ensemble du dossier : les six questions et les prolongements
+Dernière année des données Eurostat de cette page — c'est le millésime des DONNÉES, non la date de relecture du texte
+France : ce qui a fait monter ou baisser le poids de la dette, décennie par décennie
+fait monter le ratio
+le fait baisser
+En points de PIB cumulés sur dix ans
+1996-2005 : +10,4 points
+57,8 % fin 1995 → 68,2 % fin 2005
+Taux et croissance
+Solde primaire
+Autres ajustements
+2006-2015 : +28,8 points
+68,2 % fin 2005 → 97,0 % fin 2015
+Taux et croissance
+Solde primaire
+Autres ajustements
+2016-2025 : +18,7 points
+97,0 % fin 2015 → 115,7 % fin 2025
+Taux et croissance
+Solde primaire
+Autres ajustements
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), France, 1996-2025
+Décomposition comptable, non causale : les trois termes ne sont pas indépendants.
+Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées peut différer de 0,1 point.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+France : ce qui a fait monter ou baisser le poids de la dette, décennie par décennie
+fait monter le ratio
+le fait baisser
+variation du ratio (somme des trois)
+En points de PIB cumulés sur dix ans
+Taux et croissance
+Solde primaire
+Autres ajustements
+Variation du ratio
+57,8 % fin 1995 → 68,2 % fin 2005
+68,2 % fin 2005 → 97,0 % fin 2015
+97,0 % fin 2015 → 115,7 % fin 2025
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), France, 1996-2025
+Décomposition comptable, non causale : les trois termes ne sont pas indépendants.
+Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées peut différer de 0,1 point.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/
+Sept pays à plus de 90 % de dette fin 2015 : ce qui a fait bouger leur ratio en dix ans
+fait monter le ratio
+le fait baisser
+En points de PIB cumulés sur dix ans
+Chypre : −59,3 points
+111,6 → 52,3 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+Portugal : −41,9 points
+131,0 → 89,2 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+Grèce : −34,3 points
+179,6 → 145,4 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+Espagne : −2,0 points
+102,5 → 100,5 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+Italie : +1,7 point
+135,0 → 136,7 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+Belgique : +2,4 points
+105,7 → 108,1 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+France : +18,7 points
+97,0 → 115,7 % du PIB
+Taux et croissance
+Solde primaire
+Autres ajustements
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025 ; pays triés par variation du ratio
+La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018).
+Comparaison comptable : elle n'attribue la baisse à aucune politique.
+Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées peut différer de 0,1 point.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Sept pays à plus de 90 % de dette fin 2015 : ce qui a fait bouger leur ratio en dix ans
+fait monter le ratio
+le fait baisser
+variation du ratio (somme des trois)
+En points de PIB cumulés sur dix ans
+Taux et croissance
+Solde primaire
+Autres ajustements
+Variation du ratio
+Chypre
+111,6 → 52,3 % du PIB
+Portugal
+131,0 → 89,2 % du PIB
+Grèce
+179,6 → 145,4 % du PIB
+Espagne
+102,5 → 100,5 % du PIB
+Italie
+135,0 → 136,7 % du PIB
+Belgique
+105,7 → 108,1 % du PIB
+France
+97,0 → 115,7 % du PIB
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025 ; pays triés par variation du ratio
+La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018).
+Comparaison comptable : elle n'attribue la baisse à aucune politique.
+Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées peut différer de 0,1 point.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/
+France : le solde primaire observé et celui qui aurait stabilisé la dette
+solde primaire observé
+solde qui aurait stabilisé le ratio cette année-là, hors autres ajustements
+2020, recul du PIB : repère +6,1 % 2021, rebond du PIB : repère −7,3 % 2025 : observé −2,9 %, repère +0,1 %, écart 3,0 points
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), France, 1996-2025
+En % du PIB ; solde stabilisant = (taux implicite − croissance nominale) / (1 + croissance) × ratio dette/PIB de fin d'année précédente, hors autres ajustements (flux-stock).
+Un repère comptable de l'année, non un objectif.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+France : le solde primaire observé et celui qui aurait stabilisé la dette
+2020 : recul du PIB
+2021 : rebond du PIB
+solde primaire observé
+solde qui aurait stabilisé le ratio cette année-là, hors autres ajustements
+En 2025, l'écart entre les deux courbes (pointillé) : 3,0 points de PIB.
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), France, 1996-2025
+En % du PIB ; solde stabilisant = (taux implicite − croissance nominale) / (1 + croissance) × ratio dette/PIB de fin d'année précédente, hors autres ajustements (flux-stock).
+Un repère comptable de l'année, non un objectif.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/
+Zone euro, 2016-2025 : taux, croissance et solde primaire de la France
+France
+autres pays de la zone euro
+médiane
+Moyennes annuelles 2016-2025
+Taux implicite de la dette
+intérêts / dette, en %
+France : 1,74 %
+Médiane : 2,10 %
+Croissance du PIB nominal
+par an, en %
+France : 3,2 %
+Médiane : 5,7 %
+Solde primaire
+en % du PIB
+France : −3,1 %
+Médiane : −0,8 %
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025
+Comparaison comptable : elle ne dit ni si l'écart vient des dépenses ou des recettes, ni quel ajustement serait souhaitable.
+Taux implicite = intérêts payés / dette de fin d'année précédente.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Zone euro, 2016-2025 : taux, croissance et solde primaire de la France
+France
+autres pays de la zone euro
+médiane
+Moyennes annuelles 2016-2025
+Taux implicite de la dette
+intérêts / dette, en %
+France 1,74 %
+médiane 2,10 %
+Croissance du PIB nominal
+par an, en %
+France 3,2 %
+médiane 5,7 %
+Solde primaire
+en % du PIB
+France −3,1 %
+médiane −0,8 %
+Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025
+Comparaison comptable : elle ne dit ni si l'écart vient des dépenses ou des recettes, ni quel ajustement serait souhaitable.
+Taux implicite = intérêts payés / dette de fin d'année précédente.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/

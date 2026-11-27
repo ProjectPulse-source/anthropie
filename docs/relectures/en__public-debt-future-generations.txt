@@ -522,3 +522,93 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 89 phrase(s)
+Four horizontal bars, each representing one hundred per cent of French general government net borrowing over a period: 1996-2005, 32% in assets; 2006-2015, 19%; 2016-2025, 10%; over the whole period, 18% in assets, 16% in capital transfers and 66% in current spending, wear and tear of capital included, not covered by current revenue.
+Stacked areas from 1995 to 2025, as a percentage of general government debt: Banque de France, other residents, non-residents.
+Non-residents go from 38.5% to 54.3%, peaking at 57.1% in 2014; the Banque de France rises to 22.6% in 2022 and then falls back to 16.5%.
+Horizontal bars by Commission scenario, in points of GDP, with the S2 total: baseline scenario, S2 3.1, initial position 3.0 and effect of future changes in age-related spending 0.1; lower productivity, S2 3.8, 3.3 and 0.5; health and long-term care risk, S2 5.4, 3.0 and 2.4; previous edition, another set of projections, S2 3.4, 3.3 and 0.1.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+France: what public deficits corresponded to
+Who holds French public debt
+France: the adjustment that would stabilise the debt (S2 indicator) and its two components
+Overview of the dossier: the six questions and the further topics
+Latest year of the Eurostat and ECB series on this page, and edition of the Commission and COR projections — vintages of the DATA, not the date the text was reviewed
+France: what public deficits corresponded to
+assets (net investment, land)
+capital transfers
+uncovered current spending
+assets: 32%
+28.6 points of GDP, cumulated
+assets: 19%
+47.6 points of GDP, cumulated
+assets: 10%
+48.3 points of GDP, cumulated
+assets: 18%
+124.5 points of GDP, cumulated
+Eurostat (gov_10a_main, gov_10dd_edpt1), general government, France, 1996-2025
+Uncovered current spending: wear and tear of capital included.
+Accounting identity: it shows what deficits corresponded to, not what they produced.
+These shares measure neither the return on spending nor its usefulness to future generations; education does not count as an asset.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com /en/public-debt-future-generations/
+France: what public deficits corresponded to
+assets (net investment, land)
+capital transfers
+uncovered current spending
+cumulated net borrowing, points of GDP
+Eurostat gov_10a_main (B9, B8N, P51G, P51C, NP, P52_P53, D9), gov_10dd_edpt1 (GDP), general government, France, 1996-2025
+Uncovered current spending: wear and tear of capital included.
+Accounting identity: it shows what deficits corresponded to, not what they produced.
+These shares measure neither the return on spending nor its usefulness to future generations; education does not count as an asset.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-future-generations/
+Who holds French public debt
+in 2025:
+non-residents
+other residents
+Banque de France
+ECB, government finance statistics (GFS), France, 1995-2025
+Residence of the registered holder (fund, custodian), not of the final saver; nominal value.
+The non-resident share does not, on its own, measure the net transfer of wealth abroad.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com /en/public-debt-future-generations/
+Who holds French public debt
+non-residents 54%
+other residents 29%
+Banque de France 17%
+half of the debt
+ECB, government finance statistics (GFS): Maastricht debt of general government by holding sector, France, 1995-2025
+Residence of the registered holder (fund, custodian), not of the final saver; nominal value.
+The non-resident share does not, on its own, measure the net transfer of wealth abroad.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-future-generations/
+France: the S2 adjustment that would stabilise the debt
+initial position (current spending, pensions included)
+effect of future changes in age-related spending
+Baseline scenario
+S2: 3.1
+Lower productivity
+S2: 3.8
+Health and long-term care risk
+S2: 5.4
+Previous edition (2024)
+S2: 3.4 · another set of projections
+points of GDP
+European Commission, Debt Sustainability Monitor 2025, France
+Current pension spending is in the initial position; the second term measures only the projected change in age-related spending.
+The previous edition is another set of projections, not an observed change.
+Projections conditional on the Commission's assumptions (2024 Ageing Report, 2023 pension reform applied).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com /en/public-debt-future-generations/
+France: the adjustment that would stabilise the debt (S2 indicator) and its two components
+initial budgetary position (current spending included, pensions too)
+effect of future changes in age-related spending
+Baseline scenario
+S2: 3.1
+Lower productivity
+S2: 3.8
+Health and long-term care risk
+S2: 5.4
+Previous edition (2024)
+S2: 3.4 · another set of projections
+points of GDP
+European Commission, Debt Sustainability Monitor 2025, country tables: S2 indicator and its two components, France
+Current pension spending is in the initial position; the second term measures only the projected change in age-related spending.
+The previous edition is another set of projections, not an observed change.
+Projections conditional on the Commission's assumptions (2024 Ageing Report, 2023 pension reform applied).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-future-generations/

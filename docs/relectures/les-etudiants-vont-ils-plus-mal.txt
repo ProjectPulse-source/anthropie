@@ -303,3 +303,61 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 57 phrase(s)
+Deux courbes de 2012 à 2025, patients hospitalisés pour un geste auto-infligé, pour 100 000 habitants : femmes de 18 à 24 ans 235,8 en 2012, 200,3 en 2014, 206,7 en 2017, 234,5 en 2019, 359,7 en 2025 ; hommes de 18 à 24 ans 142,7 en 2012, 120,0 en 2017, 130,2 en 2019, 149,5 en 2025.
+Deux courbes de 2015 à 2024, part des 20-24 ans traités par antidépresseurs ou régulateurs de l'humeur, hors pathologie psychiatrique repérée, en pourcentage : femmes 1,20 en 2015, 1,24 en 2017, 1,93 en 2021, 2,78 en 2024 ; hommes 0,69 en 2015, 0,70 en 2017, 0,81 en 2021, 1,10 en 2024.
+Deux séries reliées en tirets, enquêtes de 2018, 2022 et 2024, part des lycéens présentant un risque important de dépression, en pourcentage : lycéennes 18,0 en 2018, 22,7 en 2022, 25,7 en 2024 ; lycéens (garçons) 8,6 en 2018, 8,0 en 2022, 11,7 en 2024.
+Couverture — La Société du premier coup
+Jeunes hospitalisés pour un geste auto-infligé, 2012-2025
+Jeunes traités par antidépresseurs ou régulateurs de l'humeur, 2015-2024
+Lycéens présentant un risque important de dépression, 2018-2024
+Jeunes hospitalisés pour un geste auto-infligé, 2012-2025
+Patients hospitalisés dans l'année, pour 100 000 habitants de 18 à 24 ans du même sexe, étudiants ou non
+Femmes de 18 à 24 ans
+Hommes de 18 à 24 ans
+DREES, patients hospitalisés pour geste auto-infligé depuis 2012 (PMSI, médecine, chirurgie, obstétrique) ; taux recalculés à partir des effectifs par âge détaillé
+Geste auto-infligé : tentative de suicide ou automutilation.
+Ces séries ne distinguent pas les étudiants des autres jeunes.
+2020 : moins de patients hospitalisés pendant l'épidémie de covid.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Jeunes hospitalisés pour un geste auto-infligé, 2012-2025
+Patients hospitalisés dans l'année, pour 100 000 habitants de 18 à 24 ans du même sexe, étudiants ou non
+femmes de 18 à 24 ans +53 % depuis 2019
+hommes de 18 à 24 ans +15 % depuis 2019
+DREES, patients hospitalisés pour geste auto-infligé depuis 2012 (PMSI, médecine, chirurgie, obstétrique) ; taux recalculés à partir des effectifs par âge détaillé
+Geste auto-infligé : tentative de suicide ou automutilation.
+Ces séries ne distinguent pas les étudiants des autres jeunes.
+2020 : moins de patients hospitalisés pendant l'épidémie de covid.
+Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/les-etudiants-vont-ils-plus-mal/
+Jeunes traités par antidépresseurs ou régulateurs de l'humeur, 2015-2024
+Part des 20-24 ans du même sexe traités, hors pathologie psychiatrique repérée, en %
+Femmes de 20 à 24 ans
+Hommes de 20 à 24 ans
+Assurance maladie, cartographie des pathologies et des dépenses : traitements antidépresseurs et régulateurs de l'humeur « hors pathologies »
+C'est-à-dire sans diagnostic psychiatrique repéré par une hospitalisation ou une affection de longue durée récente.
+Ces séries ne distinguent pas les étudiants des autres jeunes.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Jeunes traités par antidépresseurs ou régulateurs de l'humeur, 2015-2024
+Part des 20-24 ans du même sexe traités, hors pathologie psychiatrique repérée, en %
+femmes de 20 à 24 ans
+hommes de 20 à 24 ans
+Assurance maladie, cartographie des pathologies et des dépenses : traitements antidépresseurs et régulateurs de l'humeur « hors pathologies »
+C'est-à-dire sans diagnostic psychiatrique repéré par une hospitalisation ou une affection de longue durée récente.
+Ces séries ne distinguent pas les étudiants des autres jeunes.
+Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/les-etudiants-vont-ils-plus-mal/
+Lycéens présentant un risque important de dépression, 2018-2024
+Part des lycéens de chaque sexe, en %
+Lycéennes
+Lycéens (garçons)
+Santé publique France, enquête EnCLASS 2024 (Le point sur, 2 juin 2026), lycéens
+Risque important : au moins 7 symptômes sur les 10 de l'ADRS, échelle de repérage de la dépression de l'adolescent.
+Trois enquêtes (2018, 2022, 2024), reliées en tirets, auprès d'élèves différents à chaque fois.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Lycéens présentant un risque important de dépression, 2018-2024
+Part des lycéens de chaque sexe, en %
+lycéennes
+lycéens (garçons)
+Santé publique France, enquête EnCLASS 2024 (Le point sur, 2 juin 2026), lycéens
+Risque important : au moins 7 symptômes sur les 10 de l'ADRS, échelle de repérage de la dépression de l'adolescent.
+Trois enquêtes (2018, 2022, 2024), reliées en tirets, auprès d'élèves différents à chaque fois.
+Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/les-etudiants-vont-ils-plus-mal/

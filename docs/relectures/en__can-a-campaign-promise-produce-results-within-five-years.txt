@@ -274,3 +274,81 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 8 phrase(s)
+Effects on care remain possible before graduation, because from the second cycle onwards, even before residency, students take part in hospital and outpatient activity, under the responsibility of doctors.
+Minimum durations set by the rules in force, with no repeated year, interruption or alternative-entry route.
+The clock of the effect: what effects can emerge before graduation, and which of them can the data measure?
+Here, students take part in hospital and outpatient activity from the second cycle onwards, then during residency: an increase in admissions can therefore translate into additional participation in care before graduation, as the additional students admitted reach these stages of training.
+Under the rules applying to students who enter residency (the third cycle) from the 2023 academic year onwards, at least ten years from the first year: six semesters of first cycle, six semesters of second cycle (order of 8 April 2013), then a general practice residency of four years (Education Code, art.
+These are minimum durations, with no repeated year, interruption or alternative-entry route; residents provide care during these years, under supervision.
+Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards.
+Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to care.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 68 phrase(s)
+Two bars on the same scale, in years.
+Above, the general practice curriculum: first cycle, second cycle, then a single block of general practice residency whose last year, darker, is spent under supervised autonomy; a bracket marks the duration counted from admission to the second year.
+Below, a presidential term, on the same scale.
+The values are in the text that follows.
+Annual bars of students admitted to the second year of the French medical curriculum, from 1972 to 2025: a fall to a minimum in the early 1990s, then a rise; two dotted lines mark the widening of scope in 2010-2011 and the end of the numerus clausus in 2021.
+The values are in the text that follows.
+Training a general practitioner in France, and the length of a presidential term
+Students admitted into the medical curriculum in France, 1972-2025
+Training a general practitioner in France, and the length of a presidential term
+General practice
+1st
+2nd
+Residency
+1st cycle: 3 years 2nd cycle: 3 years
+General practice residency 4 years, the last under supervised autonomy 9 years from admission to the 2nd year
+Total: 10 years from the 1st year
+Presidential term
+5 years
+Order of 8 April 2013, art.
+1; Education Code, art.
+L632-2; Law no.
+2022-1616, art.
+37; Constitution, art.
+6
+Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards.
+Comparison of scale only: neither the effect of a policy nor the date of its first effects.
+Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to care.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Training a general practitioner in France, and the length of a presidential term
+in years, minimum durations set by the rules in force
+General practice
+1st cycle
+2nd cycle
+General practice residency
+General practice residency: 4 years
+last year: supervised autonomy
+9 years from admission to the 2nd year
+Presidential term
+5 years
+Order of 8 April 2013, art.
+1; Education Code, art.
+L632-2; Law no.
+2022-1616, art.
+37; Constitution, art.
+6
+Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards.
+Comparison of scale only: neither the effect of a policy nor the date of its first effects.
+Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to care.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/
+Students admitted into the medical curriculum in France, 1972-2025
+admissions to the second year of the first cycle, or directly to the third year through an alternative-entry route
+1993: 3,500 (lowest) - - 2010-2011: alternative routes included - - 2021: end of the numerus clausus
+DREES, Dossier no.
+76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)
+Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes.
+Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted.
+Each bar at the year published by the source, no shift.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Students admitted into the medical curriculum in France, 1972-2025
+admissions to the second year of the first cycle, or directly to the third year through an alternative-entry route
+2010-2011: alternative routes included
+2021: end of the numerus clausus
+DREES, Dossier no.
+76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)
+Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes.
+Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted.
+Each bar at the year published by the source, no shift.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/

@@ -140,3 +140,57 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 53 phrase(s)
+Pour chacune des cinq catégories de déchets radioactifs des bilans de l'Andra, part du volume et part de la radioactivité déclarée (pour l'essentiel un maximum), fin 2021, et filière de stockage.
+Haute activité : 0,25 % du volume, 97,2 % de la radioactivité, stockage géologique profond en projet.
+Moyenne activité à vie longue : 2,2 %, 2,7 %, même projet.
+Faible activité à vie longue : 5,9 %, 0,01 %, stockage à l'étude.
+Faible et moyenne activité à vie courte : 55,7 %, 0,12 %, stockage en service.
+Très faible activité : 35,9 %, < 0,01 %, stockage en service.
+Couverture — ANTHROPIE – Ordre ici.
+Dette ailleurs
+Déchets radioactifs : le volume ne dit pas où est la radioactivité
+Déchets radioactifs : le volume ne dit pas où est la radioactivité
+Part du volume et de la radioactivité déclarée, fin 2021
+Haute activité (HA)
+0,25 % volume
+97,2 % radioactivité
+stockage géologique profond en projet (Cigéo)
+Moyenne activité, vie longue (MA-VL)
+2,2 % volume
+2,7 % radioactivité
+stockage géologique profond en projet (Cigéo)
+Faible activité, vie longue (FA-VL)
+5,9 % volume
+0,01 % radioactivité
+stockage à l'étude
+Faible et moyenne activité, vie courte (FMA-VC)
+55,7 % volume
+0,12 % radioactivité
+stockage en surface en service (Aube, depuis 1992)
+Très faible activité (TFA)
+35,9 % volume
+< 0,01 % radioactivité
+stockage en service (Cires, depuis 2003)
+Andra, Inventaire national (données ouvertes, data.gouv.fr) ; filières : Andra, Les Essentiels 2026
+Volume en équivalent conditionné et radioactivité déclarée, tous deux à fin 2021, cinq catégories des bilans de l'Andra, qui laissent de côté notamment les résidus miniers d'uranium et les résidus historiques de conversion de l'uranium à Malvési ; 88,4 % de cette radioactivité est déclarée comme un maximum (signe « < » de l'inventaire), non comme une mesure exacte.
+Le graphe ne mesure pas le risque sanitaire et ne classe ni les risques ni les coûts.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Déchets radioactifs : le volume ne dit pas où est la radioactivité
+Part du volume (fin 2021)
+Part de la radioactivité déclarée (fin 2021)
+Filière de stockage
+Haute activité (HA)
+stockage géologique profond en projet (Cigéo)
+Moyenne activité, vie longue (MA-VL)
+stockage géologique profond en projet (Cigéo)
+Faible activité, vie longue (FA-VL)
+stockage à l'étude
+Faible et moyenne activité, vie courte (FMA-VC)
+stockage en surface en service (Aube, depuis 1992)
+Très faible activité (TFA)
+stockage en service (Cires, depuis 2003)
+Andra, Inventaire national (données ouvertes, data.gouv.fr) ; filières : Andra, Les Essentiels 2026
+Volume en équivalent conditionné et radioactivité déclarée, tous deux à fin 2021, cinq catégories des bilans de l'Andra, qui laissent de côté notamment les résidus miniers d'uranium et les résidus historiques de conversion de l'uranium à Malvési ; 88,4 % de cette radioactivité est déclarée comme un maximum (signe « < » de l'inventaire), non comme une mesure exacte.
+Le graphe ne mesure pas le risque sanitaire et ne classe ni les risques ni les coûts.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dechets-radioactifs-volume-ou-radioactivite/

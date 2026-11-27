@@ -435,3 +435,83 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 77 phrase(s)
+Cascade en points de PIB : la dette française part de 57,8 % fin 1995 ; l'effet des intérêts l'aurait poussée de 73,9 points, la croissance du PIB nominal en efface 72,6 ; les déficits primaires ajoutent 50,5 points et les ajustements flux-stock +6,1 ; la dette atteint 115,7 % fin 2025.
+Contributions comptables cumulées, non des sommes versées.
+Barres empilées par année, de 1996 à 2025, en points de PIB : déficits primaires en orange, effet taux-croissance en bleu, ajustements flux-stock en gris, variation du ratio en point noir.
+Deux pics, 2009 (+14,2 points) et 2020 (+16,7) ; un effet taux-croissance de −16,8 points en 2021-2023.
+Courbes du solde primaire corrigé du cycle, en % du PIB potentiel : FMI depuis 1996, Commission et OCDE depuis 2010, et solde observé en gris.
+Sur 2015-2019 puis 2022-2025 : Commission −1,1 puis −3,0, FMI −0,5 puis −3,1, OCDE −1,8 puis −3,4.
+Couverture — Dette Publique : Qui paie vraiment ?
+Pourquoi la dette a doublé : de 57,8 % à 115,7 % du PIB, 1995-2025
+Année par année : ce qui a fait monter ou baisser le ratio dette/PIB, 1996-2025
+Le déficit primaire corrigé du cycle, selon trois estimations, 1996-2025
+Vue d'ensemble du dossier : les six questions et les prolongements
+Dernière année des données Eurostat décomposées sur cette page — c'est le millésime des DONNÉES, non la date de relecture du texte
+Dette publique : de 57,8 % à 115,7 % du PIB, 1995-2025
+en points de PIB ; + fait monter, − fait baisser
+Dette fin 1995
+Effet des intérêts
+Croissance du PIB nominal
+Déficits primaires
+Ajustements flux-stock
+Dette fin 2025
+Eurostat gov_10dd_edpt1 (dette), gov_10a_main (B9, D41PAY), PIB de la notification, France, 1996-2025 ; mise à jour Eurostat du 21/10/2026
+Contributions cumulées au ratio, en points de PIB : ni des sommes versées, ni des causes.
+Totaux calculés avant arrondi, d'où un dixième d'écart possible.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Pourquoi la dette a doublé : de 57,8 % à 115,7 % du PIB, 1995-2025
+Dette fin 1995
+Effet des intérêts
+Croissance du
+PIB nominal
+Déficits primaires
+Ajustements flux-stock
+Dette fin 2025
+En points de PIB : bleu, le stock ; orange, ce qui le fait monter ; gris, ce qui le fait baisser.
+Eurostat gov_10dd_edpt1 (dette), gov_10a_main (B9, D41PAY), PIB de la notification, France, 1996-2025 ; mise à jour Eurostat du 21/10/2026
+Contributions cumulées au ratio, en points de PIB : ni des sommes versées, ni des causes.
+Totaux calculés avant arrondi, d'où un dixième d'écart possible.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pourquoi-la-dette-publique-augmente/
+Chaque année, ce qui a poussé ou freiné le ratio dette/PIB
+contribution du solde primaire
+effet taux-croissance
+ajustements flux-stock
+variation du ratio
+2009 : +14,2 points 2020 : +16,7 points 2021-2023 : effet taux-croissance −16,8
+Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025 ; mise à jour Eurostat du 21/10/2026
+Points de PIB par an ; solde primaire : un déficit compte en plus, un excédent en moins ; la somme des trois barres égale la variation (point noir), au centième près.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Année par année : ce qui a fait monter ou baisser le ratio dette/PIB, 1996-2025
+contribution du solde primaire
+effet taux-croissance
+ajustements flux-stock
+variation du ratio
+Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025 ; mise à jour Eurostat du 21/10/2026
+Points de PIB par an ; solde primaire : un déficit compte en plus, un excédent en moins ; la somme des trois barres égale la variation (point noir), au centième près.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pourquoi-la-dette-publique-augmente/
+Déficit primaire corrigé du cycle, trois estimations
+FMI, corrigé du cycle
+Commission, structurel
+OCDE, sous-jacent
+observé (Eurostat)
+moyennes 2015-2019 puis 2022-2025, en % du PIB potentiel
+Commission : −1,1, puis −3,0
+FMI : −0,5, puis −3,1
+OCDE : −1,8, puis −3,4
+FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, printemps 2026 ;
+OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
+Trois méthodes : la Commission et l'OCDE retirent aussi les mesures ponctuelles, le FMI non.
+Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Le déficit primaire corrigé du cycle, selon trois estimations, 1996-2025
+FMI, corrigé du cycle
+Commission, structurel
+OCDE, sous-jacent
+observé (Eurostat)
+FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, printemps 2026 ; OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
+Trois méthodes : la Commission et l'OCDE retirent aussi les mesures ponctuelles, le FMI non.
+Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pourquoi-la-dette-publique-augmente/

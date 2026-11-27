@@ -136,3 +136,71 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 14 phrase(s)
+In France, radioactive waste is first counted in cubic metres: 1.89 million at end-2024 in Andra’s inventory summaries.
+97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement) in 0.25% of the volume: high-level waste in Andra’s inventory summaries, France, end-2021.
+At end-2021, the latest year for which Andra’s inventory declares the radioactivity of each category, France held 1.76 million cubic metres of radioactive waste, in conditioned equivalent, in the five categories of Andra’s inventory summaries.
+In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence.
+In each of these five files, high-level waste accounts for between 84.7% and 97.2% of the radioactivity recorded in the five categories of the inventory summaries, and high-level together with long-lived intermediate-level waste for at least 99.8%.
+What remains outside the inventory summaries
+Some waste does not appear in Andra’s inventory summaries.
+This includes the historical uranium conversion residues at Orano’s Malvési site: Andra reports about 690,000 m³ (ECRIN facility, evaporation and settling ponds) and states that these volumes “are not counted in the inventory summaries” and that “the search for a safe long-term management route on the Malvési site is under way” (our translations).
+Also outside the inventory summaries are, in particular, residues from the processing of uranium ore at former mining sites and waste with enhanced natural radioactivity: Andra counts them in tonnes (tens of millions), so they cannot be added to these cubic metres.
+An unreconciled scope outside the inventory summaries.
+Since the end-2021 file, the open file has classified, outside the categories of the inventory summaries, a volume that reaches 1.33 million cubic metres at end-2024; its uranium conversion residues family (0.89 million m³) includes, in addition to the volumes Andra publishes for Malvési, an entry for waste rock from a former sulphur mine that Andra does not count in those volumes.
+At end-2021, the latest year for which the inventory declares the radioactivity of each category, high-level waste accounted for 0.25% of the volume of the five categories in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
+In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
+Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra's inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 52 phrase(s)
+For each of the five categories of radioactive waste in Andra's inventory summaries, share of volume and share of declared radioactivity (mostly an upper bound), end-2021, and disposal route.
+High-level: 0.25% of volume, 97.2% of radioactivity, deep geological disposal planned.
+Intermediate-level long-lived: 2.2%, 2.7%, same project.
+Low-level long-lived: 5.9%, 0.01%, disposal under study.
+Low- and intermediate-level short-lived: 55.7%, 0.12%, disposal in operation.
+Very-low-level: 35.9%, < 0.01%, disposal in operation.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+Radioactive waste: volume does not show where the radioactivity is
+Radioactive waste: volume does not show where the radioactivity is
+Share of volume and of declared radioactivity, end-2021
+High-level (HA)
+0.25% volume
+97.2% radioactivity
+deep geological disposal planned (Cigéo)
+Intermediate-level, long-lived (MA-VL)
+2.2% volume
+2.7% radioactivity
+deep geological disposal planned (Cigéo)
+Low-level, long-lived (FA-VL)
+5.9% volume
+0.01% radioactivity
+disposal under study
+Low- and intermediate-level, short-lived (FMA-VC)
+55.7% volume
+0.12% radioactivity
+near-surface disposal in operation (Aube, since 1992)
+Very-low-level (TFA)
+35.9% volume
+< 0.01% radioactivity
+disposal in operation (Cires, since 2003)
+Andra, National Inventory (open data, data.gouv.fr); disposal routes: Andra, Les Essentiels 2026
+Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra's inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
+The chart does not measure health risk and ranks neither risks nor costs.
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Radioactive waste: volume does not show where the radioactivity is
+Share of volume (end-2021)
+Share of declared radioactivity (end-2021)
+Disposal route
+High-level (HA)
+deep geological disposal planned (Cigéo)
+Intermediate-level, long-lived (MA-VL)
+deep geological disposal planned (Cigéo)
+Low-level, long-lived (FA-VL)
+disposal under study
+Low- and intermediate-level, short-lived (FMA-VC)
+near-surface disposal in operation (Aube, since 1992)
+Very-low-level (TFA)
+disposal in operation (Cires, since 2003)
+Andra, National Inventory (open data, data.gouv.fr); disposal routes: Andra, Les Essentiels 2026
+Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra's inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
+The chart does not measure health risk and ranks neither risks nor costs.
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/radioactive-waste-volume-or-radioactivity/

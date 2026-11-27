@@ -137,3 +137,76 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 72 phrase(s)
+Deux panneaux.
+En haut, la puissance de raccordement réservée par les data centers auprès de RTE : environ 5 GW fin 2024, 14 GW en novembre 2025, dont 6,1 GW pour une mise en service avant 2030, 7,6 GW à partir de 2030 et 0,2 GW suspendu, près de 18 GW en mai 2026 ; 0,8 GW de puissance cumulée déjà raccordée au réseau de RTE (huit sites), selon la page de RTE mise à jour le 1er juin 2026, qui ne précise pas la date de mesure ; environ 0,9 GW abandonné depuis 2023.
+En bas, la consommation : 0,8 TWh en 2024 et près de 1 TWh en 2025 sur le réseau de RTE, 4 à 5 TWh estimés pour l'ensemble des sites dédiés en 2024, 10 à 15 TWh en 2030 et 21 à 32 TWh en 2035 dans les trajectoires de décarbonation lente et rapide de RTE.
+Couverture — ANTHROPIE – Ordre ici.
+Dette ailleurs
+Data centers : puissance réservée sur le réseau et électricité consommée
+Data centers : puissance réservée et électricité consommée
+Puissance de raccordement réservée auprès de RTE, en gigawatts (GW)
+Fin 2024
+environ 5 GW
+Novembre 2025
+14 GW
+Mai 2026
+près de 18 GW
+Déjà raccordés au réseau de RTE (huit sites, puissance cumulée ; date de mesure non précisée)
+0,8 GW
+Fin 2024 et mai 2026 : total, sans répartition
+En novembre 2025 :
+mise en service prévue avant 2030 : 6,1 GW
+à partir de 2030 : 7,6 GW
+Suspendu (trait gris en bout de barre) : 0,2 GW ; abandonné depuis 2023 : environ 0,9 GW
+Consommation d'électricité des data centers sur sites dédiés, en térawattheures par an (TWh)
+2024, mesurée (réseau de RTE)
+0,8 TWh
+2025, mesurée (réseau de RTE)
+près de 1 TWh
+2024, estimée par RTE (tous sites dédiés)
+4 à 5 TWh
+2030, deux trajectoires de RTE (tous sites dédiés)
+10 à 15 TWh
+2035, deux trajectoires de RTE (tous sites dédiés)
+21 à 32 TWh
+Plein : bas de la fourchette ; contour : jusqu'au haut.
+RTE : Bilan prévisionnel 2025-2035 (déc.
+2025), Bilan électrique 2025 (févr.
+2026), page « Les data centers en chiffres clés » (1ᵉʳ juin 2026) ; répartition de novembre 2025 mesurée sur la figure 2.3 du Bilan prévisionnel (somme : 13,9 GW).
+Une puissance réservée n'est ni une puissance appelée ni une consommation : les deux panneaux ne se comparent pas, aucun rapport n'est calculé entre eux.
+Trajectoires : hypothèses de RTE, non des mesures.
+Calcul Stéphane Lalut, CC BY 4.0, stephane-lalut.com
+Data centers : puissance réservée sur le réseau et électricité consommée
+Puissance de raccordement réservée auprès de RTE, en gigawatts (GW)
+Fin 2024
+environ 5 GW
+Novembre 2025
+14 GW
+Mai 2026
+près de 18 GW
+Déjà raccordés au réseau de RTE (huit sites, puissance cumulée ; date de mesure non précisée)
+0,8 GW
+Fin 2024 et mai 2026 : total, sans répartition
+En novembre 2025 :
+mise en service prévue avant 2030 : 6,1 GW
+à partir de 2030 : 7,6 GW
+Suspendu (trait gris en bout de barre) : 0,2 GW ; abandonné depuis 2023 : environ 0,9 GW
+Consommation d'électricité des data centers sur sites dédiés, en térawattheures par an (TWh)
+2024, mesurée (réseau de RTE)
+0,8 TWh
+2025, mesurée (réseau de RTE)
+près de 1 TWh
+2024, estimée par RTE (tous sites dédiés)
+4 à 5 TWh
+2030, deux trajectoires de RTE (tous sites dédiés)
+10 à 15 TWh
+2035, deux trajectoires de RTE (tous sites dédiés)
+21 à 32 TWh
+Plein : bas de la fourchette ; contour : jusqu'au haut.
+RTE : Bilan prévisionnel 2025-2035 (déc.
+2025), Bilan électrique 2025 (févr.
+2026), page « Les data centers en chiffres clés » (1ᵉʳ juin 2026) ; répartition de novembre 2025 mesurée sur la figure 2.3 du Bilan prévisionnel (somme : 13,9 GW).
+Une puissance réservée n'est ni une puissance appelée ni une consommation : les deux panneaux ne se comparent pas, aucun rapport n'est calculé entre eux.
+Trajectoires : hypothèses de RTE, non des mesures.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/data-centers-puissance-reservee/

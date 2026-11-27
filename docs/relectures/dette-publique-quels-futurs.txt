@@ -456,3 +456,99 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+Calculs de l'auteur à partir de la référence de la Commission européenne (Debt Sustainability Monitor 2025, fiche France), moteur de calcul confronté aux résultats de la Commission et à la sensibilité publiée par l'AFT.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 93 phrase(s)
+Éventail des projections de la dette publique française de 2025 à 2030 : trois bandes emboîtées, du 10e au 90e, du 20e au 80e et du 40e au 60e centile, la trajectoire à politique inchangée de la Commission qui monte au centre, la prévision du Gouvernement qui monte jusqu'en 2028 puis redescend vers le bas de l'éventail, et la prévision du plan d'octobre 2024, plus bas.
+Barres horizontales de l'écart de dette en 2035 par rapport à la référence de la Commission, regroupées en trois familles : solde primaire, conditions de financement et activité économique.
+Un solde primaire supérieur d'un point de PIB chaque année abaisserait le plus la dette, par un calcul comptable dessiné en contour pointillé ; des taux plus bas de 0,2 point l'abaisseraient peu ; des taux plus hauts d'un point ou une croissance plus faible d'un demi-point la relèveraient à peu près autant qu'une croissance plus forte l'abaisserait.
+Couverture — Dette Publique : Qui paie vraiment ?
+La dette publique en 2030 : plusieurs futurs, sous quelles hypothèses ?
+Dette publique en 2035 : ce que changent le solde, les taux et la croissance
+Vue d'ensemble du dossier : les six questions et les prolongements
+Éditions des projections de cette page : Debt Sustainability Monitor 2025 de la Commission (publié en février 2026) et rapport sur la dette annexé au PLF 2027 — millésimes des DONNÉES, non date de relecture du texte
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+Statut
+La dette publique en 2030 : plusieurs futurs, sous quelles hypothèses ?
+Dette publique française, en % du PIB
+90e centile (2030)
+Commission, politique inchangée (2030), sans nouvelles mesures après 2026
+Prévision du
+PLF 2027 (2030)
+10e centile (2030)
+Prévision du plan d'octobre 2024 (2029)
+Commission, politique inchangée (2035, hors graphique)
+Sources : Commission européenne (DSM 2025) ; Gouvernement (plan d'octobre 2024, PLF 2027).
+Les bandes sont des projections conditionnelles, à politique inchangée, fondées sur des chocs historiques, non des prévisions ; les prévisions du Gouvernement supposent des mesures qui ne sont pas toutes votées.
+Bandes, de la plus claire à la plus foncée : du 10e au 90e, du 20e au 80e et du 40e au 60e centile des trajectoires simulées par la Commission (8, 6 et 2 sur 10).
+Départs en 2025 : Commission, 116,3 % ; PLF 2027, 115,7 % ; plan de 2024, 114,7 % ; le plan ne donne pas de valeur pour 2026.
+Graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+La dette publique en 2030 : plusieurs futurs, sous quelles hypothèses ?
+Dette publique française, en % du PIB
+Plan d'octobre 2024 prévoyait 115,8 % en 2029
+90e centile — 136,2 %
+Commission, politique inchangée 126,5 % en 2030 sans nouvelles mesures après 2026
+Prévision du PLF 2027 120,9 % en 2030
+10e centile — 118,1 %
+Sources : Commission européenne, Debt Sustainability Monitor 2025 (fiche France) ; Gouvernement, plan budgétaire et structurel à moyen terme (octobre 2024) et rapport sur la dette annexé au PLF 2027.
+Au-delà de 2030, hors de l'éventail : projection à politique inchangée de la Commission en 2035, 140,8 % du PIB, sans nouvelles mesures après 2026.
+Les bandes sont des projections conditionnelles, à politique inchangée, fondées sur des chocs économiques historiques ; elles ne prédisent ni les décisions futures ni leurs conséquences.
+Bandes, de la plus claire à la plus foncée : du 10e au 90e, du 20e au 80e et du 40e au 60e centile des trajectoires simulées par la Commission (8, 6 et 2 sur 10).
+Les trois trajectoires reposent sur des hypothèses et des points de départ différents ; les prévisions du Gouvernement supposent des mesures qui ne sont pas toutes votées.
+Départs en 2025 : Commission, 116,3 % (février 2026) ; PLF 2027, 115,7 % (octobre 2026) ; plan de 2024, 114,7 % (octobre 2024) ; le plan ne donne pas de valeur pour 2026.
+Graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-quels-futurs/
+Dette publique en 2035 : ce que changent le solde, les taux et la croissance
+Effet en 2035 sur le ratio dette/PIB, en points de PIB, par rapport à la référence de la Commission
+Orange : la dette augmente ; gris : elle baisse ; contour pointillé : calcul comptable.
+Solde primaire
+Solde primaire supérieur d'un point de PIB chaque année, de 2028 à 2035
+Calcul comptable, hors effets sur la croissance et les taux
+Conditions de financement
+Taux de marché plus bas de 0,2 point
+Taux de marché plus hauts de 1 point
+Activité économique
+Croissance réelle plus forte de 0,5 point par an, à inflation inchangée
+Croissance réelle plus faible de 0,5 point par an, à inflation inchangée
+Calculs de l'auteur à partir de la référence de la Commission européenne (Debt Sustainability Monitor 2025, fiche France), moteur de calcul confronté aux résultats de la Commission et à la sensibilité publiée par l'AFT.
+Sensibilités : un seul paramètre modifié à la fois, les autres inchangés ; ni prévisions, ni évaluations complètes de politiques, ni classement coût-bénéfice.
+Graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Dette publique en 2035 : ce que changent le solde, les taux et la croissance
+Effet en 2035 sur le ratio dette/PIB, en points de PIB, par rapport à la référence de la Commission
+Orange : la dette augmente ; gris : elle baisse ; contour pointillé : calcul comptable.
+Solde primaire
+Solde primaire supérieur d'un point de PIB chaque année, de 2028 à 2035
+Calcul comptable, hors effets sur la croissance et les taux
+Conditions de financement
+Taux de marché plus bas de 0,2 point
+Taux de marché plus hauts de 1 point
+Activité économique
+Croissance réelle plus forte de 0,5 point par an, à inflation inchangée
+Croissance réelle plus faible de 0,5 point par an, à inflation inchangée
+Calculs de l'auteur à partir de la référence de la Commission européenne (Debt Sustainability Monitor 2025, fiche France), moteur de calcul confronté aux résultats de la Commission et à la sensibilité publiée par l'AFT.
+Sensibilités : un seul paramètre modifié à la fois, les autres inchangés ; ni prévisions, ni évaluations complètes de politiques, ni classement coût-bénéfice.
+Graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-quels-futurs/

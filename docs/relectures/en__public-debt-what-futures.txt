@@ -448,3 +448,99 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+Author's calculations based on the European Commission's baseline (Debt Sustainability Monitor 2025, France country fiche), with the calculation model checked against the Commission's results and against the sensitivity published by the French Treasury (AFT).
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 93 phrase(s)
+Fan of projections of French public debt from 2025 to 2030: three nested bands, from the 10th to the 90th, the 20th to the 80th and the 40th to the 60th percentile, the Commission's unchanged-policy path rising through the middle, the Government's forecast rising until 2028 then falling back towards the lower part of the fan, and the forecast of the October 2024 plan, lower still.
+Horizontal bars showing the gap in debt in 2035 relative to the Commission's baseline, grouped into three families: primary balance, financing conditions and economic activity.
+A primary balance one percentage point of GDP higher every year would lower debt the most, in an accounting calculation drawn as a dotted outline; interest rates 0.2 percentage points lower would do little to lower it; rates one point higher or growth half a point lower would raise it about as much as stronger growth would lower it.
+Public debt in 2030: several futures, under which assumptions?
+Public debt in 2035: how far the primary balance, interest rates and growth move it
+Overview of the dossier: the six questions and the further topics
+Editions of the projections on this page: the Commission's Debt Sustainability Monitor 2025 (published February 2026) and the debt report annexed to the 2027 draft budget — vintages of the DATA, not the date the text was reviewed
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Status
+Public debt in 2030: several futures, under which assumptions?
+French public debt, % of GDP
+90th percentile (2030)
+Commission, unchanged policy (2030), no new measures after 2026
+2027 draft budget forecast (2030)
+10th percentile (2030)
+October 2024 plan forecast (2029)
+Commission, unchanged policy (2035, off the chart)
+Sources: European Commission (DSM 2025); French Government (October 2024 plan, 2027 draft budget).
+The bands are conditional projections, under unchanged policy, based on historical shocks, not forecasts; the Government's forecasts assume measures not all of which have been passed.
+Bands, from lightest to darkest: 10th to 90th, 20th to 80th and 40th to 60th percentiles of the paths simulated by the Commission (8, 6 and 2 in 10).
+Starting points in 2025: Commission, 116.3%; 2027 draft budget, 115.7%; 2024 plan, 114.7%; the plan gives no figure for 2026.
+Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Public debt in 2030: several futures, under which assumptions?
+French public debt, % of GDP
+October 2024 plan forecast 115.8% in 2029
+90th percentile — 136.2%
+Commission, unchanged policy 126.5% in 2030 no new measures after 2026
+2027 draft budget forecast 120.9% in 2030
+10th percentile — 118.1%
+Sources: European Commission, Debt Sustainability Monitor 2025 (France country fiche); French Government, medium-term fiscal-structural plan (October 2024) and debt report annexed to the 2027 draft budget.
+Beyond 2030, outside the fan: the Commission's unchanged-policy projection for 2035 is 140.8% of GDP, with no new measures after 2026.
+The bands are conditional projections, under unchanged policy, based on historical economic shocks; they do not predict future decisions or their consequences.
+Bands, from lightest to darkest: 10th to 90th, 20th to 80th and 40th to 60th percentiles of the paths simulated by the Commission (8, 6 and 2 in 10).
+The three paths rest on different assumptions and starting points; the Government's forecasts assume measures not all of which have been passed.
+Starting points in 2025: Commission, 116.3% (February 2026 release); 2027 draft budget, 115.7% (October 2026); 2024 plan, 114.7% (October 2024); the plan gives no figure for 2026.
+Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-what-futures/
+Public debt in 2035: how far the primary balance, interest rates and growth move it
+Effect on the debt-to-GDP ratio in 2035, in percentage points of GDP, relative to the Commission's baseline
+Orange: debt rises; grey: debt falls; dotted outline: accounting calculation.
+Primary balance
+Primary balance 1 percentage point of GDP higher every year, from 2028 to 2035
+Accounting calculation, ignoring any effect on growth or interest rates
+Financing conditions
+Market rates 0.2 percentage points lower
+Market rates 1 percentage point higher
+Economic activity
+Real growth 0.5 percentage points higher each year, inflation unchanged
+Real growth 0.5 percentage points lower each year, inflation unchanged
+Author's calculations based on the European Commission's baseline (Debt Sustainability Monitor 2025, France country fiche), with the calculation model checked against the Commission's results and against the sensitivity published by the French Treasury (AFT).
+Sensitivities: one parameter changed at a time, the others unchanged.
+These are not forecasts, full policy assessments or a cost-benefit ranking.
+Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Public debt in 2035: how far the primary balance, interest rates and growth move it
+Effect on the debt-to-GDP ratio in 2035, in percentage points of GDP, relative to the Commission's baseline
+Orange: debt rises; grey: debt falls; dotted outline: accounting calculation.
+Primary balance
+Primary balance 1 percentage point of GDP higher every year, from 2028 to 2035
+Accounting calculation, ignoring any effect on growth or interest rates
+Financing conditions
+Market rates 0.2 percentage points lower
+Market rates 1 percentage point higher
+Economic activity
+Real growth 0.5 percentage points higher each year, inflation unchanged
+Real growth 0.5 percentage points lower each year, inflation unchanged
+Author's calculations based on the European Commission's baseline (Debt Sustainability Monitor 2025, France country fiche), with the calculation model checked against the Commission's results and against the sensitivity published by the French Treasury (AFT).
+Sensitivities: one parameter changed at a time, the others unchanged.
+These are not forecasts, full policy assessments or a cost-benefit ranking.
+Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-what-futures/

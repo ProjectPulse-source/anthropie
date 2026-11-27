@@ -441,3 +441,90 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 2 phrase(s)
+Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three bars add up to the change (black dot), to within a hundredth.
+Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 83 phrase(s)
+Waterfall in points of GDP: French debt starts at 57.8% at the end of 1995; the interest effect would have pushed it up by 73.9 points, while nominal GDP growth takes away 72.6; primary deficits add 50.5 points and stock-flow adjustments +6.1; the debt reaches 115.7% at the end of 2025.
+Cumulative accounting contributions, not amounts paid.
+Stacked bars by year, from 1996 to 2025, in points of GDP: primary deficits in orange, the interest-growth effect in blue, stock-flow adjustments in grey, the change in the ratio as a black dot.
+Two peaks, 2009 (+14.2 points) and 2020 (+16.7); an interest-growth effect of −16.8 points in 2021-2023.
+Lines of the cyclically adjusted primary balance, as % of potential GDP: IMF since 1996, Commission and OECD since 2010, and the observed balance in grey.
+Over 2015-2019 then 2022-2025: Commission −1.1 then −3.0, IMF −0.5 then −3.1, OECD −1.8 then −3.4.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+Why the debt doubled: from 57.8% to 115.7% of GDP, 1995-2025
+Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025
+The cyclically adjusted primary deficit, according to three estimates, 1996-2025
+Overview of the dossier: the six questions and the further topics
+Latest year of the Eurostat data decomposed on this page — the vintage of the DATA, not the date the text was reviewed
+Public debt: from 57.8% to 115.7% of GDP, 1995-2025
+in points of GDP; + pushes up, − pulls down
+Debt, end 1995
+Interest effect
+Nominal GDP growth
+Primary deficits
+Stock-flow adjustments
+Debt, end 2025
+Eurostat gov_10dd_edpt1 (debt), gov_10a_main (B9, D41PAY), notification GDP, France, 1996-2025;
+Eurostat release of 21 October 2026
+Cumulative contributions to the ratio, in points of GDP: neither amounts paid nor causes.
+Totals computed before rounding, hence a possible gap of a tenth.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Why the debt doubled: from 57.8% to 115.7% of GDP, 1995-2025
+Debt, end 1995
+Interest effect
+Nominal GDP growth
+Primary deficits
+Stock-flow adjustments
+Debt, end 2025
+In points of GDP: blue, the stock; orange, what pushes it up; grey, what pushes it down.
+Eurostat gov_10dd_edpt1 (debt), gov_10a_main (B9, D41PAY), notification GDP, France, 1996-2025; Eurostat release of 21 October 2026
+Cumulative contributions to the ratio, in points of GDP: neither amounts paid nor causes.
+Totals computed before rounding, hence a possible gap of a tenth.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/why-does-public-debt-rise/
+Each year, what pushed the debt-to-GDP ratio up or held it back
+primary balance contribution
+interest-growth effect
+stock-flow adjustments
+change in the ratio
+2009: +14.2 points 2020: +16.7 points 2021-2023: interest-growth effect −16.8
+Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025;
+Eurostat release of 21 October 2026
+Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three bars add up to the change (black dot), to within a hundredth.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025
+primary balance contribution
+interest-growth effect
+stock-flow adjustments
+change in the ratio
+Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025; Eurostat release of 21 October 2026
+Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three bars add up to the change (black dot), to within a hundredth.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/why-does-public-debt-rise/
+Cyclically adjusted primary deficit, three estimates
+IMF, cyclically adjusted
+Commission, structural
+OECD, underlying
+observed (Eurostat)
+averages 2015-2019 then 2022-2025, as % of potential GDP
+Commission: −1.1, then −3.0
+IMF: −0.5, then −3.1
+OECD: −1.8, then −3.4
+IMF, Fiscal Monitor, October 2026;
+European Commission, AMECO, spring 2026; OECD, Economic Outlook No.
+119;
+Eurostat gov_10a_main, release of 21 October 2026
+Three methods: the Commission and the
+OECD also remove one-off measures, the
+IMF does not.
+Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+The cyclically adjusted primary deficit, according to three estimates, 1996-2025
+IMF, cyclically adjusted
+Commission, structural
+OECD, underlying
+observed (Eurostat)
+IMF, Fiscal Monitor, October 2026; European Commission, AMECO, spring 2026; OECD, Economic Outlook No.
+119; Eurostat gov_10a_main, release of 21 October 2026
+Three methods: the Commission and the OECD also remove one-off measures, the IMF does not.
+Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/why-does-public-debt-rise/

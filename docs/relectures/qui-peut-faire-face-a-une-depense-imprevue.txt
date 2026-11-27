@@ -126,3 +126,43 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 39 phrase(s)
+Barres horizontales, France 2025, part des personnes dont le ménage déclare ne pas pouvoir faire face à une dépense imprévue de 1 000 €, selon le type de foyer où elles vivent.
+Au-dessus du seuil de pauvreté : deux adultes sans enfant 14,0 %, un adulte sans enfant 23,4 %, deux adultes avec un enfant 18,6 %, un adulte avec un ou plusieurs enfants 46,9 %.
+En dessous du seuil, dans le même ordre : 50,1 %, 58,4 %, 71,9 % et 77,0 %.
+Association, non cause.
+Couverture — La Société du premier coup
+Dépense imprévue : être au-dessus du seuil de pauvreté ne suffit pas (France, 2025)
+Dépense imprévue : être au-dessus du seuil de pauvreté ne suffit pas (France, 2025)
+Part des personnes qui ne pourraient pas faire face à une dépense imprévue, selon le type de foyer où elles vivent
+Au-dessus du seuil de pauvreté
+Deux adultes sans enfant
+Un adulte sans enfant
+Deux adultes, un enfant
+Un adulte avec enfants
+En dessous du seuil de pauvreté
+Deux adultes sans enfant
+Un adulte sans enfant
+Deux adultes, un enfant
+Un adulte avec enfants
+Eurostat, enquête EU-SILC (ilc_mdes04), en % des personnes
+Déclaration du ménage ; dépense de 1 000 € en France (enquête 2025) ; seuil de pauvreté : 60 % du revenu disponible médian national par unité de consommation. « Un adulte avec enfants » : un ou plusieurs enfants, comparé à deux adultes avec un enfant.
+Association, non cause : les groupes ne sont pas comparés à revenu égal (la distance au seuil n’est pas prise en compte).
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Dépense imprévue : être au-dessus du seuil de pauvreté ne suffit pas (France, 2025)
+Part des personnes qui ne pourraient pas faire face à une dépense imprévue, selon le type de foyer où elles vivent
+Au-dessus du seuil de pauvreté
+Deux adultes sans enfant
+Un adulte sans enfant
+Deux adultes, un enfant
+Un adulte avec enfants
+28,3 points
+En dessous du seuil de pauvreté
+Deux adultes sans enfant
+Un adulte sans enfant
+Deux adultes, un enfant
+Un adulte avec enfants
+Eurostat, enquête EU-SILC (ilc_mdes04), en % des personnes
+Déclaration du ménage ; dépense de 1 000 € en France (enquête 2025) ; seuil de pauvreté : 60 % du revenu disponible médian national par unité de consommation. « Un adulte avec enfants » : un ou plusieurs enfants, comparé à deux adultes avec un enfant.
+Association, non cause : les groupes ne sont pas comparés à revenu égal (la distance au seuil n’est pas prise en compte).
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-face-a-une-depense-imprevue/

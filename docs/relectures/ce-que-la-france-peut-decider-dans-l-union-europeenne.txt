@@ -629,3 +629,79 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 75 phrase(s)
+Barres horizontales, une par État membre, triées par total : votes contre en foncé, abstentions en clair, avec les deux nombres après chaque barre ; la France, en bleu, est en bas de la liste.
+Les valeurs sont dans le tableau sous la figure.
+Couverture — Un président peut-il tenir ses promesses ?
+Nombre brut de votes contre et d'abstentions — durées et champs de participation différents
+Nombre brut de votes contre et d'abstentions — durées et champs de participation différents
+par État membre, votes publics du
+Conseil de l'UE sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026
+contre
+abstention
+Royaume-Uni
+Hongrie
+Autriche
+Pologne
+Allemagne
+Tchéquie
+Bulgarie
+Pays-Bas
+Slovaquie
+Belgique
+Suède
+Danemark
+Estonie
+Luxembourg
+Malte
+Espagne
+Finlande
+Italie
+Lettonie
+Portugal
+Slovénie
+Roumanie
+Irlande
+Croatie
+Chypre
+Grèce
+Lituanie
+France
+Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
+Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Nombre brut de votes contre et d'abstentions — durées et champs de participation différents
+par État membre, votes publics du Conseil de l'UE sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026
+contre
+abstention
+Royaume-Uni
+Hongrie
+Autriche
+Pologne
+Allemagne
+Tchéquie
+Bulgarie
+Pays-Bas
+Slovaquie
+Belgique
+Suède
+Danemark
+Estonie
+Luxembourg
+Malte
+Espagne
+Finlande
+Italie
+Lettonie
+Portugal
+Slovénie
+Roumanie
+Irlande
+Croatie
+Chypre
+Grèce
+Lituanie
+France
+Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
+Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/

@@ -325,3 +325,144 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 2 phrase(s)
+La charge d’intérêts retenue est la série D41PAY, enregistrée en droits constatés — rattachée à l’année où les intérêts sont dus, non à la date de paiement, ce qui y fait entrer la revalorisation des titres indexés sur l’inflation dès qu’elle est acquise — et portant sur le même ensemble, toutes administrations publiques, que les recettes auxquelles elle est rapportée ; les comptes de l’INSEE présentent les intérêts hors correction SIFIM (services d’intermédiation financière indirectement mesurés) et affichent, pour la même année, un montant légèrement différent : deux conventions voisines, non deux mesures contradictoires.
+Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des renouvellements, et inclut l'indexation d'une partie des titres sur l'inflation.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 137 phrase(s)
+Deux courbes en pourcentage du PIB : en haut, la dette publique française monte presque continûment depuis 1995 ; en bas, la charge d'intérêts des administrations publiques baisse jusqu'en 2020, puis remonte.
+Barres empilées par année depuis 2021, en milliards d'euros : la contribution de la hausse de l'encours, en bleu, et celle du taux implicite, en orange, à la variation de la charge d'intérêts ; la barre de 2022 est dominée par le taux implicite, celles des années suivantes surtout par l'encours.
+Deux courbes en pourcentage par an, sur la même échelle : le taux à 10 ans et le taux implicite de la dette publique restent proches jusqu'au début des années 2010 ; ensuite le taux à 10 ans descend jusqu'à zéro puis remonte fortement, tandis que le taux implicite descend moins bas et remonte plus lentement.
+Une courbe en pourcentage par an : le coût moyen du stock de dette publique descend pendant près de vingt-cinq ans jusqu'à son minimum, puis remonte, surtout par un saut en 2022.
+Une courbe en milliards d'euros courants depuis 1995 : la charge d'intérêts oscille longtemps, descend jusqu'à son creux de 2020, puis remonte fortement ; deux cercles évidés, non reliés à la courbe, portent la prévision du Gouvernement.
+Quatre courbes en milliards d'euros courants depuis 1995 : la santé et l'enseignement montent régulièrement et restent les plus élevés ; la charge d'intérêts, longtemps stable puis en baisse, remonte après 2020 et repasse au-dessus du poste « ordre et sécurité ».
+Courbe de la dette publique française en pourcentage du PIB, de 1978 au T2 2026 : 21,6 % au départ, puis franchissement de 30 % en 1984, de 60 % en 1996, de 80 % en 2009, de 100 % en 2020, jusqu'à 119,0 % aujourd'hui.
+Couverture — Dette Publique : Qui paie vraiment ?
+D'où vient la hausse de la charge d'intérêts : encours ou taux implicite, 2020-2025
+Le ciseau : encours et charge d'intérêts, 1995-T2 2026
+Le taux implicite, 1996-2025
+La dette depuis 1978, en % du PIB
+Taux de marché et coût moyen du stock, 1996-2025
+La charge d'intérêts en milliards d'euros, 1995-2025
+La charge d'intérêts face aux grands budgets, 1995-2024
+Vue d'ensemble du dossier : les six questions et les prolongements
+Dernier trimestre publié par l'INSEE dans les chiffres de cette page — c'est le millésime des DONNÉES, non la date de relecture du texte
+Le ciseau : encours et charge d'intérêts, 1995-T2 2026
+Dette publique, en % du PIB
+119,0 % · T2 2026
+Intérêts, en % du PIB
+INSEE, dette de Maastricht (T2 2026) · Eurostat gov_10a_main, intérêts D41PAY (2025)
+Deux échelles distinctes, une même unité : le % du PIB.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Dette publique des administrations, en % du PIB (INSEE, trimestriel)
+Intérêts dus par les administrations, en % du PIB (Eurostat, annuel)
+2022 : le retournement
+crise financière
+crise sanitaire
+1,3 % en 2020
+INSEE, dette de Maastricht (T2 2026) · Eurostat gov_10a_main, intérêts D41PAY (2025)
+Deux échelles distinctes, une même unité : le % du PIB.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+Hausse de la charge d'intérêts : encours ou taux implicite ?
+en milliards d'euros, année par année
+De 2020 à 2025 :
++36,0 Md€
+encours +15,1 · taux implicite +20,9
+hausse de l'encours
+hausse du taux implicite
+variation de la charge
+Calcul sur séries Eurostat (gov_10a_main, D41PAY) et INSEE (dette de Maastricht au 31 décembre), 2020-2025
+Décomposition comptable encours / taux implicite (contributions à mi-chemin, calculées chaque année puis additionnées).
+La part du taux implicite mêle refinancement, composition de la dette et indexation d'une partie des titres sur l'inflation : elle ne mesure pas à elle seule l'effet des taux de marché.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+D'où vient la hausse de la charge d'intérêts : encours ou taux implicite ?
+Variation annuelle de la charge, en milliards d'euros, et ce qui la compose
+De 2020 à 2025 : +36,0 Md€, dont +15,1 par l'encours et +20,9 par le taux implicite
+hausse de l'encours
+hausse du taux implicite
+variation de la charge
+Calcul sur séries Eurostat (gov_10a_main, D41PAY) et INSEE (dette de Maastricht au 31 décembre), 2020-2025
+Décomposition comptable encours / taux implicite (contributions à mi-chemin, calculées chaque année puis additionnées).
+La part du taux implicite mêle refinancement, composition de la dette et indexation d'une partie des titres sur l'inflation : elle ne mesure pas à elle seule l'effet des taux de marché.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+Taux de marché et coût moyen du stock, 1996-2025
+Taux à 10 ans 2025
+Taux implicite 2025
+Eurostat irt_lt_mcby_a (taux à 10 ans) · taux implicite : Eurostat gov_10a_main et INSEE, 1996-2025
+Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des renouvellements, et inclut l'indexation d'une partie des titres sur l'inflation.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Taux de marché à 10 ans et coût moyen du stock, en % par an
+Taux à 10 ans 3,3 %
+Taux implicite 2,0 %
+−0,1 % en 2020
+Eurostat irt_lt_mcby_a (taux à 10 ans) · taux implicite : Eurostat gov_10a_main et INSEE, 1996-2025
+Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des renouvellements, et inclut l'indexation d'une partie des titres sur l'inflation.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+Le taux implicite, 1996-2025
+Calcul sur séries Eurostat (gov_10a_main) et INSEE, 1996-2025
+Taux implicite = intérêts de l'année / encours au 31 décembre précédent, non le taux d'emprunt du jour.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Taux implicite de la dette publique, en % par an — indicateur du coût moyen du stock
+6,5 % en 1996
+2,0 % en 2025
+1,2 % en 2020
+Calcul sur séries Eurostat (gov_10a_main) et INSEE, 1996-2025
+Taux implicite = intérêts de l'année / encours au 31 décembre précédent, non le taux d'emprunt du jour.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+La charge d'intérêts en milliards d'euros, 1995-2025
+65,7 Md€
+Prévision du Gouvernement : 2026 : 79,2 Md€ 2027 : 91 Md€
+Eurostat, intérêts dus par les administrations publiques (gov_10a_main, D41PAY), 1995-2025 ; prévision du Gouvernement, projet de loi de finances pour 2027 (avis du HCFP, § 115)
+Milliards d'euros courants, non corrigés de l'inflation.
+Cercles évidés : prévision du Gouvernement ; l'avis du Haut Conseil n'en donne la base 2025 qu'arrondie, dans un tableau qui mêle conventions de comptabilité nationale et budgétaire : aucune variation ne se lit entre l'observé et le prévu.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Charge d'intérêts des administrations publiques, en milliards d'euros courants
+crise financière
+crise sanitaire
+creux de 29,7 (2020)
+Md€ 2027 prévision PLF 2027
+Md€ 2025
+Eurostat, intérêts dus par les administrations publiques (gov_10a_main, D41PAY), 1995-2025 ; cercles évidés : prévision du Gouvernement, projet de loi de finances pour 2027 (avis du HCFP, § 115)
+Milliards d'euros courants, non corrigés de l'inflation.
+Cercles évidés : prévision du Gouvernement ; l'avis du Haut Conseil n'en donne la base 2025 qu'arrondie, dans un tableau qui mêle conventions de comptabilité nationale et budgétaire : aucune variation ne se lit entre l'observé et le prévu.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+La charge d'intérêts face aux grands budgets, 1995-2024
+En 2024, et évolution depuis 2020 :
+Santé
+261 Md€
+Enseignement
+149 Md€
+Charge d'intérêts
+60 Md€
+Ordre et sécurité
+52 Md€
+Eurostat : intérêts dus (gov_10a_main, D41PAY) et dépenses des administrations par fonction (gov_10a_exp, COFOG), 1995-2024
+Les intérêts sont une nature de dépense, les trois autres des fonctions : ce n'est pas le même découpage, et aucun transfert n'est établi de l'un vers l'autre.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+La charge d'intérêts comparée à quelques grandes fonctions de dépense
+France · administrations publiques · milliards d'euros courants
+Santé 261 hôpital 109 · ambulatoire 92 produits médicaux 44 autres 16 +26 % depuis 2020
+Enseignement 149 secondaire 64 · primaire 42 supérieur 12 · annexes 20 autres 10 +24 % depuis 2020
+Charge d'intérêts 60
++102 % depuis 2020
+Ordre et sécurité 52 +26 % depuis 2020
+Eurostat : intérêts dus (gov_10a_main, D41PAY) et dépenses des administrations par fonction (gov_10a_exp, COFOG), 1995-2024
+Les intérêts sont une nature de dépense, les trois autres des fonctions : ce n'est pas le même découpage, et aucun transfert n'est établi de l'un vers l'autre.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+La dette depuis 1978, en % du
+PIB
+T2 2026
+Seuils franchis (fin d'année) : 1978
+T2 2026
+INSEE, dette de Maastricht, 1978-T2 2026
+Dette au sens de Maastricht, toutes administrations publiques. « > 80 % » : première fin d'année au-delà du seuil ; en trimestriel, il peut être franchi plus tôt.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+référence Maastricht, 60 %
+trajectoire PLF 2027
+T2 2026
+post-choc pétrolier
+récession
+crise financière
+crise sanitaire
+INSEE, dette de Maastricht, 1978-T2 2026
+Dette au sens de Maastricht, toutes administrations publiques. « > 80 % » : première fin d'année au-delà du seuil ; en trimestriel, il peut être franchi plus tôt.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/

@@ -351,3 +351,163 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 159 phrase(s)
+Barres empilées, nombre moyen d'erreurs à la même dictée de CM2 : en 1987, 2,1 erreurs lexicales et 8,6 autres erreurs, 10,7 au total ; en 2007, 2,6 et 12,1, soit 14,7 ; en 2015, 3 et 15, soit 18 ; en 2021, 3 et 16,4, soit 19,4.
+Frise des mesures jusqu'au millésime 2026, une ligne par mesure, des compétences en langue aux pratiques et au goût de la lecture, avec le sens de chaque intervalle et un repère en 2013, année où plus de la moitié des 12-17 ans ont un smartphone.
+Reculs significatifs avant ce repère : dictée de CM2 de 1987 à 2007 (copies corrigées de façon centralisée à partir de 2007, effet éventuel non directement estimable selon la DEPP), puis hausse des erreurs sans test publié ; lecture en CM2 de 1997 à 2007, après une période sans évolution significative de 1987 à 1997 ; temps de lecture pour le plaisir à 15 ans de 2000 à 2009, puis sans évolution significative jusqu'en 2018.
+PISA, compréhension de l'écrit : sans écart significatif entre 2000 et 2012 (test de l'auteur), en recul significatif de 2012 à 2025 ; indice de plaisir de lire en hausse significative de 2000 à 2009 chez les garçons, sans évolution significative chez les filles, selon l'OCDE (non tracé), puis en recul significatif de 2009 à 2018.
+PIRLS en CM1 : sans évolution significative de 2001 à 2011, en recul significatif de 2011 à 2016, sans évolution significative de 2016 à 2021.
+CEDRE fin d'école : sans évolution significative de 2003 à 2015, en hausse significative de 2015 à 2021 ; CEDRE fin de collège sans évolution significative de 2015 à 2021 ; sixième et test d'entrée en seconde générale et technologique en hausse puis en recul jusqu'en 2026, sans test publié ; début de quatrième en recul de 2023 à 2026, sans test publié ; évaluations de 2026 hors académie de Toulouse.
+Part des 15-24 ans qui lisent vingt livres ou plus dans l'année, hors bandes dessinées : en recul de 1988 à 2008, sans test publié ; même part en 2018 qu'en 2008, non tracée.
+Barres, part des élèves qui déclarent ne pas lire pour leur plaisir en 2023 : sixième 12 %, quatrième 28 %, seconde générale et technologique 32 %, seconde professionnelle 49 %, première année de CAP 47 %.
+Score CEDRE en fin de collège, 2015 puis 2021 : ensemble des élèves 250 puis 247, sans évolution significative ; éducation prioritaire 233 puis 225, baisse significative ; garçons 247 puis 241, baisse significative ; public hors éducation prioritaire, privé et filles sans évolution significative.
+Aucun test de l'évolution des écarts entre groupes n'est publié.
+Couverture — Livresque des mots
+La langue des élèves : quand chaque mesure recule, progresse ou n'évolue pas significativement
+La même dictée en CM2 : nombre moyen d'erreurs
+Élèves qui déclarent ne pas lire pour leur plaisir, selon la classe (2023)
+Fin de collège : la moyenne ne baisse pas significativement, l'éducation prioritaire si
+La même dictée en CM2 : nombre moyen d'erreurs
+Erreurs lexicales (orthographe des mots)
+Autres erreurs (grammaire, ponctuation, oublis)
+lexicales 2,1 · autres 8,6
+lexicales 2,6 · autres 12,1
+lexicales 3 · autres 15
+lexicales 3 · autres 16,4
+DEPP, Note d'Information 22.37 (dictée de 67 mots, 1987, 2007, 2015, 2021 ; secteur public) ; détail des autres erreurs, 1987 et 2007 : NI 08.38
+Erreurs lexicales : orthographe des mots eux-mêmes.
+Autres erreurs : grammaire (accords, conjugaison), ponctuation, oublis (total moins lexicales).
+Copies corrigées par les professeurs des élèves en 1987, de façon centralisée à partir de 2007 : effet éventuel de ce changement non directement estimable selon la DEPP.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+La même dictée en CM2 : nombre moyen d'erreurs
+Erreurs lexicales (orthographe des mots)
+Autres erreurs (grammaire, ponctuation, oublis)
+DEPP, Note d'Information 22.37 (dictée de 67 mots, 1987, 2007, 2015, 2021 ; secteur public) ; détail des autres erreurs, 1987 et 2007 : NI 08.38
+Erreurs lexicales : orthographe des mots eux-mêmes.
+Autres erreurs : grammaire (accords, conjugaison), ponctuation, oublis (total moins lexicales).
+Copies corrigées par les professeurs des élèves en 1987, de façon centralisée à partir de 2007 : effet éventuel de ce changement non directement estimable selon la DEPP.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
+Quand chaque mesure de la langue recule, progresse ou n'évolue pas significativement
+recul significatif
+sans évolution significative
+hausse significative
+tirets : sens observé, sans test publié
+2013 : plus de la moitié des 12-17 ans ont un smartphone (trait vertical)
+Mesures commencées avant 2013
+PIRLS, lecture · CM1
+Dictée (erreurs en hausse = recul) · CM2
+Lecture, épreuves de 1987 · CM2
+CEDRE, maîtrise de la langue · CM2
+PISA, compréhension de l'écrit · 15 ans
+PISA, temps de lecture-plaisir · 15 ans
+PISA, plaisir de lire (indice) · 15 ans
+20 livres ou plus dans l'année · 15-24 ans
+Mesures commencées depuis 2013
+Évaluation de début de sixième · 6e
+Évaluation de début de quatrième · 4e
+CEDRE, langue et littératie · 3e
+Test d'entrée, français (GT) · seconde
+DEPP (Notes d'Information, documents de travail) ; OCDE (PISA 2018 et 2025 ; 21st-Century Readers) ; IEA (PIRLS) ; ministère de la
+Culture ; CREDOC
+Seul le sens de l'évolution est montré, pas son ampleur.
+Plein : test publié par le producteur, ou, pour
+PISA 2000-2012, test de l'auteur ; tirets : sans test.
+Ronds : bornes des intervalles, pas toutes les vagues d'enquête.
+Dictée : copies corrigées par les professeurs des élèves en 1987, de façon centralisée à partir de 2007 ; effet éventuel non directement estimable selon la DEPP.
+Évaluations nationales de 2026 : hors académie de
+Toulouse.
+GT : voie générale et technologique.
+PISA, compréhension de l'écrit : recul de 2000 à 2006 non tracé.
+PISA, plaisir de lire (indice) : 2000-2009 non tracé, hausse significative chez les garçons, sans évolution significative chez les filles (OCDE).
+Vingt livres ou plus, hors bandes dessinées : même part en 2018 qu'en 2008, non tracée.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+La langue des élèves : quand chaque mesure recule, progresse ou n'évolue pas significativement
+2013 : plus de la moitié des 12-17 ans ont un smartphone →
+PIRLS, lecture
+CM1
+Dictée (erreurs en hausse = recul)
+CM2
+Lecture, épreuves de 1987
+CM2
+CEDRE, maîtrise de la langue
+CM2
+Évaluation de début de sixième
+6e
+Évaluation de début de quatrième
+4e
+CEDRE, langue et littératie
+3e
+PISA, compréhension de l'écrit
+15 ans
+PISA, temps de lecture-plaisir
+15 ans
+PISA, plaisir de lire (indice)
+15 ans
+Test d'entrée, français (GT)
+seconde
+20 livres ou plus dans l'année
+15-24 ans
+recul significatif
+sans évolution significative
+hausse significative
+tirets : sens observé, sans test publié
+DEPP (Notes d'Information, documents de travail) ; OCDE (PISA 2018 et 2025 ; 21st-Century Readers) ; IEA (PIRLS) ; ministère de la Culture ; CREDOC
+Seul le sens de l'évolution est montré, pas son ampleur.
+Plein : test publié par le producteur, ou, pour PISA 2000-2012, test de l'auteur ; tirets : sans test.
+Ronds : bornes des intervalles, pas toutes les vagues d'enquête.
+Dictée : copies corrigées par les professeurs des élèves en 1987, de façon centralisée à partir de 2007 ; effet éventuel non directement estimable selon la DEPP.
+Évaluations nationales de 2026 : hors académie de Toulouse.
+GT : voie générale et technologique.
+PISA, compréhension de l'écrit : recul de 2000 à 2006 non tracé.
+PISA, plaisir de lire (indice) : 2000-2009 non tracé, hausse significative chez les garçons, sans évolution significative chez les filles (OCDE).
+Vingt livres ou plus, hors bandes dessinées : même part en 2018 qu'en 2008, non tracée.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
+Élèves qui déclarent ne pas lire pour leur plaisir, selon la classe (2023)
+Sixième
+Quatrième
+Seconde générale et technologique
+Seconde professionnelle
+Première année de CAP
+DEPP, Note d'Information 25.66, figure 1.1 web (questionnaires des évaluations nationales, septembre 2023)
+Une seule enquête : l'écart entre classes compare des élèves différents la même année, ce n'est pas une évolution dans le temps.
+Données : DEPP ; graphique :
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Élèves qui déclarent ne pas lire pour leur plaisir, selon la classe (2023)
+Sixième
+Quatrième
+Seconde générale et technol.
+Seconde professionnelle
+Première année de CAP
+DEPP, Note d'Information 25.66, figure 1.1 web (questionnaires des évaluations nationales, septembre 2023)
+Une seule enquête : l'écart entre classes compare des élèves différents la même année, ce n'est pas une évolution dans le temps.
+Données : DEPP ; graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
+Fin de collège : pas de baisse significative en moyenne, une baisse significative en éducation prioritaire
+baisse significative
+sans évolution significative
+anneau : 2015 rond plein, valeur en gras : 2021
+Ensemble des élèves
+Public hors éducation prioritaire
+Éducation prioritaire
+Privé
+Filles
+Garçons
+DEPP, Note d'Information 22.29 et tableaux de données (CEDRE, compétences langagières et littératie en fin de collège)
+Score moyen fixé à 250 en 2015 ; valeur de 2021 en gras.
+Orange : baisse significative selon la DEPP ; gris : sans évolution significative.
+Aucun test de l'évolution des écarts entre groupes n'est publié.
+Données : DEPP ; graphique :
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Fin de collège : la moyenne ne baisse pas significativement, l'éducation prioritaire si
+Ensemble des élèves
+Public hors éducation prioritaire
+Éducation prioritaire
+Privé
+Filles
+Garçons
+baisse significative
+sans évolution significative
+DEPP, Note d'Information 22.29 et tableaux de données (CEDRE, compétences langagières et littératie en fin de collège)
+Score moyen fixé à 250 en 2015 ; valeur de 2021 en gras.
+Orange : baisse significative selon la DEPP ; gris : sans évolution significative.
+Aucun test de l'évolution des écarts entre groupes n'est publié.
+Données : DEPP ; graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/

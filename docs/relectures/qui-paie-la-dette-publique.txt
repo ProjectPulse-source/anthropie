@@ -478,3 +478,376 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 3 phrase(s)
+Ce n’est ni une prévision ni une mesure envisagée : aucun effet de comportement, aucun effet en retour n’y entre.
+Groupes selon l’âge moyen des adultes du ménage.
+Un profil comptable : un même effort de 10 milliards d’euros réparti au prorata de ce que chaque dixième verse ou reçoit déjà, d’après l’Insee, sans effet de comportement ni effet en retour.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 368 phrase(s)
+Deux panneaux.
+En haut, trois courbes par dixième de niveau de vie : la baisse des dépenses d'enseignement part très haut sur le premier dixième et décroît fortement ; la hausse des impôts fait l'inverse et monte sur le dernier dixième ; les pensions restent presque plates.
+En bas, des barres montrant le rapport entre la décision la plus lourde et la plus légère pour chaque dixième : élevé aux deux extrémités, minimal aux 7e et 8e dixièmes.
+Deux panneaux de barres horizontales, séparés.
+En haut, la dette publique par administration emprunteuse, en valeur nominale : l'État très largement en tête.
+En bas, les porteurs des titres négociables de l'État, en valeur de marché : les non-résidents en tête.
+Barres par dixième de niveau de vie, en 2023.
+Au-dessus de zéro, les transferts reçus, d'un niveau voisin d'un dixième à l'autre ; sous zéro, les prélèvements, qui croissent fortement du premier au dernier dixième.
+Deux panneaux.
+En haut, le solde des transferts publics par dixième de niveau de vie, défini comme ce que le groupe verse moins ce qu'il reçoit : négatif, donc bénéficiaire net, pour les premiers dixièmes, positif, donc contributeur net, pour les derniers, très fortement pour le dernier.
+En bas, la part de personnes bénéficiaires nettes, décroissante du premier au dernier dixième.
+Barres par groupe d'âge du ménage, en 2023 : les transferts reçus augmentent avec l'âge, modérément jusqu'à 64 ans puis très fortement pour les ménages de 65 ans ou plus ; les prélèvements versés croissent jusqu'aux 50-64 ans, puis chutent pour les 65 ans ou plus.
+Schéma sans quantités : la charge de la dette et sa répartition mènent, par des flèches d'égale épaisseur, à quatre mécanismes regroupés en trois familles — l'ajustement budgétaire ordinaire (prélèvements, dépenses et prestations), l'inflation non anticipée, effet de prix qui ne se décide pas seul, et la restructuration, cas extrême ; le refinancement renouvelle l'échéance aux taux du moment ; en regard, ce que la dette a financé.
+Schéma en deux volets.
+Le chemin d'un titre : l'Agence France Trésor vend les titres de l'État aux spécialistes en valeurs du Trésor, qui les gardent ou les revendent aux investisseurs ; de 2015 à 2022 (achats nets), la Banque de France en a acheté sur ce marché, jamais à l'État lui-même, en payant avec des réserves créditées à la banque du vendeur.
+Les intérêts payés chaque année : l'État les verse à chaque détenteur, Banque de France comprise ; la Banque de France rémunère au taux de dépôt de la BCE les réserves placées à sa facilité de dépôt et, depuis juin 2026, les excédents de réserves que les banques qui y ont accès laissent en compte courant, et reverse ses bénéfices à l'État selon ses résultats.
+Couverture — Dette Publique : Qui paie vraiment ?
+Qui emprunte ?
+Qui détient les titres de l'État ?
+Prélèvements et transferts publics par dixième de niveau de vie, 2023
+Contributeurs nets et bénéficiaires nets par dixième, 2023
+Prélèvements et transferts publics par âge du ménage, 2023
+Un même effort de 10 milliards d'euros : qui le supporterait selon la décision prise ?
+Par quels canaux la charge peut-elle être répartie ?
+Vue d'ensemble du dossier : les six questions et les prolongements
+Mise à jour éditoriale de la page.
+Les millésimes des données sont indiqués auprès de chaque figure.
+Un même effort de 10 milliards d'euros : qui le supporterait, selon la décision prise ?
+A · Montant imputé, en % du revenu disponible du dixième
+Au prorata des montants existants, 2023
+1er
+5e
+10e
+Impôts sur les revenus et le patrimoine au 10e :
+Dépenses d'enseignement au 10e :
+Pensions de retraite selon le dixième :
+0,43 à 0,78 %
+B · De combien le choix change l'effort d'un même dixième
+Décision la plus lourde ÷ la plus légère · 1 : aucun écart
+1er
+7e
+8e
+10e
+7e et 8e dixièmes : le choix du levier y change le moins l'exposition moyenne du dixième
+Insee, comptes nationaux distribués, tableau CND.101, millésime 2023
+Point des impôts écarté au 1er dixième : l'impôt sur le revenu du premier vingtième y est atypique ; le 1er dixième porte « ≥ », borne inférieure calculée sur deux leviers.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Un même effort de 10 milliards d'euros : qui le supporterait, selon la décision prise ?
+A · Montant imputé au groupe, en % de son revenu disponible net
+Effort réparti au prorata des montants existants de chaque poste · dixièmes de niveau de vie, 2023
+Décisions comparées : impôts sur les revenus et le patrimoine · pensions de retraite · dépenses d'enseignement
+point écarté
+Impôts 1,14 % au 10e dixième
+Pensions 0,43 % au 10e dixième
+Enseignement 0,21 % au 10e dixième
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+← 10 % les plus modestes
+10 % les plus aisés →
+B · De combien le choix de la décision change l'effort d'un même groupe
+Rapport entre la décision la plus lourde et la plus légère pour ce groupe · base 1 : aucun écart
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+7e et 8e dixièmes : dispersion minimale entre les trois leviers le levier y change le moins l'exposition moyenne du dixième
+Insee, comptes nationaux distribués, tableau CND.101 (millésime 2023, base 2020) · France, dixièmes de niveau de vie usuel
+Une baisse de service valorisé n'est pas une perte de revenu monétaire.
+Point des impôts écarté au 1er dixième : l'impôt sur le revenu du premier vingtième y pèse 60 % du poste quand les vingtièmes voisins sont à zéro, et varie de 1 à 2,9 selon le millésime.
+Le 1er dixième porte « ≥ » : l'écart y est calculé sur les deux leviers conservés — c'est une borne inférieure, un troisième point ne pourrait que l'élever.
+Le creux se situe au 7e ou au 8e dixième sur les quatre millésimes 2020-2023, et dans la même zone avec trois mesures de dispersion.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/
+Qui emprunte ?
+Qui détient les titres de l'État ?
+A · Qui emprunte ?
+Dette par administration, fin juin 2026
+Valeur nominale, milliards d'euros
+État
+2 942 Md€ · 82 %
+Sécurité sociale
+309 Md€ · 9 %
+Collectivités
+275 Md€ · 8 %
+Autres
+69 Md€ · 2 %
+B · Qui détient les titres négociables de l'État ?
+2e trimestre 2026
+Valeur de marché · par résidence du détenteur, non par nationalité
+Non-résidents
+Autres porteurs résidents *
+Banques résidentes
+Assureurs résidents
+Fonds (OPCVM) résidents
+* dont la Banque de France, que le graphique de l'AFT repris ici n'isole pas.
+Deux champs distincts.
+Parts arrondies : leur somme peut s'écarter de 100.
+La détention ne mesure pas la charge finale.
+Compilation Stéphane Lalut, CC BY 4.0, hors valeurs de l'AFT · stephane-lalut.com
+Qui emprunte ?
+Qui détient les titres de l'État ?
+Deux questions, deux champs
+A · Qui emprunte ?
+Contribution des administrations à la dette publique, fin juin 2026
+Valeur nominale, en milliards d'euros · total 3 595,5 Md€
+État
+2 942 Md€ · 82 %
+Sécurité sociale
+309 Md€ · 9 %
+Collectivités
+275 Md€ · 8 %
+Autres
+69 Md€ · 2 %
+B · Qui détient les titres négociables de l'État ?
+2e trimestre 2026
+Valeur de marché, en % · classement par résidence du détenteur, non par nationalité
+Non-résidents
+Autres porteurs résidents *
+Banques résidentes
+Assureurs résidents
+Fonds (OPCVM) résidents
+* dont la Banque de France (programmes de l'Eurosystème), que le graphique de l'AFT repris ici n'isole pas.
+Deux champs distincts.
+A : valeur nominale ; B : valeur de marché.
+Parts arrondies : leur somme peut s'écarter de 100.
+La détention ne mesure pas la charge finale.
+Compilation Stéphane Lalut, CC BY 4.0, hors valeurs de l'AFT · stephane-lalut.com/qui-paie-la-dette-publique/
+Prélèvements et transferts publics par dixième de niveau de vie, 2023
+Milliers d'euros par unité de consommation (UC)
+Prélèvements versés (à gauche)
+Prestations en espèces reçues (à droite)
+Services publics valorisés reçus
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+1er dixième : 10 % les plus modestes · 10e : 10 % les plus aisés
+1er
+reçoit 27,1 · verse 6,4
+10e
+reçoit 31,4 · verse 89,8
+Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, figure 1c)
+Conventions d'imputation ; ne mesure pas l'incidence de la dette.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Prélèvements et transferts publics par dixième de niveau de vie, 2023, en milliers d'euros par UC
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+Transferts non monétaires services publics valorisés
+Prestations en espèces
+Prélèvements impôts et cotisations
+Au-dessus des barres : total des transferts reçus
+← 10 % les plus modestes
+10 % les plus aisés →
+Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, 16/04/2026, figure 1c) · France, euros par UC
+Répartition avec conventions d'imputation ; ne mesure pas l'incidence spécifique de la dette.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/
+Par dixième, 2023
+A · Solde = prélèvements moins transferts reçus
+Moyenne, milliers d'euros par UC · négatif : bénéficiaire net
+reçoit plus qu'il ne verse (à gauche)
+verse plus qu'il ne reçoit (à droite)
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+1er
+reçoit 20,8 de plus
+10e
+verse 58,4 de plus
+B · Part de personnes bénéficiaires nettes 1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, figure 2a)
+Moyennes par UC, solde d'une année ; pensions et services publics valorisés inclus.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Qui verse plus qu'il ne reçoit ?
+Solde des transferts publics par dixième de niveau de vie, 2023
+A · Solde = prélèvements moins transferts reçus, en milliers d'euros par UC en dessous de zéro : reçoit plus qu'il ne verse
+au-dessus : verse plus qu'il ne reçoit
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+9e
+10e
+B · Part de personnes bénéficiaires nettes, en %
+Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, 16/04/2026, figure 2a) · France, euros par UC
+Moyennes par UC ; pensions et services publics valorisés (imputés) inclus ; solde d'une année, non d'une vie.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/
+Prélèvements et transferts publics par âge du ménage, 2023
+Milliers d'euros par UC · âge moyen des adultes du ménage
+Prélèvements versés (à gauche)
+Prestations en espèces, dont retraites
+Services publics valorisés
+18-29 ans
+30-39 ans
+40-49 ans
+50-64 ans
+65 ans ou plus
+18-29 ans reçoit 18,2 · verse 23,2
+65 ans ou plus reçoit 47,8 · verse 14,6
+Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, figure 1e)
+Photographie d'une année, non le bilan d'une génération.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Prélèvements et transferts publics par âge du ménage, 2023, en milliers d'euros par UC
+18-29 ans
+30-39 ans
+40-49 ans
+50-64 ans
+65 ans ou plus
+Transferts non monétaires services publics valorisés
+Prestations en espèces dont les retraites
+Prélèvements impôts et cotisations
+Au-dessus des barres : total des transferts reçus
+Photographie d'une année, non le bilan d'une génération : les pensions de retraite y sont comptées en transferts reçus.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/
+Par quels canaux la charge de la dette peut-elle être répartie ?
+Charge de la dette et sa répartition
+intérêts, échéances
+Ajustement budgétaire ordinaire
+Prélèvements
+contribuables : impôts, cotisations
+Dépenses et prestations
+usagers, bénéficiaires : réduites, gelées, reportées
+Effet de prix, non décidé seul
+Inflation non anticipée
+détenteurs de créances et de revenus mal indexés
+Cas extrême
+Restructuration
+porteurs des titres
+Refinancement
+renouvelle l'échéance aux taux du moment, sans désigner de perdant
+En regard : ce que la dette a financé
+services, prestations, investissements, soutien en crise
+Synthèse de l'auteur · schéma non quantitatif
+Aucun poids relatif ni effet causal n'est mesuré ici.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Par quels canaux la charge de la dette peut-elle être répartie ?
+Charge de la dette et sa répartition
+intérêts, échéances
+Ajustement budgétaire ordinaire
+Prélèvements
+contribuables : impôts, cotisations
+Dépenses et prestations
+usagers, bénéficiaires : réduites, gelées, reportées
+Effet de prix, non décidé seul
+Inflation non anticipée
+détenteurs de créances et de revenus mal indexés
+Cas extrême
+Restructuration (cas extrême)
+porteurs des titres
+Refinancement
+renouvelle l'échéance aux taux du moment
+En regard : ce que la dette a financé
+services, prestations, investissements, soutien en crise — bénéfices présents et futurs
+Synthèse de l'auteur · schéma non quantitatif, flèches d'égale épaisseur
+Schéma de mécanismes possibles.
+Aucun poids relatif ni effet causal n'est mesuré ici.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/
+Comment l'État emprunte, et qui reçoit les intérêts
+1.
+Le chemin d'un titre
+L'État
+Agence France Trésor
+Spécialistes en valeurs du
+Trésor banques agréées
+Investisseurs assureurs, banques, fonds, en France et à l'étranger
+Banque de France pour l'Eurosystème
+L'Agence France Trésor vend les titres de l'État, pour l'essentiel aux enchères (adjudication), où achètent les spécialistes en valeurs du
+Trésor : l'État reçoit leur argent, c'est l'emprunt.
+Ils les gardent ou les revendent aux investisseurs, sur le marché « secondaire ».
+De 2015 à 2022 (achats nets), la Banque de France en a acheté sur ce marché pour l'Eurosystème (les banques centrales de la zone euro), puis a remplacé les titres échus jusqu'en juillet 2023 ou fin 2024 selon le programme ; elle n'en a jamais acheté à l'État lui-même : le traité européen l'interdit (article 123).
+Elle les a payés en monnaie de banque centrale, créée pour l'achat : des réserves créditées à la banque du vendeur.
+2.
+Les intérêts payés, et à qui
+L'État
+Agence France Trésor
+Investisseurs assureurs, banques, fonds, en France et à l'étranger
+Banque de France pour l'Eurosystème
+Banques qui détiennent les réserves
+Chaque année, l'État paie les intérêts de ses titres à chaque détenteur, Banque de
+France comprise.
+À l'échéance, il rembourse le titre avec sa trésorerie ou un nouvel emprunt : retour en 1.
+La Banque de France rémunère au taux de dépôt de la BCE les réserves placées à sa facilité de dépôt et, depuis juin 2026, les excédents de réserves que les banques ayant accès à cette facilité laissent en compte courant (les réserves obligatoires ne sont plus rémunérées depuis septembre 2023).
+Selon ses résultats, elle reverse à l'État un impôt et un dividende.
+Quand les réserves lui coûtent plus que ses titres ne rapportent, ses résultats baissent : elle n'a versé aucun dividende au titre des exercices 2022 à 2025.
+Schéma de l'auteur ; Agence France Trésor, Banque de France (comptes annuels), BCE, traité sur le fonctionnement de l'UE (art.
+123).
+Schéma simplifié : l'État n'est qu'une partie des administrations publiques, et la Banque de France n'en fait pas partie.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Comment l'État emprunte, et qui reçoit les intérêts
+1.
+Le chemin d'un titre
+L'État
+Agence France Trésor
+Spécialistes en valeurs du Trésor
+banques agréées
+Investisseurs
+assureurs, banques, fonds, en France et à l'étranger
+Banque de France
+pour l'Eurosystème
+L'Agence France Trésor vend les titres de l'État, pour l'essentiel aux enchères (adjudication), où achètent les spécialistes en valeurs du Trésor : l'État reçoit leur argent, c'est l'emprunt.
+Ils les gardent ou les revendent aux investisseurs, sur le marché « secondaire ».
+De 2015 à 2022 (achats nets), la Banque de France en a acheté sur ce marché pour l'Eurosystème (les banques centrales de la zone euro), puis a remplacé les titres échus jusqu'en juillet 2023 ou fin 2024 selon le programme ; elle n'en a jamais acheté à l'État lui-même : le traité européen l'interdit (article 123).
+Elle les a payés en monnaie de banque centrale, créée pour l'achat : des réserves créditées à la banque du vendeur.
+2.
+Les intérêts payés chaque année, et à qui
+L'État
+Agence France Trésor
+Investisseurs
+assureurs, banques, fonds, en France et à l'étranger
+Banque de France
+pour l'Eurosystème
+Banques
+qui détiennent les réserves
+Chaque année, l'État paie les intérêts de ses titres à chaque détenteur, Banque de France comprise.
+À l'échéance, il rembourse le titre avec sa trésorerie ou un nouvel emprunt : retour en 1.
+La Banque de France rémunère au taux de dépôt de la BCE les réserves placées à sa facilité de dépôt et, depuis juin 2026, les excédents de réserves que les banques ayant accès à cette facilité laissent en compte courant (les réserves obligatoires ne sont plus rémunérées depuis septembre 2023).
+Selon ses résultats, elle reverse à l'État un impôt et un dividende.
+Quand les réserves lui coûtent plus que ses titres ne rapportent, ses résultats baissent : elle n'a versé aucun dividende au titre des exercices 2022 à 2025.
+Schéma de l'auteur ; Agence France Trésor, Banque de France (comptes annuels), BCE, traité sur le fonctionnement de l'UE (art.
+123).
+Schéma simplifié : l'État n'est qu'une partie des administrations publiques, et la Banque de France n'en fait pas partie.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/

@@ -271,3 +271,146 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 142 phrase(s)
+Pour chaque tranche de taux d'accès en 2024, intervalle contenant au moins huit formations sur dix et médiane du taux d'accès des mêmes formations en 2025.
+100 % en 2024 : de 80 à 100 %, médiane 100 %.
+90 à 99 % : de 59 à 100 %, médiane 91 %.
+75 à 89 % : de 49 à 92 %, médiane 74 %.
+60 à 74 % : de 43 à 83 %, médiane 63 %.
+40 à 59 % : de 32 à 67 %, médiane 47 %.
+20 à 39 % : de 17 à 45 %, médiane 29 %.
+Moins de 20 % : de 5 à 22 %, médiane 12 %.
+La même mesure de 2023 à 2024 est tracée en gris.
+Variation médiane du taux d'accès par filière, en points de pourcentage, de 2023 à 2024 puis de 2024 à 2025.
+Classes préparatoires : −2 puis −11.
+BTS : +1 puis −3.
+BUT : −1 puis −2.
+Licences accès santé : −3 puis −2.
+Soins infirmiers : +1 puis −2.
+Autres formations : 0 puis −1.
+Parcours d'accès spécifique santé : −2 puis −1.
+Travail social : 0 puis −1.
+Licences hors accès santé : 0 puis 0.
+Écoles d'ingénieurs : +1 puis 0.
+Écoles de commerce : −1 puis 0.
+Couverture — La Société du premier coup
+Comment les taux d'accès évoluent-ils d'une année sur l'autre ?
+Variation médiane du taux d'accès selon la filière
+Comment les taux d'accès évoluent-ils d'une année sur l'autre ?
+Taux d'accès l'année suivante, selon le taux de l'année de départ, toutes filières confondues
+de 2024 à 2025 : la barre (« de … à … % ») contient au moins huit formations sur dix ; le point est la médiane
+de 2023 à 2024 : même mesure un an plus tôt (autres effectifs)
+tranche de départ, placée sur le même axe
+100 % en 2024
+1 093 formations
+en 2025 : de 80 à 100 %, médiane 100 %
+90 à 99 % en 2024
+1 695 formations
+en 2025 : de 59 à 100 %, médiane 91 %
+75 à 89 % en 2024
+1 860 formations
+en 2025 : de 49 à 92 %, médiane 74 %
+60 à 74 % en 2024
+1 771 formations
+en 2025 : de 43 à 83 %, médiane 63 %
+40 à 59 % en 2024
+2 707 formations
+en 2025 : de 32 à 67 %, médiane 47 %
+20 à 39 % en 2024
+2 451 formations
+en 2025 : de 17 à 45 %, médiane 29 %
+Moins de 20 % en 2024
+1 239 formations
+en 2025 : de 5 à 22 %, médiane 12 %
+Taux d'accès l'année suivante
+Ministère chargé de l'enseignement supérieur, données ouvertes Parcoursup, sessions 2023 à 2025
+Lecture de la ligne « 60 à 74 % » : parmi les formations à ce taux en 2024, huit sur dix avaient en 2025 un taux compris entre 43 et 83 % ; une sur dix était à 43 % ou moins, une sur deux à 63 % ou moins (la médiane).
+Dans les deux tranches du haut, la barre touche 100 %, le maximum, et contient neuf formations sur dix.
+Ces barres décrivent le passé, pas le taux futur d'une formation ni les chances d'un candidat.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Comment les taux d'accès évoluent-ils d'une année sur l'autre ?
+Taux d'accès l'année suivante, selon le taux de l'année de départ, toutes filières confondues
+de 2024 à 2025 : la barre contient au moins huit formations sur dix (du 1er au 9e décile) ; le point est la médiane
+de 2023 à 2024 : même mesure un an plus tôt (autres effectifs)
+tranche de départ, placée sur le même axe
+Taux d'accès l'année de départ
+Taux d'accès l'année suivante, en %
+1 093 formations en 2024
+90 à 99 %
+1 695 formations en 2024
+75 à 89 %
+1 860 formations en 2024
+60 à 74 %
+1 771 formations en 2024
+40 à 59 %
+2 707 formations en 2024
+20 à 39 %
+2 451 formations en 2024
+Moins de 20 %
+1 239 formations en 2024
+Ministère chargé de l'enseignement supérieur, données ouvertes Parcoursup, sessions 2023, 2024 et 2025 ; formations présentes deux années de suite sous le même code et le même intitulé, avec un taux d'accès publié et des candidats classés.
+Taux d'accès : part des candidats de la phase principale scolarisés en France ou de nationalité européenne dont le rang de classement ne dépasse pas celui du dernier appelé de leur groupe.
+Lecture de la ligne « 60 à 74 % » : parmi les 1 771 formations à ce taux d'accès en 2024, huit sur dix avaient en 2025 un taux compris entre 43 et 83 % ; une sur dix était à 43 % ou moins, une sur deux à 63 % ou moins (la médiane).
+Dans les deux tranches du haut, la barre touche 100 %, le maximum, et contient neuf formations sur dix.
+Ces barres décrivent ce qui est arrivé aux formations d'une tranche, prises ensemble : elles ne donnent ni le taux futur d'une formation, ni les chances d'un candidat.
+Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/parcoursup-quelles-chances-d-etre-admis/
+Variation médiane du taux d'accès selon la filière
+D'une année à la suivante, en points de pourcentage
+de 2023 à 2024, puis
+de 2024 à 2025
+À droite de chaque axe : nombre de formations comparées de 2024 à 2025
+Classes préparatoires
+−2 puis
+BTS
++1 puis
+BUT
+−1 puis
+Licences accès santé (L.AS)
+−3 puis
+Soins infirmiers (IFSI)
++1 puis
+Autres formations
+0 puis
+PASS (accès spécifique santé)
+−2 puis
+Travail social (EFTS)
+0 puis
+Licences (hors accès santé)
+0 puis
+Écoles d'ingénieurs
++1 puis
+Écoles de commerce
+−1 puis
+points de pourcentage
+Ministère chargé de l'enseignement supérieur, données ouvertes Parcoursup, sessions 2023 à 2025
+Lecture : −11 points signifie que la moitié des classes préparatoires ont perdu 11 points de taux d'accès ou plus (par exemple, de 45 % à 34 %).
+Une médiane nulle ne veut pas dire que chaque formation est restée stable.
+Les deux points d'une filière ne portent pas tout à fait sur les mêmes formations ; les formations que le ministère a classées dans une autre filière d'une session à l'autre (163 de 2023 à 2024, 172 de 2024 à 2025) ne sont pas dessinées.
+Ces données ne disent ni la cause d'une baisse, ni si elle se reproduira, ni les chances d'un candidat.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Variation médiane du taux d'accès selon la filière
+D'une année à la suivante, en points de pourcentage
+de 2023 à 2024, puis
+de 2024 à 2025
+formations comparées de 2024 à 2025
+Variation médiane du taux d'accès, en points de pourcentage
+Classes préparatoires
+−11 points
+−11 points
+BTS
+BUT
+Licences accès santé (L.AS)
+Soins infirmiers (IFSI)
+Autres formations
+PASS (accès spécifique santé)
+Travail social (EFTS)
+Licences (hors accès santé)
+Écoles d'ingénieurs
+Écoles de commerce
+Ministère chargé de l'enseignement supérieur, données ouvertes Parcoursup, sessions 2023, 2024 et 2025 ; formations présentes deux années de suite sous le même code et le même intitulé, avec un taux d'accès publié et des candidats classés.
+Taux d'accès : part des candidats de la phase principale scolarisés en France ou de nationalité européenne dont le rang de classement ne dépasse pas celui du dernier appelé de leur groupe.
+Lecture : une médiane de −11 points signifie que la moitié des classes préparatoires ont perdu 11 points de taux d'accès ou plus ; un taux qui perd 11 points passe, par exemple, de 45 % à 34 %.
+Une médiane nulle ne veut pas dire que chaque formation est restée stable.
+Les deux points d'une filière ne portent pas tout à fait sur les mêmes formations ; les formations que le ministère a classées dans une autre filière d'une session à l'autre (163 de 2023 à 2024, 172 de 2024 à 2025) ne sont pas dessinées.
+Ces données ne disent ni la cause d'une baisse, ni si elle se reproduira, ni les chances d'un candidat.
+Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/parcoursup-quelles-chances-d-etre-admis/

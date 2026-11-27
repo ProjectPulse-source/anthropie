@@ -523,3 +523,93 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 89 phrase(s)
+Quatre barres horizontales, chacune représentant cent pour cent du besoin de financement des administrations publiques françaises sur une période : 1996-2005, 32 % en actifs ; 2006-2015, 19 % ; 2016-2025, 10 % ; sur l'ensemble, 18 % en actifs, 16 % en transferts en capital et 66 % en dépenses courantes, usure du capital comprise, non couvertes par les recettes courantes.
+Aires empilées de 1995 à 2025, en pourcentage de la dette des administrations publiques : Banque de France, autres résidents, non-résidents.
+Les non-résidents passent de 38,5 % à 54,3 %, avec un maximum de 57,1 % en 2014 ; la Banque de France monte à 22,6 % en 2022 puis redescend à 16,5 %.
+Barres horizontales par scénario de la Commission, en points de PIB, avec le total S2 : scénario de base, S2 3,1, position de départ 3,0 et effet des variations futures des dépenses liées à l'âge 0,1 ; productivité plus faible, S2 3,8, 3,3 et 0,5 ; risque santé et dépendance, S2 5,4, 3,0 et 2,4 ; édition précédente, autre jeu de projections, S2 3,4, 3,3 et 0,1.
+Couverture — Dette Publique : Qui paie vraiment ?
+France : à quoi ont correspondu les déficits publics
+Qui détient la dette publique française
+France : l'ajustement qui stabiliserait la dette (indicateur S2) et ses deux composantes
+Vue d'ensemble du dossier : les six questions et les prolongements
+Dernière année des séries Eurostat et BCE de cette page, et édition des projections de la Commission et du COR — millésimes des DONNÉES, non date de relecture du texte
+France : à quoi ont correspondu les déficits publics
+actifs (investissement net, terrains)
+transferts en capital
+dépenses courantes non couvertes
+actifs : 32 %
+28,6 points de PIB cumulés
+actifs : 19 %
+47,6 points de PIB cumulés
+actifs : 10 %
+48,3 points de PIB cumulés
+actifs : 18 %
+124,5 points de PIB cumulés
+Eurostat (gov_10a_main, gov_10dd_edpt1), administrations publiques, France, 1996-2025
+Dépenses courantes non couvertes : usure du capital comprise.
+Identité comptable : elle dit à quoi les déficits ont correspondu, non ce qu'ils ont produit.
+Ces parts ne mesurent ni la rentabilité des dépenses ni leur utilité pour les générations futures ; l'éducation n'y est pas un actif.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com /dette-publique-generations-futures/
+France : à quoi ont correspondu les déficits publics
+actifs (investissement net, terrains)
+transferts en capital
+dépenses courantes non couvertes
+besoin de financement cumulé, points de PIB
+Eurostat gov_10a_main (B9, B8N, P51G, P51C, NP, P52_P53, D9), gov_10dd_edpt1 (PIB), administrations publiques, France, 1996-2025
+Dépenses courantes non couvertes : usure du capital comprise.
+Identité comptable : elle dit à quoi les déficits ont correspondu, non ce qu'ils ont produit.
+Ces parts ne mesurent ni la rentabilité des dépenses ni leur utilité pour les générations futures ; l'éducation n'y est pas un actif.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-generations-futures/
+Qui détient la dette publique française
+en 2025 :
+non-résidents
+autres résidents
+Banque de France
+BCE, statistiques de finances publiques (GFS), France, 1995-2025
+Résidence du détenteur enregistré (fonds, dépositaire), non de l'épargnant final ; valeur nominale.
+La part des non-résidents ne mesure pas, à elle seule, le transfert net de richesse vers l'étranger.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com /dette-publique-generations-futures/
+Qui détient la dette publique française
+non-résidents 54 %
+autres résidents 29 %
+Banque de France 17 %
+moitié de la dette
+BCE, statistiques de finances publiques (GFS) : dette de Maastricht des administrations publiques par secteur détenteur, France, 1995-2025
+Résidence du détenteur enregistré (fonds, dépositaire), non de l'épargnant final ; valeur nominale.
+La part des non-résidents ne mesure pas, à elle seule, le transfert net de richesse vers l'étranger.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-generations-futures/
+France : l'ajustement S2 qui stabiliserait la dette
+position de départ (dépenses actuelles, retraites incluses)
+effet des variations futures des dépenses liées à l'âge
+Scénario de base
+S2 : 3,1
+Productivité plus faible
+S2 : 3,8
+Risque santé et dépendance
+S2 : 5,4
+Édition précédente (2024)
+S2 : 3,4 · autre jeu de projections
+points de PIB
+Commission européenne, Debt Sustainability Monitor 2025, France
+La dépense actuelle de retraite est dans la position de départ ; le second terme ne mesure que l'évolution projetée des dépenses liées à l'âge.
+L'édition précédente est un autre jeu de projections, non une évolution observée.
+Projections conditionnelles aux hypothèses de la Commission (Ageing Report 2024, réforme des retraites de 2023 appliquée).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com /dette-publique-generations-futures/
+France : l'ajustement qui stabiliserait la dette (indicateur S2) et ses deux composantes
+position budgétaire de départ (dépenses actuelles comprises, retraites incluses)
+effet des variations futures des dépenses liées à l'âge
+Scénario de base
+S2 : 3,1
+Productivité plus faible
+S2 : 3,8
+Risque santé et dépendance
+S2 : 5,4
+Édition précédente (2024)
+S2 : 3,4 · autre jeu de projections
+points de PIB
+Commission européenne, Debt Sustainability Monitor 2025, tableaux par pays : indicateur S2 et ses deux composantes, France
+La dépense actuelle de retraite est dans la position de départ ; le second terme ne mesure que l'évolution projetée des dépenses liées à l'âge.
+L'édition précédente est un autre jeu de projections, non une évolution observée.
+Projections conditionnelles aux hypothèses de la Commission (Ageing Report 2024, réforme des retraites de 2023 appliquée).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-generations-futures/

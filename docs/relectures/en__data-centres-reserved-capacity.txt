@@ -133,3 +133,75 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 71 phrase(s)
+Two panels.
+Top: grid connection capacity reserved by data centres with RTE: about 5 GW at end-2024, 14 GW in November 2025, of which 6.1 GW for commissioning before 2030, 7.6 GW from 2030 and 0.2 GW suspended, nearly 18 GW in May 2026; 0.8 GW of combined capacity already connected to RTE's grid (eight sites), according to RTE's web page updated on 1 June 2026, which does not state when this was measured; about 0.9 GW abandoned since 2023.
+Bottom: consumption: 0.8 TWh in 2024 and nearly 1 TWh in 2025 on RTE's grid, 4 to 5 TWh estimated for all dedicated sites in 2024, 10 to 15 TWh in 2030 and 21 to 32 TWh in 2035 in RTE's slow and fast decarbonisation pathways.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+Data centres: capacity reserved on the grid and electricity consumed
+Data centres: reserved capacity and electricity consumed
+Grid connection capacity reserved with RTE, in gigawatts (GW)
+End-2024
+about 5 GW
+November 2025
+14 GW
+May 2026
+nearly 18 GW
+Already connected to RTE's grid (eight sites, combined capacity; measurement date not stated)
+0.8 GW
+End-2024 and May 2026: total, not broken down
+In November 2025:
+commissioning planned before 2030: 6.1 GW
+from 2030: 7.6 GW
+Suspended (grey end tick): 0.2 GW; abandoned since 2023: about 0.9 GW
+Electricity consumption of dedicated-site data centres, in terawatt-hours per year (TWh)
+2024, metered (RTE's grid)
+0.8 TWh
+2025, metered (RTE's grid)
+nearly 1 TWh
+2024, estimated by RTE (all dedicated sites)
+4 to 5 TWh
+2030, two RTE pathways (all dedicated sites)
+10 to 15 TWh
+2035, two RTE pathways (all dedicated sites)
+21 to 32 TWh
+Solid: low end of the range; outline: up to the high end.
+RTE: Bilan prévisionnel 2025-2035 (Dec.
+2025), Bilan électrique 2025 (Feb.
+2026), web page “Les data centers en chiffres clés” (1 June 2026); November 2025 breakdown measured on figure 2.3 of the Bilan prévisionnel (sum: 13.9 GW).
+Reserved capacity is neither power drawn nor consumption: the two panels are not comparable, and no ratio is computed between them.
+Pathways: RTE's assumptions, not measurements.
+Computed by Stéphane Lalut, CC BY 4.0, stephane-lalut.com
+Data centres: capacity reserved on the grid and electricity consumed
+Grid connection capacity reserved with RTE, in gigawatts (GW)
+End-2024
+about 5 GW
+November 2025
+14 GW
+May 2026
+nearly 18 GW
+Already connected to RTE's grid (eight sites, combined capacity; measurement date not stated)
+0.8 GW
+End-2024 and May 2026: total, not broken down
+In November 2025:
+commissioning planned before 2030: 6.1 GW
+from 2030: 7.6 GW
+Suspended (grey end tick): 0.2 GW; abandoned since 2023: about 0.9 GW
+Electricity consumption of dedicated-site data centres, in terawatt-hours per year (TWh)
+2024, metered (RTE's grid)
+0.8 TWh
+2025, metered (RTE's grid)
+nearly 1 TWh
+2024, estimated by RTE (all dedicated sites)
+4 to 5 TWh
+2030, two RTE pathways (all dedicated sites)
+10 to 15 TWh
+2035, two RTE pathways (all dedicated sites)
+21 to 32 TWh
+Solid: low end of the range; outline: up to the high end.
+RTE: Bilan prévisionnel 2025-2035 (Dec.
+2025), Bilan électrique 2025 (Feb.
+2026), web page “Les data centers en chiffres clés” (1 June 2026); November 2025 breakdown measured on figure 2.3 of the Bilan prévisionnel (sum: 13.9 GW).
+Reserved capacity is neither power drawn nor consumption: the two panels are not comparable, and no ratio is computed between them.
+Pathways: RTE's assumptions, not measurements.
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/data-centres-reserved-capacity/

@@ -128,6 +128,29 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-11-27 (nuit) — Relecture étendue aux alt, title et textes des figures (décision de l'auteur)
+
+- **Organe** (`scripts/ressources_build.py`) : `texte(html, racine)` lit, après la prose, les `alt`, les `title` (hors
+  navigation) et les textes des figures SVG servies (`src` et `srcset`, versions téléphone comprises, lues dans le build),
+  par `hors_prose()` ; les lignes coupées d'une même note ou d'un même titre sont recousues ; les éléments de figure sans
+  lettre (valeurs, années, graduations) sont écartés et comptés (3 212 au build du soir). `racine` est obligatoire : un
+  appel à l'ancienne forme échoue au lieu d'oublier les figures. `check-relecture.py` et `check-rendu-ressources.py`
+  suivent ; le témoin de `check-relecture --temoin` mute la prose, un alt, un title et une figure (quatre détectés).
+- **Relecture faite** : 4 716 lignes distinctes sur 57 pages refondues, six relecteurs (modèles de langage), chaque fichier
+  lu en entier ; 109 défauts signalés, arbitrés un à un. Corrigés à la source : gabarits (couverture en anglais dans six
+  gabarits, infobulles anglaises de date tronquées, « Status »), textes alternatifs, et 27 générateurs régénérés
+  (données inchangées : seuls des textes) ; défauts de même famille corrigés dans la prose des mêmes pages. Défauts
+  trouvés au passage : « Italie : +1,7 points » ; Lettonie, et en anglais Irlande, sans nom ni mention dans les nuages
+  de la comparaison internationale (mention « Sans nom faute de place » étendue au nuage ordinateur et au téléphone) ;
+  libellé PASS inexact (« PASS (accès spécifique santé) ») ; garde nouvelle des accords au singulier des data centers,
+  vue mordre (`--mutation=accord`).
+- **Instantanés** : lignes hors prose relues ajoutées en fin d'instantané, sous une ligne datée ; les relectures ciblées
+  déjà en attente restent signalées. Non attestées : la page Niveau (republiée par une autre session, ses lignes se
+  relisent sur sa version) et 17 lignes des figures « Qui paie » (voir ci-dessous).
+- **Point ouvert** : `generer_figures_qui_paie.py` s'arrête, l'empreinte du registre du livre ayant changé
+  (`03_LIVRES/dette-publique`) ; ses corrections de texte sont dans le générateur, éprouvées par un essai jetable, mais les
+  figures servies gardent l'ancien texte jusqu'à une relecture des valeurs du registre à la source.
+
 ### 2026-11-27 (nuit) — Niveau des élèves : points laissés à l'auteur, tranchés et appliqués (lot `niveau-depp-2026`)
 
 - Décisions déléguées par l'auteur, puis contre-analyse externe « Arbitrage-05 » arbitrée par écrit (dépôt de pilotage,

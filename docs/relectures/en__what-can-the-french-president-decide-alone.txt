@@ -930,3 +930,161 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+“Shared power”: other authorities, named by the article, hold a power of the same kind; “other written limit”: a limit of time, subject or effect that the article places on the act.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 155 phrase(s)
+Matrix of twelve rows, one per act contained in the eight provisions that article 19 exempts from countersignature, grouped by article, and four columns: required before the act (recommendation, consultation or act of another actor), another actor afterwards, power shared with other authorities, other written limit.
+The filled cells are listed, quotation by quotation, in the section on method.
+The eight provisions of article 19 of the French Constitution, act by act: what the text of each article requires beforehand, whom it brings in afterwards
+Article 19 exempts eight provisions from countersignature: act by act, what each article says
+Appointing the Prime Minister
+art.
+8, para.
+1
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Terminating the Prime Minister's appointment
+art.
+8, para.
+1
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Referendum on a government bill
+art.
+11
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Shared-initiative referendum
+art.
+11
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Dissolving the National Assembly
+art.
+12
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Exercising emergency powers
+art.
+16
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Addressing Parliament by message
+art.
+18
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Speaking before Congress
+art.
+18
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Referring a treaty to the
+Constitutional Council
+art.
+54
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Appointing three members of the
+Constitutional Council
+art.
+56
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Appointing the President of the
+Constitutional Council
+art.
+56
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Referring a law to the
+Constitutional Council
+art.
+61
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Constitution of 4 October 1958, arts.
+8, 11, 12, 16, 18, 19, 54, 56, 61 (Légifrance, read on 30 September 2026; English translation: Conseil constitutionnel)
+Filled cell: exact quotation of the article; empty cell: nothing in that article, which says nothing of other articles or of practice.
+“Shared power”: other authorities hold a power of the same kind.
+Definitions and quotations: section “How is the table established?” on the page.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Article 19 exempts eight provisions from countersignature
+act by act, what the text of each article requires or brings in
+Required before the act
+Another actor afterwards
+Shared power
+Other written limit
+Appointing the Prime Minister
+art.
+8, para.
+1
+Terminating the Prime Minister's appointment
+art.
+8, para.
+1
+Referendum on a government bill
+art.
+11
+Shared-initiative referendum
+art.
+11
+Dissolving the National Assembly
+art.
+12
+Exercising emergency powers
+art.
+16
+Addressing Parliament by message
+art.
+18
+Speaking before Congress
+art.
+18
+Referring a treaty to the Constitutional
+Council
+art.
+54
+Appointing three members of the
+Constitutional Council
+art.
+56
+Appointing the President of the
+Constitutional Council
+art.
+56
+Referring a law to the Constitutional
+Council
+art.
+61
+Constitution of 4 October 1958, arts.
+8, 11, 12, 16, 18, 19, 54, 56, 61 (Légifrance, read on 30 September 2026; English translation: Conseil constitutionnel)
+Filled cell: exact quotation of the article (list and justification on the page).
+Empty cell: nothing in that article; says nothing of other articles or of practice.
+“Required before”: recommendation, consultation or act of another actor; “another actor”: an institution, authority or electorate to which the article assigns a distinct intervention after the act, even an optional one; practical arrangements for carrying out the act are not counted.
+“Shared power”: other authorities, named by the article, hold a power of the same kind; “other written limit”: a limit of time, subject or effect that the article places on the act.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-the-french-president-decide-alone/

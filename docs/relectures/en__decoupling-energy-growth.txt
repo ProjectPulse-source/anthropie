@@ -192,3 +192,45 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 41 phrase(s)
+Accounting decomposition of the change in primary energy consumption from 2000 to 2024, as % of 2000 consumption, with GDP at purchasing power parity.
+World: population effect +35.6% (population: +32.4%), GDP-per-head effect +65.0% (GDP per head: +67.0%), energy-intensity effect −42.6% (energy per unit of GDP: −28.5%), change in consumption +57.9%.
+European Union: population effect +4.6% (population: +5.1%), GDP-per-head effect +27.6% (GDP per head: +35.6%), energy-intensity effect −50.1% (energy per unit of GDP: −42.4%), change in consumption −17.9%.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+Energy consumption, 2000-2024: accounting decomposition of the change
+Energy, 2000-2024: accounting decomposition of the change in consumption
+effects and change, as % of 2000 consumption
+World
+Population effect (population: +32.4%)
+GDP-per-head effect (GDP per head: +67.0%)
+Energy-intensity effect (energy per unit of GDP: −28.5%)
+Change in consumption
+European Union (27 countries)
+Population effect (population: +5.1%)
+GDP-per-head effect (GDP per head: +35.6%)
+Energy-intensity effect (energy per unit of GDP: −42.4%)
+Change in consumption
+EIA, international data (energy, GDP at purchasing power parity in constant prices, population)
+Territorial primary energy consumption (energy embodied in imported goods not counted); hydro and wind electricity counted at its electrical content, nuclear at the heat produced.
+The intensity effect combines efficiency, economic structure and the effect of these conventions.
+Accounting decomposition (Divisia index, GDP at purchasing power parity): its terms measure neither causes nor what would have been consumed without the fall in intensity.
+Effects rounded to one decimal place: their sum may differ from the total by 0.1 points.
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Energy consumption, 2000-2024: accounting decomposition of the change
+effects and change, as % of 2000 consumption
+World
+Population effect (population: +32.4%)
+GDP-per-head effect (GDP per head: +67.0%)
+Energy-intensity effect (energy per unit of GDP: −28.5%)
+Change in consumption
+European Union (27 countries)
+Population effect (population: +5.1%)
+GDP-per-head effect (GDP per head: +35.6%)
+Energy-intensity effect (energy per unit of GDP: −42.4%)
+Change in consumption
+EIA, international data (energy, GDP at purchasing power parity in constant prices, population)
+Territorial primary energy consumption (energy embodied in imported goods not counted); hydro and wind electricity counted at its electrical content, nuclear at the heat produced.
+The intensity effect combines efficiency, economic structure and the effect of these conventions.
+Accounting decomposition (Divisia index, GDP at purchasing power parity): its terms measure neither causes nor what would have been consumed without the fall in intensity.
+Effects rounded to one decimal place: their sum may differ from the total by 0.1 points.
+Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/decoupling-energy-growth/

@@ -621,3 +621,78 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 74 phrase(s)
+Horizontal bars, one per Member State, sorted by total: votes against in a dark shade, abstentions in a light shade, with both numbers after each bar; France, in blue, is at the bottom of the list.
+The values are in the table below the figure.
+Raw number of votes against and abstentions — different lengths of membership and fields of participation
+Raw number of votes against and abstentions — different lengths of membership and fields of participation
+by Member State, public votes of the
+Council of the EU on legislative acts, 22 December 2009 to 1 October 2026
+against
+abstention
+United Kingdom
+Hungary
+Austria
+Poland
+Germany
+Czechia
+Bulgaria
+Netherlands
+Slovakia
+Belgium
+Sweden
+Denmark
+Estonia
+Luxembourg
+Malta
+Spain
+Finland
+Italy
+Latvia
+Portugal
+Slovenia
+Romania
+Ireland
+Croatia
+Cyprus
+Greece
+Lithuania
+France
+Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
+Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Raw number of votes against and abstentions — different lengths of membership and fields of participation
+by Member State, public votes of the Council of the EU on legislative acts, 22 December 2009 to 1 October 2026
+against
+abstention
+United Kingdom
+Hungary
+Austria
+Poland
+Germany
+Czechia
+Bulgaria
+Netherlands
+Slovakia
+Belgium
+Sweden
+Denmark
+Estonia
+Luxembourg
+Malta
+Spain
+Finland
+Italy
+Latvia
+Portugal
+Slovenia
+Romania
+Ireland
+Croatia
+Cyprus
+Greece
+Lithuania
+France
+Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
+Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-france-decide-in-the-european-union/

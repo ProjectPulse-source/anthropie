@@ -974,3 +974,150 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 146 phrase(s)
+Matrice de douze lignes, une par acte que contiennent les huit dispositions dispensées de contreseing par l'article 19, regroupées par article, et quatre colonnes : exigé avant l'acte (proposition, consultation ou acte d'un autre acteur), autre acteur pour la suite, pouvoir partagé avec d'autres autorités, autre cadre écrit.
+Les cases pleines sont énumérées, citation par citation, dans la section sur la méthode.
+Couverture — Un président peut-il tenir ses promesses ?
+Les huit dispositions de l’article 19, acte par acte : ce que le texte de chaque article exige avant, qui il fait intervenir ensuite
+L’article 19 dispense de contreseing huit dispositions : acte par acte, ce que dit chaque article
+Nommer le Premier ministre
+art.
+8, al.
+1
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Mettre fin aux fonctions du
+Premier ministre
+art.
+8, al.
+1
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Référendum sur un projet de loi
+art.
+11
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Référendum d'initiative partagée
+art.
+11
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Dissoudre l'Assemblée nationale
+art.
+12
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Exercer les pouvoirs exceptionnels
+art.
+16
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Adresser un message au Parlement
+art.
+18
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Parler devant le Congrès
+art.
+18
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Saisir le Conseil constitutionnel d'un traité
+art.
+54
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Nommer trois membres du Conseil constitutionnel
+art.
+56
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Désigner le président du Conseil constitutionnel
+art.
+56
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Déférer une loi au Conseil constitutionnel
+art.
+61
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Constitution du 4 octobre 1958, art.
+8, 11, 12, 16, 18, 19, 54, 56, 61, en vigueur, lus sur Légifrance le 30/09/2026
+Case pleine : citation exacte de l’article ; case vide : rien dans cet article, ce qui ne dit rien des autres articles ni de la pratique. « Pouvoir partagé » : d’autres autorités ont un pouvoir de même nature.
+Définitions et citations : section « Comment le tableau est-il établi ? » de la page.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+L’article 19 dispense de contreseing huit dispositions
+acte par acte, ce que le texte de chaque article exige ou fait intervenir
+Exigé avant l'acte
+Autre acteur pour la suite
+Pouvoir partagé
+Autre cadre écrit
+Nommer le Premier ministre
+art.
+8, al.
+1
+Mettre fin aux fonctions du Premier ministre
+art.
+8, al.
+1
+Référendum sur un projet de loi
+art.
+11
+Référendum d'initiative partagée
+art.
+11
+Dissoudre l'Assemblée nationale
+art.
+12
+Exercer les pouvoirs exceptionnels
+art.
+16
+Adresser un message au Parlement
+art.
+18
+Parler devant le Congrès
+art.
+18
+Saisir le Conseil constitutionnel d'un traité
+art.
+54
+Nommer trois membres du Conseil constitutionnel
+art.
+56
+Désigner le président du Conseil constitutionnel
+art.
+56
+Déférer une loi au Conseil constitutionnel
+art.
+61
+Constitution du 4 octobre 1958, art.
+8, 11, 12, 16, 18, 19, 54, 56, 61, en vigueur, lus sur Légifrance le 30/09/2026
+Case pleine : citation exacte de l’article (liste et justification sur la page).
+Case vide : rien dans cet article ; ne dit rien des autres articles ni de la pratique. « Exigé avant » : proposition, consultation ou acte d’un autre acteur ; « autre acteur » : institution, autorité ou corps électoral à qui l’article attribue une intervention distincte après l’acte, même facultative ; les modalités matérielles d’exécution ne comptent pas. « Pouvoir partagé » : d’autres autorités, nommées par l’article, détiennent un pouvoir de même nature ; « autre cadre écrit » : limite de temps, d’objet ou d’effet que l’article fixe à l’acte.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pouvoirs-du-president-de-la-republique/

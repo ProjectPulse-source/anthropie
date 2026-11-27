@@ -281,3 +281,109 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 3 phrase(s)
+Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin of error not published.
+Scope and period differ from those of the 2024 cross-tabulation figure.
+Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority).
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 101 phrase(s)
+Bar in three segments, in thousands of people, 2024 average: on the left the people unemployed under the ILO definition not registered in category A, in the centre the people counted in both measures, on the right the category A registrants who are not unemployed under the ILO definition.
+A bracket above groups the people unemployed under the ILO definition, 62% of whom are registered in category A; a bracket below groups the category A registrants, 49% of whom are unemployed under the ILO definition.
+Two lines from 2012 to 2025, in millions of people: category A registrants, above, and the ILO unemployed, below.
+The gap between them widens until 2020, narrows until 2024 and widens again in 2025.
+Four numbered markers show rule changes: unemployment insurance reform from 2019 to 2021, Labour Force Survey redesigned in 2021, monthly updating form in 2022, form of late 2024 and full employment act in 2025.
+Two panels on the same scale, from 2018 to 2026: one for published category A, the other for the series excluding RSA recipients and young people in programmes.
+A grey band marks 2022, the year of the new monthly updating form; a dotted line marks 1 January 2025.
+Both series rise in the first quarter of 2025 and fall back in the second.
+ILO-defined unemployment and category A registration in France, 2024
+Category A registrants: published series and series excluding RSA recipients and young people in programmes
+ILO unemployment and category A registrants in France, 2012-2025
+ILO-defined unemployment and category A registration in
+France, 2024
+Thousands of people, 2024 average
+ILO unemployed, not in A
+In both at once
+In category A, not ILO unemployed
+ILO unemployed: 2,290, 62% in A
+In category A: 2,893, 49% ILO unemployed
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1 (in-depth study), figures 2 and 8 (Dares-Insee-France Travail matching)
+Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin of error not published.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+ILO-defined unemployment and category A registration in France, 2024
+two definitions, populations that partly overlap (thousands of people)
+Unemployed (ILO definition): 2,290, of whom 62% registered in A
+Registered in category A: 2,893, of whom 49% unemployed (ILO)
+of whom: not registered 524; registered in B or C 240; registered in D or E 99
+of whom: halo around unemployment 727; inactive outside the halo 503; in work 236
+in both
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1 (in-depth study), figures 2 and 8 (Dares-Insee-France Travail matching)
+Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin of error not published.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
+ILO unemployment and category
+A registrants in France, 2012-2025
+Category A registrants
+Unemployed (ILO)
+1 Unemployment insurance, 2019-2021 (registration) 2 Labour Force Survey redesigned, 2021 (ILO) 3 Monthly updating form, 2022 (A) 4 Form in late 2024, law in 2025 (A)
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, STMT)
+Published annual averages, in millions, France excluding Mayotte, aged 15-64.
+Markers: Insee (1, 2) and Dares (3, 4).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+ILO unemployment and category A registrants in France, 2012-2025
+annual averages published by Insee, in millions of people
+Category A registrants
+Unemployed (ILO)
+1 Unemployment insurance, 2019-2021 (registration)
+2 Labour Force Survey redesigned, 2021 (ILO)
+3 Monthly updating form, 2022 (A)
+4 Form in late 2024, law in 2025 (A)
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, STMT)
+Published annual averages, in millions, France excluding Mayotte, aged 15-64.
+Markers: Insee (1, 2) and Dares (3, 4).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
+Category A registrants: published series and series excluding RSA recipients and young people in programmes
+Published category A
+2.2m
+2.6m
+3.0m
+3.4m
+3.8m
+4.2m
+third quarter of 2026: 3.4m
+Excluding RSA recipients and young people in programmes
+2.2m
+2.6m
+3.0m
+3.4m
+3.8m
+4.2m
+third quarter of 2026: 2.4m
+Band: new monthly updating form, 2022; dotted line: full employment act, 1 January 2025.
+Both series jump in the first quarter of 2025 and fall back in the second (affected by the automatic updating of
+January to March 2025); their gap does not measure the effect of the reform.
+Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)
+Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares.
+RSA: minimum income benefit.
+Scope and period differ from those of the 2024 cross-tabulation figure.
+Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Category A registrants: published series and series excluding RSA recipients and young people in programmes
+France excluding Mayotte, quarterly average of end-of-month registrants, seasonally and working-day adjusted; same scale for both panels
+Published category A
+2.2m
+2.6m
+3.0m
+3.4m
+3.8m
+4.2m
+2022: form
+2025: law
+Excluding RSA recipients and young people in programmes
+2022: form
+2025: law
+Both series jump in the first quarter of 2025 and fall back in the second (affected by the automatic updating of
+January to March 2025); their gap does not measure the effect of the reform.
+Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)
+Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares.
+RSA: minimum income benefit.
+Scope and period differ from those of the 2024 cross-tabulation figure.
+Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/

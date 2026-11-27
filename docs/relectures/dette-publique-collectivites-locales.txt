@@ -487,3 +487,111 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 2 phrase(s)
+Chaque valeur est la contribution du poste à la variation du solde : pour une dépense, l’opposé de sa variation, si bien qu’une dépense en baisse améliore le solde.
+Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa variation.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 104 phrase(s)
+Deux courbes en pourcentage du PIB depuis 1995 : l'investissement des administrations locales, assez stable, recule nettement après 2014 ; les transferts qu'elles reçoivent baissent de 2013 à 2017, où leur série comparable s'arrête, après un pic ponctuel en 2010.
+Deux cascades côte à côte, de 2013 à 2017, mêmes postes et même ordre.
+En milliards d'euros courants, la hausse des impôts dépasse la baisse des transferts, et l'investissement en moins est compensé par la hausse des autres dépenses.
+En points de PIB, toutes les dépenses reculent et les impôts ne compensent qu'une partie de la baisse des transferts.
+Les deux cascades aboutissent au même solde légèrement excédentaire.
+Quatre petits graphiques en pourcentage du PIB : la dette territoriale française monte doucement, l'allemande reste haute, portée par les Länder, l'italienne monte puis redescend, l'espagnole fait plus que doubler.
+Sous chaque graphique, la part détenue par l'État central : quasi nulle en France et en Allemagne, environ un quart en Italie, plus de la moitié en Espagne.
+Couverture — Dette Publique : Qui paie vraiment ?
+Investissement des administrations locales et transferts reçus, France, en % du PIB
+Solde des administrations locales, 2013-2017 : la même variation, en euros et en points de PIB
+Dette des administrations territoriales et part détenue par l’État central, en % du PIB
+Vue d'ensemble du dossier : les six questions et les prolongements
+Dernière année des données Eurostat de cette page — c'est le millésime des DONNÉES, non la date de relecture du texte
+Investissement local et transferts reçus, en % du PIB
+Transferts reçus : 3,3 % → 2,7 %
+Investissement : 2,4 % → 1,9 %
+De 2013 à 2017, en % du PIB.
+Série des transferts arrêtée en 2017 : en 2018, une dotation, puis en 2021 le dégrèvement de taxe d'habitation, enregistré en transfert de l'État, sont remplacés par des fractions de
+TVA ou de taxe foncière, comptées en impôts.
+Eurostat gov_10a_main, administrations publiques locales (S1313) : investissement P51G, transferts courants reçus D73REC ; France.
+Données relevées le 18 novembre 2026.
+Transferts reçus : de l'État et de la sécurité sociale, toutes dotations confondues ; ce n'est pas la DGF.
+Série comparable arrêtée en 2017 : en 2018, une dotation, puis en 2021 le dégrèvement de taxe d'habitation, enregistré en transfert de l'État, sont remplacés par des fractions de TVA ou de taxe foncière, comptées en impôts.
+Ce reclassement change la catégorie de la recette ; il ne dit pas, à lui seul, si les ressources ont augmenté ou baissé.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Investissement des administrations locales et transferts reçus, France, en % du PIB
+baisse des dotations
+municipales 2001
+municipales 2008
+municipales 2014
+municipales 2020
+2010 : compensation de la taxe professionnelle
+2017 : fin de la série comparable
+Transferts : série arrêtée en 2017 ; en 2018 et 2021, des transferts sont remplacés par des impôts
+transferts reçus
+investissement local
+Eurostat gov_10a_main, administrations publiques locales (S1313) : investissement P51G, transferts courants reçus D73REC ; France.
+Données relevées le 18 novembre 2026.
+Transferts reçus : de l'État et de la sécurité sociale, toutes dotations confondues ; ce n'est pas la DGF.
+Série comparable arrêtée en 2017 : en 2018, une dotation, puis en 2021 le dégrèvement de taxe d'habitation, enregistré en transfert de l'État, sont remplacés par des fractions de TVA ou de taxe foncière, comptées en impôts.
+Ce reclassement change la catégorie de la recette ; il ne dit pas, à lui seul, si les ressources ont augmenté ou baissé.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-collectivites-locales/
+Solde local 2013-2017, en euros et en points de PIB
+Contribution à la variation du solde
+en Md€
+en points de PIB
+Solde 2013, point de départ
+Transferts reçus
+Impôts
+Autres recettes
+Dépenses : signe inversé, une baisse améliore le solde.
+Investissement (baisse de la dépense)
+Autres dépenses (hausse en euros, baisse en points de PIB)
+Solde 2017, point d'arrivée
+Eurostat gov_10a_main, administrations publiques locales (S1313), France ; points calculés sur le PIB des mêmes comptes.
+Données relevées le 18 novembre 2026.
+Valeurs : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa variation.
+Les autres dépenses augmentent de 8,7 milliards d’euros (contribution négative) et reculent de 0,32 point de PIB (contribution positive) : le PIB nominal augmente de 8,1 %.
+Lecture comptable : les postes reconstituent le solde ; ils ne disent pas ce qui l'a décidé.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Solde des administrations locales, 2013-2017 : la même variation, en euros et en points de PIB
+Solde 2013
+Transferts reçus
+Impôts
+Autres recettes
+Investissement (dépense)
+Autres dépenses
+Solde 2017
+Milliards d'euros courants contribution au solde
+Points de PIB contribution au solde
+Eurostat gov_10a_main, administrations publiques locales (S1313), France ; points calculés sur le PIB des mêmes comptes.
+Données relevées le 18 novembre 2026.
+Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa variation.
+Les autres dépenses augmentent de 8,7 milliards d’euros (barre négative) et reculent de 0,32 point de PIB (barre positive) : le PIB nominal augmente de 8,1 %.
+Lecture comptable : les postes reconstituent le solde ; ils ne disent pas ce qui l'a décidé.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-collectivites-locales/
+Dette territoriale et part détenue par l’État central, en % du PIB
+France
+2025 : 9,3 % du PIB dont État central : 0,1 point
+Allemagne
+2025 : 19,6 % du PIB dont État central : 0,2 point
+Italie
+2025 : 4,7 % du PIB dont État central : 1,2 point
+Espagne
+2025 : 21,4 % du PIB dont État central : 12,6 points
+Eurostat gov_10q_ggdebt (4e trimestre) et gov_10dd_ggd (secteur détenteur S1311), S1312 + S1313, en % du PIB.
+Données relevées le 18 novembre 2026.
+Périmètre statistique, non compétences : la France et l'Italie n'ont pas d'échelon d'États fédérés (S1312).
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Dette des administrations territoriales et part détenue par l’État central, en % du PIB
+dette des administrations territoriales
+dont détenue par l’État central (publiée depuis 2020 pour l’Espagne, la France et l’Italie)
+France
+dont État central, 2025 0,1 point
+Allemagne
+dont État central, 2025 0,2 point
+Italie
+dont État central, 2025 1,2 point
+Espagne
+dont État central, 2025 12,6 points
+Eurostat gov_10q_ggdebt (4e trimestre) et gov_10dd_ggd (secteur détenteur S1311), S1312 + S1313, en % du PIB.
+Données relevées le 18 novembre 2026.
+Périmètre statistique, non compétences : la France et l'Italie n'ont pas d'échelon d'États fédérés (S1312).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-collectivites-locales/

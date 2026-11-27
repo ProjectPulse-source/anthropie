@@ -590,3 +590,192 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+An accounting comparison: it does not attribute the fall to any policy.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 186 phrase(s)
+For each of the last three decades, four bars: the interest-growth effect, the primary balance, other adjustments, and the change in the debt ratio, their sum.
+Over the last decade, interest and growth pull the ratio down, but primary deficits push it up by more.
+For each country in the group, four bars: the interest-growth effect, the primary balance, other adjustments, and the change in the debt ratio, their sum.
+The interest-growth effect pulls the ratio down everywhere; in the three countries where the ratio fell markedly, it weighs about twice as much as primary surpluses.
+Two annual lines over thirty years, as a percentage of GDP: the observed primary balance and the balance that would have stabilised the debt ratio, which jumps in the year GDP fell and plunges in the year of the rebound; in the last year, a dotted line marks the gap between the two.
+Three rows of dots, one per quantity, averaged over the last ten years: one dot per euro-area country, France in orange, the median marked by a line.
+Implicit interest rate on debt: France among the lowest.
+Nominal GDP growth: France among the weakest.
+Primary balance: France the lowest.
+France: what pushed the weight of debt up or down, decade by decade
+Seven countries with debt above 90% of GDP at end-2015: what moved their ratio in ten years
+France: the observed primary balance and the one that would have stabilised the debt
+Euro area, 2016-2025: France's interest rate, growth and primary balance
+Overview of the dossier: the six questions and the further topics
+Latest year of the Eurostat data on this page — the vintage of the DATA, not the date the text was reviewed
+France: what pushed the weight of debt up or down, decade by decade
+pushes the ratio up
+pulls it down
+In points of GDP cumulated over ten years
+1996-2005: +10.4 points
+57.8% end-1995 → 68.2% end-2005
+Interest and growth
+Primary balance
+Other adjustments
+2006-2015: +28.8 points
+68.2% end-2005 → 97.0% end-2015
+Interest and growth
+Primary balance
+Other adjustments
+2016-2025: +18.7 points
+97.0% end-2015 → 115.7% end-2025
+Interest and growth
+Primary balance
+Other adjustments
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, 1996-2025
+An accounting decomposition, not a causal one: the three terms are not independent.
+Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+France: what pushed the weight of debt up or down, decade by decade
+pushes the ratio up
+pulls it down
+change in the ratio (sum of the three)
+In points of GDP cumulated over ten years
+Interest and growth
+Primary balance
+Other adjustments
+Change in the ratio
+57.8% end-1995 → 68.2% end-2005
+68.2% end-2005 → 97.0% end-2015
+97.0% end-2015 → 115.7% end-2025
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, 1996-2025
+An accounting decomposition, not a causal one: the three terms are not independent.
+Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/
+Seven countries with debt above 90% of GDP at end-2015: what moved their ratio in ten years
+pushes the ratio up
+pulls it down
+In points of GDP cumulated over ten years
+Cyprus: −59.3 points
+111.6 → 52.3% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+Portugal: −41.9 points
+131.0 → 89.2% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+Greece: −34.3 points
+179.6 → 145.4% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+Spain: −2.0 points
+102.5 → 100.5% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+Italy: +1.7 points
+135.0 → 136.7% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+Belgium: +2.4 points
+105.7 → 108.1% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+France: +18.7 points
+97.0 → 115.7% of GDP
+Interest and growth
+Primary balance
+Other adjustments
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025; countries sorted by change in the debt ratio
+Greece, Cyprus and Portugal received official financing (2010-2018).
+An accounting comparison: it does not attribute the fall to any policy.
+Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Seven countries with debt above 90% of GDP at end-2015: what moved their ratio in ten years
+pushes the ratio up
+pulls it down
+change in the ratio (sum of the three)
+In points of GDP cumulated over ten years
+Interest and growth
+Primary balance
+Other adjustments
+Change in the ratio
+Cyprus
+111.6 → 52.3% of GDP
+Portugal
+131.0 → 89.2% of GDP
+Greece
+179.6 → 145.4% of GDP
+Spain
+102.5 → 100.5% of GDP
+Italy
+135.0 → 136.7% of GDP
+Belgium
+105.7 → 108.1% of GDP
+France
+97.0 → 115.7% of GDP
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025; countries sorted by change in the debt ratio
+Greece, Cyprus and Portugal received official financing (2010-2018).
+An accounting comparison: it does not attribute the fall to any policy.
+Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/
+France: the observed primary balance and the one that would have stabilised the debt
+observed primary balance
+balance that would have stabilised the ratio that year, excluding other adjustments
+2020, fall in GDP: marker +6.1% 2021, GDP rebound: marker −7.3% 2025: observed −2.9%, marker +0.1%, gap 3.0 points
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, 1996-2025
+In % of GDP; stabilising balance = (implicit interest rate − nominal growth) / (1 + growth) × debt-to-GDP ratio at the end of the previous year, excluding other adjustments (stock-flow).
+An accounting marker for the year, not a target.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+France: the observed primary balance and the one that would have stabilised the debt
+2020: fall in GDP
+2021: GDP rebound
+observed primary balance
+balance that would have stabilised the ratio that year, excluding other adjustments
+In 2025, the gap between the two lines (dotted): 3.0 points of GDP.
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, 1996-2025
+In % of GDP; stabilising balance = (implicit interest rate − nominal growth) / (1 + growth) × debt-to-GDP ratio at the end of the previous year, excluding other adjustments (stock-flow).
+An accounting marker for the year, not a target.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/
+Euro area, 2016-2025: France's interest rate, growth and primary balance
+France
+other euro-area countries
+median
+Annual averages 2016-2025
+Implicit interest rate
+interest / debt, in %
+France: 1.74%
+Median: 2.10%
+Nominal GDP growth
+per year, in %
+France: 3.2%
+Median: 5.7%
+Primary balance
+in % of GDP
+France: −3.1%
+Median: −0.8%
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025
+An accounting comparison: it says neither whether the gap comes from spending or revenue, nor which adjustment would be desirable.
+Implicit rate = interest paid / debt at the end of the previous year.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Euro area, 2016-2025: France's interest rate, growth and primary balance
+France
+other euro-area countries
+median
+Annual averages 2016-2025
+Implicit interest rate
+interest / debt, in %
+France 1.74%
+median 2.10%
+Nominal GDP growth
+per year, in %
+France 3.2%
+median 5.7%
+Primary balance
+in % of GDP
+France −3.1%
+median −0.8%
+Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025
+An accounting comparison: it says neither whether the gap comes from spending or revenue, nor which adjustment would be desirable.
+Implicit rate = interest paid / debt at the end of the previous year.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/

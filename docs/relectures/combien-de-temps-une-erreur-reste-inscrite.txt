@@ -459,3 +459,95 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 91 phrase(s)
+Frise des délais fixés par les textes, sur une échelle logarithmique de six mois à quarante ans, chaque délai valant dans les conditions du tableau : une infraction n'ayant retiré qu'un point de permis, 6 mois sans nouvelle infraction entraînant un retrait de points ; tous les points, hors permis probatoire, 2 ans sans infraction entraînant un retrait de points, 3 ans si l'une des infractions est un délit ou une contravention de 4e ou 5e classe ; le retour, au plus tard dix ans après la condamnation définitive ou le paiement de l'amende forfaitaire, des points retirés pour des contraventions des quatre premières classes, même après une nouvelle infraction, n'est pas figuré ; malus d'assurance auto, après 2 années consécutives sans sinistre, coefficient ramené à 1 au plus, sans rétablir le bonus antérieur ; incident de crédit au FICP, 5 ans au plus, radiation dès le paiement intégral déclaré ; interdiction d'émettre des chèques, 5 ans, moins si la personne régularise ; assurance de prêt, antécédent de cancer ou d'hépatite C à ne plus déclarer 5 ans après la fin du protocole thérapeutique, sans rechute, pour les prêts couverts par la convention AERAS dont l'assurance prend fin avant le 71e anniversaire de l'assuré ; surendettement au FICP, la durée du plan ou des mesures, 7 ans au plus, 5 ans si le plan ou les mesures sont exécutés sans incident, 5 ans après un rétablissement personnel ou, en Alsace-Moselle, la liquidation judiciaire d'un particulier ; casier, bulletin n° 2, réhabilitation légale, sans nouvelle condamnation criminelle ou correctionnelle, dans trois cas seulement, 3 ans (amende ou jours-amende), 5 ans (condamnation unique à un emprisonnement d'un an au plus ou à une peine autre que la réclusion criminelle, la détention criminelle, l'emprisonnement, l'amende ou le jour-amende), 10 ans (condamnation unique à un emprisonnement de 10 ans au plus, ou plusieurs totalisant 5 ans au plus), délais doublés en récidive légale (6, 10 ou 20 ans), pas de réhabilitation légale au-delà de ces trois cas, ne figurent pas au bulletin n° 2 les contraventions ni un sursis devenu non avenu, sauf mesure qui l'y maintient, ni, au bout de 3 ou 5 ans, certaines peines prononcées sans sursis, les effets de la réhabilitation étant reportés en cas d'interdiction, d'incapacité ou de déchéance prononcée à titre définitif comme peine complémentaire, de suivi socio-judiciaire ou d'interdiction d'activité au contact de mineurs ; casier, bulletin n° 1, délivré à la justice et à l'administration pénitentiaire seulement, 40 ans sans nouvelle condamnation criminelle ou correctionnelle, hors faits imprescriptibles et condamnations étrangères, 3 ans pour une contravention, une dispense de peine et, sous conditions, une amende forfaitaire délictuelle ou une composition pénale, 4 ans pour une contravention dont la récidive constitue un délit.
+Couverture — La Société du premier coup
+Combien de temps dure chaque délai : de six mois à quarante ans
+Même échelle logarithmique partout :
+6 mois
+2 ans
+5 ans
+10 ans
+40 ans
+Permis : infraction à un seul point
+6 mois quand une infraction n'a retiré qu'un point, sans nouvelle infraction entraînant un retrait de points
+Permis : tous les points rendus
+2 ans sans infraction entraînant un retrait de points ; 3 ans si l'une des infractions est un délit ou une contravention de 4ᵉ ou 5ᵉ classe ; hors permis probatoire
+Malus d'assurance auto
+2 années consécutives sans sinistre : coefficient ramené à 1 au plus, sans rétablir le bonus antérieur
+Incident de crédit (FICP)
+5 ans au plus ; radiation dès le paiement intégral déclaré
+Interdiction d'émettre des chèques
+5 ans, moins si la personne régularise
+6 mois
+2 ans
+5 ans
+10 ans
+40 ans
+Assurance de prêt : cancer ou hépatite C
+antécédent à ne plus déclarer 5 ans après la fin du protocole thérapeutique, sans rechute ; prêts couverts par la convention AERAS, assurance prenant fin avant le 71ᵉ anniversaire
+Surendettement (FICP)
+la durée du plan ou des mesures, 7 ans au plus ; 5 ans si le plan ou les mesures sont exécutés sans incident ; 5 ans après un rétablissement personnel ou, en Alsace-Moselle, la liquidation judiciaire d'un particulier
+6 mois
+2 ans
+5 ans
+10 ans
+40 ans
+Casier, bulletin n° 2 (réhabilitation)
+en récidive :
+points creux : en récidive légale, délais doublés (6 ans au lieu de 3, 10 au lieu de 5, 20 au lieu de 10) ; réhabilitation légale, sans nouvelle condamnation criminelle ou correctionnelle, dans trois cas seulement : 3 ans (amende ou jours-amende), 5 ans (condamnation unique à un emprisonnement d'un an au plus ou à une peine autre que la réclusion criminelle, la détention criminelle, l'emprisonnement, l'amende ou le jour-amende), 10 ans (condamnation unique à un emprisonnement de 10 ans au plus, ou plusieurs totalisant 5 ans au plus) ; pas de réhabilitation légale au-delà de ces trois cas ; ne figurent pas au bulletin n° 2 les contraventions, ni un sursis devenu non avenu, sauf mesure qui l'y maintient, ni, au bout de 3 ou 5 ans, certaines peines prononcées sans sursis
+Casier, bulletin n° 1 (aucun employeur)
+40 ans sans nouvelle condamnation criminelle ou correctionnelle, hors faits imprescriptibles et condamnations étrangères ; 3 ans pour une contravention, une dispense de peine et, sous conditions, une amende forfaitaire délictuelle ou une composition pénale ; 4 ans pour une contravention dont la récidive constitue un délit
+6 mois
+2 ans
+5 ans
+10 ans
+40 ans
+Source : tableau et texte de la page (droit en vigueur au 1er novembre 2026), établis d'après les textes qu'elle cite (code monétaire et financier, code de la consommation, code de commerce, arrêté du 26 octobre 2010 relatif au FICP, code pénal et code de procédure pénale, code de la route, code des assurances, code de la santé publique, convention AERAS).
+Échelle logarithmique.
+Point plein : délai ou durée maximale ; point creux : délai du bulletin n° 2 doublé en récidive ; non figuré : le retour, au plus tard 10 ans après, des points de permis retirés pour des contraventions des quatre premières classes, même après une nouvelle infraction.
+Chaque délai s'écoule sans démarche et vaut dans les conditions du tableau ; les délais ne courent pas tous du même point de départ.
+Certains s'abrègent : démarche de la personne (stage de récupération de points, une fois par an ; régularisation d'un chèque ; justification du règlement de toutes les dettes d'un plan ou d'un jugement de surendettement ; requête en exclusion du bulletin n° 2, sauf exceptions), déclaration d'un tiers (paiement déclaré par l'établissement), délais plus courts que la convention AERAS peut fixer pour certaines pathologies.
+Les effets de la réhabilitation sont reportés en cas d'interdiction, d'incapacité ou de déchéance prononcée à titre définitif comme peine complémentaire, de suivi socio-judiciaire ou d'interdiction d'activité au contact de mineurs.
+Figure Stéphane Lalut, CC BY 4.0, stephane-lalut.com
+Combien de temps dure chaque délai : de six mois à quarante ans
+Échelle logarithmique :
+6 mois
+6 mois
+1 an
+1 an
+2 ans
+2 ans
+5 ans
+5 ans
+10 ans
+10 ans
+20 ans
+20 ans
+40 ans
+40 ans
+Permis : infraction à un seul point
+6 mois quand une infraction n'a retiré qu'un point, sans nouvelle infraction entraînant un retrait de points
+Permis : tous les points rendus
+2 ans sans infraction entraînant un retrait de points ; 3 ans si l'une des infractions est un délit ou une contravention de 4ᵉ ou 5ᵉ classe ; hors permis probatoire
+Malus d'assurance auto
+2 années consécutives sans sinistre : coefficient ramené à 1 au plus, sans rétablir le bonus antérieur
+Incident de crédit (FICP)
+5 ans au plus ; radiation dès le paiement intégral déclaré
+Interdiction d'émettre des chèques
+5 ans, moins si la personne régularise
+Assurance de prêt : cancer ou hépatite C
+antécédent à ne plus déclarer 5 ans après la fin du protocole thérapeutique, sans rechute ; prêts couverts par la convention AERAS, assurance prenant fin avant le 71ᵉ anniversaire
+Surendettement (FICP)
+la durée du plan ou des mesures, 7 ans au plus ; 5 ans si le plan ou les mesures sont exécutés sans incident ; 5 ans après un rétablissement personnel ou, en Alsace-Moselle, la liquidation judiciaire d'un particulier
+Casier, bulletin n° 2 (réhabilitation)
+points creux : en récidive légale, délais doublés (6 ans au lieu de 3, 10 au lieu de 5, 20 au lieu de 10) ; réhabilitation légale, sans nouvelle condamnation criminelle ou correctionnelle, dans trois cas seulement : 3 ans (amende ou jours-amende), 5 ans (condamnation unique à un emprisonnement d'un an au plus ou à une peine autre que la réclusion criminelle, la détention criminelle, l'emprisonnement, l'amende ou le jour-amende), 10 ans (condamnation unique à un emprisonnement de 10 ans au plus, ou plusieurs totalisant 5 ans au plus) ; pas de réhabilitation légale au-delà de ces trois cas ; ne figurent pas au bulletin n° 2 les contraventions, ni un sursis devenu non avenu, sauf mesure qui l'y maintient, ni, au bout de 3 ou 5 ans, certaines peines prononcées sans sursis
+Casier, bulletin n° 1 (aucun employeur)
+40 ans sans nouvelle condamnation criminelle ou correctionnelle, hors faits imprescriptibles et condamnations étrangères ; 3 ans pour une contravention, une dispense de peine et, sous conditions, une amende forfaitaire délictuelle ou une composition pénale ; 4 ans pour une contravention dont la récidive constitue un délit
+Source : tableau et texte de la page (droit en vigueur au 1er novembre 2026), établis d'après les textes qu'elle cite (code monétaire et financier, code de la consommation, code de commerce, arrêté du 26 octobre 2010 relatif au FICP, code pénal et code de procédure pénale, code de la route, code des assurances, code de la santé publique, convention AERAS).
+Échelle logarithmique.
+Point plein : délai ou durée maximale ; point creux : délai du bulletin n° 2 doublé en récidive ; non figuré : le retour, au plus tard 10 ans après, des points de permis retirés pour des contraventions des quatre premières classes, même après une nouvelle infraction.
+Chaque délai s'écoule sans démarche et vaut dans les conditions du tableau ; les délais ne courent pas tous du même point de départ.
+Certains s'abrègent : démarche de la personne (stage de récupération de points, une fois par an ; régularisation d'un chèque ; justification du règlement de toutes les dettes d'un plan ou d'un jugement de surendettement ; requête en exclusion du bulletin n° 2, sauf exceptions), déclaration d'un tiers (paiement déclaré par l'établissement), délais plus courts que la convention AERAS peut fixer pour certaines pathologies.
+Les effets de la réhabilitation sont reportés en cas d'interdiction, d'incapacité ou de déchéance prononcée à titre définitif comme peine complémentaire, de suivi socio-judiciaire ou d'interdiction d'activité au contact de mineurs.
+Figure Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/combien-de-temps-une-erreur-reste-inscrite/

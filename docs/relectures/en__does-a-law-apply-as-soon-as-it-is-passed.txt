@@ -618,3 +618,163 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 10 phrase(s)
+Laws promulgated in each session, excluding treaties, and their administrative status as at 5 October 2026, according to the barometer of the application of laws.
+In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black line shows half of the session’s laws.
+For 2024-2025, the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report: the gap is shown in dark grey.
+Implementation rates of laws, as published by the French Senate.
+The open circle marks the 2019-2020 figure given by the next year’s report.
+60% (next year’s report; variant not established)
+Status at the reading date: neither a historical rate nor a measure of efficiency.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
+Black line: half of the laws.
+The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 148 phrase(s)
+Horizontal bars, one per session from 2017-2018 to 2024-2025: laws waiting for at least one measure, laws that have received all their measures, laws classified as having no measure to take, a law with no schedule.
+Every session has laws still waiting, including the oldest.
+The values are in the table below the figure.
+Horizontal bars, one per session of the law, from 2017-2018 to 2024-2025: measures with an identified published instrument, pending, classified as “not applicable”, with an incomplete status.
+A pending share remains in every session, including the oldest.
+The values are in the table below the figure.
+Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently, laws that neither source classifies as directly applicable; a mark shows half of each session's laws.
+In 2018-2019, directly applicable and divergent laws together exceed half.
+The values are in the table below the figure.
+Points by session from 2002-2003 to 2024-2025, grouped in segments separated by changes of definition.
+The first segment, from 2002-2003 to 2008-2009, lies well below the following ones.
+The values, their document and their definition are in the table below the figure.
+Laws promulgated in France from Oct.
+2017 to Sept.
+2025: still waiting for a measure?
+Implementing measures of French laws, by session of the law
+Laws classified as directly applicable by two sources
+The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
+Laws promulgated in France from Oct.
+2017 to Sept.
+2025: still waiting for a measure?
+number of laws per session; administrative statuses as at 5 October 2026
+at least one measure pending
+all measures taken
+no measure to take
+no schedule
+8 pending out of 41 laws
+13 pending out of 49 laws
+13 pending out of 43 laws
+21 pending out of 51 laws
+18 pending out of 64 laws
+15 pending out of 44 laws
+21 pending out of 51 laws
+21 pending out of 56 laws
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Statuses from the barometer's labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Laws promulgated in France from Oct.
+2017 to Sept.
+2025: still waiting for a measure?
+number of laws per session; administrative statuses as at 5 October 2026
+at least one measure pending
+all measures taken
+no measure to take
+no schedule
+8 pending out of 41 laws
+13 pending out of 49 laws
+13 pending out of 43 laws
+21 pending out of 51 laws
+18 pending out of 64 laws
+15 pending out of 44 laws
+21 pending out of 51 laws
+21 pending out of 56 laws
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Statuses from the barometer's labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
+Implementing measures of
+French laws, by session of the law
+number of measures listed and their status at 5 October 2026
+identified published instrument
+pending
+classified as “not applicable”
+incomplete status
+18 pending out of 556 measures
+47 pending out of 933 measures
+63 pending out of 680 measures
+90 pending out of 777 measures
+75 pending out of 652 measures
+62 pending out of 549 measures
+93 pending out of 730 measures
+119 pending out of 521 measures
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Measures of the laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Status at the reading date: neither a historical rate nor a measure of efficiency.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Implementing measures of French laws, by session of the law
+number of measures listed and their status at 5 October 2026
+identified published instrument
+pending
+classified as “not applicable”
+incomplete status
+18 pending
+47 pending
+63 pending
+90 pending
+75 pending
+62 pending
+93 pending
+119 pending
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Measures of the laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Status at the reading date: neither a historical rate nor a measure of efficiency.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
+Laws classified as directly applicable by two sources
+number of laws promulgated, excluding treaties; black line: half of the session's laws
+directly applicable (both sources)
+divergent classification
+not direct for either source
+11 direct, 3 divergent, out of 41
+22 direct, 3 divergent, out of 49
+15 direct, 1 divergent, out of 43
+17 direct, 3 divergent, out of 51
+15 direct, 9 divergent, out of 64
+10 direct, 1 divergent, out of 44
+21 direct, 0 divergent, out of 51
+19 direct, 6 divergent, out of 56
+Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws
+Grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
+Black line: half of the laws.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Laws classified as directly applicable by two sources
+number of laws promulgated, excluding treaties; black line: half of the session's laws
+directly applicable (both sources)
+divergent classification
+not direct for either source
+41 laws
+49 laws
+43 laws
+51 laws
+64 laws
+44 laws
+51 laws
+56 laws
+Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws
+Grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
+Black line: half of the laws.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
+The implementation rate of laws as published by the
+French Senate, 2002-2003 to 2024-2025
+in % of expected measures; six successive definitions, alternating backgrounds: segments cannot be compared with one another
+1 to 6: segments; open circle: 2019-2020 according to the next year's report
+French Senate, annual reports on the application of laws, 2003-2026 (rates as published, page cited in the table)
+Six successive definitions: do not join the segments.
+Two values for one session and a change of definition are two distinct facts.
+2009-2010 not shown: cut-off date of the rate not established.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
+in % of expected measures; six successive definitions, alternating backgrounds: segments cannot be compared with one another
+1 to 6: segments (definitions in the table); open circle: 2019-2020 according to the next year's report
+French Senate, annual reports on the application of laws, 2003-2026 (rates as published, page cited in the table)
+Six successive definitions: do not join the segments.
+Two values for one session and a change of definition are two distinct facts.
+2009-2010 not shown: cut-off date of the rate not established.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/

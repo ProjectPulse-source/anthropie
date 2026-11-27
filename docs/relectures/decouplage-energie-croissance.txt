@@ -194,3 +194,46 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 42 phrase(s)
+Décomposition comptable de la variation de la consommation d'énergie primaire de 2000 à 2024, en % de la consommation de 2000, avec un PIB en parité de pouvoir d'achat.
+Monde : effet de la population +35,6 % (population : +32,4 %), effet du PIB par habitant +65,0 % (PIB par habitant : +67,0 %), effet de l'intensité énergétique −42,6 % (énergie par unité de PIB : −28,5 %), variation de la consommation +57,9 %.
+Union européenne : effet de la population +4,6 % (population : +5,1 %), effet du PIB par habitant +27,6 % (PIB par habitant : +35,6 %), effet de l'intensité énergétique −50,1 % (énergie par unité de PIB : −42,4 %), variation de la consommation −17,9 %.
+Couverture — ANTHROPIE – Ordre ici.
+Dette ailleurs
+Consommation d'énergie, 2000-2024 : décomposition comptable de la variation
+Énergie, 2000-2024 : décomposition comptable de la variation de la consommation
+effets et variation, en % de la consommation de 2000
+Monde
+Effet de la population (population : +32,4 %)
+Effet du PIB par habitant (PIB par habitant : +67,0 %)
+Effet de l'intensité énergétique (énergie par unité de PIB : −28,5 %)
+Variation de la consommation
+Union européenne (27 pays)
+Effet de la population (population : +5,1 %)
+Effet du PIB par habitant (PIB par habitant : +35,6 %)
+Effet de l'intensité énergétique (énergie par unité de PIB : −42,4 %)
+Variation de la consommation
+EIA, données internationales (énergie, PIB en parité de pouvoir d'achat à prix constants, population)
+Énergie primaire consommée sur le territoire (énergie incorporée dans les biens importés non comptée) ; électricité hydraulique et éolienne comptée à son contenu électrique, nucléaire à la chaleur produite.
+L'effet de l'intensité mêle efficacité, structure de l'économie et effet de ces conventions.
+Décomposition comptable (indice de Divisia, PIB en parité de pouvoir d'achat) : ses termes ne mesurent ni des causes ni ce qu'on aurait consommé sans la baisse de l'intensité.
+Effets arrondis au dixième : leur somme peut s'écarter du total de 0,1 point.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Consommation d'énergie, 2000-2024 : décomposition comptable de la variation
+effets et variation, en % de la consommation de 2000
+Monde
+Effet de la population (population : +32,4 %)
+Effet du PIB par habitant (PIB par habitant : +67,0 %)
+Effet de l'intensité énergétique (énergie par unité de PIB : −28,5 %)
+Variation de la consommation
+Union européenne (27 pays)
+Effet de la population (population : +5,1 %)
+Effet du PIB par habitant (PIB par habitant : +35,6 %)
+Effet de l'intensité énergétique (énergie par unité de PIB : −42,4 %)
+Variation de la consommation
+EIA, données internationales (énergie, PIB en parité de pouvoir d'achat à prix constants, population)
+Énergie primaire consommée sur le territoire (énergie incorporée dans les biens importés non comptée) ; électricité hydraulique et éolienne comptée à son contenu électrique, nucléaire à la chaleur produite.
+L'effet de l'intensité mêle efficacité, structure de l'économie et effet de ces conventions.
+Décomposition comptable (indice de Divisia, PIB en parité de pouvoir d'achat) : ses termes ne mesurent ni des causes ni ce qu'on aurait consommé sans la baisse de l'intensité.
+Effets arrondis au dixième : leur somme peut s'écarter du total de 0,1 point.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/decouplage-energie-croissance/

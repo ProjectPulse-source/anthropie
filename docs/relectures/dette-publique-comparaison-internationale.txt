@@ -673,3 +673,457 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
+Sans nom faute de place : Lettonie.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 451 phrase(s)
+Nuage de points : en abscisse la dette rapportée au PIB, en ordonnée les intérêts en pourcentage des recettes publiques, pour les pays de l'Union européenne dont Eurostat publie les recettes.
+Les pays de la zone euro, en ronds bleus, s'alignent le long d'une droite peu pentue ; les pays hors zone euro, en carrés orange, Hongrie, Roumanie et Pologne en tête, se situent bien au-dessus pour une dette comparable.
+Nuage de points : en abscisse l'inflation moyenne des trois années précédentes, en ordonnée le taux implicite de la dette.
+Les pays hors zone euro à forte inflation, Roumanie, Hongrie, Pologne, paient le plus cher ; les pays baltes, en zone euro, ont connu une forte inflation sans payer autant ; la Suède paie comme l'Allemagne.
+Agrandissement de la zone en tirets du nuage de points précédent, mêmes axes et mêmes données : chaque pays qui s'y trouve est nommé.
+Courbes des écarts de taux à 10 ans avec l'Allemagne, de 1995 à la dernière année de la série, pour la Grèce, l'Italie, le Portugal et la France, membres de la zone euro, et pour la Suède et la Hongrie, restées en dehors.
+Avant 1999, tous les écarts fondent, Suède comprise ; en 2010-2013, ceux des membres fragiles explosent, la Grèce sortant du cadre ; ils se resserrent ensuite.
+Sur la dernière année, le rendement suédois est sous l'allemand, le hongrois bien au-dessus.
+Nuage de points : en abscisse la part de la dette qui arrive à échéance dans l'année, en ordonnée l'écart entre le rendement à 10 ans et le taux implicite du stock.
+La France se situe parmi les pays où le rendement de marché dépasse le plus le taux implicite ; la Suède et le Portugal ont une part bien plus grande de leur dette à un an au plus ; au Danemark, le rendement à 10 ans est inférieur au taux implicite.
+Barres horizontales de la dette publique en pourcentage du PIB, fin de l'année, pour les 27 pays de l'Union européenne, de la Grèce, la plus endettée, à l'Estonie ; la France est troisième.
+Couverture — Dette Publique : Qui paie vraiment ?
+Même dette, coût différent : 26 pays de l'UE en 2025
+Prix de la dette et inflation récente : l'Europe en 2025
+Zone dense agrandie : inflation de 3,5 à 7,0 %
+Pression de refinancement : échéances et écart de taux, 2025
+Le stock : dette publique en % du PIB, fin 2025
+Trente ans d'écarts de taux avec l'Allemagne, 1995-2025
+Vue d'ensemble du dossier : les six questions et les prolongements
+Année des données Eurostat comparées sur cette page — c'est le millésime des DONNÉES, non la date de relecture du texte
+recettes de 2025 non publiées par Eurostat
+recettes de 2025 non publiées par Eurostat
+Même dette, coût différent : l'UE en 2025
+zone euro
+hors zone euro
+Intérêts en % des recettes
+Hongrie
+Hongrie
+Slovénie
+Slovénie
+France
+France
+Italie
+Italie
+Grèce
+Grèce
+Roumanie
+Roumanie
+Allemagne
+Allemagne
+Espagne
+Espagne
+Portugal
+Portugal
+Pologne
+Pologne
+Finlande
+Finlande
+Suède
+Suède
+Tchéquie
+Tchéquie
+Slovaquie
+Slovaquie
+Malte
+Malte
+Estonie
+Estonie
+Stock : dette fin 2024 / PIB 2025
+Intérêts en % des recettes, 2025
+Hongrie
+Slovénie
+France
+Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025 ; administrations publiques S.13, monnaie nationale
+Pointillés : la paire de faux jumeaux au plus grand écart d'intérêts rapportés aux recettes (plus proche voisin en stock, écart inférieur à 10 points).
+Sans nom faute de place : Belgique et Pays-Bas et Autriche et Bulgarie et Croatie et Lituanie et Lettonie et Irlande et Chypre et Luxembourg.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Même dette, coût différent : 26 pays de l'UE en 2025
+zone euro
+hors zone euro
+intérêts en % des recettes publiques
+stock : dette fin 2024 rapportée au PIB 2025
+Belgique
+Belgique
+Bulgarie
+Bulgarie
+Allemagne
+Allemagne
+Estonie
+Estonie
+Grèce
+Grèce
+Espagne
+Espagne
+France
+France
+Croatie
+Croatie
+Italie
+Italie
+Luxembourg
+Luxembourg
+Hongrie
+Hongrie
+Autriche
+Autriche
+Pologne
+Pologne
+Portugal
+Portugal
+Roumanie
+Roumanie
+Slovénie
+Slovénie
+Suède
+Suède
+Tchéquie
+Tchéquie
+Pays-Bas
+Pays-Bas
+Finlande
+Finlande
+Slovaquie
+Slovaquie
+Malte
+Malte
+Irlande
+Irlande
+Lituanie
+Lituanie
+Chypre
+Chypre
+Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025 ; administrations publiques S.13, monnaie nationale
+Pointillés : faux jumeaux (plus proche voisin en stock, écart inférieur à 10 points, trois plus grands écarts d'intérêts rapportés aux recettes).
+Sans nom faute de place : Lettonie.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/
+Prix de la dette et inflation récente, 2025
+zone euro
+hors zone euro
+Taux implicite du stock
+Hongrie
+Hongrie
+Roumanie
+Roumanie
+Pologne
+Pologne
+Estonie
+Estonie
+Bulgarie
+Bulgarie
+Tchéquie
+Tchéquie
+Lituanie
+Lituanie
+Croatie
+Croatie
+Inflation moyenne des trois années précédentes (IPCH)
+Taux implicite, 2025
+Hongrie
+France
+Allemagne
+Suède
+Eurostat prc_hicp_aind (IPCH), gov_10a_main, gov_10dd_edpt1, 2025
+Relation descriptive sur une année, non causale.
+Cadre en tirets : zone agrandie ensuite.
+Sans nom faute de place : Slovaquie et Lettonie.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Prix de la dette et inflation récente : l'Europe en 2025
+zone euro
+hors zone euro
+taux implicite : intérêts 2025 / dette fin 2024
+inflation moyenne 2022-2024 (IPCH)
+Bulgarie
+Bulgarie
+Tchéquie
+Tchéquie
+Estonie
+Estonie
+France
+France
+Croatie
+Croatie
+Lettonie
+Lettonie
+Lituanie
+Lituanie
+Hongrie
+Hongrie
+Pologne
+Pologne
+Roumanie
+Roumanie
+Slovaquie
+Slovaquie
+Italie
+Italie
+Allemagne
+Allemagne
+Suède
+Suède
+Luxembourg
+Luxembourg
+Irlande
+Irlande
+Eurostat prc_hicp_aind (IPCH), gov_10a_main, gov_10dd_edpt1, 2025
+Relation descriptive sur une année, non causale.
+Cadre en tirets : zone agrandie dans le graphique suivant.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/
+Zone dense agrandie, 2025 : inflation de 3,5 à 7,0 %
+zone euro
+hors zone euro
+Taux implicite du stock
+France
+France
+Autriche
+Autriche
+Pays-Bas
+Pays-Bas
+Slovénie
+Slovénie
+Allemagne
+Allemagne
+Belgique
+Belgique
+Grèce
+Grèce
+Portugal
+Portugal
+Suède
+Suède
+Italie
+Italie
+Espagne
+Espagne
+Irlande
+Irlande
+Chypre
+Chypre
+Malte
+Malte
+Luxembourg
+Luxembourg
+Finlande
+Finlande
+Inflation moyenne des trois années précédentes (IPCH)
+Taux implicite, 2025
+Italie
+France
+Allemagne
+Suède
+Eurostat prc_hicp_aind (IPCH), gov_10a_main, gov_10dd_edpt1, 2025
+Mêmes données que le graphique précédent, échelles agrandies.
+Relation descriptive, non causale.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Zone dense agrandie : inflation de 3,5 à 7,0 %
+zone euro
+hors zone euro
+taux implicite : intérêts 2025 / dette fin 2024
+inflation moyenne 2022-2024 (IPCH)
+Belgique
+Belgique
+Allemagne
+Allemagne
+Irlande
+Irlande
+Grèce
+Grèce
+Espagne
+Espagne
+France
+France
+Italie
+Italie
+Chypre
+Chypre
+Luxembourg
+Luxembourg
+Malte
+Malte
+Pays-Bas
+Pays-Bas
+Autriche
+Autriche
+Portugal
+Portugal
+Slovénie
+Slovénie
+Finlande
+Finlande
+Suède
+Suède
+Eurostat prc_hicp_aind (IPCH), gov_10a_main, gov_10dd_edpt1, 2025
+Mêmes données que le graphique précédent, échelles agrandies.
+Relation descriptive, non causale.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/
+Trente ans d'écarts de taux avec l'Allemagne
+zone euro
+hors zone euro
+Écart à 10 ans avec l'Allemagne, en points · Grèce hors échelle en 2010-2013
+Grèce : 21,0 points en 2012
+avant l'euro
+en 2025 :
+Hongrie
+4,35 pt
+Italie
+1,00 pt
+Grèce
+0,78 pt
+France
+0,76 pt
+Suède
+−0,15 pt
+Eurostat irt_lt_mcby_a (rendements de convergence à 10 ans des emprunts d'État)
+Taux de marché à 10 ans, non le taux implicite.
+Comparateurs, non groupe de contrôle.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Trente ans d'écarts de taux avec l'Allemagne, 1995-2025
+zone euro
+hors zone euro
+avant l'euro
+écart de rendement à 10 ans avec l'Allemagne, en points
+Hongrie 4,35
+Italie 1,00
+Grèce 0,78
+France 0,76
+Portugal 0,48
+Suède −0,15
+Grèce : 21,0 points en 2012 ; ▲ hors échelle
+Grèce : 21,0 points en 2012 ; ▲ hors échelle
+Eurostat irt_lt_mcby_a (rendements de convergence à 10 ans des emprunts d'État)
+Taux de marché à 10 ans, non le taux implicite du stock.
+Comparateurs, non groupe de contrôle.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/
+Pression de refinancement, 2025
+zone euro
+hors zone euro
+Rendement à 10 ans − taux implicite
+−1,0 pt
+−0,5 pt
+0,0 pt
+0,5 pt
+1,0 pt
+1,5 pt
+2,0 pt
+France 1,36 pt
+France 1,36 pt
+Danemark
+Danemark
+Suède
+Suède
+Portugal
+Portugal
+Part de la dette à un an au plus
+Eurostat gov_10dd_ggd (dette par échéance résiduelle), irt_lt_mcby_a (taux à 10 ans), 2025
+Repère, non prévision.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Pression de refinancement : échéances et écart de taux, 2025
+zone euro
+hors zone euro
+−0,5 pt
+0,0 pt
+0,5 pt
+1,0 pt
+1,5 pt
+2,0 pt
+écart rendement à 10 ans − taux implicite du stock, en points
+part de la dette à échéance résiduelle d'un an au plus
+Bulgarie
+Bulgarie
+Allemagne
+Allemagne
+Irlande
+Irlande
+Grèce
+Grèce
+France
+France
+Italie
+Italie
+Luxembourg
+Luxembourg
+Hongrie
+Hongrie
+Portugal
+Portugal
+Roumanie
+Roumanie
+Suède
+Suède
+Danemark
+Danemark
+Eurostat gov_10dd_ggd (dette par échéance résiduelle), irt_lt_mcby_a (taux à 10 ans), 2025
+Rendement de convergence à 10 ans, non le coût de toutes les émissions nouvelles.
+Repère, non prévision.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/
+Dette publique en % du PIB, fin 2025
+zone euro
+hors zone euro
+Grèce
+Italie
+France
+Belgique
+Espagne
+Portugal
+Finlande
+Autriche
+Hongrie
+Slovénie
+Allemagne
+Slovaquie
+Pologne
+Roumanie
+Croatie
+Chypre
+Malte
+Lettonie
+Pays-Bas
+Tchéquie
+Lituanie
+Suède
+Irlande
+Bulgarie
+Danemark
+Luxembourg
+Estonie
+Eurostat gov_10dd_edpt1, dette de Maastricht, fin 2025
+Stock brut, sans les actifs publics ni les engagements hors dette.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Le stock : dette publique en % du PIB, fin 2025
+zone euro
+hors zone euro
+Grèce
+Italie
+France
+Belgique
+Espagne
+Portugal
+Finlande
+Autriche
+Hongrie
+Slovénie
+Allemagne
+Slovaquie
+Pologne
+Roumanie
+Croatie
+Chypre
+Malte
+Lettonie
+Pays-Bas
+Tchéquie
+Lituanie
+Suède
+Irlande
+Bulgarie
+Danemark
+Luxembourg
+Estonie
+Eurostat gov_10dd_edpt1, dette de Maastricht, fin 2025
+Stock brut, sans les actifs publics ni les engagements hors dette (retraites).
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/

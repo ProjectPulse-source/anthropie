@@ -490,3 +490,386 @@ LinkedIn
 X
 Email
 Copy link
+# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 9 phrase(s)
+It is neither a forecast nor a measure under consideration: no behavioural response and no feedback effect enter it.
+INSEE, distributional national accounts, table CND.101 (standard-of-living twentieths, 2020-2023, base 2020); 2023 vintage.
+In twentieths.
+With the population split into twenty groups instead of ten, the minimum still falls in the D7-D8 zone: in the 14th or 15th twentieth depending on the year.
+Finally, the first-decile point is excluded for the tax decision: income tax of the first twentieth makes up 60% of the item there while the neighbouring twentieths are at zero, an atypical cell in the source.
+Refinancing, for its part, rolls over maturing debt at current rates: it can lighten or increase the burden, without designating who will bear it.
+An accounting profile: the same €10 billion adjustment distributed in proportion to what each decile already pays or receives, according to INSEE, with no behavioural response or feedback effects.
+Refinancing rolls over maturing debt at current rates: it can lighten or increase the burden, and on its own it does not identify who will bear it.
+Exposure to the same adjustment: INSEE, distributional national accounts, table CND.101, twentieths of usual standard of living, 2020-2023, base 2020, released as experimental statistics; the author’s calculation, with robustness tests published with the data.
+# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 372 phrase(s)
+Two panels.
+Above, three curves by standard-of-living decile: the cut in education spending starts very high in the first decile and falls steeply; the tax rise does the opposite and climbs in the top decile; pensions stay almost flat.
+Below, bars showing the ratio between the heaviest and the lightest decision for each decile: high at both ends, lowest in D7-D8.
+Two separate panels of horizontal bars.
+Above, public debt by borrowing government subsector, at nominal value: central government far ahead.
+Below, holders of central-government marketable securities, at market value: non-residents ahead.
+Bars by standard-of-living decile, in 2023.
+Above zero, transfers received, at a similar level from one decile to the next; below zero, taxes and contributions, which rise steeply from the first to the top decile.
+Two panels.
+Above, the balance of public transfers by standard-of-living decile, defined as what the group pays in minus what it receives: negative, hence net beneficiary, for the first deciles, positive, hence net contributor, for the last ones, very strongly so for the top decile.
+Below, the share of people who are net beneficiaries, falling from the first to the top decile.
+Bars by household age group, in 2023: transfers received rise with age, moderately up to 64 then very sharply for households aged 65 or over; taxes and contributions paid rise up to the 50-64 group, then drop for the oldest group.
+Diagram without quantities: the burden of the debt and its distribution lead, through arrows of equal thickness, to four mechanisms grouped into three families — ordinary budget adjustment (taxes and contributions, spending and benefits), unanticipated inflation, a price effect not decided alone, and restructuring, an extreme case; refinancing rolls over maturing debt at current rates; alongside, what the debt financed.
+Two-part diagram.
+The path of a bond: the Agence France Trésor sells government bonds to primary dealers, who keep them or resell them to investors; from 2015 to 2022 (net purchases), the Banque de France bought some on that market, never from the State itself, paying with reserves credited to the seller's bank.
+Interest paid each year: the State pays it to every holder, the Banque de France included; the Banque de France pays the ECB deposit rate on reserves placed in its deposit facility and, since June 2026, on excess reserves that banks with access to it leave on current accounts, and passes profits on to the State depending on its results.
+Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
+Who borrows?
+Who holds French government securities?
+Taxes and contributions, and public transfers, by standard-of-living decile, 2023
+Net contributors and net beneficiaries by decile, 2023
+Taxes and contributions, and public transfers, by household age, 2023
+The same €10 billion adjustment: who would bear it, depending on the decision taken?
+Through which channels can the burden be distributed?
+Overview of the dossier: the six questions and the further topics
+Last editorial update of this page.
+Data vintages are given next to each figure.
+The same €10 billion adjustment: who would bear it, depending on the decision taken?
+A · Amount allocated, as a % of the decile's disposable income
+Pro rata to existing amounts, 2023
+D1
+D5
+D10
+Taxes on income and wealth in D10:
+Education spending in D10:
+Retirement pensions by decile:
+0.43 to 0.78%
+○ D1 tax point excluded (reason below)
+B · How much the choice changes what the same decile bears
+Heaviest decision ÷ lightest · 1: no gap
+D1
+D7
+D8
+D10
+D7-D8: where the choice of lever changes the decile's average exposure least
+Insee, distributional national accounts, table CND.101, 2023 vintage
+D1 tax point excluded: income tax of the first twentieth is atypical there; D1 carries “≥”, a lower bound computed on two levers.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+The same €10 billion adjustment: who would bear it, depending on the decision taken?
+A · Amount allocated to the group, as a % of its net disposable income
+Adjustment allocated pro rata to the existing amounts of each item · standard-of-living deciles, 2023
+Decisions compared: taxes on income and wealth · retirement pensions · education spending
+point excluded
+Taxes 1.14% in D10
+Pensions 0.43% in D10
+Education 0.21% in D10
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+← least well-off 10%
+best-off 10% →
+B · How much the choice of decision changes what the same group bears
+Ratio of the heaviest to the lightest decision for this group · base 1: no gap
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+D7-D8: minimum dispersion across the three levers where the lever changes the decile's average exposure least
+Insee, distributional national accounts, table CND.101 (2023 vintage, base 2020) · France, standard-of-living deciles
+A cut in a valued public service is not a loss of cash income.
+D1 carries “≥”: the gap there is computed on the two levers kept — a lower bound, which a third point could only raise.
+The trough lies in D7 or D8 in all four vintages 2020-2023, and in the same zone with three measures of dispersion.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+Who borrows?
+Who holds French government securities?
+A · Who borrows?
+Debt by level of government, end of June 2026
+Nominal value, € billion
+Central government
+€2,942bn · 82%
+Social security funds
+€309bn · 9%
+Local government
+€275bn · 8%
+Other central bodies
+€69bn · 2%
+B · Who holds central-government marketable securities?
+Q2 2026
+Market value · by the holder's residence, not nationality
+Non-residents
+Other resident holders *
+Resident banks
+Resident insurers
+Resident funds (UCITS)
+* including the Banque de France, which the AFT chart used here does not single out.
+Two separate scopes.
+Rounded shares: they may not sum to 100.
+Holding securities does not measure the final burden.
+Compiled by Stéphane Lalut, CC BY 4.0, except AFT values · stephane-lalut.com
+Who borrows?
+Who holds French government securities?
+Two questions, two scopes
+A · Who borrows?
+Contribution of each level of government to public debt, end of June 2026
+Nominal value, in billion euros · total €3,595.5bn
+Central government
+€2,942bn · 82%
+Social security funds
+€309bn · 9%
+Local government
+€275bn · 8%
+Other central bodies
+€69bn · 2%
+B · Who holds central-government marketable securities?
+Q2 2026
+Market value, in % · classified by the holder's residence, not by nationality
+Non-residents
+Other resident holders *
+Resident banks
+Resident insurers
+Resident funds (UCITS)
+* including the Banque de France (Eurosystem programmes), which the AFT chart used here does not single out.
+Two separate scopes.
+A: nominal value; B: market value.
+Rounded shares: they may not sum to 100.
+Holding securities does not measure the final burden.
+Compiled by Stéphane Lalut, CC BY 4.0, except Agence France Trésor values · stephane-lalut.com/en/who-really-pays-public-debt/
+Taxes and contributions, and public transfers, by standard-of-living decile, 2023
+€ thousand per consumption unit (CU)
+Taxes and contributions paid (left)
+Cash benefits received (right)
+Valued public services received
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+D1: least well-off 10% · D10: best-off 10%
+D1
+receives 27.1 · pays 6.4
+D10
+receives 31.4 · pays 89.8
+Insee, distributional national accounts 2023 (Insee Analyses no.
+118, figure 1c)
+Imputation conventions; does not measure the incidence of the debt.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Taxes and contributions, and public transfers, by standard-of-living decile, 2023, € thousand per CU
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+In-kind transfers valued public services
+Benefits in cash
+Taxes and contributions taxes, social contributions
+Above the bars: total transfers received
+← least well-off 10%
+best-off 10% →
+Insee, distributional national accounts 2023 (Insee Analyses no.
+118, 16 April 2026, figure 1c) · France, euros per CU
+Distribution based on imputation conventions; does not measure the specific incidence of the debt.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+By decile, 2023
+Average, € thousand per CU · negative: net beneficiary
+receives more than it pays in (left)
+pays in more than it receives (right)
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+D1
+receives 20.8 more
+D10
+pays in 58.4 more
+B · Share of people who are net beneficiaries
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+Insee, distributional national accounts 2023 (Insee Analyses no.
+118, figure 2a)
+Averages per CU, the balance of one year; pensions and valued public services included.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Who pays in more than they receive?
+Balance of public transfers by standard-of-living decile, 2023
+A · Balance = taxes and contributions minus transfers received, € thousand per CU below zero: receives more than it pays in
+above zero: pays in more than it receives
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
+D9
+D10
+B · Share of people who are net beneficiaries, in %
+Insee, distributional national accounts 2023 (Insee Analyses no.
+118, 16 April 2026, figure 2a) · France, euros per CU
+Averages per CU; pensions and valued (imputed) public services included; the balance of one year, not of a lifetime.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+Taxes and contributions, and public transfers, by household age, 2023
+€ thousand per CU · mean age of the household's adults
+Taxes and contributions paid (left)
+Cash benefits, including pensions
+Valued public services
+65 or over
+receives 18.2 · pays 23.2
+65 or over receives 47.8 · pays 14.6
+Insee, distributional national accounts 2023 (Insee Analyses no.
+118, figure 1e)
+A snapshot of one year, not the balance sheet of a generation.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Taxes and contributions, and public transfers, by household age, 2023, € thousand per CU
+65 or over
+In-kind transfers valued public services
+Cash benefits including pensions
+Taxes and contributions taxes, social contributions
+Above the bars: total transfers received
+Insee, distributional national accounts 2023 (Insee Analyses no.
+118, 16 April 2026, figure 1e) · groups by mean age of the household's adults
+A snapshot of one year, not the balance sheet of a generation: retirement pensions are counted here as transfers received.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+Through which channels can the burden of the debt be distributed?
+Debt burden and its distribution
+interest, maturing debt
+Ordinary budget adjustment
+Taxes and contributions
+taxpayers: taxes, social contributions
+Spending and benefits
+users, beneficiaries: cut, frozen, postponed
+Price effect, not decided alone
+Unanticipated inflation
+holders of claims and of poorly indexed incomes
+Extreme case
+Restructuring
+holders of the securities
+Refinancing
+Alongside: what the debt has financed
+services, benefits, investment, crisis support
+Author's synthesis · non-quantitative diagram
+No relative weight or causal effect is measured here.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Through which channels can the burden of the debt be distributed?
+Debt burden and its distribution
+interest, maturing debt
+Ordinary budget adjustment
+Taxes and contributions
+taxpayers: taxes, social contributions
+Spending and benefits
+users, beneficiaries: cut, frozen, postponed
+Price effect, not decided alone
+Unanticipated inflation
+holders of claims and of poorly indexed incomes
+Extreme case
+Restructuring (extreme case)
+holders of the securities
+Refinancing
+Alongside: what the debt has financed
+Author's synthesis · non-quantitative diagram, arrows of equal thickness
+A diagram of possible mechanisms.
+No relative weight or causal effect is measured here.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+How the French State borrows, and who receives the interest
+1.
+The path of a bond
+The State
+Agence France Trésor
+Primary dealers licensed banks
+Investors insurers, banks, funds, in
+France and abroad
+Banque de France for the Eurosystem
+The Agence France Trésor sells government bonds, mostly at auction, where primary dealers buy them: the State receives their money; that is the borrowing.
+They keep them or resell them to investors on the secondary market.
+From 2015 to 2022 (net purchases), the Banque de
+France bought some on that market for the Eurosystem (the euro area central banks), then replaced maturing bonds until
+July 2023 or end-2024 depending on the programme; it never bought any from the
+State itself: the EU Treaty forbids it (Article 123).
+It paid in central bank money created for the purchase: reserves credited to the seller's bank.
+2.
+Interest paid, and to whom
+The State
+Agence France Trésor
+Investors insurers, banks, funds, in
+France and abroad
+Banque de France for the Eurosystem
+Banks holding the reserves
+Each year, the State pays interest on its bonds to every holder, the Banque de France included.
+At maturity, it repays the bond from its cash or new borrowing: back to 1.
+The Banque de France pays the
+ECB deposit rate on reserves placed in its deposit facility and, since June 2026, on excess reserves that banks with access to that facility leave on current accounts (minimum reserves have not been remunerated since
+September 2023).
+Depending on its results, it pays tax and a dividend to the
+State.
+When reserves cost it more than its bonds earn, its results fall: it paid no dividend for the 2022 to 2025 financial years.
+Author's diagram; Agence France Trésor, Banque de France (annual accounts), ECB, Treaty on the Functioning of the EU (Art.
+123).
+Simplified: the State is only part of general government, and the Banque de France is not part of it.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+How the French State borrows, and who receives the interest
+1.
+The path of a bond
+The State
+Agence France Trésor
+Primary dealers
+licensed banks
+Investors
+insurers, banks, funds, in France and abroad
+Banque de France
+for the Eurosystem
+The Agence France Trésor sells government bonds, mostly at auction, where primary dealers buy them: the State receives their money; that is the borrowing.
+They keep them or resell them to investors on the secondary market.
+From 2015 to 2022 (net purchases), the Banque de France bought some on that market for the
+Eurosystem (the euro area central banks), then replaced maturing bonds until July 2023 or end-2024 depending on the programme; it never bought any from the State itself: the EU Treaty forbids it (Article 123).
+It paid in central bank money created for the purchase: reserves credited to the seller's bank.
+2.
+Interest paid each year, and to whom
+The State
+Agence France Trésor
+Investors
+insurers, banks, funds, in
+France and abroad
+Banque de France
+for the Eurosystem
+Banks
+holding the reserves
+Each year, the State pays interest on its bonds to every holder, the Banque de France included.
+At maturity, it repays the bond from its cash or new borrowing: back to 1.
+The Banque de France pays the ECB deposit rate on reserves placed in its deposit facility and, since
+June 2026, on excess reserves that banks with access to that facility leave on current accounts (minimum reserves have not been remunerated since September 2023).
+Depending on its results, it pays tax and a dividend to the State.
+When reserves cost it more than its bonds earn, its results fall: it paid no dividend for the 2022 to 2025 financial years.
+Author's diagram; Agence France Trésor, Banque de France (annual accounts), ECB, Treaty on the Functioning of the EU (Art.
+123).
+Simplified: the State is only part of general government, and the Banque de France is not part of it.
+Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
