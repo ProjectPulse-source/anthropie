@@ -19,7 +19,10 @@ n'y sont pas : ajoutées, ou changées par un jeton, une mise à jour de donnée
 - ALERTE (sortie 0, ou 2 avec --strict) : phrases changées ; hugo.yml en fait une issue « Relecture ciblée » par page.
 Les pages non refondues n'ont pas d'instantané : leur relecture vient à leur phase B.
 
-Témoin : --temoin modifie un nombre dans une copie en mémoire du HTML d'une page refondue ; la phrase doit sortir.
+Le texte servi comprend, depuis le 27/11/2026 (décision de l'auteur), les alt, les title et les textes des figures
+SVG servies (ressources_build.hors_prose) ; les éléments de figure sans lettre sont écartés et comptés.
+Témoin : --temoin fait quatre mutations sur une page refondue -- un nombre de la prose (copie en mémoire du HTML),
+un alt, un title, le texte d'une figure (copie des SVG du build dans un dossier temporaire) ; chacune doit sortir.
 Condition de mort : aucune -- permanent, réexaminé à la revue annuelle (R2).
 Sortie console ASCII pur.
 """
@@ -88,7 +91,7 @@ def instantane(build: Path, cible: str | None) -> int:
         # n'était plus reconnue et TOUTES les pages refondues étaient refaites, en silence)
         if not p["refonte"] or (cible and not cible.replace("\\", "/").rstrip("/").endswith(p["url"].rstrip("/"))):
             continue
-        ph = rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8")))
+        ph = rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"), build))
         tete = "# relu le %s ; texte servi de %s, build de %s%s ; une phrase par ligne (scripts/check-relecture.py)" % (
             date.today().isoformat(), p["url"], commit, " + modifications locales" if sale else "")
         nom(p).write_text(tete + "\n" + "\n".join(ph) + "\n", encoding="utf-8", newline="\n")
@@ -101,8 +104,8 @@ def instantane(build: Path, cible: str | None) -> int:
     return 0
 
 
-def controler(build: Path) -> tuple[list, list]:
-    manquants, ecarts = [], []
+def controler(build: Path) -> tuple[list, list, list]:
+    manquants, ecarts, ecartes = [], [], [0, 0]   # ecartes : [elements de figure ecartes faute de lettre, retenus]
     for p in rb.pages(build):
         if not p["refonte"]:
             continue
@@ -114,21 +117,45 @@ def controler(build: Path) -> tuple[list, list]:
         if not quand or quand < p["refonte"]:
             manquants.append((p, "instantane du %s anterieur a la refonte du %s" % (quand, p["refonte"])))
             continue
-        ch = changees(rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"))), relues)
+        h = p["fichier"].read_text(encoding="utf-8")
+        hp, e = rb.hors_prose(h, build)
+        ecartes[0] += e
+        ecartes[1] += len(hp)
+        ch = changees(rb.phrases(rb.texte(h, build)), relues)
         if ch:
             ecarts.append((p, quand, ch))
-    return manquants, ecarts
+    return manquants, ecarts, ecartes
 
 
 def temoin(build: Path) -> int:
-    p = next(x for x in rb.pages(build) if x["refonte"] and nom(x).is_file())
+    """Une mutation par source du texte servi : prose, alt, title, texte d'une figure (copie des SVG du build)."""
+    import shutil
+    import tempfile
+
+    def a(x: dict, motif: str) -> bool:
+        return bool(re.search(motif, rb.main_html(x["fichier"].read_text(encoding="utf-8"))))
+    p = next(x for x in rb.pages(build) if x["refonte"] and nom(x).is_file()
+             and a(x, r"<img\b[^>]*?\salt=") and a(x, r"\stitle=") and a(x, r"\.svg"))
     h = p["fichier"].read_text(encoding="utf-8")
     _q, relues = lire(nom(p))
     m = re.search(r"(?<=>)([^<>]*?)(\d+,\d)([^<>]*?)(?=<)", rb.main_html(h))
-    mute = h.replace(m.group(0), m.group(1) + "99,9" + m.group(3), 1)
-    ch = changees(rb.phrases(rb.texte(mute)), relues)
-    ok = any("99,9" in s for s in ch)
-    print("Temoin (%s, \"%s\" -> \"99,9\") : %s." % (p["url"], m.group(2), "phrase detectee" if ok else "PHRASE NON DETECTEE"))
+    mutes = [("prose", h.replace(m.group(0), m.group(1) + "99,9" + m.group(3), 1), "99,9", build),
+             ("alt", re.sub(r"(<img\b[^>]*?\salt=\"?)", r"\1TEMOINALT ", h, count=1), "TEMOINALT", build),
+             # une infobulle posée dans le <main>, hors de toute navigation (celles de l'en-tête ne sont pas lues)
+             ("title", re.sub(r"(<main\b[^>]*>)", r'\1<span title="TEMOINTITLE">x</span>', h, count=1), "TEMOINTITLE", build)]
+    ok = True
+    with tempfile.TemporaryDirectory() as tmp:
+        svg = re.search(r"<(?:img|source)\b[^>]*?\s(?:src|srcset)=\"?(/img/[^\"\s>]+?\.svg)", rb.main_html(h))
+        racine = Path(tmp)
+        shutil.copytree(build / "img", racine / "img")
+        f = racine / svg.group(1).lstrip("/")
+        f.write_text(re.sub(r"(<text\b[^>]*>)", r"\1TEMOINFIGURE ", f.read_text(encoding="utf-8"), count=1),
+                     encoding="utf-8")
+        mutes.append(("figure", h, "TEMOINFIGURE", racine))
+        for quoi, hm, marque, rac in mutes:
+            vu = any(marque in s for s in changees(rb.phrases(rb.texte(hm, rac)), relues))
+            ok = ok and vu
+            print("Temoin %s (%s, \"%s\") : %s." % (quoi, p["url"], marque, "phrase detectee" if vu else "PHRASE NON DETECTEE"))
     return 0 if ok else 1
 
 
@@ -144,7 +171,7 @@ def main() -> int:
         i = sys.argv.index("--instantane")
         cible = sys.argv[i + 1] if i + 1 < len(sys.argv) and not sys.argv[i + 1].startswith("--") else None
         return instantane(build, cible)
-    manquants, ecarts = controler(build)
+    manquants, ecarts, ecartes = controler(build)
     for p, raison in manquants:
         print("  ECART  %s : %s" % (p["url"], raison))
     for p, quand, ch in ecarts:
@@ -157,6 +184,9 @@ def main() -> int:
                                            ensure_ascii=False), encoding="utf-8")
     print("Relecture attestee : %d page(s) refondue(s) sans instantane valable, %d avec phrase(s) changee(s)."
           % (len(manquants), len(ecarts)))
+    print("Hors prose (alt, title, figures) : %d ligne(s) lue(s) ; %d element(s) de figure ecarte(s) faute de lettre "
+          "(valeurs, annees, graduations : exactitude tenue par les gardes et le controle des figures)."
+          % (ecartes[1], ecartes[0]))
     if manquants:
         return 1
     return 2 if (ecarts and "--strict" in sys.argv) else 0

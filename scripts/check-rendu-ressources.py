@@ -134,7 +134,7 @@ def controler(build: Path) -> tuple[list, list, int]:
         nr = non_rendus(h)
         if nr:
             bloquants.append((p, nr))
-        ecarts = figures(h, build) + langue(rb.texte(h), p["lang"])
+        ecarts = figures(h, build) + langue(rb.texte(h, build), p["lang"])
         if ecarts:
             (bloquants if p["refonte"] else inventaire).append((p, ecarts))
     return bloquants, inventaire, vues
