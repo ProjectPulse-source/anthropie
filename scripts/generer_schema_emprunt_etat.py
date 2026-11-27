@@ -56,7 +56,7 @@ T = {
             ("2", "Ils les gardent ou les revendent aux investisseurs, sur le marché « secondaire »."),
             ("3", "De 2015 à 2022 (achats nets), la Banque de France en a acheté sur ce marché pour l'Eurosystème (les "
                   "banques centrales de la zone euro), puis a remplacé les titres échus jusqu'en juillet 2023 ou fin 2024 "
-                  "selon le programme ; jamais à l'État lui-même : le traité européen l'interdit (article 123)."),
+                  "selon le programme ; elle n'en a jamais acheté à l'État lui-même : le traité européen l'interdit (article 123)."),
             ("4", "Elle les a payés en monnaie de banque centrale, créée pour l'achat : des réserves créditées à la banque "
                   "du vendeur.")],
         l2=[("5", "Chaque année, l'État paie les intérêts de ses titres à chaque détenteur, Banque de France comprise. "
@@ -95,7 +95,7 @@ T = {
             ("2", "They keep them or resell them to investors on the secondary market."),
             ("3", "From 2015 to 2022 (net purchases), the Banque de France bought some on that market for the Eurosystem "
                   "(the euro area central banks), then replaced maturing bonds until July 2023 or end-2024 depending on "
-                  "the programme; never from the State itself: the EU Treaty forbids it (Article 123)."),
+                  "the programme; it never bought any from the State itself: the EU Treaty forbids it (Article 123)."),
             ("4", "It paid in central bank money created for the purchase: reserves credited to the seller's bank.")],
         l2=[("5", "Each year, the State pays interest on its bonds to every holder, the Banque de France included. At "
                   "maturity, it repays the bond from its cash or new borrowing: back to 1."),
@@ -103,7 +103,7 @@ T = {
                   "June 2026, on excess reserves that banks with access to that facility leave on current accounts (minimum "
                   "reserves have not been remunerated "
                   "since September 2023)."),
-            ("7", "Depending on its results, it pays the State tax and a dividend. When reserves cost it more than its "
+            ("7", "Depending on its results, it pays tax and a dividend to the State. When reserves cost it more than its "
                   "bonds earn, its results fall: it paid no dividend for the 2022 to 2025 financial years.")],
         source="Author's diagram; Agence France Trésor, Banque de France (annual accounts), ECB, Treaty on the Functioning of the EU (Art. 123).",
         note="Simplified: the State is only part of general government, and the Banque de France is not part of it.",

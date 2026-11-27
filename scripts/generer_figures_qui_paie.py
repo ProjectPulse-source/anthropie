@@ -961,9 +961,9 @@ def svg_detention(r: dict, lang: str = "fr") -> tuple[str, int]:
                                "Who borrows? Who holds French government securities?"), desc)
     e += corps
     return pied_qp(e, y, [
-        (S("A : INSEE, dette trimestrielle de Maastricht par sous-secteur (mise à jour du 29/09/2026) "
+        (S("A : Insee, dette trimestrielle de Maastricht par sous-secteur (mise à jour du 29/09/2026) "
            "· B : Banque de France, via l'AFT",
-           "A: INSEE, quarterly Maastricht debt by subsector (updated 29 September 2026) "
+           "A: Insee, quarterly Maastricht debt by subsector (updated 29 September 2026) "
            "· B: Banque de France, via Agence France Trésor (French Treasury agency)"), INK2),
         (S("Deux champs distincts. A : valeur nominale ; B : valeur de marché. Parts arrondies : leur somme peut "
            "s'écarter de 100. La détention ne mesure pas la charge finale.",
@@ -1283,7 +1283,7 @@ def svg_age(d: dict, lang: str = "fr") -> tuple[str, int]:
                               "2023"), desc) + c
     return pied_qp(e, y, [
         (S("Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, 16/04/2026, figure 1e) "
-           "· groupes d'âge moyen des adultes du ménage",
+           "· groupes selon l'âge moyen des adultes du ménage",
            "Insee, distributional national accounts 2023 (Insee Analyses no. 118, 16 April 2026, "
            "figure 1e) · groups by mean age of the household's adults"), INK2),
         (S("Photographie d'une année, non le bilan d'une génération : les pensions de retraite y "
@@ -1358,7 +1358,7 @@ def svg_mecanismes(lang: str = "fr") -> tuple[str, int]:
     # neuf, au taux du moment — l'échéance recule, la charge peut monter ou baisser.
     # « Reporte » suggérait une opération neutre qu'elle n'est pas (contre-expertise 29/09).
     c += boite(1, 44, 200, 70, [(S("Refinancement", "Refinancing"), TY_ANNOT, INK, True),
-                                (S("renouvelle l'échéance", "rolls the maturity over"), TY_AXE,
+                                (S("renouvelle l'échéance", "rolls over maturing debt"), TY_AXE,
                                  INK2, False),
                                 (S("aux taux du moment", "at current rates"), TY_AXE, INK2,
                                  False)], tiret=True)
@@ -1368,7 +1368,7 @@ def svg_mecanismes(lang: str = "fr") -> tuple[str, int]:
                                  (S("services, prestations, investissements, soutien en crise — "
                                     "bénéfices présents et futurs",
                                     "services, benefits, investment, crisis support — present "
-                                    "and future benefits"), TY_AXE, INK2, False)],
+                                    "and future gains"), TY_AXE, INK2, False)],
                tiret=True, fond="#f7f7f4")
     y = 402
     h = int(y + 13 + 12 * 3 + 8)
@@ -1384,7 +1384,7 @@ def svg_mecanismes(lang: str = "fr") -> tuple[str, int]:
              "through taxes and contributions (taxpayers) or spending and benefits (users, "
              "beneficiaries); unanticipated inflation, a price effect not decided alone (holders of "
              "claims and of poorly indexed incomes); restructuring, an extreme case (holders of "
-             "the securities). Refinancing rolls the maturity over at current rates and does not, "
+             "the securities). Refinancing rolls over maturing debt at current rates and does not, "
              "on its own, identify who will bear the burden. Alongside is what the debt has "
              "financed.")
     e = entete(h, "qp-mec", titre, desc) + c
@@ -1547,15 +1547,15 @@ def svg_exposition(c: dict, lang: str = "fr") -> tuple[str, int]:
            "· France, dixièmes de niveau de vie usuel",
            "Insee, distributional national accounts, table CND.101 (2023 vintage, base 2020) "
            "· France, standard-of-living deciles"), INK2),
-        (S("Profil d'exposition, non une simulation : ni comportement, ni effet en retour. Une "
+        (S("Profil d'exposition, non une simulation : ni effet de comportement, ni effet en retour. Une "
            "baisse de service valorisé n'est pas une perte de revenu monétaire.",
-           "An exposure profile, not a simulation: no behaviour, no feedback effect. A cut in a "
+           "An exposure profile, not a simulation: no behavioural response, no feedback effect. A cut in a "
            "valued public service is not a loss of cash income."), INK2),
         (S("Point des impôts écarté au 1er dixième : l'impôt sur le revenu du premier vingtième y pèse "
            "%s%s%% du poste quand les vingtièmes voisins sont à zéro, et varie de 1 à %s "
            "selon le millésime." % (fr(c["part_ir_v1"]), NBSP, fr(c["ir_v1_amplitude"], 1)),
-           "D1 tax point excluded: income tax of the first twentile makes up %s%% of the item "
-           "while the neighbouring twentiles are at zero, and varies from 1 to %s by vintage."
+           "D1 tax point excluded: income tax of the first twentieth makes up %s%% of the item "
+           "while the neighbouring twentieths are at zero, and varies from 1 to %s by vintage."
            % (en(c["part_ir_v1"]), en(c["ir_v1_amplitude"], 1))), INK2),
         (S("Le 1er dixième porte « ≥ » : l'écart y est calculé sur les deux leviers conservés — c'est une borne "
            "inférieure, un troisième point ne pourrait que l'élever.",
@@ -1687,8 +1687,8 @@ def svg_detention_m(r: dict, lang: str, svg_d: str) -> str:
     y = lignes_m(e, y + 4, S("* dont la Banque de France, que le graphique de l'AFT repris ici n'isole pas.",
                              "* including the Banque de France, which the AFT chart used here does not single out."))
     return pied_m(e, y + 14, [
-        (S("A : INSEE, dette de Maastricht par sous-secteur (29/09/2026) · B : Banque de France, via l'AFT",
-           "A: INSEE, Maastricht debt by subsector (29 September 2026) · B: Banque de France, via Agence France "
+        (S("A : Insee, dette de Maastricht par sous-secteur (29/09/2026) · B : Banque de France, via l'AFT",
+           "A: Insee, Maastricht debt by subsector (29 September 2026) · B: Banque de France, via Agence France "
            "Trésor"), INK2),
         (S("Deux champs distincts. Parts arrondies : leur somme peut s'écarter de 100. La détention ne mesure pas la "
            "charge finale.",
@@ -1764,12 +1764,14 @@ def svg_redistribution_m(d: dict, lang: str, svg_d: str) -> str:
 
 def svg_solde_net_m(d: dict, lang: str, svg_d: str) -> str:
     nb, S, pc = langue(lang)
-    e, y = PF.tete_mobile("qp-net-m", S("Qui reçoit plus qu'il ne verse ? Par dixième, 2023",
-                                        "Who receives more than they pay in? By decile, 2023"),
+    # même question que la version ordinateur (relecture des textes de figures, 27/11/2026 : la question changeait avec
+    # l'écran)
+    e, y = PF.tete_mobile("qp-net-m", S("Qui verse plus qu'il ne reçoit ? Par dixième, 2023",
+                                        "Who pays in more than they receive? By decile, 2023"),
                           desc_de(svg_d), INK, FONT)
     net = [v / 1000 for v in d["net"][:10]]
     part = d["part_benef"][:10]
-    y = lignes_m(e, y + 4, S("A · Solde = prélèvements moins transferts reçus", "A · Balance = taxes minus transfers received"),
+    y = lignes_m(e, y + 4, S("A · Solde = prélèvements moins transferts reçus", "A · Balance = taxes and contributions minus transfers received"),
                  INK, "600")
     y = lignes_m(e, y, S("Moyenne, milliers d'euros par UC · négatif : bénéficiaire net",
                          "Average, € thousand per CU · negative: net beneficiary"))
@@ -1892,7 +1894,7 @@ def svg_mecanismes_m(lang: str, svg_d: str) -> str:
             y = boite(y + 6, tit, qui)
     y = boite(y + 20, S("Refinancement", "Refinancing"),
               S("renouvelle l'échéance aux taux du moment, sans désigner de perdant",
-                "rolls the maturity over at current rates, without designating a loser"), tiret=True)
+                "rolls over maturing debt at current rates, without designating a loser"), tiret=True)
     y = boite(y + 12, S("En regard : ce que la dette a financé", "Alongside: what the debt has financed"),
               S("services, prestations, investissements, soutien en crise",
                 "services, benefits, investment, crisis support"), tiret=True, fond="#f7f7f4")
@@ -1957,7 +1959,7 @@ def svg_exposition_m(c: dict, lang: str, svg_d: str) -> str:
         else:
             e.append(tm(22, y, S("au 10e :", "in D10:"), INK2))
             e.append(tm(90 if lang == "fr" else 76, y, nb(p[cle_][9], 2) + pc, INK, weight="600"))
-    y = lignes_m(e, y + 6, S("○ point des impôts écarté au 1er dixième (motif au pied)", "○ D1 tax point excluded (reason below)"))
+    y = lignes_m(e, y + 6, S("○ point des impôts écarté au 1er dixième (motif en note)", "○ D1 tax point excluded (reason below)"))
     y += 14
     e.append('<line x1="0" y1="%.1f" x2="%d" y2="%.1f" stroke="%s"/>' % (y, WM, y, AXIS))
     y = lignes_m(e, y + 6, S("B · De combien le choix change l'effort d'un même dixième",
@@ -2000,8 +2002,8 @@ def svg_exposition_m(c: dict, lang: str, svg_d: str) -> str:
     return pied_m(e, y + 14, [
         (S("Insee, comptes nationaux distribués, tableau CND.101, millésime 2023",
            "Insee, distributional national accounts, table CND.101, 2023 vintage"), INK2),
-        (S("Profil d'exposition, non une simulation : ni comportement, ni effet en retour.",
-           "An exposure profile, not a simulation: no behaviour, no feedback effect."), INK2),
+        (S("Profil d'exposition, non une simulation : ni effet de comportement, ni effet en retour.",
+           "An exposure profile, not a simulation: no behavioural response, no feedback effect."), INK2),
         (S("Point des impôts écarté au 1er dixième : l'impôt sur le revenu du premier vingtième y est atypique ; "
            "le 1er dixième porte « ≥ », borne inférieure calculée sur deux leviers.",
            "D1 tax point excluded: income tax of the first twentieth is atypical there; D1 carries “≥”, a lower "
@@ -2199,7 +2201,7 @@ def main() -> int:
          "titre": "Qui emprunte ? Qui détient les titres de l'État ?",
          "montre": "Les administrations qui empruntent, puis les porteurs des titres de l'État : "
                    "deux champs distincts, sans lien de proportion.",
-         "source": "INSEE, dette trimestrielle de Maastricht par sous-secteur (29/09/2026), %s  ·  Banque de France via l'AFT, "
+         "source": "Insee, dette trimestrielle de Maastricht par sous-secteur (29/09/2026), %s  ·  Banque de France via l'AFT, "
                    "%s" % (r["periode_a"], r["det_periode"]),
          "precaution": "A : valeur nominale ; B : valeur de marché. La détention ne mesure pas "
                        "la charge finale."},
@@ -2232,7 +2234,7 @@ def main() -> int:
                    "combien ce choix change l'effort d'un même groupe.",
          "source": "Insee, comptes nationaux distribués, tableau CND.101 (vingtièmes de niveau "
                    "de vie, 2020-2023, base 2020) — millésime 2023 ; calcul de l'auteur",
-         "precaution": "Profil d'exposition comptable, non une simulation : ni comportement ni "
+         "precaution": "Profil d'exposition comptable, non une simulation : ni effet de comportement ni "
                        "effet en retour. Une baisse de service valorisé n'est pas une perte de "
                        "revenu monétaire. Le point de la décision fiscale est écarté au 1er dixième ; le motif "
                        "en est donné au pied du graphique."},
@@ -2250,7 +2252,7 @@ def main() -> int:
          "titre": "Who borrows? Who holds French government securities?",
          "montre": "The levels of government that borrow, then the holders of central-government "
                    "securities: two separate scopes, with no proportional link.",
-         "source": "INSEE, quarterly Maastricht debt by subsector (29 September 2026), %s  ·  Banque de France via Agence "
+         "source": "Insee, quarterly Maastricht debt by subsector (29 September 2026), %s  ·  Banque de France via Agence "
                    "France Trésor (French Treasury agency), %s" % (periode_en(r["periode_a"]),
                                                                   trimestre_en(r["det_periode"])),
          "precaution": "A: nominal value; B: market value. Holding securities does not measure "
@@ -2291,15 +2293,15 @@ def main() -> int:
                    "depending on the decision taken (taxes, pensions or education), then how "
                    "much that choice changes what the same group bears.",
          "source": "Insee, distributional national accounts, table CND.101 (standard-of-living "
-                   "twentiles, 2020-2023, base 2020) — 2023 vintage; author's calculation",
-         "precaution": "An accounting exposure profile, not a simulation: no behaviour, no "
+                   "twentieths, 2020-2023, base 2020) — 2023 vintage; author's calculation",
+         "precaution": "An accounting exposure profile, not a simulation: no behavioural response, no "
                        "feedback effect. A cut in a valued public service is not a loss of cash "
                        "income. The D1 point of the tax decision is excluded; the reason is "
                        "given in the figure's footer."},
         {"id": "mecanismes", "fichier": "qui-paie-mecanismes-en",
          "titre": "Through which channels can the burden be distributed?",
          "montre": "Four possible mechanisms (not an exhaustive list); refinancing, which rolls "
-                   "the maturity over without designating a loser; and, alongside, what the "
+                   "over maturing debt without designating a loser; and, alongside, what the "
                    "debt has financed.",
          "source": "Author's synthesis, non-quantitative diagram",
          "precaution": "No relative weight or causal effect is measured here."},

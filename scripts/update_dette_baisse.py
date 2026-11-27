@@ -992,7 +992,7 @@ TXT = {
   cmp_desc_fin=(" L'effet des taux et de la croissance fait baisser le ratio partout ; dans les trois pays où le ratio a nettement baissé, "
                 "il pèse environ deux fois plus que leurs excédents primaires."),
   cmp_src="Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), %s ; pays triés par variation du ratio",
-  cmp_note=("Grèce, Chypre et Portugal ont reçu des financements officiels (2010-2018). Comparaison comptable : elle n'attribue "
+  cmp_note=("La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018). Comparaison comptable : elle n'attribue "
             "la baisse à aucune politique. Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées peut "
             "différer de 0,1 point."),
   stab_titre="France : le solde primaire observé et celui qui aurait stabilisé la dette",
@@ -1035,16 +1035,16 @@ TXT = {
   cmp_desc_fin=(" The interest-growth effect pulls the ratio down everywhere; in the three countries where the ratio fell markedly, "
                 "it weighs about twice as much as their primary surpluses."),
   cmp_src="Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), %s; countries sorted by change in the debt ratio",
-  cmp_note=("Greece, Cyprus and Portugal received official financing (2010-2018). An accounting comparison: it attributes "
-            "the fall to no policy. Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points."),
+  cmp_note=("Greece, Cyprus and Portugal received official financing (2010-2018). An accounting comparison: it does not attribute "
+            "the fall to any policy. Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points."),
   stab_titre="France: the observed primary balance and the one that would have stabilised the debt",
   stab_desc=("Two annual lines from %s to %s, in %% of GDP: the observed primary balance, positive %s times (%s to %s), and the primary balance "
              "that would have stabilised the debt ratio, ranging from %s in %s to %s in %s. In %s, the observed balance was %s and the "
              "stabilising balance %s: a gap of %s points of GDP."),
-  pc="%", recul="GDP fell", rebond="GDP rebound",
+  pc="%", recul="fall in GDP", rebond="GDP rebound",
   leg_obs="observed primary balance", leg_stab="balance that would have stabilised the ratio that year, excluding other adjustments", leg_stab_x=215,
   ecart_lab="In %s, the gap between the two lines (dotted): %s points of GDP.",
-  m_2020="%s, GDP fell: marker %s%%", m_2021="%s, GDP rebound: marker %s%%",
+  m_2020="%s, fall in GDP: marker %s%%", m_2021="%s, GDP rebound: marker %s%%",
   m_fin="%s: observed %s%%, marker %s%%, gap %s points",
   stab_src="Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, %s-%s",
   stab_note=("In % of GDP; stabilising balance = (implicit interest rate − nominal growth) / (1 + growth) × debt-to-GDP ratio at the end of the previous year, "
@@ -1200,8 +1200,10 @@ def multiples_m(ident, titre, svg_d, lignes, source, note, pas=10):
         y += 16
         e.append('<line x1="0" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.6"/>' % (y - 4, WM, y - 4, GRID))
         y += 18
-        e.append('<text x="0" y="%.1f" font-size="15" font-weight="600" fill="%s">%s</text>' % (y, INK, esc("%s : %s%s" % (lib, signe(vs[3]), T["points"])
-                                                                                                          if LANG == "fr" else "%s: %s%s" % (lib, signe(vs[3]), T["points"]))))
+        # accord de « point » sur la valeur affichée (organe commun) : « Italie : +1,7 point » (relecture des figures, 27/11/2026)
+        pt = " " + lg.point(vs[3], 1, LANG)
+        e.append('<text x="0" y="%.1f" font-size="15" font-weight="600" fill="%s">%s</text>' % (y, INK, esc("%s : %s%s" % (lib, signe(vs[3]), pt)
+                                                                                                          if LANG == "fr" else "%s: %s%s" % (lib, signe(vs[3]), pt))))
         y += 18
         e.append('<text x="0" y="%.1f" font-size="%s" fill="%s">%s</text>' % (y, FSM, BLEU, esc(sous)))
         y0 = y + 8

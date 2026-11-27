@@ -814,6 +814,7 @@ def nuage(rows, fx, fy, xmax, ymax, pasx, pasy, lx, ly, ident, titre, desc, sour
         noms.setdefault(j["haut"], "h")
     points = [(x["code"], sx(fx(x)), sy(fy(x))) for x in rows]
     boites, echecs, liens = [], [], []
+    muets = []   # noms facultatifs sans place nette : dits dans le pied, comme au téléphone (27/11/2026)
 
     def conflits(code, lib, b, px, py):
         """(bloquants, évitables)."""
@@ -887,6 +888,7 @@ def nuage(rows, fx, fy, xmax, ymax, pasx, pasy, lx, ly, ident, titre, desc, sour
             libres = [t for t in libres if t[1] <= 2]
             if not libres:
                 log("  %s (%s) : %s sans place, non nomme" % (ident, lang, x["code"]))
+                muets.append(x["code"])
                 continue
         if not libres:
             echecs += essais[0][0]
@@ -914,6 +916,11 @@ def nuage(rows, fx, fy, xmax, ymax, pasx, pasy, lx, ly, ident, titre, desc, sour
                  % (px + dx, py + dy, TY_ANNOT, INK, anc, gras, esc(lib)))
     if echecs:
         fail("%s (%s) : aucune position libre -- %s" % (ident, lang, " ; ".join(echecs)))
+    if muets:
+        # Un point sans nom et sans mention ne se lit nulle part (relecture des textes de figures, 27/11/2026 : la
+        # Lettonie, et en anglais l'Irlande, sans nom ni note) : même mention que la version téléphone.
+        note = note + {"fr": " Sans nom faute de place : %s.", "en": " Not named for lack of space: %s."}[lang] % (
+            LOC[lang]["liste"]([by[c][cle_nom] for c in muets]))
     return pied_monde(e, H + 2, source, note, lang)
 
 
@@ -1895,7 +1902,8 @@ def figures_m(lang, an, rows, stats, jum, ecarts, D, T, suf):
             droites=[(stats["charge_stock_euro"]["ordonnee"], stats["charge_stock_euro"]["pente"],
                       stats["charge_stock_euro"]["stock_min"], stats["charge_stock_euro"]["stock_max"], COL_EURO),
                      (stats["charge_stock_hors"]["ordonnee"], stats["charge_stock_hors"]["pente"],
-                      stats["charge_stock_hors"]["stock_min"], stats["charge_stock_hors"]["stock_max"], COL_HORS)]),
+                      stats["charge_stock_hors"]["stock_min"], stats["charge_stock_hors"]["stock_max"], COL_HORS)],
+            dire_muets=True),   # dix pays sans nom au téléphone, sans mention (relecture des figures, 27/11/2026)
         "dette-monde-prix%s-m.svg" % suf: nuage_m(
             infl, lambda x: x["inflation"], lambda x: x["prix"], 14, 0, 6, 7, 1, lambda v: nb(v, 0) + pc, lambda v: nb(v, 0) + pc,
             lx[1], ly[1], "mp-m", titres[1], D["dette-monde-prix%s.svg" % suf], T["p_src"], T["p_note_cadre_m"], lang,

@@ -74,7 +74,7 @@
 <text x="547.6" y="284.0" font-size="11" fill="#52514e" text-anchor="start">56 lois</text>
 <line x1="0" y1="332.0" x2="720" y2="332.0" stroke="#e1e0d9"/>
 <text class="pied-source" x="0" y="347.0" font-size="11" fill="#52514e">Baromètre de l'application des lois (état au 05/10/2026) ; rapports annuels du Sénat sur l'application des lois</text>
-<text class="pied-note" x="0" y="361.0" font-size="11" fill="#52514e">Gris : lois que le baromètre et le Sénat classent différemment. 2024-2025 : le Sénat publie 22 lois d'application</text>
+<text class="pied-note" x="0" y="361.0" font-size="11" fill="#52514e">Gris : lois que le baromètre et le Sénat classent différemment. 2024-2025 : le Sénat compte 22 lois d'application</text>
 <text class="pied-note" x="0" y="375.0" font-size="11" fill="#52514e">directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.</text>
 <text class="pied-note" x="0" y="389.0" font-size="11" fill="#52514e">Trait noir : la moitié des lois.</text>
 <text class="pied-licence" x="0" y="403.0" font-size="11" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/</text>

@@ -836,9 +836,9 @@ T = {
            "motion": ("motion de censure adoptée", "motions de censure adoptées")},
     "en": {"src1": "National Assembly (open data, legislative files) and Senate (Dosleg database), 6 October 2026; Journal officiel",
            "note1": "Scope: laws promulgated, {champ}. Origin at the initial tabling, not influence. All kinds: same count with "
-                    "institutional, finance and constitutional acts put back in, treaties still excluded.",
+                    "institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.",
            "src2": "National Assembly: legislative files, statistical bulletins, summary sheet no. 64 (Government responsibility)",
-           "note2": "Categories of art. 49, para. 3: the public finance programming act is 'one other bill'. Each use of "
+           "note2": "Categories of art. 49, para. 3: the public finance programming bill counts as an 'other bill'. Each use of "
                     "Article 49(3) is counted once; the same bill may be subject to several uses, including during the same "
                     "reading. 17th ongoing on 6 October 2026.",
            "t1": "Who initiated the laws promulgated in France?",

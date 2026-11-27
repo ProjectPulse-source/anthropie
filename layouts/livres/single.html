@@ -112,7 +112,7 @@
     </div>
 
     <aside class="book-single__sidebar" aria-label="{{ if $isEn }}The book{{ else }}Le livre{{ end }}">
-      {{ partial "book-cover.html" (dict "slug" .File.ContentBaseName "alt" (printf "Couverture — %s" .Title) "wrapClass" "book-single__cover" "sizes" "180px" "lang" .Lang) }}
+      {{ partial "book-cover.html" (dict "slug" .File.ContentBaseName "alt" (printf (cond $isEn "Cover — %s" "Couverture — %s") .Title) "wrapClass" "book-single__cover" "sizes" "180px" "lang" .Lang) }}
       <div class="book-single__actions" id="book-actions">
         <p class="book-single__fiche-titre">{{ partial "fr-typo.html" .Title }}</p>
         {{- /* Prix visible (broché). Doit refléter le schema.org Offer pour rester conforme.

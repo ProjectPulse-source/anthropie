@@ -560,7 +560,7 @@ def blocs_pied(src: str, note: str, mobile: bool = False) -> list:
 
 T = {
     "fr": {"src1": "Insee Références, Emploi, chômage, revenus du travail, éd. 2026, dossier 1, figures 2 et 8 (appariement Dares-Insee-France Travail)",
-           "note1": "Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'enquête non publiée.",
+           "note1": "Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'erreur de l'enquête non publiée.",
            # 26/11/2026 (point A5 du lot corrections-radar-2411) : la série porte son nom entier, celui de la Dares (« hors
            # bénéficiaires du RSA et hors jeunes en parcours ») dans la source, le titre, les deux légendes et le CSV ; les
            # jeunes en parcours sont définis comme la Dares les définit (métadonnées du jeu, relevé du 24/11/2026 : « CEJ,
@@ -570,7 +570,7 @@ T = {
            # Contrôleur du rendu (26/11) : sigles développés ; « l'ASP » se lisait Agence de services et de paiement, et
            # « qui courait » se rattachait à elle. AIJ : « accompagnement individualisé des jeunes », nom donné par France
            # Travail depuis le 01/03/2022 (pages francetravail.fr, lues le 26/11/2026).
-           "note2": "Jeunes en parcours : en contrat d'engagement jeune (CEJ), en parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares. Champ et période différents de la figure du croisement 2024. Séries non labellisées depuis le 01/01/2025 (label de 2021, valable jusqu'au 20/05/2026, suspendu par l'Autorité de la statistique publique).",
+           "note2": "Jeunes en parcours : en contrat d'engagement jeune (CEJ), en parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares. Champ et période différents de ceux de la figure du croisement 2024. Séries non labellisées depuis le 01/01/2025 (label de 2021, valable jusqu'au 20/05/2026, suspendu par l'Autorité de la statistique publique).",
            "leg_m": "Bande : nouveau formulaire d'actualisation, 2022 ; pointillé : loi pour le plein emploi, 1er janvier 2025.",
            "src3": "Insee Références, Emploi, chômage, revenus du travail, éd. 2026, dossier 1, figure 1 (Insee, enquête Emploi, séries longues ; Dares-France Travail, STMT)",
            "note3": "Moyennes annuelles publiées, en millions, France hors Mayotte, 15-64 ans. Repères : Insee (1, 2) et Dares (3, 4).",
@@ -610,9 +610,9 @@ T = {
                    "3 Formulaire d'actualisation, 2022 (A)", "4 Formulaire fin 2024, loi 2025 (A)"],
            "M": lambda v: fr(v / 1e6, 1) + " M", "Mi": lambda v: fr(v, 1)},
     "en": {"src1": "Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1 (in-depth study), figures 2 and 8 (Dares-Insee-France Travail matching)",
-           "note1": "Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin not published.",
+           "note1": "Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin of error not published.",
            "src2": "Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)",
-           "note2": "Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares. RSA: minimum income benefit. Scope and period differ from the 2024 cross-tabulation figure. Series not labelled since 1 January 2025 (2021 label, valid until 20 May 2026, suspended by France's official statistics authority).",
+           "note2": "Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares. RSA: minimum income benefit. Scope and period differ from those of the 2024 cross-tabulation figure. Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority).",
            "leg_m": "Band: new monthly updating form, 2022; dotted line: full employment act, 1 January 2025.",
            "src3": "Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, STMT)",
            "note3": "Published annual averages, in millions, France excluding Mayotte, aged 15-64. Markers: Insee (1, 2) and Dares (3, 4).",

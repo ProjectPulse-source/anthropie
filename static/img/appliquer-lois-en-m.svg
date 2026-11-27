@@ -4,7 +4,7 @@
 <text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Laws classified as directly</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">applicable by two sources</text>
 <text x="0" y="82" font-size="13.5" fill="#52514e">number of laws promulgated,</text>
-<text x="0" y="100" font-size="13.5" fill="#52514e">excluding treaties; black mark: half</text>
+<text x="0" y="100" font-size="13.5" fill="#52514e">excluding treaties; black line: half</text>
 <text x="0" y="118" font-size="13.5" fill="#52514e">of the session&#x27;s laws</text>
 <rect x="0" y="132" width="12" height="12" fill="#184f95"/>
 <text x="17" y="143" font-size="13.5" fill="#52514e">directly applicable (both sources)</text>
@@ -66,12 +66,12 @@
 <text class="pied-source" x="0" y="743.0" font-size="13.5" fill="#52514e">laws</text>
 <text class="pied-note" x="0" y="764.0" font-size="13.5" fill="#52514e">Grey: laws that the barometer and the</text>
 <text class="pied-note" x="0" y="781.0" font-size="13.5" fill="#52514e">Senate classify differently.</text>
-<text class="pied-note" x="0" y="798.0" font-size="13.5" fill="#52514e">2024-2025: the Senate publishes 22</text>
+<text class="pied-note" x="0" y="798.0" font-size="13.5" fill="#52514e">2024-2025: the Senate counts 22</text>
 <text class="pied-note" x="0" y="815.0" font-size="13.5" fill="#52514e">directly applicable laws in its</text>
 <text class="pied-note" x="0" y="832.0" font-size="13.5" fill="#52514e">summary and 24 elsewhere in the same</text>
-<text class="pied-note" x="0" y="849.0" font-size="13.5" fill="#52514e">report; the 2 extra laws, with no list</text>
-<text class="pied-note" x="0" y="866.0" font-size="13.5" fill="#52514e">of names, are in grey. Black mark:</text>
-<text class="pied-note" x="0" y="883.0" font-size="13.5" fill="#52514e">half of the laws.</text>
+<text class="pied-note" x="0" y="849.0" font-size="13.5" fill="#52514e">report; the 2 extra laws, which it</text>
+<text class="pied-note" x="0" y="866.0" font-size="13.5" fill="#52514e">does not name, are in grey. Black</text>
+<text class="pied-note" x="0" y="883.0" font-size="13.5" fill="#52514e">line: half of the laws.</text>
 <text class="pied-licence" x="0" y="904.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
 <text class="pied-licence" x="0" y="921.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>

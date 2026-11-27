@@ -223,7 +223,7 @@ The cyclical smoothing mechanism for tax revenue (*dispositif de lissage conjonc
 
 Comparisons here are made by statistical scope, not by responsibilities exercised. France and Italy, where regions are classified in local government, form the main comparison; Germany and Spain, whose subnational debt adds that of the Länder or autonomous communities to that of local authorities, serve as counterpoints.
 
-{{< figure-svg fichier="collectivites-europe-en" alt="Four small charts in percent of GDP: French subnational debt rises gently, Germany's stays high, carried by the Länder, Italy's rises then falls back, Spain's more than doubles. Under each chart, the share held by central government: almost nil in France and Germany, about a quarter in Italy, more than half in Spain." >}}Subnational government debt (state and local government, S1312 + S1313) in % of GDP, fourth quarter of each year, and the share held by central government in {{< coll-val "an_ggd" >}} (shown under each country).{{< /figure-svg >}}
+{{< figure-svg fichier="collectivites-europe-en" alt="Four small charts in percent of GDP: French subnational debt rises gently; Germany's stays high, carried by the Länder; Italy's rises then falls back; Spain's more than doubles. Under each chart, the share held by central government: almost nil in France and Germany, about a quarter in Italy, more than half in Spain." >}}Subnational government debt (state and local government, S1312 + S1313) in % of GDP, fourth quarter of each year, and the share held by central government in {{< coll-val "an_ggd" >}} (shown under each country).{{< /figure-svg >}}
 
 {{< fig-actions id="europe" >}}
 

@@ -75,7 +75,7 @@ onglet:  # barre du dossier de son bloc (partials/barre-bloc.html, posée par le
 <figure class="figure-ciseau">
   <picture>
     <source media="screen and (max-width: 899px)" srcset="/img/etudiants-hospit-m.svg" width="300" height="713">
-    <img src="/img/etudiants-hospit.svg" alt="Deux courbes de 2012 à {{< etu-val "hosp_der" >}}, patients hospitalisés pour un geste auto-infligé pour 100 000 habitants : femmes de 18 à 24 ans {{< etu-val "hosp_f_2012" >}} en 2012, {{< etu-val "hosp_f_2014" >}} en 2014, {{< etu-val "hosp_f_2017" >}} en 2017, {{< etu-val "hosp_f_2019" >}} en 2019, {{< etu-val "hosp_f_der" >}} en {{< etu-val "hosp_der" >}} ; hommes de 18 à 24 ans {{< etu-val "hosp_h_2012" >}} en 2012, {{< etu-val "hosp_h_2017" >}} en 2017, {{< etu-val "hosp_h_2019" >}} en 2019, {{< etu-val "hosp_h_der" >}} en {{< etu-val "hosp_der" >}}." width="720" height="389" loading="lazy">
+    <img src="/img/etudiants-hospit.svg" alt="Deux courbes de 2012 à {{< etu-val "hosp_der" >}}, patients hospitalisés pour un geste auto-infligé, pour 100 000 habitants : femmes de 18 à 24 ans {{< etu-val "hosp_f_2012" >}} en 2012, {{< etu-val "hosp_f_2014" >}} en 2014, {{< etu-val "hosp_f_2017" >}} en 2017, {{< etu-val "hosp_f_2019" >}} en 2019, {{< etu-val "hosp_f_der" >}} en {{< etu-val "hosp_der" >}} ; hommes de 18 à 24 ans {{< etu-val "hosp_h_2012" >}} en 2012, {{< etu-val "hosp_h_2017" >}} en 2017, {{< etu-val "hosp_h_2019" >}} en 2019, {{< etu-val "hosp_h_der" >}} en {{< etu-val "hosp_der" >}}." width="720" height="389" loading="lazy">
   </picture>
   <figcaption>Patients hospitalisés pour un geste auto-infligé, 18-24 ans, par sexe (DREES, calcul de l'auteur).</figcaption>
 </figure>

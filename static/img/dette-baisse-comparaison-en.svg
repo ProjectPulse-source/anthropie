@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 465" role="img" font-variant-numeric="tabular-nums" aria-labelledby="bc-t bc-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 479" role="img" font-variant-numeric="tabular-nums" aria-labelledby="bc-t bc-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
 <title id="bc-t">Seven countries with debt above 90% of GDP at end-2015: what moved their ratio in ten years</title><desc id="bc-d">Countries with debt above 90% of GDP at end-2015. For each country, in points of GDP cumulated over 2016-2025: the interest-growth effect, the contribution of the primary balance (a surplus pulls the ratio down, a deficit pushes it up), other adjustments, and the change in the ratio, their sum. Cyprus: interest and growth −49.4, primary balance −23.1, other adjustments +13.3, change −59.3. Portugal: interest and growth −33.8, primary balance −15.6, other adjustments +7.5, change −41.9. Greece: interest and growth −31.2, primary balance −15.3, other adjustments +12.2, change −34.3. Spain: interest and growth −22.7, primary balance +19.1, other adjustments +1.5, change −2.0. Italy: interest and growth −5.9, primary balance +11.7, other adjustments −4.0, change +1.7. Belgium: interest and growth −23.6, primary balance +17.0, other adjustments +9.0, change +2.4. France: interest and growth −15.0, primary balance +30.6, other adjustments +3.1, change +18.7. The interest-growth effect pulls the ratio down everywhere; in the three countries where the ratio fell markedly, it weighs about twice as much as their primary surpluses.</desc>
-<rect width="720" height="465" fill="#ffffff"/>
+<rect width="720" height="479" fill="#ffffff"/>
 <text x="0" y="18" font-size="15" font-weight="600" fill="#26262f">Seven countries with debt above 90% of GDP at end-2015: what moved their ratio in ten years</text>
 <rect x="0" y="36" width="10" height="10" fill="#eb6834"/>
 <text x="14" y="45" font-size="11" fill="#55524f">pushes the ratio up</text>
@@ -96,7 +96,8 @@
 <line x1="0" y1="386.0" x2="720" y2="386.0" stroke="#dcd8d3"/>
 <text class="pied-source" x="0" y="401.0" font-size="11" fill="#55524f">Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025; countries sorted by change in the debt</text>
 <text class="pied-source" x="0" y="415.0" font-size="11" fill="#55524f">ratio</text>
-<text class="pied-note" x="0" y="429.0" font-size="11" fill="#55524f">Greece, Cyprus and Portugal received official financing (2010-2018). An accounting comparison: it attributes the fall</text>
-<text class="pied-note" x="0" y="443.0" font-size="11" fill="#55524f">to no policy. Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.</text>
-<text class="pied-licence" x="0" y="457.0" font-size="11" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/</text>
+<text class="pied-note" x="0" y="429.0" font-size="11" fill="#55524f">Greece, Cyprus and Portugal received official financing (2010-2018). An accounting comparison: it does not attribute</text>
+<text class="pied-note" x="0" y="443.0" font-size="11" fill="#55524f">the fall to any policy. Change computed on unrounded values; the sum of the contributions shown may differ by</text>
+<text class="pied-note" x="0" y="457.0" font-size="11" fill="#55524f">0.1 points.</text>
+<text class="pied-licence" x="0" y="471.0" font-size="11" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/</text>
 </svg>

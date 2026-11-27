@@ -92,7 +92,7 @@
 <p class="appel-livre-ligne"><span class="appel-livre__sur">{{ with .Get "sur" }}{{ . }}{{ else }}{{ $T.sur }}{{ end }}</span> <a href="{{ $livre.RelPermalink }}"{{ $hl | safeHTMLAttr }}><cite>{{ partial "fr-typo.html" $livre.Title }}</cite>, the author's book, in French: contents, excerpts and reviews&nbsp;→</a></p>
 {{- else }}
 <aside class="appel-livre">
-  {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf "Couverture — %s" $livre.Title) "wrapClass" "appel-livre__cover-wrap" "class" "appel-livre__cover" "sizes" "150px" "lang" $livre.Lang) }}
+  {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf (cond $en "Cover — %s" "Couverture — %s") $livre.Title) "wrapClass" "appel-livre__cover-wrap" "class" "appel-livre__cover" "sizes" "150px" "lang" $livre.Lang) }}
   <div class="appel-livre__corps">
     {{- /* sur="…" (30/09) : une page qui n'est PAS issue du livre (comparaison internationale) ne peut pas
            porter « Le livre dont cette page est issue » ; elle nomme le lien vrai. Absent : libellé par défaut. */}}

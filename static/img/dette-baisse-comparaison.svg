@@ -95,8 +95,8 @@
 <text x="657.0" y="358" font-size="11" font-weight="600" fill="#26262f" text-anchor="end">+18,7</text>
 <line x1="0" y1="386.0" x2="720" y2="386.0" stroke="#dcd8d3"/>
 <text class="pied-source" x="0" y="401.0" font-size="11" fill="#55524f">Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025 ; pays triés par variation du ratio</text>
-<text class="pied-note" x="0" y="415.0" font-size="11" fill="#55524f">Grèce, Chypre et Portugal ont reçu des financements officiels (2010-2018). Comparaison comptable : elle n'attribue la</text>
-<text class="pied-note" x="0" y="429.0" font-size="11" fill="#55524f">baisse à aucune politique. Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées</text>
-<text class="pied-note" x="0" y="443.0" font-size="11" fill="#55524f">peut différer de 0,1 point.</text>
+<text class="pied-note" x="0" y="415.0" font-size="11" fill="#55524f">La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018). Comparaison comptable : elle</text>
+<text class="pied-note" x="0" y="429.0" font-size="11" fill="#55524f">n'attribue la baisse à aucune politique. Variation calculée sur les valeurs non arrondies ; la somme des contributions</text>
+<text class="pied-note" x="0" y="443.0" font-size="11" fill="#55524f">affichées peut différer de 0,1 point.</text>
 <text class="pied-licence" x="0" y="457.0" font-size="11" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/</text>
 </svg>

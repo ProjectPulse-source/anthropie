@@ -16,7 +16,7 @@
    "titre": "Radioactive waste: volume does not show where the radioactivity is",
    "montre": "At end-2021, high-level waste made up 0.25% of the volume and 97.2% of the declared radioactivity (mostly an upper bound); its final disposal is planned.",
    "source": "Andra, National Inventory (open data, data.gouv.fr); disposal routes: Andra, Les Essentiels 2026",
-   "precaution": "Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra's balances, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement. The chart does not measure health risk and ranks neither risks nor costs."
+   "precaution": "Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra's inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement. The chart does not measure health risk and ranks neither risks nor costs."
   }
  ]
 }

@@ -952,7 +952,7 @@ def _tableaux(r: dict, lang: str) -> dict:
                      "lignes": taux},
         }
     serie = [[s, ("%g" % v) + "%", SEGMENTS_EN[seg], pg.split("|")[0]] for s, v, pg, _, seg in SERIE]
-    serie.insert(17, [REVISION[0], "60% (following report; variant not established)", SEGMENTS_EN[5], REVISION[2].split("|")[0]])
+    serie.insert(17, [REVISION[0], "60% (next year's report; variant not established)", SEGMENTS_EN[5], REVISION[2].split("|")[0]])
     taux = [["General Secretariat of the Government, half-yearly report, 16th legislature",
              "laws passed from 1 July 2022 to 9 June 2024 that call for implementing decrees",
              "decrees (%s measures)" % nb(g["sgg16"]["mesures"]),
@@ -1049,7 +1049,7 @@ T = {
            "d0e": ", {x} sans échéancier",
            "src1": "Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la\u00a0DILA), état\u00a0au\u00a0" + RELEVE,
            "note1": "Mesures des lois promulguées par session (1er\u00a0oct.-30\u00a0sept.), hors conventions. État à la date du relevé : ni un "
-                    "taux historique, ni une efficacité.",
+                    "taux historique, ni une mesure d'efficacité.",
            "t1": "Les mesures d'application des lois, par session de la loi", "s1": "nombre de mesures recensées et leur état au %s" % RELEVE,
            "d1": "Barres horizontales, une par session de 2017-2018 à 2024-2025 : mesures avec un acte publié identifié, en attente, "
                  "indiquées sans objet, statut incomplet. Au total {nmes} mesures, dont {A} en attente. Par session : {liste}. "
@@ -1058,7 +1058,7 @@ T = {
            "l1": ["acte publié identifié", "en attente", "indiquées sans objet", "statut incomplet"],
            "attente": "{} en attente", "e1": "{a} en attente sur {n} mesures",
            "src2": "Baromètre de l'application des lois (état\u00a0au\u00a0%s) ; rapports annuels du Sénat sur l'application des lois" % RELEVE,
-           "note2": "Gris : lois que le baromètre et le Sénat classent différemment. 2024-2025 : le Sénat publie {senat} lois "
+           "note2": "Gris : lois que le baromètre et le Sénat classent différemment. 2024-2025 : le Sénat compte {senat} lois "
                     "d'application directe dans sa synthèse et {publie} ailleurs dans le même rapport ; les {ecart} de plus, sans liste "
                     "nominative, sont en gris. Trait noir : la moitié des lois.",
            "t2": "Les lois classées d'application directe, selon deux sources",
@@ -1087,7 +1087,7 @@ T = {
                     "“pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove "
                     "that the law provided for no measure.",
            "t0": "Laws promulgated in France from Oct. 2017 to Sept. 2025: still waiting for a measure?",
-           "s0": "number of laws per session; administrative statuses at the reading date (5 October 2026)",
+           "s0": "number of laws per session; administrative statuses as at 5 October 2026",
            "l0": ["at least one measure pending", "all measures taken", "no measure to take", "no schedule"],
            "e0": "{a} pending out of {n} laws",
            "d0": "Horizontal bars, one per session from 2017-2018 to 2024-2025, laws promulgated excluding treaties, by status at {r}: "
@@ -1096,7 +1096,7 @@ T = {
            "d0e": ", {x} with no schedule",
            "src1": "Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status\u00a0at\u00a05\u00a0October\u00a02026",
            "note1": "Measures of the laws promulgated per session (1\u00a0Oct.-30\u00a0Sept.), excluding treaties. Status at the reading date: "
-                    "neither a historical rate nor efficiency.",
+                    "neither a historical rate nor a measure of efficiency.",
            "t1": "Implementing measures of French laws, by session of the\u00a0law", "s1": "number of measures listed and their status at 5 October 2026",
            "d1": "Horizontal bars, one per session from 2017-2018 to 2024-2025: measures with an identified published instrument, "
                  "pending, classified as “not applicable”, incomplete status. In total {nmes} measures, {A} of them pending. By "
@@ -1105,11 +1105,11 @@ T = {
            "l1": ["identified published instrument", "pending", "classified as “not applicable”", "incomplete status"],
            "attente": "{} pending", "e1": "{a} pending out of {n} measures",
            "src2": "Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws",
-           "note2": "Grey: laws that the barometer and the Senate classify differently. 2024-2025: the Senate publishes {senat} "
-                    "directly applicable laws in its summary and {publie} elsewhere in the same report; the {ecart} extra laws, with no "
-                    "list of names, are in grey. Black mark: half of the laws.",
+           "note2": "Grey: laws that the barometer and the Senate classify differently. 2024-2025: the Senate counts {senat} "
+                    "directly applicable laws in its summary and {publie} elsewhere in the same report; the {ecart} extra laws, which "
+                    "it does not name, are in grey. Black line: half of the laws.",
            "t2": "Laws classified as directly applicable by two sources",
-           "s2": "number of laws promulgated, excluding treaties; black mark: half of the session's laws",
+           "s2": "number of laws promulgated, excluding treaties; black line: half of the session's laws",
            "d2": "Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently by the "
                  "barometer and the Senate, laws that neither source classifies as directly applicable. By session: {liste}. In {ct_session}, the barometer counts "
                  "{ct_baro} directly applicable laws out of {ct_N}. The values are in the table below the figure.",
@@ -1120,15 +1120,15 @@ T = {
            "src3": "French Senate, annual reports on the application of laws, 2003-2026 (rates as published, page cited in the table)",
            "note3": "%s successive definitions: do not join the segments. Two values for one session and a change of definition are "
                     "two distinct facts. 2009-2010 not shown: cut-off date of the rate not established." % _SEG_EN.capitalize(),
-           "t3": "The implementation rate of laws published by the French Senate, 2002-2003 to 2024-2025",
-           "s3": "in %% of expected measures; %s successive definitions, alternating backgrounds: one segment does not compare with "
-                 "another" % _SEG_EN,
-           "d3": "Points by session, grouped in %s segments separated by changes of definition: {liste}. For 2019-2020, the following "
-                 "report gives 60%% (open circle). The values, their document and their definition are in the table below the "
+           "t3": "The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025",
+           "s3": "in %% of expected measures; %s successive definitions, alternating backgrounds: segments cannot be compared "
+                 "with one another" % _SEG_EN,
+           "d3": "Points by session, grouped in %s segments separated by changes of definition: {liste}. For 2019-2020, the next "
+                 "year's report gives 60%% (open circle). The values, their document and their definition are in the table below the "
                  "figure." % _SEG_EN,
            "d3s": "{s}: {v}% (segment {g})",
-           "pct": "{}%", "leg3": "1 to 6: segments (definitions in the table); open circle: 2019-2020 according to the following report",
-           "leg3m": "1 to 6: segments; open circle: 2019-2020 according to the following report"},
+           "pct": "{}%", "leg3": "1 to 6: segments (definitions in the table); open circle: 2019-2020 according to the next year's report",
+           "leg3m": "1 to 6: segments; open circle: 2019-2020 according to the next year's report"},
 }
 
 

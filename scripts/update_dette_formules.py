@@ -786,15 +786,15 @@ LIGNES = [
                "Exact sur 2017-2024 : dépenses {f6d_dep} pt de PIB, recettes {f6d_rec} pts (comptes de mai 2025)",
                "Depuis 2019 : dépenses {f6d_dep19} pt", "Comptable : étayé ; causal : non établi"),
         "en": ("“Spending stable since 2017; it is falling revenue”", "C. Chatelain",
-               "Accurate for 2017–2024: spending {f6d_dep} pt of GDP, revenue {f6d_rec} pts (May 2025 accounts)",
-               "Since 2019: spending {f6d_dep19} pt", "Accounting: supported; causal: not established")}),
+               "Accurate for 2017–2024: spending {f6d_dep} pts of GDP, revenue {f6d_rec} pts (May 2025 accounts)",
+               "Since 2019: spending {f6d_dep19} pts", "Accounting: supported; causal: not established")}),
     ("mesurer", "F14b", {
         "fr": ("« 66 milliards en 2026 » contre « 75 milliards en 2026 »", "É. Ciotti, F. Bayrou",
                "75 : compatible avec la trajectoire de la Cour ; 66 : aucune prévision 2026 retrouvée",
                "66 égale le chiffre officiel de 2025 : un écho, pas une filiation prouvée", "Pas d'inférence"),
         "en": ("“€66bn in 2026” against “€75bn in 2026”", "É. Ciotti, F. Bayrou",
                "75: consistent with the Court of Audit path; 66: no 2026 forecast found",
-               "66 equals the official 2025 figure: an echo, not a proven borrowing", "No inference")}),
+               "66 equals the official 2025 figure: an echo, not a proven derivation", "No inference")}),
     ("expliquer", "F3", {
         "fr": ("« 50 milliards créés, plus de 100 versés aux créanciers, le double »", "F. Bayrou",
                "Intérêts exacts : prévus par la Cour, {f3_25} Md€ en 2025, {f3_29} en 2029",
@@ -822,11 +822,11 @@ LIGNES = [
                "Plafonds de l'État pour 2026 : {f4_r26} % (mission qui inclut d'autres dépenses)", "Pour l'État, étayé, non décisif"),
         "en": ("“Soon more on interest than on educating our children”", "L. Wauquiez",
                "General government: {f4_r}% in {f4_an}, not before 2029; State: {f4_r_etat}% in 2025",
-               "State ceilings for 2026: {f4_r26}% (programme including other spending)", "For the State, supported, not decisive")}),
+               "State ceilings for 2026: {f4_r26}% (budget mission including other spending)", "For the State, supported, not decisive")}),
     ("conclure", "F5", {
         "fr": ("« La charge laissée à nos enfants augmente de 18 millions par heure »", "P. Christophe",
                "Sous-estimé pour la dette : {f5_hausse} millions par heure",
-               "Proche du déficit prévu pour 2025 : environ {f5_prevu}", "Question distributive : non établi"),
+               "Proche du déficit prévu pour 2025 : environ {f5_prevu}", "Question distributive : non établie"),
         "en": ("“The burden left to our children grows by €18m an hour”", "P. Christophe",
                "Understated for debt: €{f5_hausse}m an hour",
                "Close to the 2025 planned deficit: about {f5_prevu}", "A distributional question: not established")}),
@@ -948,7 +948,7 @@ def fig_grille_m(Aff, lang, svg_d):
 TXT_E = {
     "fr": dict(titre="Taux à dix ans : la France au-dessus ou au-dessous de la Grèce, mois par mois",
                titre_m="Taux à dix ans : la France moins la Grèce, mois par mois",
-               axe="écart France − Grèce, en point de pourcentage", axe_m="France − Grèce, en point",
+               axe="écart France − Grèce, en points de pourcentage", axe_m="France − Grèce, en points",
                desc="Barres mensuelles de janvier 2024 à {f8_dernier} de l'écart entre le rendement à dix ans de la France et celui de la Grèce : "
                     "négatif jusqu'au printemps 2025, positif à partir de {f8_premier} ; août 2025 {f8_aout_fr} contre {f8_aout_el} %, "
                     "septembre 2025 {f8_sept_fr} contre {f8_sept_el} % ; Grèce de nouveau au-dessus {f8_dessous} ; {f8_dernier} : +{f8_ecart_dernier} point.",
@@ -961,10 +961,10 @@ TXT_E = {
                axe="France − Greece spread, percentage points", axe_m="France − Greece, points",
                desc="Monthly bars from January 2024 to {f8_dernier} of the gap between the ten-year yield of France and that of Greece: "
                     "negative until spring 2025, positive from {f8_premier}; August 2025 {f8_aout_fr} against {f8_aout_el}%, "
-                    "September 2025 {f8_sept_fr} against {f8_sept_el}%; Greece above again from {f8_dessous}; {f8_dernier}: +{f8_ecart_dernier} point.",
+                    "September 2025 {f8_sept_fr} against {f8_sept_el}%; Greece above again from {f8_dessous}; {f8_dernier}: +{f8_ecart_dernier} points.",
                seance="debate of 8 September 2025", dessus="France above", dessous="Greece above",
                source="Eurostat, long-term government bond yields, monthly averages (irt_lt_mcby_m); author's calculation",
-               note="Monthly averages. On 8 September 2025, France borrowed at ten years at {f8_tec8}% (Banque de France) and Greece at {f8_hdat8}% (Bank of Greece); on the 4th, a like-for-like measure gave {f8_j4_fr}% against {f8_j4_gr}%. A market price gives the current cost of borrowing, not the relative soundness of two countries.",
+               note="Monthly averages. On 8 September 2025, France's ten-year borrowing rate was {f8_tec8}% (Banque de France) and Greece's {f8_hdat8}% (Bank of Greece); on the 4th, a like-for-like measure gave {f8_j4_fr}% against {f8_j4_gr}%. A market price gives the current cost of borrowing, not the relative soundness of two countries.",
                montre="France borrows at higher rates than Greece from summer 2025, except from March to May 2026: the claim is accurate for the month of the debate, and would not have been six months earlier."),
 }
 

@@ -425,8 +425,8 @@ TXT = {
                     "Au-dessous de zéro, un déficit."),
         "legende_cs": ("FMI, corrigé du cycle", "Commission, structurel", "OCDE, sous-jacent", "observé (Eurostat)"),
         "src_cs": "FMI, %s ; Commission européenne, %s ; OCDE, %s ; Eurostat gov_10a_main, mise à jour du %s",
-        "note_cs": ("Trois méthodes : la Commission et l'OCDE retirent aussi les mesures ponctuelles, le FMI non. Estimations de la "
-                    "production potentielle, non des mesures ; zones grises : %s et %s."),
+        "note_cs": ("Trois méthodes : la Commission et l'OCDE retirent aussi les mesures ponctuelles, le FMI non. Estimations fondées sur la "
+                    "production potentielle, non des valeurs observées ; zones grises : %s et %s."),
         "montre_cs": ("Corrigé du cycle, le déficit primaire de 2022-2025 reste plus creusé qu'en 2015-2019 dans les trois estimations : "
                       "la conjoncture ne suffit pas à l'expliquer."),
         "titre_cs_m": "Déficit primaire corrigé du cycle, trois estimations",
@@ -449,13 +449,13 @@ TXT = {
         "note_cascade": ("Cumulative contributions to the ratio, in points of GDP: neither amounts paid nor causes. "
                          "Totals computed before rounding, hence a possible gap of a tenth."),
         "titre_annuelle": "Year by year: what pushed the debt-to-GDP ratio up or down, %d-%d",
-        "desc_annuelle": ("Stacked bars per year, in points of GDP: in orange the primary balance contribution (deficit as plus, surplus as minus), in blue the net "
+        "desc_annuelle": ("Stacked bars per year, in points of GDP: in orange the primary balance contribution (deficit as positive, surplus as negative), in blue the net "
                           "effect of interest rates and growth, in grey stock-flow adjustments; the black dot is the actual change in "
                           "the ratio. The two largest rises are in 2009 (+%s points) and 2020 (+%s). From 2021 to 2023, the "
                           "interest-growth effect takes %s points off the ratio, as nominal GDP growth, price rises included, accelerates."),
         "legende_annuelle": ("primary balance contribution", "interest-growth effect", "stock-flow adjustments", "change in the ratio"),
         "src_annuelle": "Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, %d-%d; Eurostat release%s",
-        "note_annuelle": ("Points of GDP per year; primary balance: a deficit counts as plus, a surplus as minus; the three "
+        "note_annuelle": ("Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three "
                           "bars add up to the change (black dot), to within a hundredth."),
         "montre_cascade": ("Over the period, interest and nominal growth almost cancelled out; the rise in the debt is mostly due to "
                            "primary deficits, excluding interest."),
@@ -472,8 +472,8 @@ TXT = {
                     "%s, IMF %s then %s, OECD %s then %s. Below zero, a deficit."),
         "legende_cs": ("IMF, cyclically adjusted", "Commission, structural", "OECD, underlying", "observed (Eurostat)"),
         "src_cs": "IMF, %s; European Commission, %s; OECD, %s; Eurostat gov_10a_main, release of %s",
-        "note_cs": ("Three methods: the Commission and the OECD also remove one-off measures, the IMF does not. Estimates of "
-                    "potential output, not measurements; grey bands: %s and %s."),
+        "note_cs": ("Three methods: the Commission and the OECD also remove one-off measures, the IMF does not. Estimates based on "
+                    "potential output, not observed values; grey bands: %s and %s."),
         "montre_cs": ("Cyclically adjusted, the primary deficit of 2022-2025 remains deeper than in 2015-2019 in all three estimates: "
                       "the business cycle alone does not explain it."),
         "titre_cs_m": "Cyclically adjusted primary deficit, three estimates",

@@ -75,7 +75,7 @@ Changes in the ratio are measured in points of GDP. In {{< baisse-val "annee_fin
 ## France: three decades, and three years that stand out {#trois-decennies}
 
 <div class="figure-lecture">
-{{< figure-svg fichier="dette-baisse-decennies-en" alt="For each of the last three decades, four bars: the interest-growth effect, the primary balance, other adjustments, and the change in the debt ratio, their sum. Over the last decade, interest and growth pull the ratio down, primary deficits push it up by more." >}}What pushed the French debt-to-GDP ratio up or down, by decade, in points of GDP cumulated (Eurostat, author's calculation). Orange: what pushes it up; grey: what pulls it down; blue: the change, the sum of the three.{{< /figure-svg >}}
+{{< figure-svg fichier="dette-baisse-decennies-en" alt="For each of the last three decades, four bars: the interest-growth effect, the primary balance, other adjustments, and the change in the debt ratio, their sum. Over the last decade, interest and growth pull the ratio down, but primary deficits push it up by more." >}}What pushed the French debt-to-GDP ratio up or down, by decade, in points of GDP cumulated (Eurostat, author's calculation). Orange: what pushes it up; grey: what pulls it down; blue: the change, the sum of the three.{{< /figure-svg >}}
 <div class="figure-lecture__texte">
 <div class="resultat-phrase">
 

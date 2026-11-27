@@ -341,7 +341,7 @@ TXT = {
                       "déclarée (pour l'essentiel un maximum) ; leur stockage définitif est en projet."),
     "en": dict(titre="Radioactive waste: volume does not show where the radioactivity is",
                titre_m="Radioactive waste: volume does not show where the radioactivity is",
-               desc="For each of the five categories of Andra's balances, share of the volume of radioactive waste and share of "
+               desc="For each of the five categories of Andra's inventory summaries, share of the volume of radioactive waste and share of "
                     "declared radioactivity, end-{an_act} (latest edition declaring activity), and disposal route; {maj_5}% of this "
                     "radioactivity is declared as an upper bound. HA: {vol_ha}% of volume, {act_ha}% of radioactivity. MA-VL: {vol_mavl}%, {act_mavl}%. "
                     "FA-VL: {vol_favl}%, {act_favl}%. FMA-VC: {vol_fmavc}%, {act_fmavc}%. TFA: {vol_tfa}%, {act_tfa}%.",
@@ -349,7 +349,7 @@ TXT = {
                filiere="Disposal route", sous_titre_m="Share of volume and of declared radioactivity, end-{an_act}",
                source="Andra, National Inventory (open data, data.gouv.fr); disposal routes: Andra, Les Essentiels 2026",
                note="Volume in conditioned equivalent and declared radioactivity, both at end-{an_act}, five categories of "
-                    "Andra's balances, which leave out, among others, uranium mining residues and the historical conversion residues "
+                    "Andra's inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues "
                     "at Malvési; {maj_5}% of this radioactivity is declared as an upper bound (“<” sign in the inventory), "
                     "not as an exact measurement. "
                     "The chart does not measure health risk and ranks neither risks nor costs.",

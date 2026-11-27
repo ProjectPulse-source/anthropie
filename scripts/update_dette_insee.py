@@ -617,7 +617,7 @@ LABELS_CARTOUCHE = {
                    "conventions de comptabilité nationale et budgétaire : aucune variation ne se lit entre l'observé et le prévu."),
         "titre_charge": "La charge d'intérêts en milliards d'euros, %s-%s",
         "src_charge_m": ("Eurostat, intérêts dus par les administrations publiques (gov_10a_main, D41PAY), %s-%s ; "
-                         "prévision du Gouvernement, projet de loi de finances pour %d (avis du HCFP, § 115)"),
+                         "prévision du Gouvernement, projet de loi de finances pour %d (avis du HCFP, § 115)"),
         "montre_charge": ("Ce que la dette coûte en euros, et non en part de PIB : "
                           "le creux, puis la remontée."),
         "masses": ("Les intérêts sont une nature de dépense, les trois autres des "
@@ -628,7 +628,7 @@ LABELS_CARTOUCHE = {
                           "passée en dessous de %d à %d, puis repassée au-dessus."),
         "marche": ("Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le "
                    "taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des "
-                   "renouvellements, et inclut l'indexation des titres indexés sur l'inflation."),
+                   "renouvellements, et inclut l'indexation d'une partie des titres sur l'inflation."),
         "src_marche": ("Eurostat irt_lt_mcby_a (taux à 10 ans)  ·  taux implicite : "
                        "Eurostat gov_10a_main et INSEE, %s-%s"),
         "titre_marche": "Taux de marché et coût moyen du stock, %s-%s",
@@ -667,7 +667,7 @@ LABELS_CARTOUCHE = {
                    "national-accounts and budgetary conventions: no change can be read between the observed and the forecast values."),
         "titre_charge": "Interest due in billion euros, %s-%s",
         "src_charge_m": ("Eurostat, interest due by general government (gov_10a_main, D41PAY), %s-%s; Government "
-                         "forecast, %d budget bill (HCFP opinion, para. 115)"),
+                         "forecast, %d budget bill (HCFP opinion, para. 115)"),
         "montre_charge": ("What the debt costs in euros rather than as a share of GDP: "
                           "the trough, then the climb."),
         "masses": ("Interest is a type of spending, the other three are functions: not "
@@ -1129,7 +1129,7 @@ def build_svg_taux(taux: dict[str, float], lang: str = "fr") -> str:
 
 LABELS_LONGUE = {
     "fr": {
-        "titre": "Dette publique française en %% du PIB, de %d à %s",
+        "titre": "Dette publique française en %% du PIB, de %d au %s",
         "desc": ("Elle part de %s %% du PIB en %d, franchit 30 %% en %s, "
                  "60 %% en %s, 80 %% en %s, 100 %% en %s, et atteint %s %% "
                  "au %s."),
@@ -1178,7 +1178,9 @@ def build_svg_marche(apparent: dict, marche: dict, lang: str = "fr") -> str:
     def y(v): return ay0 - (v - vmin) / (vmax - vmin) * (ay0 - ay1)
 
     L = LABELS_MARCHE[lang]
-    num = (lambda v: fr(v, 1)) if lang == "fr" else (lambda v: en(v, 1))
+    # Signe moins typographique (U+2212), comme le reste du dossier : fr() et en() rendent le trait d'union du format
+    # Python, et le creux du taux à 10 ans (2020) est négatif — description et libellé du creux l'écrivaient « -0,1 % ».
+    num = (lambda v: fr(v, 1).replace("-", "−")) if lang == "fr" else (lambda v: en(v, 1).replace("-", "−"))
     first, last = str(years[0]), str(years[-1])
     creux = lg.extremum((str(a) for a in years), lambda k: marche[k], 1, maxi=False)
     pa = [(x(a), y(apparent[str(a)])) for a in years]
@@ -1254,7 +1256,7 @@ def build_svg_charge(interets_md: dict, lang: str = "fr", prev: dict | None = No
                        "projet de loi de finances pour %d : %s milliards en %d, %s en %d. Une prévision, non "
                        "une observation, dans des conventions que l'avis dit mêlées : à ne pas soustraire de la courbe.",
           "etiq_prev": "prévision PLF %d",
-          "src_prev": " ; cercles évidés : prévision du Gouvernement, projet de loi de finances pour %d (avis du HCFP, § 115)"}
+          "src_prev": " ; cercles évidés : prévision du Gouvernement, projet de loi de finances pour %d (avis du HCFP, § 115)"}
          if lang == "fr" else
          {"panneau": "Interest due by general government, billion euros, current prices",
           "creux": "trough of", "titre": "Interest due in billion euros, %s-%s",
@@ -1265,7 +1267,7 @@ def build_svg_charge(interets_md: dict, lang: str = "fr", prev: dict | None = No
                        "bill: %s billion in %d, %s in %d. A forecast, not an observation, in conventions the "
                        "opinion calls mixed: not to be subtracted from the curve.",
           "etiq_prev": "%d budget forecast",
-          "src_prev": "; open circles: Government forecast, %d budget bill (HCFP opinion, para. 115)"})
+          "src_prev": "; open circles: Government forecast, %d budget bill (HCFP opinion, para. 115)"})
     ans = sorted(int(a) for a in interets_md)
     a0, a1 = ans[0], ans[-1]
     creux = lg.extremum(ans, lambda a: interets_md[a], 1, maxi=False)

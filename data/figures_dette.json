@@ -38,14 +38,14 @@
    "titre": "Taux de marché et coût moyen du stock, 1996-2025",
    "montre": "Le coût moyen du stock suit le taux à 10 ans avec des années de retard : il descend moins bas, et remonte moins vite.",
    "source": "Eurostat irt_lt_mcby_a (taux à 10 ans)  ·  taux implicite : Eurostat gov_10a_main et INSEE, 1996-2025",
-   "precaution": "Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des renouvellements, et inclut l'indexation des titres indexés sur l'inflation."
+   "precaution": "Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des renouvellements, et inclut l'indexation d'une partie des titres sur l'inflation."
   },
   {
    "id": "charge",
    "fichier": "charge-interets-mdeur",
    "titre": "La charge d'intérêts en milliards d'euros, 1995-2025",
    "montre": "Ce que la dette coûte en euros, et non en part de PIB : le creux, puis la remontée.",
-   "source": "Eurostat, intérêts dus par les administrations publiques (gov_10a_main, D41PAY), 1995-2025 ; prévision du Gouvernement, projet de loi de finances pour 2027 (avis du HCFP, § 115)",
+   "source": "Eurostat, intérêts dus par les administrations publiques (gov_10a_main, D41PAY), 1995-2025 ; prévision du Gouvernement, projet de loi de finances pour 2027 (avis du HCFP, § 115)",
    "precaution": "Milliards d'euros courants, non corrigés de l'inflation. Cercles évidés : prévision du Gouvernement ; l'avis du Haut Conseil n'en donne la base 2025 qu'arrondie, dans un tableau qui mêle conventions de comptabilité nationale et budgétaire : aucune variation ne se lit entre l'observé et le prévu."
   },
   {
@@ -103,7 +103,7 @@
    "fichier": "charge-interets-mdeur-en",
    "titre": "Interest due in billion euros, 1995-2025",
    "montre": "What the debt costs in euros rather than as a share of GDP: the trough, then the climb.",
-   "source": "Eurostat, interest due by general government (gov_10a_main, D41PAY), 1995-2025; Government forecast, 2027 budget bill (HCFP opinion, para. 115)",
+   "source": "Eurostat, interest due by general government (gov_10a_main, D41PAY), 1995-2025; Government forecast, 2027 budget bill (HCFP opinion, para. 115)",
    "precaution": "Billion euros at current prices, not adjusted for inflation. Open circles: Government forecast; the Haut Conseil's opinion gives its 2025 base only as a rounded figure, in a table that mixes national-accounts and budgetary conventions: no change can be read between the observed and the forecast values."
   },
   {

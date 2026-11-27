@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1167" role="img" font-variant-numeric="tabular-nums" aria-labelledby="mgm-t mgm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1201" role="img" font-variant-numeric="tabular-nums" aria-labelledby="mgm-t mgm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <title id="mgm-t">Category A registrants: published series and series excluding RSA recipients and young people in programmes</title><desc id="mgm-d">Two panels from 2018 to 2026, on the same scale: top, published category A; bottom, the series excluding RSA recipients and young people in programmes. A band marks 2022 (new monthly updating form), a line 1 January 2025 (full employment act). In the third quarter of 2026, 3.4m for published category A and 2.4m excluding RSA recipients and young people in programmes.</desc>
-<rect width="300" height="1167" fill="#ffffff"/>
+<rect width="300" height="1201" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Category A registrants:</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">published series and series</text>
 <text x="0" y="64" font-size="17" font-weight="600" fill="#0A0A0E">excluding RSA recipients</text>
@@ -71,11 +71,13 @@
 <text class="pied-note" x="0" y="1000.0" font-size="13.5" fill="#52514e">support for young people (AIJ),</text>
 <text class="pied-note" x="0" y="1017.0" font-size="13.5" fill="#52514e">according to the Dares. RSA: minimum</text>
 <text class="pied-note" x="0" y="1034.0" font-size="13.5" fill="#52514e">income benefit. Scope and period</text>
-<text class="pied-note" x="0" y="1051.0" font-size="13.5" fill="#52514e">differ from the 2024 cross-tabulation</text>
-<text class="pied-note" x="0" y="1068.0" font-size="13.5" fill="#52514e">figure. Series not labelled since</text>
-<text class="pied-note" x="0" y="1085.0" font-size="13.5" fill="#52514e">1 January 2025 (2021 label, valid</text>
-<text class="pied-note" x="0" y="1102.0" font-size="13.5" fill="#52514e">until 20 May 2026, suspended by</text>
-<text class="pied-note" x="0" y="1119.0" font-size="13.5" fill="#52514e">France's official statistics authority).</text>
-<text class="pied-licence" x="0" y="1140.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="1157.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+<text class="pied-note" x="0" y="1051.0" font-size="13.5" fill="#52514e">differ from those of the 2024</text>
+<text class="pied-note" x="0" y="1068.0" font-size="13.5" fill="#52514e">cross-tabulation figure. Series no</text>
+<text class="pied-note" x="0" y="1085.0" font-size="13.5" fill="#52514e">longer carrying the official</text>
+<text class="pied-note" x="0" y="1102.0" font-size="13.5" fill="#52514e">statistics label since 1 January 2025</text>
+<text class="pied-note" x="0" y="1119.0" font-size="13.5" fill="#52514e">(label granted in 2021, valid until</text>
+<text class="pied-note" x="0" y="1136.0" font-size="13.5" fill="#52514e">20 May 2026, suspended by</text>
+<text class="pied-note" x="0" y="1153.0" font-size="13.5" fill="#52514e">France's official statistics authority).</text>
+<text class="pied-licence" x="0" y="1174.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="1191.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>

@@ -51,7 +51,7 @@ To the question **"what does the debt cost"**, the most direct figure is not the
 ## The scissors effect: twenty-five years of offset, then the turn {#the-scissor-twenty-five-years-of-offset-then-the-turn}
 
 <div class="figure-lecture">
-{{< figure-svg fichier="ciseau-dette-interets-en" alt="Two curves as a percentage of GDP: above, French public debt rises almost continuously since 1995; below, the interest burden of general government falls until 2020, then climbs back." >}}Public debt ({{< dette-val "dette_periode" >}}: {{< dette-val "dette_pct_pib" >}}% of GDP, INSEE, quarterly) and the interest burden of general government ({{< dette-val "interets_annee" >}}: {{< dette-val "interets_pct_pib" >}}% of GDP, Eurostat, annual). Two separate scales, one shared unit: percent of GDP.{{< /figure-svg >}}
+{{< figure-svg fichier="ciseau-dette-interets-en" alt="Two curves as a percentage of GDP: above, French public debt rises almost continuously from 1995 onwards; below, the interest burden of general government falls until 2020, then climbs back." >}}Public debt ({{< dette-val "dette_periode" >}}: {{< dette-val "dette_pct_pib" >}}% of GDP, INSEE, quarterly) and the interest burden of general government ({{< dette-val "interets_annee" >}}: {{< dette-val "interets_pct_pib" >}}% of GDP, Eurostat, annual). Two separate scales, one shared unit: percent of GDP.{{< /figure-svg >}}
 <div class="figure-lecture__texte">
 
 From 1995 to the turn of the 2020s the two curves open like a pair of scissors, until the interest burden bottoms out in {{< dette-val "interets_creux_annee" >}} ({{< dette-val "interets_creux_mdeur" >}} billion euros).

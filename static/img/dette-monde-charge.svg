@@ -119,6 +119,6 @@
 <text class="pied-source" x="0" y="457.0" font-size="11" fill="#52514e">Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025 ; administrations publiques S.13,</text>
 <text class="pied-source" x="0" y="471.0" font-size="11" fill="#52514e">monnaie nationale</text>
 <text class="pied-note" x="0" y="485.0" font-size="11" fill="#52514e">Pointillés : faux jumeaux (plus proche voisin en stock, écart inférieur à 10 points, trois plus grands écarts</text>
-<text class="pied-note" x="0" y="499.0" font-size="11" fill="#52514e">d'intérêts rapportés aux recettes).</text>
+<text class="pied-note" x="0" y="499.0" font-size="11" fill="#52514e">d'intérêts rapportés aux recettes). Sans nom faute de place : Lettonie.</text>
 <text class="pied-licence" x="0" y="513.0" font-size="11" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-comparaison-internationale/</text>
 </svg>

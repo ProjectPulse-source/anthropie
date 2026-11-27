@@ -737,7 +737,7 @@ def fig_concours(c, A):
     nat = c["nat"]
     a0, a1 = 2008, max(m)
     desc = ("Courbes 2008-%d de la part des postes pourvus. CAPES de mathématiques : %s %% en 2023, %s en 2024, %s en 2025. "
-            "CAPES de physique-chimie : %s, %s, %s. Ensemble des concours externes (années publiées) : %s %% en 2015, %s en 2025. "
+            "CAPES de physique-chimie : %s %% en 2023, %s en 2024, %s en 2025. Ensemble des concours externes (années publiées) : %s %% en 2015, %s en 2025. "
             "Session 2026, hors série (deux concours, bac+3 et bac+5, ministère) : CAPES de mathématiques %s %%, de physique-chimie %s %%."
             % (a1, A["m23"], A["m24"], A["m25"], A["pc23"], A["pc24"], A["pc25"], A["nat15"], A["nat25"], A["m26"], A["pc26"]))
     h = 290
@@ -908,7 +908,7 @@ def fig_concours_m(c, A, svg_d):
         y += 22
         e.append('<text x="22" y="%d" font-size="%s" fill="%s">2025 : %s %% · 2026 : %s %%</text>' % (y, FS_MIN, pied_figure.encre_texte(col), v25, v26))
     y += 26
-    for ligne in coupe("Point creux, 2026 : deux concours (bac+3 et bac+5), plus de postes, hors série. Deux CAPES seulement : "
+    for ligne in coupe("Point creux, 2026 : deux concours (bac+3 et bac+5), davantage de postes, hors série. Deux CAPES seulement : "
                        "l'ensemble des concours figure dans la version détaillée.", 38):
         e.append('<text x="0" y="%d" font-size="%s" fill="%s">%s</text>' % (y, FS_MIN, INK2, esc(ligne)))
         y += 18

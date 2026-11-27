@@ -178,7 +178,7 @@ Article 50: "{{< ado-val "cit_art50" >}}"
 
 </details>
 
-{{< figure-svg fichier="adopter-493-en" alt="Horizontal bars by legislature: uses of article 49, paragraph 3 on a Finance Bill or Social Security Financing Bill, and on another bill, with under each bar the number of distinct bills and the motions of no confidence carried. Those of the 14th and 15th concern other bills; those of the 16th mostly, and those of the ongoing 17th entirely, concern Finance Bills or Social Security Financing Bills. The values are in the table below the figure." >}}Uses of article 49, paragraph 3, each counted once, by the categories of that paragraph: the public finance programming act falls under "one other bill". This count covers all bills, finance bills included.{{< /figure-svg >}}
+{{< figure-svg fichier="adopter-493-en" alt="Horizontal bars by legislature: uses of Article 49(3) on a Finance Bill or Social Security Financing Bill, and on another bill, with under each bar the number of distinct bills and the motions of no confidence carried. Those of the 14th and 15th concern other bills; those of the 16th mostly, and those of the ongoing 17th entirely, concern Finance Bills or Social Security Financing Bills. The values are in the table below the figure." >}}Uses of article 49, paragraph 3, each counted once, by the categories of that paragraph: the public finance programming bill counts as an "other bill". This count covers all bills, finance bills included.{{< /figure-svg >}}
 
 {{< fig-actions id="493" >}}
 

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 951" role="img" font-variant-numeric="tabular-nums" aria-labelledby="futurs-leviers-m-t futurs-leviers-m-d" font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 968" role="img" font-variant-numeric="tabular-nums" aria-labelledby="futurs-leviers-m-t futurs-leviers-m-d" font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif">
 <title id="futurs-leviers-m-t">Dette publique en 2035 : ce que changent le solde, les taux et la croissance</title><desc id="futurs-leviers-m-d">Effet en 2035 sur le ratio dette/PIB, en points de PIB, par rapport à la référence de la Commission. Orange : la dette augmente ; gris : elle baisse ; contour pointillé : calcul comptable. Solde primaire supérieur d'un point de PIB chaque année, de 2028 à 2035 : −8,2 ; taux de marché plus bas de 0,2 point : −1,0 ; taux de marché plus hauts de 1 point : +5,5 ; croissance réelle plus forte de 0,5 point par an, à inflation inchangée : −5,7 ; croissance réelle plus faible de 0,5 point par an, à inflation inchangée : +5,9.</desc>
-<rect width="300" height="951" fill="#ffffff"/>
+<rect width="300" height="968" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#1a1a1a">Dette publique en 2035 : ce</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#1a1a1a">que changent le solde, les</text>
 <text x="0" y="64" font-size="17" font-weight="600" fill="#1a1a1a">taux et la croissance</text>
@@ -45,14 +45,15 @@
 <text class="pied-source" x="0" y="729.0" font-size="13.5" fill="#52514e">Calculs de l'auteur à partir de la</text>
 <text class="pied-source" x="0" y="746.0" font-size="13.5" fill="#52514e">référence de la Commission européenne</text>
 <text class="pied-source" x="0" y="763.0" font-size="13.5" fill="#52514e">(Debt Sustainability Monitor 2025,</text>
-<text class="pied-source" x="0" y="780.0" font-size="13.5" fill="#52514e">fiche France), moteur testé contre la</text>
-<text class="pied-source" x="0" y="797.0" font-size="13.5" fill="#52514e">Commission et contre la sensibilité</text>
-<text class="pied-source" x="0" y="814.0" font-size="13.5" fill="#52514e">publiée par l'AFT.</text>
-<text class="pied-note" x="0" y="835.0" font-size="13.5" fill="#52514e">Sensibilités : un seul paramètre</text>
-<text class="pied-note" x="0" y="852.0" font-size="13.5" fill="#52514e">modifié à la fois, les autres</text>
-<text class="pied-note" x="0" y="869.0" font-size="13.5" fill="#52514e">inchangés ; ni prévisions, ni</text>
-<text class="pied-note" x="0" y="886.0" font-size="13.5" fill="#52514e">évaluations complètes de politiques,</text>
-<text class="pied-note" x="0" y="903.0" font-size="13.5" fill="#52514e">ni classement coût-bénéfice.</text>
-<text class="pied-licence" x="0" y="924.0" font-size="13.5" fill="#52514e">Graphique : Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="941.0" font-size="13.5" fill="#52514e">· stephane-lalut.com</text>
+<text class="pied-source" x="0" y="780.0" font-size="13.5" fill="#52514e">fiche France), moteur de calcul</text>
+<text class="pied-source" x="0" y="797.0" font-size="13.5" fill="#52514e">confronté aux résultats de la</text>
+<text class="pied-source" x="0" y="814.0" font-size="13.5" fill="#52514e">Commission et à la sensibilité publiée</text>
+<text class="pied-source" x="0" y="831.0" font-size="13.5" fill="#52514e">par l'AFT.</text>
+<text class="pied-note" x="0" y="852.0" font-size="13.5" fill="#52514e">Sensibilités : un seul paramètre</text>
+<text class="pied-note" x="0" y="869.0" font-size="13.5" fill="#52514e">modifié à la fois, les autres</text>
+<text class="pied-note" x="0" y="886.0" font-size="13.5" fill="#52514e">inchangés ; ni prévisions, ni</text>
+<text class="pied-note" x="0" y="903.0" font-size="13.5" fill="#52514e">évaluations complètes de politiques,</text>
+<text class="pied-note" x="0" y="920.0" font-size="13.5" fill="#52514e">ni classement coût-bénéfice.</text>
+<text class="pied-licence" x="0" y="941.0" font-size="13.5" fill="#52514e">Graphique : Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="958.0" font-size="13.5" fill="#52514e">· stephane-lalut.com</text>
 </svg>

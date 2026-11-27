@@ -29,7 +29,7 @@
 <circle cx="256.8" cy="371.4" r="3.6" fill="#8a8781" stroke="#ffffff" stroke-width="1"/>
 <circle cx="289.9" cy="278.8" r="3.6" fill="#8a8781" stroke="#ffffff" stroke-width="1"/>
 <circle cx="289.9" cy="315.9" r="3.6" fill="#eb6834" stroke="#ffffff" stroke-width="1"/>
-<text x="0" y="425.0" font-size="13.5" font-weight="600" fill="#26262f">2020, GDP fell: marker +6.1%</text>
+<text x="0" y="425.0" font-size="13.5" font-weight="600" fill="#26262f">2020, fall in GDP: marker +6.1%</text>
 <text x="0" y="444.0" font-size="13.5" font-weight="600" fill="#26262f">2021, GDP rebound: marker −7.3%</text>
 <text x="0" y="463.0" font-size="13.5" font-weight="600" fill="#26262f">2025: observed −2.9%, marker +0.1%,</text>
 <text x="0" y="482.0" font-size="13.5" font-weight="600" fill="#26262f">gap 3.0 points</text>

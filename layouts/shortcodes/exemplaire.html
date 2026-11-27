@@ -19,7 +19,7 @@
 {{- $livre := site.GetPage (printf "/livres/%s" $slug) -}}
 {{- if not $livre -}}{{ errorf "exemplaire: fiche /livres/%s introuvable (%s)" $slug .Page.File.Path }}{{- end -}}
 <aside class="exemplaire">
-  {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf "Couverture — %s" $livre.Title) "wrapClass" "exemplaire__cover-wrap" "class" "exemplaire__cover" "sizes" "104px" "lang" $livre.Lang) }}
+  {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf (cond (eq .Page.Lang "en") "Cover — %s" "Couverture — %s") $livre.Title) "wrapClass" "exemplaire__cover-wrap" "class" "exemplaire__cover" "sizes" "104px" "lang" $livre.Lang) }}
   <div class="exemplaire__corps">
     <div>
       {{- with .Get "surtitre" }}<p class="exemplaire__surtitre">{{ . }}</p>{{ end }}

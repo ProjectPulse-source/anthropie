@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1009" role="img" font-variant-numeric="tabular-nums" aria-labelledby="drm-t drm-d" font-family="Inter, &#x27;Helvetica Neue&#x27;, Arial, sans-serif">
-<title id="drm-t">Radioactive waste: volume does not show where the radioactivity is</title><desc id="drm-d">For each of the five categories of Andra's balances, share of the volume of radioactive waste and share of declared radioactivity, end-2021 (latest edition declaring activity), and disposal route; 88.4% of this radioactivity is declared as an upper bound. HA: 0.25% of volume, 97.2% of radioactivity. MA-VL: 2.2%, 2.7%. FA-VL: 5.9%, 0.01%. FMA-VC: 55.7%, 0.12%. TFA: 35.9%, &lt; 0.01%.</desc>
+<title id="drm-t">Radioactive waste: volume does not show where the radioactivity is</title><desc id="drm-d">For each of the five categories of Andra's inventory summaries, share of the volume of radioactive waste and share of declared radioactivity, end-2021 (latest edition declaring activity), and disposal route; 88.4% of this radioactivity is declared as an upper bound. HA: 0.25% of volume, 97.2% of radioactivity. MA-VL: 2.2%, 2.7%. FA-VL: 5.9%, 0.01%. FMA-VC: 55.7%, 0.12%. TFA: 35.9%, &lt; 0.01%.</desc>
 <rect width="300" height="1009" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#26262f">Radioactive waste: volume does</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#26262f">not show where the</text>
@@ -49,15 +49,15 @@
 <text class="pied-note" x="0" y="774.0" font-size="13.5" fill="#55524f">Volume in conditioned equivalent and</text>
 <text class="pied-note" x="0" y="791.0" font-size="13.5" fill="#55524f">declared radioactivity, both at</text>
 <text class="pied-note" x="0" y="808.0" font-size="13.5" fill="#55524f">end-2021, five categories of Andra's</text>
-<text class="pied-note" x="0" y="825.0" font-size="13.5" fill="#55524f">balances, which leave out, among</text>
-<text class="pied-note" x="0" y="842.0" font-size="13.5" fill="#55524f">others, uranium mining residues and</text>
-<text class="pied-note" x="0" y="859.0" font-size="13.5" fill="#55524f">the historical conversion residues at</text>
-<text class="pied-note" x="0" y="876.0" font-size="13.5" fill="#55524f">Malvési; 88.4% of this radioactivity</text>
-<text class="pied-note" x="0" y="893.0" font-size="13.5" fill="#55524f">is declared as an upper bound</text>
-<text class="pied-note" x="0" y="910.0" font-size="13.5" fill="#55524f">(“&lt;” sign in the inventory), not as an</text>
-<text class="pied-note" x="0" y="927.0" font-size="13.5" fill="#55524f">exact measurement. The chart does not</text>
-<text class="pied-note" x="0" y="944.0" font-size="13.5" fill="#55524f">measure health risk and ranks neither</text>
-<text class="pied-note" x="0" y="961.0" font-size="13.5" fill="#55524f">risks nor costs.</text>
-<text class="pied-licence" x="0" y="982.0" font-size="13.5" fill="#6f6c66">Computed by Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-note" x="0" y="825.0" font-size="13.5" fill="#55524f">inventory summaries, which leave out,</text>
+<text class="pied-note" x="0" y="842.0" font-size="13.5" fill="#55524f">among others, uranium mining residues</text>
+<text class="pied-note" x="0" y="859.0" font-size="13.5" fill="#55524f">and the historical conversion residues</text>
+<text class="pied-note" x="0" y="876.0" font-size="13.5" fill="#55524f">at Malvési; 88.4% of this</text>
+<text class="pied-note" x="0" y="893.0" font-size="13.5" fill="#55524f">radioactivity is declared as an upper</text>
+<text class="pied-note" x="0" y="910.0" font-size="13.5" fill="#55524f">bound (“&lt;” sign in the inventory), not</text>
+<text class="pied-note" x="0" y="927.0" font-size="13.5" fill="#55524f">as an exact measurement. The chart</text>
+<text class="pied-note" x="0" y="944.0" font-size="13.5" fill="#55524f">does not measure health risk and ranks</text>
+<text class="pied-note" x="0" y="961.0" font-size="13.5" fill="#55524f">neither risks nor costs.</text>
+<text class="pied-licence" x="0" y="982.0" font-size="13.5" fill="#6f6c66">Computed by Stéphane Lalut, CC BY 4.0</text>
 <text class="pied-licence" x="0" y="999.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>

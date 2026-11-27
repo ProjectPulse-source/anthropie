@@ -80,7 +80,7 @@ Oui. La mesure en est une même dictée de 67&nbsp;mots, donnée à des élèves
 <figure class="figure-ciseau">
   <picture>
     <source media="screen and (max-width: 899px)" srcset="/img/langue-dictee-m.svg" width="300" height="757">
-    <img src="/img/langue-dictee.svg" alt="Barres empilées, nombre moyen d'erreurs à la même dictée de CM2 : en 1987, {{< lan-val "lex87" >}} erreurs lexicales et {{< lan-val "aut87" >}} autres erreurs, {{< lan-val "tot87" >}} au total ; en 2007, {{< lan-val "lex07" >}} et {{< lan-val "aut07" >}}, {{< lan-val "tot07" >}} ; en 2015, {{< lan-val "lex15" >}} et {{< lan-val "aut15" >}}, {{< lan-val "tot15" >}} ; en 2021, {{< lan-val "lex21" >}} et {{< lan-val "aut21" >}}, {{< lan-val "tot21" >}}." width="720" height="455" loading="lazy">
+    <img src="/img/langue-dictee.svg" alt="Barres empilées, nombre moyen d'erreurs à la même dictée de CM2 : en 1987, {{< lan-val "lex87" >}} erreurs lexicales et {{< lan-val "aut87" >}} autres erreurs, {{< lan-val "tot87" >}} au total ; en 2007, {{< lan-val "lex07" >}} et {{< lan-val "aut07" >}}, soit {{< lan-val "tot07" >}} ; en 2015, {{< lan-val "lex15" >}} et {{< lan-val "aut15" >}}, soit {{< lan-val "tot15" >}} ; en 2021, {{< lan-val "lex21" >}} et {{< lan-val "aut21" >}}, soit {{< lan-val "tot21" >}}." width="720" height="455" loading="lazy">
   </picture>
   <figcaption>Nombre moyen d'erreurs à la même dictée de 67 mots, élèves de CM2 du public (DEPP, Note d'Information 22.37).</figcaption>
 </figure>

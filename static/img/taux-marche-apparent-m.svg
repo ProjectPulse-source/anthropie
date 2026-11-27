@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 605" role="img" font-variant-numeric="tabular-nums" aria-labelledby="tmm-t tmm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<title id="tmm-t">Taux de marché et coût moyen du stock, 1996-2025</title><desc id="tmm-d">Deux courbes en pourcentage par an. Le taux à 10 ans passe de 6,3 % en 1996 à -0,1 % en 2020, puis remonte à 3,3 % en 2025. Le taux implicite, coût moyen du stock, passe de 6,5 % à 1,2 %, puis ne remonte qu'à 2,0 % en 2025.</desc>
+<title id="tmm-t">Taux de marché et coût moyen du stock, 1996-2025</title><desc id="tmm-d">Deux courbes en pourcentage par an. Le taux à 10 ans passe de 6,3 % en 1996 à −0,1 % en 2020, puis remonte à 3,3 % en 2025. Le taux implicite, coût moyen du stock, passe de 6,5 % à 1,2 %, puis ne remonte qu'à 2,0 % en 2025.</desc>
 <rect width="300" height="605" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Taux de marché et coût moyen</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">du stock, 1996-2025</text>
@@ -33,8 +33,8 @@
 <text class="pied-note" x="0" y="489.0" font-size="13.5" fill="#52514e">moyen de tout le stock, ne suit les</text>
 <text class="pied-note" x="0" y="506.0" font-size="13.5" fill="#52514e">taux de marché qu'au fil des</text>
 <text class="pied-note" x="0" y="523.0" font-size="13.5" fill="#52514e">renouvellements, et inclut</text>
-<text class="pied-note" x="0" y="540.0" font-size="13.5" fill="#52514e">l'indexation des titres indexés sur</text>
-<text class="pied-note" x="0" y="557.0" font-size="13.5" fill="#52514e">l'inflation.</text>
+<text class="pied-note" x="0" y="540.0" font-size="13.5" fill="#52514e">l'indexation d'une partie des titres</text>
+<text class="pied-note" x="0" y="557.0" font-size="13.5" fill="#52514e">sur l'inflation.</text>
 <text class="pied-licence" x="0" y="578.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
 <text class="pied-licence" x="0" y="595.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>

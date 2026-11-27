@@ -321,6 +321,8 @@ def mutation(c: dict):
         c["part_2030"] = 45.0
     elif m == "abandon":
         c["statuts"]["abandonne_depuis_2023"] = 0.3
+    elif m == "accord":       # 2,4 GW suspendus : le singulier écrit dans l'alt et la description doit tomber
+        c["statuts"]["suspendu"] = 2.4
     elif m == "totaux":       # une couleur mal attribuée ou une échelle fausse : une somme mesurée s'écarte du total écrit
         c["totaux_mesures"]["hydrogene"] += 1.0
     elif m == "trace2035":
@@ -363,6 +365,11 @@ def gardes(c: dict) -> int:
       % (v["res_nov2025"], v["tot_h2"], v["tot_ind"]))
     g(c["part_2030"] > 50, "« plus de la moitié vise une mise en service à partir de 2030 » : %.1f %%" % c["part_2030"])
     g(st["abandonne_depuis_2023"] >= 0.5, "« près d'un gigawatt abandonné depuis 2023 » (au moins 0,5) : %.2f" % st["abandonne_depuis_2023"])
+    # accords écrits au singulier autour de jetons (alt de la page, description de la figure) : « 0,2 GW suspendu »,
+    # « 0,9 GW abandonné », « 0,8 GW déjà raccordé » -- singulier sous 2 (relecture des alt et des figures, 27/11/2026)
+    g(round(st["suspendu"], 1) < 2 and round(st["abandonne_depuis_2023"], 1) < 2 and round(v["mw_rte"] / 1000, 1) < 2,
+      "« GW suspendu / abandonné / déjà raccordé » au singulier : %.1f, %.1f, %.1f GW"
+      % (st["suspendu"], st["abandonne_depuis_2023"], v["mw_rte"] / 1000))
     g(abs(f["rapide"]["2035"] - v["r2035"]) <= 0.6 and abs(f["lente"]["2035"] - v["l2035"]) <= 0.6,
       "temoin de la figure 2.10 : traces 2035 %.1f / %.1f pour %.0f / %.0f ecrits" % (f["rapide"]["2035"], f["lente"]["2035"], v["r2035"], v["l2035"]))
     g(sorted(round(f[t]["2030"]) for t in ("lente", "rapide")) == [round(x) for x in f["etiquettes_2030"]],
@@ -438,8 +445,8 @@ TXT = {
                v_m24="{rpt_2024} TWh", v_m25="près de {rpt_2025} TWh", v_e24="{sd_bas} à {sd_haut} TWh", v_t30="{l2030} à {r2030} TWh", v_t35="{l2035} à {r2035} TWh",
                desc="Deux panneaux, deux grandeurs. Puissance de raccordement réservée par les data centers auprès de RTE : environ {res_fin2024} GW "
                     "fin 2024, {res_nov2025} GW en novembre 2025 (dont {st_avant2030} GW pour une mise en service avant 2030, {st_2030} GW à partir "
-                    "de 2030 et {st_suspendu} GW suspendus), près de {res_mai2026} GW en mai 2026 ; {rac_gw} GW déjà raccordés au réseau de RTE ({sites_rte} sites, selon sa page du {date_web}, sans date de mesure) ; environ "
-                    "{st_abandon} GW abandonnés depuis 2023. Consommation des data centers sur sites dédiés : {rpt_2024} TWh en 2024 et près de "
+                    "de 2030 et {st_suspendu} GW suspendu), près de {res_mai2026} GW en mai 2026 ; {rac_gw} GW déjà raccordé au réseau de RTE ({sites_rte} sites, selon sa page du {date_web}, sans date de mesure) ; environ "
+                    "{st_abandon} GW abandonné depuis 2023. Consommation des data centers sur sites dédiés : {rpt_2024} TWh en 2024 et près de "
                     "{rpt_2025} TWh en 2025 mesurés sur le réseau de RTE ; {sd_bas} à {sd_haut} TWh estimés pour l'ensemble en 2024 ; "
                     "{l2030} à {r2030} TWh en 2030 et {l2035} à {r2035} TWh en 2035 dans les deux trajectoires de RTE.",
                source="RTE : Bilan prévisionnel 2025-2035 (déc. 2025), Bilan électrique 2025 (févr. 2026), page « Les data centers en chiffres clés » "

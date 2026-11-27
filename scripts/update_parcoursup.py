@@ -883,7 +883,10 @@ def affichage(c: dict) -> dict:
             A[r + "m_" + JETON_MOTIF[m]] = n0(t["ecartees"][m])
         for cle, _, _, lib in TRANCHES:
             v, j = t["tranches"][cle], r + JETON_TRANCHE[cle] + "_"
-            A.update({j + "lib": lib.replace(" %", lg.NBSP + "%"), j + "court": COURT_TRANCHE[cle].replace(" %", lg.NBSP + "%"),
+            # « lib » ouvre une phrase dans le texte alternatif de la figure 1 (« … médiane 29 %. Moins de 20 % : … ») :
+            # majuscule, comme dans la figure et sa description (relecture de langue, 27/11/2026). Sans effet sur les
+            # libellés qui commencent par un chiffre ; « court », lu dans la phrase, reste en minuscule.
+            A.update({j + "lib": lib.capitalize().replace(" %", lg.NBSP + "%"), j + "court": COURT_TRANCHE[cle].replace(" %", lg.NBSP + "%"),
                       j + "n": n0(v["n"]), j + "d1": n0(v["d1"]), j + "med": n0(v["mediane"]),
                       j + "d9": n0(v["d9"]), j + "reste": n1(v["reste_90"]), j + "reste_n": n0(v["n_reste_90"]),
                       j + "b20": n1(v["baisse_20"]), j + "b20_n": n0(v["n_baisse_20"]), j + "cinq": n1(v["perte_cinquieme"]),
@@ -965,7 +968,7 @@ LIC_FIG = "Calcul Stéphane Lalut, licence CC BY 4.0 · " + PAGE_URL
 LIC_FIG_M = "Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"
 TRANCHE_RESULTAT = "60-75"      # la tranche de la phrase de résultat : ses valeurs sont en ancrage dans la figure 1
 NOM_FILIERE = {"CPGE": "Classes préparatoires", "BTS": "BTS", "BUT": "BUT", "Licence": "Licences (hors accès santé)",
-               "Licence_Las": "Licences accès santé (L.AS)", "PASS": "Parcours accès santé (PASS)",
+               "Licence_Las": "Licences accès santé (L.AS)", "PASS": "PASS (accès spécifique santé)",
                "IFSI": "Soins infirmiers (IFSI)", "EFTS": "Travail social (EFTS)", "Ecole d'Ingénieur": "Écoles d'ingénieurs",
                "Ecole de Commerce": "Écoles de commerce", "Autre formation": "Autres formations"}
 ECHELLE_FILIERES = (-15, 3)     # points ; une médiane hors de l'échelle arrête la génération
@@ -1009,8 +1012,8 @@ FIG = {
         note_m="Lecture : {d_f_cpge_med_pts} signifie que la moitié des classes préparatoires ont perdu "
                "{d_f_cpge_perte_pts} de taux d'accès ou plus ({d_f_cpge_exemple}). Une médiane nulle ne veut pas dire que "
                "chaque formation est restée stable. Les deux points d'une filière ne portent pas tout à fait sur les "
-               "mêmes formations ; les formations classées par le ministère dans une autre filière ({p_recl_n} en {p_a}, "
-               "{d_recl_n} en {d_a}) ne sont pas dessinées. Ces données ne disent ni la cause d'une baisse, ni si elle se reproduira, ni les chances d'un "
+               "mêmes formations ; les formations que le ministère a classées dans une autre filière d'une session à "
+               "l'autre ({p_recl_n} de {p_de}~à~{p_a}, {d_recl_n} de {d_de}~à~{d_a}) ne sont pas dessinées. Ces données ne disent ni la cause d'une baisse, ni si elle se reproduira, ni les chances d'un "
                "candidat.",
         montre="De {d_de} à {d_a}, la moitié des classes préparatoires ont perdu {d_f_cpge_perte_pts} de taux d'accès ou "
                "plus ; la variation médiane est de {d_f_bts_med_pts} en BTS, de {d_f_but_med_pts} en BUT, et nulle en licence. "

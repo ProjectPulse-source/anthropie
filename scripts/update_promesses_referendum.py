@@ -803,7 +803,9 @@ def etiquette_scrutin(l, lang) -> str:
     a = l["date_scrutin"][:4]
     if a == "1962":
         m = int(l["date_scrutin"][5:7])
-        return "%s (%s)" % (a, (MOIS_FR if lang == "fr" else MOIS_EN)[m][:3].lower() + ".")
+        # Abréviation du mois : minuscule en français (« avr. »), capitale en anglais (« Apr. ») ; relecture de langue
+        # des figures servies, 27/11/2026 (l'anglais écrivait « 1962 (apr.) »).
+        return "%s (%s)" % (a, (MOIS_FR[m][:3].lower() if lang == "fr" else MOIS_EN[m][:3]) + ".")
     return a
 
 
@@ -815,7 +817,7 @@ def liste_oui(R, lang) -> str:
 
 
 T = {
-    "fr": {"t1": "Les référendums nationaux depuis 1958", "s1": "date du scrutin et part des « oui » parmi les suffrages exprimés, arrêté au {arrete}",
+    "fr": {"t1": "Les référendums nationaux depuis 1958", "s1": "date du scrutin et part des « oui » parmi les suffrages exprimés, état au {arrete}",
            "d1": "Frise de 1958 à 2026 portant {N} référendums nationaux : {A} adoptés et {R} rejetés (1969 et 2005) ; aucun scrutin depuis le {dernier}. Part des oui parmi les exprimés : {liste}.",
            "src1": "Conseil constitutionnel, proclamations des résultats (stock CONSTIT de la DILA, arrêté au 05/10/2026) ; Journal officiel",
            "note1": "Référendums nationaux des art. 11 et 89 seulement (aucun n'a eu lieu au titre de l'art. 88-5) ; hors scrutin du 28/09/1958 et consultations locales.",
@@ -831,7 +833,7 @@ T = {
            "t1m": "Les référendums nationaux depuis 1958", "s1m": "part des « oui » parmi les exprimés",
            "t2m": "Le référendum d'initiative partagée, 2015-{an_arrete}", "dernier_m": "Aucun scrutin depuis le {dernier}"},
     "en": {"t1": "National referendums in France since 1958", "s1": "date of the vote and share of 'yes' among valid votes, as at {arrete}",
-           "d1": "Timeline from 1958 to 2026 with {N} national referendums: {A} adopted and {R} rejected (1969 and 2005); no vote since {dernier}. Share of yes among valid votes: {liste}.",
+           "d1": "Timeline from 1958 to 2026 with {N} national referendums: {A} adopted and {R} rejected (1969 and 2005); no vote since {dernier}. Share of yes votes among valid votes: {liste}.",
            "src1": "Conseil constitutionnel, proclamations of results (DILA CONSTIT database, as at 5 Oct. 2026); Journal officiel",
            "note1": "National referendums under articles 11 and 89 only (none was held under article 88-5); excludes the vote of 28 Sept. 1958 and local consultations.",
            "adopte": "adopted", "rejete": "rejected", "aucun": "no referendum for {annees_depuis} years",
@@ -840,7 +842,7 @@ T = {
            "d2": "Referrals to the Conseil constitutionnel: {S_chiffre}; meeting the statutory conditions: {C_chiffre}; support of one tenth of registered voters reached: 0; put to a referendum: 0. The bill that met the conditions collected {soutiens} signatures of support for {seuil} required, {part_seuil}% of the threshold.",
            "src2": "Conseil constitutionnel, 'RIP' decisions (DILA CONSTIT database, as at 5 Oct. 2026); Constitution, art. 11",
            "note2": "{depots_maj} other bills tabled 'under article 11' (Senate, National Assembly) gave rise to no decision.",
-           "e1": "Referrals", "e2": "Met the statutory conditions", "e3": "One tenth of voters' support reached", "e4": "Put to a referendum",
+           "e1": "Referrals", "e2": "Met the statutory conditions", "e3": "Backed by one tenth of registered voters", "e4": "Put to a referendum",
            "sout": "Signatures collected: {soutiens}", "seuil": "Threshold: {seuil} (one tenth of registered voters)",
            "part": "{part_seuil}% of the threshold",
            "t1m": "National referendums in France since 1958", "s1m": "share of 'yes' among valid votes",

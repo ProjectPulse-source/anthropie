@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 509" role="img" font-variant-numeric="tabular-nums" aria-labelledby="futurs-leviers-t futurs-leviers-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 523" role="img" font-variant-numeric="tabular-nums" aria-labelledby="futurs-leviers-t futurs-leviers-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
 <title id="futurs-leviers-t">Public debt in 2035: how far the primary balance, interest rates and growth move it</title><desc id="futurs-leviers-d">Effect on the debt-to-GDP ratio in 2035, in percentage points of GDP, relative to the Commission's baseline. Orange: debt rises; grey: debt falls; dotted outline: accounting calculation. Primary balance 1 percentage point of GDP higher every year, from 2028 to 2035: −8.2; market rates 0.2 percentage points lower: −1.0; market rates 1 percentage point higher: +5.5; real growth 0.5 percentage points higher each year, inflation unchanged: −5.7; real growth 0.5 percentage points lower each year, inflation unchanged: +5.9.</desc>
-<rect width="720" height="509" fill="#ffffff"/>
+<rect width="720" height="523" fill="#ffffff"/>
 <text x="0.0" y="22.0" font-size="17" font-weight="600" text-anchor="start" fill="#1a1a1a">Public debt in 2035: how far the primary balance, interest rates and growth move it</text>
 <text x="0.0" y="44.0" font-size="13" font-weight="400" text-anchor="start" fill="#52514e">Effect on the debt-to-GDP ratio in 2035, in percentage points of GDP, relative to the Commission's baseline</text>
 <text x="0.0" y="62.0" font-size="13" font-weight="400" text-anchor="start" fill="#52514e">Orange: debt rises; grey: debt falls; dotted outline: accounting calculation.</text>
@@ -39,8 +39,9 @@
 <text x="700.0" y="414.0" font-size="12" font-weight="400" text-anchor="middle" fill="#52514e">+10</text>
 <line x1="0" y1="430.0" x2="720" y2="430.0" stroke="#d8d6d0"/>
 <text class="pied-source" x="0" y="445.0" font-size="11" fill="#52514e">Author's calculations based on the European Commission's baseline (Debt Sustainability Monitor 2025, France country</text>
-<text class="pied-source" x="0" y="459.0" font-size="11" fill="#52514e">fiche), engine tested against the Commission and against the sensitivity published by the French Treasury (AFT).</text>
-<text class="pied-note" x="0" y="473.0" font-size="11" fill="#52514e">Sensitivities: one parameter changed at a time, the others unchanged. These are not forecasts, full policy assessments</text>
-<text class="pied-note" x="0" y="487.0" font-size="11" fill="#52514e">or a cost-benefit ranking.</text>
-<text class="pied-licence" x="0" y="501.0" font-size="11" fill="#52514e">Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-what-futures/</text>
+<text class="pied-source" x="0" y="459.0" font-size="11" fill="#52514e">fiche), with the calculation model checked against the Commission's results and against the sensitivity published by</text>
+<text class="pied-source" x="0" y="473.0" font-size="11" fill="#52514e">the French Treasury (AFT).</text>
+<text class="pied-note" x="0" y="487.0" font-size="11" fill="#52514e">Sensitivities: one parameter changed at a time, the others unchanged. These are not forecasts, full policy assessments</text>
+<text class="pied-note" x="0" y="501.0" font-size="11" fill="#52514e">or a cost-benefit ranking.</text>
+<text class="pied-licence" x="0" y="515.0" font-size="11" fill="#52514e">Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-what-futures/</text>
 </svg>

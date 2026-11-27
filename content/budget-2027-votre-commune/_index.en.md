@@ -98,7 +98,7 @@ For each municipality, the sheet opens with an answer: the most informative fact
 ## What did the bill as tabled provide for, and where does it stand in Parliament? {#state-of-the-text}
 
 <div class="figure-lecture">
-{{< figure-svg fichier="collectivites-plf-en" alt="Five solid horizontal orange bars, in € billion: the measures of the draft budget bill as tabled aimed at local authorities, the progressive contribution, the FCTVA cut, contributions from ministries, the VAT capping and the spreading of DILICO; under each bar, the state of the article in Parliament." >}}The five main measures of the draft budget bill as tabled aimed at local authorities, all in {{< coll-val "plf_senat_texte_rel" >}}. Amounts in the bill as tabled, {{< coll-val "plf_senat_texte_rel" >}}: they describe the initial framing of the debate, not the act that will be passed; their arithmetic sum does not measure a net levy.{{< /figure-svg >}}
+{{< figure-svg fichier="collectivites-plf-en" alt="Five solid horizontal orange bars, in € billion: the measures of the draft budget bill as tabled aimed at local authorities, the progressive contribution, the FCTVA cut, contributions from ministries, the VAT capping and the spreading of DILICO; under each bar, the status of the article in Parliament." >}}The five main measures of the draft budget bill as tabled aimed at local authorities, all in {{< coll-val "plf_senat_texte_rel" >}}. Amounts in the bill as tabled, {{< coll-val "plf_senat_texte_rel" >}}: they describe the initial framing of the debate, not the act that will be passed; their arithmetic sum does not measure a net levy.{{< /figure-svg >}}
 <div class="figure-lecture__texte">
 <div class="resultat-phrase">
 
@@ -124,7 +124,7 @@ That sum described the bill as tabled; it did not measure a net levy, and [the p
 
 **What the bill provided for.** A contribution of €{{< coll-val "plf_cpeb" >}} billion for {{< coll-val "plf_edition" >}}, owed according to the explanatory memorandum by {{< coll-val "plf_cpeb_communes_pct" >}}% of municipalities and by inter-municipal bodies, at a rate of 0.5% to 3% of 2024 real operating revenue, after deductions, and deducted every month from the monthly tax advances: a cash effect from notification onwards. A support fund of €50 million was planned for contributing municipalities in difficulty (article 87); the bill as tabled still refers to an “article X” there: an unfinished reference, and a fund that depends on the fate of the contribution.
 
-**Where the text stands.** State on {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_cpeb" >}}. Were it adopted, each authority's amount would be set by an order published in the Journal officiel. {{< coll-val "plf_cs_cpeb" >}}
+**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_cpeb" >}}. Were it adopted, each authority's amount would be set by an order published in the Journal officiel. {{< coll-val "plf_cs_cpeb" >}}
 
 **What it means for a municipality.** Nothing is owed as the text stands. The municipality and its inter-municipal body were targeted by two separate contributions; what the body's contribution would put on its members would depend on their financial relations, which the text does not settle.
 
@@ -144,7 +144,7 @@ Municipalities are ranked on an index that weights their financial potential per
 
 **What the bill provided for.** For payments made from 1 January {{< coll-val "plf_edition" >}}, a rate cut from 16.404% to 11.404%, that is {{< coll-val "plf_fctva_pts" >}} percentage points lower, except for spending on the ecological transition and on roads, kept at 16.404%, and a yield of €{{< coll-val "plf_fctva" >}} billion. The list of accounts qualifying for the maintained rate was left to a forthcoming order.
 
-**Where the text stands.** State on {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_fctva" >}}. Were the measure adopted, the order setting the accounts at the maintained rate would say which spending benefits. {{< coll-val "plf_cs_fctva" >}}
+**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_fctva" >}}. Were the measure adopted, the order setting the accounts at the maintained rate would say which spending benefits. {{< coll-val "plf_cs_fctva" >}}
 
 **What it means for a municipality.** The measure bore on **payments made**, not on spending committed. Under article L. 1615-6 of the Code, the payments of a municipality under the standard regime relate to spending of the year before last: in {{< coll-val "plf_edition" >}}, spending of 2025, already carried out at the former rate. For some municipalities, payments relate to the previous year's spending; for new municipalities, to the current year's.
 
@@ -181,7 +181,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 | Each year under the bill as tabled | €36,000 from 2027 to 2031 | €54,000 from 2027 to 2031 |
 | Total received | €270,000 in both cases | €270,000 in both cases |
 
-**Where the text stands.** State on {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_dilico" >}}. {{< coll-val "plf_senat_dilico_phrases" >}} The explanatory memorandum announces a single repayment order.
+**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_dilico" >}}. {{< coll-val "plf_senat_dilico_phrases" >}} The explanatory memorandum announces a single repayment order.
 
 **The deferral, municipality by municipality.** Applied to the amounts in the published orders, the 2027 gap between current law and the bill is broken down by municipality, department and constituency in a spreadsheet, with the method, the limits and a link to each municipality's sheet: [download the Excel file, in French](/dilico_article84_communes.xlsx) (268 KB, calculations of 23 October 2026).
 
@@ -197,7 +197,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 **What the bill provided for.** For the shares of VAT paid in place of abolished taxes (article 16 of the 2020 budget act and article 55 of the 2023 act), annual growth reduced by the previous year's inflation excluding tobacco, without that reduction being allowed to make the amount fall from one year to the next. The High Council of Public Finance put the capping at €{{< coll-val "plf_tva" >}} billion for all recipients.
 
-**Where the text stands.** State on {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_tva" >}}. In the Assembly, the amendments deleting the article had first been rejected; it is the amended article that had not been adopted. {{< coll-val "plf_cs_tva" >}}
+**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_tva" >}}. In the Assembly, the amendments deleting the article had first been rejected; it is the amended article that had not been adopted. {{< coll-val "plf_cs_tva" >}}
 
 **What it means for a municipality.** Only authorities receiving such a share are concerned; if it is the inter-municipal body, the effect on the municipality would go through their financial relations.
 

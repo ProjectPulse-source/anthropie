@@ -70,7 +70,7 @@ TXT_DEC = {
         "src": "Calcul sur séries Eurostat (gov_10a_main, D41PAY) et INSEE (dette de Maastricht au 31 décembre), %d-%d",
         "note": ("Décomposition comptable encours / taux implicite (contributions à mi-chemin, calculées chaque année puis "
                  "additionnées). La part du taux implicite mêle "
-                 "refinancement, composition de la dette et indexation des titres indexés sur l'inflation : elle ne "
+                 "refinancement, composition de la dette et indexation d'une partie des titres sur l'inflation : elle ne "
                  "mesure pas à elle seule l'effet des taux de marché."),
         "md": "Md€",
     },

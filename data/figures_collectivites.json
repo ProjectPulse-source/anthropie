@@ -14,7 +14,7 @@
    "titre": "Solde des administrations locales, 2013-2017 : la même variation, en euros et en points de PIB",
    "montre": "De 2013 à 2017, le solde des administrations publiques locales s'améliore de 9,7 milliards d’euros (0,45 point de PIB). Leurs dépenses totales restent presque stables en euros courants (+1,2 milliard d’euros) ; rapportées au PIB, elles diminuent de 0,82 point, dont 0,50 point pour l'investissement, pendant que les recettes fiscales progressent et que les transferts reçus reculent. Ces évolutions sont concomitantes ; elles ne permettent pas, à elles seules, d'attribuer le recul de l'investissement à la baisse des dotations.",
    "source": "Eurostat gov_10a_main, administrations publiques locales (S1313), France ; points calculés sur le PIB des mêmes comptes. Données relevées le 18 novembre 2026.",
-   "precaution": "Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'inverse de sa variation. Les autres dépenses augmentent de 8,7 milliards d’euros (barre négative) et reculent de 0,32 point de PIB (barre positive) : le PIB nominal augmente de 8,1 %. Lecture comptable : les postes reconstituent le solde ; ils ne disent pas ce qui l'a décidé."
+   "precaution": "Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa variation. Les autres dépenses augmentent de 8,7 milliards d’euros (barre négative) et reculent de 0,32 point de PIB (barre positive) : le PIB nominal augmente de 8,1 %. Lecture comptable : les postes reconstituent le solde ; ils ne disent pas ce qui l'a décidé."
   },
   {
    "id": "europe",
@@ -32,7 +32,7 @@
    "titre": "Local government investment and transfers received, France, in % of GDP",
    "montre": "From 2013 to 2017, the transfers received by local government fell by €8.9 billion (0.64 points of GDP) and its investment by €7.5 billion (0.50 points); the comparable transfer series stops in 2017. These movements are concomitant; on their own, they do not allow the fall in investment to be attributed to the grant cuts.",
    "source": "Eurostat gov_10a_main, local government (S1313): investment P51G, current transfers received D73REC; France. Data retrieved on 18 November 2026.",
-   "precaution": "Transfers received: from central government and social security, all grants together; this is not the DGF grant. Comparable series stops in 2017: in 2018 a grant, then in 2021 the residence tax relief, recorded as a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes. This reclassification changes the category of the revenue; on its own, it does not say whether resources rose or fell."
+   "precaution": "Transfers received: from central government and social security, all grants combined; this is not the DGF grant. Comparable series stops in 2017: in 2018 a grant, then in 2021 the residence tax relief, recorded as a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes. This reclassification changes the category of the revenue; on its own, it does not say whether resources rose or fell."
   },
   {
    "id": "cascade",

@@ -161,7 +161,7 @@ All {{< ue-val "n_actes" >}} texts were adopted. On the {{< ue-val "fr_c_l" >}} 
 
 A country that rarely votes against is not necessarily a country that obtains more. These bars show votes, not balances of power.
 
-{{< figure-svg fichier="europe-votes-en" alt="Horizontal bars, one per Member State, sorted by total: votes against in dark, abstentions in light, with both numbers after each bar; France, in blue, is at the bottom of the list. The values are in the table below the figure." >}}Votes against and abstentions of each Member State in the public votes of the Council of the European Union on legislative acts, from {{< ue-val "debut" >}} to {{< ue-val "fin" >}}. The United Kingdom appears only until its withdrawal, Croatia since its accession in 2013, and Denmark and Ireland do not take part in some acts: these raw counts are not a ranking of influence.{{< /figure-svg >}}
+{{< figure-svg fichier="europe-votes-en" alt="Horizontal bars, one per Member State, sorted by total: votes against in a dark shade, abstentions in a light shade, with both numbers after each bar; France, in blue, is at the bottom of the list. The values are in the table below the figure." >}}Votes against and abstentions of each Member State in the public votes of the Council of the European Union on legislative acts, from {{< ue-val "debut" >}} to {{< ue-val "fin" >}}. The United Kingdom appears only until its withdrawal, Croatia since its accession in 2013, and Denmark and Ireland do not take part in some acts: these raw counts are not a ranking of influence.{{< /figure-svg >}}
 
 {{< fig-actions id="votes" >}}
 

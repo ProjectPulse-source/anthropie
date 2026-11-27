@@ -920,7 +920,7 @@ T = {
            "t1": "Former un médecin généraliste,\u00a0et la durée d'un\u00a0mandat\u00a0présidentiel",
            "s1": "en années, durées minimales écrites dans les textes en vigueur",
            "d1": "Deux barres de même échelle. En haut, le cursus de médecine générale : {a} ans de premier cycle, {b} ans de "
-                 "deuxième cycle, puis {c} ans d'internat de médecine générale dont la dernière en autonomie supervisée, soit {d} "
+                 "deuxième cycle, puis {c} ans d'internat de médecine générale dont la dernière année en autonomie supervisée, soit {d} "
                  "ans depuis la première année et {f} depuis l'admission en deuxième année. En bas, un mandat présidentiel de {e} "
                  "ans. Comparaison d'échelle seulement.",
            "mg": "Médecine générale", "cycles": ["1er cycle", "2e cycle", "Internat de médecine générale"],
@@ -928,7 +928,7 @@ T = {
            "auto": "dernière année : autonomie supervisée", "mandat": "Mandat présidentiel", "ans": "{} ans",
            "depuis_adm": "{} ans depuis l'admission en 2e année", "internat": "Internat de médecine générale : {} ans",
            "cycle1_m": "1er cycle : {} ans", "cycle2_m": "2e cycle : {} ans", "internat_m": "Internat de médecine générale",
-           "dont": "{} ans, dont la dernière en autonomie supervisée", "total": "Total : {} ans depuis la 1re année",
+           "dont": "{} ans, dont la dernière année en autonomie supervisée", "total": "Total : {} ans depuis la 1re année",
            "t2": "Étudiants admis dans le cursus de médecine, 1972-2025",
            "s2": "admissions en deuxième année du premier cycle, ou directement en troisième année par passerelle",
            "s2m": "admissions en deuxième année du premier cycle, ou directement en troisième année par passerelle",
@@ -937,11 +937,11 @@ T = {
                  "an de 2021 à 2025 ({admis_2025} en 2025).",
            "r1": "2010-2011 : passerelles incluses", "r2": "2021 : fin du numerus clausus", "annot": "%s : %s"},
     "en": {"src1": "Order of 8 April 2013, art. 1; Education Code, art. L632-2; Law no. 2022-1616, art. 37; Constitution, art. 6",
-           "note1": "Minimum durations, without repeating a year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year. Comparison of scale only: neither the effect of a policy nor the date of its first effects. Effects on care remain possible before the diploma: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to\u00a0care.",
+           "note1": "Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards. Comparison of scale only: neither the effect of a policy nor the date of its first effects. Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to\u00a0care.",
            "src2": "DREES, Dossier no. 76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)",
            "note2": "Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes. Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted. Each bar at the year published by the source, no shift.",
            "t1": "Training a general practitioner in France, and the length of a\u00a0presidential\u00a0term",
-           "s1": "in years, minimum durations written in the texts in force",
+           "s1": "in years, minimum durations set by the rules in force",
            "d1": "Two bars on the same scale. Above, the general practice curriculum: {a} years of first cycle, {b} years of second "
                  "cycle, then {c} years of general practice residency, the last under supervised autonomy: {d} years from the "
                  "first year and {f} from admission to the second year. Below, a presidential term of {e} years. Comparison of "

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 429" role="img" font-variant-numeric="tabular-nums" aria-labelledby="tm-t tm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <title id="tm-t">10-year rate and implicit interest rate on French public debt, 1996-2025</title>
-<desc id="tm-d">Two curves in percent per year. The 10-year rate goes from 6.3% in 1996 to -0.1% in 2020, then climbs back to 3.3% in 2025. The implicit rate, the average cost of the stock, goes from 6.5% to 1.2%, then rises only to 2.0% in 2025.</desc>
+<desc id="tm-d">Two curves in percent per year. The 10-year rate goes from 6.3% in 1996 to −0.1% in 2020, then climbs back to 3.3% in 2025. The implicit rate, the average cost of the stock, goes from 6.5% to 1.2%, then rises only to 2.0% in 2025.</desc>
 <rect width="720" height="429" fill="#ffffff"/>
 <text x="46" y="22" font-size="13" font-weight="600" fill="#0A0A0E">10-year market yield and average cost of the stock, % per year</text>
 <line x1="46" y1="268.2" x2="560" y2="268.2" stroke="#c3c2b7" stroke-width="1"/>
@@ -24,7 +24,7 @@
 <circle cx="549.8" cy="205.1" r="4" fill="#eb6834"/>
 <text x="557.8" y="222.1" font-size="12" fill="#b8420f"><tspan font-weight="600">Implicit rate</tspan> 2.0%</text>
 <circle cx="464.7" cy="273.0" r="3.5" fill="#52514e"/>
-<text x="464.7" y="291.0" font-size="11" fill="#52514e" text-anchor="middle">-0.1% in 2020</text>
+<text x="464.7" y="291.0" font-size="11" fill="#52514e" text-anchor="middle">−0.1% in 2020</text>
 <line x1="0" y1="364.0" x2="720" y2="364.0" stroke="#e1e0d9"/>
 <text class="pied-source" x="0" y="379.0" font-size="11" fill="#52514e">Eurostat irt_lt_mcby_a (10-year yield) · implicit rate: Eurostat gov_10a_main and INSEE, 1996-2025</text>
 <text class="pied-note" x="0" y="393.0" font-size="11" fill="#52514e">The 10-year yield is a reference indicator, not the actual cost of issuance; the implicit rate, the average cost of</text>

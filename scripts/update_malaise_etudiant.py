@@ -535,7 +535,7 @@ def textes_fig(A: dict) -> dict:
 
 
 def desc_hospit(A: dict) -> str:
-    return ("Deux courbes, de 2012 à %s, du nombre de patients hospitalisés pour un geste auto-infligé pour 100 000 habitants. "
+    return ("Deux courbes, de 2012 à %s, du nombre de patients hospitalisés pour un geste auto-infligé, pour 100 000 habitants. "
             "Femmes de 18 à 24 ans : %s en 2012, %s en 2014, %s en 2017, %s en 2019, %s en %s, soit +%s %% depuis 2019. "
             "Hommes de 18 à 24 ans : %s en 2012, %s en 2017, %s en 2019, %s en %s, soit +%s %% depuis 2019."
             % (A["hosp_der"], A["hosp_f_2012"], A["hosp_f_2014"], A["hosp_f_2017"], A["hosp_f_2019"], A["hosp_f_der"],

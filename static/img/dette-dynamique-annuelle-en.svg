@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 369" role="img" font-variant-numeric="tabular-nums" aria-labelledby="da-t da-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
-<title id="da-t">Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025</title><desc id="da-d">Stacked bars per year, in points of GDP: in orange the primary balance contribution (deficit as plus, surplus as minus), in blue the net effect of interest rates and growth, in grey stock-flow adjustments; the black dot is the actual change in the ratio. The two largest rises are in 2009 (+14.2 points) and 2020 (+16.7). From 2021 to 2023, the interest-growth effect takes 16.8 points off the ratio, as nominal GDP growth, price rises included, accelerates.</desc>
+<title id="da-t">Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025</title><desc id="da-d">Stacked bars per year, in points of GDP: in orange the primary balance contribution (deficit as positive, surplus as negative), in blue the net effect of interest rates and growth, in grey stock-flow adjustments; the black dot is the actual change in the ratio. The two largest rises are in 2009 (+14.2 points) and 2020 (+16.7). From 2021 to 2023, the interest-growth effect takes 16.8 points off the ratio, as nominal GDP growth, price rises included, accelerates.</desc>
 <rect width="720" height="369" fill="#ffffff"/>
 <text x="0" y="18" font-size="15" font-weight="600" fill="#26262f">Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025</text>
 <line x1="40" y1="270.0" x2="710" y2="270.0" stroke="#dcd8d3" stroke-width="0.6"/>
@@ -154,7 +154,7 @@
 <text x="550" y="45" font-size="11" fill="#55524f">change in the ratio</text>
 <line x1="0" y1="304.0" x2="720" y2="304.0" stroke="#dcd8d3"/>
 <text class="pied-source" x="0" y="319.0" font-size="11" fill="#55524f">Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025; Eurostat release of 21 October 2026</text>
-<text class="pied-note" x="0" y="333.0" font-size="11" fill="#55524f">Points of GDP per year; primary balance: a deficit counts as plus, a surplus as minus; the three bars add up to the</text>
-<text class="pied-note" x="0" y="347.0" font-size="11" fill="#55524f">change (black dot), to within a hundredth.</text>
+<text class="pied-note" x="0" y="333.0" font-size="11" fill="#55524f">Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three bars add up to</text>
+<text class="pied-note" x="0" y="347.0" font-size="11" fill="#55524f">the change (black dot), to within a hundredth.</text>
 <text class="pied-licence" x="0" y="361.0" font-size="11" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/why-does-public-debt-rise/</text>
 </svg>

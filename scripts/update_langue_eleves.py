@@ -848,7 +848,7 @@ def fig_dictee(c, A):
 def fig_plaisir(c, A):
     t = FIG["plaisir"]
     pr = c["pr"]
-    libs = {"Sixième": "Sixième", "Quatrième": "Quatrième", "Seconde générale et technologique": "Seconde générale et techno.",
+    libs = {"Sixième": "Sixième", "Quatrième": "Quatrième", "Seconde générale et technologique": "Seconde générale et technol.",
             "Seconde professionnelle": "Seconde professionnelle", "CAP": "Première année de CAP"}
     x0, x1, top, pas = 200, 640, 44, 40
     sx = lambda v: (x1 - x0) * v / 60

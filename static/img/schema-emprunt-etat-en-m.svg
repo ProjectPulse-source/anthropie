@@ -53,10 +53,10 @@
 <text x="26.0" y="711.0" font-size="13.5" fill="#0A0A0E">euro area central banks), then</text>
 <text x="26.0" y="728.0" font-size="13.5" fill="#0A0A0E">replaced maturing bonds until</text>
 <text x="26.0" y="745.0" font-size="13.5" fill="#0A0A0E">July 2023 or end-2024</text>
-<text x="26.0" y="762.0" font-size="13.5" fill="#0A0A0E">depending on the programme;</text>
-<text x="26.0" y="779.0" font-size="13.5" fill="#0A0A0E">never from the State itself:</text>
-<text x="26.0" y="796.0" font-size="13.5" fill="#0A0A0E">the EU Treaty forbids it</text>
-<text x="26.0" y="813.0" font-size="13.5" fill="#0A0A0E">(Article 123).</text>
+<text x="26.0" y="762.0" font-size="13.5" fill="#0A0A0E">depending on the programme; it</text>
+<text x="26.0" y="779.0" font-size="13.5" fill="#0A0A0E">never bought any from the</text>
+<text x="26.0" y="796.0" font-size="13.5" fill="#0A0A0E">State itself: the EU Treaty</text>
+<text x="26.0" y="813.0" font-size="13.5" fill="#0A0A0E">forbids it (Article 123).</text>
 <circle cx="9.0" cy="832.0" r="9" fill="#898781"/>
 <text x="9.0" y="836.7" font-size="13" font-weight="600" text-anchor="middle" fill="#0A0A0E">4</text>
 <text x="26.0" y="836.0" font-size="13.5" fill="#0A0A0E">It paid in central bank money</text>
@@ -112,10 +112,10 @@
 <circle cx="9.0" cy="1582.0" r="9" fill="#898781"/>
 <text x="9.0" y="1586.7" font-size="13" font-weight="600" text-anchor="middle" fill="#0A0A0E">7</text>
 <text x="26.0" y="1586.0" font-size="13.5" fill="#0A0A0E">Depending on its results, it</text>
-<text x="26.0" y="1603.0" font-size="13.5" fill="#0A0A0E">pays the State tax and a</text>
-<text x="26.0" y="1620.0" font-size="13.5" fill="#0A0A0E">dividend. When reserves cost</text>
-<text x="26.0" y="1637.0" font-size="13.5" fill="#0A0A0E">it more than its bonds earn,</text>
-<text x="26.0" y="1654.0" font-size="13.5" fill="#0A0A0E">its results fall: it paid no</text>
+<text x="26.0" y="1603.0" font-size="13.5" fill="#0A0A0E">pays tax and a dividend to the</text>
+<text x="26.0" y="1620.0" font-size="13.5" fill="#0A0A0E">State. When reserves cost it</text>
+<text x="26.0" y="1637.0" font-size="13.5" fill="#0A0A0E">more than its bonds earn, its</text>
+<text x="26.0" y="1654.0" font-size="13.5" fill="#0A0A0E">results fall: it paid no</text>
 <text x="26.0" y="1671.0" font-size="13.5" fill="#0A0A0E">dividend for the 2022 to 2025</text>
 <text x="26.0" y="1688.0" font-size="13.5" fill="#0A0A0E">financial years.</text>
 <line x1="0" y1="1711.0" x2="300" y2="1711.0" stroke="#e1e0d9"/>

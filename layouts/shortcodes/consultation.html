@@ -22,7 +22,7 @@
 {{- if or (not $guichet) (not $livre.Params.promo_slug) -}}{{ errorf "consultation: %s n'a pas de page au guichet /ressources-offertes/ (%s)" $slug .Page.File.Path }}{{- end -}}
 {{- $origine := path.Base (path.Dir .Page.File.Path) -}}
 <aside class="exemplaire">
-  {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf "Couverture — %s" $livre.Title) "wrapClass" "exemplaire__cover-wrap" "class" "exemplaire__cover" "sizes" "104px" "lang" $livre.Lang) }}
+  {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf (cond (eq .Page.Lang "en") "Cover — %s" "Couverture — %s") $livre.Title) "wrapClass" "exemplaire__cover-wrap" "class" "exemplaire__cover" "sizes" "104px" "lang" $livre.Lang) }}
   <div class="exemplaire__corps">
     <div>
       <p class="exemplaire__surtitre">{{ partial "consultation-publics.html" . | strings.TrimSpace }}</p>

@@ -6,7 +6,7 @@
    "titre": "Chômeurs au sens du BIT et inscrits en catégorie A, 2024",
    "montre": "En 2024, selon l'estimation de l'Insee, environ 1,43 million de personnes sont à la fois chômeurs au sens du BIT et inscrites en catégorie A ; environ 1,47 million d'inscrits en catégorie A ne sont pas chômeurs au sens du BIT, et 863 000 chômeurs au sens du BIT ne sont pas inscrits en catégorie A.",
    "source": "Insee Références, Emploi, chômage, revenus du travail, éd. 2026, dossier 1, figures 2 et 8 (appariement Dares-Insee-France Travail)",
-   "precaution": "Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'enquête non publiée."
+   "precaution": "Estimation de l'Insee, moyenne 2024, France hors Mayotte, 15-64 ans, logement ordinaire ; deux définitions distinctes ; marge d'erreur de l'enquête non publiée."
   },
   {
    "id": "regle",
@@ -14,7 +14,7 @@
    "titre": "Inscrits en catégorie A : série publiée et série hors bénéficiaires du RSA et hors jeunes en parcours",
    "montre": "Les deux séries d'inscrits en catégorie A portent les changements de règles : formulaire d'actualisation en 2022, inscription d'office et actualisation automatique en 2025. Elles décrivent deux populations, et leur écart ne mesure pas l'effet de la réforme.",
    "source": "Dares et France Travail, moyenne trimestrielle des inscrits en fin de mois, France hors Mayotte, données CVS-CJO (série hors bénéficiaires du RSA et hors jeunes en parcours depuis 2018)",
-   "precaution": "Jeunes en parcours : en contrat d'engagement jeune (CEJ), en parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares. Champ et période différents de la figure du croisement 2024. Séries non labellisées depuis le 01/01/2025 (label de 2021, valable jusqu'au 20/05/2026, suspendu par l'Autorité de la statistique publique)."
+   "precaution": "Jeunes en parcours : en contrat d'engagement jeune (CEJ), en parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares. Champ et période différents de ceux de la figure du croisement 2024. Séries non labellisées depuis le 01/01/2025 (label de 2021, valable jusqu'au 20/05/2026, suspendu par l'Autorité de la statistique publique)."
   },
   {
    "id": "serie-longue",
@@ -32,7 +32,7 @@
    "titre": "ILO-defined unemployment and category A registration in France, 2024",
    "montre": "In 2024, according to the Insee estimate, about 1.43 million people are both unemployed in the ILO sense and registered in category A; about 1.47 million category A registrants are not unemployed under the ILO definition, and 863,000 people unemployed under the ILO definition are not registered in category A.",
    "source": "Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1 (in-depth study), figures 2 and 8 (Dares-Insee-France Travail matching)",
-   "precaution": "Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin not published."
+   "precaution": "Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary households; two distinct definitions; survey margin of error not published."
   },
   {
    "id": "regle",
@@ -40,7 +40,7 @@
    "titre": "Category A registrants: published series and series excluding RSA recipients and young people in programmes",
    "montre": "Both series of category A registrants carry the rule changes: monthly updating form in 2022, automatic registration and automatic updating in 2025. They describe two populations, and the gap between them does not measure the effect of the reform.",
    "source": "Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)",
-   "precaution": "Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares. RSA: minimum income benefit. Scope and period differ from the 2024 cross-tabulation figure. Series not labelled since 1 January 2025 (2021 label, valid until 20 May 2026, suspended by France's official statistics authority)."
+   "precaution": "Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares. RSA: minimum income benefit. Scope and period differ from those of the 2024 cross-tabulation figure. Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority)."
   },
   {
    "id": "serie-longue",

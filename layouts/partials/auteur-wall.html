@@ -61,7 +61,7 @@
           {{- warnf "auteur-wall : %s n'a pas de `line` dans wall_lignes de %s — tuile affichée sans ligne éditoriale." $slug $page.File.Path -}}
         {{- end }}
       <a class="wall-tile" href="{{ $b.RelPermalink }}">
-        {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf "Couverture — %s" $b.Title) "wrapClass" "wall-tile__cover" "sizes" "96px" "lang" $b.Lang) }}
+        {{ partial "book-cover.html" (dict "slug" $slug "alt" (printf (cond (eq site.Language.Lang "en") "Cover — %s" "Couverture — %s") $b.Title) "wrapClass" "wall-tile__cover" "sizes" "96px" "lang" $b.Lang) }}
         <span class="wall-tile__body">
           <span class="wall-tile__title">{{ partial "fr-typo.html" $b.Title }}</span>
           {{- /* Site EN + fiche restée française = édition anglaise inexistante.

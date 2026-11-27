@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 713" role="img" font-variant-numeric="tabular-nums" aria-labelledby="mc-m-t mc-m-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 781" role="img" font-variant-numeric="tabular-nums" aria-labelledby="mc-m-t mc-m-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <title id="mc-m-t">Même dette, coût différent : l'UE en 2025</title><desc id="mc-m-d">Chaque point est un pays. Le pointillé relie la paire de faux jumeaux au plus grand écart, désignée par la règle publiée : dette voisine, part des recettes consacrée aux intérêts très différente. Deux droites de moindres carrés, une par groupe, sur leur plage observée. Intérêts en % des recettes : Hongrie 8,8 %, Slovénie 2,7 %, France 4,2 %, Italie 8,0 %.</desc>
-<rect width="300" height="713" fill="#ffffff"/>
+<rect width="300" height="781" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Même dette, coût différent :</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">l'UE en 2025</text>
 <circle cx="6.0" cy="83.0" r="5.0" fill="#184f95"/>
@@ -110,7 +110,11 @@
 <text class="pied-note" x="0" y="614.0" font-size="13.5" fill="#52514e">au plus grand écart d'intérêts</text>
 <text class="pied-note" x="0" y="631.0" font-size="13.5" fill="#52514e">rapportés aux recettes (plus proche</text>
 <text class="pied-note" x="0" y="648.0" font-size="13.5" fill="#52514e">voisin en stock, écart inférieur à</text>
-<text class="pied-note" x="0" y="665.0" font-size="13.5" fill="#52514e">10 points).</text>
-<text class="pied-licence" x="0" y="686.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="703.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+<text class="pied-note" x="0" y="665.0" font-size="13.5" fill="#52514e">10 points). Sans nom faute de place :</text>
+<text class="pied-note" x="0" y="682.0" font-size="13.5" fill="#52514e">Belgique et Pays-Bas et Autriche et</text>
+<text class="pied-note" x="0" y="699.0" font-size="13.5" fill="#52514e">Bulgarie et Croatie et Lituanie et</text>
+<text class="pied-note" x="0" y="716.0" font-size="13.5" fill="#52514e">Lettonie et Irlande et Chypre et</text>
+<text class="pied-note" x="0" y="733.0" font-size="13.5" fill="#52514e">Luxembourg.</text>
+<text class="pied-licence" x="0" y="754.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="771.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>

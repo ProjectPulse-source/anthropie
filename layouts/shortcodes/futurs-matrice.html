@@ -10,7 +10,7 @@
 {{- $en := eq .Page.Lang "en" -}}
 {{- $M := index $j.matrice (cond $en "en" "fr") -}}
 {{- if not $M -}}{{ errorf "futurs-matrice: matrice.%s absente (%s)" (cond $en "en" "fr") .Page.File.Path }}{{- end -}}
-{{- $T := cond $en (dict "statut" "Source" "analyse" "Law, who gains and who pays, robustness, sources" "detail" "Published estimates, law, who gains and who pays, robustness, sources" "sources" "Sources") (dict "statut" "Statut" "analyse" "Droit, qui gagne et qui paie, robustesse, sources" "detail" "Estimations publiées, droit, qui gagne et qui paie, robustesse, sources" "sources" "Sources") -}}
+{{- $T := cond $en (dict "statut" "Status" "analyse" "Law, who gains and who pays, robustness, sources" "detail" "Published estimates, law, who gains and who pays, robustness, sources" "sources" "Sources") (dict "statut" "Statut" "analyse" "Droit, qui gagne et qui paie, robustesse, sources" "detail" "Estimations publiées, droit, qui gagne et qui paie, robustesse, sources" "sources" "Sources") -}}
 <div class="futurs-matrice">
 {{- /* Familles en H3, opérations en H4 (arbitrage Dette-13) ; l'ordre des opérations garde chaque famille contiguë
        (garde du module). En tête de fiche, l'issue provisoire, libellé et code en style neutre, le même pour toutes. */ -}}

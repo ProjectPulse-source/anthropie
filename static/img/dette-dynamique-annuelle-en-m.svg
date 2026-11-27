@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 747" role="img" font-variant-numeric="tabular-nums" aria-labelledby="dam-t dam-d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
-<title id="dam-t">Each year, what pushed the debt-to-GDP ratio up or held it back</title><desc id="dam-d">Stacked bars per year, in points of GDP: in orange the primary balance contribution (deficit as plus, surplus as minus), in blue the net effect of interest rates and growth, in grey stock-flow adjustments; the black dot is the actual change in the ratio. The two largest rises are in 2009 (+14.2 points) and 2020 (+16.7). From 2021 to 2023, the interest-growth effect takes 16.8 points off the ratio, as nominal GDP growth, price rises included, accelerates.</desc>
+<title id="dam-t">Each year, what pushed the debt-to-GDP ratio up or held it back</title><desc id="dam-d">Stacked bars per year, in points of GDP: in orange the primary balance contribution (deficit as positive, surplus as negative), in blue the net effect of interest rates and growth, in grey stock-flow adjustments; the black dot is the actual change in the ratio. The two largest rises are in 2009 (+14.2 points) and 2020 (+16.7). From 2021 to 2023, the interest-growth effect takes 16.8 points off the ratio, as nominal GDP growth, price rises included, accelerates.</desc>
 <rect width="300" height="747" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#26262f">Each year, what pushed the</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#26262f">debt-to-GDP ratio up or held</text>
@@ -152,9 +152,9 @@
 <text x="0" y="593.0" font-size="13.5" fill="#55524f">(B9, D41PAY), France, 1996-2025;</text>
 <text x="0" y="610.0" font-size="13.5" fill="#55524f">Eurostat release of 21 October 2026</text>
 <text x="0" y="631.0" font-size="13.5" fill="#55524f">Points of GDP per year; primary</text>
-<text x="0" y="648.0" font-size="13.5" fill="#55524f">balance: a deficit counts as plus, a</text>
-<text x="0" y="665.0" font-size="13.5" fill="#55524f">surplus as minus; the three bars add</text>
-<text x="0" y="682.0" font-size="13.5" fill="#55524f">up to the change (black dot), to</text>
+<text x="0" y="648.0" font-size="13.5" fill="#55524f">balance: a deficit counts as positive,</text>
+<text x="0" y="665.0" font-size="13.5" fill="#55524f">a surplus as negative; the three bars</text>
+<text x="0" y="682.0" font-size="13.5" fill="#55524f">add up to the change (black dot), to</text>
 <text x="0" y="699.0" font-size="13.5" fill="#55524f">within a hundredth.</text>
 <text x="0" y="720.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
 <text x="0" y="737.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>

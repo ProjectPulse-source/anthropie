@@ -32,7 +32,7 @@
    },
    "ofgl": {
     "jeu": "data.ofgl.fr (4 bases consolidees)",
-    "maj_source": "2026-11-28T",
+    "maj_source": "2026-11-29T",
     "sha256": "c924192f0552b859d6837582dc5875f8ddf7ef1bbb41823aebb284e77dcc93a0"
    },
    "notif": {
@@ -46,7 +46,7 @@
    "perimetre_territorial": "S1312 + S1313 (États fédérés, s'il en existe, et administrations locales)",
    "transferts": "D73REC : transferts courants reçus des autres administrations publiques (État et sécurité sociale)",
    "dgf_votee": "montant de la DGF fixé par la loi de finances (CGCT art. L. 1613-1)",
-   "cascade": "contribution de chaque poste à la variation du solde (pour une dépense, l'inverse de sa variation), en Md EUR courants (ep_cascade_md) et en points de PIB (ep_cascade)",
+   "cascade": "contribution de chaque poste à la variation du solde (pour une dépense, l'opposé de sa variation), en Md EUR courants (ep_cascade_md) et en points de PIB (ep_cascade)",
    "plf_somme": "somme arithmétique des cinq montants du projet de loi de finances : descriptive, effet net non établi"
   }
  },

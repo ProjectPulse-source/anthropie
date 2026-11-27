@@ -523,8 +523,8 @@ TXT = {
                    "recommendation, consultation or act of another actor; “another actor”: an institution, authority or "
                    "electorate to which the article assigns a distinct intervention after the act, even an optional "
                    "one; practical arrangements for carrying out the act are not counted. “Shared power”: other "
-                   "authorities, named by the article, hold a power of the same kind; “other written limit”: time, "
-                   "subject or effect that the article sets for the act.",
+                   "authorities, named by the article, hold a power of the same kind; “other written limit”: a limit of time, "
+                   "subject or effect that the article places on the act.",
            "note_m": "Filled cell: exact quotation of the article; empty cell: nothing in that article, which says "
                      "nothing of other articles or of practice. “Shared power”: other authorities hold a power of the "
                      "same kind. Definitions and quotations: section “How is the table established?” on the page.",

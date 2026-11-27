@@ -1952,7 +1952,7 @@ TXTF = {
         cas_m_unites="milliards d'euros · points de PIB",
         cas_src="Eurostat gov_10a_main, administrations publiques locales (S1313), France ; points calculés sur le PIB des mêmes "
                 "comptes. Données relevées le {releve}.",
-        cas_note="Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'inverse de sa variation. "
+        cas_note="Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa variation. "
                  "Les autres dépenses augmentent de {ep_autres_dep_mde} (barre négative) et reculent de {ep_autres_dep_pt} de PIB "
                  "(barre positive) : le PIB nominal augmente de {pib_croiss_pct} %. Lecture comptable : les postes reconstituent "
                  "le solde ; ils ne disent pas ce qui l'a décidé.",
@@ -1964,7 +1964,7 @@ TXTF = {
                       "Autres dépenses (hausse en euros, baisse en points de PIB)"],
         cas_m_dep="Dépenses : signe inversé, une baisse améliore le solde.",
         cas_m_solde=["Solde {a}, point de départ", "Solde {a}, point d'arrivée"],
-        cas_note_m="Valeurs : contribution de chaque poste à la variation du solde ; pour une dépense, l'inverse de sa "
+        cas_note_m="Valeurs : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa "
                    "variation. Les autres dépenses augmentent de {ep_autres_dep_mde} (contribution négative) et reculent de "
                    "{ep_autres_dep_pt} de PIB (contribution positive) : le PIB nominal augmente de {pib_croiss_pct} %. Lecture "
                    "comptable : les postes reconstituent le solde ; ils ne disent pas ce qui l'a décidé.",
@@ -1996,7 +1996,7 @@ TXTF = {
                   "property tax, counted as taxes.",
         sig_src="Eurostat gov_10a_main, local government (S1313): investment P51G, current transfers received D73REC; France. "
                 "Data retrieved on {releve}.",
-        sig_note="Transfers received: from central government and social security, all grants together; this is not the DGF "
+        sig_note="Transfers received: from central government and social security, all grants combined; this is not the DGF "
                  "grant. Comparable series stops in {ep_a1}: in 2018 a grant, then in 2021 the residence tax relief, recorded as "
                  "a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes. This "
                  "reclassification changes the category of the revenue; on its own, it does not "
@@ -2450,9 +2450,9 @@ PLF_TXT = {
                desc="Amounts for {ed} of the five measures of the draft budget bill as tabled aimed at local authorities, "
                     "in billions of euros: {liste}. Their arithmetic sum, {somme}, does not measure a net levy. Hollow "
                     "bars: articles deleted or not adopted by the National Assembly on {vote}; solid bars: measures not "
-                    "yet examined. State on {etat}.",
+                    "yet examined. Status as at {etat}.",
                src="Draft budget bill for {ed} (no. 3210) and opinion no. 2026-5 of the High Council of Public Finance; "
-                   "state: National Assembly, records of the sittings of {vote}{cion}. State on {etat}.",
+                   "status: National Assembly, records of the sittings of {vote}{cion}. Status as at {etat}.",
                note="Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it "
                     "does not measure a net levy. A deleted provision may be reinstated before the final act.",
                montre="The bill as tabled provided for five measures aimed at local authorities, whose arithmetic sum came "
@@ -2486,10 +2486,10 @@ PLF_TXT_REJET = {
                desc="Amounts for {ed} of the five main measures of the draft budget bill as tabled aimed at local authorities, "
                     "in billions of euros: {liste}. Their arithmetic sum, {somme}, does not measure a net levy. The "
                     "National Assembly {resume} on {vote}, then rejected the whole bill on {rejet}: all five measures are "
-                    "in the bill sent to the Senate. State on {etat}.",
+                    "in the bill sent to the Senate. Status as at {etat}.",
                src="Draft budget bill for {ed} (no. 3210) and opinion no. 2026-5 of the High Council of Public Finance; "
-                   "state: National Assembly, records of the sittings of {vote} and {rejet}{cion}; Senate, agenda{sen}. "
-                   "State on {etat}.",
+                   "status: National Assembly, records of the sittings of {vote} and {rejet}{cion}; Senate, agenda{sen}. "
+                   "Status as at {etat}.",
                note="Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it "
                     "does not measure a net levy. The Senate may amend each measure before the final act.",
                montre="The bill as tabled provided for five main measures aimed at local authorities, whose arithmetic sum "
@@ -2901,7 +2901,7 @@ def _main() -> int:
                                  "perimetre_territorial": "S1312 + S1313 (États fédérés, s'il en existe, et administrations locales)",
                                  "transferts": "D73REC : transferts courants reçus des autres administrations publiques (État et sécurité sociale)",
                                  "dgf_votee": "montant de la DGF fixé par la loi de finances (CGCT art. L. 1613-1)",
-                                 "cascade": "contribution de chaque poste à la variation du solde (pour une dépense, l'inverse de sa variation), en Md EUR courants (ep_cascade_md) et en points de PIB (ep_cascade)",
+                                 "cascade": "contribution de chaque poste à la variation du solde (pour une dépense, l'opposé de sa variation), en Md EUR courants (ep_cascade_md) et en points de PIB (ep_cascade)",
                                  "plf_somme": "somme arithmétique des cinq montants du projet de loi de finances : descriptive, effet net non établi"}},
         "gardes": rapport,
         "calcul": {k: v for k, v in r.items() if not k.startswith("serie_")},

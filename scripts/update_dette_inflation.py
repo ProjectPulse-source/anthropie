@@ -502,7 +502,7 @@ TXT_QE = {
                     "debt alone ({qe_sm1} at end-2022, {qe_sm1_d} in {qe_dern}).",
                source="AFT (monthly bulletins, line by line), Banque de France (Webstat), ECB; Decision (EU) 2016/2248; author's calculation",
                note="Scenario: +1 point across the whole curve, constant stock; Banque de France holdings at the ECB reference rate. "
-                    "Not a forecast, not a series of recorded spending, nor the cost of QE.",
+                    "Not a forecast, not a series of recorded spending, not the cost of QE.",
                axe="€bn in the first year", cons="Government + Banque de France (analytical scope)", marche="central-government marketable debt alone", jalon="end-2022",
                cons_m="Government + Banque de France", marche_m="marketable debt alone",
                montre="At end-2022, had the whole yield curve risen by one point, the first-year interest bill of the government and the Banque de France "

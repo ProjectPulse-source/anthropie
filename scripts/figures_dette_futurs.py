@@ -80,7 +80,7 @@ T = {
         b_note="Sensibilités : un seul paramètre modifié à la fois, les autres inchangés ; ni prévisions, ni "
                "évaluations complètes de politiques, ni classement coût-bénéfice.",
         b_source="Calculs de l'auteur à partir de la référence de la Commission européenne (Debt Sustainability Monitor "
-                 "2025, fiche France), moteur testé contre la Commission et contre la sensibilité publiée par l'AFT.",
+                 "2025, fiche France), moteur de calcul confronté aux résultats de la Commission et à la sensibilité publiée par l'AFT.",
         points="points"),
     "en": dict(
         a_titre="Public debt in 2030: several futures, under which assumptions?",
@@ -119,7 +119,7 @@ T = {
         b_note="Sensitivities: one parameter changed at a time, the others unchanged. These are not forecasts, full policy assessments or a "
                "cost-benefit ranking.",
         b_source="Author's calculations based on the European Commission's baseline (Debt Sustainability Monitor 2025, "
-                 "France country fiche), engine tested against the Commission and against the sensitivity published "
+                 "France country fiche), with the calculation model checked against the Commission's results and against the sensitivity published "
                  "by the French Treasury (AFT).",
         points="points"),
 }
