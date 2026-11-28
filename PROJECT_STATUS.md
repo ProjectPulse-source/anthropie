@@ -145,11 +145,18 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
   libellé PASS inexact (« PASS (accès spécifique santé) ») ; garde nouvelle des accords au singulier des data centers,
   vue mordre (`--mutation=accord`).
 - **Instantanés** : lignes hors prose relues ajoutées en fin d'instantané, sous une ligne datée ; les relectures ciblées
-  déjà en attente restent signalées. Non attestées : la page Niveau (republiée par une autre session, ses lignes se
-  relisent sur sa version) et 17 lignes des figures « Qui paie » (voir ci-dessous).
-- **Point ouvert** : `generer_figures_qui_paie.py` s'arrête, l'empreinte du registre du livre ayant changé
-  (`03_LIVRES/dette-publique`) ; ses corrections de texte sont dans le générateur, éprouvées par un essai jetable, mais les
-  figures servies gardent l'ancien texte jusqu'à une relecture des valeurs du registre à la source.
+  déjà en attente restent signalées (27 pages, inchangées).
+- **28/11, après le rebase sur la page Niveau republiée** : ses 192 lignes hors prose attestées (158 lues par la passe,
+  22 lignes distinctes nouvelles relues, sans défaut). `generer_figures_qui_paie.py` relancé : l'empreinte du registre
+  du livre avait changé avec la consolidation du 27/11 ; les clés que lit le script, comparées à la version du 04/10,
+  sont identiques (seule la référence citée de l'encours change, que le script ne lit pas) ; empreinte reprise, date de
+  relevé inchangée, comme le 04/10. Les figures servent les corrections arbitrées (« Insee », « effet de comportement »,
+  titre identique au téléphone et au bureau, « rolls over maturing debt »…) ; lignes DOI des deux langues vérifiées à
+  la source (DataCite, version 1.1 du working paper) et attestées.
+- **Points de la relecture fermés sans correction** : AIJ (« accompagnement individualisé des jeunes », nom donné par
+  France Travail le 01/03/2022, page officielle archivée) ; « dette de marché de l'État » = *marketable debt* (même
+  périmètre) ; numéros des Notes d'Information, au point ou au trait d'union : la DEPP emploie les deux formes, et
+  chaque page n'en emploie qu'une.
 
 ### 2026-11-27 (nuit) — Niveau des élèves : points laissés à l'auteur, tranchés et appliqués (lot `niveau-depp-2026`)
 

@@ -851,3 +851,15 @@ Schéma de l'auteur ; Agence France Trésor, Banque de France (comptes annuels),
 123).
 Schéma simplifié : l'État n'est qu'une partie des administrations publiques, et la Banque de France n'en fait pas partie.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-paie-la-dette-publique/
+# 2026-11-28 : figures régénérées avec les corrections arbitrées le 27/11 (empreinte du registre du livre reprise) : textes des figures et phrases du bloc « Réutiliser » écrites par la passe, relus ; 9 phrase(s)
+○ point des impôts écarté au 1er dixième (motif en note)
+Profil d'exposition, non une simulation : ni effet de comportement, ni effet en retour.
+Profil d'exposition, non une simulation : ni effet de comportement, ni effet en retour.
+A : Insee, dette de Maastricht par sous-secteur (29/09/2026) · B : Banque de France, via l'AFT
+A : Insee, dette trimestrielle de Maastricht par sous-secteur (mise à jour du 29/09/2026) · B : Banque de France, via l'AFT
+Qui verse plus qu'il ne reçoit ?
+Insee, comptes nationaux distribués 2023 (Insee Analyses n° 118, 16/04/2026, figure 1e) · groupes selon l'âge moyen des adultes du ménage
+Insee, dette trimestrielle de Maastricht par sous-secteur (29/09/2026), fin juin 2026 · Banque de France via l’AFT, 2e trimestre 2026
+Profil d’exposition comptable, non une simulation : ni effet de comportement ni effet en retour.
+# 2026-11-28 : ligne DOI vérifiée à la source (DataCite : version 1.1 du working paper, langue de la page) ; 1 phrase(s)
+(DOI : 10.5281/zenodo.24368736, PDF en accès libre).

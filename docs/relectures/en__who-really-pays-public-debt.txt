@@ -873,3 +873,20 @@ Author's diagram; Agence France Trésor, Banque de France (annual accounts), ECB
 123).
 Simplified: the State is only part of general government, and the Banque de France is not part of it.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+# 2026-11-28 : figures régénérées avec les corrections arbitrées le 27/11 (empreinte du registre du livre reprise) : textes des figures et phrases du bloc « Réutiliser » écrites par la passe, relus ; 14 phrase(s)
+An exposure profile, not a simulation: no behavioural response, no feedback effect.
+An exposure profile, not a simulation: no behavioural response, no feedback effect.
+D1 tax point excluded: income tax of the first twentieth makes up 60% of the item while the neighbouring twentieths are at zero, and varies from 1 to 2.9 by vintage.
+A: Insee, Maastricht debt by subsector (29 September 2026) · B: Banque de France, via Agence France Trésor
+A: Insee, quarterly Maastricht debt by subsector (updated 29 September 2026) · B: Banque de France, via Agence France Trésor (French Treasury agency)
+A · Balance = taxes and contributions minus transfers received
+Who pays in more than they receive?
+rolls over maturing debt at current rates, without designating a loser
+rolls over maturing debt at current rates
+services, benefits, investment, crisis support — present and future gains
+Insee, quarterly Maastricht debt by subsector (29 September 2026), end of June 2026 · Banque de France via Agence France Trésor (French Treasury agency), Q2 2026
+An accounting exposure profile, not a simulation: no behavioural response, no feedback effect.
+Insee, distributional national accounts, table CND.101 (standard-of-living twentieths, 2020-2023, base 2020) — 2023 vintage; author’s calculation
+Four possible mechanisms (not an exhaustive list); refinancing, which rolls over maturing debt without designating a loser; and, alongside, what the debt has financed.
+# 2026-11-28 : ligne DOI vérifiée à la source (DataCite : version 1.1 du working paper, langue de la page) ; 1 phrase(s)
+(DOI: 10.5281/zenodo.24368737, open-access PDF).

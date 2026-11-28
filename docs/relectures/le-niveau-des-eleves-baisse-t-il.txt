@@ -364,3 +364,196 @@ LinkedIn
 X
 E-mail
 Copier le lien
+# 2026-11-28 : alt, title et textes des figures servies, relus après le rebase sur la version republiée de la page ; 192 phrase(s)
+Pour chaque domaine de PISA, variation du score moyen de 2015 à 2025 des 38 pays de l'OCDE, France en orange : compréhension de l'écrit −43 points (11e plus forte baisse estimée), culture mathématique −35 (8e), culture scientifique −12 (15e) ; rangs sur estimations ponctuelles, différences entre pays non testées.
+Tableau de la variation comparée de PISA, de PIRLS, de TIMSS et du test de seconde en France, chacun dans sa propre échelle : PIRLS CM1, compréhension de l'écrit, 2016-2021, de 511 à 514 (scores arrondis), +2 selon la DEPP sur les scores non arrondis, non significative ; TIMSS CM1, mathématiques, 2019-2023, de 485 à 484, non significative ; TIMSS quatrième, mathématiques, 2019-2023, de 483 à 479, non significative ; test de positionnement de seconde GT, mathématiques, 2021-2024, de 255 à 262, hausse observée, sans test publié ; français, de 272 à 268, baisse observée, sans test publié ; PISA, 15 ans, 2022-2025, mathématiques −16 et compréhension de l'écrit −18, baisses significatives.
+Barres horizontales, écart standardisé entre les cohortes de 2021-2022 et celles de 2024-2025, en centièmes d'écart-type, calculé par la DEPP ; test de seconde, les deux voies réunies, sans test publié.
+Français : test de seconde −13, PISA compréhension de l'écrit −16.
+Mathématiques : test de seconde +9, PISA culture mathématique −18.
+Barres, en % des élèves de 15 ans, 2015 puis 2025.
+Lecture, sous le niveau 2 : France 21,5 puis 32,7, OCDE 20,8 puis 30,4 ; niveaux 5-6 : France 12,5 puis 4,5, OCDE 8,1 puis 5,8.
+Mathématiques, sous le niveau 2 : France 23,5 puis 35,7, OCDE 24,6 puis 33,8 ; niveaux 5-6 : France 11,4 puis 5,2, OCDE 10,4 puis 8,1.
+Baisse du score moyen PISA de 2015 à 2025, observée, à la répartition entre classes de 2015, puis à la composition de 2015 pour la classe, le sexe et la famille : mathématiques 35, 43 et 36 points, compréhension de l'écrit 43, 51 et 44, culture scientifique 12, 21 et 13.
+Couverture — La Société du premier coup
+PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France
+PISA, 2015-2025 : la France parmi les 38 pays de l'OCDE
+PISA 2015-2025 : trois mesures de la baisse, selon la composition retenue
+Test de seconde et PISA, cohortes largement correspondantes : écart 2021-2022 / 2024-2025
+Les élèves en difficulté et les meilleurs élèves, 2015 et 2025
+PISA, 2015-2025 : la France parmi les 38 pays de l'OCDE
+moitié centrale, trait : médiane
+France · gris : autres pays
+Compréhension de l'écrit
+France −43 · 11ᵉ plus forte baisse estimée
+Turquie +44
+Culture mathématique
+France −35 · 8ᵉ plus forte baisse estimée
+Turquie +41
+Culture scientifique
+France −12 · 15ᵉ plus forte baisse estimée
+Turquie +69
+points de score, 2025 moins 2015
+OCDE, PISA 2025, volume I, tableaux
+I.B1.2a.36 à 38 (variation du score moyen entre 2015 et 2025)
+Chaque point est un pays membre de l'OCDE ; la flèche signale un pays hors de l'échelle, en hausse.
+Bande bleue : la moitié centrale des pays (du premier au troisième quartile).
+Rangs sur estimations ponctuelles ; différences entre pays non testées.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+PISA, 2015-2025 : la France parmi les 38 pays de l'OCDE
+points de score, 2025 moins 2015
+Compréhension de l'écrit
+Turquie +44
+France −43
+11ᵉ plus forte baisse estimée sur 38
+Culture mathématique
+Turquie +41
+France −35
+8ᵉ plus forte baisse estimée sur 38
+Culture scientifique
+Turquie +69
+France −12
+15ᵉ plus forte baisse estimée sur 38
+OCDE, PISA 2025, volume I, tableaux I.B1.2a.36 à 38 (variation du score moyen entre 2015 et 2025)
+Chaque point est un pays membre de l'OCDE ; la flèche signale un pays hors de l'échelle, en hausse.
+Bande bleue : la moitié centrale des pays (du premier au troisième quartile).
+Rangs sur estimations ponctuelles ; différences entre pays non testées.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/le-niveau-des-eleves-baisse-t-il/
+PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France
+Chaque ligne dans sa propre échelle : lire le sens et la significativité de chaque variation, pas comparer les points de score.
+PIRLS, compréhension de l'écrit
+CM1 · 2016-2021
+non significative
+TIMSS, mathématiques
+CM1 · 2019-2023
+non significative
+TIMSS, mathématiques
+quatrième · 2019-2023
+non significative
+Test de positionnement, mathématiques
+entrée en seconde GT · 2021-2024
+hausse observée, sans test
+Test de positionnement, français
+entrée en seconde GT · 2021-2024
+baisse observée, sans test
+PISA, culture mathématique
+15 ans · 2022-2025
+baisse significative
+PISA, compréhension de l'écrit
+15 ans · 2022-2025
+baisse significative
+IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021,
+NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)
+Sciences absentes : ni PISA (2022-2025) ni TIMSS (2019-2023) n'y varient significativement.
+PIRLS : +2 selon la DEPP, sur les scores non arrondis (511 et 514 une fois arrondis).
+Test de seconde : rentrées 2021 et 2024, alignées sur PISA 2022 et 2025 (pas les dernières publiées).
+Point plein : test de significativité publié ; point creux : aucun.
+Couleur : orange, baisse ; bleu, hausse ; gris, variation non significative.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+PISA, PIRLS, TIMSS et test de seconde : la variation de chacun en France
+Chaque ligne dans sa propre échelle : lire le sens et la significativité de chaque variation, pas comparer les points de score.
+Évaluation
+Élèves
+Période
+Variation
+Statut
+PIRLS, compréhension de l'écrit
+CM1
+non significative
+TIMSS, mathématiques
+CM1
+non significative
+TIMSS, mathématiques
+quatrième
+non significative
+Test de positionnement, mathématiques
+entrée en seconde GT
+hausse observée, sans test
+Test de positionnement, français
+entrée en seconde GT
+baisse observée, sans test
+PISA, culture mathématique
+15 ans
+baisse significative
+PISA, compréhension de l'écrit
+15 ans
+baisse significative
+IEA (TIMSS 2023, rapport international) ; DEPP (PIRLS 2021, NI 23-21 ; test de positionnement de seconde, NI 26-22) ; OCDE (PISA 2025)
+Sciences absentes : ni PISA (2022-2025) ni TIMSS (2019-2023) n'y varient significativement.
+PIRLS : +2 selon la DEPP, sur les scores non arrondis (511 et 514 une fois arrondis).
+Test de seconde : rentrées 2021 et 2024, alignées sur PISA 2022 et 2025 (pas les dernières publiées).
+Point plein : test de significativité publié ; point creux : aucun.
+Couleur : orange, baisse ; bleu, hausse ; gris, variation non significative.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/le-niveau-des-eleves-baisse-t-il/
+Test de seconde et PISA, cohortes largement correspondantes
+écart 2021-2022 / 2024-2025, en centièmes d'écart-type
+Test de seconde, français
+PISA, compréhension de l'écrit
+Test de seconde, mathématiques
+PISA, culture mathématique
+DEPP, Note d'Information 26-40, figure 11 web (tests de positionnement de seconde 2021 et 2024 ; PISA 2022 et 2025)
+En centièmes d'écart-type (d de
+Cohen), calculé par la DEPP.
+Cohortes largement correspondantes, pas les mêmes élèves.
+Seconde : deux voies, sans test publié.
+Graphique Stéphane Lalut d'après le calcul de la DEPP (NI 26-40, figure 11 web), CC BY 4.0
+Test de seconde et PISA, cohortes largement correspondantes : écart 2021-2022 / 2024-2025
+Test de seconde, français
+PISA, compréhension de l'écrit
+Test de seconde, mathématiques
+PISA, culture mathématique
+DEPP, Note d'Information 26-40, figure 11 web (tests de positionnement de seconde 2021 et 2024 ; PISA 2022 et 2025)
+En centièmes d'écart-type (d de Cohen), calculé par la DEPP.
+Cohortes largement correspondantes, pas les mêmes élèves.
+Seconde : deux voies, sans test publié.
+Graphique Stéphane Lalut d'après le calcul de la DEPP (NI 26-40, figure 11 web), CC BY 4.0
+Les élèves en difficulté et les meilleurs élèves, 2015 et 2025
+France 2015
+France 2025
+OCDE 2015
+OCDE 2025
+Lecture : élèves en difficulté
+Lecture : meilleurs élèves
+Mathématiques : en difficulté
+Mathématiques : meilleurs élèves
+OCDE, PISA 2025, volume I, tableaux
+I.B1.2a.34 et 35 ; moyenne de l'OCDE sur 35 pays comparables
+En % des élèves de 15 ans.
+En difficulté : sous le niveau 2.
+Meilleurs élèves : niveaux 5 et 6.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Les élèves en difficulté et les meilleurs élèves, 2015 et 2025
+France 2015
+France 2025
+OCDE 2015
+OCDE 2025
+Lecture en difficulté
+Lecture meilleurs élèves
+Mathématiques en difficulté
+Mathématiques meilleurs élèves
+OCDE, PISA 2025, volume I, tableaux I.B1.2a.34 et 35 ; moyenne de l'OCDE sur 35 pays comparables
+En % des élèves de 15 ans.
+En difficulté : sous le niveau 2.
+Meilleurs élèves : niveaux 5 et 6.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/le-niveau-des-eleves-baisse-t-il/
+PISA 2015-2025 : trois mesures de la baisse
+Baisse observée
+À la répartition entre classes de 2015
+À la composition de 2015 (classe, sexe, famille)
+Mathématiques
+Compréhension de l'écrit
+Culture scientifique
+OCDE, bases PISA 2015 et 2025 (données individuelles) ; calcul de l'auteur (valeurs plausibles, poids répliqués)
+Baisse du score moyen, en points.
+Une baisse observée et deux standardisations descriptives, trois questions : aucune n'est « la vraie baisse », aucune ne mesure l'effet du redoublement.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+PISA 2015-2025 : trois mesures de la baisse, selon la composition retenue
+Baisse observée
+À la répartition entre classes de 2015
+À la composition de 2015 (classe, sexe, famille)
+Mathématiques
+Compréhension de l'écrit
+Culture scientifique
+OCDE, bases PISA 2015 et 2025 (données individuelles) ; calcul de l'auteur (valeurs plausibles, poids répliqués)
+Baisse du score moyen, en points.
+Une baisse observée et deux standardisations descriptives, trois questions : aucune n'est « la vraie baisse », aucune ne mesure l'effet du redoublement.
+Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/le-niveau-des-eleves-baisse-t-il/
