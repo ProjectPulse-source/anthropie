@@ -17,8 +17,8 @@
    },
    "pib": {
     "jeu": "nama_10_gdp",
-    "maj_source": "2026-11-24T23:00:00+0100",
-    "sha256": "81f4343ac5472e67f0488833b9017825c02d670d1840e153d801ed6857b3f5b3"
+    "maj_source": "2026-11-27T23:00:00+0100",
+    "sha256": "099e63fc3b77d4fc1ed5278fd407be31dca5cb4819e3a5d08b34bc5ad85780f6"
    },
    "dette": {
     "jeu": "gov_10q_ggdebt",
@@ -32,7 +32,7 @@
    },
    "ofgl": {
     "jeu": "data.ofgl.fr (4 bases consolidees)",
-    "maj_source": "2026-11-27T",
+    "maj_source": "2026-11-28T",
     "sha256": "c924192f0552b859d6837582dc5875f8ddf7ef1bbb41823aebb284e77dcc93a0"
    },
    "notif": {
@@ -1212,7 +1212,7 @@
    "amdt": "2026-11-27",
    "vote": "2026-12-09",
    "pp_fin": "2026-11-28",
-   "etat_au": "2026-11-26",
+   "etat_au": "2026-11-27",
    "seances": []
   },
   "plf_senat_phase": "discussion",
@@ -1285,7 +1285,7 @@
   "plf_vote_dates": [
    "2026-10-19"
   ],
-  "plf_etat_au": "2026-11-26",
+  "plf_etat_au": "2026-11-27",
   "plf_statut_dgf": "texte initial, au Sénat",
   "plf_statut_dgf_en": "initial text, before the Senate",
   "plf_etape_suivante": "examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre, puis vote sur l'ensemble le 9 décembre",
@@ -1476,7 +1476,7 @@
   "plf_ressources_md": "5",
   "plf_ressources_pct": "1,7",
   "plf_vote_date": "19 octobre 2026",
-  "plf_etat_au": "26 novembre 2026",
+  "plf_etat_au": "27 novembre 2026",
   "plf_etape_suivante": "au Sénat, fin de l'examen de la première partie prévue le 28 novembre 2026, examen de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre 2026, puis vote sur l'ensemble le 9 décembre 2026",
   "plf_dgf_an_m": "356",
   "plf_dgf_an": "27,9",
@@ -1647,14 +1647,14 @@
   "plf_senat_dgf_court": "le Sénat examine le montant initial",
   "plf_senat_dgf": "et le Sénat examine le montant initial de 27,5 milliards",
   "plf_senat_art83": "le Sénat doit l'examiner le 2 décembre 2026, avec la mission « Relations avec les collectivités territoriales »",
-  "plf_senat_amdt_phrase": "Au Sénat, les amendements sur cette mission se déposent jusqu'au 27 novembre 2026 à 11 heures.",
+  "plf_senat_amdt_phrase": "Au Sénat, les amendements sur cette mission pouvaient être déposés jusqu'au 27 novembre 2026 à 11 heures.",
   "plf_senat_art_40": "dans le texte initial transmis au Sénat, dont la commission des finances du Sénat propose la suppression",
   "plf_senat_art_53": "dans le texte initial transmis au Sénat, dont la commission des finances du Sénat propose la suppression",
   "plf_cs_cpeb": "La commission des finances du Sénat a adopté le 12 novembre 2026 un amendement qui, selon elle, réduit de 1 milliard d'euros le montant global de la contribution et ramène de 14 000 à 4 000 le nombre de communes contributrices ; il ne vaut que si le Sénat l'adopte en séance.",
   "plf_cs_fctva": "La commission des finances du Sénat en a adopté la suppression le 12 novembre 2026 ; celle-ci ne vaut que si le Sénat l'adopte en séance.",
   "plf_cs_dgf": "La commission des finances du Sénat a adopté le 12 novembre 2026 un amendement à cet article qui baisse de 371 millions d'euros supplémentaires d'autres concours de l'État, les dotations dites variables d'ajustement ; il ne vaut que si le Sénat l'adopte en séance.",
   "plf_cs_tva": "La commission des finances du Sénat a adopté le 12 novembre 2026 une nouvelle rédaction qui limite l'écrêtement à 2027 ; elle ne vaut que si le Sénat l'adopte en séance.",
-  "plf_senat_dilico_phrases": "Au Sénat, les amendements sur cette mission se déposent jusqu'au 27 novembre 2026 à 11 heures.",
+  "plf_senat_dilico_phrases": "Au Sénat, les amendements sur cette mission pouvaient être déposés jusqu'au 27 novembre 2026 à 11 heures.",
   "plf_senat_bilan": "Le 12 novembre 2026, la commission des finances du Sénat a adopté des amendements qui suppriment la baisse du taux du FCTVA, réduisent de 1 milliard d'euros, selon elle, la contribution progressive et limitent à 2027 l'écrêtement de la TVA affectée, en contrepartie d'une baisse supplémentaire de 371 millions d'euros des dotations dites variables d'ajustement ; ils ne modifient le texte que si le Sénat les adopte en séance."
  },
  "affichage_en": {
@@ -1751,7 +1751,7 @@
   "plf_ressources_md": "5",
   "plf_ressources_pct": "1.7",
   "plf_vote_date": "19 October 2026",
-  "plf_etat_au": "26 November 2026",
+  "plf_etat_au": "27 November 2026",
   "plf_etape_suivante": "in the Senate, end of the examination of the first part scheduled for 28 November 2026, examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026",
   "plf_dgf_an_m": "356",
   "plf_dgf_an": "27.9",
@@ -1922,14 +1922,14 @@
   "plf_senat_dgf_court": "the Senate is examining the initial amount",
   "plf_senat_dgf": "and the Senate is examining the initial amount of €27.5 billion",
   "plf_senat_art83": "the Senate is due to examine it on 2 December 2026, with the “Relations with local authorities” mission",
-  "plf_senat_amdt_phrase": "In the Senate, amendments on this mission may be tabled until 11 a.m. on 27 November 2026.",
+  "plf_senat_amdt_phrase": "In the Senate, amendments on this mission could be tabled until 11 a.m. on 27 November 2026.",
   "plf_senat_art_40": "in the initial bill sent to the Senate, whose deletion the Senate finance committee proposes",
   "plf_senat_art_53": "in the initial bill sent to the Senate, whose deletion the Senate finance committee proposes",
   "plf_cs_cpeb": "On 12 November 2026, the Senate finance committee adopted an amendment which, according to the committee, cuts the overall amount of the contribution by €1 billion and brings the number of contributing municipalities down from 14,000 to 4,000; it applies only if the Senate adopts it in plenary.",
   "plf_cs_fctva": "On 12 November 2026, the Senate finance committee adopted its deletion; this applies only if the Senate adopts it in plenary.",
   "plf_cs_dgf": "On 12 November 2026, the Senate finance committee adopted an amendment to this article cutting other State transfers, the grants known as adjustment variables, by a further €371 million; it applies only if the Senate adopts it in plenary.",
   "plf_cs_tva": "On 12 November 2026, the Senate finance committee adopted a new wording limiting the capping to 2027; it applies only if the Senate adopts it in plenary.",
-  "plf_senat_dilico_phrases": "In the Senate, amendments on this mission may be tabled until 11 a.m. on 27 November 2026.",
+  "plf_senat_dilico_phrases": "In the Senate, amendments on this mission could be tabled until 11 a.m. on 27 November 2026.",
   "plf_senat_bilan": "On 12 November 2026, the Senate finance committee adopted amendments that delete the cut in the FCTVA rate, reduce the progressive contribution by €1 billion according to the committee, and limit the capping of assigned VAT to 2027, in return for a further cut of €371 million in the grants known as adjustment variables; they change the text only if the Senate adopts them in plenary."
  }
 }
