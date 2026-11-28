@@ -232,7 +232,7 @@ refonte. Relevés : J+30 et J+60. Une reprise est un résultat à observer, jama
 
 - Constat : la page servie plaçait les critères de 2026 (section 2) avant l'épreuve par l'écriture et l'imprimé,
   inversant le scénario 2 retenu le 31/10 ; aucune phrase-résultat, aucun repli de contenu, trois renvois au livre.
-- Trois maquettes (E1, E2, E3 : `D:\PRO\06_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-03\`) ; contre-expertise
+- Trois maquettes (E1, E2, E3 : `D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ECRITURE_PENSEE_2026-11-03\`, archivées le 28/11/2026) ; contre-expertise
   `PRO-20261103-190109`, réponse archivée (SHA-256 C9FD8B5A…), arbitrée (`ARBITRATIONS/PRO-20261103-190109_arbitrage.md`) :
   E4 = E1 avec l'histoire avant le tableau. Appliquée le 03/11, FR et EN dans le même geste, sur demande de l'auteur.
 - Fait : section IA déplacée après « Les premiers usages » (ancres inchangées) ; phrase-résultat (formulation de
@@ -277,7 +277,7 @@ refonte. Relevés : J+30 et J+60. Une reprise est un résultat à observer, jama
 
 ### Reprise du 28/11/2026 (pièce entrante « Ecriture.txt », vérification contradictoire réalisée par un modèle de langage)
 
-- Pièce archivée verbatim avant lecture : `D:\CONTRE_EXPERTISE6-11-28_ECRITURE_PAGE\Ecriture.txt` (SHA-256
+- Pièce archivée verbatim avant lecture : `D:\PRO\.claude\external-audits\INBOX\ENTRANTE_2026-11-28_Ecriture_df6d08ed.txt` (SHA-256
   `df6d08ed…6efb`) ; arbitrage point par point : `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-28_Ecriture_arbitrage.md`
   (12 points : 2 acceptés, 7 acceptés avec modification, 1 suspendu, 1 rejeté, scores non retenus).
 - Sources relues avant d'écrire : *Phèdre* (Fowler, Perseus) 260a, 271d, 275b-c, 275e, 277b-c, cités mot pour mot dans
