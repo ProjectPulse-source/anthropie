@@ -42,7 +42,7 @@
 <text x="0.0" y="618.0" font-size="13.5" fill="#6f6c66" text-anchor="start">which the AFT chart used here does not</text>
 <text x="0.0" y="636.0" font-size="13.5" fill="#6f6c66" text-anchor="start">single out.</text>
 <line x1="0" y1="650.0" x2="300" y2="650.0" stroke="#e1e0d9"/>
-<text class="pied-source" x="0" y="671.0" font-size="13.5" fill="#52514e">A: INSEE, Maastricht debt by subsector</text>
+<text class="pied-source" x="0" y="671.0" font-size="13.5" fill="#52514e">A: Insee, Maastricht debt by subsector</text>
 <text class="pied-source" x="0" y="688.0" font-size="13.5" fill="#52514e">(29 September 2026) · B: Banque de</text>
 <text class="pied-source" x="0" y="705.0" font-size="13.5" fill="#52514e">France, via Agence France Trésor</text>
 <text class="pied-note" x="0" y="726.0" font-size="13.5" fill="#52514e">Two separate scopes. Rounded shares:</text>

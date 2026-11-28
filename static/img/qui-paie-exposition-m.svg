@@ -66,7 +66,7 @@
 <text x="22.0" y="505.0" font-size="13.5" fill="#52514e" text-anchor="start">selon le dixième :</text>
 <text x="148.0" y="505.0" font-size="13.5" fill="#2b2a28" text-anchor="start" font-weight="600">0,43 à 0,78 %</text>
 <text x="0.0" y="529.0" font-size="13.5" fill="#6f6c66" text-anchor="start">○ point des impôts écarté au 1er</text>
-<text x="0.0" y="547.0" font-size="13.5" fill="#6f6c66" text-anchor="start">dixième (motif au pied)</text>
+<text x="0.0" y="547.0" font-size="13.5" fill="#6f6c66" text-anchor="start">dixième (motif en note)</text>
 <line x1="0" y1="561.0" x2="300" y2="561.0" stroke="#c3c2b7"/>
 <text x="0.0" y="585.0" font-size="13.5" fill="#2b2a28" text-anchor="start" font-weight="600">B · De combien le choix change</text>
 <text x="0.0" y="603.0" font-size="13.5" fill="#2b2a28" text-anchor="start" font-weight="600">l'effort d'un même dixième</text>
@@ -98,8 +98,8 @@
 <text class="pied-source" x="0" y="898.0" font-size="13.5" fill="#52514e">Insee, comptes nationaux distribués,</text>
 <text class="pied-source" x="0" y="915.0" font-size="13.5" fill="#52514e">tableau CND.101, millésime 2023</text>
 <text class="pied-note" x="0" y="936.0" font-size="13.5" fill="#52514e">Profil d'exposition, non une</text>
-<text class="pied-note" x="0" y="953.0" font-size="13.5" fill="#52514e">simulation : ni comportement, ni effet</text>
-<text class="pied-note" x="0" y="970.0" font-size="13.5" fill="#52514e">en retour.</text>
+<text class="pied-note" x="0" y="953.0" font-size="13.5" fill="#52514e">simulation : ni effet de comportement,</text>
+<text class="pied-note" x="0" y="970.0" font-size="13.5" fill="#52514e">ni effet en retour.</text>
 <text class="pied-note" x="0" y="991.0" font-size="13.5" fill="#52514e">Point des impôts écarté au 1er</text>
 <text class="pied-note" x="0" y="1008.0" font-size="13.5" fill="#52514e">dixième : l'impôt sur le revenu du</text>
 <text class="pied-note" x="0" y="1025.0" font-size="13.5" fill="#52514e">premier vingtième y est atypique ; le</text>

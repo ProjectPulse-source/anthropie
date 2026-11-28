@@ -42,7 +42,7 @@
 <text x="0.0" y="618.0" font-size="13.5" fill="#6f6c66" text-anchor="start">graphique de l'AFT repris ici n'isole</text>
 <text x="0.0" y="636.0" font-size="13.5" fill="#6f6c66" text-anchor="start">pas.</text>
 <line x1="0" y1="650.0" x2="300" y2="650.0" stroke="#e1e0d9"/>
-<text class="pied-source" x="0" y="671.0" font-size="13.5" fill="#52514e">A : INSEE, dette de Maastricht par</text>
+<text class="pied-source" x="0" y="671.0" font-size="13.5" fill="#52514e">A : Insee, dette de Maastricht par</text>
 <text class="pied-source" x="0" y="688.0" font-size="13.5" fill="#52514e">sous-secteur (29/09/2026) · B : Banque</text>
 <text class="pied-source" x="0" y="705.0" font-size="13.5" fill="#52514e">de France, via l'AFT</text>
 <text class="pied-note" x="0" y="726.0" font-size="13.5" fill="#52514e">Deux champs distincts. Parts</text>

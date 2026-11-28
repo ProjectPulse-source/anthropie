@@ -1,6 +1,6 @@
 {
  "_licence": "Compilation Stéphane Lalut, CC BY 4.0 (assemblage, grandeurs dérivées, mise en cohérence). Données d'origine : INSEE (Licence Ouverte Etalab), Banque de France via l'Agence France Trésor, sous leurs propres conditions ; les valeurs de l'AFT ne sont pas couvertes par la licence CC BY : ce producteur restreint leur réutilisation commerciale.",
- "_genere_le": "2026-11-05",
+ "_genere_le": "2026-11-28",
  "affichage": {
   "exp_effort": "10",
   "exp_ens_d1": "2,75",
@@ -202,7 +202,7 @@
    "Détenteurs : titres négociables de l'État, valeur de marché, 2e trimestre 2026 (Banque de France, via AFT)."
   ],
   "note": "Deux champs distincts : ne pas multiplier les parts de B par les montants de A.",
-  "registre_sha256": "b57d875d97f9aca120ea1911f1b46e63c3ee073c4fbe17ea8f4ba8383e29337d"
+  "registre_sha256": "95523acb37f17e16ac1004402b71105ac650b50e4567e6dc5762aeb6475e2627"
  },
  "echelle_foyer": {
   "millions": 41.0,

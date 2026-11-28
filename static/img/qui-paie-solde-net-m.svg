@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 918" role="img" font-variant-numeric="tabular-nums" aria-labelledby="qp-net-m-t qp-net-m-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<title id="qp-net-m-t">Qui reçoit plus qu'il ne verse ? Par dixième, 2023</title><desc id="qp-net-m-d">Deux panneaux. A : solde des transferts publics par dixième de niveau de vie, en milliers d'euros par unité de consommation, égal à ce que le groupe verse moins ce qu'il reçoit : négatif quand il reçoit plus qu'il ne verse. En moyenne, les sept premiers dixièmes reçoivent plus qu'ils ne versent, le premier de 20,8 ; les trois derniers versent plus qu'ils ne reçoivent, le dernier de 58,4. B : part de personnes bénéficiaires nettes, de 99 % dans le premier dixième à 18 % dans le dernier.</desc>
+<title id="qp-net-m-t">Qui verse plus qu'il ne reçoit ? Par dixième, 2023</title><desc id="qp-net-m-d">Deux panneaux. A : solde des transferts publics par dixième de niveau de vie, en milliers d'euros par unité de consommation, égal à ce que le groupe verse moins ce qu'il reçoit : négatif quand il reçoit plus qu'il ne verse. En moyenne, les sept premiers dixièmes reçoivent plus qu'ils ne versent, le premier de 20,8 ; les trois derniers versent plus qu'ils ne reçoivent, le dernier de 58,4. B : part de personnes bénéficiaires nettes, de 99 % dans le premier dixième à 18 % dans le dernier.</desc>
 <rect width="300" height="918" fill="#ffffff"/>
-<text x="0" y="20" font-size="17" font-weight="600" fill="#2b2a28">Qui reçoit plus qu'il ne</text>
-<text x="0" y="42" font-size="17" font-weight="600" fill="#2b2a28">verse ? Par dixième, 2023</text>
+<text x="0" y="20" font-size="17" font-weight="600" fill="#2b2a28">Qui verse plus qu'il ne</text>
+<text x="0" y="42" font-size="17" font-weight="600" fill="#2b2a28">reçoit ? Par dixième, 2023</text>
 <text x="0.0" y="86.0" font-size="13.5" fill="#2b2a28" text-anchor="start" font-weight="600">A · Solde = prélèvements moins</text>
 <text x="0.0" y="104.0" font-size="13.5" fill="#2b2a28" text-anchor="start" font-weight="600">transferts reçus</text>
 <text x="0.0" y="122.0" font-size="13.5" fill="#6f6c66" text-anchor="start">Moyenne, milliers d'euros par UC</text>

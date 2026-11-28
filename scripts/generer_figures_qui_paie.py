@@ -112,7 +112,11 @@ PIECE_TRESOR = (SRC_DETTE / "Tresor-Eco_378_epargne_menages_2026-01-08.html",
 # 04/10/2026 : empreinte reprise après la passe du livre du même jour (commit D:\PRO a5c2c57), qui n'ajoute
 # que la clé interets_apu_2027_mdeur ; infographie_detention, dette_fin_annee_mdeur et foyers_fiscaux comparés
 # à la version du 21/09 (c839300) : identiques. La date de relevé reste donc vraie et ne bouge pas.
-REGISTRE_SHA256 = "b57d875d97f9aca120ea1911f1b46e63c3ee073c4fbe17ea8f4ba8383e29337d"
+# 28/11/2026 : empreinte reprise après la consolidation du livre du 27/11 (commit D:\PRO 77b922ba, chantier clos et
+# téléversé). Clés lues ici, comparées à la version du 04/10 (a5c2c57b) : infographie_detention et foyers_fiscaux
+# identiques ; dette_fin_annee_mdeur identique en valeur (3 460,5) et en période, seule sa référence citée change (Insee
+# Première n° 2106, même encours), et ce script ne la lit pas. La date de relevé reste vraie et ne bouge pas.
+REGISTRE_SHA256 = "95523acb37f17e16ac1004402b71105ac650b50e4567e6dc5762aeb6475e2627"
 SOURCES_RELEVEES_LE = "21 septembre 2026"
 # Pièces de sources_dette/ (PLFSS 2026, instruction DSS, Trésor-Éco), relevées le jour de leur archivage : leur empreinte
 # est vérifiée par lire_pieces() ; une pièce remplacée arrête tout, et cette date se met à jour avec l'empreinte.
