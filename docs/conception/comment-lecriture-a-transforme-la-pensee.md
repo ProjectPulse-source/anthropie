@@ -329,5 +329,10 @@ refonte. Relevés : J+30 et J+60. Une reprise est un résultat à observer, jama
   dans le sens exact des deux remarques).
 - Contrôles : `check-all --ci` 0 ; build 0 ; `typo_build` 0 ; liens 0 critique ; rendu 0 ; dates 0 ; recette 320-1 600
   FR et EN « RECETTE OK » ; nouveaux blocs mesurés et capturés à 320, 390 et 1 280 px (aucun débordement, texte ≥ 12 px,
-  grille sans orpheline : 1 + 2 × 3) ; instantanés refaits. Accord de l'auteur et push : en attente.
+  grille sans orpheline : 1 + 2 × 3) ; instantanés refaits.
+- Accord de l'auteur : donné le 28/11/2026 (« commite et pousse »). Push et attestation : faits le 28/11 — commit
+  `df766f18`, poussé seul (le commit local non poussé du 27/11, « communs négatifs », laissé hors de ce push) ;
+  déploiement 46169153493 (build, relecture, deploy, contrôle de fumée : success) ; en ligne, FR « Page mise à jour le
+  28 novembre 2026 », EN « 28 November 2026 », face-à-face, grille sourcée, exergues, « tension apparente » présents,
+  « à rebours » absent.
 
