@@ -1,19 +1,29 @@
-# relu le 2026-11-16 ; texte servi de /en/how-writing-transformed-thought/, build de 386e365 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-28 ; texte servi de /en/how-writing-transformed-thought/, build de 9a17e069 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How did writing transform thought?
 A pupil gets a correct answer from an artificial intelligence.
 Does that mean the pupil knows why it is correct?
-The question is older than AI: it is the one Plato’s Phaedrus puts to writing.
-Set against six criteria that a 2026 research review proposes for judging dependence on AI, the Phaedrus’s critique brings out, in the reading this page proposes, two clear convergences, some displacements, one reversal and one absence.
-And the history of writing and its uses suggests that a technology opens possibilities without deciding what we learn.
-Page updated 16 November 2026
+Twenty-four centuries ago, the Phaedrus, a dialogue by Plato, already laid two charges against writing: a text keeps silent when questioned, and it gives the appearance of wisdom rather than wisdom.
+AI, for its part, answers and even adjusts to whoever asks: it thus has some properties of dialogue that writing lacked, without thereby guaranteeing what Socrates required of the one who speaks, knowing the truth and being able to justify what one says.
+This page sets the Phaedrus against the six criteria that a 2026 research review proposes for judging dependence on AI: two converge directly with its objections, the others displace the question or find no counterpart there.
+And the history of writing suggests that a technology opens possibilities without deciding what we learn.
+Page updated 28 November 2026
 The result in one sentence.
 Writing transformed the conditions of thought — keeping knowledge outside memory, classifying and comparing it before one’s eyes, passing it on — printing amplified these possibilities and AI now makes it possible to delegate part of their processing; but having these means does not guarantee knowing how to use, understand or criticise them.
-The page first reads the Phaedrus, tests its two objections against the history of writing, then sets them against the six criteria proposed in 2026 for judging dependence on AI.
+From writing to artificial intelligence
+Writing in the PhaedrusConversational AI
+When questionedIt keeps silent and says the same thing (275d)It answers, as often as asked
+Its readerIt knows not to whom to speak (275e)It adjusts to whoever asks
+In its defenceIt needs its father (275e)Who answers for what: the pupil, the school, the provider?
+In the pupilThe appearance of wisdom rather than wisdom (275a)A successful product without the reasoning being mastered
+What neither guarantees: knowing the truth and being able to justify what one says (277b, 276a).
+From the Phaedrus (Fowler’s translation) and Du and Yuan’s criteria (2026), in the reading this page proposes.
+The page first sets out the two objections of the Phaedrus and tests them against the history of writing, then sets them against the six criteria proposed in 2026 for judging dependence on AI, and finally draws from them a grid of seven questions for judging a technology.
 The two objections of the Phaedrus
 In the Phaedrus, Socrates tells the myth of Theuth, the Egyptian god who presents writing to King Thamus as a remedy for memory and wisdom.
 The text then carries two objections, which are sometimes confused and do not say the same thing.
-(Numbers in brackets, such as 275a, refer to the standard pagination of Plato’s works, known as Stephanus pagination.)
+(Numbers in brackets, such as 275a, refer to the standard pagination of Plato’s works, known as Stephanus pagination; the dialogue is read here in Harold N.
+Fowler’s translation, available on Perseus.)
 The first is Thamus’s (275a): writing is a remedy for reminding, not for memory.
 Those who rely on it will look for remembrance outside themselves, in foreign marks, and they will have the appearance of wisdom rather than wisdom.
 The objection bears on pupils: what they keep within themselves when the written text is missing, and what they believe they know for having read much without being taught.
@@ -72,6 +82,15 @@ Writing, printing, the screen and artificial intelligence are not four objects o
 Their functions can be compared — recording, reproducing, circulating, searching, generating — provided one says which is being compared.
 What generative AI adds is the automatic production, on simple request, of texts, summaries and assessments whose provenance and justifications are not always visible.
 Producing a wording is not yet exercising judgement; how much judgement one keeps depends on what one does with the answer — checking it, adopting it, delegating its validation — but also on the interface, the assessment rules and the institutions that make each of these steps easy or hard.
+Writing records
+It keeps a statement outside memory, and makes it possible to reread it, classify it and compare it before one’s eyes.
+It does not guarantee that whoever rereads it knows: this is the appearance of wisdom Thamus speaks of (275a), and among the Vai, skills follow the uses practised.
+Printing reproduces
+It multiplies copies of the same text, circulates it and makes it possible to compare editions.
+It does not guarantee that a text is reliable: according to Johns, trust in print was built by workshops, trade and institutions.
+Generative AI produces
+It supplies wordings, syntheses and answers on request.
+It does not guarantee that whoever obtains the answer can justify it, or knows where it comes from: this is what the six criteria below examine.
 Two researchers at the University of Cambridge, Yiran Du and Yijia Yuan, published in 2026 in the journal AI & Society a review of research on epistemic dependence on AI in learning, that is, relying on it in order to know or to judge.
 They argue that the question is not whether learners rely on AI, but whether that reliance preserves or displaces the work through which judgement develops, and they propose six criteria to tell productive reliance from harmful dependence.
 They do not cite Plato.
@@ -92,13 +111,20 @@ Distributed responsibility: each answers in proportion to what they control
 a neighbouring problem, not the same one: the written text needs its father to defend it (275e)
 the pupil may have to answer for a text produced with a tool that the school provides or imposes, and whose workings the provider sets
 Traceability: tracing the sources, assumptions and transformations of a synthesis
-the reverse: Socrates rebukes Phaedrus for caring who the speaker is and where he comes from, instead of judging only whether it is true (275b-c)
-for whoever cannot judge an answer themselves, its provenance becomes an essential way to check it
+apparent tension, not contradiction: Phaedrus suspects Socrates of making up his stories of Egypt; Socrates rebukes him for caring who the speaker is and where he comes from, instead of judging only whether it is true (275b-c).
+He rejects provenance as a guarantee, not as a means of checking
+when one cannot judge the truth of an answer oneself, tracing it to its sources gives the means to test it
 Epistemic plurality: seeing disagreements and perspectives, rather than one answer presented as neutral
-no direct counterpart: dialectic gathers and divides (265d-266b), it does not expose disagreements
+no direct counterpart in the passages examined: dialectic there gathers and divides (265d-266b); it is not presented there as the exposure of disagreements
 a synthesis can hide behind a single voice sources that contradict one another
+One objection in the Phaedrus escapes the six criteria.
+A written text, Socrates says, knows not to whom to speak or not to speak (275e).
+The dialogue asks the orator, on the contrary, to know the forms of soul and to find for each the discourse that suits it (271d, 277b-c).
+A conversational assistant adjusts its answer to whoever asks: it does what writing could not.
+But the Phaedrus does not separate this adaptation from knowledge of the truth (277b), and it describes what it becomes without it: the art of an orator who would not need to know what is really just, only what would seem just to the multitude who are to pass judgement (260a), a position Socrates contests.
+Du and Yuan note a related risk: personalisation can narrow a pupil’s exposure to the sources that resist them and to a discipline’s standards, when these are not tailored to immediate preference.
 This comparison is a reading, not a lineage.
-The parallel between the Phaedrus and generative AI is not new: In 2024, Eugène Loos and Jan Radicke set media representations of ChatGPT against the Phaedrus’s arguments against writing (AI and Ethics); María Reyes Calderón and Francisco Herrera start in 2025 from the myth of Theuth to judge the use of chatbots in scientific writing (Humanities and Social Sciences Communications).
+The parallel between the Phaedrus and generative AI is not new: in 2024, Eugène Loos and Jan Radicke set media representations of ChatGPT against the Phaedrus’s arguments against writing (AI and Ethics); María Reyes Calderón and Francisco Herrera start in 2025 from the myth of Theuth to judge the use of chatbots in scientific writing (Humanities and Social Sciences Communications).
 What this page adds is narrower: setting the Phaedrus, point by point, against a six-criterion framework built without it, to see where they converge and where they part.
 What the two texts share, and what AI does not invent
 Both texts refrain from banning the tool: the Phaedrus accepts that those who already know may write reminders for amusement, and the 2026 review writes that relying on a tool is not the problem as such.
@@ -108,21 +134,25 @@ Du and Yuan themselves note that web search was neither transparent nor neutral;
 They draw a consequence teachers will recognise: the product can gain in surface quality while verification weakens, and the deficit becomes harder to see.
 The authors state that their criteria are not a measurement scale and call for empirical validation.
 A grid for judging a technology
-Setting the two texts side by side yields five questions for examining a technology of writing — a textbook, a search engine, a conversational assistant — taking its own function into account:
-Memory: what does one keep within oneself when one delegates storage?
-Understanding: is being able to find an answer the same as being able to reconstruct and defend it?
-Dialectic: can one contest what the tool answers, and does its reply to the objection justify anything?
-Authority: who decides that an answer deserves to be held true, and on what sources?
-Power: who controls inscription, selection, diffusion and correction, and who answers for errors?
+From setting the two texts side by side, this page draws seven questions for examining a technology of writing — a textbook, a search engine, a conversational assistant — taking its own function into account.
+The first comes from Thamus; the other six take up the 2026 criteria:
+Memory: what does one keep within oneself when one delegates storage?Source: Phaedrus, Thamus, 275a
+Understanding: is being able to find an answer the same as being able to reconstruct and defend it?Source: Du and Yuan, recoverability
+Transfer: what can one still do when the tool is missing, or when the question changes?Source: Du and Yuan, transfer
+Dialectic: can one contest what the tool answers, and does its reply to the objection justify anything?Source: Du and Yuan, contestability
+Sources: is the provenance of the answer visible, and does it serve to check the answer rather than to make it believed?Source: Du and Yuan, traceability
+Plurality: which disagreements does the answer leave out of sight?Source: Du and Yuan, epistemic plurality
+Power: who controls inscription, selection, diffusion and correction, and who answers for errors?Source: Du and Yuan, distributed responsibility
 The grid does not say whether a tool is good or bad: it asks which operations must remain mastered for the aid to remain an aid.
+It adapts the works cited; it has not been validated as a measurement instrument.
 This page’s thesis, resting on two witnesses, the Vai and the first printed books, can be stated as follows: a technology changes the way we think less through the operation it performs in our place than through the conditions under which it has us learn, practise, check and pass on that operation.
 The proposed mechanism is the same from one end of the page to the other: a technology makes an operation possible or more accessible; practices and institutions organise its use; some operations remain exercised, others are delegated; mastery depends on what one learns to reconstruct, check and justify.
 The works cited do not bring the same kind of evidence: Scribner and Cole observe, Eisenstein and Johns reconstruct a history, Du and Yuan propose criteria, and they do not defend a common thesis.
 Being autonomous, in this sense, does not mean doing without the tool: it means keeping, within the support one asks of it, the work through which judgement is formed.
 A lesson to test it: is having an answer the same as knowing how to answer?
 It is offered to teachers who would like to try it in class.
-Hand out an AI-written answer to a philosophy question, with the sources it gives.
-Have students identify the thesis, reconstruct the arguments and check one decisive reference.
+Hand out an AI-written answer to a philosophy question, with the sources it gives, and the passage of the Phaedrus on writing (274c-275e).
+Have students identify the thesis, reconstruct the arguments and check one decisive reference, using the questions of the grid.
 Without aid, have them answer an objection, or a neighbouring question.
 Compare the quality of the initial answer with how much of it each student can justify.
 The lesson measures no effect of AI; it lets students experience the difference that Plato, like Du and Yuan, puts at the centre, between having an answer and mastering its reasons.
@@ -143,6 +173,8 @@ To externalise is to entrust an operation of the mind, such as remembering or ca
 Derrida’s reading of the pharmakon (1968) and Stiegler’s pharmacology (Ce qui fait que la vie vaut la peine d’être vécue, 2010; in English What Makes Life Worth Living, 2013) think through the ambivalence of a technology; they do not measure its effects.
 Loos and Radicke (2024), then Calderón and Herrera (2025), have compared the Phaedrus with generative AI.
 Du and Yuan (2026) propose criteria for learning, which remain to be tested.
+They draw in particular on a review in cognitive psychology, by Evan Risko and Sam Gilbert (“Cognitive Offloading”, Trends in Cognitive Sciences, 2016): offloading improves performance in many domains, but what has been entrusted to an external store may be missing when that store is unavailable, and people decide to offload according to how they judge their own abilities, a judgement that may be wrong.
+This work concerns offloading in general; Du and Yuan state that adjacent research does not establish equivalent effects for generative AI.
 What this page does not say
 No measurement of cognitive effects of writing, print or AI is produced here: the page sets theses and texts against each other.
 Setting the Phaedrus against the 2026 criteria is a reading by the author of this page.
@@ -150,7 +182,7 @@ It does not claim that Plato anticipated AI; other work has compared the Phaedru
 The Phaedrus is read here in Harold N.
 Fowler’s translation (Perseus Digital Library) and paraphrased.
 The history of printing here remains European, apart from the Asian precedents named.
-A hypothesis of the author
+A possible extension: the anthropic hypothesis
 A hypothesis of the author, not tested here: once the spaces that receive disorder — what an order exports elsewhere, to other places, other times or other groups — saturate, the disorder can turn back toward attention and judgement.
 It is set out, as a form of anthropic return, in “What is anthropy?”; the grid above does not presuppose it.
 The complete journey
@@ -165,7 +197,7 @@ Frequently asked questions
 What did writing change in human thought?
 It made possible the durable fixing of statements, rereading them, rearranging them and comparing them, and gave new scope to lists and tables.
 The anthropologist Jack Goody placed this at the heart of The Domestication of the Savage Mind (1977).
-But among the Vai of Liberia, some of whom learn to write entirely outside school, Sylvia Scribner and Michael Cole found effects tied to the uses practised, and no effect of this literacy on tests of logic and classification.
+But among the Vai of Liberia, some of whom learn to write entirely outside school, Sylvia Scribner and Michael Cole found effects tied to the uses practised, without finding any general effect of this literacy on the tests of logic and classification they used.
 Writing offers possibilities; how they are taken up, this work suggests, depends on practices, training and context.
 Why did Plato criticise writing?
 The Phaedrus carries two distinct objections.
@@ -181,7 +213,7 @@ It was not born in Europe: the Diamond Sutra, printed in China, is dated 868.
 Is artificial intelligence a shift comparable to writing?
 The comparison holds if we compare functions: writing records, printing reproduces, generative AI produces texts and syntheses on request.
 A research review by two researchers at the University of Cambridge (Du and Yuan, AI & Society, 2026) proposes six criteria to tell productive reliance on AI from harmful dependence: being able to contest the answer, reconstruct the reasoning, keep the capability without the tool, trace the sources, know who answers for what, and see disagreement.
-Set beside Plato’s Phaedrus, in the reading this page proposes, two of these criteria converge directly with its objections, two others displace the question, traceability runs counter to Socrates, who asks at 275b-c that a discourse be judged by its truth rather than its provenance, and the visibility of disagreement has no direct counterpart there.
+Set beside Plato’s Phaedrus, in the reading this page proposes, two of these criteria converge directly with its objections, two others displace the question, traceability is only in apparent tension with Socrates, who at 275b-c rejects a discourse’s provenance as a guarantee of its truth, not as a means of checking it, and the visibility of disagreement has no direct counterpart in the passages examined.
 Where is this journey developed?
 In Stéphane Lalut’s L’Odyssée des idées (new 2026 edition, 682 pages; in French): 250 stopovers from the first signs to artificial intelligence, through which run seven reading threads presented as maps, among them the thread of signs, and which cross-references link to one another.
 Writing, Socrates, “the philosopher without a book”, and Gutenberg each have their own stopover.

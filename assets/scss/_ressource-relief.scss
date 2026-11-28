@@ -87,9 +87,44 @@
 .cartes-paire { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.9rem; margin: 1.2rem 0 1.5rem; }
 @media (min-width: 760px) { .cartes-paire { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1280px) { .figure-lecture__texte .cartes-paire { grid-template-columns: minmax(0, 1fr); } }
+// Trois cartes (écriture, 28/11/2026) : une colonne tant que deux pistes laisseraient une orpheline, trois ensuite.
+@media (min-width: 760px) { .cartes-paire--trois { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 1100px) { .cartes-paire--trois { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .carte-point { background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-top: 2px solid var(--color-accent); padding: 0.85rem 1.1rem 1rem; }
 .carte-point > p { margin: 0; }
 .carte-point > p.carte-point__titre { font-family: var(--font-serif); font-weight: 600; font-size: 1.15rem; line-height: 1.3; color: var(--color-text); margin: 0 0 0.45rem; }
+
+// ---- Face-à-face, exergue, grille sourcée, citation (écriture et pensée, maquette B consolidée, 28/11/2026) ----
+// Face-à-face : trois colonnes (libellé, écrit, IA) à partir de 760 px ; au-dessous, chaque côté porte son nom (data-qui).
+.face-a-face { margin: 1.6rem 0 2rem; padding: 1.1rem 1.2rem 1rem; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-top: 3px solid var(--color-accent); }
+.face-a-face__tete, .face-a-face__rang { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+.face-a-face__tete { display: none; }
+.face-a-face__rang { padding: 0.7rem 0; border-bottom: 1px solid var(--color-rule-soft); font: 15.5px/1.45 var(--font-sans); }
+.face-a-face__lab { font: 600 12px/1.4 var(--font-sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-text-muted); padding-top: 0.2rem; }
+.face-a-face__ecrit { color: var(--color-text-muted); }
+.face-a-face__ia { color: var(--color-text); font-weight: 500; }
+.face-a-face__ecrit::before, .face-a-face__ia::before { content: attr(data-qui) " · "; font-weight: 600; }
+.face-a-face__ia::before { color: var(--color-accent); }
+@media (min-width: 760px) {
+  .face-a-face__tete, .face-a-face__rang { grid-template-columns: 150px minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+  .face-a-face__tete { display: grid; font: 600 1.1rem/1.3 var(--font-serif); padding-bottom: 0.5rem; border-bottom: 2px solid var(--color-accent); }
+  .face-a-face__ecrit::before, .face-a-face__ia::before { content: none; }
+}
+.face-a-face p.face-a-face__pied { margin: 0.9rem 0 0; padding: 0.8rem 1rem; background: var(--color-dossier-tint); font: italic 1.15rem/1.45 var(--font-serif); color: var(--color-text); }
+.face-a-face__pied b { font-style: normal; }
+.face-a-face figcaption.legende-bloc { margin-top: 0.6rem !important; }
+// Exergue : une phrase du texte sortie de son paragraphe, à sa place, sans être répétée.
+main p.exergue { margin: 1.6rem 0; padding: 0.2rem 0 0.2rem 1.1rem; border-left: 3px solid var(--color-accent); font: italic 500 1.35rem/1.4 var(--font-serif); color: var(--color-text); max-width: 40ch; }
+// Grille sourcée : la question de Thamous en pleine largeur au-dessus des six critères (à partir de 900 px).
+main ol.grille-questions { list-style: none; padding: 0; margin: 1rem 0 1.2rem; display: grid; gap: 0.6rem; counter-reset: gq; }
+@media (min-width: 900px) { main ol.grille-questions { grid-template-columns: repeat(2, minmax(0, 1fr)); } main ol.grille-questions > li:first-child { grid-column: 1 / -1; } }
+main ol.grille-questions > li { counter-increment: gq; position: relative; padding: 0.8rem 0.95rem 0.8rem 3.2rem !important; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); font: 15.5px/1.5 var(--font-sans); }
+main ol.grille-questions > li:first-child { border-top: 3px solid var(--color-accent); }
+main ol.grille-questions > li::before { content: counter(gq); position: absolute; left: 0.95rem; top: 0.6rem; font: 600 1.6rem/1 var(--font-serif); color: var(--color-accent); }
+.grille-questions__orig { display: block; margin-top: 0.4rem; font: 600 12px/1.35 var(--font-sans); letter-spacing: 0.03em; color: var(--color-text-muted); }
+// Citation du livre mise en valeur.
+.citation-exergue blockquote { margin: 1.4rem 0; padding: 0.2rem 0 0.2rem 1.2rem; border-left: 4px solid var(--color-accent); }
+.citation-exergue blockquote p { font: italic 1.3rem/1.5 var(--font-serif); color: var(--color-text); }
 
 // ---- Grille de repères : deux constats, deux comparaisons ----
 .grille-reperes { margin: 1.2rem 0 1.5rem; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-top: 2px solid var(--color-accent); }

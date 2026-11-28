@@ -125,12 +125,12 @@ Après lecture, on sait dire sans jargon : ce qu'on croyait (une technique trans
 sait (elle ouvre des possibilités dont l'effet dépend des pratiques et des institutions ; les premiers usages ne
 prédisent pas les suivants) ; sur quelles preuves (le *Phèdre*, Scribner et Cole, Johns, Du et Yuan) ; quelle question
 s'ouvre (quelles conditions d'usage de l'IA garderaient ce que Platon demandait à la parole vivante). Outil réutilisable :
-une grille de cinq questions tirée du *Phèdre* et des critères de 2026, applicable en cours à n'importe quelle technique.
+une grille de sept questions (la mémoire de Thamous et les six critères de 2026 ; cinq jusqu'au 28/11/2026), applicable en cours à n'importe quelle technique, adaptation non validée comme instrument.
 
 ### Singularité
 
 Cette page existe parce qu'elle confronte ligne à ligne le *Phèdre* aux six critères de 2026 et montre où il converge
-et où il s'en écarte — dont l'écart de la traçabilité, à rebours de 275b-c —, ce que le lecteur ne trouve ni dans Du et
+et où il s'en écarte — dont la traçabilité, en tension apparente avec 275b-c (Socrate récuse la provenance comme garantie, non comme moyen de vérifier ; corrigé le 28/11/2026, « à rebours » auparavant), et l'objection du discours qui ne sait pas à qui parler, que les six critères ne reprennent pas —, ce que le lecteur ne trouve ni dans Du et
 Yuan (qui ne citent pas Platon), ni dans les rapprochements généraux *Phèdre* / IA (Loos et Radicke 2024, Calderón et
 Herrera 2025, connus par leurs résumés), ni dans Derrida. **Non vérifié** : qu'aucun texte ne confronte le *Phèdre* au
 cadre de Du et Yuan ; la page ne le prétend pas et cite les travaux antérieurs.
@@ -274,3 +274,60 @@ refonte. Relevés : J+30 et J+60. Une reprise est un résultat à observer, jama
 - Publication demandée par l'auteur le 16/11/2026 : date de modification et journal posés, `ressource.refonte` reposée
   au 16/11, instantanés de relecture FR et EN refaits sur le build final (`LOTS/reperes-a/specs/publication.py`) ; état
   de la mise en ligne : `LOTS/reperes-a/LOT.md`.
+
+### Reprise du 28/11/2026 (pièce entrante « Ecriture.txt », vérification contradictoire réalisée par un modèle de langage)
+
+- Pièce archivée verbatim avant lecture : `D:\CONTRE_EXPERTISE6-11-28_ECRITURE_PAGE\Ecriture.txt` (SHA-256
+  `df6d08ed…6efb`) ; arbitrage point par point : `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-28_Ecriture_arbitrage.md`
+  (12 points : 2 acceptés, 7 acceptés avec modification, 1 suspendu, 1 rejeté, scores non retenus).
+- Sources relues avant d'écrire : *Phèdre* (Fowler, Perseus) 260a, 271d, 275b-c, 275e, 277b-c, cités mot pour mot dans
+  l'arbitrage ; PDF de Du et Yuan (traçabilité, Risko et Gilbert, personnalisation) ; DOI de Risko et Gilbert et de
+  Scribner et Cole (Crossref).
+- Fait, FR et EN dans le même geste : chapô (les deux reproches, ce que l'IA change à l'un et laisse à l'autre, sans le
+  plan « deux convergences… un renversement ») ; traçabilité en tension apparente (tableau, FAQ) ; pluralité bornée aux
+  passages examinés ; paragraphe « Une objection du *Phèdre* échappe aux six critères » (275e, 271d, 277b-c, 260a, Du et
+  Yuan sur la personnalisation) ; trois cartes « inscrire, reproduire, produire » au début de la section IA, chaque « ne
+  garantit pas » adossé à une preuve de la page (variante `.cartes-paire--trois`, une colonne jusqu'à 1 099 px, trois
+  ensuite) ; grille de sept questions ; séance (passage 274c-275e, renvoi à la grille) ; Risko et Gilbert par Du et
+  Yuan ; FAQ des Vaï ; liens à la première mention (DOI, Perseus) ; `lastmod`, journal et `refonte` au 28/11 ; 16/11 porté
+  à l'historique de `data/dates_affichage.json` (le journal du 16/11 exige une date de fond ce jour-là).
+- Écarté : sous-titre (aucun organe), phrase-résultat de la pièce (décision du 03/11), hypothèse en repli (rejet motivé).
+  Suspendu : fiche pédagogique autonome (règle des supports dérivés du 27/11 ; réouverture sur usage ou demande
+  d'enseignant, ou à l'ouverture de la page Philosophie de `/enseignants/`).
+- Contrôles : `check-all --ci` 0 ; build 0 ; `typo_build` 0 ; liens 0 critique ; rendu 0 ; dates 0 ; `check_langue.py`
+  FR 9 et EN 34 signalements, faux positifs des classes connues ; recette 320-1 600 FR et EN « RECETTE OK » (ancres 16 et
+  15) ; cartes mesurées de 320 à 1 600 px (aucune orpheline, aucun débordement, texte ≥ 17 px).
+- Relecture phrase à phrase du texte servi, FR et EN : trois défauts corrigés (« propose » répété au chapô, « l'apparence
+  du savoir de Thamous », sujet flottant de la phrase sur Risko et Gilbert ; en anglais, « for its part » répété).
+  Instantanés refaits (223 et 219 phrases).
+- Non fait : panel et premier écran par lecteurs simulés (motif : corrections ciblées arbitrées sur sources ; le chapô
+  change, son test de premier écran reste à faire si l'auteur le demande) ; nouvelle vérification contradictoire de la
+  page (motif : R4, aucune question décidable ouverte). Accord de l'auteur et push : en attente.
+- Second niveau (pièce « Ecriture-01txt.txt », SHA-256 `1e8301bd…3b1c`, archivée avant lecture ; arbitrage dans le même
+  fichier, section « Second niveau ») : fond déclaré clos par la pièce. Fait, FR et EN : chapô porté par l'idée la plus
+  originale (l'IA a pris à la parole vivante ce qui manquait à l'écrit sans garantir ce que Socrate exigeait du
+  dialogue, 277b et 276a) ; Risko et Gilbert lus en texte intégral (PDF archivé, SHA-256 `a7aeb66d…b8bd`) et cités
+  directement, distinction avec l'IA générative gardée ; intitulé « Un prolongement possible : l'hypothèse anthropique »
+  (ancre inchangée) ; grille dite tirée par la page. Contrôles refaits : `check-all --ci` 0, build 0, `typo_build` 0,
+  liens 0 critique, rendu 0, dates 0 ; phrases nouvelles relues sur le texte servi ; instantanés refaits.
+- Forme : trois maquettes concurrentes sur la page réellement construite
+  (`D:\PRO_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-28\`, `fabriquer_maquettes.py`) — A « Lecture guidée », B
+  « Face-à-face », C « Fil et repères » ; aucun débordement à 390 et 1 280 px, aucune orpheline après correction.
+  Choix tranché au troisième niveau (ci-dessous).
+- Troisième niveau (pièce « Ecriture-02txt.txt », SHA-256 `d3305e59…9879`, archivée avant lecture ; arbitrage, section
+  « Troisième niveau ») : **B consolidée** appliquée, FR et EN — face-à-face « L'écrit dans le *Phèdre* / L'IA
+  conversationnelle » sous le résultat (`.face-a-face`) ; annonce du plan remplacée par le triptyque restituer,
+  confronter, tirer une grille ; matrice, cartes jumelles, cases à cocher et fil de navigation écartés ; deux exergues
+  sorties de leur paragraphe à leur place (`p.exergue`) ; grille sourcée (`ol.grille-questions`, Thamous en pleine
+  largeur, exemption de `main li` dans `_typography.scss`) ; citation du livre en exergue (`.citation-exergue`) ;
+  chapô : « certaines propriétés du dialogue », « ce que Socrate exigeait de celui qui parle ».
+- Premier écran (titre, chapô, date, résultat) lu par deux lecteurs simulés qui ne voient que lui (professeur, parent
+  sur téléphone) : aucune conclusion fautive ; tous deux bloquent sur « Rapprochée par cette page… montre ce qui revient
+  et ce qui change » (résultat promis, non dit), le parent sur « le Phèdre ». Corrigé : « le *Phèdre*, dialogue de
+  Platon » ; « Cette page confronte le *Phèdre* aux six critères… : deux rejoignent directement ses objections, les
+  autres en déplacent la question ou n'y trouvent pas d'équivalent. » Non retesté après correction (motif : correction
+  dans le sens exact des deux remarques).
+- Contrôles : `check-all --ci` 0 ; build 0 ; `typo_build` 0 ; liens 0 critique ; rendu 0 ; dates 0 ; recette 320-1 600
+  FR et EN « RECETTE OK » ; nouveaux blocs mesurés et capturés à 320, 390 et 1 280 px (aucun débordement, texte ≥ 12 px,
+  grille sans orpheline : 1 + 2 × 3) ; instantanés refaits. Accord de l'auteur et push : en attente.
+

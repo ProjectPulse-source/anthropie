@@ -1,5 +1,17 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-28 — `/comment-lecriture-a-transforme-la-pensee/` : reprise de fond et de forme (FR, EN)
+
+- Pièce « Ecriture.txt » arbitrée (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-28_Ecriture_arbitrage.md`).
+- Traçabilité en tension apparente avec *Phèdre* 275b-c (non plus « à rebours ») ; objection de 275e (le discours qui ne
+  sait pas à qui parler) que les six critères ne reprennent pas ; pluralité bornée aux passages examinés ; FAQ des Vaï ;
+  Risko et Gilbert (2016) par Du et Yuan ; liens DOI et Perseus ; chapô réécrit ; trois cartes (variante
+  `.cartes-paire--trois`, `_ressource-relief.scss`) ; grille de sept questions ; séance précisée.
+- Contrôles : `check-all --ci`, build, liens, rendu, dates, recette 320-1 600, relecture du texte servi, instantanés.
+- Forme : maquette B consolidée (face-à-face écrit / IA, deux exergues, grille sourcée, citation du livre en exergue ;
+  `_ressource-relief.scss`, exemption de liste dans `_typography.scss`), arbitrée sur trois maquettes
+  (`D:\PRO_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-28\`) ; premier écran testé par deux lecteurs simulés.
+
 ## 2026-11-26 (soir) — Passe de forme : France Travail (A5) et Langue (A15)
 
 - `/comment-savoir-si-une-promesse-est-tenue/` (FR, EN), figure « règle » et jeu : la série porte le nom que lui donne la

@@ -1,19 +1,30 @@
-# relu le 2026-11-16 ; texte servi de /comment-lecriture-a-transforme-la-pensee/, build de 386e365 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-28 ; texte servi de /comment-lecriture-a-transforme-la-pensee/, build de 9a17e069 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
 Un élève obtient d’une intelligence artificielle une réponse juste.
 Sait-il pour autant pourquoi elle est juste ?
-La question est plus ancienne que l’IA : c’est celle que le Phèdre de Platon pose à l’écriture.
-Confrontée à six critères qu’une synthèse de la recherche propose en 2026 pour juger la dépendance à l’IA, la critique du Phèdre fait apparaître, à la lecture qu’en propose cette page, deux convergences nettes, des déplacements, un renversement et une absence.
-Et l’histoire de l’écrit et de ses usages suggère qu’une technique ouvre des possibilités sans décider de ce que l’on apprend.
-Page mise à jour le 16 novembre 2026
+Il y a vingt-quatre siècles, le Phèdre, dialogue de Platon, adressait déjà deux reproches à l’écriture : un texte se tait quand on l’interroge, et il donne l’apparence du savoir plutôt que le savoir.
+L’IA, elle, répond et s’ajuste même à qui l’interroge : elle possède ainsi certaines propriétés du dialogue qui manquaient à l’écrit, sans garantir pour autant ce que Socrate exigeait de celui qui parle, connaître le vrai et pouvoir justifier ce qu’il dit.
+Cette page confronte le Phèdre aux six critères qu’une synthèse de la recherche propose en 2026 pour juger la dépendance à l’IA : deux rejoignent directement ses objections, les autres en déplacent la question ou n’y trouvent pas d’équivalent.
+Et l’histoire de l’écrit suggère qu’une technique ouvre des possibilités sans décider de ce que l’on apprend.
+Page mise à jour le 28 novembre 2026
 Le résultat en une phrase.
 L’écriture a transformé les conditions de la pensée — conserver hors de la mémoire, classer et comparer sous les yeux, transmettre —, l’imprimerie a amplifié ces possibilités et l’IA permet d’en déléguer une partie du traitement ; mais disposer de ces moyens ne garantit pas de savoir les utiliser, les comprendre ou les critiquer.
-La page lit d’abord le Phèdre, éprouve ses deux objections par l’histoire de l’écrit, puis les confronte aux six critères proposés en 2026 pour juger la dépendance à l’IA.
+De l’écrit à l’intelligence artificielle
+L’écrit dans le PhèdreL’IA conversationnelle
+Quand on l’interrogeIl garde le silence et répète la même chose (275d)Elle répond, autant qu’on veut
+Son lecteurIl ne sait pas à qui il doit parler (275e)Elle s’ajuste à qui l’interroge
+Pour se défendreIl a besoin de son père (275e)Qui répond de quoi : l’élève, l’établissement, le fournisseur ?
+Chez l’élèveL’apparence du savoir plutôt que le savoir (275a)Un produit réussi sans que le raisonnement soit maîtrisé
+Ce qu’aucun des deux ne garantit : connaître le vrai et pouvoir justifier ce que l’on dit (277b, 276a).
+D’après le Phèdre (trad.
+Fowler) et les critères de Du et Yuan (2026), selon la lecture qu’en propose cette page.
+La page restitue d’abord les deux objections du Phèdre et les éprouve par l’histoire de l’écrit, les confronte ensuite aux six critères proposés en 2026 pour juger la dépendance à l’IA, puis en tire une grille de sept questions pour juger une technique.
 Les deux objections du Phèdre
 Dans le Phèdre, Socrate raconte le mythe de Theuth, le dieu égyptien qui présente l’écriture au roi Thamous comme un remède pour la mémoire et le savoir.
 Le texte porte alors deux objections, que l’on confond parfois et qui ne disent pas la même chose.
-(Les nombres entre parenthèses, comme 275a, renvoient à la pagination de référence des œuvres de Platon, dite d’Estienne.)
+(Les nombres entre parenthèses, comme 275a, renvoient à la pagination de référence des œuvres de Platon, dite d’Estienne ; le dialogue est lu ici dans la traduction de Harold N.
+Fowler, en ligne sur Perseus.)
 La première est celle de Thamous (275a) : l’écriture est un remède du rappel, non de la mémoire.
 Ceux qui s’y fieront chercheront le souvenir hors d’eux, dans des signes étrangers, et ils auront l’apparence du savoir plutôt que le savoir.
 L’objection porte sur l’élève : ce qu’il garde en lui quand l’écrit lui manque, et ce qu’il croit savoir pour avoir beaucoup lu sans être instruit.
@@ -72,6 +83,15 @@ L’écriture, l’imprimerie, l’écran et l’intelligence artificielle ne so
 On peut comparer leurs fonctions — inscrire, reproduire, faire circuler, chercher, générer — à condition de dire laquelle on compare.
 Ce que l’IA générative ajoute, c’est la production automatique, sur simple demande, de textes, de résumés et d’évaluations dont la provenance et les justifications ne sont pas toujours visibles.
 Produire une formulation n’est pas encore exercer un jugement ; la part de jugement que l’on garde dépend de ce qu’on fait de la réponse — la vérifier, l’adopter, déléguer sa validation —, mais aussi de l’interface, des règles d’évaluation et des institutions qui rendent chacun de ces gestes facile ou difficile.
+L’écriture inscrit
+Elle conserve un énoncé hors de la mémoire, permet de le relire, de le classer et de le comparer sous les yeux.
+Elle ne garantit pas que celui qui relit sache : c’est l’apparence du savoir dont parle Thamous (275a), et chez les Vaï les compétences suivent les usages pratiqués.
+L’imprimerie reproduit
+Elle multiplie les exemplaires d’un même texte, le fait circuler et permet de confronter les éditions.
+Elle ne garantit pas qu’un texte soit fiable : selon Johns, la confiance dans l’imprimé a été construite par les ateliers, le commerce et les institutions.
+L’IA générative produit
+Elle donne sur demande des formulations, des synthèses et des réponses.
+Elle ne garantit pas que celui qui obtient la réponse sache la justifier, ni d’où elle vient : c’est ce qu’examinent les six critères ci-dessous.
 Deux chercheurs de l’université de Cambridge, Yiran Du et Yijia Yuan, ont publié en 2026 dans la revue AI & Society une synthèse de la recherche sur la dépendance épistémique à l’IA dans l’apprentissage, c’est-à-dire le fait de s’en remettre à elle pour savoir ou pour juger.
 Ils posent que la question n’est pas de savoir si l’on s’appuie sur l’IA, mais si cet appui préserve ou déplace le travail par lequel le jugement se forme, et ils proposent six critères pour distinguer une dépendance utile d’une dépendance nuisible.
 Ils ne citent pas Platon.
@@ -92,11 +112,18 @@ Responsabilité distribuée : chacun répond à proportion de ce qu’il contrô
 problème voisin, non le même : l’écrit a besoin de son père pour le défendre (275e)
 l’élève peut avoir à répondre d’un texte produit avec un outil que l’établissement fournit ou impose, et dont le fournisseur règle le fonctionnement
 Traçabilité : remonter aux sources, aux hypothèses et aux transformations d’une synthèse
-à rebours : Socrate reproche à Phèdre de tenir compte de qui parle et d’où il vient, au lieu de juger seulement si c’est vrai (275b-c)
-pour qui ne peut pas juger lui-même une réponse, sa provenance devient un moyen essentiel de la vérifier
+tension apparente, non contradiction : Phèdre soupçonne Socrate d’inventer ses histoires d’Égypte ; Socrate lui reproche de tenir compte de qui parle et d’où il vient, au lieu de juger seulement si c’est vrai (275b-c).
+Il récuse la provenance comme garantie, non comme moyen de vérifier
+quand on ne peut pas juger soi-même de la vérité d’une réponse, remonter à ses sources donne les moyens de l’éprouver
 Pluralité épistémique : voir les désaccords et les perspectives, au lieu d’une réponse présentée comme neutre
-pas d’équivalent direct : la dialectique rassemble et divise (265d-266b), elle n’expose pas des désaccords
+pas d’équivalent direct dans les passages examinés : la dialectique y rassemble et divise (265d-266b) ; elle n’y est pas présentée comme l’exposition de désaccords
 une synthèse peut cacher derrière une seule voix des sources qui se contredisent
+Une objection du Phèdre échappe aux six critères.
+L’écrit, dit Socrate, ne sait pas à qui il doit parler ni devant qui se taire (275e).
+Le dialogue demande au contraire à l’orateur de connaître les formes de l’âme et de trouver pour chacune le discours qui lui convient (271d, 277b-c).
+Un assistant conversationnel ajuste sa réponse à qui l’interroge : il fait ce que l’écrit ne savait pas faire.
+Mais le Phèdre ne sépare pas cette adaptation de la connaissance du vrai (277b), et il décrit ce qu’elle devient sans elle : l’art de l’orateur qui n’aurait pas besoin de savoir ce qui est juste, seulement ce qui paraîtra juste à la foule qui jugera (260a), position que Socrate combat.
+Du et Yuan relèvent un risque voisin : la personnalisation peut éloigner l’élève des sources qui lui résistent et des exigences d’une discipline, quand elles ne se plient pas à ses préférences du moment.
 Ce rapprochement est une lecture, pas une filiation.
 Le parallèle entre le Phèdre et l’IA générative n’est pas neuf : Eugène Loos et Jan Radicke ont confronté en 2024 les représentations médiatiques de ChatGPT aux arguments du Phèdre contre l’écriture (AI and Ethics) ; María Reyes Calderón et Francisco Herrera partent en 2025 du mythe de Theuth pour juger l’usage des agents conversationnels dans l’écriture scientifique (Humanities and Social Sciences Communications).
 Ce que cette page ajoute est plus étroit : confronter le Phèdre, point par point, à un cadre de six critères construit sans lui, pour voir où il converge et où il s’en écarte.
@@ -108,21 +135,25 @@ Du et Yuan notent eux-mêmes que la recherche en ligne n’était ni transparent
 Ils en tirent une conséquence que les enseignants reconnaîtront : le produit peut gagner en qualité apparente pendant que la vérification s’affaiblit, et le défaut devient plus difficile à voir.
 Les auteurs précisent que leurs critères ne sont pas une échelle de mesure et appellent une validation empirique.
 Une grille pour juger une technique
-La confrontation des deux textes permet de formuler cinq questions pour examiner une technique de l’écrit — un manuel, un moteur de recherche, un assistant conversationnel —, en tenant compte de sa fonction propre :
-Mémoire : que garde-t-on en soi quand on délègue la conservation ?
-Compréhension : savoir retrouver une réponse, est-ce savoir la reconstruire et la défendre ?
-Dialectique : peut-on contester ce que l’outil répond, et sa réponse à l’objection justifie-t-elle quelque chose ?
-Autorité : qui décide qu’une réponse mérite d’être tenue pour vraie, et sur quelles sources ?
-Pouvoir : qui contrôle l’inscription, la sélection, la diffusion et la correction, et qui répond des erreurs ?
+De la confrontation des deux textes, cette page tire sept questions pour examiner une technique de l’écrit — un manuel, un moteur de recherche, un assistant conversationnel —, en tenant compte de sa fonction propre.
+La première vient de Thamous ; les six autres reprennent les critères de 2026 :
+Mémoire : que garde-t-on en soi quand on délègue la conservation ?Origine : Phèdre, Thamous, 275a
+Compréhension : savoir retrouver une réponse, est-ce savoir la reconstruire et la défendre ?Origine : Du et Yuan, recouvrabilité
+Transfert : que sait-on encore faire quand l’outil manque, ou quand la question change ?Origine : Du et Yuan, transfert
+Dialectique : peut-on contester ce que l’outil répond, et sa réponse à l’objection justifie-t-elle quelque chose ?Origine : Du et Yuan, contestabilité
+Sources : la provenance de la réponse est-elle visible, et sert-elle à la vérifier plutôt qu’à la faire croire ?Origine : Du et Yuan, traçabilité
+Pluralité : quels désaccords la réponse laisse-t-elle hors de vue ?Origine : Du et Yuan, pluralité épistémique
+Pouvoir : qui contrôle l’inscription, la sélection, la diffusion et la correction, et qui répond des erreurs ?Origine : Du et Yuan, responsabilité distribuée
 La grille ne dit pas qu’un outil est bon ou mauvais : elle demande quelles opérations doivent rester maîtrisées pour que l’aide reste une aide.
+Elle adapte les travaux cités ; elle n’a pas été validée comme instrument de mesure.
 La thèse de cette page, appuyée sur deux témoins, les Vaï et les premiers imprimés, s’énonce ainsi : une technique change la manière de penser moins par l’opération qu’elle accomplit à notre place que par les conditions dans lesquelles elle nous fait apprendre, exercer, vérifier et transmettre cette opération.
 Le mécanisme proposé est le même d’un bout à l’autre de la page : une technique rend une opération possible ou plus accessible ; des pratiques et des institutions en organisent l’usage ; certaines opérations restent exercées, d’autres sont déléguées ; la maîtrise dépend de ce que l’on apprend à reconstruire, à vérifier et à justifier.
 Les travaux cités n’y apportent pas la même preuve : Scribner et Cole observent, Eisenstein et Johns reconstruisent une histoire, Du et Yuan proposent des critères, et ils ne défendent pas une thèse commune.
 Être autonome, en ce sens, n’est pas se passer de l’outil : c’est garder, dans l’appui qu’on lui demande, le travail par lequel le jugement se forme.
 Une séance pour l’éprouver : avoir une réponse, est-ce savoir répondre ?
 Elle est proposée aux professeurs qui voudraient la mener en classe.
-Distribuer une réponse rédigée avec une IA à une question de philosophie, avec les sources qu’elle donne.
-Faire identifier la thèse, reconstruire les arguments et vérifier une référence décisive.
+Distribuer une réponse rédigée avec une IA à une question de philosophie, avec les sources qu’elle donne, et le passage du Phèdre sur l’écriture (274c-275e).
+Faire identifier la thèse, reconstruire les arguments et vérifier une référence décisive, en s’aidant des questions de la grille.
 Sans aide, faire répondre à une objection, ou à une question voisine.
 Comparer la qualité de la réponse de départ et ce que chacun sait en justifier.
 La séance ne mesure aucun effet de l’IA ; elle fait éprouver la différence que Platon, comme Du et Yuan, place au centre, entre disposer d’une réponse et en maîtriser les raisons.
@@ -142,6 +173,8 @@ Externaliser, c’est confier à un support ou à un outil une opération de l�
 La lecture du pharmakon par Derrida (1968) et la pharmacologie de Stiegler (Ce qui fait que la vie vaut la peine d’être vécue, 2010) pensent l’ambivalence d’une technique ; elles ne mesurent pas ses effets.
 Loos et Radicke (2024), puis Calderón et Herrera (2025), ont rapproché le Phèdre de l’IA générative.
 Du et Yuan (2026) proposent, eux, des critères pour l’apprentissage, qui restent à éprouver.
+Ils s’appuient notamment sur une synthèse de psychologie cognitive, celle d’Evan Risko et Sam Gilbert (« Cognitive Offloading », Trends in Cognitive Sciences, 2016) : externaliser améliore les performances dans de nombreux domaines, mais ce que l’on a confié à un support peut manquer quand il fait défaut, et l’on décide d’externaliser selon l’idée que l’on se fait de ses propres capacités, qui peut être fausse.
+Ces travaux portent sur l’externalisation en général ; Du et Yuan précisent que les recherches voisines n’établissent pas d’effets équivalents pour l’IA générative.
 Ce que cette page ne dit pas
 Aucune mesure des effets cognitifs de l’écriture, de l’imprimé ou de l’IA n’est produite ici : la page confronte des thèses et des textes.
 La confrontation du Phèdre aux critères de 2026 est une lecture de l’auteur de cette page.
@@ -149,7 +182,7 @@ Elle ne prétend pas que Platon a anticipé l’IA ; d’autres travaux ont rapp
 Le Phèdre est lu ici dans la traduction anglaise de Harold N.
 Fowler (Perseus Digital Library) et paraphrasé.
 L’histoire de l’imprimerie reste ici européenne, à l’exception des antériorités d’Asie nommées.
-Une hypothèse de l’auteur
+Un prolongement possible : l’hypothèse anthropique
 Une hypothèse de l’auteur, non testée ici : quand les espaces qui reçoivent le désordre — ce qu’un ordre exporte ailleurs, vers d’autres lieux, d’autres temps ou d’autres groupes — saturent, le désordre peut revenir vers l’attention et le jugement.
 Elle est formulée, comme une forme de retour anthropique, dans « Qu’est-ce que l’anthropie ? » ; la grille ci-dessus ne la suppose pas.
 La traversée complète
@@ -164,7 +197,7 @@ Questions fréquentes
 Qu’est-ce que l’écriture a changé dans la pensée humaine ?
 Elle a rendu possibles la fixation durable des énoncés, leur relecture, leur réorganisation et leur comparaison, et donné une portée nouvelle aux listes et aux tableaux.
 L’anthropologue Jack Goody en a fait le cœur de sa « raison graphique ».
-Mais chez les Vaï du Liberia, dont une partie apprend à écrire hors de toute école, Sylvia Scribner et Michael Cole ont trouvé des effets liés aux usages pratiqués, et aucun effet de cette écriture sur les épreuves de logique et de classification.
+Mais chez les Vaï du Liberia, dont une partie apprend à écrire hors de toute école, Sylvia Scribner et Michael Cole ont trouvé des effets liés aux usages pratiqués, sans mettre en évidence d’effet général de cette écriture sur les épreuves de logique et de classification qu’ils ont employées.
 L’écriture offre des possibilités ; leur appropriation, suggèrent ces travaux, dépend des pratiques, de la formation et des contextes.
 Pourquoi Platon critiquait-il l’écriture ?
 Le Phèdre porte deux objections distinctes.
@@ -180,7 +213,7 @@ Elle n’est pas née en Europe : le Sūtra du Diamant, imprimé en Chine, est d
 L’intelligence artificielle est-elle une bascule comparable à l’écriture ?
 La comparaison vaut si l’on compare des fonctions : l’écriture inscrit, l’imprimerie reproduit, l’IA générative produit sur demande des textes et des synthèses.
 Une synthèse de la recherche, due à deux chercheurs de l’université de Cambridge (Du et Yuan, AI & Society, 2026), propose six critères pour distinguer une dépendance utile à l’IA d’une dépendance nuisible : pouvoir contester la réponse, reconstruire le raisonnement, garder la capacité sans l’outil, remonter aux sources, savoir qui répond de quoi, voir les désaccords.
-Rapprochés du Phèdre de Platon, selon la lecture qu’en propose cette page, deux de ces critères rejoignent directement ses objections, deux autres en déplacent la question, la traçabilité va à rebours de Socrate, qui demande en 275b-c de juger un discours sur sa vérité plutôt que sur sa provenance, et la visibilité des désaccords n’y a pas d’équivalent direct.
+Rapprochés du Phèdre de Platon, selon la lecture qu’en propose cette page, deux de ces critères rejoignent directement ses objections, deux autres en déplacent la question, la traçabilité n’est qu’en tension apparente avec Socrate, qui récuse en 275b-c la provenance d’un discours comme garantie de sa vérité, non comme moyen de la vérifier, et la visibilité des désaccords n’a pas d’équivalent direct dans les passages examinés.
 Où cette traversée est-elle développée ?
 Dans L’Odyssée des idées de Stéphane Lalut (nouvelle édition 2026, 682 pages) : 250 escales des premiers signes à l’intelligence artificielle ; sept fils de lecture présentés en cartes, dont celui des signes, les traversent, et des renvois les relient entre elles.
 L’écriture, Socrate, « le philosophe sans livre », et Gutenberg y ont chacun leur escale.
