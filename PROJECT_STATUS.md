@@ -1,5 +1,22 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-29 — Audit des liens du build : 53 % des liens n'étaient pas examinés ; corrigé, témoin ajouté
+
+- **Défaut** : `scripts/audit-liens-build.py`, bloquant dans `hugo.yml`, consommait les 160 caractères qui suivent
+  chaque `</a>`. Comme `finditer` reprend après eux, aucun lien ouvert dans cet intervalle (menus, listes, cartes)
+  n'était examiné : 6 122 liens sur 11 504, sur 182 pages. Trouvé en clôturant la relecture hors prose (session
+  pro-cc).
+- **Correction** : la fenêtre devient un regard avant, et tous les liens sont examinés. Sur le build de `9d9899b3` :
+  0 casse et 0 ancre manquante, y compris sur les liens jusqu'ici sautés. Aucun défaut n'était caché, et les
+  « liens 0 » des publications récentes restent vrais.
+- **Signal UX** (lien d'une page anglaise vers une page française sans mention) : la fenêtre « juste après » se mesure
+  désormais en texte visible (160 caractères), et non plus en HTML, balises comprises. Les cinq livres de
+  `/en/books/` portent « in French » dans leur carte : 0 signal, contre 5 avec l'examen complet et l'ancienne fenêtre.
+- **Témoin `--temoin`** (deux mutations en mémoire, build intact) : une casse posée sur un lien de l'accueil que
+  l'ancienne expression sautait est détectée ; retirer les mentions « in French » de `/en/` fait apparaître cinq
+  signalements.
+- **Hors champ** : `smoke-production.py` n'est pas concerné, car son expression s'arrête au `href`.
+
 ## 2026-11-29 — AWP-07 version 2 publiée sur Zenodo (FR 10.5281/zenodo.24650321, EN 24650322) ; site aligné
 
 - Décision de l'auteur (29/11) : dépôt sans attendre le retour de Bob Jessop ; rien de sa correspondance privée dans le
