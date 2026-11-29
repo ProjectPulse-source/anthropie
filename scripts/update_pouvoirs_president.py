@@ -861,8 +861,11 @@ def _main() -> int:
         "releve_le": r["releve_le"],
         "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; textes : Légifrance (DILA), Licence Ouverte",
         "meta": {"page": "https://" + PAGE_URL, "protocole": "fiches de preuve v2, volet Décider, E1 ; refonte du 11/10/2026",
+                 # 29/11/2026 (relectures ciblees) : « l'équipe de rédaction » était inexact ; les pièces de la refonte
+                 # disent « lu par l'orchestrateur » (un modèle de langage) ; règle 4 du site : classement exploratoire.
                  "statut": "lecture documentaire de la Constitution, sans certification juridique ; chaque case « lue sur "
-                           "le texte » par l'équipe de rédaction, aucune relue par un juriste",
+                           "le texte » par un modèle de langage sous la responsabilité de l'auteur, aucune relue par un "
+                           "juriste ; classement exploratoire",
                  "definitions": dict(ATTRIBUTS),
                  "niveaux": {"1": "texte de l'article visé par l'article 19 (seul périmètre de la matrice et des comptes)",
                              "2": "chaîne constitutionnelle et organique (fiches, champ chaine)",

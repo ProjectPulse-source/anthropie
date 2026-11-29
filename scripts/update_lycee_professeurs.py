@@ -436,7 +436,7 @@ def gardes(c):
     g(ms["total"]["2024-2025"] - ms["total"]["2023-2024"] < 2, "NI 26-14 : « point » au singulier dans la prose")
     # Classes
     g(min(c["ed_depuis20"]) > c["ed_max_avant"], "« depuis 2020, au-dessus de tout niveau de 1994-2015 »")
-    g(min(c["ed_depuis20"]) >= 30, "« plus de 30 élèves depuis 2020 »")
+    g(min(c["ed_depuis20"]) > 30, "« plus de 30 élèves depuis 2020 »")  # 29/11/2026 : « plus de », donc strict
     g(max(c["ed_depuis20"]) - min(c["ed_depuis20"]) <= 0.4, "« stable depuis 2020 »")
     g(lg.depasse(c["tr"]["2015"]["div_35"], c["tr"]["2025"]["div_35"]), "« les divisions de 35 et plus sont moins fréquentes qu'en 2015 »")
     g(c["tr"]["2025"]["div_30"] > c["tr"]["2015"]["div_30"] + 3, "« les divisions de 30 et plus sont plus fréquentes qu'en 2015 »")

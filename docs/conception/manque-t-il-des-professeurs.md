@@ -117,7 +117,13 @@ prépare la page, elle ne la publie pas).
   refonte du 10/10/2026 (`RECHERCHE_LYCEES_LECTURE_2026-10-09\REFONTE_PILOTE\PROFESSEURS\`), avant que la fiche existe.
 - Relecture des sources par deux relecteurs séparés : fait (13/11/2026, `SOURCES\R1.md`, `SOURCES\R2.md`) ; sondes de
   la session : fait (`SOURCES\SONDES_SESSION.md`).
-- Gardes vues mordre : fait (13/11/2026, `--check` 77 gardes, sept familles de mutations arrêtées).
+- Gardes vues mordre : fait (13/11/2026, `--check` 77 gardes, sept familles de mutations arrêtées) ; rejoué le
+  29/11/2026 (lot `relectures-ciblees-2911`) : 84 gardes, quatorze mutations, chacune arrêtée ; garde « plus de 30
+  élèves depuis 2020 » rendue stricte (`> 30` au lieu de `>= 30`).
+- Relecture ciblée du 29/11/2026 (lot `relectures-ciblees-2911`) : contre-analyses du bâti au nombre de quatre, non
+  trois (la phrase dit désormais ce qu'elles ont fait écarter) ; exception du bouclage 2023-2024 dite (`test_decisif\VERDICT.md`) ;
+  phrase des contre-analyses suivantes réécrite (verbe principal, sans rang) ; formule des gardes alignée sur le
+  `CLAUDE.md` du site.
 - Figures téléphone : inchangées par la reprise.
 - Relecture de langue, premier écran, recette 320-1440, juge interne : voir `LOT.md` du lot.
 - Juge interne à l'aveugle : fait (13/11/2026) ; jugement externe à l'aveugle `PRO-20261113-094035` : fait, arbitré

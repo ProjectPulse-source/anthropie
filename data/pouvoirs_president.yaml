@@ -92,7 +92,7 @@ articles:
 # ou subordonne l'élément à une circonstance), justification (pourquoi cette colonne ; garde G6). `contexte` restitue
 # entre crochets le sujet d'une citation coupée (B13). `vides` justifie les cases vides des colonnes condition,
 # autre_autorite et limite (G6) : une case vide est une lecture, pas un oubli.
-# Statut de chaque case : « lu sur le texte » par l'équipe de rédaction, jamais « validé » ; aucune relecture par un
+# Statut de chaque case : « lu sur le texte » par un modèle de langage sous la responsabilité de l'auteur, jamais « validé » ; aucune relecture par un
 # juriste à ce jour (décision humaine ouverte).
 inventaire_19:
   - id: "8-nommer"

@@ -4,7 +4,7 @@
  "meta": {
   "page": "https://stephane-lalut.com/pouvoirs-du-president-de-la-republique/",
   "protocole": "fiches de preuve v2, volet Décider, E1 ; refonte du 11/10/2026",
-  "statut": "lecture documentaire de la Constitution, sans certification juridique ; chaque case « lue sur le texte » par l'équipe de rédaction, aucune relue par un juriste",
+  "statut": "lecture documentaire de la Constitution, sans certification juridique ; chaque case « lue sur le texte » par un modèle de langage sous la responsabilité de l'auteur, aucune relue par un juriste ; classement exploratoire",
   "definitions": {
    "condition": "Proposition, consultation ou acte d'un autre acteur exigé avant l'acte",
    "autre_autorite": "Un autre acteur intervient pour la suite (y compris de façon facultative)",
