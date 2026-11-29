@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /en/public-debt-debate-claims/, build de 0247262b + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/public-debt-debate-claims/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 French public debt: what do the figures in the political debate prove?
 Does interest on the debt exceed spending on education?
@@ -70,7 +70,7 @@ The Court of Audit, which recommends the adjustment, went further in July 2025: 
 The imperative of debt sustainability requires stabilising and then reducing the debt ratio”.
 “France borrows at higher rates than Greece” (Laurent Wauquiez).
 Accurate on the day.
-On 8 September 2025, France borrowed at ten years at 3.49% according to the Banque de France, Greece at 3.34% according to the Bank of Greece.
+On 8 September 2025, France’s ten-year borrowing rate was 3.49% according to the Banque de France, Greece’s 3.34% according to the Bank of Greece.
 The two central banks do not measure quite the same thing (a constant-maturity rate, the benchmark bond).
 But on 4 September the Bank of Greece, using the same measure for both countries, gave 3.50% against 3.44%, and the gap between methods was a few hundredths at most: far less than France’s lead on the 8th.
 Six months earlier, the claim was false:
@@ -398,7 +398,7 @@ That does not automatically make the propositions they serve accurate: the verdi
 Only one error of definition is established: debt service defined as including repayment of principal, then quantified without it.
 Was France borrowing at higher rates than Greece in September 2025?
 Yes.
-On the day of the debate, 8 September 2025, France borrowed at ten years at 3.49% (Banque de France) and Greece at 3.34% (Bank of Greece).
+On the day of the debate, 8 September 2025, France’s ten-year borrowing rate was 3.49% (Banque de France) and Greece’s 3.34% (Bank of Greece).
 On 4 September, the Bank of Greece, using the same measure for both countries, gave 3.50% against 3.44%.
 France had moved above in August 2025, as a monthly average; Greece moved above it again from March to May 2026.
 The market price alone does not show that one country is weaker than the other.
@@ -496,7 +496,8 @@ Documentary checking.
 Values taken from a document (Cour des comptes report, budget act, Banque de France or Agence France Trésor publication, study) are transcribed with the source the page cites; a study’s figures are reproduced as it publishes them, remain attributed to it and are kept apart from the recalculations made for these pages.
 Editorial judgement.
 The choice of periods, presentation thresholds, comparisons and words is the author’s.
-Calculations check the consequences of these choices, not their relevance: they are reviewed, rounds of adversarial checking are reported, with their nature, where they are documented, and they are stated as such where they matter (a presentation threshold is not a result).
+Calculations check the consequences of these choices, not their relevance: the choices themselves are reviewed, and stated as choices where they matter (a presentation threshold is not a result).
+The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
@@ -514,7 +515,7 @@ Ten-year yields: France above or below Greece, month by month
 France borrows at higher rates than Greece from summer 2025, except from March to May 2026: the claim is accurate for the month of the debate, and would not have been six months earlier.
 Reading caveat.
 Monthly averages.
-On 8 September 2025, France borrowed at ten years at 3.49% (Banque de France) and Greece at 3.34% (Bank of Greece); on the 4th, a like-for-like measure gave 3.50% against 3.44%.
+On 8 September 2025, France’s ten-year borrowing rate was 3.49% (Banque de France) and Greece’s 3.34% (Bank of Greece); on the 4th, a like-for-like measure gave 3.50% against 3.44%.
 A market price gives the current cost of borrowing, not the relative soundness of two countries.
 Eurostat, long-term government bond yields, monthly averages (irt_lt_mcby_m); author’s calculation
 Download PNG
@@ -542,11 +543,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 3 phrase(s)
-On 8 September 2025, France’s ten-year borrowing rate was 3.49% according to the Banque de France, Greece’s 3.34% according to the Bank of Greece.
-On the day of the debate, 8 September 2025, France’s ten-year borrowing rate was 3.49% (Banque de France) and Greece’s 3.34% (Bank of Greece).
-On 8 September 2025, France's ten-year borrowing rate was 3.49% (Banque de France) and Greece's 3.34% (Bank of Greece); on the 4th, a like-for-like measure gave 3.50% against 3.44%.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 189 phrase(s)
 Table of eleven claims made on 8 September 2025, in three groups (measuring, explaining, concluding): for each, the speaker, the verdict on the question it asks, what changes if another question is asked, and the qualification of the conclusion drawn.
 For example: no balanced budget since 1974, accurate; higher rates than Greece, accurate on the day, 3.49% against 3.34% on 8 September 2025; over €1,000bn of extra debt since 2017, accurate under every variant tested; the burden grows by €18m an hour, understated if that burden is the debt (20.9).
 Monthly bars from January 2024 to September 2026 of the gap between the ten-year yields of France and Greece: Greece above until June 2025, level in July, France above from August 2025 (3.42% against 3.37%), then in September 2025 (3.51% against 3.39%), Greece above again from March to May 2026.

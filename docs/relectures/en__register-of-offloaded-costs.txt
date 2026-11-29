@@ -1,7 +1,7 @@
-# relu le 2026-11-16 ; texte servi de /en/register-of-offloaded-costs/, build de 0df5100 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/register-of-offloaded-costs/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 The Register of Offloaded Costs
-Page updated 1 November 2026
+Page updated 16 November 2026
 The Register of Offloaded Costs is the documentary apparatus of the book ANTHROPY – A Big History of Civilization’s Hidden Costs: the book tells deep history in 168 milestones, from the first stone tools (≈ 3.3 million years ago) to contemporary algorithms, and the Register asks each of them the same two questions: what order did this innovation create, and what debt did it displace—toward other places, other times, or other social groups?
 The English version, below, is freely browsable; it holds all 168 milestones of the book.
 One milestone, the two questions · ≈ −1,500,000
@@ -1609,5 +1609,4 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 1 phrase(s)
 ANTHROPY – A Big History of Civilization's Hidden Costs

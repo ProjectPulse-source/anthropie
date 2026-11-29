@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /pouvoirs-du-president-de-la-republique/, build de ff74e230 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /pouvoirs-du-president-de-la-republique/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider le président de la République seul ?
 Le président nomme le Premier ministre.
@@ -7,7 +7,7 @@ En droit, non : la Constitution prévoit qu’il ne met fin à ses fonctions que
 En règle générale, un acte du président porte aussi la signature du Premier ministre et, le cas échéant, des ministres responsables : c’est le contreseing.
 L’article 19 en dispense les actes de huit dispositions ; même là, le texte fait le plus souvent intervenir quelqu’un d’autre, avant ou après le président.
 Ses pouvoirs les plus visibles (armées, grâce, traités, nominations aux emplois civils et militaires) ne sont pas dans cette liste : ils sont contresignés.
-Page mise à jour le 18 novembre 2026 · textes lus sur Légifrance entre le 30 septembre 2026 et le 17 novembre 2026
+Page mise à jour le 29 novembre 2026 · textes lus sur Légifrance entre le 30 septembre 2026 et le 17 novembre 2026
 Promesses présidentielles
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 « Le Président de la République nomme le Premier ministre.
@@ -499,7 +499,8 @@ Comment le tableau est-il établi ?
 Lecture documentaire de la Constitution, sans certification juridique.
 Deux choses sont à distinguer.
 Que chaque citation figure mot pour mot dans le texte en vigueur : un script le vérifie à chaque génération des données, sur la réponse de Légifrance archivée pour chaque texte, et refuse d’écrire sinon.
-Que chaque citation soit rangée dans la bonne colonne : c’est une lecture, faite case par case par l’équipe de rédaction et soumise à une contre-expertise externe ; aucun juriste ne l’a relue à ce jour.
+Que chaque citation soit rangée dans la bonne colonne : c’est une lecture, faite case par case par un modèle de langage sous la responsabilité de l’auteur ; aucun juriste ne l’a relue à ce jour, et ce classement garde donc un statut exploratoire.
+Des contre-analyses, réalisées elles aussi par des modèles de langage et arbitrées par écrit, ont fait compléter plusieurs cases (notamment les limites des articles 54, 56 et 61) et écrire le critère qui donne le compte par acte.
 Chaque classement porte sa justification, chaque case vide décisive aussi : elles sont dans le repli ci-dessous et dans les données.
 Le critère.
 Un acte est retenu quand le texte de son article n’exige avant lui ni proposition, ni consultation, ni acte d’un autre acteur, et ne fait intervenir aucun autre acteur pour la suite, même de façon facultative.
@@ -974,7 +975,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 146 phrase(s)
 Matrice de douze lignes, une par acte que contiennent les huit dispositions dispensées de contreseing par l'article 19, regroupées par article, et quatre colonnes : exigé avant l'acte (proposition, consultation ou acte d'un autre acteur), autre acteur pour la suite, pouvoir partagé avec d'autres autorités, autre cadre écrit.
 Les cases pleines sont énumérées, citation par citation, dans la section sur la méthode.
 Couverture — Un président peut-il tenir ses promesses ?

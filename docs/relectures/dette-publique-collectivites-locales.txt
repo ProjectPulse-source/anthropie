@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /dette-publique-collectivites-locales/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /dette-publique-collectivites-locales/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Les collectivités locales sont-elles une variable d’ajustement des finances publiques ?
 La dette des collectivités ne permet pas de trancher : la règle d’équilibre de leurs budgets leur interdit d’emprunter pour compenser une baisse durable des recettes qui financent leurs dépenses courantes, si bien qu’une contrainte venue de l’État se lirait dans leurs recettes et leurs dépenses.
@@ -6,16 +6,16 @@ De 2013 à 2017, les administrations publiques locales ont amélioré leur solde
 Leurs dépenses totales sont restées presque stables en euros courants, tandis que les recettes fiscales progressaient et que les transferts reçus reculaient.
 Rapportées au PIB, leurs dépenses ont diminué de 0,82 point, dont 0,50 point pour l’investissement.
 Ces évolutions sont concomitantes ; elles ne permettent pas, à elles seules, d’attribuer le recul de l’investissement à la baisse des dotations.
-Page mise à jour le 19 novembre 2026
+Page mise à jour le 29 novembre 2026
 Dossier dette publique
 Données · Eurostat 2025
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-Projet de loi de finances pour 2027, état au 19 novembre 2026.
+Projet de loi de finances pour 2027, état au 27 novembre 2026.
 L’Assemblée nationale a rejeté la première partie du texte le 4 novembre 2026, ce qui emporte l’ensemble ; ses votes sur les articles tombent avec lui : le 19 octobre 2026, l’Assemblée avait supprimé la baisse du taux du FCTVA (art.
 35) et la contribution progressive à l’effort budgétaire (art.
 37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
 36), et avait porté la DGF pour 2027 à 27,9 milliards d’euros.
-La procédure n’est pas achevée : examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre, puis vote sur l’ensemble le 9 décembre.
+La procédure n’est pas achevée : au Sénat, fin de l’examen de la première partie prévue le 28 novembre 2026 (éventuellement le 29), examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
 Le 12 novembre 2026, la commission des finances du Sénat a adopté des amendements qui suppriment la baisse du taux du FCTVA, réduisent de 1 milliard d’euros, selon elle, la contribution progressive et limitent à 2027 l’écrêtement de la TVA affectée, en contrepartie d’une baisse supplémentaire de 371 millions d’euros des dotations dites variables d’ajustement ; ils ne modifient le texte que si le Sénat les adopte en séance.
 Les montants du projet déposé restent présentés plus bas comme le cadrage initial du débat → mesures et état du texte.
 Ce que cela change pour une commune, mesure par mesure : Budget 2027 : que sait-on réellement pour votre commune ?
@@ -100,7 +100,7 @@ en baisse de 7,5 milliards d’euros, soit 0,50 point de PIB
 En 2017, le niveau annuel de la DGF votée est inférieur de 10,6 milliards à celui de 2013.
 Ce n’est pas le total des économies cumulées sur les quatre exercices, qui additionnerait le manque de chaque année par rapport à 2013.
 Variation du solde des administrations publiques locales entre 2013 et 2017, décomposée en cinq postes, en milliards d’euros courants (à gauche) et en points de PIB (à droite).
-Chaque valeur est la contribution du poste à la variation du solde : pour une dépense, l’inverse de sa variation, si bien qu’une dépense en baisse améliore le solde.
+Chaque valeur est la contribution du poste à la variation du solde : pour une dépense, l’opposé de sa variation, si bien qu’une dépense en baisse améliore le solde.
 Le PIB nominal augmente de 8,1 % sur la période : c’est ce dénominateur qui sépare les deux lectures.
 TéléchargerCiterDonnées
 Les deux lectures sont exactes et ne racontent pas la même chose.
@@ -282,11 +282,11 @@ Le sous-secteur des administrations d’États fédérés (S1312) n’existe, da
 En Allemagne et en Espagne, la dette territoriale additionne donc les deux échelons ; les dettes croisées entre eux représentent au plus 0,2 point de PIB : le double compte est marginal et ne modifie pas les ordres de grandeur.
 En Espagne, la loi organique 2/2012 affecte en outre les excédents de chaque niveau d’administration à la réduction de son endettement net (article 32).
 Que demande le projet de loi de finances aux collectivités ?
-État du texte au 19 novembre 2026 : projet de loi de finances pour 2027, déposé le 1er octobre 2026, rejeté par l’Assemblée nationale le 4 novembre 2026 ; le 19 octobre 2026, celle-ci avait supprimé la baisse du taux du FCTVA (art.
+État du texte au 27 novembre 2026 : projet de loi de finances pour 2027, déposé le 1er octobre 2026, rejeté par l’Assemblée nationale le 4 novembre 2026 ; le 19 octobre 2026, celle-ci avait supprimé la baisse du taux du FCTVA (art.
 35) et la contribution progressive à l’effort budgétaire (art.
 37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
 36), votes tombés avec le texte.
-La procédure n’est pas achevée : examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre, puis vote sur l’ensemble le 9 décembre.
+La procédure n’est pas achevée : au Sénat, fin de l’examen de la première partie prévue le 28 novembre 2026 (éventuellement le 29), examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
 Le Sénat peut modifier chaque mesure d’ici la loi définitive.
 Les montants ci-dessous sont ceux du projet déposé : le cadrage initial du débat, pas le bilan du texte en discussion.
 Mesure du projet de loi de finances pour 2027, tel que déposé
@@ -298,36 +298,36 @@ Contribution progressive à l’effort budgétaire, prélevée sur les avances d
 article 37
 prélèvement sur les avances de fiscalité, institué pour 2027
 2,5
-dans le texte initial attendu au Sénat ; à l’Assemblée, art.
+dans le texte transmis au Sénat ; à l’Assemblée, art.
 37 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
 Fonds de compensation pour la TVA : taux abaissé de 5 points, sauf dépenses vertes et voirie
 articles 35 et 41
 réduction d’un concours de l’État lié aux dépenses d’investissement éligibles
 2,1
-dans le texte initial attendu au Sénat ; à l’Assemblée, art.
+dans le texte transmis au Sénat ; à l’Assemblée, art.
 35 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
 TVA affectée, hors régions : hausse annuelle réduite de l’inflation
 article 36
 écrêtement de la progression de la TVA affectée, hors régions
 0,6
-dans le texte initial attendu au Sénat ; à l’Assemblée, art.
+dans le texte transmis au Sénat ; à l’Assemblée, art.
 36 non adopté en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
 Contributions de certains ministères aux collectivités
 crédits des missions
 réduction de contributions de certains ministères
 0,7
-dans le texte initial attendu au Sénat ; seconde partie, que l’Assemblée n’a pas examinée avant de rejeter l’ensemble du texte le 4 novembre 2026
+dans le texte transmis au Sénat ; seconde partie, que l’Assemblée n’a pas examinée avant de rejeter l’ensemble du texte le 4 novembre 2026
 Sommes mises en réserve en 2025 et 2026 (DILICO) : reversement étalé jusqu’en 2031
 article 84
 étalement du reversement ; montant total restitué inchangé
 0,3
-dans le texte initial attendu au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
+dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
 84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
 Montants pour 2027, tels que le projet déposé les prévoit (cadrage initial du débat).
 Dernière colonne : sort de l’article à l’Assemblée nationale, d’après le compte rendu de la séance (de la commission pour l’article 84) ; une disposition supprimée peut être rétablie d’ici la loi définitive.
 Sources : projet de loi de finances (exposés des motifs) pour les deux premières lignes ; avis du Haut Conseil des finances publiques pour les trois suivantes, que le texte du projet ne chiffre pas.
 Le projet déposé ne baissait pas l’enveloppe de la DGF : il prévoyait 150 millions d’euros d’abondements nouveaux et, compte tenu des mesures de périmètre, une hausse de son montant nominal de 137 millions, à 27,5 milliards.
-L’Assemblée l’avait portée à 27,9 milliards (+356 millions), un vote tombé avec le rejet du texte : le Sénat doit examiner le montant initial.
+L’Assemblée l’avait portée à 27,9 milliards (+356 millions), un vote tombé avec le rejet du texte : le Sénat examine le montant initial.
 Dans le projet déposé, la mise à contribution passait par les cinq canaux du tableau et, pour les régions, par la suppression d’une fraction d’accises sur les énergies de 157 millions d’euros (article 39).
 Le Haut Conseil des finances publiques réunit ces mesures dans un même paquet de modération des recettes des collectivités.
 Dans le projet déposé, comment les ressources des collectivités pouvaient-elles augmenter de 5 milliards d’euros, alors que la somme arithmétique de ses mesures atteignait 6,2 milliards ?
@@ -386,14 +386,14 @@ Les ressources reçues de l’État (DGF et autres concours) : leur évolution e
 Les recettes fiscales : en séparant les impôts dont la collectivité vote le taux des fractions d’impôts nationaux qu’elle reçoit.
 L’épargne brute : les recettes de fonctionnement moins les dépenses de fonctionnement ; avec les autres ressources propres, elle doit couvrir le remboursement du capital de la dette.
 Les dépenses d’investissement : en euros et rapportées aux recettes, en tenant compte du cycle municipal.
-Pour 2027, trois mesures du projet déposé visaient directement ces lignes : la contribution progressive, la baisse du taux du fonds de compensation et l’écrêtement des fractions de TVA, toutes trois dans le texte initial attendu au Sénat après le rejet du projet par l’Assemblée le 4 novembre 2026.
+Pour 2027, trois mesures du projet déposé visaient directement ces lignes : la contribution progressive, la baisse du taux du fonds de compensation et l’écrêtement des fractions de TVA, toutes trois dans le texte initial transmis au Sénat après le rejet du projet par l’Assemblée le 4 novembre 2026.
 Si la contribution progressive était adoptée, l’assujettissement se vérifierait dans les critères de l’article 37 du projet (critères, taux, exonérations), puis, une fois la loi votée, dans l’arrêté publié au Journal officiel qui devait fixer le montant prélevé sur chaque collectivité.
-L’étalement des sommes mises en réserve (dans le texte initial attendu au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
+L’étalement des sommes mises en réserve (dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
 84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026) concerne les collectivités qui y ont contribué en 2025 ou en 2026 et, pour 10 % de chaque reversement, les fonds de péréquation.
 Questions fréquentes
 Comment savoir si ma collectivité est concernée par le projet de loi de finances ?
 Dans le projet déposé le 1er octobre 2026, la contribution progressive visait 40 % des communes, 60 % des départements et les intercommunalités à fiscalité propre hors outre-mer, selon les critères de son article 37, et le montant prélevé sur chaque collectivité devait être fixé par un arrêté publié au Journal officiel.
-État de cet article : dans le texte initial attendu au Sénat ; à l’Assemblée, art.
+État de cet article : dans le texte transmis au Sénat ; à l’Assemblée, art.
 37 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026 ; la procédure n’est pas achevée.
 Les montants nationaux ne donnent aucun montant individuel.
 Comment interpréter la hausse de la fiscalité locale ?
@@ -450,7 +450,7 @@ De 2013 à 2017, le solde des administrations publiques locales s’améliore de
 Leurs dépenses totales restent presque stables en euros courants (+1,2 milliard d’euros) ; rapportées au PIB, elles diminuent de 0,82 point, dont 0,50 point pour l’investissement, pendant que les recettes fiscales progressent et que les transferts reçus reculent.
 Ces évolutions sont concomitantes ; elles ne permettent pas, à elles seules, d’attribuer le recul de l’investissement à la baisse des dotations.
 Précaution d’interprétation.
-Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l’inverse de sa variation.
+Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l’opposé de sa variation.
 Les autres dépenses augmentent de 8,7 milliards d’euros (barre négative) et reculent de 0,32 point de PIB (barre positive) : le PIB nominal augmente de 8,1 %.
 Lecture comptable : les postes reconstituent le solde ; ils ne disent pas ce qui l’a décidé.
 Eurostat gov_10a_main, administrations publiques locales (S1313), France ; points calculés sur le PIB des mêmes comptes.
@@ -487,10 +487,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 2 phrase(s)
-Chaque valeur est la contribution du poste à la variation du solde : pour une dépense, l’opposé de sa variation, si bien qu’une dépense en baisse améliore le solde.
-Barres : contribution de chaque poste à la variation du solde ; pour une dépense, l'opposé de sa variation.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 104 phrase(s)
 Deux courbes en pourcentage du PIB depuis 1995 : l'investissement des administrations locales, assez stable, recule nettement après 2014 ; les transferts qu'elles reçoivent baissent de 2013 à 2017, où leur série comparable s'arrête, après un pic ponctuel en 2010.
 Deux cascades côte à côte, de 2013 à 2017, mêmes postes et même ordre.
 En milliards d'euros courants, la hausse des impôts dépasse la baisse des transferts, et l'investissement en moins est compensé par la hausse des autres dépenses.

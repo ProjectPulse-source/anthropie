@@ -1,13 +1,13 @@
-# relu le 2026-11-19 ; texte servi de /en/public-debt-international-comparison/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/public-debt-international-comparison/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Public debt: why 100% of GDP does not carry the same burden everywhere
 In 2025, at almost equal debt levels, Hungary devotes 8.8% of its public revenue to interest; Slovenia, 2.7%.
 The stock alone therefore cannot measure what a public debt weighs: one must also look at its average interest cost, the revenue available to service it, and the weight of old borrowing in what it costs today.
-Page updated 18 November 2026
+Page updated 25 November 2026
 Public debt dossier
 Data · Eurostat 2025
 ↓ Charts, data and citations to reuseReuse this page
-Data last updated 18 November 2026 The 27 countries of the European Union, main data 2025; outside Europe, the edition or year of each source is given.
+Data last updated 25 November 2026 The 27 countries of the European Union, main data 2025; outside Europe, the edition or year of each source is given.
 Download: CSV · JSON · method
 The debt-to-GDP ratio, on its own, does not say what a debt costs.
 This page sets France alongside the other members of the European Union and a few economies beyond Europe, and asks what the ratio leaves out.
@@ -377,7 +377,7 @@ A pressure gauge, not a forecast: it measures only transmission through refinanc
 A year’s implicit interest rate pays for debt issued at different dates: it moves towards market conditions, for the most part, only as debt is refinanced.
 Two measures capture this inertia: the share of debt maturing within the year, and the gap between the harmonised 10-year yield and the implicit rate.
 Neither is a forecast: a government does not borrow only at 10 years, today’s yield is not tomorrow’s, and debt maturing within a year does not exhaust future financing needs, to which future deficits and successive rollovers of short-term debt are added.
-In France, 9.5% of the debt outstanding at the end of 2025 has a residual maturity of one year or less, and the 10-year yield exceeded the implicit interest rate on the stock by 1.36 percentage points.
+In France, 9.3% of the debt outstanding at the end of 2025 has a residual maturity of one year or less, and the 10-year yield exceeded the implicit interest rate on the stock by 1.36 percentage points.
 If financing conditions remained above the cost of the debt being replaced, each refinancing would bring the price of the stock closer to the market price: interest could rise with unchanged debt.
 Its share of revenue would not necessarily rise, if revenue grew too.
 The mechanism is set out on the page What does French public debt actually cost?
@@ -567,7 +567,7 @@ Relative to GDP, its interest (2.20%) puts it in eighth place, and only five les
 Does France pay more to service its debt than its neighbours?
 Not systematically.
 In 2025, its implicit interest rate — the year’s interest divided by debt at the end of 2024 — is 1.99%, slightly below the simple average of euro-area countries (2.2%): some countries pay less, notably Germany (1.82%), others more.
-In 2025, the 10-year yield exceeded this implicit rate by 1.36 percentage points, and 9.5% of the debt matures within the year: if financing conditions remained above the cost of the debt being replaced, refinancing would push this average cost up.
+In 2025, the 10-year yield exceeded this implicit rate by 1.36 percentage points, and 9.3% of the debt matures within the year: if financing conditions remained above the cost of the debt being replaced, refinancing would push this average cost up.
 Does the euro lower the cost of debt?
 Not automatically.
 Before 1999, yield spreads against Germany narrowed sharply in the future euro countries, but also in Sweden, which never joined.
@@ -599,6 +599,7 @@ Same debt, different burden: 26 EU countries in 2025
 Between two countries that are nearest neighbours by debt, the share of revenue spent on interest can differ by a factor of 3.2; outside the euro area, it rises more steeply, from one country to the next, with the level of debt.
 Reading caveat.
 Dotted lines: look-alike pairs (nearest neighbour by debt stock, gap under 10 percentage points, three largest gaps in burden).
+Not named for lack of space: Ireland and Latvia.
 Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025; general government S.13, national currency
 Download PNG
 SVG
@@ -645,7 +646,7 @@ SVG
 Cite this page
 Lalut, Stéphane (2026).
 “Public debt: why 100% of GDP does not carry the same burden everywhere”.
-Eurostat, OECD, IMF and World Bank data, retrieved 18 November 2026. https://stephane-lalut.com/en/public-debt-international-comparison/
+Eurostat, OECD, IMF and World Bank data, retrieved 25 November 2026. https://stephane-lalut.com/en/public-debt-international-comparison/
 Copy citation
 In three sentences
 This page compares what a public debt represents: its stock, its average interest cost and the revenue that services it, then the weight of old borrowing in what it costs today.
@@ -667,9 +668,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-Not named for lack of space: Ireland and Latvia.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 448 phrase(s)
 Scatter plot: debt relative to GDP on the horizontal axis, interest as a percentage of public revenue on the vertical axis, for the European Union countries whose revenue Eurostat publishes.
 Euro-area countries, blue circles, line up along a gently sloping line; countries outside the euro area, orange squares, led by Hungary, Romania and Poland, sit well above it for comparable debt.
 Scatter plot: average inflation over the three previous years on the horizontal axis, the implicit interest rate on the debt on the vertical axis.

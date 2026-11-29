@@ -1,11 +1,14 @@
-# relu le 2026-11-13 ; texte servi de /manque-t-il-des-professeurs/, build de 44a4245 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /manque-t-il-des-professeurs/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 Manque-t-il des professeurs au lycée ?
 Au lycée général et technologique public, 10,4 % des heures de cours prévues n’ont pas été assurées en 2024-2025, une sur dix.
 Sur ces 10,4 points, les absences individuelles d’enseignants non remplacées en représentent 3,9 ; les fermetures d’établissement, les enseignants mobilisés par les examens ou les commissions et leur formation, 6,6 (arrondies, les parts totalisent 10,5).
 Ce chiffre ne compte pas les professeurs qui manquent.
 La plus récente estimation de ce manque publiée par l’OCDE, sur les données de la France, est de 0,4 % des postes du secondaire public avant ou au début de la rentrée 2023 ; calculée sur les besoins de recrutement prévus, elle n’est pas un décompte des postes restés vacants.
 Cours non assurés, postes non pourvus, classes chargées : trois mesures, qui ne disent pas la même chose.
-Page mise à jour le 13 novembre 2026
+Page mise à jour le 29 novembre 2026
+10,4 % des heures de cours prévues n’ont pas eu lieu au lycée général et technologique public en 2024-2025 (dont 3,9 points pour absences individuelles non remplacées).
+3,0 candidats par poste aux concours externes d’enseignants du second degré public en 2025, contre 6,0 en 2005 (ce qui ne dit pas combien de postes restent vacants).
+30,2 élèves par classe en moyenne au lycée général et technologique en 2025, plus de 30 chaque année depuis 2020 (mais moins de classes d’au moins 35 élèves qu’en 2015).
 École, lycée et université
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 10 octobre 2026 DEPP : Repères et références statistiques 2026, Notes d’Information 26-14, 25-36, 26-38 et 26-42 ; ministère, résultats des concours 2026 ; OCDE, dépense par élève (2012-2023) ; DGFiP, balances comptables des régions ; énoncés relus à leur source.
@@ -246,7 +249,8 @@ Bâti des lycées.
 Balances comptables des régions et de la Collectivité de Corse avec présentation croisée par nature et par fonction (DGFiP, data.economie.gouv.fr), rubrique 222 « Lycées publics », dépense réelle hors opérations d’ordre, budget principal, exercices 2019 et 2023 à 2025 ; investissement : comptes 20, 21 et 23 ; fonctionnement hors personnel : chapitres 60 à 63, 65 et 67.
 Lycéens et lycées publics : DEPP, effectifs par établissement (rentrées 2019 à 2025) et annuaire de l’éducation.
 Métropole seulement ; la Corse comprise.
-Quatre protocoles écrits avant tout calcul, chacun avec ses témoins (comptes financiers votés de trois collectivités, retrouvés au centime ; effectif national publié par la DEPP ; nombre de lycées de l’annuaire) ; trois contre-expertises externes arbitrées.
+Quatre protocoles ont été écrits, chacun avant le calcul qu’il gouverne et avec ses témoins (notamment les comptes financiers votés de trois collectivités, retrouvés au centime ; l’effectif national publié par la DEPP ; le nombre de lycées de l’annuaire).
+Des contre-analyses, réalisées par des modèles de langage et arbitrées par écrit, ont fait écarter deux conclusions que le calcul n’établissait pas, ainsi que tout classement des régions.
 Ces chiffres ne mesurent pas les recettes des régions : les dotations de l’État n’ont pas été examinées.
 Énoncés.
 Chaque énoncé a été relu à sa source primaire quand elle existe : SNES-FSU, « Rentrée 2026 : toujours la pénurie » (7 septembre 2026) ; lettre du Premier ministre du 4 octobre 2026 et dossier de presse du budget 2027 de l’Éducation nationale ; réponse du ministère à la question écrite n° 05531 (Sénat, Journal officiel du 20 novembre 2025) ; Cour des comptes, Le temps d’enseignement perdu par les élèves au collège (décembre 2025), p.
@@ -254,13 +258,14 @@ Chaque énoncé a été relu à sa source primaire quand elle existe : SNES-FSU,
 SNPDEN-Unsa, « Rentrée 2026 : Comment faire… avec rien ? » (10 septembre 2026) ; ministère de l’Éducation nationale, communiqué du 26 octobre 2026 sur les engagements du Gouvernement pour la jeunesse ; OCDE, Education at a Glance 2026, note pays France (29 septembre 2026).
 Les propos de l’Union syndicale lycéenne ne sont connus que par la presse.
 Indice des prix du PIB : Eurostat (comptes nationaux de l’Insee).
-Les chiffres de cette page viennent d’un calcul de l’auteur, dont l’extrait est archivé avec ses empreintes ; l’estimation de l’OCDE, les annonces du 26 octobre 2026 et l’enquête du SNPDEN-Unsa sont transcrites à la main et vérifiées contre leurs pièces archivées ; le script qui écrit la page vérifie les principales affirmations chiffrées et s’arrête si l’une n’est plus vraie.
+Les chiffres de cette page viennent d’un calcul de l’auteur, dont l’extrait est archivé avec ses empreintes ; l’estimation de l’OCDE, les annonces du 26 octobre 2026 et l’enquête du SNPDEN-Unsa sont transcrites à la main et vérifiées contre leurs pièces archivées ; le script qui écrit la page s’arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases.
 Les pourcentages annoncés par les syndicats et par le communiqué du ministère sont repris tels qu’ils ont été publiés.
-Le protocole a été écrit et soumis à une contre-expertise externe avant le premier calcul, et chacun des contrôles bloquants soumis à une erreur introduite volontairement l’a détectée.
-La page publiée a reçu une seconde contre-expertise, qui a fait ajouter les résultats des concours 2026, la dépense de 2025 et les écarts entre établissements, et préciser plusieurs formulations ; sa refonte d’octobre 2026, une troisième, qui a fait corriger le périmètre de plusieurs chiffres et séparer la session 2026 de la série des concours.
+Le protocole a été écrit et soumis à une contre-analyse, réalisée par un modèle de langage, avant le premier calcul ; chacun des contrôles bloquants soumis à une erreur introduite volontairement l’a détectée, sauf le bouclage des heures non assurées de 2023-2024 : ces chiffres, publiés à l’unité, imposent une tolérance de deux points, qu’une erreur d’un point ne dépasse pas.
+D’autres contre-analyses ont suivi.
+Sur la page publiée, elles ont fait ajouter les résultats des concours 2026, la dépense de 2025 et les écarts entre établissements, et préciser plusieurs formulations ; lors de sa refonte d’octobre 2026, corriger le périmètre de plusieurs chiffres et séparer la session 2026 de la série des concours ; lors de sa reprise de novembre 2026, donner la valeur de l’estimation de la pénurie publiée par l’OCDE et distinguer les postes non pourvus aux concours des postes restés vacants.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
-Chaque figure porte dans l’image sa source, sa date et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
+Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Une heure de cours sur dix n’a pas lieu au lycée : pourquoi ?
 Au lycée général et technologique public, en 2024-2025, les absences individuelles d’enseignants non remplacées pèsent moins que les trois autres motifs réunis : fermetures (presque toutes pour les examens), enseignants mobilisés par les examens ou les commissions, formation ; au collège, les deux parts s’équilibrent.
 Une seule année publiée au dixième.
@@ -312,7 +317,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 71 phrase(s)
 Barres empilées, 2024-2025, part des heures de cours non assurées : lycée général et technologique 10,4 %, dont absences individuelles 3,9, examens et commissions 1,9, fermeture 3,3, formation 1,4 ; lycée professionnel 9,5 % ; collège 9,5 %, dont absences individuelles 4,7.
 Courbes 2008-2025 de la part des postes pourvus aux concours externes : CAPES de mathématiques 71,4 % en 2023, 75,2 en 2024, 71,4 en 2025 ; CAPES de physique-chimie 72,7 % en 2023, 65,1 en 2024, 73,7 en 2025 ; ensemble des concours externes d'enseignants du second degré 86,7 % en 2015, 89,3 en 2025.
 À part, après une rupture, la session 2026 à deux concours : mathématiques 93,1 %, physique-chimie 97,8 %.

@@ -1,4 +1,4 @@
-# relu le 2026-11-13 ; texte servi de /qui-peut-faire-face-a-une-depense-imprevue/, build de e0812dd + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /qui-peut-faire-face-a-une-depense-imprevue/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire face à une dépense imprévue ?
 Ne pas pouvoir faire face à une dépense imprévue, est-ce une affaire de pauvreté ?
@@ -6,6 +6,9 @@ En partie seulement.
 En France, en 2025, 65,9 % des personnes sous le seuil de pauvreté sont dans ce cas, et 21,6 % au-dessus.
 Mais au-dessus du seuil, les situations diffèrent nettement selon la composition du foyer : 46,9 % des personnes vivant dans un foyer monoparental ne pourraient pas faire face à une dépense imprévue, contre 18,6 % de celles vivant dans un foyer de deux adultes avec un enfant.
 Page mise à jour le 13 novembre 2026
+28,8 % des personnes vivant en France font partie, en 2025, d’un ménage qui déclare ne pas pouvoir faire face, par ses seuls moyens, à une dépense imprévue de 1 000 €.
+65,9 % des personnes sous le seuil de pauvreté ne pourraient pas faire face à la dépense, contre 21,6 % de celles qui vivent au-dessus, en 2025.
+46,9 % des personnes vivant dans un foyer monoparental ne pourraient pas faire face à la dépense, contre 18,6 % de celles vivant dans un foyer de deux adultes avec un enfant, dans les deux cas au-dessus du seuil de pauvreté, en 2025 : un écart entre deux groupes, qui ne mesure pas ce qui arriverait si un foyer passait de deux adultes à un seul.
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 26 octobre 2026 Eurostat, enquête EU-SILC, jeu ilc_mdes04 : France (séries depuis 2004) et Union européenne à 27 (depuis 2010) ; écarts étudiés de 2015 à 2025.
 Télécharger : CSV · JSON
@@ -94,7 +97,7 @@ Montant de la question : Insee, communiqué du 31 janvier 2025 lançant l’enqu
 154 ; seuil de pauvreté d’une personne seule : Eurostat, jeu ilc_li01, relevé par le script.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
-Chaque figure porte dans l’image sa source, sa date et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
+Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Dépense imprévue : être au-dessus du seuil de pauvreté ne suffit pas (France, 2025)
 En France, en 2025, au-dessus du seuil de pauvreté, 46,9 % des personnes vivant dans un foyer d’un adulte avec un ou plusieurs enfants ne pourraient pas, selon la déclaration de leur ménage, faire face à une dépense imprévue de 1 000 €, contre 18,6 % de celles vivant dans un foyer de deux adultes avec un enfant.
 Être au-dessus du seuil de pauvreté ne garantit donc pas de pouvoir absorber une dépense imprévue ; cet écart traduit une association, non un effet mesuré de la composition du foyer.
@@ -126,7 +129,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 39 phrase(s)
 Barres horizontales, France 2025, part des personnes dont le ménage déclare ne pas pouvoir faire face à une dépense imprévue de 1 000 €, selon le type de foyer où elles vivent.
 Au-dessus du seuil de pauvreté : deux adultes sans enfant 14,0 %, un adulte sans enfant 23,4 %, deux adultes avec un enfant 18,6 %, un adulte avec un ou plusieurs enfants 46,9 %.
 En dessous du seuil, dans le même ordre : 50,1 %, 58,4 %, 71,9 % et 77,0 %.

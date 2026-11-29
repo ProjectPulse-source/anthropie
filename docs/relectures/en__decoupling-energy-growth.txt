@@ -1,11 +1,14 @@
-# relu le 2026-11-13 ; texte servi de /en/decoupling-energy-growth/, build de e0812dd + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/decoupling-energy-growth/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is the world economy decoupling from energy?
 For each unit of output, measured by GDP at purchasing power parity, the world economy uses less energy: 28.5% less in 2024 than in 2000.
 But over the same period, that GDP rose by 121%, and energy consumption by 58%: the decoupling is relative, not absolute.
-Page updated 12 November 2026
+Page updated 25 November 2026
++58% in world primary energy consumption from 2000 to 2024 according to the EIA, with GDP up 121% at purchasing power parity: the decoupling is relative, not absolute.
+−28.5% in world energy intensity (energy used per unit of GDP) from 2000 to 2024, with GDP at purchasing power parity, according to the EIA.
+−18% in primary energy consumption in the EU-27, on its territory, from 2000 to 2024 according to the EIA (−15% according to Eurostat), with GDP up 43% at purchasing power parity.
 ↓ Charts, data and citations to reuseReuse this page
-Data last updated 12 November 2026 EIA, international data: primary energy consumption, GDP at purchasing power parity in constant prices and population, the world and the European Union, 1980 to 2024.
+Data last updated 25 November 2026 EIA, international data: primary energy consumption, GDP at purchasing power parity in constant prices and population, the world and the European Union, 1980 to 2024.
 Download: CSV · JSON
 Intensity falls, consumption rises
 From 2000 to 2024, world GDP, measured at purchasing power parity in constant prices, rose by 121%.
@@ -82,7 +85,7 @@ Does the result depend on the source?
 A measurement convention, checked year by year.
 Primary energy is not counted in the same way everywhere.
 In the EIA’s files, we measure, for every year from 1990 to 2024, the ratio of the energy counted to the electricity generated: 3,412 Btu per kilowatt-hour for hydro and wind, that is, their electrical content, with no change of convention; from 10,400 to 10,700 Btu for nuclear, counted at the heat produced by the reactor.
-Solar is counted at 3,443 Btu in 2024 and at a higher ratio in earlier years, when it weighed very little.
+Solar is counted at 3,460 Btu per kilowatt-hour in 2024; the ratio was higher in earlier years, when solar’s share was very small.
 The Energy Institute, which publishes the Statistical Review of World Energy, has applied the same physical-content approach since its 2025 edition: the comparison below changes the producer, not the convention.
 Another producer.
 With the Energy Institute’s total energy supply (2026 edition: 592 exajoules in 2024) and World Bank GDP and population, the decomposition keeps the same ranking: world consumption up 55% from 2000 to 2024; GDP-per-head effect 247 exajoules, population 133, intensity −170.
@@ -155,7 +158,7 @@ Brockway, Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun and Victor Court
 141, 2021, doi:10.1016/j.rser.2021.110781, read in its open-access version.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, vintage and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
 Energy consumption, 2000-2024: accounting decomposition of the change
 According to EIA data, world primary energy consumption rose by 58% from 2000 to 2024.
 The accounting decomposition (Divisia index) splits the change into contributions from population (+144 EJ), GDP per head at purchasing power parity (+263 EJ) and energy intensity (−172 EJ).
@@ -171,7 +174,7 @@ Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Is the world economy decoupling from energy?” EIA data, retrieved 12 November 2026. https://stephane-lalut.com/en/decoupling-energy-growth/
+“Is the world economy decoupling from energy?” EIA data, retrieved 25 November 2026. https://stephane-lalut.com/en/decoupling-energy-growth/
 Copy citation
 In three sentences
 From 2000 to 2024, world energy consumption rose by 58% while the energy used per unit of GDP, measured at purchasing power parity, fell by 28.5%: relative, not absolute, decoupling.
@@ -192,7 +195,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 41 phrase(s)
 Accounting decomposition of the change in primary energy consumption from 2000 to 2024, as % of 2000 consumption, with GDP at purchasing power parity.
 World: population effect +35.6% (population: +32.4%), GDP-per-head effect +65.0% (GDP per head: +67.0%), energy-intensity effect −42.6% (energy per unit of GDP: −28.5%), change in consumption +57.9%.
 European Union: population effect +4.6% (population: +5.1%), GDP-per-head effect +27.6% (GDP per head: +35.6%), energy-intensity effect −50.1% (energy per unit of GDP: −42.4%), change in consumption −17.9%.

@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /formules-du-debat-sur-la-dette/, build de 0247262b + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /formules-du-debat-sur-la-dette/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Dette publique : que prouvent les chiffres du débat politique ?
 Les intérêts de la dette dépassent-ils les dépenses d’éducation ?
@@ -499,7 +499,8 @@ La confrontation documentaire.
 Les valeurs tirées d’un document (rapport de la Cour des comptes, loi de finances, publication de la Banque de France ou de l’Agence France Trésor, étude) sont transcrites avec la source que cite la page ; celles d’une étude sont reprises telles qu’elle les publie, lui restent attribuées et sont distinguées des recalculs du dossier.
 Le jugement éditorial.
 Le choix des périodes, des seuils de présentation, des comparaisons et des mots revient à l’auteur.
-Le calcul contrôle les conséquences de ces choix, non leur pertinence : ils sont relus, les vérifications contradictoires sont signalées, avec leur nature, là où elles sont documentées, et ils sont dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+Le calcul contrôle les conséquences de ces choix, non leur pertinence : ces choix sont relus, et dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+La page a aussi été soumise à des vérifications contradictoires : des contre-analyses réalisées par des modèles de langage, arbitrées par écrit point par point avec retour aux sources, et non une évaluation par des pairs.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
@@ -544,7 +545,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 191 phrase(s)
 Tableau de onze formules prononcées le 8 septembre 2025, en trois groupes (mesurer, expliquer, conclure) : pour chacune, l'orateur, le verdict sur la question qu'elle pose, ce qui change si l'on pose une autre question, et la qualification de la conclusion tirée.
 Par exemple : pas de budget en équilibre depuis 1974, exact ; taux supérieurs à ceux de la Grèce, exact le jour même, 3,49 % contre 3,34 % le 8 septembre 2025 ; plus de 1 000 milliards de dette en plus depuis 2017, exact sous toutes les variantes testées ; la charge augmente de 18 millions par heure, sous-estimé si cette charge est la dette (20,9).
 Barres mensuelles de janvier 2024 à septembre 2026 de l'écart entre les taux à dix ans de la France et de la Grèce : la Grèce au-dessus jusqu'en juin 2025, à égalité en juillet, la France au-dessus dès août 2025 (3,42 % contre 3,37 %), puis en septembre 2025 (3,51 % contre 3,39 %), la Grèce de nouveau au-dessus de mars à mai 2026.

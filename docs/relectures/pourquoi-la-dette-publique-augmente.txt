@@ -1,4 +1,4 @@
-# relu le 2026-11-18 ; texte servi de /pourquoi-la-dette-publique-augmente/, build de b191128c + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /pourquoi-la-dette-publique-augmente/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Pourquoi la dette publique augmente-t-elle ?
 Entre 1995 et 2025, la dette publique française est passée de 57,8 % à 115,7 % du PIB : elle a doublé en part de la richesse produite.
@@ -383,7 +383,8 @@ La confrontation documentaire.
 Les valeurs tirées d’un document (rapport de la Cour des comptes, loi de finances, publication de la Banque de France ou de l’Agence France Trésor, étude) sont transcrites avec la source que cite la page ; celles d’une étude sont reprises telles qu’elle les publie, lui restent attribuées et sont distinguées des recalculs du dossier.
 Le jugement éditorial.
 Le choix des périodes, des seuils de présentation, des comparaisons et des mots revient à l’auteur.
-Le calcul contrôle les conséquences de ces choix, non leur pertinence : ils sont relus, les contre-expertises externes sont signalées là où elles sont documentées, et ils sont dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+Le calcul contrôle les conséquences de ces choix, non leur pertinence : ces choix sont relus, et dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+La page a aussi été soumise à des vérifications contradictoires : des contre-analyses réalisées par des modèles de langage, arbitrées par écrit point par point avec retour aux sources, et non une évaluation par des pairs.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
@@ -406,7 +407,7 @@ Le déficit primaire corrigé du cycle, selon trois estimations, 1996-2025
 Corrigé du cycle, le déficit primaire de 2022-2025 reste plus creusé qu’en 2015-2019 dans les trois estimations : la conjoncture ne suffit pas à l’expliquer.
 Précaution d’interprétation.
 Trois méthodes : la Commission et l’OCDE retirent aussi les mesures ponctuelles, le FMI non.
-Estimations de la production potentielle, non des mesures ; zones grises : 2015-2019 et 2022-2025.
+Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
 FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, printemps 2026 ; OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
 Télécharger en PNG
 SVG
@@ -435,9 +436,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 77 phrase(s)
 Cascade en points de PIB : la dette française part de 57,8 % fin 1995 ; l'effet des intérêts l'aurait poussée de 73,9 points, la croissance du PIB nominal en efface 72,6 ; les déficits primaires ajoutent 50,5 points et les ajustements flux-stock +6,1 ; la dette atteint 115,7 % fin 2025.
 Contributions comptables cumulées, non des sommes versées.
 Barres empilées par année, de 1996 à 2025, en points de PIB : déficits primaires en orange, effet taux-croissance en bleu, ajustements flux-stock en gris, variation du ratio en point noir.

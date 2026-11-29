@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /dette-publique-peut-elle-baisser/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /dette-publique-peut-elle-baisser/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 La dette publique peut-elle baisser ?
 Oui.
@@ -529,7 +529,8 @@ La confrontation documentaire.
 Les valeurs tirées d’un document (rapport de la Cour des comptes, loi de finances, publication de la Banque de France ou de l’Agence France Trésor, étude) sont transcrites avec la source que cite la page ; celles d’une étude sont reprises telles qu’elle les publie, lui restent attribuées et sont distinguées des recalculs du dossier.
 Le jugement éditorial.
 Le choix des périodes, des seuils de présentation, des comparaisons et des mots revient à l’auteur.
-Le calcul contrôle les conséquences de ces choix, non leur pertinence : ils sont relus, les contre-expertises externes sont signalées là où elles sont documentées, et ils sont dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+Le calcul contrôle les conséquences de ces choix, non leur pertinence : ces choix sont relus, et dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+La page a aussi été soumise à des vérifications contradictoires : des contre-analyses réalisées par des modèles de langage, arbitrées par écrit point par point avec retour aux sources, et non une évaluation par des pairs.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
@@ -544,7 +545,7 @@ SVG
 Sept pays à plus de 90 % de dette fin 2015 : ce qui a fait bouger leur ratio en dix ans
 Parmi les pays partis d’une dette au moins aussi élevée, l’effet des taux et de la croissance a fait baisser le ratio partout ; là où le ratio a nettement baissé, il a pesé environ deux fois plus que les excédents primaires.
 Précaution d’interprétation.
-Grèce, Chypre et Portugal ont reçu des financements officiels (2010-2018).
+La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018).
 Comparaison comptable : elle n’attribue la baisse à aucune politique.
 Variation calculée sur les valeurs non arrondies ; la somme des contributions affichées peut différer de 0,1 point.
 Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025 ; pays triés par variation du ratio
@@ -590,9 +591,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-La Grèce, Chypre et le Portugal ont reçu des financements officiels (2010-2018).
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 187 phrase(s)
 Pour chacune des trois dernières décennies, quatre barres : effet des taux et de la croissance, solde primaire, autres ajustements, et la variation du ratio de dette, leur somme.
 Sur la dernière décennie, taux et croissance font baisser le ratio, les déficits primaires le font monter davantage.
 Pour chaque pays du groupe, quatre barres : effet des taux et de la croissance, solde primaire, autres ajustements, et la variation du ratio de dette, leur somme.

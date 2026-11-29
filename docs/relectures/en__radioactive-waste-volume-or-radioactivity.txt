@@ -1,22 +1,25 @@
-# relu le 2026-11-13 ; texte servi de /en/radioactive-waste-volume-or-radioactivity/, build de 3898af2 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/radioactive-waste-volume-or-radioactivity/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Radioactive waste: what can volume really tell us?
-In France, radioactive waste is first counted in cubic metres: 1.89 million at end-2024 in Andra’s balances.
+In France, radioactive waste is first counted in cubic metres: 1.89 million at end-2024 in Andra’s inventory summaries.
 But volume says neither where the radioactivity is nor what remains unresolved.
 At end-2021, high-level waste made up 0.25% of the volume and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence.
-Page updated 13 November 2026
+Page updated 29 November 2026
+97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement) in 0.25% of the volume: high-level waste in Andra’s inventory summaries, France, end-2021.
+0.12% of the declared radioactivity in over nine tenths of the volume at end-2021: low- and intermediate-level short-lived waste and very-low-level waste.
+Cigéo had not yet received its construction licence as of 29 November 2026: the disposal facility planned at Bure for high-level and long-lived intermediate-level waste.
 ↓ Charts, data and citations to reuseReuse this page
 Data last updated 12 November 2026 Andra, National Inventory of radioactive materials and waste, open files (data.gouv.fr): volume and declared radioactivity at end-2021 (latest edition declaring radioactivity), volumes at end-2024.
 Download: CSV · JSON
 Where is the radioactivity?
-At end-2021, the latest year for which Andra’s inventory declares the radioactivity of each category, France held 1.76 million cubic metres of radioactive waste, in conditioned equivalent, in the five categories of Andra’s balances.
+At end-2021, the latest year for which Andra’s inventory declares the radioactivity of each category, France held 1.76 million cubic metres of radioactive waste, in conditioned equivalent, in the five categories of Andra’s inventory summaries.
 Over nine tenths of this volume (91.7%) was low- and intermediate-level short-lived waste and very-low-level waste: it carried 0.12% of the declared radioactivity.
 High-level waste, for its part, made up 0.25% of the volume — a few thousandths — and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement); together with long-lived intermediate-level waste, it held 99.9% of the declared radioactivity.
 The categories that hold most of the declared radioactivity are therefore not those that take up the most volume, and they do not fall under the same management routes.
 Their radioactivity does not, on its own, measure how hazardous they are or the risk to which the public is exposed.
 Volume in conditioned equivalent and declared radioactivity, in becquerels, for the same year; disposal routes according to Andra (National Inventory, open data; Les Essentiels 2026).
 The result in one sentence.
-In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s balances and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence.
+In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence.
 Volume has kept growing since: 1.89 million cubic metres at end-2024, including 4,717 m³ of high-level waste, still 0.25% of the total.
 Radioactivity, by contrast, is declared for the bulk of the volume only in the files of the inventory’s editions, the latest at end-2021.
 What the chart shows, and what it does not
@@ -25,7 +28,7 @@ But neither, on its own, measures the doses to which a population may be exposed
 The chart also shows that high-level waste and the two long-lived categories (intermediate- and low-level long-lived) have no final disposal route in operation yet, including low-level long-lived waste, which holds only 0.01% of the declared radioactivity.
 This finding does not allow the lack of a disposal route to be attributed to lifespan alone.
 The radioactivity of each category appears in five files (2013, 2014, 2015, 2016 and 2021): declared every year up to the end-2016 data, it has since been declared, for the bulk of the volume, only in the inventory’s editions; the files for other years give it for less than a thousandth of the volume.
-In each of these five files, high-level waste accounts for between 84.7% and 97.2% of the radioactivity recorded in the five categories of the balances, and high-level together with long-lived intermediate-level waste for at least 99.8%.
+In each of these five files, high-level waste accounts for between 84.7% and 97.2% of the radioactivity recorded in the five categories of the inventory summaries, and high-level together with long-lived intermediate-level waste for at least 99.8%.
 The available data do not, without further harmonisation, allow these shares to be read as a trend, nor the variation from one edition to the next to be explained.
 Part of the volume has no declared radioactivity; assuming it has the average activity of its category, an unverified assumption, the share of high-level waste would be 96.8%.
 What the chart does not show.
@@ -45,11 +48,11 @@ Step 1 January 2023: Andra applies for Cigéo’s construction licence
 Step 2 16 July 2026: the public inquiry closes
 Step 3 August 2026: the inquiry commission issues a favourable opinion, with two reservations and two recommendations; this opinion is not a licence
 Then The procedure provides for a preliminary draft decree sent to Andra for comments, an opinion from the Nuclear Safety and Radiation Protection Authority (ASNR), and a decree issued after consulting the Conseil d’État
-As of 12 November 2026, no decree granting the construction licence had been published in the Journal officiel.
-What remains outside the balances
-Some waste does not appear in Andra’s balances.
-This includes the historical uranium conversion residues at Orano’s Malvési site: Andra reports about 690,000 m³ (ECRIN facility, evaporation and settling ponds) and states that these volumes “are not counted in the balances” and that “the search for a safe long-term management route on the Malvési site is under way” (our translations).
-Also outside the balances are, in particular, residues from the processing of uranium ore at former mining sites and waste with enhanced natural radioactivity: Andra counts them in tonnes (tens of millions), so they cannot be added to these cubic metres.
+As of 29 November 2026, no decree granting the construction licence had been published in the Journal officiel.
+What remains outside the inventory summaries
+Some waste does not appear in Andra’s inventory summaries.
+This includes the historical uranium conversion residues at Orano’s Malvési site: Andra reports about 690,000 m³ (ECRIN facility, evaporation and settling ponds) and states that these volumes “are not counted in the inventory summaries” and that “the search for a safe long-term management route on the Malvési site is under way” (our translations).
+Also outside the inventory summaries are, in particular, residues from the processing of uranium ore at former mining sites and waste with enhanced natural radioactivity: Andra counts them in tonnes (tens of millions), so they cannot be added to these cubic metres.
 Historical disposal sites, which are the responsibility of their holders, are also absent from them.
 What these data do not say
 Radioactivity is neither risk nor cost.
@@ -61,15 +64,15 @@ One vintage for the comparison.
 Volume and radioactivity are compared at end-2021, the latest year for which the inventory declares the radioactivity of each category; end-2024 volumes are given separately, without radioactivity.
 Volumes without declared radioactivity.
 The variant crediting them with the average activity of their category rests on an assumption: it tests the sensitivity of the result; it does not validate it.
-An unreconciled scope outside the balances.
-Since the end-2021 file, the open file has classified, outside the categories of the balances, a volume that reaches 1.33 million cubic metres at end-2024; its uranium conversion residues family (0.89 million m³) includes, in addition to the volumes Andra publishes for Malvési, an entry for waste rock from a former sulphur mine that Andra does not count in those volumes.
+An unreconciled scope outside the inventory summaries.
+Since the end-2021 file, the open file has classified, outside the categories of the inventory summaries, a volume that reaches 1.33 million cubic metres at end-2024; its uranium conversion residues family (0.89 million m³) includes, in addition to the volumes Andra publishes for Malvési, an entry for waste rock from a former sulphur mine that Andra does not count in those volumes.
 That total is not interpreted here.
 Waste, not materials.
 Radioactive materials (depleted uranium, spent fuel awaiting reprocessing) are not waste under French law, unless the administrative authority reclassifies them as such (Environment Code, Articles L.
 542-1-1 and L.
 542-13-2), and are not included in these figures.
 The status of disposal routes and of Cigéo is taken from published sources.
-It is not computed by the data-reading script: the status of disposal routes is taken from Andra’s Les Essentiels 2026, and that of Cigéo was checked on 12 November 2026 on Légifrance (Journal officiel) and on the Meuse prefecture’s web page.
+It is not computed by the data-reading script: the status of disposal routes is taken from Andra’s Les Essentiels 2026, and that of Cigéo was checked on 12 November 2026 on Légifrance (Journal officiel) and on the Meuse prefecture’s web page, then on 29 November 2026 in the Journal officiel’s open data and on the web pages of the Meuse prefecture and of the nuclear safety and radiation protection authority (ASNR).
 A reading by the author, not tested here.
 The philosophy of the ecology of dismantling calls negative commons what a society inherits without having chosen it: waste, polluted soils, infrastructures to close down.
 The economist Stéphane Lalut reads it as a displaced disorder turned into a material legacy.
@@ -83,7 +86,7 @@ Buy the paperback — $29.99Kindle edition
 Contents, excerpts and reviews →
 Frequently asked questions
 What share of the volume of radioactive waste is high-level waste?
-At end-2021, the latest year for which the inventory declares the radioactivity of each category, high-level waste accounted for 0.25% of the volume of the five categories in Andra’s balances and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
+At end-2021, the latest year for which the inventory declares the radioactivity of each category, high-level waste accounted for 0.25% of the volume of the five categories in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
 At end-2024, it takes up 4,717 m³ in conditioned equivalent, 0.25% of the volume.
 Is the most radioactive waste disposed of?
 No: it is held in storage — that is, placed temporarily with the intention of retrieving it — and not disposed of, a term French law reserves for potentially permanent emplacement (Environment Code, Article L.
@@ -104,11 +107,11 @@ Légifrance, search for “Cigéo” in the Journal officiel, and Prefecture of 
 AFP dispatch of 14 September 2026, as published by Connaissance des énergies: close of the public inquiry and the commission’s opinion.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, vintage and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
 Radioactive waste: volume does not show where the radioactivity is
 At end-2021, high-level waste made up 0.25% of the volume and 97.2% of the declared radioactivity (mostly an upper bound); its final disposal is planned.
 Reading caveat.
-Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra’s balances, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
+Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra’s inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
 The chart does not measure health risk and ranks neither risks nor costs.
 Andra, National Inventory (open data, data.gouv.fr); disposal routes: Andra, Les Essentiels 2026
 Download PNG
@@ -118,7 +121,7 @@ Lalut, Stéphane (2026).
 “Radioactive waste: what can volume really tell us?” Andra, National Inventory data, retrieved 12 November 2026. https://stephane-lalut.com/en/radioactive-waste-volume-or-radioactivity/
 Copy citation
 In three sentences
-In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s balances and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
+In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
 High-level waste and the two long-lived categories (intermediate- and low-level long-lived) have no final disposal route in operation yet: disposal of high-level and long-lived intermediate-level waste is planned in the Cigéo facility at Bure, which has not yet received its construction licence.
 Volume, for its part, lies mostly in categories that have a disposal facility in operation.
 Copy summary
@@ -136,22 +139,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 14 phrase(s)
-In France, radioactive waste is first counted in cubic metres: 1.89 million at end-2024 in Andra’s inventory summaries.
-97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement) in 0.25% of the volume: high-level waste in Andra’s inventory summaries, France, end-2021.
-At end-2021, the latest year for which Andra’s inventory declares the radioactivity of each category, France held 1.76 million cubic metres of radioactive waste, in conditioned equivalent, in the five categories of Andra’s inventory summaries.
-In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence.
-In each of these five files, high-level waste accounts for between 84.7% and 97.2% of the radioactivity recorded in the five categories of the inventory summaries, and high-level together with long-lived intermediate-level waste for at least 99.8%.
-What remains outside the inventory summaries
-Some waste does not appear in Andra’s inventory summaries.
-This includes the historical uranium conversion residues at Orano’s Malvési site: Andra reports about 690,000 m³ (ECRIN facility, evaporation and settling ponds) and states that these volumes “are not counted in the inventory summaries” and that “the search for a safe long-term management route on the Malvési site is under way” (our translations).
-Also outside the inventory summaries are, in particular, residues from the processing of uranium ore at former mining sites and waste with enhanced natural radioactivity: Andra counts them in tonnes (tens of millions), so they cannot be added to these cubic metres.
-An unreconciled scope outside the inventory summaries.
-Since the end-2021 file, the open file has classified, outside the categories of the inventory summaries, a volume that reaches 1.33 million cubic metres at end-2024; its uranium conversion residues family (0.89 million m³) includes, in addition to the volumes Andra publishes for Malvési, an entry for waste rock from a former sulphur mine that Andra does not count in those volumes.
-At end-2021, the latest year for which the inventory declares the radioactivity of each category, high-level waste accounted for 0.25% of the volume of the five categories in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
-In France, at end-2021, high-level waste made up 0.25% of the volume of radioactive waste recorded in Andra’s inventory summaries and 97.2% of the declared radioactivity (mostly an upper bound, not an exact measurement).
-Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra's inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 52 phrase(s)
 For each of the five categories of radioactive waste in Andra's inventory summaries, share of volume and share of declared radioactivity (mostly an upper bound), end-2021, and disposal route.
 High-level: 0.25% of volume, 97.2% of radioactivity, deep geological disposal planned.
 Intermediate-level long-lived: 2.2%, 2.7%, same project.

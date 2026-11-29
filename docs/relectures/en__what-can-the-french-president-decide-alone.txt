@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/what-can-the-french-president-decide-alone/, build de ff74e230 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/what-can-the-french-president-decide-alone/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
 The president appoints the Prime Minister.
@@ -7,7 +7,7 @@ In law, no: the Constitution provides that he terminates the Prime Minister’s 
 As a general rule, an instrument of the president also bears the signature of the Prime Minister and, where required, of the ministers concerned: this is countersignature.
 Article 19 exempts the instruments of eight provisions from it; even there, the text most often brings in someone else, before or after the president.
 His most visible powers (the armed forces, pardon, treaties, appointments to civil and military posts) are not on that list: they are countersigned.
-Page updated 18 November 2026 · texts read on Légifrance between 30 September 2026 and 17 November 2026
+Page updated 29 November 2026 · texts read on Légifrance between 30 September 2026 and 17 November 2026
 Presidential promises
 ↓ Charts, data and citations to reuseReuse this page
 “The President of the Republic shall appoint the Prime Minister.
@@ -505,7 +505,8 @@ How is the table established?
 A documentary reading of the French Constitution, without legal certification.
 Two things must be told apart.
 That each quotation appears word for word in the text in force: a script checks it at each generation of the data, against the archived Légifrance response for each text (and the English quotations against the translation published by the Conseil constitutionnel), and refuses to write otherwise.
-That each quotation sits in the right column: this is a reading, made cell by cell by the editorial team and submitted to an external review; no lawyer has reviewed it to date.
+That each quotation sits in the right column: this is a reading, made cell by cell by a language model under the author’s responsibility; no lawyer has reviewed it to date, so the classification remains exploratory.
+Counter-analyses, also carried out by language models and arbitrated in writing, led to completing several cells (notably the limits in articles 54, 56 and 61) and to writing down the criterion that gives the count by act.
 Each classification carries its reason, as does each decisive empty cell: they are in the dataset, in French.
 The criterion.
 An act is retained when the text of its article requires before it no recommendation, no consultation and no act of another actor, and brings in no other actor afterwards, even optionally.
@@ -897,7 +898,7 @@ Reading caveat.
 Filled cell: exact quotation of the article (list and justification on the page).
 Empty cell: nothing in that article; says nothing of other articles or of practice.
 “Required before”: recommendation, consultation or act of another actor; “another actor”: an institution, authority or electorate to which the article assigns a distinct intervention after the act, even an optional one; practical arrangements for carrying out the act are not counted.
-“Shared power”: other authorities, named by the article, hold a power of the same kind; “other written limit”: time, subject or effect that the article sets for the act.
+“Shared power”: other authorities, named by the article, hold a power of the same kind; “other written limit”: a limit of time, subject or effect that the article places on the act.
 Constitution of 4 October 1958, arts.
 8, 11, 12, 16, 18, 19, 54, 56, 61 (Légifrance, read on 30 September 2026; English translation: Conseil constitutionnel)
 Download PNG
@@ -930,9 +931,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-“Shared power”: other authorities, named by the article, hold a power of the same kind; “other written limit”: a limit of time, subject or effect that the article places on the act.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 155 phrase(s)
 Matrix of twelve rows, one per act contained in the eight provisions that article 19 exempts from countersignature, grouped by article, and four columns: required before the act (recommendation, consultation or act of another actor), another actor afterwards, power shared with other authorities, other written limit.
 The filled cells are listed, quotation by quotation, in the section on method.
 The eight provisions of article 19 of the French Constitution, act by act: what the text of each article requires beforehand, whom it brings in afterwards

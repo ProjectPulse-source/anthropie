@@ -1,10 +1,13 @@
-# relu le 2026-11-13 ; texte servi de /dechets-radioactifs-volume-ou-radioactivite/, build de e0812dd + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /dechets-radioactifs-volume-ou-radioactivite/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Déchets radioactifs : le volume dit-il le problème ?
 En France, les déchets radioactifs se comptent d’abord en mètres cubes : 1,89 million fin 2024 dans les bilans de l’Andra.
 Mais le volume ne dit ni où est la radioactivité, ni ce qui reste sans solution.
 Fin 2021, les déchets de haute activité faisaient 0,25 % du volume et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) ; leur stockage définitif est prévu à Bure, dans le centre Cigéo, qui n’a pas encore reçu son autorisation de création.
-Page mise à jour le 13 novembre 2026
+Page mise à jour le 29 novembre 2026
+97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) dans 0,25 % du volume : les déchets de haute activité recensés dans les bilans de l’Andra, fin 2021.
+0,12 % de la radioactivité déclarée dans plus de neuf dixièmes du volume, fin 2021 : les déchets de faible et moyenne activité à vie courte et de très faible activité.
+Cigéo n’avait pas encore reçu son autorisation de création au 29 novembre 2026 : le centre de stockage prévu à Bure pour les déchets de haute activité et de moyenne activité à vie longue.
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 12 novembre 2026 Andra, Inventaire national des matières et déchets radioactifs, fichiers ouverts (data.gouv.fr) : volume et radioactivité déclarée à fin 2021 (dernière édition qui déclare la radioactivité), volumes à fin 2024.
 Télécharger : CSV · JSON
@@ -44,7 +47,7 @@ La procédure d’autorisation de création de Cigéo
 Étape 2 16 juillet 2026 : l’enquête publique se clôt
 Étape 3 Août 2026 : la commission d’enquête rend un avis favorable, assorti de deux réserves et de deux recommandations ; cet avis ne vaut pas autorisation
 Ensuite La procédure prévoit un avant-projet de décret transmis à l’Andra pour observations, un avis de l’Autorité de sûreté nucléaire et de radioprotection, puis un décret pris après avis du Conseil d’État
-Au 12 novembre 2026, aucun décret d’autorisation de création n’avait été publié au Journal officiel.
+Au 29 novembre 2026, aucun décret d’autorisation de création n’avait été publié au Journal officiel.
 Ce qui reste hors des bilans
 Certains déchets ne figurent pas dans les bilans de l’Andra.
 Parmi eux se trouvent les résidus historiques de conversion de l’uranium du site d’Orano à Malvési : l’Andra en publie environ 690 000 m³ (installation ECRIN, bassins d’évaporation et de décantation), précise que ces volumes « ne sont pas comptabilisés dans les bilans » et que « la recherche d’une filière sûre de gestion à long terme sur le site de Malvési est en cours ».
@@ -69,7 +72,7 @@ L.
 542-1-1 et L.
 542-13-2), et ne figurent pas dans ces chiffres.
 L’état des filières et de Cigéo est repris de sources publiées.
-Il n’est pas calculé par le script de lecture des données : celui des filières est lu dans Les Essentiels 2026 de l’Andra, celui de Cigéo a été vérifié le 12 novembre 2026 sur Légifrance (Journal officiel) et sur la page de la préfecture de la Meuse.
+Il n’est pas calculé par le script de lecture des données : celui des filières est lu dans Les Essentiels 2026 de l’Andra, celui de Cigéo a été vérifié le 12 novembre 2026 sur Légifrance (Journal officiel) et sur la page de la préfecture de la Meuse, puis le 29 novembre 2026 dans les données ouvertes du Journal officiel et sur les pages de la préfecture de la Meuse et de l’Autorité de sûreté nucléaire et de radioprotection.
 Une lecture de l’auteur, non testée ici.
 La philosophie de l’écologie du démantèlement appelle communs négatifs ce dont une société hérite sans l’avoir choisi : déchets, sols pollués, infrastructures à refermer.
 L’économiste Stéphane Lalut y lit un désordre déplacé devenu héritage matériel.
@@ -109,7 +112,7 @@ Légifrance, recherche « Cigéo » au Journal officiel, et préfecture de la Me
 Dépêche AFP du 14 septembre 2026, reprise par Connaissance des énergies : clôture de l’enquête publique et avis de la commission.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
-Chaque figure porte dans l’image sa source, sa date et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
+Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Déchets radioactifs : le volume ne dit pas où est la radioactivité
 Fin 2021, les déchets de haute activité faisaient 0,25 % du volume et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum) ; leur stockage définitif est en projet.
 Précaution d’interprétation.
@@ -140,7 +143,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 53 phrase(s)
 Pour chacune des cinq catégories de déchets radioactifs des bilans de l'Andra, part du volume et part de la radioactivité déclarée (pour l'essentiel un maximum), fin 2021, et filière de stockage.
 Haute activité : 0,25 % du volume, 97,2 % de la radioactivité, stockage géologique profond en projet.
 Moyenne activité à vie longue : 2,2 %, 2,7 %, même projet.

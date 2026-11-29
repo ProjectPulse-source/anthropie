@@ -1,4 +1,4 @@
-# relu le 2026-11-18 ; texte servi de /en/inflation-and-french-public-debt/, build de b191128c + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/inflation-and-french-public-debt/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Did inflation really ease France’s debt burden?
 Did the French government gain €150bn from inflation?
@@ -249,7 +249,7 @@ Rule for pooled income: Decision (EU) 2016/2248, consolidated version at 1 Janua
 Yield: interest on monetary-policy securities over their average stock, and monetary-income sharing balances, from the Banque de France’s annual reports.
 Country comparison: ECB, government finance statistics (debt by residual maturity, debt held by the national central bank).
 The income the Eurosystem earns on banknotes and unremunerated reserves is left out.
-This calculation was subjected to external critical review, which led to rewording the result (a shift of the whole curve, dated end-2022) and to checking, in the accounts, the effect of redistribution among central banks.
+A counter-analysis of this calculation, carried out by a language model and arbitrated in writing, led to rewording the result (a shift of the whole yield curve rather than a rise in ECB rates; end-2022 rather than the peak) and to checking, in the accounts, the effect of sharing monetary income among central banks.
 Reconciliation with Pallotti et al.
 Done on the annual-average version of the calculation (€143.2bn): the reconciliation narrows the initial gap with Pallotti et al. by about 77%; about 1.9 points of GDP remain to be reconciled, that is 13% of their estimate, not of the gap.
 Mechanical allocation of the erosion by end-2020 holdings, which does not identify the ultimate incidence
@@ -259,7 +259,7 @@ Bonds change hands over the years, and the erosion, computed on flows, is spread
 The direct holder is not necessarily the one who ultimately loses: an insurer has nominal liabilities to its policyholders, a bank has deposits.
 The figures on this page come from a reproducible calculation by the author, whose extract is archived with its checksums; the script that writes the page checks the main numerical statements and stops if their conditions no longer hold.
 Several published values are transcribed in that calculation with their source: the indexation charge on an accrual basis, the annual OAT and BTF yields and the break-even inflation rates published by the Agence France Trésor, and the inflation forecasts of the Banque de France and the Commission.
-Before the page was written, the calculation was subjected to external critical review, which led to revisions to the timing of prices, the construction of the range and the treatment of inflation-linked bonds.
+Before the page was written, other counter-analyses of the calculation, of the same kind, led to revisions to the timing of prices, the construction of the range and the treatment of inflation-linked bonds.
 Method shared by the debt pages: indicators and checks
 The same word does not always name the same quantity from one page to the next.
 The table gives the key reference points; the section on where the figures come from, on each page, details its series and scopes.
@@ -300,7 +300,8 @@ Documentary checking.
 Values taken from a document (Cour des comptes report, budget act, Banque de France or Agence France Trésor publication, study) are transcribed with the source the page cites; a study’s figures are reproduced as it publishes them, remain attributed to it and are kept apart from the recalculations made for these pages.
 Editorial judgement.
 The choice of periods, presentation thresholds, comparisons and words is the author’s.
-Calculations check the consequences of these choices, not their relevance: they are reviewed, independent external reviews are reported where they are documented, and they are stated as such where they matter (a presentation threshold is not a result).
+Calculations check the consequences of these choices, not their relevance: the choices themselves are reviewed, and stated as choices where they matter (a presentation threshold is not a result).
+The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
@@ -316,7 +317,7 @@ A lasting one-percentage-point rise in rates: how much extra interest in the fir
 At end-2022, had the whole yield curve risen by one point, the first-year interest bill of the government and the Banque de France together would have risen 2.8 times as much as that of market debt alone; the gap has narrowed since, without closing.
 Reading caveat.
 Scenario: +1 point across the whole curve, constant stock; Banque de France holdings at the ECB reference rate.
-Not a forecast, not a series of recorded spending, nor the cost of QE.
+Not a forecast, not a series of recorded spending, not the cost of QE.
 AFT (monthly bulletins, line by line), Banque de France (Webstat), ECB; Decision (EU) 2016/2248; author’s calculation
 Download PNG
 SVG
@@ -343,9 +344,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-Not a forecast, not a series of recorded spending, not the cost of QE.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 46 phrase(s)
 Cumulative curve, from 2021 to 2066, of the real-value erosion of the payments promised on France's end-2020 fixed-rate marketable government debt, solid until 2023 then dashed, the price gap being assumed to persist: €30bn in 2020 euros by end-2023, 83 by end-2027, about 55%, 150.8 in total; a vertical bar at the final point shows the range depending on the starting forecast, €144bn to €172bn.
 Two monthly lines, from March 2015 to June 2026, of the first-year rise in the interest bill if the whole yield curve shifted up permanently by one point: for the government and the Banque de France taken together, €7.6bn at end-2022 and 7.3 in June 2026; for the government's market debt alone, 2.75 at end-2022 and 3.6 in June 2026.
 Cover — ANTHROPY – A Big History of Civilization's Hidden Costs

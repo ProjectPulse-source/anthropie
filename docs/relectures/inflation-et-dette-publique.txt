@@ -1,4 +1,4 @@
-# relu le 2026-11-18 ; texte servi de /inflation-et-dette-publique/, build de b191128c + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /inflation-et-dette-publique/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’inflation a-t-elle vraiment allégé la dette française ?
 L’État a-t-il gagné 150 milliards grâce à l’inflation ?
@@ -256,7 +256,7 @@ Règle du revenu mis en commun : décision (UE) 2016/2248, version consolidée a
 Rendement : intérêts des titres de politique monétaire rapportés à leur encours moyen, et soldes de partage du revenu monétaire, dans les rapports annuels de la Banque de France.
 Comparaison entre pays : BCE, statistiques de finances publiques (dette par maturité résiduelle, dette détenue par la banque centrale nationale).
 Le revenu que l’Eurosystème tire des billets et des réserves non rémunérées reste hors mesure.
-Ce calcul a été soumis à une contre-expertise externe, qui a fait corriger la formulation du résultat (déplacement de toute la courbe, date de fin 2022) et vérifier, dans les comptes, l’effet de la redistribution entre banques centrales.
+Une contre-analyse de ce calcul, réalisée par un modèle de langage et arbitrée par écrit, a fait corriger la formulation du résultat (un déplacement de toute la courbe des taux, et non une hausse des taux de la BCE ; la fin de 2022, et non le point haut) et vérifier, dans les comptes, l’effet du partage du revenu monétaire entre banques centrales.
 Rapprochement avec Pallotti et al.
 Fait sur la version du calcul en moyennes annuelles (143,2 milliards) : le rapprochement réduit d’environ 77 % l’écart initial avec Pallotti et al. ; il reste environ 1,9 point de PIB à réconcilier, soit 13 % du montant qu’ils estiment, et non de l’écart.
 Allocation mécanique de l’érosion selon la structure de détention de fin 2020, qui n’identifie pas l’incidence finale
@@ -266,7 +266,7 @@ Les titres changent de mains au fil des années, et l’érosion, calculée sur 
 Le porteur direct n’est pas forcément le perdant final : un assureur a lui-même des engagements nominaux envers ses assurés, une banque des dépôts.
 Les chiffres de cette page viennent d’un calcul de l’auteur, reproductible, dont l’extrait est archivé avec ses empreintes ; le script qui écrit la page vérifie les principales affirmations chiffrées et s’arrête si leurs conditions ne sont plus remplies.
 Plusieurs valeurs publiées sont transcrites dans ce calcul avec leur source : la charge d’indexation en droits constatés, les taux annuels des OAT et des BTF et les points morts d’inflation publiés par l’Agence France Trésor, et les prévisions d’inflation de la Banque de France et de la Commission.
-Avant l’écriture, le calcul a été soumis à des contre-expertises externes, qui ont fait changer le calendrier des prix, la construction de la plage et le traitement des titres indexés.
+Avant l’écriture de la page, d’autres contre-analyses du calcul, de même nature, ont fait changer le calendrier des prix, la construction de la plage et le traitement des titres indexés.
 Méthode commune au dossier : indicateurs et vérifications
 Le même mot ne désigne pas toujours la même grandeur d’une page du dossier à l’autre.
 Le tableau donne les principaux repères ; la section « D’où viennent ces chiffres » de chaque page précise ses séries et ses périmètres.
@@ -307,7 +307,8 @@ La confrontation documentaire.
 Les valeurs tirées d’un document (rapport de la Cour des comptes, loi de finances, publication de la Banque de France ou de l’Agence France Trésor, étude) sont transcrites avec la source que cite la page ; celles d’une étude sont reprises telles qu’elle les publie, lui restent attribuées et sont distinguées des recalculs du dossier.
 Le jugement éditorial.
 Le choix des périodes, des seuils de présentation, des comparaisons et des mots revient à l’auteur.
-Le calcul contrôle les conséquences de ces choix, non leur pertinence : ils sont relus, les contre-expertises externes sont signalées là où elles sont documentées, et ils sont dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+Le calcul contrôle les conséquences de ces choix, non leur pertinence : ces choix sont relus, et dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+La page a aussi été soumise à des vérifications contradictoires : des contre-analyses réalisées par des modèles de langage, arbitrées par écrit point par point avec retour aux sources, et non une évaluation par des pairs.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
@@ -349,7 +350,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 46 phrase(s)
 Courbe cumulée, de 2021 à 2066, de l'érosion réelle des paiements promis sur la dette de l'État à taux fixe de fin 2020, en trait plein jusqu'en 2023 puis en pointillé, l'écart de prix étant supposé persister : 30 milliards d'euros de 2020 fin 2023, 83 fin 2027, soit environ 55 %, 150,8 au total ; un trait vertical au point final indique la plage selon la prévision de départ, de 144 à 172 milliards.
 Deux courbes mensuelles, de mars 2015 à juin 2026, de la hausse de la charge d'intérêts la première année si toute la courbe des taux augmentait durablement d'un point : pour l'ensemble État + Banque de France, 7,6 milliards d'euros fin 2022 et 7,3 en juin 2026 ; pour la seule dette de marché de l'État, 2,75 fin 2022 et 3,6 en juin 2026.
 Couverture — Dette Publique : Qui paie vraiment ?

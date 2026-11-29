@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/can-public-debt-come-down/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/can-public-debt-come-down/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can public debt come down?
 Yes.
@@ -530,7 +530,8 @@ Documentary checking.
 Values taken from a document (Cour des comptes report, budget act, Banque de France or Agence France Trésor publication, study) are transcribed with the source the page cites; a study’s figures are reproduced as it publishes them, remain attributed to it and are kept apart from the recalculations made for these pages.
 Editorial judgement.
 The choice of periods, presentation thresholds, comparisons and words is the author’s.
-Calculations check the consequences of these choices, not their relevance: they are reviewed, independent external reviews are reported where they are documented, and they are stated as such where they matter (a presentation threshold is not a result).
+Calculations check the consequences of these choices, not their relevance: the choices themselves are reviewed, and stated as choices where they matter (a presentation threshold is not a result).
+The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
@@ -546,7 +547,7 @@ Seven countries with debt above 90% of GDP at end-2015: what moved their ratio i
 Among countries that started from debt at least as high, the interest-growth effect pulled the ratio down everywhere; where the ratio fell markedly, it weighed about twice as much as primary surpluses.
 Reading caveat.
 Greece, Cyprus and Portugal received official financing (2010-2018).
-An accounting comparison: it attributes the fall to no policy.
+An accounting comparison: it does not attribute the fall to any policy.
 Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
 Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025; countries sorted by change in the debt ratio
 Download PNG
@@ -590,9 +591,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-An accounting comparison: it does not attribute the fall to any policy.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 186 phrase(s)
 For each of the last three decades, four bars: the interest-growth effect, the primary balance, other adjustments, and the change in the debt ratio, their sum.
 Over the last decade, interest and growth pull the ratio down, but primary deficits push it up by more.
 For each country in the group, four bars: the interest-growth effect, the primary balance, other adjustments, and the change in the debt ratio, their sum.

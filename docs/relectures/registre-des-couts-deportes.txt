@@ -1,7 +1,7 @@
-# relu le 2026-11-16 ; texte servi de /registre-des-couts-deportes/, build de 0df5100 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /registre-des-couts-deportes/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Le Registre des coûts déportés
-Page mise à jour le 1er novembre 2026
+Page mise à jour le 16 novembre 2026
 Le Registre des coûts déportés est l’appareil documentaire du livre ANTHROPIE – Ordre ici.
 Dette ailleurs (2025) : le livre raconte l’histoire longue en 168 jalons, des premiers outils de pierre (≈ −3,3 millions d’années) aux algorithmes contemporains, et le Registre pose à chacun les deux mêmes questions : quel ordre cette innovation a-t-elle créé, et quelle dette a-t-elle déportée — vers d’autres lieux, d’autres temps ou d’autres groupes sociaux ?
 La version en ligne, ci-dessous, est en consultation libre ; elle compte les 168 jalons du livre.
@@ -1620,7 +1620,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 4 phrase(s)
 ANTHROPIE – Ordre ici.
 Dette ailleurs
 Couverture — ANTHROPIE – Ordre ici.

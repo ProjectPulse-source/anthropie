@@ -1,4 +1,4 @@
-# relu le 2026-11-13 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/, build de e0812dd + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can cope with an unexpected expense?
 Is being unable to face an unexpected expense a matter of poverty?
@@ -6,6 +6,9 @@ Only in part.
 In France, in 2025, 65.9% of people below the poverty threshold are in this situation, and 21.6% above it.
 But above the threshold, situations differ sharply by household composition: 46.9% of people in single-parent households could not face an unexpected expense, against 18.6% of people in two-adult households with one child.
 Page updated 13 November 2026
+28.8% of people in France live in a household that says it could not meet an unexpected expense of €1,000 from its own resources, in 2025.
+65.9% of people below the poverty threshold could not face the expense, against 21.6% of those above it, in 2025.
+46.9% of people in single-parent households could not face the expense, against 18.6% of those in two-adult households with one child, in both cases above the poverty threshold, in 2025: a gap between two groups, which does not measure what would happen if a household went from two adults to one.
 ↓ Charts, data and citations to reuseReuse this page
 Data last updated 26 October 2026 Eurostat, EU-SILC survey, dataset ilc_mdes04: France (series since 2004) and the EU-27 (since 2010); gaps studied from 2015 to 2025.
 Download: CSV · JSON
@@ -86,7 +89,7 @@ Amount asked in the survey: Insee, press release of 31 January 2025 launching th
 154; poverty threshold for a single person: Eurostat, dataset ilc_li01, retrieved by the script.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, vintage and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
 Unexpected expense: being above the poverty threshold is not enough (France, 2025)
 In France, in 2025, above the poverty threshold, 46.9% of people in households of one adult with one or more children could not, according to their household, face an unexpected expense of €1,000, against 18.6% of people in two-adult households with one child.
 Being above the poverty threshold therefore does not guarantee being able to absorb an unexpected expense; this gap reflects an association, not a measured effect of household composition.
@@ -120,7 +123,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 40 phrase(s)
 Horizontal bars, France 2025, share of people whose household says it could not face an unexpected expense of €1,000, by the type of household they live in.
 Above the poverty threshold: two adults without children 14.0%, one adult without children 23.4%, two adults with one child 18.6%, one adult with one or more children 46.9%.
 Below the threshold, in the same order: 50.1%, 58.4%, 71.9% and 77.0%.
