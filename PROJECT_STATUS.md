@@ -1,5 +1,41 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-30 — Relectures ciblées : 27 pages relues et attestées ; veille du PLF corrigée ; plafond du DILICO retiré
+
+- **Objet** : les phrases servies changées depuis leur instantané, signalées par les tickets « Relecture ciblée » et
+  restées sans responsable (lot `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\relectures-ciblees-2911`,
+  commande `/relectures-ciblees`). Relevé du 29/11 : 137 textes nouveaux, 36 valeurs seules, 11 dates de page.
+- **Veille du PLF (`25fdbdf0`, `fbd2ede3`, poussés le 30/11)** : au passage du 29/11 à 20 h 30, la veille a compté « lue,
+  sans le projet de loi de finances » un morceau du compte rendu du Sénat du 28/11 (articles 31 à 37, « (À suivre) »,
+  sans intitulé de point), et daté l'état au 28/11 sans les votes des articles 34 (adopté modifié), 35 (supprimé) et 36
+  (réécrit). Corrigé : une page publiée par morceaux n'est plus lue et les séances suivantes attendent ; un article suivi
+  hors de tout point bloque la séance. Le commit de la veille est annulé (état au 27/11, exact à sa date). Les séances des
+  28 et 29/11 entreront à la publication complète de leurs comptes rendus (première partie adoptée le 29/11, scrutin
+  n° 209 : 194 voix contre 119).
+- **PLF (Budget 2027, collectivités ; `2976abc2`)** : état vérifié aux sources officielles. La fin de la première
+  partie était donnée « le 28 novembre », alors que l'ordre du jour disait « 28 et, éventuellement, 29 » : corrigé au
+  registre, avec la citation mot pour mot, et au générateur. Le relatif « dont » rattachait la suppression proposée au
+  texte initial ; une phrase d'état écrite à la main a été rendue neutre (« écrêtement envisagé »), et la date d'examen
+  mise en forme neutre. Points réservés depuis le 19/11 : le participe, « sa », l'épargne brute et « article 84 ».
+- **DILICO (`76095530`)** : la fiche par commune citait comme droit actuel la version d'origine de l'article 186 de la
+  loi de finances pour 2025, qui limitait chaque reversement au produit de la contribution de l'année ; ces mots ne
+  figurent plus dans la version en vigueur depuis le 21/02/2026 (Légifrance, lue le 30/11). Citation, lien et page
+  corrigés, montants inchangés ; la condition ajoutée le 29/11 sur la foi de l'ancienne version est retirée avant toute
+  publication. Relevé par la vérification contradictoire du dossier du lot (réponse du 30/11, arbitrée dans le lot).
+- **Repères (`9f249e72`)** : aucun écart de fond. Corrigés : un accord (« was »), Cigéo daté au 29/11 après
+  vérification du Journal officiel, la ponctuation et l'unité du solaire.
+- **Méthode (`16f532c8`)** :
+  - gabarit des pages dette : la nature des vérifications contradictoires est dite, et le « they » anglais n'est plus
+    ambigu ;
+  - inflation : phrases précisées ;
+  - Machiavel : provenance de la grille ;
+  - pouvoirs : « l'équipe de rédaction » était inexact ; la lecture est faite par un modèle de langage, sous la
+    responsabilité de l'auteur, et le classement reste exploratoire ;
+  - professeurs : quatre contre-analyses et non trois, exception du bouclage 2023-2024, phrase sans verbe, formule des
+    gardes ; garde rendue stricte (`> 30`).
+- **Attestation (`c7ce07fc`)** : 29 instantanés (« Formules du débat » compris, touchée par le gabarit), build CI ;
+  Budget 2027 (FR, EN) réattestés le 30/11 ; contrôles 0 ; `check-relecture` : 0 page signalée.
+
 ## 2026-11-29 — Fiche AWP-04 étoffée (FR, EN) après deux vérifications contradictoires ; AWP-06 et AWP-07 retouchés
 
 - AWP-04 : architecture réduire / déplacer / engendrer ; empreinte lue dans le jeu Insee (`empreinte-val`, `date_suit`),
