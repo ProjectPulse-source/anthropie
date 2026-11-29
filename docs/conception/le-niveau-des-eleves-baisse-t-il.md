@@ -203,7 +203,7 @@ sur la branche A' du pilote.
 
 ### Corrections du 27/11/2026 au soir (points laissés à l'auteur, tranchés par délégation ; contre-analyse « Arbitrage-05 »)
 
-Décisions et motifs : `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\niveau-depp-2026\A_ARBITRER.md` (dépôt de
+Décisions et motifs : `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\_ARCHIVE\niveau-depp-2026\A_ARBITRER.md` (dépôt de
 pilotage), section « Décisions du 27/11 au soir » ; arbitrage de la pièce externe : `ARBITRAGE_05_2026-11-27.md`.
 
 - **Sources relues** : NI 16-35, p. 2 et 3 (TIMSS Advanced : facteurs cités à la lettre ; 463 → 466 sans les redoublants) ;
@@ -258,7 +258,8 @@ pilotage), section « Décisions du 27/11 au soir » ; arbitrage de la pièce ex
 
 ### Reprise du 27/11/2026 (`/reprise-ressource niveau-depp-2026`, mode préparer)
 
-Dossier : `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\niveau-depp-2026\` du dépôt de pilotage (`LOT.md`).
+Dossier : `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\_ARCHIVE\niveau-depp-2026\` du dépôt de pilotage
+(`LOT.md` ; lot clos le 28/11, rangé le 29/11/2026).
 
 - **Relecture des sources** : fait, trois relecteurs neufs, consigne scellée, sans le verdict du 19/11 (`SOURCES\`,
   `SYNTHESE.md` : 44 écarts, chacun avec son sort). Deux P0 de généralisation retrouvés par deux relecteurs ; CEDRE
