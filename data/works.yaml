@@ -27,6 +27,10 @@ meta:
   total_works: 44
   source_registry: "registre_soumissions_v73.xlsx"
   changelog:
+    v1_28: |
+      AWP-07 version 2 (FR 10.5281/zenodo.24650321, EN 24650322 ; concepts 21200285 / 21200287 inchangés),
+      publiée le 2026-11-29 : boucle en machine à états conditionnelle, protocole, P6 conditionnelle, trois cas.
+      Même œuvre : total_works inchangé.
     v1_27: |
       AWP-02 version 1.2 (FR 10.5281/zenodo.24368734, EN 24368735) et AWP-03 version 1.1 (FR 24368736, EN 24368737),
       publiées le 2026-11-19 : sources et références corrigées après relecture complète et contre-expertise
@@ -443,8 +447,8 @@ works:
     jel_codes_fr: [B41, B52, D62, Q57]
     jel_codes_en: [B41, B52, D62, Q57]
     deposits:
-      zenodo_fr: { doi: "10.5281/zenodo.21200286", url: "https://doi.org/10.5281/zenodo.21200286", status: published, date: "2026-07-05" }
-      zenodo_en: { doi: "10.5281/zenodo.21200288", url: "https://doi.org/10.5281/zenodo.21200288", status: published, date: "2026-07-05" }
+      zenodo_fr: { doi: "10.5281/zenodo.24650321", url: "https://doi.org/10.5281/zenodo.24650321", status: published, date: "2026-11-29", version: "2", concept_doi: "10.5281/zenodo.21200285", previous_doi: "10.5281/zenodo.21200286" }  # v1 : 21200286 (2026-07-05)
+      zenodo_en: { doi: "10.5281/zenodo.24650322", url: "https://doi.org/10.5281/zenodo.24650322", status: published, date: "2026-11-29", version: "2", concept_doi: "10.5281/zenodo.21200287", previous_doi: "10.5281/zenodo.21200288" }  # v1 : 21200288 (2026-07-05)
       ssrn_en: { status: planned }
       mpra_en: { item_id: "130468", url: "https://mpra.ub.uni-muenchen.de/id/eprint/130468", status: in_review, deposit_date: "2026-08-12" }  # dépôt TEST espacé (décision auteur 12/08) — sonde si le blocage referee du 04/08 vise le lot d'avril ou le compte ; contrôle J+14 au calendrier
     site_pages:

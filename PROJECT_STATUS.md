@@ -1,5 +1,18 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-29 — AWP-07 version 2 publiée sur Zenodo (FR 10.5281/zenodo.24650321, EN 24650322) ; site aligné
+
+- Décision de l'auteur (29/11) : dépôt sans attendre le retour de Bob Jessop ; rien de sa correspondance privée dans le
+  papier (remerciement, citation de son courriel sur Polanyi, « signalé par » retirés) ; ses textes publiés restent cités.
+  P6 devenue proposition conditionnelle (révision du 30/10). Dépôt : `WORKING PAPERS/AWP-07/REVISION_V2/39_DEPOT_V2/`.
+- Fiches `/awp/awp-07/` FR/EN réécrites sur la v2 (elles résumaient la v1 : retour présumé, transmutation donnée pour
+  explication de la non-imputation, « deux corollaires », amiante codé selon la v1) ; DOI, enregistrement, PDF,
+  traduction. Page de la boucle : DOI de version, plus de renvoi à une révision en cours (journal, `lastmod`).
+  `llms.txt`, `works.yaml` (v1_28), `zenodo_audit_complet.py` ; historique des dates de fond de la page de la boucle
+  complété du 13/11 (ancien `lastmod`, date de son entrée de journal).
+- Contrôles : build, `typo_build` 0, `check-all --ci` 0, `check-fiches-registre` 0, audit Zenodo 0 bloquant sur
+  19 records (verbatim canonique ajouté aux deux descriptions, métadonnées seules). Reste : Wikidata (item Q140446195).
+
 ## 2026-11-29 — Figure de la boucle anthropique : V3-C en production (FR, EN, ordinateur et téléphone) — poussée (`dc018136`), servie et attestée (20 figures identiques aux fichiers locaux ; liste du téléphone présente sur les trois pages)
 
 - Conception arbitrée en cinq tours (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-2*_Boucle*_arbitrage.md`) :

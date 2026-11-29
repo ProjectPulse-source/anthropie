@@ -4,14 +4,15 @@ og_image: "images/og-notion-boucle.jpg"
 og_image_alt: "Carte de partage : « La boucle anthropique » et son schéma"
 description: "La boucle anthropique suit, en cinq états conditionnels, ce que devient un coût déplacé : déplacement, accumulation, saturation, retour, bifurcation. Elle prolonge le cost-shifting de K. William Kapp et se distingue de la néguanthropie de Bernard Stiegler."
 date: 2026-07-24
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 journal:  # révisions qui changent la lecture de la page
+  - {date: 2026-11-29, texte: "AWP-07 version 2 déposée : la page cite son DOI de version et ne renvoie plus à une révision en cours."}
   - {date: 2026-11-13, texte: "Relecture des sources : la page dit suivre la version révisée d'AWP-07 ; AWP-08 cité exactement (transférer plutôt qu'absorber) ; dette à 115,7 % du PIB fin 2025, patrimoine net des administrations, croissance et intérêts de 2017 à 2025 ; émissions et empreinte lues comme un écart compatible, non comme une mesure ; amiante : autre tour non établi."}
 date_suit: [dette_dynamique]  # encart « Sur la durée, et de près » du bouton Dette (partials/figures/boucle-dette-echelles.html)
 og_title: "Qu'est-ce que la boucle anthropique ? — définition et sources — S. Lalut"
 faq:
   - question: "Qu'est-ce que la boucle anthropique ?"
-    answer: "La boucle anthropique suit, en cinq états conditionnels, ce que devient le désordre qu'un système social fait supporter ailleurs : déplacement vers un réceptacle (E1), accumulation (E2), saturation (E3), retour possible vers le système émetteur (E4), bifurcation (E5) — nouveau déplacement, reconfiguration ou effondrement partiel. Après le déplacement, aucun passage n'est obligé. Elle est formalisée par l'économiste Stéphane Lalut dans AWP-07 (2026&nbsp;; version de juillet 2026 sous le DOI 10.5281/zenodo.21200286, que la page suit dans sa révision en cours). Quand une itération s'achève par un nouveau déplacement, le trajet ne revient pas à son point de départ : c'est une spirale."
+    answer: "La boucle anthropique suit, en cinq états conditionnels, ce que devient le désordre qu'un système social fait supporter ailleurs : déplacement vers un réceptacle (E1), accumulation (E2), saturation (E3), retour possible vers le système émetteur (E4), bifurcation (E5) — nouveau déplacement, reconfiguration ou effondrement partiel. Après le déplacement, aucun passage n'est obligé. Elle est formalisée par l'économiste Stéphane Lalut dans AWP-07 (2026&nbsp;; version 2, novembre 2026, DOI 10.5281/zenodo.24650321). Quand une itération s'achève par un nouveau déplacement, le trajet ne revient pas à son point de départ : c'est une spirale."
   - question: "Qu'est-ce que la néguanthropie chez Bernard Stiegler ?"
     answer: "Chez Bernard Stiegler, l'anthropie désigne l'entropie d'origine humaine — la part de désordre que les activités humaines produisent — et la néguanthropie ce qui la combat : les savoirs, les soins, les bifurcations capables de produire localement de la néguentropie. C'est une grammaire de quantités : produire moins d'anthropie, plus de néguanthropie."
   - question: "L'anthropie de Stéphane Lalut est-elle la même chose que l'anthropie de Bernard Stiegler ?"
@@ -40,7 +41,7 @@ onglet:  # barre du dossier de son bloc (partials/barre-bloc.html, posée par le
   court: "Boucle"
 ---
 
-La boucle anthropique est formalisée par l'économiste Stéphane Lalut dans le working paper [AWP-07](/awp/awp-07/) (2026&nbsp;; la page suit sa version révisée, non encore déposée, et la version déposée en juillet 2026 en diffère sur plusieurs points, dont le caractère automatique de l'accumulation), en dialogue explicite avec le *cost-shifting* (le report des coûts sur des tiers) de K.&nbsp;William Kapp, la bioéconomie de Nicholas Georgescu-Roegen et la néguanthropie de Bernard Stiegler.
+La boucle anthropique est formalisée par l'économiste Stéphane Lalut dans le working paper [AWP-07](/awp/awp-07/) (version&nbsp;2, novembre 2026, qui rend conditionnels l'accumulation, la saturation et le retour), en dialogue explicite avec le *cost-shifting* (le report des coûts sur des tiers) de K.&nbsp;William Kapp, la bioéconomie de Nicholas Georgescu-Roegen et la néguanthropie de Bernard Stiegler.
 
 ## Les cinq moments de la boucle
 
@@ -92,7 +93,7 @@ La formalisation — neuf définitions, cinq états, trois conditions, quatre fo
 
 ## Pour aller plus loin
 
-- [AWP-07 — *La boucle anthropique&nbsp;: déplacement, saturation, retour*](/awp/awp-07/) — le working paper qui formalise l'appareil (version de juillet 2026, DOI&nbsp;: 10.5281/zenodo.21200286, PDF en accès libre&nbsp;; la page suit sa révision en cours).
+- [AWP-07 — *La boucle anthropique&nbsp;: déplacement, saturation, retour*](/awp/awp-07/) — le working paper qui formalise l'appareil (version&nbsp;2, novembre 2026, DOI&nbsp;: 10.5281/zenodo.24650321, PDF en accès libre).
 - [Qu'est-ce que l'anthropie&nbsp;?](/quest-ce-que-lanthropie/) — le concept général et ses distinctions (entropie, Anthropocène, principe anthropique, anthropologie).
 - Le livre [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) (2025, 630 p.) — le cadre complet, dont AWP-07 formalise la boucle.
 

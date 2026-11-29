@@ -80,7 +80,7 @@ AWPS = [
     {"label": "AWP-04", "source": "fr", "records": {"fr": "19269244", "en": "19439921"}},
     {"label": "AWP-05", "source": "fr", "records": {"fr": "19269487", "en": "19440866"}},
     {"label": "AWP-06", "source": "fr", "records": {"fr": "20025421", "en": "20077993"}},
-    {"label": "AWP-07", "source": "fr", "records": {"fr": "21200286", "en": "21200288"}},
+    {"label": "AWP-07", "source": "fr", "records": {"fr": "24650321", "en": "24650322"}},  # v2 (29/11/2026)
     {"label": "AWP-08", "source": "fr", "records": {"fr": "24364809", "en": "24364810"}},
     # AWP-09 : FR et EN publies le 2026-10-04 (EN = traduction, isDerivedFrom FR).
     {"label": "AWP-09", "source": "fr", "records": {"fr": "23143030", "en": "23145963"}},

@@ -5,14 +5,15 @@ og_image_alt: "Share card: “The anthropic loop” and its diagram"
 url: /en/anthropic-loop/
 description: "The anthropic loop follows, through five conditional states, what becomes of a displaced cost: displacement, accumulation, saturation, return, bifurcation. It extends K. William Kapp's cost-shifting and is distinct from Bernard Stiegler's neganthropy — and from the AI company Anthropic."
 date: 2026-07-24
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 journal:  # révisions qui changent la lecture de la page
+  - {date: 2026-11-29, texte: "AWP-07 version 2 deposited: the page cites its version DOI and no longer refers to a revision under way."}
   - {date: 2026-11-13, texte: "Source check: the page states that it follows the revised version of AWP-07; AWP-08 quoted exactly (transfer rather than absorb); debt at 115.7% of GDP at end-2025, general government net worth, growth and interest 2017-2025; emissions and footprint read as a consistent gap, not a measure; asbestos: no further turn established."}
 date_suit: [dette_dynamique]  # “Over time, and up close” box of the Debt button (partials/figures/boucle-dette-echelles.html)
 og_title: "What is the anthropic loop? — definition, origins and sources — S. Lalut"
 faq:
   - question: "What is the anthropic loop?"
-    answer: "The anthropic loop follows, through five conditional states, what becomes of the disorder a social system makes others bear: displacement toward a receptacle (E1), accumulation (E2), saturation (E3), a possible return toward the emitting system (E4), bifurcation (E5) — new displacement, reconfiguration or partial collapse. After displacement, no passage is compulsory. It is formalised by economist Stéphane Lalut in AWP-07 (2026; July 2026 version under DOI 10.5281/zenodo.21200288, which the page follows in its revision under way). When an iteration ends in a new displacement, the path does not return to its starting point: it is a spiral."
+    answer: "The anthropic loop follows, through five conditional states, what becomes of the disorder a social system makes others bear: displacement toward a receptacle (E1), accumulation (E2), saturation (E3), a possible return toward the emitting system (E4), bifurcation (E5) — new displacement, reconfiguration or partial collapse. After displacement, no passage is compulsory. It is formalised by economist Stéphane Lalut in AWP-07 (2026; version 2, November 2026, DOI 10.5281/zenodo.24650322). When an iteration ends in a new displacement, the path does not return to its starting point: it is a spiral."
   - question: "Is the anthropic loop related to Anthropic, the AI company?"
     answer: "No. Anthropic is an American artificial-intelligence company, and its engineering vocabulary (agent loops, 'loop engineering') is unrelated. The anthropic loop is a social-science concept: the cycle through which social systems displace disorder, saturate their receptacles and face its return. Only the Greek root ánthrōpos is shared."
   - question: "What is the link between the anthropic loop and K. William Kapp's cost-shifting?"
@@ -43,7 +44,7 @@ onglet:  # barre du dossier de son bloc (partials/barre-bloc.html, posée par le
   court: "Loop"
 ---
 
-The anthropic loop is formalised by economist Stéphane Lalut in the working paper [AWP-07](/en/awp/awp-07/) (2026; the page follows its revised version, not yet deposited, and the version deposited in July 2026 differs from it on several points, including whether accumulation is automatic), in explicit dialogue with K. William Kapp's *cost-shifting* (shifting costs onto third parties), Nicholas Georgescu-Roegen's bioeconomics and Bernard Stiegler's neganthropy.
+The anthropic loop is formalised by economist Stéphane Lalut in the working paper [AWP-07](/en/awp/awp-07/) (version 2, November 2026, which makes accumulation, saturation and return conditional), in explicit dialogue with K. William Kapp's *cost-shifting* (shifting costs onto third parties), Nicholas Georgescu-Roegen's bioeconomics and Bernard Stiegler's neganthropy.
 
 ## The five moments of the loop
 
@@ -95,6 +96,6 @@ The formalisation — nine definitions, five states, three conditions, four form
 
 ## Further reading
 
-- [AWP-07 — *The Anthropic Loop*](/en/awp/awp-07/) — the working paper that formalises the apparatus (July 2026 version, DOI: 10.5281/zenodo.21200288, open-access PDF; the page follows its revision under way).
+- [AWP-07 — *The Anthropic Loop*](/en/awp/awp-07/) — the working paper that formalises the apparatus (version 2, November 2026, DOI: 10.5281/zenodo.24650322, open-access PDF).
 - [What is anthropy?](/en/quest-ce-que-lanthropie/) — the general concept and its distinctions (entropy, Anthropocene, anthropic principle, anthropology, Anthropic).
 - The book [*ANTHROPY – A Big History of Civilization's Hidden Costs*](/en/livres/anthropie-ordre-ici-dette-ailleurs/) (2026, 644 p.) — the complete framework, whose loop AWP-07 formalises.
