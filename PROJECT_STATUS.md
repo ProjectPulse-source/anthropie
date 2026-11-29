@@ -11,7 +11,9 @@
   `llms.txt`, `works.yaml` (v1_28), `zenodo_audit_complet.py` ; historique des dates de fond de la page de la boucle
   complété du 13/11 (ancien `lastmod`, date de son entrée de journal).
 - Contrôles : build, `typo_build` 0, `check-all --ci` 0, `check-fiches-registre` 0, audit Zenodo 0 bloquant sur
-  19 records (verbatim canonique ajouté aux deux descriptions, métadonnées seules). Reste : Wikidata (item Q140446195).
+  19 records (verbatim canonique ajouté aux deux descriptions, métadonnées seules).
+- Wikidata : deux P953 (v2 FR et EN, avec P407) ajoutés à Q140446195, relus par l'API (révision 2576065660),
+  `check-wikidata-registre` OK ; dossier `Wikidata/Import_Wikidata_Laura_2026-11-29_AWP-07_v2/`.
 
 ## 2026-11-29 — Figure de la boucle anthropique : V3-C en production (FR, EN, ordinateur et téléphone) — poussée (`dc018136`), servie et attestée (20 figures identiques aux fichiers locaux ; liste du téléphone présente sur les trois pages)
 
