@@ -30,6 +30,8 @@ faq:
 pdf_url: "https://zenodo.org/records/24650321/files/AWP-07_boucle_anthropique.pdf"
 language: "fr"
 publication_date: "2026-07-05"
+version: "2"
+version_date: "2026-11-29"  # version affichee dans le bloc bibliographique (layouts/awp/single.html)
 translation:
   doi: "10.5281/zenodo.24650322"
   url: "/en/awp/awp-07/"

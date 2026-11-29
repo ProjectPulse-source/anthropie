@@ -85,6 +85,12 @@
             <dt>{{ if $isEn }}Published{{ else }}Publié{{ end }}</dt>
             <dd>{{ partial "date-affichee.html" (dict "t" .Date "fmt" ":date_long" "en" (eq .Lang "en")) }}</dd>
           </div>
+          {{- with .Params.version_date }}
+          <div>
+            <dt>Version</dt>
+            <dd>{{ $.Params.version }} — {{ partial "date-affichee.html" (dict "t" (time .) "fmt" ":date_long" "en" (eq $.Lang "en")) }}</dd>
+          </div>
+          {{- end }}
           <div>
             <dt>{{ if $isEn }}Language{{ else }}Langue{{ end }}</dt>
             <dd>{{ if and $isEn (eq .Params.text_language "fr") }}French (English summary below){{ else if $isEn }}English{{ else }}Français{{ end }}{{ with .Params.translation }} — <a href="{{ .url }}">{{ if $isEn }}FR{{ else }}EN{{ end }}</a>{{ end }}</dd>

@@ -2,14 +2,17 @@
 title: "Energy transition or entropic transfer?"
 awp_number: "AWP-04"
 date: 2026-04-06
-lastmod: 2026-11-18
+lastmod: 2026-11-29
 draft: false
+date_suit: ["empreinte_carbone"]  # valeurs d'empreinte affichees (raccourci empreinte-val)
+journal:  # revisions qui changent la lecture de la page
+  - {date: 2026-11-29, texte: "Page expanded after two rounds of adversarial checking: INSEE footprint data (1990-2025 series) and Insee Analyses No. 126; mining shares dated (IEA, 2023); Cigéo cost per the order of 30 March 2026; gap between two accounting measures not presented as proof of displacement; rebound effect distinguished from the return of disorder (AWP-07 v2); three assessment criteria."}
 outputs:
   - HTML
   - BibTeX
   - RIS
   - EndNote
-description: "Does the energy transition reduce disorder or merely displace it? This working paper examines anthropic mechanisms in contemporary energy policies: disorder displaced across space (from fossil fuels to mining) and across time (towards technological debt), masked by carbon accounting that ignores imports; the rebound effect, or disorder that returns."
+description: "Can the energy transition reduce some environmental harm while shifting other burdens elsewhere? This working paper brings together carbon accounting, mineral extraction, technological debt and the rebound effect to examine where and when the costs of the transition arise and who bears them, and proposes three criteria for assessing its results."
 doi_zenodo: "10.5281/zenodo.19439921"
 wikidata_qid: "Q139771992"  # same work item as the FR paper — feeds ScholarlyArticle sameAs
 url_zenodo: "https://zenodo.org/records/19439921"
@@ -18,9 +21,9 @@ jel_codes: ["Q42", "Q56", "O33"]
 keywords: ["energy transition", "anthropy", "entropic transfer", "mining", "rebound effect", "Jevons paradox"]
 faq:
   - question: "Does the energy transition reduce social entropy?"
-    answer: "The framework of anthropy suggests it displaces it more than it reduces it: mining externalised to the Global South, deferred technological waste, rebound effects on consumption."
+    answer: "The framework of anthropy does not deny the reductions achieved. It also asks what the transition shifts in space (extraction, refining), defers in time (waste, end of life) and generates (new uses), and what makes these costs more or less visible."
   - question: "What is the Jevons effect in this context?"
-    answer: "It is the extreme case of the rebound effect: part of an energy-efficiency gain is taken back by increased use, and when the take-back exceeds the gain, total consumption rises — an example of an anthropic boomerang effect where local order is built at the cost of global disorder."
+    answer: "It is the extreme case of the rebound effect: when increased use raises consumption above the level that would have prevailed without the efficiency gain. The working paper, in its March 2026 version, read it as a manifestation of returning disorder; version 2 of AWP-07 (November 2026) specifies that the rebound can add a new burden without being, on its own, the return of previously displaced disorder."
 pdf_url: "https://zenodo.org/records/19439921/files/AWP-04_Energy_Transition_or_Anthtopic_Transfer_EN.pdf"
 language: "en"
 publication_date: "2026-04-06"
@@ -36,24 +39,59 @@ related:
 related_book: "anthropie-ordre-ici-dette-ailleurs"
 ---
 
-Does the energy transition reduce disorder or merely displace it? This working paper examines anthropic mechanisms in contemporary energy policies.
+Can the energy transition reduce environmental harm while shifting other burdens elsewhere? Decarbonising electricity generation, electrifying transport and improving energy efficiency can bring substantial benefits. Yet benefits and costs do not necessarily arise in the same places or at the same time. Nor are those who benefit always those who bear the costs.
 
-## The paradox of transition
+Published in March 2026, this working paper applies [anthropy](/en/quest-ce-que-lanthropie/) — the hypothesis that social systems displace disorder rather than resolve it — to the energy transition. Mineral extraction, technological debt, the limitations of carbon accounting and the rebound effect have long been studied, often from different perspectives. The paper's contribution lies in bringing them together in a common analytical framework: where and when costs arise, who bears them, and what makes them more or less visible.
 
-The energy transition is typically presented as a reduction of disorder: fewer emissions, less pollution, less fossil-fuel dependence. The framework of anthropy proposes a different reading: the transition does not reduce disorder — it displaces it.
+## Reducing harm or shifting it elsewhere? {#reduire-ou-deplacer}
 
-The shift to renewable energies rests on massive mining extraction — lithium, cobalt, rare earths — located primarily in the Global South. Environmental disorder is not eliminated: it is spatially transferred, from centres of consumption to zones of extraction.
+The paper does not dispute the benefits of the energy transition. Rather, it asks under what conditions these benefits are achieved. A transition can reduce existing harm, shift other burdens elsewhere and generate additional costs, and these three processes can coexist. The paper acknowledges genuine technological advances, including the rapid expansion of solar power and falling battery costs, while leaving their overall balance of benefits and costs unresolved.
 
-## A double transfer, and a return
+| Intended benefit | Burden to examine | What may obscure it |
+|---|---|---|
+| Electric mobility | Mineral extraction and processing | Geographical distance and complex supply chains |
+| Low-carbon nuclear power | Long-term radioactive waste management | The time lag between benefits and costs |
+| Renewable energy generation | End-of-life management of equipment | A focus on the operational phase |
+| Greater energy efficiency | Increased demand | A focus on efficiency per unit alone |
 
-This text describes a double transfer, spatial and temporal, masked by carbon accounting that measures territorial emissions without counting imports; the rebound effect is the disorder that returns.
+This table provides an analytical framework rather than an overall assessment of these technologies.
 
-Externalised extraction transfers the environmental and social cost of "clean" energy production to territories and populations far from the beneficiaries. Lithium mines in Chile, cobalt operations in the Democratic Republic of the Congo produce the disorder that European solar panels and batteries render invisible.
+## Two ways of accounting for emissions {#deux-comptabilites}
 
-Deferred waste transfers costs temporally. Renewable infrastructures have limited lifespans — panels, batteries, turbines — and their recycling remains largely unresolved. Disorder is deferred to the decades ahead.
+The first measures the emissions of French resident units, the economic agents resident in France. The second, France's carbon footprint, estimates the emissions associated with domestic final demand, including investment, regardless of where goods and services are produced. According to INSEE, between {{< empreinte-val "annee_depart" >}} and {{< empreinte-val "annee" >}}, emissions from resident units fell by {{< empreinte-val "evol_emissions" >}}% and the carbon footprint by {{< empreinte-val "evol_empreinte" >}}%; emissions embodied in imports went from {{< empreinte-val "importee_depart" >}} to {{< empreinte-val "importee" >}} Mt, and their share of the footprint from {{< empreinte-val "part_importee_depart" >}}% to {{< empreinte-val "part_importee" >}}%.
 
-The rebound effect can constitute an anthropic boomerang effect: part of an energy-efficiency gain is taken back by increased use, and when the take-back exceeds the gain, total consumption rises (Jevons paradox). The efficiency gain then produces local order (less energy per unit) and global disorder (more total consumption).
+The reduction in emissions is real, but the composition of the footprint has changed. Trends also vary over time: according to the series published in October 2026, the footprint increased between 1990 and 2010, before declining at a rate close to that of emissions from resident units. Another INSEE study finds that, between 2010 and 2025, the footprint excluding households' direct emissions fell by 23% while domestic final demand rose by 18% in volume, mainly because products were decarbonised ([Insee Analyses No. 126](https://www.insee.fr/en/statistiques/9089562)). Not every improvement is a mere displacement.
 
-## Beyond binary opposition
+The original working paper treated the gap between the two measures as evidence of displacement. Differences between accounting measures do not, in themselves, establish that emissions have been displaced, or that the energy transition caused such displacement. An indicator can be accurate within its defined scope without capturing the phenomenon in its entirety: this is what the paper calls invisibilisation — not necessarily concealment, but the selection of what measuring instruments make visible. At the corporate level, the GHG Protocol's Scope 3 emissions illustrate the difficulty of measuring indirect emissions beyond the activities a company directly controls; the European Union's Carbon Border Adjustment Mechanism seeks, among other objectives, to address the risk of carbon leakage.
 
-The framework of anthropy does not oppose the energy transition. It proposes reading it differently: not as a solution to disorder, but as a reconfiguration of its transfer circuits. This reading makes it possible to ask the questions that the dominant narrative of transition tends to neutralise: where does the disorder that the transition claims to eliminate actually go?
+## Where are the costs of the transition borne? {#ou-sont-supportes-les-couts}
+
+Many clean energy technologies depend on minerals whose extraction and processing are geographically concentrated. In its *Energy Technology Perspectives 2023*, the International Energy Agency estimated that the Democratic Republic of the Congo accounted for 70% of global cobalt production, and China for 60% of rare earth extraction and 90% of refining. Between an electric car driven in Europe and the cobalt mines of Kolwezi lie thousands of kilometres, refining operations, contracts and subcontracting chains. This distance does not cancel the benefits of electrification, but it makes some of its material and human costs harder to perceive. A meaningful comparison must consider the entire life cycle, including the costs of conventional internal combustion engine vehicles, and innovation can reshape these dependencies, as cobalt-free lithium iron phosphate (LFP) batteries show.
+
+The paper compares this spatial dissociation with a historical precedent, the silver mines of Laurion, whose exploitation helped sustain Athenian democracy. The analogy illuminates a mechanism; it does not demonstrate it.
+
+## When will the costs of the transition be borne? {#quand-les-couts-seront-supportes}
+
+The paper identifies three areas of technological debt, understood here as costs and responsibilities extending into the future. The first concerns radioactive waste: under a French ministerial order of 30 March 2026, the reference industrial cost of the Cigéo deep geological repository was set at €33.36 billion at January 2025 prices, excluding the taxation applicable to the project, over a reference period of 151 years beginning in 2016. The second concerns renewable energy infrastructure: composite wind turbine blades, solar panels and batteries requiring end-of-life treatment. The third concerns digital technologies: electronic waste, equipment obsolescence and infrastructure replacement.
+
+Deferred material costs do not necessarily entail deferred financing. Making financial provision today can reduce the burden passed on to future generations, without eliminating the responsibilities and risks that may persist over the long term.
+
+## When greater efficiency increases demand {#gains-efficacite-usages}
+
+Improvements in energy efficiency do not always translate into equivalent energy savings. If greater efficiency stimulates demand, some of the expected savings may be offset: this is the [rebound effect](/en/rebound-effect/). When the resulting increase in demand raises consumption above the level that would have prevailed without the efficiency improvement, the outcome is known as the Jevons paradox. Larger lit areas or heavier vehicles may offset efficiency gains, although neither observation alone establishes the Jevons paradox.
+
+New uses of technology can also generate additional energy demand, independently of rebound effects: in its 2026 base case, the International Energy Agency projects that global data centre electricity consumption could rise from around 485 TWh in 2025 to 950 TWh in 2030. The working paper, in its March 2026 version, interpreted the rebound effect as a manifestation of returning disorder. Version 2 of [AWP-07](/en/awp/awp-07/), published in November 2026, refines this interpretation: a rebound effect can generate an additional burden without necessarily involving the return of previously displaced disorder.
+
+## How can the displacement of costs be limited? {#limiter-les-transferts}
+
+Rather than seeking to eliminate all displacement — an objective the anthropy hypothesis regards as unattainable — the paper proposes three complementary assessment criteria:
+
+- **reduce spatial distance**: where possible and relevant, narrow the geographical gap between those who benefit and the places where costs are incurred. Where are the consequences borne?
+- **limit deferral**: reduce the burdens left untreated or unfunded for future generations — a contemporary reading of the paper's criterion, which calls for shortening the lag between benefit and cost. What obligations are we passing on?
+- **make transfers visible**: identify residual burdens and those who bear them, so that they can be assessed and subjected to public and political scrutiny. What do we know about the consequences of our choices?
+
+These criteria complement conventional environmental assessments rather than replace them: local production is not necessarily less polluting, and deferred management is not necessarily less effective when appropriate funding and safeguards are in place. The paper acknowledges that the distribution of costs between social groups within consuming countries remains outside its scope.
+
+## Rethinking what makes a transition successful {#criteres-de-reussite}
+
+The framework of anthropy is not an argument for or against the energy transition. It raises a different question: what makes a transition successful? A transition should be assessed not only by what it improves, but also by what it displaces, what it defers and what it generates. The paper ultimately invites us to reverse the usual order of enquiry: first establish the levels of consumption and the constraints we regard as non-negotiable, then examine the transition pathways compatible with them. Set the thresholds first, then define the pathways.

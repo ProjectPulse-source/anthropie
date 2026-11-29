@@ -3,7 +3,7 @@ title: "Digital Infrastructures and Technological Debt"
 subtitle: "Data Centers, AI, and the Displacement of Disorder"
 awp_number: "AWP-06"
 date: 2026-05-07
-lastmod: 2026-11-05  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-11-29  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 draft: false
 outputs:
   - HTML
@@ -22,7 +22,7 @@ faq:
   - question: "What are coupled cost registers?"
     answer: "A testable grid of four registers — energy, matter, territory, attention — showing how digital infrastructure simultaneously displaces disorder along several irreducible axes. This is AWP-06's central contribution."
   - question: "How does cost become technological debt?"
-    answer: "Through commitment, guarantee, and irreversibility. Derisking (Daniela Gabor) couples a contemporary mechanism with a longer institutional formation — the credit-disciplined state — that transforms present cost into inescapable future debt."
+    answer: "Through commitment, guarantee, and irreversibility. Derisking (Daniela Gabor) couples a contemporary mechanism with a longer institutional formation — the credit-disciplined state — that can turn present cost into a future burden that is hard to undo."
 pdf_url: "https://zenodo.org/records/20077993/files/AWP06_Digital_Infrastructures_EN.pdf"
 language: "en"
 publication_date: "2026-05-07"
@@ -66,4 +66,4 @@ These four registers do not add up: they couple. Reducing one can shift the burd
 
 The transformation of cost into technological debt operates in three stages: commitment (long-term contracts, public-private partnerships), guarantee (derisking devices, state guarantees), irreversibility (chain lock-in, operational dependence).
 
-Present cost thus becomes inescapable future debt. What future generations will inherit was not contracted by them: this is the classical mechanism of anthropic transfer, transposed to the digital.
+Present commitment can thus become a future burden that is hard to escape. What future generations will inherit was not contracted by them: this is the classical mechanism of anthropic transfer, transposed to the digital.

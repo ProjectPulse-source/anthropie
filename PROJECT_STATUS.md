@@ -1,5 +1,16 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-29 — Fiche AWP-04 étoffée (FR, EN) après deux vérifications contradictoires ; AWP-06 et AWP-07 retouchés
+
+- AWP-04 : architecture réduire / déplacer / engendrer ; empreinte lue dans le jeu Insee (`empreinte-val`, `date_suit`),
+  formulations indépendantes du sens des jetons ; Insee Analyses n° 126 ; parts minières datées (AIE, ETP 2023 : 70 / 60 / 90 %,
+  le 70 % d'extraction chinoise du papier était faux) ; Cigéo selon l'arrêté du 30/03/2026 ; écart entre comptabilités non
+  présenté comme preuve ; rebond distingué du retour (AWP-07 v2) ; trois critères ; journal. Dossier et arbitrages :
+  `D:\CONTRE_EXPERTISE\2026-11-29_AWP04_FICHE\`.
+- AWP-06 (FR, EN) : « dette future inéluctable » remplacée (charge future difficile à défaire) ; `lastmod` 29/11.
+- AWP-07 : bloc bibliographique, ligne « Version 2 — 29 novembre 2026 » (`version`, `version_date`, `layouts/awp/single.html`).
+- Contrôles : `check-all --ci` 0, build, `typo_build` 0, `check-dates-build` 0 ; texte construit relu FR et EN.
+
 ## 2026-11-29 — Langue : lexique au début du CM2 (point A16), ajouté sur décision de l'auteur
 
 - **Ajout** : la DEPP suit depuis 2024 la recherche de synonymes et de mots de la même famille au début du CM2

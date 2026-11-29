@@ -3,7 +3,7 @@ title: "Infrastructures numériques et dette technologique"
 subtitle: "data centers, IA et déplacement du désordre"
 awp_number: "AWP-06"
 date: 2026-05-07
-lastmod: 2026-11-05  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-11-29  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 draft: false
 outputs:
   - HTML
@@ -23,7 +23,7 @@ faq:
   - question: "Qu'est-ce que les registres de coûts couplés ?"
     answer: "Une grille testable des quatre registres — énergie, matière, territoire, attention — qui montre comment l'infrastructure numérique déplace simultanément le désordre selon plusieurs axes irréductibles. C'est l'apport central d'AWP-06."
   - question: "Comment le coût devient-il dette technologique ?"
-    answer: "Par engagement, garantie et irréversibilisation. Le derisking (Daniela Gabor) couple un mécanisme contemporain à une formation institutionnelle longue — l'État de marché — qui transforme un coût présent en dette future inéluctable."
+    answer: "Par engagement, garantie et irréversibilisation. Le derisking (Daniela Gabor) couple un mécanisme contemporain à une formation institutionnelle longue — l'État de marché — qui peut transformer un coût présent en charge future difficile à défaire."
 pdf_url: "https://zenodo.org/records/20025421/files/AWP-06_infrastructures_numeriques.pdf"
 language: "fr"
 publication_date: "2026-05-07"
@@ -68,6 +68,6 @@ Ces quatre registres ne s'additionnent pas&nbsp;: ils se couplent. Réduire l'un
 
 Le passage du coût à la dette technologique opère en trois temps&nbsp;: l'engagement (contrats long terme, partenariats publics-privés), la garantie (dispositifs de derisking, garanties d'État), l'irréversibilisation (verrouillage des chaînes, dépendance opérationnelle).
 
-Le coût présent devient ainsi dette future inéluctable. Ce que les générations à venir hériteront n'aura pas été contracté par elles&nbsp;: c'est le mécanisme classique du transfert anthropique, transposé au numérique.
+L'engagement présent peut ainsi devenir une charge future dont il est difficile de se dégager. Ce que les générations à venir hériteront n'aura pas été contracté par elles&nbsp;: c'est le mécanisme classique du transfert anthropique, transposé au numérique.
 
 Une présentation accessible du concept est disponible sur la page [Qu'est-ce que la dette technologique&nbsp;?](/dette-technologique/)
