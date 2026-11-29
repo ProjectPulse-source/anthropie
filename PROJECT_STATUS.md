@@ -13,6 +13,10 @@
   traverse un texte (les contrôleurs l'ont fait au rendu).
 - Contrôles : `check-all --ci` 0 ; build ; `typo_build` 0 ; recette 390 et 1280 px FR/EN, chaque bouton, débordement 0 ;
   deux contrôleurs indépendants, cinq passages, dernier sans défaut bloquant ni gênant sur les figures.
+- Retouche du même jour (demande de l'auteur) : légende, clé et liste du téléphone définissent le retour précoce (AWP-07
+  v2, D8 : retour avant toute saturation, sans changement d'état) et l'arrêt du transfert (C1 : de E2 à E5, sans
+  saturation) ; légende, clé et textes des lectures alignés sur la largeur de la figure (plafond de 720 px retiré :
+  1216 px sur grand écran). Recette 390, 1280 et 1920 px, FR et EN, débordement 0 ; `check-all --ci` 0 ; SVG inchangés.
 
 ## 2026-11-28 — `/comment-lecriture-a-transforme-la-pensee/` : reprise de fond et de forme (FR, EN)
 

@@ -17,9 +17,10 @@
   font-style: italic;
   text-align: center;
   opacity: 0.78;
-  max-width: 720px;
-  margin: 1.25rem auto 0;
-  padding: 0 1rem;
+  /* largeur de la figure (auteur, 29/11/2026 : la legende plafonnee a 720 px ne couvrait pas la figure sur grand ecran) */
+  max-width: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
   line-height: 1.55;
   color: var(--color-text, #1B2A4E);
 }
@@ -43,8 +44,7 @@
    tombaient sous 12 px. Masque des 769 px, ou l'image porte tout. */
 .boucle-tel {
   display: none;
-  max-width: 720px;
-  margin: 0.75rem auto 0;
+  margin: 0.75rem 0 0;
   font-family: 'Inter', Arial, sans-serif;
   font-size: 0.9rem;
   line-height: 1.45;
@@ -107,8 +107,7 @@
 }
 
 .boucle-exemples__textes {
-  max-width: 720px;
-  margin: 1.25rem auto 0;
+  margin: 1.25rem 0 0;
 }
 
 .boucle-exemples__lecture {
@@ -133,8 +132,7 @@
 
 /* Cle des cinq etats sous la forme courte (page de definition, contre-expertise jessop-12, 30/10/2026). */
 .boucle-cle {
-  max-width: 720px;
-  margin: 1rem auto 0;
+  margin: 1rem 0 0;
 }
 
 .boucle-cle__etats {

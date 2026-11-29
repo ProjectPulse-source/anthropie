@@ -23,11 +23,11 @@
    ],
    [
     "arrêt du transfert",
-    "de E2 à E5 (pointillé fin)"
+    "le système cesse de déplacer, le transfert lui coûtant plus qu’il ne lui rapporte : de E2 à E5, sans saturation (pointillé fin)"
    ],
    [
     "retour précoce",
-    "vers S, avant toute saturation"
+    "une partie de la charge revient vers S avant toute saturation (fuites, contrecoups immédiats), sans changement d’état"
    ],
    [
     "trait gris, en bas",
@@ -247,11 +247,11 @@
    ],
    [
     "transfer arrest",
-    "from E2 to E5 (fine dotted line)"
+    "the system stops displacing, the transfer costing it more than it brings: from E2 to E5, without saturation (fine dotted line)"
    ],
    [
     "early return",
-    "back to S, before any saturation"
+    "part of the load comes back to S before any saturation (leaks, immediate backlash), without a change of state"
    ],
    [
     "grey line, bottom",
