@@ -15,6 +15,9 @@ vocabulaire) ; millésime 2026 des évaluations nationales (sixième, quatrième
 complémentaire. 26/11/2026 (contre-expertise PRO-20261126-121229, L1 et L2, décisions de l'auteur) : la frise va jusqu'au
 millésime 2026 et trace douze mesures (sixième et seconde GT jusqu'en 2026, quatrième depuis 2023) ; la note de la figure
 de la dictée dit la correction centralisée à partir de 2007, dont la DEPP ne peut pas estimer directement l'effet éventuel.
+29/11/2026 (point A16, décision de l'auteur) : lexique au début du CM2, 2024-2026 (Repères CM2, DT 2026-E23, et RERS 2025,
+fiche 5.10), lu dans l'extrait complémentaire ; le recul de 2026, d'un point selon la DEPP, passe sous son seuil de
+commentaire quand on retire l'académie de Toulouse, presque absente des résultats de 2026 (annexe I du DT).
 
 Entrée : l'extrait FIGÉ du calcul, scripts/sources_langue_eleves/extrait_langue.json (écrit par extrait_langue.py du dépôt
 de recherche, qui lit chaque valeur par une ancre dans les pièces archivées), contrôlé contre SHA256SUMS. Ce générateur
@@ -230,6 +233,14 @@ def mutation(c):
         X["complement"]["evaluations_nationales_2026"]["seconde"]["lexique_GT"]["2026"] = 56.5
     elif m == "cm1_2026":  # la recherche de synonymes en CM1 aurait progressé de 2023 à 2026
         X["complement"]["evaluations_nationales_2026"]["reperes"]["cm1_synonymes_points_2023_2026"] = 0.3
+    elif m == "cm2_2026":  # le lexique de CM2 serait remonté en 2026 (la prose dit qu'il recule)
+        X["complement"]["evaluations_nationales_2026"]["reperes"]["cm2_synonymes_famille_satisfaisant"]["2026"] = 74.2
+    elif m == "cm2_toulouse":  # sans Toulouse, le recul atteindrait le seuil de commentaire (la prose dit « sous le seuil »)
+        X["complement"]["evaluations_nationales_2026"]["reperes"]["cm2_variation_sans_toulouse_2025_2026"] = -1.2
+    elif m == "cm2_sept":  # huit compétences stables sur neuf ne laisseraient pas les deux exceptions que la DEPP nomme
+        X["complement"]["evaluations_nationales_2026"]["reperes"]["cm2_stables_2024_2026_nombre"] = 8
+    elif m == "toulouse_saisie":  # les réponses de Toulouse au CP auraient été saisies en grande partie
+        X["complement"]["evaluations_nationales_2026"]["reperes"]["cp_toulouse_taux_saisie_2026"] = 45.0
     elif m == "participation":  # un taux de participation sortirait de la fourchette écrite
         X["complement"]["evaluations_nationales_2026"]["sixieme"]["participation_francais_2026"] = 78.0
     elif m == "a_l_heure":  # les élèves « à l'heure » ne baisseraient pas significativement
@@ -403,9 +414,35 @@ def gardes(c):
       and all(n_ == 0 for k_, n_ in ev["occurrences_significati"].items() if k_ not in ("dt2026_e26", "dt2025_e14"))
       and all(ev["occurrences_significati"][k_] <= 1 for k_ in ("dt2026_e26", "dt2025_e14")),
       "vocabulaire à l'école : au CP, « comprendre des mots entendus » progresse de 2019 à 2026 ; en CM1, synonymes et mots de la même famille baissent de 2023 à 2026 ; stables par rapport à 2025 (DEPP, sans test)")
+    # Lexique au début du CM2 (point A16, 29/11/2026) : trois taux 2024-2026 ; 2026 plus bas que 2025 à la précision
+    # affichée ; recul publié d'au moins un point (la DEPP le commente), proche de l'écart des taux affichés (arrondis) ;
+    # sans l'académie de Toulouse, recul plus faible et sous le seuil de commentaire ; « globalement stables » de 2024 à
+    # 2026 (exceptions nommées, sans cette compétence) ; contenus identiques à 2025 ; « 3,4 % seulement » des réponses
+    # de Toulouse saisies.
+    # Relecture indépendante du 29/11 (P1) : le recul se compare dans un même tableau (annexe I : 1,1 sur l'ensemble,
+    # 0,9 sans Toulouse ; le texte du DT dit 1,0, calculé sur des taux non arrondis) ; la lecture de la DEPP (« confirment
+    # les tendances ») est dite ; « stable » s'appuie sur « sept des neuf compétences comparables » (DT, p. 5).
+    cm2 = rp["cm2_synonymes_famille_satisfaisant"]
+    v26, van, vht, seuil = (rp["cm2_variation_publiee_2025_2026"], rp["cm2_variation_annexe_2025_2026"],
+                            rp["cm2_variation_sans_toulouse_2025_2026"], rp["cm2_seuil_commentaire_points"])
+    g(sorted(cm2) == ["2024", "2025", "2026"] and lg.depasse(cm2["2025"], cm2["2026"], 1)
+      and 0 < cm2["2025"] - cm2["2026"] <= 2.05
+      and all(0.95 <= -v_ <= 1.15 for v_ in (v26, van))
+      and abs((cm2["2026"] - cm2["2025"]) - van) <= 0.05
+      and -seuil < vht < 0 and vht > van
+      and rp["cm2_stables_2024_2026_nombre"] + 2 == rp["cm2_competences_comparables_francais"]
+      and 1 <= rp["cm2_baisses_2025_2026_nombre"] < rp["cm2_competences_comparables_francais"]
+      and rp["cm2_stables_2024_2026_declare"] and rp["cm2_contenus_identiques_2025_2026"]
+      and rp["tendances_confirmees_sans_toulouse_declare"] and rp["cm2_arrondis_declare"],
+      "lexique au début du CM2 : stable de 2024 à 2026 selon la DEPP (sept compétences sur neuf, deux exceptions nommées), "
+      "« un peu plus basse en 2026 qu'en 2025 », recul « d'environ un point » (texte et annexe) ; sans l'académie de Toulouse, "
+      "recul plus faible et sous le seuil de commentaire ; « confirment les tendances » (DEPP)")
+    g(all(0 < rp[k_] < 10 for k_ in ("cp_toulouse_taux_saisie_2026", "cm1_toulouse_taux_saisie_2026", "cm2_toulouse_taux_saisie_2026")),
+      "évaluations de début d'année : au CP, au CM1 et au CM2, les réponses de l'académie de Toulouse « n'ont été saisies qu'en "
+      "très petite partie » (moins de 10 %)")
     parts = participations(c)
     g(all(80 <= p_ < 100 for p_ in parts) and ev["toulouse_absente_2026"],
-      "évaluations de 2026 : « de 81 % à 91 % des élèves » les ont passées en français ; « l'académie de Toulouse n'y a pas participé »")
+      "évaluations de 2026 : « de 81 % à 91 % des élèves » les ont passées en français ; « l'académie de Toulouse n'a pas participé à ces trois évaluations »")
     # Fin de collège selon l'âge (relecture des sources, P2-6 et conclusion interdite n° 10) : les deux groupes baissent
     # significativement, la moyenne moins que chacun (à la précision affichée, une décimale) ; la moyenne pondérée des deux
     # groupes retrouve la moyenne publiée, témoin de la partition.
@@ -565,6 +602,15 @@ def affichage(c):
     A["voc_cp26"] = lg.points(rp["cp_comprendre_mots_entendus_points_2019_2026"])
     A["syn_cm1_26"] = lg.points(-rp["cm1_synonymes_points_2023_2026"])
     A["fam_cm1_26"] = lg.points(-rp["cm1_meme_famille_points_2023_2026"])
+    cm2 = rp["cm2_synonymes_famille_satisfaisant"]  # lexique au début du CM2 (point A16, 29/11/2026)
+    A["cm2_lex24"], A["cm2_lex25"], A["cm2_lex26"] = nb(cm2["2024"]), nb(cm2["2025"]), nb(cm2["2026"])
+    A["cm2_lex_baisse_annexe"] = lg.points(-rp["cm2_variation_annexe_2025_2026"])
+    A["cm2_lex_baisse_ht"] = lg.points(-rp["cm2_variation_sans_toulouse_2025_2026"])
+    A["cm2_seuil"] = lg.points(rp["cm2_seuil_commentaire_points"])
+    A["cm2_toulouse"] = nb(rp["cm2_toulouse_taux_saisie_2026"])
+    A["cm2_stables_n"] = lg.lettres(rp["cm2_stables_2024_2026_nombre"])
+    A["cm2_comparables_n"] = lg.lettres(rp["cm2_competences_comparables_francais"])
+    A["cm2_baisses_n"] = lg.lettres(rp["cm2_baisses_2025_2026_nombre"])
     pa = participations(c)
     A["part_min"], A["part_max"] = nb(min(pa), 0), nb(max(pa), 0)
     ag = c["X"]["complement"]["cedre_college_age"]
@@ -1174,6 +1220,10 @@ def csv_texte(c):
     w.writerow(["depp_reperes_cp_comprendre_des_mots_entendus", "evolution du taux de maitrise", "2019-2026", rp["cp_comprendre_mots_entendus_points_2019_2026"], "points (DT 2026-E19 ; libelle 2025 : comprendre des mots a l'oral ; sans test)"])
     w.writerow(["depp_reperes_cm1_trouver_des_synonymes", "evolution du taux de maitrise", "2023-2026", rp["cm1_synonymes_points_2023_2026"], "points (DT 2026-E22 ; sans test)"])
     w.writerow(["depp_reperes_cm1_trouver_des_mots_de_la_meme_famille", "evolution du taux de maitrise", "2023-2026", rp["cm1_meme_famille_points_2023_2026"], "points (DT 2026-E22 ; sans test)"])
+    for a, v in sorted(rp["cm2_synonymes_famille_satisfaisant"].items()):
+        w.writerow(["depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille", "maitrise satisfaisante (debut de CM2)", a, v, "% des eleves (2024 : RERS 2025, fiche 5.10 ; 2025 et 2026 : DT 2026-E23 ; sans test)"])
+    w.writerow(["depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille", "evolution publiee", "2025-2026", rp["cm2_variation_publiee_2025_2026"], "points (DT 2026-E23, p. 29 ; l'annexe I donne -1,1 par arrondis)"])
+    w.writerow(["depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille", "evolution sans l'academie de Toulouse", "2025-2026", rp["cm2_variation_sans_toulouse_2025_2026"], "points (DT 2026-E23, annexe I)"])
     for niv, v in zip(("sixieme", "quatrieme", "seconde GT", "seconde Pro"), participations({"X": X, "six": X["sixieme"]})):
         w.writerow(["depp_evaluations_2026_participation", niv + " / francais", "2026", v, "% des eleves (hors academie de Toulouse, absente en 2026)"])
     for grp, lib in (("a_l_heure", "eleves a l'heure"), ("en_retard", "eleves en retard")):

@@ -1,7 +1,7 @@
 {
- "_objet": "complement de l'extrait fige, lu par ancre dans des pieces de la DEPP (reprises du 16/11 et du 25/11/2026)",
+ "_objet": "complement de l'extrait fige, lu par ancre dans des pieces de la DEPP (reprises du 16/11, du 25/11 et du 29/11/2026)",
  "_ancres": "comparees sans blancs (couche texte des PDF)",
- "releve_le": "2026-11-25",
+ "releve_le": "2026-11-29",
  "_pieces": {
   "ni12_21": {
    "fichier": "ni12-21_pirls2011.pdf",
@@ -54,6 +54,14 @@
   "dt2026_e22": {
    "fichier": "dt2026-e22_reperes_cm1_2026_nov2026.pdf",
    "sha256": "277cc112ac5cda2ba06d0cd2edec0fade33f7bfca189e4cd4939788467019303"
+  },
+  "dt2026_e23": {
+   "fichier": "dt2026-e23_reperes_cm2_2026_nov2026.pdf",
+   "sha256": "24b0f07bc20b8582e1aa340b7e725534e369a939ef9821abe2b2faa8b4a1dda1"
+  },
+  "rers2025": {
+   "fichier": "rers2025_chapitre5_acquis.pdf",
+   "sha256": "f62c45b886e7f9e42b4e354a4205fa50d3fb100bf5da1d12185ee9cc0a020772"
   },
   "ni22_29_donnees": {
    "fichier": "ni22-29_donnees.xlsx",
@@ -258,8 +266,30 @@
    "cm1_lexicales_stables_2025_2026_declare": true,
    "sources": [
     "DEPP, document de travail 2026-E19 (Repères CP 2026), p. 25",
-    "DEPP, document de travail 2026-E22 (Repères CM1 2026), p. 5 et 26"
-   ]
+    "DEPP, document de travail 2026-E22 (Repères CM1 2026), p. 5 et 26",
+    "DEPP, document de travail 2026-E23 (Repères CM2 2026), p. 27, 29 et 79 (annexe I)",
+    "DEPP, RERS 2025, fiche 5.10 (Repères CM2 2024)"
+   ],
+   "cm2_synonymes_famille_satisfaisant": {
+    "2024": 73.8,
+    "2025": 73.9,
+    "2026": 72.8
+   },
+   "cm2_variation_publiee_2025_2026": -1.0,
+   "cm2_variation_annexe_2025_2026": -1.1,
+   "cm2_sans_toulouse_2025": 73.7,
+   "cm2_variation_sans_toulouse_2025_2026": -0.9,
+   "cm2_seuil_commentaire_points": 1.0,
+   "cm2_toulouse_taux_saisie_2026": 3.4,
+   "cm2_stables_2024_2026_declare": true,
+   "cm2_contenus_identiques_2025_2026": true,
+   "cm2_stables_2024_2026_nombre": 7,
+   "cm2_competences_comparables_francais": 9,
+   "cm2_baisses_2025_2026_nombre": 4,
+   "tendances_confirmees_sans_toulouse_declare": true,
+   "cm2_arrondis_declare": true,
+   "cp_toulouse_taux_saisie_2026": 5.1,
+   "cm1_toulouse_taux_saisie_2026": 4.2
   },
   "occurrences_significati": {
    "dt2026_e26": 1,
@@ -267,7 +297,8 @@
    "dt2026_e27": 0,
    "dt2026_e24": 0,
    "dt2026_e19": 0,
-   "dt2026_e22": 0
+   "dt2026_e22": 0,
+   "dt2026_e23": 0
   },
   "publie_le": "2026-11-18",
   "toulouse_absente_2026": true

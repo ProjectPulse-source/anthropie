@@ -1,13 +1,13 @@
-# relu le 2026-11-27 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/, build de 13583e8e + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/, build de 2a8dc8e7 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
 Les élèves maîtrisent-ils moins bien la langue française ?
 Pas d’un bloc.
 À la même dictée de CM2, les élèves faisaient 10,7 erreurs en 1987 et 19,4 en 2021 ; mais sur ces 8,7 erreurs supplémentaires, environ 0,9 portent sur l’orthographe des mots eux-mêmes.
 Les copies, corrigées par les professeurs des élèves en 1987, l’ont été de façon centralisée à partir de 2007 : la DEPP indique que l’effet éventuel de ce changement ne peut pas être estimé directement.
 Que mesure-t-on réellement quand on dit que les élèves maîtrisent moins bien la langue ?
-Page mise à jour le 26 novembre 2026
+Page mise à jour le 29 novembre 2026
 École, lycée et université
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-Données mises à jour le 25 novembre 2026 DEPP : Notes d’Information 98.39, 08.08, 08.38, 12.21, 16.20, 16.28, 17.24, 22.28, 22.29, 22.37, 23.21, 25.15, 25.66, 26.18, 26.21, 26.22 et documents de travail 2025-E12, 2025-E14, 2025-E15, 2026-E19, 2026-E22, 2026-E24, 2026-E26, 2026-E27 ; OCDE : PISA 2025, 21st-Century Readers ; IEA : PIRLS ; ministère de la Culture ; CREDOC.
+Données mises à jour le 29 novembre 2026 DEPP : Notes d’Information 98.39, 08.08, 08.38, 12.21, 16.20, 16.28, 16.38, 17.24, 22.28, 22.29, 22.37, 23.21, 25.15, 25.66, 26.18, 26.21, 26.22, documents de travail 2025-E12, 2025-E14, 2025-E15, 2026-E19, 2026-E22, 2026-E23, 2026-E24, 2026-E26, 2026-E27 et Repères et références statistiques 2025 ; OCDE : PISA 2025, 21st-Century Readers ; IEA : PIRLS ; ministère de la Culture ; CREDOC.
 Télécharger : CSV · JSON · méthode
 Les élèves font-ils plus de fautes qu’avant ?
 Oui.
@@ -148,7 +148,12 @@ En 2026, les quatre taux sont un peu plus bas qu’en 2025, de 0,4 à 2,0 points
 Deux ou trois années, sans test de significativité, ne font pas une tendance, et ces séries mesurent des compétences lexicales, non l’étendue d’un vocabulaire.
 Le chiffre souvent cité selon lequel certains jeunes n’utiliseraient que quelques centaines de mots ne repose sur aucune étude retrouvée, et il ne dit pas ce qu’il compte : mots employés spontanément, reconnus, compris en contexte, ou disponibles pour s’exprimer avec précision.
 À l’école primaire, la DEPP suit chaque année depuis 2019, avec des exercices comparables, la compréhension de mots entendus au début du CP (« comprendre des mots à l’oral » jusqu’en 2025), un exercice qui, écrit-elle, « évalue le vocabulaire de l’élève, sans l’aide du contexte » : de 2019 à 2026, la part des élèves qui maîtrisent cette compétence gagne 1,2 point.
-En CM1, la part de ceux qui savent trouver des synonymes, suivie depuis 2023, perd 2,2 points de 2023 à 2026, et celle de ceux qui savent trouver des mots de la même famille, 1,5 point ; par rapport à 2025, la DEPP juge ces deux compétences stables.
+En CM1, la part des élèves qui ont une maîtrise satisfaisante de la recherche de synonymes, suivie depuis 2023, perd 2,2 points de 2023 à 2026, et celle des élèves qui ont une maîtrise satisfaisante de la recherche de mots de la même famille, 1,5 point ; par rapport à 2025, la DEPP juge ces deux compétences stables.
+Au début du CM2, elle suit depuis 2024 la recherche de synonymes et de mots de la même famille, évaluée comme une seule compétence : 73,8 % des élèves en ont une maîtrise satisfaisante en 2024, 73,9 % en 2025 et 72,8 % en 2026.
+La DEPP la compte parmi les sept compétences de français sur neuf qu’elle dit stables de 2024 à 2026, et, avec un recul d’environ un point, parmi les quatre qui baissent de 2025 à 2026.
+Ses taux sont arrondis au dixième, et elle prévient que ses évolutions peuvent, de ce fait, différer de l’écart entre les taux affichés.
+Dans le tableau où elle recalcule 2025 et 2026 sans l’académie de Toulouse, dont 3,4 % seulement des réponses étaient saisies à la date de son calcul, ce recul passe de 1,1 point à 0,9 point, sous le seuil de 1,0 point à partir duquel elle commente une évolution.
+Elle estime pourtant que ces données « confirment les tendances » de son rapport.
 Ces évaluations sont proposées à tous les élèves, sans test publié de leurs évolutions.
 L’évaluation CEDRE de fin d’école, elle, note la grammaire, le vocabulaire, l’orthographe et la conjugaison, mais n’en publie qu’un score global par année.
 L’évaluation de début de sixième donne aussi une photographie des écarts en lexique.
@@ -188,7 +193,7 @@ Ce que ces données ne disent pas
 La pensée : l’idée que la maîtrise des mots est le support de la pensée est une thèse sur le langage, que ces enquêtes ne peuvent ni confirmer ni réfuter ; elles mesurent des compétences évaluées par des épreuves, pas la richesse d’un raisonnement.
 Les réponses des élèves : le temps d’écran et le temps de lecture sont déclarés ; dans PISA 2025, près d’un élève sur quatre ne répond pas à la question sur le numérique de loisir.
 Les instruments : CEDRE de fin de collège interroge des élèves de troisième, PISA un échantillon des jeunes de 15 ans scolarisés, quelle que soit leur classe ; PISA se passe sur ordinateur en France depuis 2015 et son cadre de lecture, la définition de ce qu’il évalue, a été revu en 2018.
-Les évaluations nationales de début d’année, du CP à la seconde, sont proposées à tous les élèves : en 2026, de 81 % à 91 % des élèves de sixième, de quatrième et de seconde les ont passées en français, et l’académie de Toulouse n’y a pas participé.
+Les évaluations nationales de début d’année, du CP à la seconde, sont proposées à tous les élèves : en 2026, de 81 % à 91 % des élèves de sixième, de quatrième et de seconde les ont passées en français, et l’académie de Toulouse n’a pas participé à ces trois évaluations ; au CP, au CM1 et au CM2, ses réponses n’ont été saisies qu’en très petite partie.
 Elles ne publient pas de test de significativité : leurs variations sont descriptives, et les mots « stable » ou « baisse » qu’emploie la DEPP pour les décrire ne reposent pas sur un test.
 Les séries anciennes : les enquêtes Pratiques culturelles n’ont pas d’erreur type publiée et changent de définition entre 1981 et 1988.
 Synthèse
@@ -204,7 +209,7 @@ Au même âge, le goût de lire recule de 2009 à 2018, quand le temps de lectur
 En fin de collège, de 2015 à 2021, l’éducation prioritaire et les garçons reculent significativement quand l’ensemble n’évolue pas significativement ; aucun test publié ne dit si leurs écarts avec le public hors éducation prioritaire et avec les filles se creusent significativement.
 Ce qui reste ouvert.
 D’après la DEPP, l’écart selon le milieu social des collèges est en 2021 du même ordre de grandeur qu’en 2015, sans test publié de son évolution.
-Quant au vocabulaire, que la question vise d’abord, les séries de la DEPP recensées ici ne suivent que des compétences lexicales, sur des périodes courtes et sans test publié : au CP, la compréhension de mots entendus progresse de 2019 à 2026 ; en CM1, la recherche de synonymes et de mots de la même famille recule de 2023 à 2026 ; au collège et au lycée, les taux de 2026 sont un peu plus bas que ceux de 2025.
+Quant au vocabulaire, que la question vise d’abord, les séries de la DEPP recensées ici ne suivent que des compétences lexicales, sur des périodes courtes et sans test publié : au CP, la compréhension de mots entendus progresse de 2019 à 2026 ; en CM1, la recherche de synonymes et de mots de la même famille recule de 2023 à 2026 ; au début du CM2, la même recherche, évaluée comme une seule compétence, est stable de 2024 à 2026 selon la DEPP, qui la range pourtant parmi les compétences en baisse de 2025 à 2026 ; au collège et au lycée, les taux de 2026 sont un peu plus bas que ceux de 2025.
 Ce qui reste à rechercher.
 Aucune série publique recensée ne mesure l’étendue du vocabulaire des collégiens et des lycéens, et leurs compétences lexicales ne sont comparées que depuis 2024 ou 2025.
 Pour la France, aucune mesure publiée d’une éventuelle simplification des textes donnés à lire n’a été retrouvée ; les recherches qui combleraient cette lacune sont décrites plus haut.
@@ -220,6 +225,7 @@ Ce chiffre ne repose sur aucune étude retrouvée, et il ne dit pas ce qu’il c
 Aucune série publique recensée ne mesure l’étendue du vocabulaire des collégiens et des lycéens.
 La DEPP compare en revanche, sans test publié de leurs évolutions, des compétences lexicales : au début de la quatrième depuis 2024 (67,3 % des élèves en maîtrise satisfaisante en 2024, 67,3 % en 2025, 65,3 % en 2026), au début de la sixième et à l’entrée en seconde depuis 2025.
 À l’école primaire, CEDRE ne publie qu’un score global de maîtrise de la langue, mais la DEPP suit depuis 2019 la compréhension de mots entendus au début du CP, où la part des élèves qui la maîtrisent gagne 1,2 point de 2019 à 2026, et depuis 2023 la recherche de synonymes en CM1, où cette part perd 2,2 points de 2023 à 2026.
+Au début du CM2, la part des élèves qui ont une maîtrise satisfaisante de la recherche de synonymes et de mots de la même famille passe de 73,8 % en 2024 à 72,8 % en 2026 : la DEPP juge cette compétence stable de 2024 à 2026, mais la range parmi celles qui baissent de 2025 à 2026.
 Ces évaluations sont proposées à tous les élèves, sans test publié de leurs évolutions, et leurs séries sont courtes : elles ne disent rien d’un nombre de mots.
 Les écrans expliquent-ils la baisse de la lecture ?
 Les données ne permettent pas de le dire.
@@ -259,7 +265,8 @@ CEDRE.
 DEPP, Notes d’Information 16.20, 22.28 (maîtrise de la langue en fin d’école, 2003-2021) et 22.29 (compétences langagières et littératie en fin de collège, 2015-2021, cadre revu en 2015 : pas de comparaison avec 2003 et 2009), leurs données et les rapports techniques de 2021 ; significativité lue dans les tableaux de la DEPP, où les évolutions significatives sont en gras.
 Évaluations nationales.
 DEPP, Note d’Information 26.21 et documents de travail 2025-E12 et 2026-E24 sur l’évaluation de début de sixième 2025 et sur celle de 2026 (scores 2017-2026, échelle fixée à 250 en 2017 ; maîtrise par domaine en 2025 et en 2026, tableau 19 pour le lexique selon l’indice de position sociale) ; documents de travail 2025-E14 (version d’avril 2026) et 2026-E26 sur l’évaluation de début de quatrième (scores 2023-2026, échelle fixée à 250 en 2023 ; test spécifique de lexique de quinze questions, comparé depuis 2024) ; Note 26.22 et documents de travail 2025-E15 et 2026-E27 (test de positionnement de seconde, échelle fixée à 250 en 2019 ; lexique en 2025 et en 2026) ; Note 25.66 (pratiques de lecture, septembre 2023) ; Notes 25.15 et 26.18 et documents de travail 2026-E19 et 2026-E22 (Repères de début de CP et de CM1 : compréhension de mots, synonymes, mots de la même famille).
-Les documents de 2026, publiés le 18 novembre 2026, portent sur des épreuves dont l’académie de Toulouse était absente en sixième, en quatrième et en seconde, et presque absente au CP et au CM1, où ses résultats n’ont été saisis qu’en très petite partie ; la DEPP écrit, pour la sixième, la quatrième et la seconde, que cette absence « n’est pas de nature à modifier les grandes tendances », et publie aussi les évolutions hors de cette académie.
+Les documents de 2026, publiés le 18 novembre 2026, portent sur des épreuves dont l’académie de Toulouse était absente en sixième, en quatrième et en seconde, et presque absente au CP et au CM1, où ses résultats n’ont été saisis qu’en très petite partie ; la DEPP écrit, pour la sixième, la quatrième et la seconde, que cette absence « n’est pas de nature à modifier les grandes tendances », pour le CP et le CM1 que les données hors de cette académie « confirment les tendances présentées », et publie aussi les évolutions hors de cette académie.
+Le lexique du CM2 vient du document de travail 2026-E23 (Évaluations 2026 Repères CM2, novembre 2026, où l’académie de Toulouse est presque absente elle aussi et dont l’annexe I donne les taux de 2025 et de 2026 sans elle) et, pour 2024, de la fiche 5.10 de Repères et références statistiques 2025, qui concorde avec la figure 4 de ce document.
 PIRLS et PISA.
 DEPP, Notes 12.21, 17.24 et 23.21 (PIRLS), 08.08 (PISA 2006) et 16.38 (PISA 2015, p.
 4 : première évaluation passée entièrement sur ordinateur dans les pays de l’OCDE) ; OCDE, PISA 2018 Results, volume III, p.
@@ -330,7 +337,7 @@ DEPP, Note d’Information 22.29 et tableaux de données (CEDRE, compétences la
 Télécharger en PNG
 SVG
 Citer cette page
-Lalut, Stéphane (2026). « Les élèves maîtrisent-ils moins bien la langue française ? » Données DEPP, OCDE (PISA), IEA (PIRLS), ministère de la Culture, CREDOC ; catalogues de la bibliothèque Diderot de Lyon et de la BnF, relevé du 25 novembre 2026. https://stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
+Lalut, Stéphane (2026). « Les élèves maîtrisent-ils moins bien la langue française ? » Données DEPP, OCDE (PISA), IEA (PIRLS), ministère de la Culture, CREDOC ; catalogues de la bibliothèque Diderot de Lyon et de la BnF, relevé du 29 novembre 2026. https://stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
 Copier la citation
 En trois phrases
 La langue des élèves ne recule pas d’un bloc : à la même dictée de CM2, les erreurs passent de 10,7 à 19,4 entre 1987 et 2021 ; sur ces 8,7 erreurs supplémentaires, environ 0,9 portent sur l’orthographe des mots ; hors erreurs lexicales, le détail par type d’erreur n’existe que pour 1987-2007, où la hausse est surtout grammaticale, et la DEPP signale un changement de correction des copies à partir de 2007, dont l’effet ne peut pas être estimé directement.
@@ -338,7 +345,7 @@ Plusieurs reculs étaient déjà engagés avant la généralisation du smartphon
 Au collège et au lycée, aucune série publique recensée ne mesure l’étendue du vocabulaire des élèves : la DEPP suit désormais certaines compétences lexicales, mais sur des périodes encore trop courtes, et sans test publié de leurs évolutions, pour établir une tendance durable.
 Copier le résumé
 Les données
-Dictée de CM2 1987-2021 (total et erreurs lexicales), lecture en CM2 1987-2007, CEDRE fin d’école et fin de collège, PIRLS, évaluations de sixième (2017-2026) et de quatrième (2023-2026) et maîtrise par domaine, test de seconde (2019-2026), lexique au collège et au lycée, PISA compréhension de l’écrit 2000-2025, temps de lecture et plaisir de lire, lecteurs de 15-24 ans, smartphone des 12-17 ans, pratiques de lecture 2023, numérique de loisir dans PISA 2022 et 2025, évolutions de la compréhension de mots au CP, des synonymes et des mots de la même famille en CM1 publiées par la DEPP ; le même contenu existe en CSV, au format long.
+Dictée de CM2 1987-2021 (total et erreurs lexicales), lecture en CM2 1987-2007, CEDRE fin d’école et fin de collège, PIRLS, évaluations de sixième (2017-2026) et de quatrième (2023-2026) et maîtrise par domaine, test de seconde (2019-2026), lexique au collège et au lycée, PISA compréhension de l’écrit 2000-2025, temps de lecture et plaisir de lire, lecteurs de 15-24 ans, smartphone des 12-17 ans, pratiques de lecture 2023, numérique de loisir dans PISA 2022 et 2025, évolutions de la compréhension de mots au CP, des synonymes et des mots de la même famille en CM1 publiées par la DEPP, maîtrise satisfaisante des synonymes et des mots de la même famille au début du CM2 (2024-2026) ; le même contenu existe en CSV, au format long.
 Télécharger en JSON CSV
 Données et graphiques CC BY 4.0 — réutilisation libre, y compris commerciale, en citant la source.
 Texte soumis au droit d’auteur — citation courte libre, reproduction intégrale sur demande.
@@ -351,7 +358,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 159 phrase(s)
 Barres empilées, nombre moyen d'erreurs à la même dictée de CM2 : en 1987, 2,1 erreurs lexicales et 8,6 autres erreurs, 10,7 au total ; en 2007, 2,6 et 12,1, soit 14,7 ; en 2015, 3 et 15, soit 18 ; en 2021, 3 et 16,4, soit 19,4.
 Frise des mesures jusqu'au millésime 2026, une ligne par mesure, des compétences en langue aux pratiques et au goût de la lecture, avec le sens de chaque intervalle et un repère en 2013, année où plus de la moitié des 12-17 ans ont un smartphone.
 Reculs significatifs avant ce repère : dictée de CM2 de 1987 à 2007 (copies corrigées de façon centralisée à partir de 2007, effet éventuel non directement estimable selon la DEPP), puis hausse des erreurs sans test publié ; lecture en CM2 de 1997 à 2007, après une période sans évolution significative de 1987 à 1997 ; temps de lecture pour le plaisir à 15 ans de 2000 à 2009, puis sans évolution significative jusqu'en 2018.

@@ -1,5 +1,23 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-29 — Langue : lexique au début du CM2 (point A16), ajouté sur décision de l'auteur
+
+- **Ajout** : la DEPP suit depuis 2024 la recherche de synonymes et de mots de la même famille au début du CM2
+  (Repères CM2) : 73,8 %, 73,9 % et 72,8 % des élèves en maîtrise satisfaisante de 2024 à 2026. La page donne ses deux
+  lectures : stable de 2024 à 2026 (sept compétences de français sur neuf), en baisse d'environ un point de 2025 à 2026 ;
+  sans l'académie de Toulouse (3,4 % des réponses saisies), 0,9 point, sous son seuil de commentaire, avec sa propre
+  lecture (« confirment les tendances »). Corps, question fréquente, synthèse du vocabulaire, méthode, sources, en-tête des
+  sources et « Réutiliser ».
+- **Chaîne** : DT 2026-E23 et RERS 2025 lus par ancre (`extrait_complement.py` du dossier de recherche) ;
+  `scripts/sources_langue_eleves/extrait_complement.json` et son empreinte ; `update_langue_eleves.py` : 73 gardes (deux
+  nouvelles), jetons, lignes du CSV, quatre mutations vues mordre.
+- **Relecture** : agent séparé contre les pièces, deux passages ; deux P1 (bases de calcul mêlées, lecture de la DEPP
+  omise) et les P2 corrigés. Au passage : en CM1, « ont une maîtrise satisfaisante » (ce que mesure la DEPP) ; saisie très
+  partielle des réponses de Toulouse au CP, au CM1 et au CM2 ; Note 16.38 dans l'en-tête des sources.
+- **Contrôles** : `check-all --ci`, build, `typo_build`, liens, rendu, dates : 0 ; langue des phrases nouvelles : 0 ;
+  phrases citées par le lot LANGUE-F2 du 01/12 : intactes ; instantané de relecture refait ; module de mise à jour :
+  échéance du 30/11/2027 réécrite. Fiche : `docs/conception/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise.md`.
+
 ## 2026-11-29 — Audit des liens du build : 53 % des liens n'étaient pas examinés ; corrigé, témoin ajouté
 
 - **Défaut** : `scripts/audit-liens-build.py`, bloquant dans `hugo.yml`, consommait les 160 caractères qui suivent

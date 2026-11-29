@@ -178,3 +178,20 @@ après la republication : à inscrire par la session de publication.
   passe sous le bloc, sans changer une phrase ; la réserve qui qualifie le résultat (« des élèves différents la même
   année… pas une évolution ») reste à côté de lui. Mesure (`captures.py`, lecture contre figure) : +67 px, sous le seuil
   de 150 ; aucun débordement de 320 à 1 440 px. Texte servi inchangé, phrase pour phrase (instantané valable).
+- **Ajout du 29/11/2026** (point A16 du lot `corrections-radar-2411` ; décision de l'auteur : « ajoute le lexique de CM2
+  maintenant ») : lexique au début du CM2, 2024-2026, lu par ancre par l'extracteur complémentaire dans le DT 2026-E23
+  (p. 5, 27, 29 et annexe I, p. 79) et le RERS 2025 (fiche 5.10), pièces ajoutées au dossier de recherche
+  (`pieces\depp\`) avec leurs empreintes, égales à celles de la recherche A16 du 27/11 ; 2024 lu aussi, à l'œil, dans la
+  figure 4 du DT (image sans couche texte). Lecture retenue : stable de 2024 à 2026 selon la DEPP (sept compétences de
+  français sur neuf) et parmi les quatre qui baissent de 2025 à 2026, d'environ un point (−1,0 dans le texte, −1,1 dans
+  l'annexe : arrondis) ; dans l'annexe, sans l'académie de Toulouse (3,4 % des réponses saisies), 0,9 point, sous le seuil
+  de commentaire de la DEPP, qui estime pourtant que ces données « confirment les tendances ». Relecture des sources par un
+  agent séparé, sans les conclusions de la session : aucun P0 ; deux P1 (deux bases de calcul comparées, lecture de la
+  DEPP omise) et des P2 corrigés ; seconde relecture des passages changés : P1 levés, un P2 (arrondis) et des P3
+  corrigés. Au passage : en CM1, « savent trouver » devient « ont une maîtrise satisfaisante de » (ce que mesure la DEPP) ;
+  la saisie très partielle des réponses de Toulouse au CP, au CM1 et au CM2 (5,1 %, 4,2 % et 3,4 %) est dite dans la
+  méthode et les sources ; la Note 16.38, citée, entre dans l'en-tête des sources. Gardes : 73 (deux nouvelles), quatre
+  mutations vues mordre ; figures inchangées ; `check-all --ci`, build, `typo_build`, liens, rendu, dates : 0 ; langue des
+  phrases nouvelles : 0 signalement ; phrases citées par le lot LANGUE-F2 du 01/12 : les cinq passages en gras restent mot
+  pour mot (témoin vu mordre) ; instantané de relecture refait. Non vérifié, inchangé : « publiés le 18 novembre 2026 »
+  pour les documents de 2026 (les PDF portent « novembre 2026 ») ; le document du CM2 n'y est pas rangé.

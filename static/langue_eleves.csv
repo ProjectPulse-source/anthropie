@@ -222,6 +222,11 @@ depp_seconde_lexique,"Pro (test specifique, depuis 2025) / maitrise satisfaisant
 depp_reperes_cp_comprendre_des_mots_entendus,evolution du taux de maitrise,2019-2026,1.2,points (DT 2026-E19 ; libelle 2025 : comprendre des mots a l'oral ; sans test)
 depp_reperes_cm1_trouver_des_synonymes,evolution du taux de maitrise,2023-2026,-2.2,points (DT 2026-E22 ; sans test)
 depp_reperes_cm1_trouver_des_mots_de_la_meme_famille,evolution du taux de maitrise,2023-2026,-1.5,points (DT 2026-E22 ; sans test)
+depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille,maitrise satisfaisante (debut de CM2),2024,73.8,"% des eleves (2024 : RERS 2025, fiche 5.10 ; 2025 et 2026 : DT 2026-E23 ; sans test)"
+depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille,maitrise satisfaisante (debut de CM2),2025,73.9,"% des eleves (2024 : RERS 2025, fiche 5.10 ; 2025 et 2026 : DT 2026-E23 ; sans test)"
+depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille,maitrise satisfaisante (debut de CM2),2026,72.8,"% des eleves (2024 : RERS 2025, fiche 5.10 ; 2025 et 2026 : DT 2026-E23 ; sans test)"
+depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille,evolution publiee,2025-2026,-1.0,"points (DT 2026-E23, p. 29 ; l'annexe I donne -1,1 par arrondis)"
+depp_reperes_cm2_synonymes_et_mots_de_la_meme_famille,evolution sans l'academie de Toulouse,2025-2026,-0.9,"points (DT 2026-E23, annexe I)"
 depp_evaluations_2026_participation,sixieme / francais,2026,91.0,"% des eleves (hors academie de Toulouse, absente en 2026)"
 depp_evaluations_2026_participation,quatrieme / francais,2026,89.0,"% des eleves (hors academie de Toulouse, absente en 2026)"
 depp_evaluations_2026_participation,seconde GT / francais,2026,89.0,"% des eleves (hors academie de Toulouse, absente en 2026)"
