@@ -3,7 +3,7 @@ title: "Déchets radioactifs : le volume dit-il le problème ?"
 description: "Fin {dr.an_act}, les déchets de haute activité faisaient {dr.ha_vol_a} % du volume des déchets radioactifs recensés dans les bilans de l'Andra et {dr.ha_act} % de la radioactivité déclarée (pour l'essentiel un maximum, non une mesure exacte) ; leur stockage définitif, prévu à Bure (Cigéo), n'a pas encore reçu son autorisation de création. Volume, radioactivité et filière de stockage, catégorie par catégorie (Andra, données ouvertes et Les Essentiels 2026)."
 chapo: "En France, les déchets radioactifs se comptent d'abord en mètres cubes : {dr.tot5} million fin {dr.an_vol} dans les bilans de l'Andra. Mais le volume ne dit ni où est la radioactivité, ni ce qui reste sans solution. Fin {dr.an_act}, les déchets de haute activité faisaient {dr.ha_vol_a} % du volume et {dr.ha_act} % de la radioactivité déclarée (pour l'essentiel un maximum, non une mesure exacte) ; leur stockage définitif est prévu à Bure, dans le centre Cigéo, qui n'a pas encore reçu son autorisation de création."
 date: 2026-10-26
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-13, texte: "Correction : une explication de l'absence de filière par des contraintes de gestion, non établie pour ce constat, est retirée ; Cigéo, déclaré d'utilité publique en 2022, « n'a pas encore reçu son autorisation de création » au lieu de « n'est pas encore autorisé »."}
   - {date: 2026-11-12, texte: "Reprise : la radioactivité déclarée, pour l'essentiel un maximum, dite à côté de chaque part et documentée dans le fichier de données et la figure ; le centre de la Manche en phase de fermeture, non en surveillance ; deux classements qui ne mesurent à eux seuls ni les doses, ni la durée de danger, ni le coût ; Malvési rapproché des volumes que publie l'Andra ; volumes hors bilans comptés en tonnes, non additionnés aux mètres cubes ; état de Cigéo vérifié au 12 novembre 2026."}
@@ -50,13 +50,13 @@ reperes:  # trois repères sous le chapô, à partir de 600 px de large (partial
   # période et sa réserve, à son contact. Aucun nombre saisi : jetons {dr.*} (scripts/update_dechets_radioactifs.py).
   - ancre: "volume-radioactivite"
     fort: "{dr.ha_act} %"
-    texte: "de la radioactivité déclarée (pour l'essentiel un maximum, non une mesure exacte) dans {dr.ha_vol_a} % du volume : les déchets de haute activité des bilans de l'Andra, fin {dr.an_act}"
+    texte: "de la radioactivité déclarée (pour l'essentiel un maximum, non une mesure exacte) dans {dr.ha_vol_a} % du volume : les déchets de haute activité recensés dans les bilans de l'Andra, fin {dr.an_act}"
   - ancre: "volume-radioactivite"
     fort: "{dr.masse_act} %"
     texte: "de la radioactivité déclarée dans plus de neuf dixièmes du volume, fin {dr.an_act} : les déchets de faible et moyenne activité à vie courte et de très faible activité"
   - ancre: "stockage"
     fort: "Cigéo"
-    texte: "n'a pas encore reçu son autorisation de création : le centre de stockage prévu à Bure pour les déchets de haute activité et de moyenne activité à vie longue"
+    texte: "n'avait pas encore reçu son autorisation de création au 29 novembre 2026 : le centre de stockage prévu à Bure pour les déchets de haute activité et de moyenne activité à vie longue"
 ---
 
 {{< reutiliser-ancre >}}
@@ -118,7 +118,7 @@ Cigéo est un centre de stockage en couche géologique profonde prévu à Bure (
 </ol>
 </div>
 
-Au 12&nbsp;novembre 2026, aucun décret d'autorisation de création n'avait été publié au Journal officiel.
+Au 29&nbsp;novembre 2026, aucun décret d'autorisation de création n'avait été publié au Journal officiel.
 
 ## Ce qui reste hors des bilans {#hors-bilans}
 
@@ -134,7 +134,7 @@ Restent aussi hors des bilans, notamment, les résidus du traitement des minerai
 - **Des volumes sans radioactivité déclarée.** La variante qui leur attribue l'activité moyenne de leur catégorie repose sur une hypothèse&nbsp;: elle teste la sensibilité du résultat, elle ne le valide pas.
 - **Un périmètre hors bilans non réconcilié.** Depuis le fichier de fin {{< dr-val "an_hors" >}}, le fichier ouvert classe hors des catégories des bilans un volume qui atteint {{< dr-val "hors" >}}&nbsp;million de mètres cubes à fin {{< dr-val "an_vol" >}}&nbsp;; sa famille des résidus de conversion de l'uranium ({{< dr-val "rtcu" >}}&nbsp;million de m³) comprend, en plus des volumes que l'Andra publie pour Malvési, une ligne de stériles d'une ancienne mine de soufre, que l'Andra ne compte pas dans ces volumes. Ce total n'est pas interprété ici.
 - **Les déchets, pas les matières.** Les matières radioactives (uranium appauvri, combustibles usés en attente de traitement) ne sont pas des déchets au sens de la loi, sauf si l'autorité administrative les requalifie en déchets (code de l'environnement, art.&nbsp;L.&nbsp;542-1-1 et L.&nbsp;542-13-2), et ne figurent pas dans ces chiffres.
-- **L'état des filières et de Cigéo est repris de sources publiées.** Il n'est pas calculé par le script de lecture des données&nbsp;: celui des filières est lu dans *Les Essentiels 2026* de l'Andra, celui de Cigéo a été vérifié le 12&nbsp;novembre 2026 sur Légifrance (Journal officiel) et sur la page de la préfecture de la Meuse.
+- **L'état des filières et de Cigéo est repris de sources publiées.** Il n'est pas calculé par le script de lecture des données&nbsp;: celui des filières est lu dans *Les Essentiels 2026* de l'Andra, celui de Cigéo a été vérifié le 12&nbsp;novembre 2026 sur Légifrance (Journal officiel) et sur la page de la préfecture de la Meuse, puis le 29&nbsp;novembre 2026 dans les données ouvertes du Journal officiel et sur les pages de la préfecture de la Meuse et de l'Autorité de sûreté nucléaire et de radioprotection.
 
 <aside class="encadre">
 

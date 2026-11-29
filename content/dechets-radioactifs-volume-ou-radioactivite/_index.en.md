@@ -4,7 +4,7 @@ url: /en/radioactive-waste-volume-or-radioactivity/
 description: "At end-{dr.an_act}, high-level waste made up {dr.ha_vol_a}% of the volume of radioactive waste recorded in Andra's inventory summaries and {dr.ha_act}% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence. Volume, radioactivity and disposal route, category by category (Andra, open data and Les Essentiels 2026)."
 chapo: "In France, radioactive waste is first counted in cubic metres: {dr.tot5} million at end-{dr.an_vol} in Andra's inventory summaries. But volume says neither where the radioactivity is nor what remains unresolved. At end-{dr.an_act}, high-level waste made up {dr.ha_vol_a}% of the volume and {dr.ha_act}% of the declared radioactivity (mostly an upper bound, not an exact measurement); its final disposal is planned in the Cigéo facility at Bure, which has not yet received its construction licence."
 date: 2026-10-26
-lastmod: 2026-11-13
+lastmod: 2026-11-29
 journal:  # revisions that change how the page reads
   - {date: 2026-11-13, texte: "Correction: an explanation attributing the lack of a disposal route to management constraints, which was not established for this finding, has been removed; Cigéo, declared to be of public utility in 2022, “has not yet received its construction licence” instead of “is not yet licensed”. Title reworded."}
   - {date: 2026-11-12, texte: "Revision: declared radioactivity, mostly an upper bound, stated next to each share and documented in the data file and the chart; the Manche centre in its closure phase, not under surveillance; two rankings that on their own measure neither doses, nor how long the waste remains hazardous, nor cost; Malvési reconciled with the volumes Andra publishes; volumes outside the balances counted in tonnes, not added to cubic metres; status of Cigéo checked as of 12 November 2026."}
@@ -53,7 +53,7 @@ reperes:  # three key results under the standfirst, from 600 px wide (partials/r
     texte: "of the declared radioactivity in over nine tenths of the volume at end-{dr.an_act}: low- and intermediate-level short-lived waste and very-low-level waste"
   - ancre: "disposal"
     fort: "Cigéo"
-    texte: "has not yet received its construction licence: the disposal facility planned at Bure for high-level and long-lived intermediate-level waste"
+    texte: "had not yet received its construction licence as of 29 November 2026: the disposal facility planned at Bure for high-level and long-lived intermediate-level waste"
 ---
 
 {{< reutiliser-ancre >}}
@@ -115,7 +115,7 @@ Cigéo is a deep geological disposal facility planned at Bure (Meuse). It was de
 </ol>
 </div>
 
-As of 12 November 2026, no decree granting the construction licence had been published in the Journal officiel.
+As of 29 November 2026, no decree granting the construction licence had been published in the Journal officiel.
 
 ## What remains outside the inventory summaries {#outside-balances}
 
@@ -131,7 +131,7 @@ Also outside the inventory summaries are, in particular, residues from the proce
 - **Volumes without declared radioactivity.** The variant crediting them with the average activity of their category rests on an assumption: it tests the sensitivity of the result; it does not validate it.
 - **An unreconciled scope outside the inventory summaries.** Since the end-{{< dr-val "an_hors" >}} file, the open file has classified, outside the categories of the inventory summaries, a volume that reaches {{< dr-val "hors" >}} million cubic metres at end-{{< dr-val "an_vol" >}}; its uranium conversion residues family ({{< dr-val "rtcu" >}} million m³) includes, in addition to the volumes Andra publishes for Malvési, an entry for waste rock from a former sulphur mine that Andra does not count in those volumes. That total is not interpreted here.
 - **Waste, not materials.** Radioactive materials (depleted uranium, spent fuel awaiting reprocessing) are not waste under French law, unless the administrative authority reclassifies them as such (Environment Code, Articles L.&nbsp;542-1-1 and L.&nbsp;542-13-2), and are not included in these figures.
-- **The status of disposal routes and of Cigéo is taken from published sources.** It is not computed by the data-reading script: the status of disposal routes is taken from Andra's *Les Essentiels 2026*, and that of Cigéo was checked on 12 November 2026 on Légifrance (Journal officiel) and on the Meuse prefecture's web page.
+- **The status of disposal routes and of Cigéo is taken from published sources.** It is not computed by the data-reading script: the status of disposal routes is taken from Andra's *Les Essentiels 2026*, and that of Cigéo was checked on 12 November 2026 on Légifrance (Journal officiel) and on the Meuse prefecture's web page, then on 29 November 2026 in the Journal officiel's open data and on the web pages of the Meuse prefecture and of the nuclear safety and radiation protection authority (ASNR).
 
 <aside class="encadre">
 

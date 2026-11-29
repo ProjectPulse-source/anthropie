@@ -54,7 +54,7 @@ reperes:  # three key results under the standfirst, from 600 px wide (partials/r
     texte: "of connection capacity reserved by data centres on the French transmission grid (run by RTE) as of May 2026, against about {dtc.res_fin2024} GW at end-2024"
   - ancre: "timing"
     fort: "{dtc.st_2030} GW out of {dtc.actif_dc} GW"
-    texte: "reserved by data centres as of {dtc.date_fig23} were for commissioning in 2030 or later: more than half of the total (measured on an RTE figure)"
+    texte: "reserved by data centres as of {dtc.date_fig23} was for commissioning in 2030 or later: more than half of the total (measured on an RTE figure)"
   - ancre: "timing"
     fort: "About {dtc.st_abandon} GW"
     texte: "of data-centre reservations abandoned between 2023 and {dtc.date_fig23}, against {dtc.st_raccorde} GW of projects actually connected over the same period (measured on an RTE figure)"
