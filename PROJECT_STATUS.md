@@ -1,6 +1,6 @@
 # Project Status — stephane-lalut.com
 
-## 2026-11-29 — Figure de la boucle anthropique : V3-C en production (FR, EN, ordinateur et téléphone) — NON COMMITÉ
+## 2026-11-29 — Figure de la boucle anthropique : V3-C en production (FR, EN, ordinateur et téléphone) — poussée (`dc018136`), servie et attestée (20 figures identiques aux fichiers locaux ; liste du téléphone présente sur les trois pages)
 
 - Conception arbitrée en cinq tours (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-2*_Boucle*_arbitrage.md`) :
   frontière V ici / ailleurs, E4 sur V, trois brins (axes) sur E1 → E2, axe hors du périmètre en gris clair continu sans
