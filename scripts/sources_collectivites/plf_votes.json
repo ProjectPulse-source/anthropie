@@ -228,6 +228,11 @@
    "citation": "Mercredi 2 décembre 2026 À 10 h 30, l'après-midi, le soir et la nuit Sous réserve de sa transmission, projet de loi de finances pour 2027"
   },
   {
+   "etape": "senat_premiere_partie_fin",
+   "seance": "SENAT-ODJ-2026-11-05",
+   "citation": "Samedi 28 novembre 2026 et, éventuellement, dimanche 29 novembre 2026"
+  },
+  {
    "etape": "senat_mission_rct",
    "seance": "SENAT-ODJ-2026-11-05",
    "citation": "Relations avec les collectivités territoriales (+ articles 83 à 87)"
@@ -266,6 +271,7 @@
   "source": "SENAT-ODJ-2026-11-05",
   "debut": "2026-11-20",
   "premiere_partie_fin": "2026-11-28",
+  "premiere_partie_fin_eventuelle": "2026-11-29",
   "mission_rct": "2026-12-02",
   "amendements_rct": "2026-11-27",
   "vote_ensemble": "2026-12-09",

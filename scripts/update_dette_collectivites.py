@@ -654,7 +654,7 @@ def plf_mesures() -> dict:
 
 
 PLF_VOTES = DON / "plf_votes.json"
-PLF_VOTES_SHA = "e9f7f75ff13434c1c3c18ea47f5659f984585faab15771d076138bae1b18b03b"  # 19/11/2026 : commission des finances du Senat (12/11), etat au 19/11
+PLF_VOTES_SHA = "c45dfdf357b76ace61137fed898ea1ba09e4627808c6547808912f211e8fb8d4"  # 19/11/2026 : commission des finances du Senat (12/11), etat au 19/11
 # Etat du projet au Parlement (22/10/2026, arbitrage de l'auteur, piece 1807_Communes.txt) : chaque resultat est une
 # citation verbatim du compte rendu officiel, retrouvee par sources_collectivites/verifier_plf_votes.py dans le compte
 # rendu archive (empreinte dans plf_votes.json). Mesure -> article qui la porte ; None = credits de seconde partie.
@@ -848,7 +848,8 @@ def etat_senat(v: dict) -> dict:
                     "source": c.get("source", "liasse"), "date": v["seances"][c["seance"]]["date"]}
                    for c in v.get("commission_senat", [])],
             "debut": sen.get("debut"), "rct": sen.get("mission_rct"), "amdt": sen.get("amendements_rct"),
-            "vote": sen.get("vote_ensemble"), "pp_fin": sen.get("premiere_partie_fin"), "etat_au": v["etat_au"],
+            "vote": sen.get("vote_ensemble"), "pp_fin": sen.get("premiere_partie_fin"),
+            "pp_fin_ev": sen.get("premiere_partie_fin_eventuelle"), "etat_au": v["etat_au"],
             "seances": sorted({x["date"] for x in res.values()} | {x["date"] for x in sorts.values()})}
 
 
@@ -1139,9 +1140,11 @@ def textes_senat(r: dict, lang: str) -> dict:
             t["plf_senat_art_%d" % n] = ("%s by the Senate on %s" if L else "%s par le Sénat le %s") % (SEN_ETAT[x["statut"]][L], d(x["date"]))
         else:
             sup = any(c["statut"] == "suppression_adoptee" for c in cs_par_art.get(n, []))
+            # 29/11/2026 (relectures ciblees) : « ..., dont la commission ... propose la suppression » rattachait la
+            # suppression au texte initial (antecedent le plus proche du relatif), non a l'article.
             t["plf_senat_art_%d" % n] = ("in the %s%s" if L else "dans le %s%s") % (
-                t["plf_texte_senat"], ((", whose deletion the Senate finance committee proposes" if L else
-                                        ", dont la commission des finances du Sénat propose la suppression") if sup else ""))
+                t["plf_texte_senat"], (("; the Senate finance committee proposes deleting it" if L else
+                                        " ; la commission des finances du Sénat en propose la suppression") if sup else ""))
     # Phrases de la commission, par mesure (cle de la page) : avant le vote de seance, puis apres.
     cs_txt = commission_textes(r, es, L, d, cs_par_art)
     for cle, n in (("cpeb", 37), ("fctva", 35), ("dgf", 34), ("tva", 36), ("dilico", 84)):
@@ -1263,8 +1266,19 @@ def etape_suivante_senat(es: dict, L: int, d) -> str:
                                           "le %s, puis vote sur l'ensemble le %s")) % (d(es["debut"]), RCT[L], d(es["rct"]), d(es["vote"]))
     morceaux = []
     if not es["premiere"] and es.get("pp_fin") and au < es["pp_fin"]:
-        morceaux.append(("end of the examination of the first part scheduled for %s" if L else
-                         "fin de l'examen de la première partie prévue le %s") % d(es["pp_fin"]))
+        # 29/11/2026 (relectures ciblees) : l'ordre du jour du Senat porte « Samedi 28 novembre 2026 et, eventuellement,
+        # dimanche 29 novembre 2026 » (lu les 5 et 19/11) ; le registre n'en gardait que le 28, et l'examen a fini le 29.
+        ev = es.get("pp_fin_ev")
+        if ev:
+            a_, m_, j_ = (int(x) for x in ev.split("-"))
+            meme = ev[:7] == es["pp_fin"][:7]
+            court = (("%d %s" % (j_, MOIS_EN[m_ - 1])) if meme else date_en(date_fr(ev))) if L else \
+                ((("1er" if j_ == 1 else str(j_)) if meme else date_fr(ev)))
+            ev_txt = (" (possibly %s)" if L else " (éventuellement le %s)") % court
+        else:
+            ev_txt = ""
+        morceaux.append((("end of the examination of the first part scheduled for %s" if L else
+                          "fin de l'examen de la première partie prévue le %s") % d(es["pp_fin"])) + ev_txt)
     if "84" not in res and au < es["rct"]:
         morceaux.append(("examination of %s and article 84 on %s" if L else "examen de %s et de l'article 84 le %s") % (RCT[L], d(es["rct"])))
     morceaux.append(("vote on the whole bill on %s" if L else "vote sur l'ensemble le %s") % d(es["vote"]) if au < es["vote"] else
