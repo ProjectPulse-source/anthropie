@@ -16,6 +16,8 @@
     var legende = fig.querySelector("figcaption");
     var boutons = barre.querySelectorAll("button");
     var panneaux = fig.querySelectorAll(".boucle-exemples__panneau");
+    var listes = fig.querySelectorAll(".boucle-tel");   // texte secondaire de chaque figure (telephone)
+    var cle = fig.querySelector(".boucle-cle");          // cle des etats du schema (forme courte)
 
     function choisir(bouton) {
       var id = bouton.getAttribute("data-ex");
@@ -31,6 +33,11 @@
       if (lecture) { lecture.hidden = !id; }
       // la legende decrit le schema (tours pales) : elle cede la place a la cle de lecture sous un exemple
       if (legende) { legende.hidden = !!id; }
+      Array.prototype.forEach.call(listes, function (l) {
+        l.hidden = l.getAttribute("data-ex") !== id;
+      });
+      // la cle et l'appel « explorer les quatre cas » decrivent le schema : ils cedent la place a la lecture choisie
+      if (cle) { cle.hidden = !!id; }
     }
 
     Array.prototype.forEach.call(boutons, function (b) {

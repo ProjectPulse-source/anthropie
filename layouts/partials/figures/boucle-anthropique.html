@@ -4,7 +4,8 @@
   Remplace la lemniscate (boucle-anthropique-*.svg, fichiers retires le 29/10) sur les deux pages qui appellent ce partial.
   Bascule langue   : .Lang (fr par defaut / en si "en")
   Bascule viewport : <picture> source telephone <= 768px (cadre etroit, corps plus grands, notes dans la legende)
-  Accessibilite    : alt = description complete ; prefers-reduced-motion respecte dans les SVG (point circulant)
+  V3-C (29/11/2026, arbitrages Boucle a Boucle-05) : frontiere V ici / ailleurs, E4 sur V, trois brins (axes) sur E1 -> E2,
+  point anime supprime (auteur, 29/11). Accessibilite : alt = description complete.
   Legende          : une seule explication, dans la page (les notes ont quitte l'image, 29/10) ; "renvoi" = forme courte
   Context attendu  : dict "page" (Page) "legende" ("" ou "renvoi"), depuis le shortcode
 */}}
@@ -14,17 +15,17 @@
 {{- $mobile  := cond $isEn "/img/figures/spirale-anthropique-mobile-en.svg"  "/img/figures/spirale-anthropique-mobile.svg" -}}
 {{- /* Option E (contre-expertise jessop-11, 30/10) : la vue d'ensemble est un modele conditionnel, pas une trajectoire
        demontree ; E5 montre ses trois sorties. */ -}}
-{{- $caption := "La spirale est un modèle conditionnel, non une trajectoire démontrée ; elle se lit de bas en haut. Les tours pâles figurent, de façon schématique, des itérations passées possibles, chacune achevée par un nouveau déplacement ; ce ne sont pas des cycles historiques établis. Pâles parce qu’anciennes, leurs charges peuvent encore peser. Le tour en clair suit les cinq états de l’itération en cours, et chaque passage en tirets peut ne pas avoir lieu. À E5, le système peut s’effondrer en partie, se reconfigurer, ou déplacer de nouveau : E1′ n’existera que dans ce dernier cas." -}}
+{{- $caption := "La spirale est un modèle conditionnel, non une trajectoire démontrée ; elle se lit de bas en haut. La frontière de visibilité (V) sépare ce que le système émetteur compte, ici, de ce qui reçoit la charge, ailleurs. Les trois brins disent par quel axe la charge est déplacée : dans l’espace, dans le temps, vers d’autres groupes ; un cas peut n’en mobiliser qu’un. Une partie de la charge peut revenir, en orange, de l’ailleurs vers le système ou son successeur, en franchissant la frontière (E4), parfois sous une autre forme, après un délai, la latence, qui peut se compter en décennies. Chaque passage en tirets peut ne pas avoir lieu. À E5, le système peut s’effondrer en partie, se reconfigurer, ou déplacer de nouveau : E1′ n’existera que dans ce dernier cas." -}}
 {{- if $renvoi -}}
-  {{- $caption = "La boucle anthropique en spirale : en clair, les cinq états de l’itération en cours ; en pâle, des itérations passées possibles, figurées schématiquement." -}}
+  {{- $caption = "La boucle anthropique en spirale : ici, le système qui déplace la charge ; ailleurs, ce qui la reçoit ; entre les deux, la frontière de visibilité." -}}
 {{- end -}}
-{{- $alt := "Spirale montante formée d'une seule ligne en boucles empilées. Le tour du haut, seul en clair, porte les cinq états : E1 Déplacement, E2 Accumulation, E3 Saturation, E4 Retour, E5 Bifurcation, reliés par des transitions conditionnelles, avec un arrêt possible du transfert et un retour précoce vers l'émetteur S. Les deux tours inférieurs, de plus en plus pâles, figurent schématiquement des itérations antérieures possibles. E5 a trois sorties possibles : un effondrement partiel, une reconfiguration, ou un re-déplacement, la ligne se terminant alors en haut sur E1′, une itération suivante possible." -}}
+{{- $alt := "La boucle anthropique en spirale, dans un cadre partagé par une frontière de visibilité (V). À gauche, ici, le système émetteur (S), où l’ordre est constaté ; à droite, ailleurs, le réceptacle (R), autre lieu, autre temps ou autre groupe, où la charge est reçue. Trois brins, spatial, temporel et social, relient E1 Déplacement à E2 Accumulation, de l’autre côté de la frontière. La ligne monte vers E3 Saturation, puis revient en orange vers la frontière : E4 Retour, posé sur elle, parfois sous une autre forme. E5 Bifurcation, de nouveau ici, a trois sorties : un effondrement partiel, une reconfiguration, ou un nouveau déplacement possible vers E1′. Toutes les transitions sont en tirets, conditionnelles ; un arrêt du transfert peut mener de E2 à E5, et un retour précoce peut revenir vers S avant toute saturation. En bas, un trait gris évoque l’héritage possible d’un transfert antérieur." -}}
 {{- if $isEn -}}
-  {{- $caption = "The spiral is a conditional model, not a demonstrated trajectory; it reads from the bottom up. The faint turns depict, schematically, possible past iterations, each ended by a new displacement; they are not established historical cycles. Faint because old, their loads may still weigh. The turn in full follows the five states of the current iteration, and any dashed passage may fail to happen. At E5, the system may partly collapse, reconfigure, or displace again: E1′ will exist only in that last case." -}}
+  {{- $caption = "The spiral is a conditional model, not a demonstrated trajectory; it reads from the bottom up. The visibility boundary (V) separates what the emitting system counts, here, from what receives the load, elsewhere. The three strands show along which axis the load is displaced: in space, in time, onto other groups; a case may involve only one. Part of the load may come back, in orange, from elsewhere to the system or its successor, crossing the boundary (E4), sometimes in another form, after a delay, the latency, which can run to decades. Any dashed passage may fail to happen. At E5, the system may partly collapse, reconfigure, or displace again: E1′ will exist only in that last case." -}}
   {{- if $renvoi -}}
-    {{- $caption = "The anthropic loop as a spiral: in full, the five states of the current iteration; faint, possible past iterations, drawn schematically." -}}
+    {{- $caption = "The anthropic loop as a spiral: here, the system that displaces the load; elsewhere, what receives it; between them, the visibility boundary." -}}
   {{- end -}}
-  {{- $alt = "A rising spiral drawn as a single line in stacked loops. The top turn, the only one in full, carries the five states: E1 Displacement, E2 Accumulation, E3 Saturation, E4 Return, E5 Bifurcation, linked by conditional transitions, with a possible transfer arrest and an early return towards the emitter S. The two lower, increasingly faint turns depict, schematically, possible earlier iterations. E5 has three possible exits: a partial collapse, a reconfiguration, or a re-displacement, in which case the line ends at the top in E1′, a possible next iteration." -}}
+  {{- $alt = "The anthropic loop as a spiral, in a frame divided by a visibility boundary (V). On the left, here, the emitting system (S), where order is recorded; on the right, elsewhere, the receptacle (R), another place, time or group, where the load is received. Three strands, spatial, temporal and social, link E1 Displacement to E2 Accumulation, across the boundary. The line rises to E3 Saturation, then comes back in orange towards the boundary: E4 Return, set on it, sometimes in another form. E5 Bifurcation, here again, has three exits: a partial collapse, a reconfiguration, or a new displacement possible towards E1′. All transitions are dashed, conditional; a transfer arrest may lead from E2 to E5, and an early return may come back to S before any saturation. At the bottom, a grey line suggests the possible legacy of an earlier transfer." -}}
 {{- end -}}
 {{- /* Exemples (auteur, 29/10/2026) : des boutons recolorent la spirale d'apres le codage du corpus
        (data/boucle_exemples.yaml ; figures spirale-anthropique-<id>-*.svg du meme generateur). Retires de la forme
@@ -32,6 +33,9 @@
        garde sa legende et sa cle. Sans script : pas de boutons, la figure generique, et les quatre textes a la suite. */ -}}
 {{- $exemples := site.Data.boucle_exemples | default slice -}}
 {{- $suf := cond $isEn "-en" "" -}}
+{{- /* Telephone (auteur, 29/11/2026) : l'image garde la structure ; le texte secondaire est ici, dans la liste
+       .boucle-tel, affichee sous 769 px seulement. Donnees : data/boucle_libelles.json, ecrit par le generateur. */ -}}
+{{- $lib := index (site.Data.boucle_libelles | default dict) (cond $isEn "en" "fr") -}}
 <figure class="figure-boucle-anthropique"{{ with $exemples }} data-boucle-exemples{{ end }}>
   {{- with $exemples }}
   <div class="boucle-exemples" role="group" aria-labelledby="boucle-exemples-intitule" hidden>
@@ -54,6 +58,17 @@
          loading="lazy"
          decoding="async">
   </picture>
+  {{- with $lib }}
+  {{- /* forme courte : la cle dit deja V, E4 et E5 (lignes 2 a 4 de la liste du schema) */}}
+  <dl class="boucle-tel" data-ex="">
+    {{- range $i, $l := .schema }}{{ if not (and $renvoi (ge $i 2) (le $i 4)) }}<div><dt>{{ index $l 0 }}</dt><dd>{{ index $l 1 }}</dd></div>{{ end }}{{ end }}
+  </dl>
+  {{- range $ex := $exemples }}{{ with index $lib $ex.id }}
+  <dl class="boucle-tel" data-ex="{{ $ex.id }}" hidden>
+    {{- range . }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}
+  </dl>
+  {{- end }}{{ end }}
+  {{- end }}
   <figcaption class="figure-boucle-anthropique__caption">
     <em>{{ $caption }}</em>
   </figcaption>
@@ -65,17 +80,18 @@
       {{- if $isEn }}
       <li><strong>E1 Displacement</strong> — a burden is shifted elsewhere: another place, the future, other groups.</li>
       <li><strong>E2 Accumulation</strong> — it may build up.</li>
-      <li><strong>E3 Saturation</strong> — the receptacle may reach a limit.</li>
-      <li><strong>E4 Return</strong> — part of the burden may come back.</li>
+      <li><strong>E3 Saturation</strong> — the receptacle may stop absorbing in silence: a limit is reached, or the transfer is contested.</li>
+      <li><strong>E4 Return</strong> — part of the burden may come back, sometimes in another form.</li>
       <li><strong>E5 Bifurcation</strong> — the system may partly collapse, reconfigure, or displace again.</li>
       {{- else }}
       <li><strong>E1 Déplacement</strong> — une charge est déplacée ailleurs&nbsp;: un autre lieu, l’avenir, d’autres groupes.</li>
       <li><strong>E2 Accumulation</strong> — elle peut s’accumuler.</li>
-      <li><strong>E3 Saturation</strong> — le réceptacle peut atteindre une limite.</li>
-      <li><strong>E4 Retour</strong> — une partie de la charge peut revenir.</li>
+      <li><strong>E3 Saturation</strong> — le réceptacle peut cesser d’absorber en silence&nbsp;: limite atteinte, ou transfert contesté.</li>
+      <li><strong>E4 Retour</strong> — une partie de la charge peut revenir, parfois sous une autre forme.</li>
       <li><strong>E5 Bifurcation</strong> — le système peut s’effondrer en partie, se reconfigurer ou déplacer de nouveau.</li>
       {{- end }}
     </ol>
+    <p class="boucle-cle__notes">{{ cond $isEn "The visibility boundary (V) separates what the system counts from what receives the load. The three strands between E1 and E2 give the axis of the displacement: spatial, temporal, social; a case may involve only one. Latency is the delay before the load comes back to the system: it can run to decades, and differs for the effect, its discovery and its weight on the system. What keeps the boundary unquestioned, AWP-07 calls mediation." "La frontière de visibilité (V) sépare ce que le système compte de ce qui reçoit la charge. Les trois brins entre E1 et E2 disent l’axe du déplacement&nbsp;: spatial, temporel, social&nbsp;; un cas peut n’en mobiliser qu’un. La latence est le délai avant que la charge revienne vers le système&nbsp;: elle peut se compter en décennies, et diffère selon qu’on parle de l’effet, de sa découverte ou de son poids sur le système. Ce qui maintient la frontière incontestée, AWP-07 l’appelle médiation." | safeHTML }}</p>
     <p class="boucle-cle__appel"><a href="{{ cond $isEn "/en/anthropic-loop/" "/boucle-anthropique/" | relURL }}">{{ cond $isEn "Explore the four cases and their levels of evidence →" "Explorer les quatre cas et leurs niveaux de preuve →" }}</a></p>
   </div>
   {{- end }}
@@ -83,7 +99,7 @@
   <div class="boucle-exemples__textes" aria-live="polite">
     {{- /* Deux dimensions, deux codages (contre-expertise jessop-10, 30/10) : les tirets gardent le sens du schema ;
            le niveau de preuve passe par le disque, l'epaisseur et la marque « ? ». */}}
-    <p class="boucle-exemples__lecture" hidden>{{ cond $isEn "Each reading asks the same four questions: what is observed? what proves a transfer? which causal links are established? what trajectory can be drawn? The answers differ, and so does the shape. Each reading shows what is observed and what can be explained; that these loops form an overall dynamic remains a research hypothesis. Dashes: conditional transitions, as in the diagram · filled disc, thick line: documented · “?”: hypothesis, not established · grey dotted: not assessed." "Chaque lecture pose les mêmes quatre questions&nbsp;: qu’observe-t-on&nbsp;? qu’est-ce qui prouve un transfert&nbsp;? quels liens causaux sont établis&nbsp;? quelle trajectoire peut-on dessiner&nbsp;? Les réponses diffèrent, et la forme aussi. Chaque lecture montre ce qui s’observe et ce qui s’explique&nbsp;; que ces boucles forment une dynamique d’ensemble reste une hypothèse de recherche. Tirets&nbsp;: transitions conditionnelles, comme sur le schéma · disque plein, trait épais&nbsp;: documenté · «&nbsp;?&nbsp;»&nbsp;: hypothèse, non établie · gris pointillé&nbsp;: non évalué." | safeHTML }}</p>
+    <p class="boucle-exemples__lecture" hidden>{{ cond $isEn "Each reading asks the same four questions: what is observed? what proves a transfer? which causal links are established? what trajectory can be drawn? The answers differ, and so does the shape. Each reading shows what is observed and what can be explained; that these loops form an overall dynamic remains a research hypothesis. Dashes: conditional transitions, as in the diagram · beige disc and thick link: documented · “?”: hypothesis, not established · grey dotted: not assessed · light grey strand, unbroken and without an arrow: an axis outside the scope of the reading, which says nothing of its existence." "Chaque lecture pose les mêmes quatre questions&nbsp;: qu’observe-t-on&nbsp;? qu’est-ce qui prouve un transfert&nbsp;? quels liens causaux sont établis&nbsp;? quelle trajectoire peut-on dessiner&nbsp;? Les réponses diffèrent, et la forme aussi. Chaque lecture montre ce qui s’observe et ce qui s’explique&nbsp;; que ces boucles forment une dynamique d’ensemble reste une hypothèse de recherche. Tirets&nbsp;: transitions conditionnelles, comme sur le schéma · disque beige et lien épais&nbsp;: documenté · «&nbsp;?&nbsp;»&nbsp;: hypothèse, non établie · gris pointillé&nbsp;: non évalué · brin gris clair, continu et sans flèche&nbsp;: axe hors du périmètre de la lecture, sans préjuger de son existence." | safeHTML }}</p>
     {{- range . }}
     {{- $t := cond $isEn .en .fr }}
     <div class="boucle-exemples__panneau" data-ex="{{ .id }}">

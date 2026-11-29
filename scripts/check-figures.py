@@ -64,7 +64,10 @@ HAMPE, JAMBAGE = 0.72, 0.22
 # R6 : largeur d'affichage la plus etroite de chaque version (largeur de dessin -> px), mesuree le 11/11/2026 sur le
 # site servi (52 pages, ecrans de 320 et 900 px). Independante des generateurs : ils declarent une police minimale,
 # ce controle mesure la taille AFFICHEE.
-LARGEUR_SERVIE_MIN = {720: 786.0, 300: 277.0}
+LARGEUR_SERVIE_MIN = {720: 786.0, 300: 277.0,
+                      # spirale de la boucle (static/img/figures/, bascule propre a 768 px) : mesure du 29/11/2026 sur un
+                      # build local, /boucle-anthropique/ et /quest-ce-que-lanthropie/, FR et EN (769 et 320 px d'ecran)
+                      680: 705.0, 508: 320.0}
 TAILLE_AFFICHEE_MIN = 12.0
 
 
@@ -317,7 +320,18 @@ EXCEPTIONS: dict[str, str] = {
 
 def fichiers(args: list[str]) -> list[Path]:
     if not args:
-        return sorted((ROOT / "static" / "img").glob("*.svg"))
+        # static/img/figures/ compris (29/11/2026) : la spirale de la boucle y echappait au verrou, et ses 20 figures
+        # publiees portaient 3 a 10 defauts chacune sans que la CI le voie. Hors champ, motif nomme : les logos de
+        # static/img/publications/ (pas des figures) ; un decor sans aucun texte et cache aux lecteurs d'ecran
+        # (aria-hidden), que les regles R1 a R7, toutes portees par le texte, ne concernent pas.
+        img = ROOT / "static" / "img"
+        out = sorted(img.glob("*.svg")) + sorted((img / "figures").glob("*.svg"))
+
+        def decor(p: Path) -> bool:
+            svg = p.read_text(encoding="utf-8")
+            tete = svg[:svg.find(">") + 1]
+            return 'aria-hidden="true"' in tete and "<text" not in svg
+        return [p for p in out if not decor(p)]
     out = []
     for a in args:
         p = Path(a)

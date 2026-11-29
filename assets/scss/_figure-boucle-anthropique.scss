@@ -39,6 +39,27 @@
   }
 }
 
+/* Telephone (auteur, 29/11/2026) : texte secondaire de la figure, sous l'image, a la place des libelles qui y
+   tombaient sous 12 px. Masque des 769 px, ou l'image porte tout. */
+.boucle-tel {
+  display: none;
+  max-width: 720px;
+  margin: 0.75rem auto 0;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.boucle-tel > div { margin: 0.15rem 0; }
+.boucle-tel dt { display: inline; font-weight: 600; }
+.boucle-tel dt::after { content: " — "; font-weight: 400; }
+.boucle-tel dd { display: inline; margin: 0; }
+
+@media (max-width: 768px) {
+  .boucle-tel { display: block; }
+  .boucle-tel[hidden] { display: none; }
+}
+
 /* Boutons d'exemples (auteur, 29/10/2026) : une ligne qui passe a la ligne sur telephone, cibles de 44 px de haut. */
 .boucle-exemples {
   display: flex;
@@ -120,6 +141,12 @@
   list-style: none;
   padding-left: 0;
   margin: 0;
+}
+
+/* V3-C (29/11/2026) : frontiere, brins, latence et mediation, en une ligne de texte courant sous les cinq etats. */
+.boucle-cle__notes {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
 }
 
 .boucle-cle__appel {

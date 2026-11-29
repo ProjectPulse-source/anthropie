@@ -1,5 +1,19 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-29 — Figure de la boucle anthropique : V3-C en production (FR, EN, ordinateur et téléphone) — NON COMMITÉ
+
+- Conception arbitrée en cinq tours (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-2*_Boucle*_arbitrage.md`) :
+  frontière V ici / ailleurs, E4 sur V, trois brins (axes) sur E1 → E2, axe hors du périmètre en gris clair continu sans
+  pointe, régime fossile hors de la boucle, point animé supprimé, « fédérés » retiré de E1′, Rome E2 recodé (auteur, 29/11).
+- Générateur `WORKING PAPERS/AWP-07/REVISION_V2/21_MAQUETTE_SITE/spirale.py` (+ `exemples.py`) : `--site` copie les 20 SVG
+  et écrit `data/boucle_libelles.json`. Téléphone (décision de l'auteur, 29/11) : texte secondaire dans une liste HTML sous
+  l'image (`.boucle-tel`), pour 12 px affichés à 320 px. Ordre des boutons : numérique, dette, environnement, Rome.
+- Verrou `check-figures.py` : `static/img/figures/` entre dans son champ (la spirale y échappait, 3 à 10 défauts par
+  figure en ligne) ; largeurs servies mesurées (680 → 705, 508 → 320). Limite déclarée : R2 ne mesure pas un trait qui
+  traverse un texte (les contrôleurs l'ont fait au rendu).
+- Contrôles : `check-all --ci` 0 ; build ; `typo_build` 0 ; recette 390 et 1280 px FR/EN, chaque bouton, débordement 0 ;
+  deux contrôleurs indépendants, cinq passages, dernier sans défaut bloquant ni gênant sur les figures.
+
 ## 2026-11-28 — `/comment-lecriture-a-transforme-la-pensee/` : reprise de fond et de forme (FR, EN)
 
 - Pièce « Ecriture.txt » arbitrée (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-28_Ecriture_arbitrage.md`).

@@ -1,0 +1,450 @@
+{
+ "fr": {
+  "schema": [
+   [
+    "ici",
+    "système émetteur (S) : l’ordre est constaté"
+   ],
+   [
+    "ailleurs",
+    "réceptacle (R), autre lieu, autre temps, autre groupe : la charge y est reçue"
+   ],
+   [
+    "V",
+    "frontière de visibilité"
+   ],
+   [
+    "E4 Retour",
+    "vers le système (S) ou son successeur, parfois sous une autre forme"
+   ],
+   [
+    "E5 Bifurcation",
+    "effondrement partiel, reconfiguration, ou nouveau déplacement possible (E1′)"
+   ],
+   [
+    "arrêt du transfert",
+    "de E2 à E5 (pointillé fin)"
+   ],
+   [
+    "retour précoce",
+    "vers S, avant toute saturation"
+   ],
+   [
+    "trait gris, en bas",
+    "héritage possible d’un transfert antérieur"
+   ]
+  ],
+  "rome": [
+   [
+    "ici",
+    "centre de l’Empire"
+   ],
+   [
+    "ailleurs",
+    "provinces, esclaves, soldats ; tribut, blé, travail, service"
+   ],
+   [
+    "E1",
+    "Vers provinces et esclaves — documenté"
+   ],
+   [
+    "E2",
+    "Prélèvements cumulés — documenté"
+   ],
+   [
+    "E3",
+    "Plus assez d’ailleurs — hypothèse"
+   ],
+   [
+    "E4",
+    "Métal dégradé, sac de 410 — hypothèse"
+   ],
+   [
+    "E5",
+    "476 : l’Ouest tombe, l’Est tient — documenté ; le lien qui y mène : hypothèse"
+   ],
+   [
+    "E1′",
+    "non évalué"
+   ],
+   [
+    "brins",
+    "spatial, social ; hors du périmètre : temporel"
+   ],
+   [
+    "retour précoce (vers S)",
+    "hypothèse"
+   ],
+   [
+    "arrêt du transfert (E2 → E5)",
+    "non évalué"
+   ]
+  ],
+  "energie": [
+   [
+    "ici",
+    "économies en transition"
+   ],
+   [
+    "ailleurs",
+    "territoires miniers, avenir ; métaux, déchets à traiter"
+   ],
+   [
+    "E1",
+    "Vers les mines, les déchets futurs — documenté"
+   ],
+   [
+    "E2",
+    "Accumulation non mesurée — hypothèse"
+   ],
+   [
+    "E3",
+    "Signaux, seuil non nommé — hypothèse"
+   ],
+   [
+    "E4",
+    "Retour : non évalué"
+   ],
+   [
+    "E5",
+    "non évalué"
+   ],
+   [
+    "E1′",
+    "nouveau déplacement possible — hypothèse ; le lien qui y mène : non évalué"
+   ],
+   [
+    "brins",
+    "spatial, temporel (passage à E2 : hypothèse) ; hors du périmètre : social"
+   ],
+   [
+    "retour précoce (vers S)",
+    "hypothèse"
+   ],
+   [
+    "arrêt du transfert (E2 → E5)",
+    "non évalué"
+   ],
+   [
+    "trait double, à droite",
+    "régime fossile, toujours actif"
+   ]
+  ],
+  "dette": [
+   [
+    "ici",
+    "comptes publics de l’année"
+   ],
+   [
+    "ailleurs",
+    "années suivantes ; patrimoine et charges transmis"
+   ],
+   [
+    "E1",
+    "Report patrimonial vers l’avenir — documenté"
+   ],
+   [
+    "E2",
+    "Dette accrue, patrimoine net réduit — documenté"
+   ],
+   [
+    "E3",
+    "Saturation non établie — hypothèse"
+   ],
+   [
+    "E4",
+    "Retour non testé — hypothèse"
+   ],
+   [
+    "E5",
+    "non évalué"
+   ],
+   [
+    "E1′",
+    "non évalué"
+   ],
+   [
+    "brins",
+    "temporel ; hors du périmètre : spatial, social"
+   ],
+   [
+    "retour précoce (vers S)",
+    "hypothèse"
+   ],
+   [
+    "arrêt du transfert (E2 → E5)",
+    "non évalué"
+   ]
+  ],
+  "numerique": [
+   [
+    "ici",
+    "usagers et services"
+   ],
+   [
+    "ailleurs",
+    "territoires, avenir, populations ; centres de données, réseaux, mines"
+   ],
+   [
+    "E1",
+    "La matière travaille ailleurs — documenté"
+   ],
+   [
+    "E2",
+    "Engagements qui se cumulent — documenté"
+   ],
+   [
+    "E3",
+    "Saturation non établie — hypothèse"
+   ],
+   [
+    "E4",
+    "Retour non établi — hypothèse"
+   ],
+   [
+    "E5",
+    "Options ouvertes — hypothèse"
+   ],
+   [
+    "E1′",
+    "nouveau déplacement possible — hypothèse"
+   ],
+   [
+    "brins",
+    "spatial, temporel, social"
+   ],
+   [
+    "retour précoce (vers S)",
+    "non évalué"
+   ],
+   [
+    "arrêt du transfert (E2 → E5)",
+    "non évalué"
+   ]
+  ]
+ },
+ "en": {
+  "schema": [
+   [
+    "here",
+    "emitting system (S): order is recorded"
+   ],
+   [
+    "elsewhere",
+    "receptacle (R), another place, time or group: the load is received"
+   ],
+   [
+    "V",
+    "visibility boundary"
+   ],
+   [
+    "E4 Return",
+    "back to the system (S) or its successor, sometimes in another form"
+   ],
+   [
+    "E5 Bifurcation",
+    "partial collapse, reconfiguration, or a new displacement possible (E1′)"
+   ],
+   [
+    "transfer arrest",
+    "from E2 to E5 (fine dotted line)"
+   ],
+   [
+    "early return",
+    "back to S, before any saturation"
+   ],
+   [
+    "grey line, bottom",
+    "possible legacy of an earlier transfer"
+   ]
+  ],
+  "rome": [
+   [
+    "here",
+    "the imperial centre"
+   ],
+   [
+    "elsewhere",
+    "provinces, slaves, soldiers; tribute, grain, labour, service"
+   ],
+   [
+    "E1",
+    "Towards provinces and slaves — documented"
+   ],
+   [
+    "E2",
+    "Levies accumulate — documented"
+   ],
+   [
+    "E3",
+    "Not enough elsewhere left — hypothesis"
+   ],
+   [
+    "E4",
+    "Debased coin, sack of 410 — hypothesis"
+   ],
+   [
+    "E5",
+    "476: the West falls, the East holds — documented; the link leading to it: hypothesis"
+   ],
+   [
+    "E1′",
+    "not assessed"
+   ],
+   [
+    "strands",
+    "spatial, social; outside the scope: temporal"
+   ],
+   [
+    "early return (to S)",
+    "hypothesis"
+   ],
+   [
+    "transfer arrest (E2 → E5)",
+    "not assessed"
+   ]
+  ],
+  "energie": [
+   [
+    "here",
+    "economies in transition"
+   ],
+   [
+    "elsewhere",
+    "mining regions, the future; metals, waste to be treated"
+   ],
+   [
+    "E1",
+    "Towards mines, future waste — documented"
+   ],
+   [
+    "E2",
+    "Accumulation not measured — hypothesis"
+   ],
+   [
+    "E3",
+    "Signals, no threshold named — hypothesis"
+   ],
+   [
+    "E4",
+    "Return: not assessed"
+   ],
+   [
+    "E5",
+    "not assessed"
+   ],
+   [
+    "E1′",
+    "new displacement possible — hypothesis; the link leading to it: not assessed"
+   ],
+   [
+    "strands",
+    "spatial, temporal (passage to E2: a hypothesis); outside the scope: social"
+   ],
+   [
+    "early return (to S)",
+    "hypothesis"
+   ],
+   [
+    "transfer arrest (E2 → E5)",
+    "not assessed"
+   ],
+   [
+    "double line, right",
+    "fossil regime, still active"
+   ]
+  ],
+  "dette": [
+   [
+    "here",
+    "this year’s public accounts"
+   ],
+   [
+    "elsewhere",
+    "the years that follow; wealth and burdens handed on"
+   ],
+   [
+    "E1",
+    "Balance-sheet shift to the future — documented"
+   ],
+   [
+    "E2",
+    "Debt up, net worth down — documented"
+   ],
+   [
+    "E3",
+    "Saturation not established — hypothesis"
+   ],
+   [
+    "E4",
+    "Return not tested — hypothesis"
+   ],
+   [
+    "E5",
+    "not assessed"
+   ],
+   [
+    "E1′",
+    "not assessed"
+   ],
+   [
+    "strands",
+    "temporal; outside the scope: spatial, social"
+   ],
+   [
+    "early return (to S)",
+    "hypothesis"
+   ],
+   [
+    "transfer arrest (E2 → E5)",
+    "not assessed"
+   ]
+  ],
+  "numerique": [
+   [
+    "here",
+    "users and services"
+   ],
+   [
+    "elsewhere",
+    "territories, the future, populations; data centres, grids, mines"
+   ],
+   [
+    "E1",
+    "Matter put to work elsewhere — documented"
+   ],
+   [
+    "E2",
+    "Commitments pile up — documented"
+   ],
+   [
+    "E3",
+    "Saturation not established — hypothesis"
+   ],
+   [
+    "E4",
+    "Return not established — hypothesis"
+   ],
+   [
+    "E5",
+    "Options left open — hypothesis"
+   ],
+   [
+    "E1′",
+    "new displacement possible — hypothesis"
+   ],
+   [
+    "strands",
+    "spatial, temporal, social"
+   ],
+   [
+    "early return (to S)",
+    "not assessed"
+   ],
+   [
+    "transfer arrest (E2 → E5)",
+    "not assessed"
+   ]
+  ]
+ }
+}
