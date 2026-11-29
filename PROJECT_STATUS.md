@@ -14,6 +14,9 @@
   19 records (verbatim canonique ajouté aux deux descriptions, métadonnées seules).
 - Wikidata : deux P953 (v2 FR et EN, avec P407) ajoutés à Q140446195, relus par l'API (révision 2576065660),
   `check-wikidata-registre` OK ; dossier `Wikidata/Import_Wikidata_Laura_2026-11-29_AWP-07_v2/`.
+- Ménage du chantier : l'entrée « Boucle anthropique » du glossaire (FR, EN) disait encore suivre « la version révisée,
+  non encore déposée » d'AWP-07 ; elle renvoie à la version 2 (journal, `lastmod` 29/11, 18/11 ajouté à l'historique des
+  dates de fond). Build, `typo_build` 0, `check-all --ci` 0, `check-dates-build` 0.
 
 ## 2026-11-29 — Figure de la boucle anthropique : V3-C en production (FR, EN, ordinateur et téléphone) — poussée (`dc018136`), servie et attestée (20 figures identiques aux fichiers locaux ; liste du téléphone présente sur les trois pages)
 

@@ -1,11 +1,12 @@
 ---
 date: 2026-04-15  # premier commit de la page (git log --follow)
-lastmod: 2026-11-18
+lastmod: 2026-11-29
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction: the “Anthropic loop” entry now gives the AWP-07 definition (five states, from displacement to bifurcation); the return toward cognition becomes one case of it, specific to the digital metaprogramme."}
   - {date: 2026-11-05, texte: "Corrections: Jevons effect (extreme case of the rebound effect), boomerang effect (credit to Ulrich Beck, balance not asserted), registers of debt (a possible displacement, to be established case by case)."}
   - {date: 2026-11-16, texte: "Source review: definitions aligned with the deposited working papers (including saturation, and the anthropic loop following the revised AWP-07); “entropic externalisation” presented as an inquiry the hypothesis directs, without prejudging its outcome."}
   - {date: 2026-11-18, texte: "“Anthropy” entry aligned with AWP-01's canonical definition (§ 1.2)."}
+  - {date: 2026-11-29, texte: "“Anthropic loop” entry: reference to version 2 of AWP-07, deposited on 29/11/2026."}
 title: "Glossary"
 og_title: "Glossary — the concepts, defined and sourced — S. Lalut"
 description: "Key terms of the anthropic framework."
@@ -135,7 +136,7 @@ Anthropy rests on a single hypothesis — social systems displace disorder rathe
 
 <div class="glossaire-entry" id="anthropic-loop">
 <dt>Anthropic loop</dt>
-<dd>A sequence of five conditional states describing what becomes of the disorder a social system makes others bear: displacement toward a receptacle (E1), accumulation (E2), saturation (E3), a possible return toward the emitting system (E4), bifurcation (E5) — new displacement, reconfiguration or partial collapse. After displacement, no passage is compulsory. Formalised in <a href="/en/awp/awp-07/">AWP-07</a>: this definition follows its revised version, not yet deposited; the version deposited in July 2026 treats accumulation as automatic and states the cycle without conditions. Presented on the page <a href="/en/anthropic-loop/">What is the anthropic loop?</a>. In the digital metaprogramme, the return can target the very capacity that made displacement possible, cognition: captured attention, delegated judgement. It is then a return, not a fourth axis of transfer. See also <a href="/en/quest-ce-que-lanthropie/">What is anthropy?</a> and <a href="/en/awp/awp-06/">AWP-06</a>.</dd>
+<dd>A sequence of five conditional states describing what becomes of the disorder a social system makes others bear: displacement toward a receptacle (E1), accumulation (E2), saturation (E3), a possible return toward the emitting system (E4), bifurcation (E5) — new displacement, reconfiguration or partial collapse. After displacement, no passage is compulsory. Formalised in <a href="/en/awp/awp-07/">AWP-07</a>, whose version 2 (November 2026) this definition follows; version 1, deposited in July 2026, treated accumulation as automatic and stated the cycle without conditions. Presented on the page <a href="/en/anthropic-loop/">What is the anthropic loop?</a>. In the digital metaprogramme, the return can target the very capacity that made displacement possible, cognition: captured attention, delegated judgement. It is then a return, not a fourth axis of transfer. See also <a href="/en/quest-ce-que-lanthropie/">What is anthropy?</a> and <a href="/en/awp/awp-06/">AWP-06</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="epistemic-order">

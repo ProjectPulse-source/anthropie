@@ -1,11 +1,12 @@
 ---
 date: 2026-04-02  # premier commit de la page (git log --follow)
-lastmod: 2026-11-18
+lastmod: 2026-11-29
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction : l'entrée « Boucle anthropique » donne désormais la définition d'AWP-07 (cinq états, du déplacement à la bifurcation) ; le retour vers la cognition en devient un cas, propre au métaprogramme numérique."}
   - {date: 2026-11-05, texte: "Corrections : effet Jevons (cas extrême de l'effet rebond), effet boomerang (crédit à Ulrich Beck, bilan non affirmé), registres de la dette (un déplacement possible, à établir cas par cas)."}
   - {date: 2026-11-16, texte: "Relecture des sources : définitions alignées sur les working papers déposés (dont la saturation, et la boucle anthropique selon la version révisée d'AWP-07) ; « externalisation entropique » présentée comme une recherche que l'hypothèse oriente, sans en préjuger le résultat."}
   - {date: 2026-11-18, texte: "Entrée « Anthropie » alignée sur la définition canonique d'AWP-01 (§ 1.2)."}
+  - {date: 2026-11-29, texte: "Entrée « Boucle anthropique » : renvoi à la version 2 d'AWP-07, déposée le 29/11/2026."}
 title: "Glossaire"
 og_title: "Glossaire — les notions, définies et sourcées — S. Lalut"
 description: "Glossaire des termes clés du cadre anthropique."
@@ -135,7 +136,7 @@ L'anthropie repose sur une hypothèse unique — les systèmes sociaux déplacen
 
 <div class="glossaire-entry" id="boucle-anthropique">
 <dt>Boucle anthropique</dt>
-<dd>Suite de cinq états conditionnels qui décrit ce que devient le désordre qu'un système social fait supporter ailleurs&nbsp;: déplacement vers un réceptacle (E1), accumulation (E2), saturation (E3), retour possible vers le système émetteur (E4), bifurcation (E5) — nouveau déplacement, reconfiguration ou effondrement partiel. Après le déplacement, aucun passage n'est obligé. Formalisée dans <a href="/awp/awp-07/">AWP-07</a>&nbsp;: cette définition suit sa version révisée, non encore déposée&nbsp;; la version déposée en juillet 2026 tient l'accumulation pour automatique et énonce le cycle sans condition. Présentée sur la page <a href="/boucle-anthropique/">Qu'est-ce que la boucle anthropique&nbsp;?</a>. Dans le métaprogramme numérique, le retour peut viser la capacité même qui avait rendu le déplacement possible, la cognition&nbsp;: attention captée, jugement délégué. C'est alors un retour, non un quatrième axe de transfert. Voir aussi <a href="/quest-ce-que-lanthropie/">Qu'est-ce que l'anthropie&nbsp;?</a> et <a href="/awp/awp-06/">AWP-06</a>.</dd>
+<dd>Suite de cinq états conditionnels qui décrit ce que devient le désordre qu'un système social fait supporter ailleurs&nbsp;: déplacement vers un réceptacle (E1), accumulation (E2), saturation (E3), retour possible vers le système émetteur (E4), bifurcation (E5) — nouveau déplacement, reconfiguration ou effondrement partiel. Après le déplacement, aucun passage n'est obligé. Formalisée dans <a href="/awp/awp-07/">AWP-07</a>, dont cette définition suit la version 2 (novembre 2026)&nbsp;; la version 1, déposée en juillet 2026, tenait l'accumulation pour automatique et énonçait le cycle sans condition. Présentée sur la page <a href="/boucle-anthropique/">Qu'est-ce que la boucle anthropique&nbsp;?</a>. Dans le métaprogramme numérique, le retour peut viser la capacité même qui avait rendu le déplacement possible, la cognition&nbsp;: attention captée, jugement délégué. C'est alors un retour, non un quatrième axe de transfert. Voir aussi <a href="/quest-ce-que-lanthropie/">Qu'est-ce que l'anthropie&nbsp;?</a> et <a href="/awp/awp-06/">AWP-06</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="ordre-epistemique">
