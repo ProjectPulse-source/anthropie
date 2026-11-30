@@ -22,6 +22,15 @@
   figurent plus dans la version en vigueur depuis le 21/02/2026 (Légifrance, lue le 30/11). Citation, lien et page
   corrigés, montants inchangés ; la condition ajoutée le 29/11 sur la foi de l'ancienne version est retirée avant toute
   publication. Relevé par la vérification contradictoire du dossier du lot (réponse du 30/11, arbitrée dans le lot).
+- **Seconde série du 30/11 (`6cf9dffd`, `0692de9d`, `49b908ab` ; instantanés `9049817c`)** : la réponse de la
+  vérification contradictoire du dossier du lot, arbitrée point par point (vingt questions ; arbitrage dans
+  `.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-11-30_Relectures_ciblees_arbitrage.md` de `D:\PRO`). Corrigés :
+  référent de la suppression proposée et date d'examen « prévue » (générateur du PLF) ; Cigéo daté partout ; solaire
+  (rapport calculé, non convention) et PIB à prix constants ; année des revenus de la dépense imprévue ; champ des
+  repères des professeurs (lycées polyvalents compris, hors Mayotte, candidats présents, part des classes d'au moins 35
+  élèves), avec un témoin de frontière à 30,0 ; calques anglais. Rejetés avec motif : formule du gabarit dette (règle
+  verrouillée), « budget bill », « arbitrated in writing », « 1,36 point de pourcentage ». 23 pages réattestées ;
+  contrôles 0.
 - **Repères (`9f249e72`)** : aucun écart de fond. Corrigés : un accord (« was »), Cigéo daté au 29/11 après
   vérification du Journal officiel, la ponctuation et l'unité du solaire.
 - **Méthode (`16f532c8`)** :
