@@ -19,6 +19,9 @@ extraction que check-rendu-ressources.py : scripts/ressources_build.py). Le cont
 n'y sont pas, et les classe (décision de l'auteur du 30/11/2026, étape 2 du plan d'autopilote) :
 - VALEUR OU DATE SEULE : même tournure (squelette : typographie neutralisée, chiffres et noms de mois masqués) qu'une
   phrase relue. Non signalée : la tournure a été lue, le nombre est tenu par les gardes du générateur. Comptée.
+- STATUT PRÉVALIDÉ (étape 3) : sur les seules pages du projet de loi de finances (entrée `plf-2027-etat` du registre
+  de péremption), même tournure qu'une phrase relue, un statut du vocabulaire fermé du générateur remplacé par un autre
+  (STATUT, SEN_COURT, ART_N…, lus dans update_dette_collectivites.py et relus au relevé des tournures). Comptée.
 - FORME NOUVELLE : à relire. Propre à une page : issue « Relecture ciblée : <page> ». Même tournure sur plusieurs
   pages (gabarit, composant commun) : UNE issue « Relecture ciblée (commune) : <phrase> », qui se relit une fois et
   s'atteste partout par --instantane-commune.
@@ -34,13 +37,15 @@ d'historique rendaient fausse ; un en-tête de l'ancien format est accepté et c
 Le texte servi comprend, depuis le 27/11/2026 (décision de l'auteur), les alt, les title et les textes des figures
 SVG servies (ressources_build.hors_prose) ; les éléments de figure sans lettre sont écartés et comptés.
 Témoin (--temoin) : une valeur changée dans la prose doit PASSER (valeur seule) ; un mot ajouté à la prose, un alt, un
-title, le texte d'une figure doivent SORTIR ; un instantané retouché doit perdre son empreinte ; une tournure nouvelle
-commune à deux pages doit former un seul groupe.
+title, le texte d'une figure doivent SORTIR ; un statut remplacé par un autre du vocabulaire doit passer, un mot hors
+vocabulaire et la même substitution hors périmètre doivent sortir ; un instantané retouché doit perdre son empreinte ;
+une tournure nouvelle commune à deux pages doit former un seul groupe.
 Condition de mort : aucune -- permanent, réexaminé à la revue annuelle (R2).
 Sortie console ASCII pur.
 """
 from __future__ import annotations
 
+import ast
 import hashlib
 import json
 import re
@@ -103,8 +108,36 @@ def squelette(s: str) -> str:
     return " ".join(p.split())
 
 
-def changees(servies: list[str], relues: list[str]) -> tuple[list[str], list[str]]:
-    """Phrases servies absentes de la relecture : (forme nouvelle, valeur ou date seule)."""
+# Statuts prévalidés (étape 3, 30/11/2026) : sur les seules pages du projet de loi de finances (entrée `plf-2027-etat`
+# du registre data/sources_maj.json), un statut remplacé par un autre du même vocabulaire fermé du générateur
+# (« supprimé en séance », « a adopté l'article N modifié »…), lus une fois au relevé des tournures, ne rouvre pas la
+# relecture. Le vocabulaire est lu dans le code du générateur (source unique) ; hors de ces pages, rien n'est toléré.
+VOCABULAIRES = ("STATUT", "STATUT_COURT", "SEN_ETAT", "SEN_COURT", "VERBE_SENAT", "ART_SEANCE", "ART_N", "L_PRONOM",
+                "QUE_SENAT", "SORT_TXT")
+
+
+def statuts_plf() -> tuple[set, re.Pattern | None]:
+    """(pages du projet de loi de finances, motif des statuts prévalidés) ; (set(), None) si l'un manque."""
+    try:
+        reg = json.loads((rb.ROOT / "data" / "sources_maj.json").read_text(encoding="utf-8"))
+        pages = set(next(s for s in reg["sources"] if s["id"] == "plf-2027-etat")["pages"])
+        src = (rb.ROOT / "scripts" / "update_dette_collectivites.py").read_text(encoding="utf-8")
+    except (OSError, StopIteration, KeyError, ValueError):
+        return set(), None
+    expr = set()
+    for n in ast.parse(src).body:
+        if isinstance(n, ast.Assign) and len(n.targets) == 1 and getattr(n.targets[0], "id", None) in VOCABULAIRES:
+            for paire in ast.literal_eval(n.value).values():
+                expr.update(paire)
+    motifs = [r"(?<!\w)" + re.escape(squelette(e.replace("%d", "1"))).replace("%s", ".+?") + r"(?!\w)"
+              for e in sorted(expr, key=len, reverse=True)]
+    return pages, (re.compile("|".join(motifs)) if motifs else None)
+
+
+def changees(servies: list[str], relues: list[str], statuts: re.Pattern | None = None
+             ) -> tuple[list[str], list[str], list[str]]:
+    """Phrases servies absentes de la relecture : (forme nouvelle, valeur ou date seule, statut prévalidé changé).
+    `statuts` : motif des statuts prévalidés, pour les seules pages du projet de loi de finances."""
     reste = Counter(sans_typo(r) for r in relues)
     absentes = []
     for s in servies:
@@ -114,8 +147,13 @@ def changees(servies: list[str], relues: list[str]) -> tuple[list[str], list[str
         else:
             absentes.append(s)
     tournures = {squelette(r) for r in relues}
-    nouvelles = [s for s in absentes if squelette(s) not in tournures]
-    return nouvelles, [s for s in absentes if squelette(s) in tournures]
+    valeurs = [s for s in absentes if squelette(s) in tournures]
+    reste_ = [s for s in absentes if squelette(s) not in tournures]
+    if statuts is None:
+        return reste_, valeurs, []
+    st = {statuts.sub("STATUT", squelette(r)) for r in relues}
+    return ([s for s in reste_ if statuts.sub("STATUT", squelette(s)) not in st], valeurs,
+            [s for s in reste_ if statuts.sub("STATUT", squelette(s)) in st])
 
 
 def regrouper(ecarts: list[tuple[str, str, list[str]]]) -> tuple[list, list]:
@@ -167,11 +205,13 @@ def instantane_commune(build: Path, phrase: str) -> int:
     de chaque page refondue qui la sert sous une forme nouvelle. Le reste de chaque page n'est pas touché, ni la date de
     sa relecture ; l'empreinte est recalculée."""
     cible, n = squelette(phrase), 0
+    pages_plf, motif = statuts_plf()
     for p in rb.pages(build):
         if not p["refonte"] or not nom(p).is_file():
             continue
         quand, relues, _e = lire(nom(p))
-        nouvelles, _v = changees(rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"), build)), relues)
+        nouvelles, _v, _s = changees(rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"), build)), relues,
+                                     motif if p["url"] in pages_plf else None)
         ajout = [s for s in nouvelles if squelette(s) == cible]
         if ajout:
             ecrire(nom(p), quand, p["url"], corps(nom(p)) + ajout)
@@ -183,7 +223,8 @@ def instantane_commune(build: Path, phrase: str) -> int:
 
 def controler(build: Path) -> tuple[list, list, list, dict]:
     manquants, ecarts, ecartes = [], [], [0, 0]   # ecartes : [elements de figure ecartes faute de lettre, retenus]
-    compte = {"valeurs": 0, "ancien format": 0}
+    compte = {"valeurs": 0, "statuts": 0, "ancien format": 0}
+    pages_plf, motif = statuts_plf()
     for p in rb.pages(build):
         if not p["refonte"]:
             continue
@@ -203,8 +244,9 @@ def controler(build: Path) -> tuple[list, list, list, dict]:
         hp, e = rb.hors_prose(h, build)
         ecartes[0] += e
         ecartes[1] += len(hp)
-        nouvelles, valeurs = changees(rb.phrases(rb.texte(h, build)), relues)
+        nouvelles, valeurs, statuts = changees(rb.phrases(rb.texte(h, build)), relues, motif if p["url"] in pages_plf else None)
         compte["valeurs"] += len(valeurs)
+        compte["statuts"] += len(statuts)
         if nouvelles:
             ecarts.append((p["url"], quand, nouvelles))
     return manquants, ecarts, ecartes, compte
@@ -238,16 +280,33 @@ def temoin(build: Path) -> int:
                      encoding="utf-8")
         mutes.append(("figure", h, "TEMOINFIGURE", racine))
         for quoi, hm, marque, rac in mutes:
-            nouvelles, _v = changees(rb.phrases(rb.texte(hm, rac)), relues)
+            nouvelles, _v, _s = changees(rb.phrases(rb.texte(hm, rac)), relues)
             vu = any(marque in s for s in nouvelles)
             ok = ok and vu
             print("Temoin %s (%s, \"%s\") : %s." % (quoi, p["url"], marque, "phrase detectee" if vu else "PHRASE NON DETECTEE"))
         # Valeur seule : 99,9 a la place du nombre, rien d'autre -> la phrase doit passer (tournure relue).
         hv = h.replace(m.group(0), m.group(1) + "99,9" + m.group(3), 1)
-        nouvelles, valeurs = changees(rb.phrases(rb.texte(hv, build)), relues)
+        nouvelles, valeurs, _s = changees(rb.phrases(rb.texte(hv, build)), relues)
         passe = any("99,9" in s for s in valeurs) and not any("99,9" in s for s in nouvelles)
         ok = ok and passe
         print("Temoin prose, valeur seule (%s, \"99,9\") : %s." % (p["url"], "tolere" if passe else "NON TOLERE"))
+        # Statut prévalidé (étape 3), avec le vocabulaire réel du générateur : une tournure relue avec un statut, servie
+        # avec un AUTRE statut du même vocabulaire, passe ; un mot hors vocabulaire sort ; hors périmètre, tout sort.
+        pages_plf, motif = statuts_plf()
+        if motif is None or "/budget-2027-votre-commune/" not in pages_plf:
+            ok = False
+            print("Temoin statut : vocabulaire du generateur ou pages du projet de loi INTROUVABLES.")
+        else:
+            rq = ["Au Sénat, art. 37 supprimé par le Sénat le 28 novembre 2026.", "Le Sénat l'a supprimé le 28 novembre 2026."]
+            for quoi, servie, statuts_, attendu in (
+                    ("statut du vocabulaire", "Au Sénat, art. 37 adopté modifié par le Sénat le 2 décembre 2026.", motif, "tolere"),
+                    ("statut du vocabulaire", "Le Sénat l'a adopté en le modifiant le 2 décembre 2026.", motif, "tolere"),
+                    ("statut hors vocabulaire", "Au Sénat, art. 37 TEMOINSTATUT par le Sénat le 2 décembre 2026.", motif, "signale"),
+                    ("hors perimetre", "Au Sénat, art. 37 adopté modifié par le Sénat le 2 décembre 2026.", None, "signale")):
+                n_, _v, s_ = changees([servie], rq, statuts_)
+                vu = "tolere" if s_ and not n_ else ("signale" if n_ else "absent")
+                ok = ok and vu == attendu
+                print("Temoin %s (\"%s\") : %s%s." % (quoi, servie[:58], vu, "" if vu == attendu else " (ATTENDU : %s)" % attendu))
         # Empreinte : un instantané dont on retouche une phrase n'est plus reconnu.
         g = Path(tmp) / "instantane.txt"
         ecrire(g, "2026-11-30", p["url"], relues)
@@ -294,11 +353,11 @@ def main() -> int:
     if "--json" in sys.argv:
         sortie = sys.argv[sys.argv.index("--json") + 1]
         Path(sortie).write_text(json.dumps({"pages": [dict(url=u, relu_le=q, phrases=ch) for u, q, ch in pages],
-                                            "communes": groupes, "valeurs": compte["valeurs"]}, ensure_ascii=False),
-                                encoding="utf-8")
+                                            "communes": groupes, "valeurs": compte["valeurs"],
+                                            "statuts": compte["statuts"]}, ensure_ascii=False), encoding="utf-8")
     print("Relecture attestee : %d page(s) refondue(s) sans instantane valable, %d avec phrase(s) de forme nouvelle, "
-          "%d tournure(s) commune(s) ; %d phrase(s) de valeur ou de date seule (tournure relue), non signalee(s)."
-          % (len(manquants), len(pages), len(groupes), compte["valeurs"]))
+          "%d tournure(s) commune(s) ; non signalees : %d phrase(s) de valeur ou de date seule, %d de statut prevalide "
+          "(tournure relue)." % (len(manquants), len(pages), len(groupes), compte["valeurs"], compte["statuts"]))
     print("Hors prose (alt, title, figures) : %d ligne(s) lue(s) ; %d element(s) de figure ecarte(s) faute de lettre "
           "(valeurs, annees, graduations : exactitude tenue par les gardes et le controle des figures). Instantanes "
           "a l'ancien en-tete (sans empreinte) : %d." % (ecartes[1], ecartes[0], compte["ancien format"]))
