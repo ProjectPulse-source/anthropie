@@ -21,7 +21,7 @@ de PROSE sur la page elle-meme (une phrase d'attribution sur 2013-2017 porte ses
 dette ; la somme des mesures du projet de loi n'est jamais un prelevement net) ; versions telephone (-m.svg) et pied
 commun (pied_figure.py) ; langue generee par langue_generee.py pour toute cle nouvelle.
 
-Usage : python scripts/update_dette_collectivites.py [--check] [--mutation=unite|verdict|plf_net|reclassement|plf_ecart|perime|stables|cahors|doublon|etat_lecture]
+Usage : python scripts/update_dette_collectivites.py [--check] [--mutation=unite|verdict|plf_net|reclassement|plf_ecart|perime|stables|cahors|doublon|etat_lecture|phase_inconnue|an_apres_rejet|calendrier]
   --mutation : temoin positif d'une garde (prose ou donnee) ; la garde DOIT mordre (sortie 1), rien n'est ecrit.
 Histoire : prototype contre-expertise en trois tours de raisonnement et trois de faits (01/10/2026), arbitrages dans
 D:\PRO\.claude\external-audits\ARBITRATIONS\ (ENTRANTE_2026-10-01_Collectivites, PRO-20261001-145721, -152012, -153529).
@@ -826,13 +826,19 @@ def etat_senat(v: dict) -> dict:
     import re
     et = {e["etape"]: e for e in v.get("etapes", [])}
     res, sorts = {}, {}
-    for a in v["articles"]:
+
+    # 30/11/2026 (vérification contradictoire, n. 1) : la décision retenue est la plus RÉCENTE (date, puis numéro de
+    # séance), jamais la dernière écrite au registre : une séance rattrapée s'y inscrit après une séance plus récente.
+    def ordre(x):
+        s_ = v["seances"][x["seance"]]
+        return (s_["date"], s_.get("numero") or 0)
+    for a in sorted(v["articles"], key=ordre):
         s = v["seances"][a["seance"]]
         if s.get("assemblee") == "Sénat":
             if a["statut"] not in STATUTS_SENAT:
                 fail("registre : statut de seance du Senat inconnu pour l'art. %d : %s" % (a["article"], a["statut"]))
             res[str(a["article"])] = {"statut": a["statut"], "date": s["date"], "seance": a["seance"]}
-    for x in v.get("amendements_senat", []):
+    for x in sorted(v.get("amendements_senat", []), key=ordre):
         if x["sort"] not in SORTS_AMDT:
             fail("registre : sort d'amendement inconnu : %s %s" % (x["amendement"], x["sort"]))
         sorts[x["amendement"]] = {"sort": x["sort"], "date": v["seances"][x["seance"]]["date"], "article": x["article"]}
@@ -891,6 +897,48 @@ SEN_COURT = {"supprime": ("supprimé par le Sénat", "deleted by the Senate"), "
              "redige": ("réécrit par le Sénat", "rewritten by the Senate")}
 
 
+# Étapes de la procédure que les pages savent dire (30/11/2026, relevé des tournures, G1-2) : toute autre arrête.
+ETAPES_PREVUES = {"premiere_partie_adoptee", "premiere_partie_rejetee", "texte_rejete_assemblee", "senat_calendrier",
+                  "senat_article_84", "senat_premiere_partie_fin", "senat_mission_rct", "senat_commission_examen",
+                  "senat_commission_adoption", "senat_transmis", "senat_discussion", "senat_premiere_partie_adoptee"}
+
+
+# Objet de la séance que chaque date du calendrier du Sénat doit ouvrir dans l'ordre du jour archivé (30/11/2026, G1-7 ;
+# vérification contradictoire, n. 10 : « première partie » ou « ensemble » seuls laissaient passer le 23 ou le 28 novembre).
+CAL_OBJETS = {"debut": r"Discussion générale",
+              "premiere_partie_fin": r"première partie \(suite et fin\)",
+              "premiere_partie_fin_eventuelle": r"première partie \(suite et fin\)",
+              "mission_rct": r"Relations avec les collectivités territoriales",
+              "vote_ensemble": r"Explications de vote sur l[’']ensemble du projet de loi de finances"}
+
+
+def calendrier_hors_odj(cal: dict, odj: str) -> list:
+    """Champs du calendrier du Sénat (bloc `senat` du registre) qu'aucune séance de l'ordre du jour archivé `odj` (blancs
+    réduits) ne fonde : la date doit ouvrir un bloc de séance qui porte l'objet du champ ; le délai de dépôt des
+    amendements de la mission doit figurer dans la section de la mission, à 11 heures (l'heure que la page écrit)."""
+    import re
+    seance = r"(?:Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi|Dimanche) \d{1,2}(?: ?er)? \w+ \d{4} (?:À|Le matin)"
+    err = []
+    for k_ in list(CAL_OBJETS) + ["amendements_rct"]:
+        iso = cal.get(k_)
+        if not iso:
+            continue
+        jour, mois_ = ("1 ?er" if int(iso[8:]) == 1 else str(int(iso[8:]))), MOIS_FR[int(iso[5:7]) - 1]
+        if k_ == "amendements_rct":
+            trouve = any(re.search(r"Délai limite pour le dépôt des amendements : \w+ %s %s à 11 heures" % (jour, mois_), m_.group(1))
+                         for m_ in re.finditer(r"=> ?Relations avec les collectivités territoriales(.*?)(?==>|$)", odj))
+        else:
+            trouve = False
+            for m_ in re.finditer(r"\b%s %s %s\b" % (jour, mois_, iso[:4]), odj):
+                suite = re.search(seance, odj[m_.end():])
+                if re.search(CAL_OBJETS[k_], odj[m_.end(): m_.end() + (suite.start() if suite else 4000)]):
+                    trouve = True
+                    break
+        if not trouve:
+            err.append("%s (%s)" % (k_, iso))
+    return err
+
+
 def derniere_evolution(v: dict) -> str:
     """Date de la derniere evolution parlementaire integree (30/11/2026, « C renforce ») : la plus recente des dates des
     FAITS du registre. Recalculee ici a part de veille_plf.date_evolution, pour verifier `etat_au` (temoin)."""
@@ -919,10 +967,44 @@ def plf_votes(r: dict) -> dict:
     # integree », est la date du fait le plus recent, jamais une date de lecture (la frontiere de lecture vit dans
     # plf_veille.json, qui ne fait pas publier). Temoin : --mutation=etat_lecture.
     if MUTATION == "etat_lecture":
-        v["etat_au"] = "2026-12-31"
+        v["etat_au"] = "1999-12-31"  # date qu'aucun fait ne peut porter (verification contradictoire, n. 23)
     if v["etat_au"] != derniere_evolution(v):
         fail("registre des votes : etat_au %s n'est pas la date de la derniere evolution integree (%s)"
              % (v["etat_au"], derniere_evolution(v)))
+    # G1-2 (relevé des tournures, 30/11/2026) : les pages ne savent dire que ces étapes. Toute autre (vote du Sénat sur
+    # l'ensemble, commission mixte paritaire, nouvelle lecture, adoption, promulgation), ou la fin de la procédure, arrête
+    # la régénération jusqu'à ce que les pages soient reprises à la main. Témoin : --mutation=phase_inconnue.
+    if MUTATION == "phase_inconnue":
+        v["etapes"] = v.get("etapes", []) + [dict(v["etapes"][-1], etape="senat_ensemble", citation="témoin")]
+    inconnues = sorted({e["etape"] for e in v.get("etapes", [])} - ETAPES_PREVUES)
+    if inconnues or v.get("termine"):
+        fail("registre des votes : phase non prévue par la page (%s) : reprendre Budget 2027 et collectivités à la main "
+             "avant toute régénération" % (", ".join(inconnues) or "procédure terminée"))
+    # G1-3 : un vote d'article à l'Assemblée daté après le rejet du texte (nouvelle lecture) serait dit antérieur au rejet.
+    # Témoin : --mutation=an_apres_rejet.
+    rej_ = v.get("texte_rejete")
+    if MUTATION == "an_apres_rejet" and rej_:
+        a0 = next(a for a in v["articles"] if v["seances"][a["seance"]].get("assemblee") != "Sénat")
+        v["seances"]["TEMOIN-AN"] = dict(v["seances"][a0["seance"]], date="2099-12-15")
+        v["articles"] = v["articles"] + [dict(a0, seance="TEMOIN-AN")]
+    if rej_:
+        tard = sorted({v["seances"][a["seance"]]["date"] for a in v["articles"]
+                       if v["seances"][a["seance"]].get("assemblee") != "Sénat" and v["seances"][a["seance"]]["date"] > rej_["date"]})
+        if tard:
+            fail("registre des votes : vote d'article à l'Assemblée après le rejet du texte (%s) : nouvelle lecture non "
+                 "prévue par la page" % ", ".join(tard))
+    # G1-7 : chaque date du calendrier du Sénat (saisie à la main, jamais relue) ouvre, dans l'ordre du jour archivé qui
+    # la fonde, une séance dont l'objet est le sien (calendrier_hors_odj). Témoin : --mutation=calendrier (examen de la
+    # mission déplacé sur une séance d'un autre objet ; la date de remplacement n'est jamais celle du registre).
+    cal = dict(v.get("senat") or {})
+    if cal:
+        odj = re.sub(r"\s+", " ", (PLF_VOTES.parent / v["seances"][cal["source"]]["texte"]).read_text(encoding="utf-8"))
+        if MUTATION == "calendrier":
+            cal["mission_rct"] = next(x for x in ("2026-12-03", "2026-11-24") if x != cal.get("mission_rct"))
+        err = calendrier_hors_odj(cal, odj)
+        if err:
+            fail("registre des votes : calendrier du Sénat sans séance de cet objet dans l'ordre du jour archivé %s : %s"
+                 % (cal["source"], " ; ".join(err)))
     an_arts = [a for a in v["articles"] if v["seances"][a["seance"]].get("assemblee") != "Sénat"]
     arts = {a["article"]: a for a in an_arts}
     cion = {c["article"]: c for c in v.get("commission", []) if c["statut"] == "suppression_adoptee"}
@@ -1037,9 +1119,15 @@ LIB_SENAT = {34: ("l'article sur la DGF et les variables d'ajustement", "the art
              36: ("l'écrêtement de la TVA affectée", "the capping of assigned VAT"),
              37: ("la contribution progressive à l'effort budgétaire", "the progressive contribution to the budgetary effort"),
              84: ("l'étalement du reversement du DILICO", "the spreading of DILICO repayments")}
+# 30/11/2026 (vérification contradictoire, n. 3) : un article adopté modifié, ou réécrit, ne dit rien du contenu de la
+# modification ; la phrase nomme l'article qui portait la mesure, jamais la mesure comme objet de la modification
+# (« a modifié la baisse du taux du FCTVA » était faux si l'amendement portait sur une autre disposition).
 VERBE_SENAT = {"supprime": ("a supprimé %s", "deleted %s"), "adopte": ("a adopté %s sans modification", "adopted %s unchanged"),
-               "adopte_modifie": ("a modifié %s", "amended %s"), "non_adopte": ("n'a pas adopté %s", "did not adopt %s"),
-               "redige": ("a réécrit %s", "rewrote %s")}
+               "adopte_modifie": ("a adopté avec modifications l'article qui portait %s",
+                                  "adopted with amendments the article that carried %s"),
+               "non_adopte": ("n'a pas adopté %s", "did not adopt %s"),
+               "redige": ("a adopté une nouvelle rédaction de l'article qui portait %s",
+                          "adopted a new wording of the article that carried %s")}
 ART_SEANCE = {"supprime": ("a supprimé cet article", "deleted this article"),
               "adopte": ("a adopté cet article sans modification", "adopted this article unchanged"),
               "adopte_modifie": ("a adopté cet article modifié", "adopted this article as amended"),
@@ -1054,9 +1142,9 @@ L_PRONOM = {"supprime": ("l'a supprimé", "deleted it"), "adopte": ("l'a adopté
             "adopte_modifie": ("l'a adopté en le modifiant", "adopted it with amendments"),
             "non_adopte": ("ne l'a pas adopté", "did not adopt it"), "redige": ("l'a réécrit", "rewrote it")}
 QUE_SENAT = {"supprime": ("que le Sénat a supprimé", "which the Senate deleted"), "adopte": ("que le Sénat a adopté", "which the Senate adopted"),
-             "adopte_modifie": ("que le Sénat a adopté en le modifiant", "which the Senate adopted with amendments"),
+             "adopte_modifie": ("dont le Sénat a adopté l'article modifié", "whose article the Senate adopted as amended"),
              "non_adopte": ("que le Sénat n'a pas adopté", "which the Senate did not adopt"),
-             "redige": ("que le Sénat a réécrit", "which the Senate rewrote")}
+             "redige": ("dont le Sénat a réécrit l'article", "whose article the Senate rewrote")}
 SORT_TXT = {"adopte": ("y a été adopté", "was adopted"), "adopte_modifie": ("y a été adopté après modification", "was adopted after being amended"),
             "rejete": ("a été rejeté", "was rejected"), "retire": ("a été retiré", "was withdrawn"),
             "tombe": ("est devenu sans objet", "lapsed"), "non_soutenu": ("n'a pas été soutenu", "was not moved")}
@@ -1133,25 +1221,29 @@ def textes_senat(r: dict, lang: str) -> dict:
         (("scheduled for debate in the Senate on %s" if L else "examen prévu au Sénat le %s") % d(es["rct"]))
     if r84:
         t["plf_senat_dilico"] = "%s %s %s" % (QUE_SENAT[r84["statut"]][L], "on" if L else "le", d(r84["date"]))
-    elif au < es["rct"]:
-        t["plf_senat_dilico"] = ("due before the Senate on %s" if L else "dont l'examen au Sénat est prévu le %s") % d(es["rct"])
     else:
-        t["plf_senat_dilico"] = ("scheduled in the Senate for %s" if L else "dont l'examen au Sénat était prévu le %s") % d(es["rct"])
+        # 30/11/2026 (relevé des tournures, G1-1) : sans temps, vraie avant comme après la séance prévue ; la page ne se
+        # republie plus pour une date.
+        t["plf_senat_dilico"] = ("on the Senate's agenda for %s" if L else "inscrit à l'ordre du jour du Sénat du %s") % d(es["rct"])
     if r34:
         t["plf_senat_dgf_court"] = ("the Senate %s on %s" if L else "le Sénat %s le %s") % (ART_N[r34["statut"]][L] % 34, d(r34["date"]))
         t["plf_senat_dgf"] = ("and " if L else "et ") + t["plf_senat_dgf_court"]
+    elif doit:
+        t["plf_senat_dgf_court"] = "the Senate is due to examine the initial amount" if L else "le Sénat doit examiner le montant initial"
+        t["plf_senat_dgf"] = ("and the Senate is due to examine the initial amount of €%s billion" if L else
+                              "et le Sénat doit examiner le montant initial de %s milliards") % A["plf_dgf"]
     else:
-        v_ = ("is due to examine" if doit else "is examining") if L else ("doit examiner" if doit else "examine")
-        t["plf_senat_dgf_court"] = ("the Senate %s the initial amount" if L else "le Sénat %s le montant initial") % v_
-        t["plf_senat_dgf"] = ("and the Senate %s the initial amount of €%s billion" % (v_, A["plf_dgf"])) if L else \
-            ("et le Sénat %s le montant initial de %s milliards" % (v_, A["plf_dgf"]))
+        # 30/11/2026 (relevé des tournures, G1-1) : un état (« est saisi »), pas une activité (« examine ») qu'un vote de
+        # l'article 34 non encore intégré rendrait faux.
+        t["plf_senat_dgf_court"] = "the initial amount is before the Senate" if L else "le Sénat est saisi du montant initial"
+        t["plf_senat_dgf"] = ("and the initial amount of €%s billion is before the Senate" if L else
+                              "et le Sénat est saisi du montant initial de %s milliards") % A["plf_dgf"]
     if r83:
         t["plf_senat_art83"] = ("the Senate %s on %s" if L else "le Sénat %s le %s") % (L_PRONOM[r83["statut"]][L], d(r83["date"]))
     else:
-        t["plf_senat_art83"] = ((("the Senate is due to examine it on %s, with %s" if au < es["rct"] else
-                                  "the Senate was due to examine it on %s, with %s") if L else
-                                 ("le Sénat doit l'examiner le %s, avec %s" if au < es["rct"] else "le Sénat devait l'examiner le %s, avec %s"))
-                                % (d(es["rct"]), RCT[L]))
+        # 30/11/2026 (relevé des tournures, G1-1) : sans temps, vraie avant comme après la séance prévue.
+        t["plf_senat_art83"] = ("it is on the Senate's agenda for %s, with %s" if L else
+                                "il est inscrit à l'ordre du jour du Sénat du %s, avec %s") % (d(es["rct"]), RCT[L])
     # 30/11/2026 (« C renforce ») : tournure sans temps, vraie avant comme apres l'echeance. Les autres bascules de temps
     # se rapportent a `au`, la date affichee (derniere evolution integree) ; celle-ci se lisait comme une invitation a
     # deposer, fausse des que le delai expire sans fait nouveau (la page ne se republie plus pour une date).
@@ -1372,7 +1464,13 @@ def temoin_coherence_senat() -> None:
         faux = coherence_senat(s, vrai, lang)
         if faux:
             fail("mutation senat_coherence : faux positif sur les phrases produites : " + " | ".join(faux))
-    avant = textes_senat(r, "fr")["plf_cs_fctva"]  # phrase de la commission d'avant le vote de seance
+    # Phrase de la commission d'avant le vote de séance, tirée d'une copie SANS vote de séance sur l'article 35 : le témoin
+    # mord quel que soit le registre (vérification contradictoire, n. 23 : lue sur le registre courant, elle cessait d'être
+    # périmée dès que le vote réel y entrait, et le workflow, qui rejoue ce témoin, se serait arrêté).
+    import copy
+    r0 = copy.deepcopy(r)
+    r0["plf_senat"]["res"].pop("35", None)
+    avant = textes_senat(r0, "fr")["plf_cs_fctva"]
     perime = dict(textes_senat(s, "fr"), plf_cs_fctva=avant)
     inc = coherence_senat(s, perime, "fr")
     if inc:
@@ -2857,10 +2955,13 @@ def main() -> int:
         return 1
 
 
+MUTATIONS_REGISTRE = ("etat_lecture", "phase_inconnue", "an_apres_rejet", "calendrier")
+
+
 def _main() -> int:
     check = "--check" in sys.argv[1:] or MUTATION is not None
     if MUTATION is not None and MUTATION not in MUTATIONS_PROSE and MUTATION not in ("stables", "cahors", "doublon", "contre_epreuve",
-                                                                                    "senat_coherence", "etat_lecture"):
+                                                                                    "senat_coherence") + MUTATIONS_REGISTRE:
         fail("mutation inconnue : %s" % MUTATION)
     if MUTATION == "senat_coherence":
         temoin_coherence_senat()
@@ -2872,6 +2973,9 @@ def _main() -> int:
     if MUTATION in MUTATIONS_PROSE:  # temoin d'une garde de prose : elle doit mordre AVANT tout releve
         gardes_prose()
         fail("mutation %s : aucune garde de prose n'a mordu (controle ABSENT)" % MUTATION)
+    if MUTATION in MUTATIONS_REGISTRE:  # temoin d'une garde du registre des votes : hors reseau, avant tout releve
+        plf_votes(plf_mesures())
+        fail("mutation %s : aucune garde du registre n'a mordu (controle ABSENT)" % MUTATION)
     n_phrases = gardes_prose()
     b = relever()
     if MUTATION == "stables":  # temoin : depenses 2017 relevees de 3 % (+7,5 Md EUR) -> « presque stables » doit tomber

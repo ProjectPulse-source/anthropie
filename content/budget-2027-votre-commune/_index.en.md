@@ -70,7 +70,7 @@ dossier_dette_role: "draft budget bill, state of the text"
 
 ## The essentials for your municipality {#essentials}
 
-*Draft budget bill for {{< coll-val "plf_edition" >}}, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): no measure is settled, and none has been set aside for good. This page is revised at each step that changes these measures.*
+*Draft budget bill for {{< coll-val "plf_edition" >}}, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): no measure is settled, and none has been set aside for good. This page is revised whenever an official record of proceedings confirms a parliamentary development affecting these measures; the other stages of the procedure are added by hand.*
 
 {{< faq-visible colonnes="2" >}}
 
@@ -86,7 +86,7 @@ dossier_dette_role: "draft budget bill, state of the text"
 
 {{< mesure-budget titre="Assigned VAT" art="36" statut="plf_statut_tva" retenir="A proposed cap, with effects that differ by recipient" verifier="A share of VAT received by the municipality, or by its inter-municipal body" action="Enter the share under the current rules; the capping, as a conditional scenario." >}}
 
-Next deadline: {{< coll-val "plf_etape_suivante" >}}. Each row is developed [measure by measure](#measure-by-measure), with what it would be misleading to quantify at this stage.
+Next step, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): {{< coll-val "plf_etape_suivante" >}}. Each row is developed [measure by measure](#measure-by-measure), with what it would be misleading to quantify at this stage.
 
 ## 2027 budget: what could change for your municipality {#fiche .fiche-commune__titre data-etiquette="Your municipality's sheet"}
 
@@ -159,7 +159,7 @@ Municipalities are ranked on an index that weights their financial potential per
 
 **What the bill provided for.** A national amount of €{{< coll-val "plf_dgf" >}} billion; a rise in the urban and rural solidarity grants funded partly by capping the lump-sum grant (article 83, second part). Article 83 itself writes into the code (article L. 2334-13) how that rise is split between the two grants, the same split as in 2026; the general presentation of the bill swaps the two amounts. The Local Finance Committee may raise those grants beyond that rise.
 
-**Where the text stands.** On {{< coll-val "plf_vote_date" >}}, the Assembly had adopted article 34 as amended, raising the DGF for {{< coll-val "plf_edition" >}} to €{{< coll-val "plf_dgf_an" >}} billion, €{{< coll-val "plf_dgf_an_m" >}} million more than in the bill; that vote fell with the bill's rejection on {{< coll-val "plf_rejet_date" >}}, {{< coll-val "plf_senat_dgf" >}}. {{< coll-val "plf_cs_dgf" >}} Article 83 belongs to the second part; {{< coll-val "plf_senat_art83" >}}.
+**Where the text stands**, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): on {{< coll-val "plf_vote_date" >}}, the Assembly had adopted article 34 as amended, raising the DGF for {{< coll-val "plf_edition" >}} to €{{< coll-val "plf_dgf_an" >}} billion, €{{< coll-val "plf_dgf_an_m" >}} million more than in the bill; that vote fell with the bill's rejection on {{< coll-val "plf_rejet_date" >}}, {{< coll-val "plf_senat_dgf" >}}. {{< coll-val "plf_cs_dgf" >}} Article 83 belongs to the second part; {{< coll-val "plf_senat_art83" >}}.
 
 **What it means for a municipality.** A national amount is not shared out among municipalities in simple proportion: each grant follows its own criteria, and a municipality may see its lump-sum grant capped while its solidarity grant rises.
 
@@ -216,7 +216,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 ## When will the municipality know its amounts? {#timetable}
 
-1. **In Parliament**: {{< coll-val "plf_etape_suivante" >}}; then, where needed, a joint committee, a new reading and a final reading, before the act is adopted; it may be promulgated after 1 January, as the acts for 2025 and 2026 were, in February. For the case where the finance act could not be promulgated before the start of the year, the Constitution (article 47) and the organic law on finance acts (article 45) provide that Parliament first authorises the State to keep collecting existing taxes, through a separate vote on the first part of the bill or a special act; the Government then opens by decree only the appropriations for “services votés”, the minimum it deems essential to continue public services on the terms approved the previous year.
+1. **In Parliament**, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): {{< coll-val "plf_etape_suivante" >}}; then, where needed, a joint committee, a new reading and a final reading, before the act is adopted; it may be promulgated after 1 January, as the acts for 2025 and 2026 were, in February. For the case where the finance act could not be promulgated before the start of the year, the Constitution (article 47) and the organic law on finance acts (article 45) provide that Parliament first authorises the State to keep collecting existing taxes, through a separate vote on the first part of the bill or a special act; the Government then opens by decree only the appropriations for “services votés”, the minimum it deems essential to continue public services on the terms approved the previous year.
 2. **After the act**: the orders and decrees it provides for, then the information the prefect communicates to mayors, including the amount of each DGF grant (article D. 1612-1 of the Code).
 3. **The initial budget** must be adopted before 15 April.
 

@@ -74,7 +74,7 @@ dossier_dette_role_en: "draft budget bill, state of the text"
 
 ## L'essentiel pour votre commune {#essentiel}
 
-*Projet de loi de finances pour {{< coll-val "plf_edition" >}}, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: aucune mesure n'est définitivement acquise ni définitivement écartée. Cette page est révisée à chaque étape qui modifie ces mesures.*
+*Projet de loi de finances pour {{< coll-val "plf_edition" >}}, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: aucune mesure n'est définitivement acquise ni définitivement écartée. Cette page est révisée chaque fois qu'un compte rendu officiel confirme un fait parlementaire touchant ces mesures&nbsp;; les autres étapes de la procédure y sont reprises à la main.*
 
 {{< faq-visible colonnes="2" >}}
 
@@ -90,7 +90,7 @@ dossier_dette_role_en: "draft budget bill, state of the text"
 
 {{< mesure-budget titre="TVA affectée" art="36" statut="plf_statut_tva" retenir="Un écrêtement envisagé, d'effet différent selon les bénéficiaires" verifier="Une fraction de TVA perçue par la commune, ou par son intercommunalité" action="Inscrire la fraction selon les règles actuelles&nbsp;; l'écrêtement, en scénario conditionnel." >}}
 
-Prochaine échéance&nbsp;: {{< coll-val "plf_etape_suivante" >}}. Chaque ligne est développée [mesure par mesure](#mesure-par-mesure), avec ce qu'il serait trompeur de chiffrer à ce stade.
+Prochaine étape, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: {{< coll-val "plf_etape_suivante" >}}. Chaque ligne est développée [mesure par mesure](#mesure-par-mesure), avec ce qu'il serait trompeur de chiffrer à ce stade.
 
 ## Budget 2027&nbsp;: ce qui pourrait changer pour votre commune {#fiche .fiche-commune__titre data-etiquette="La fiche de votre commune"}
 
@@ -163,7 +163,7 @@ Les communes sont classées selon un indice qui pondère à 75&nbsp;% leur poten
 
 **Ce que prévoyait le projet.** Un montant national de {{< coll-val "plf_dgf" >}}&nbsp;milliards d'euros&nbsp;; une hausse des dotations de solidarité urbaine et rurale financée en partie par l'écrêtement de la dotation forfaitaire (article 83, seconde partie). L'article 83 fixe lui-même, dans le code (article L.&nbsp;2334-13), la répartition de cette hausse entre les deux dotations, la même qu'en 2026&nbsp;; la présentation générale du projet en inverse les deux montants. Le Comité des finances locales peut majorer ces dotations au-delà de cette hausse.
 
-**Où en est le texte.** Le {{< coll-val "plf_vote_date" >}}, l'Assemblée avait adopté l'article 34 modifié, portant la DGF pour {{< coll-val "plf_edition" >}} à {{< coll-val "plf_dgf_an" >}}&nbsp;milliards d'euros, soit {{< coll-val "plf_dgf_an_m" >}}&nbsp;millions de plus que le projet&nbsp;; ce vote tombe avec le rejet du texte le {{< coll-val "plf_rejet_date" >}}, {{< coll-val "plf_senat_dgf" >}}. {{< coll-val "plf_cs_dgf" >}} L'article 83 relève de la seconde partie&nbsp;; {{< coll-val "plf_senat_art83" >}}.
+**Où en est le texte**, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: le {{< coll-val "plf_vote_date" >}}, l'Assemblée avait adopté l'article 34 modifié, portant la DGF pour {{< coll-val "plf_edition" >}} à {{< coll-val "plf_dgf_an" >}}&nbsp;milliards d'euros, soit {{< coll-val "plf_dgf_an_m" >}}&nbsp;millions de plus que le projet&nbsp;; ce vote tombe avec le rejet du texte le {{< coll-val "plf_rejet_date" >}}, {{< coll-val "plf_senat_dgf" >}}. {{< coll-val "plf_cs_dgf" >}} L'article 83 relève de la seconde partie&nbsp;; {{< coll-val "plf_senat_art83" >}}.
 
 **Ce que cela signifie pour une commune.** Un montant national ne se répartit pas entre communes par simple proportion&nbsp;: chaque dotation obéit à ses propres critères, et une commune peut voir sa dotation forfaitaire écrêtée tandis que sa dotation de solidarité augmente.
 
@@ -220,7 +220,7 @@ Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une p
 
 ## Quand la commune connaîtra-t-elle ses montants&nbsp;? {#calendrier}
 
-1. **Au Parlement**&nbsp;: {{< coll-val "plf_etape_suivante" >}}&nbsp;; puis, le cas échéant, une commission mixte paritaire, une nouvelle lecture et une lecture définitive, avant l'adoption de la loi, qui peut être promulguée après le 1er&nbsp;janvier, comme celles pour 2025 et pour 2026, promulguées en février. Pour le cas où la loi de finances ne pourrait pas être promulguée avant le début de l'année, la Constitution (article&nbsp;47) et la loi organique relative aux lois de finances (article&nbsp;45) prévoient que le Parlement autorise d'abord l'État à continuer de percevoir les impôts existants, par un vote séparé de la première partie du projet ou par une loi spéciale&nbsp;; le Gouvernement ouvre ensuite par décret les seuls crédits des «&nbsp;services votés&nbsp;», le minimum qu'il juge indispensable pour poursuivre les services publics dans les conditions approuvées l'année précédente.
+1. **Au Parlement**, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: {{< coll-val "plf_etape_suivante" >}}&nbsp;; puis, le cas échéant, une commission mixte paritaire, une nouvelle lecture et une lecture définitive, avant l'adoption de la loi, qui peut être promulguée après le 1er&nbsp;janvier, comme celles pour 2025 et pour 2026, promulguées en février. Pour le cas où la loi de finances ne pourrait pas être promulguée avant le début de l'année, la Constitution (article&nbsp;47) et la loi organique relative aux lois de finances (article&nbsp;45) prévoient que le Parlement autorise d'abord l'État à continuer de percevoir les impôts existants, par un vote séparé de la première partie du projet ou par une loi spéciale&nbsp;; le Gouvernement ouvre ensuite par décret les seuls crédits des «&nbsp;services votés&nbsp;», le minimum qu'il juge indispensable pour poursuivre les services publics dans les conditions approuvées l'année précédente.
 2. **Après la loi**&nbsp;: les arrêtés et décrets qu'elle prévoit, puis les informations que le préfet communique aux maires, dont le montant de chacune des dotations de la DGF (article D.&nbsp;1612-1 du code).
 3. **Le budget primitif** doit être adopté avant le 15&nbsp;avril.
 

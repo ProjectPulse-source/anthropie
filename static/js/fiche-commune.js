@@ -117,7 +117,7 @@
       exoDsrc: function (r) { return 'Exonération possible, à confirmer' + NB + ': ' + r + ', que le texte déposé exonérait' + NB + '; mais il ne précise pas l’année du classement retenu pour 2027.'; },
       paris: ' Ville de Paris' + NB + ': le texte déposé ne retenait que 70,87' + NB + '% de ses recettes pour cette contribution, et la soumettait en outre, sur 29,13' + NB + '% de ses recettes, à la contribution des départements (taux de 0 à 2' + NB + '% selon un indice de fragilité sociale).',
       nc: 'non calculable (épargne brute nulle ou négative)',
-      texte: 'Où en est le texte', echeance: 'Prochaine échéance' + NB + ': ', texteL: 'Le projet déposé et ce qu’il en reste, mesure par mesure',
+      texte: 'Où en est le texte', echeance: 'Prochaine étape, à la dernière évolution parlementaire intégrée (' + etat + ')' + NB + ': ', texteL: 'Le projet déposé et ce qu’il en reste, mesure par mesure',
       lien: 'Copier le lien', copie: 'Lien copié', imprimer: 'Imprimer', transmettre: 'Transmettre', aucun: 'Aucune commune trouvée.',
       objetT: function (n) { return 'Budget 2027 : la fiche de ' + n; },
       source: function (r) { return 'Sources' + NB + ': OFGL, comptes des communes (DGFiP) et dotations des communes (DGCL), données relevées le ' + r + NB + '; annexes des arrêtés publiées au Journal officiel' + NB + '; CSV complet et méthode en bas de page.'; }
@@ -209,7 +209,7 @@
       exoDsrc: function (r) { return 'Exemption possible, to be confirmed: ' + r + ', which the bill as tabled exempted; but it does not specify the year of the ranking used for 2027.'; },
       paris: ' City of Paris: the bill as tabled took only 70.87% of its revenue into account for this contribution, and also subjected it, on 29.13% of its revenue, to the departments’ contribution (rate from 0 to 2% according to a social fragility index).',
       nc: 'not calculable (gross savings zero or negative)',
-      texte: 'Where the text stands', echeance: 'Next step: ', texteL: 'The bill as tabled and what remains of it, measure by measure',
+      texte: 'Where the text stands', echeance: 'Next step, as of the latest parliamentary development included (' + etat + '): ', texteL: 'The bill as tabled and what remains of it, measure by measure',
       lien: 'Copy the link', copie: 'Link copied', imprimer: 'Print', transmettre: 'Pass on', aucun: 'No municipality found.',
       objetT: function (n) { return '2027 budget: the sheet for ' + n; },
       source: function (r) { return 'Sources: OFGL, municipal accounts (DGFiP) and municipal grants (DGCL), data retrieved on ' + r + '; annexes to the orders published in the Official Journal; full CSV and method at the foot of the page.'; }
