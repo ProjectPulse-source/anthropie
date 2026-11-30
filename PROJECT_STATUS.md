@@ -1,5 +1,19 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-30 — AWP-04 : works.yaml, llms.txt et page de l'effet rebond alignés sur la fiche refondue (`bdeb490a`)
+
+- Trois textes décrivaient encore AWP-04 par sa seule lecture de mars 2026 (rebond = « le désordre qui revient »,
+  comptabilité carbone qui « masque ») : `data/works.yaml` (`abstract_short`, FR et EN ; registre, servi nulle part),
+  `static/llms.txt` (l. 36), `/effet-rebond/` et `/en/rebound-effect/` (lecture anthropique et « Pour aller plus
+  loin »). Lecture datée de sa version de mars 2026 et précisée par AWP-07 v2 : le rebond peut ajouter une charge
+  nouvelle sans être, à lui seul, le retour d'un désordre déplacé. Journal de la page au 30/11 ; 2026-11-18 ajouté à
+  l'historique de `dates_affichage.json` (entrée de journal du 18/11, fond réel, refusée au build sinon).
+- Contrôles sur le commit lui-même (copie de travail séparée) : hugo 0, typo_build 0, dates 83/83, check-all --ci 0.
+  Servi relu après déploiement : FR et EN, date « 30 novembre 2026 », llms.txt.
+- Reste, non traité : la section « La lecture anthropique : un effet boomerang » de la même page et l'entrée « effet
+  Jevons » du glossaire lisent le rebond comme un effet boomerang, au conditionnel ; compatibles avec AWP-07 v2
+  (« sans nécessairement »), laissées en l'état.
+
 ## 2026-11-30 — Relectures ciblées : 27 pages relues et attestées ; veille du PLF corrigée ; plafond du DILICO retiré
 
 - **Objet** : les phrases servies changées depuis leur instantané, signalées par les tickets « Relecture ciblée » et
