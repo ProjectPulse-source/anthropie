@@ -4,7 +4,7 @@ url: /en/2027-budget-your-municipality/
 description: "France's draft budget bill for 2027, rejected by the National Assembly on {coll.plf_rejet_date} {coll.plf_senat_desc}: the measures aimed at municipalities, what may affect them, what finance departments can check now and when the amounts will be known. Dated state of the text, primary sources."
 chapo: "On {coll.plf_rejet_date}, the National Assembly rejected the draft budget bill for 2027 ({coll.plf_rejet_pour} votes for, {coll.plf_rejet_contre} against, on its first part as it had amended it): {coll.plf_senat_examen}, which contains the five main measures it aimed at local authorities. On {coll.plf_vote_date}, the Assembly had set aside three of the five measures, including the two largest by amount: it {coll.plf_vote_resume}; those votes fall with the bill. So the municipality may be affected by the progressive contribution, the FCTVA cut, the capping of assigned VAT if it receives a share, the spreading of DILICO repayments, {coll.plf_senat_dilico}, and the distribution of the DGF. It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications."
 date: 2026-10-22
-lastmod: 2026-11-18
+lastmod: 2026-11-30
 # English version of /budget-2027-votre-commune/ (series "Your municipality and central government decisions", author,
 # 22/10/2026; reorganised after the author's decision 1924_Communes-01). Same tokens, values from the affichage_en block of
 # data/dette_collectivites.json; state of the text from scripts/sources_collectivites/plf_votes.json (verbatim quotations
@@ -15,6 +15,7 @@ og_image_alt: "Share card: “Budget 2027” — the five main measures of the d
 donnees: [dette_collectivites, budget_communes]
 dossier_source: "plf"
 journal:
+  - {date: 2026-11-30, texte: "Correction: the municipality sheet quoted as current law the original version of article 186 of the 2025 Finance Act, which limited each DILICO repayment to the proceeds of that year's contribution; these words are no longer in the version in force since 21 February 2026. The amounts in the sheet do not change."}
   - {date: 2026-11-19, texte: "State of the 2027 finance bill: the Senate finance committee adopted amendments to articles 34 to 37 on 12 November, which apply only if adopted in plenary; addition of the number of contributors to the 2025 DILICO according to the Cour des comptes."}
   - {date: 2026-11-18, texte: "Corrections after a review of the sources: article 83 of the bill itself sets how the rise is split between the urban and the rural solidarity grants, which the Local Finance Committee may raise; the first part rejected on 4 November 2026 was the one the Assembly had amended; the municipality sheet no longer presents article 37 as deleted, says that the FCTVA cut would hit spending already made and states, for Paris, that it covers only the municipal share of the DILICO; the page states what the Constitution and the organic law provide if the finance act is not promulgated before the start of the year; the municipality sheet quotes in full the clause on the DILICO repayment, capped each year by the proceeds of the contribution, and defines gross savings."}
   - {date: 2026-11-07, texte: "Correction: the bill has not yet been sent to the Senate, whose agenda reads “subject to its transmission”; “bill sent to the Senate” becomes “initial bill due before the Senate”, and the examination there is described as upcoming (from 20 November). The deletion of article 84 voted in committee had not changed the text debated in plenary (Constitution, art. 42)."}
@@ -187,7 +188,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 **What it means for a municipality.** Only the 2025 DILICO concerns it directly; the 2026 one affects, where relevant, its inter-municipal body. For a municipality that contributed in 2025, the total returned does not change; its annual payments fall and are spread to 2031, which weighs on its cash flow and, if inflation continues, on the real value of the sums returned.
 
-**What finance departments can check now.** The amount the municipality placed in reserve in 2025, notified by order, and what it already received in 2026; for 2026, any contribution by its inter-municipal body. If the text is passed as it stands, the calculation above applies to these amounts, on one condition for current law: that the repayment cap, the proceeds of the contribution for the year, does not bind, as in 2026.
+**What finance departments can check now.** The amount the municipality placed in reserve in 2025, notified by order, and what it already received in 2026; for 2026, any contribution by its inter-municipal body. If the text is passed as it stands, the calculation above applies to these amounts.
 
 **What it would be misleading to quantify.** Anything beyond that calculation: it holds only for the bill as tabled.
 

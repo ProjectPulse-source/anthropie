@@ -187,7 +187,10 @@ DOCUMENTS = {
             "url": "https://www.legifrance.gouv.fr/download/pdf?id=VoEIffkZdyyg3ErfrLMQZglgj8aUOv1MZCf1HPdWY3s="},
     "dgf": {"titre_en": "administrative document no. 0006 of 12 May 2026", "titre": "document administratif n° 0006 du 12 mai 2026", "fichier": PDF_ANNEXES[("dgf", AN_DOT)],
             "url": "https://www.legifrance.gouv.fr/download/pdf?id=briayEHf_x1Jh-oGjekY0Cu1fmt64dDetDQxhvJZNMc="},
-    "lf2025_186": {"titre_en": "article 186 of the 2025 Finance Act", "titre": "article 186 de la loi de finances pour 2025", "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000051169538"},
+    # Version EN VIGUEUR (depuis le 21/02/2026), jamais la version publiee au JO de 2025 : celle-ci plafonnait le reversement
+    # « dans la limite du montant du produit de la contribution pour l'annee en cours », mots absents de la version en
+    # vigueur (Legifrance, LEGIARTI000053549392, lu le 30/11/2026).
+    "lf2025_186": {"titre_en": "article 186 of the 2025 Finance Act", "titre": "article 186 de la loi de finances pour 2025", "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053549392"},
     "plf": {"titre_en": "draft budget bill for 2027, no. 3210", "titre": "projet de loi de finances pour 2027, n° 3210", "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"},
     "ofgl": {"titre_en": "OFGL, municipal database", "titre": "OFGL, base des communes", "url": "https://data.ofgl.fr/explore/dataset/ofgl-base-communes/"},
     "ofgl_dot": {"titre_en": "OFGL, municipal grants", "titre": "OFGL, dotations des communes", "url": "https://data.ofgl.fr/explore/dataset/dotations-communes/"},
