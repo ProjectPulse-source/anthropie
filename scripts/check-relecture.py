@@ -1,10 +1,13 @@
 """check-relecture.py -- le texte servi des pages refondues est-il celui qui a été relu ?
 
     python scripts/check-relecture.py [public]                      contrôle (CI : hugo.yml)
-    python scripts/check-relecture.py [public] --strict             idem, sortie 2 si une phrase a changé (session)
+    python scripts/check-relecture.py [public] --strict             idem, sortie 2 si une phrase de forme nouvelle
     python scripts/check-relecture.py [public] --instantane [URL]   après une relecture : refait l'instantané
                                                                     (de la page URL, ou de toutes les pages refondues)
-    python scripts/check-relecture.py [public] --json sortie.json   phrases changées, pour l'issue de hugo.yml
+    python scripts/check-relecture.py [public] --instantane-commune "PHRASE"
+                                                                    après la relecture d'une tournure commune à plusieurs
+                                                                    pages : l'atteste dans l'instantané de chacune
+    python scripts/check-relecture.py [public] --json sortie.json   phrases à relire, pour les issues de hugo.yml
     python scripts/check-relecture.py [public] --temoin             témoin positif
 
 Industrialisation des ressources (arbitrage OPTIMUM-26 du 2026-10-11, chantier 4 ; décision de l'auteur : une phrase
@@ -13,24 +16,34 @@ devenues FAUSSES, la relecture rattrape les phrases devenues MALADROITES).
 
 L'instantané docs/relectures/<page>.txt garde, phrase par phrase, le texte servi tel qu'il a été relu (même
 extraction que check-rendu-ressources.py : scripts/ressources_build.py). Le contrôle liste les phrases du build qui
-n'y sont pas : ajoutées, ou changées par un jeton, une mise à jour de données ou une retouche.
+n'y sont pas, et les classe (décision de l'auteur du 30/11/2026, étape 2 du plan d'autopilote) :
+- VALEUR OU DATE SEULE : même tournure (squelette : typographie neutralisée, chiffres et noms de mois masqués) qu'une
+  phrase relue. Non signalée : la tournure a été lue, le nombre est tenu par les gardes du générateur. Comptée.
+- FORME NOUVELLE : à relire. Propre à une page : issue « Relecture ciblée : <page> ». Même tournure sur plusieurs
+  pages (gabarit, composant commun) : UNE issue « Relecture ciblée (commune) : <phrase> », qui se relit une fois et
+  s'atteste partout par --instantane-commune.
 - BLOQUANT (sortie 1) : une page refondue (`ressource.refonte`) sans instantané -- « refondue » veut dire « relue »,
-  et la date de l'instantané doit être celle de `ressource.refonte` ou postérieure.
-- ALERTE (sortie 0, ou 2 avec --strict) : phrases changées ; hugo.yml en fait une issue « Relecture ciblée » par page.
+  et la date de l'instantané doit être celle de `ressource.refonte` ou postérieure -- ou un instantané dont le contenu
+  ne rend plus l'empreinte de son en-tête (retouché sans relecture).
 Les pages non refondues n'ont pas d'instantané : leur relecture vient à leur phase B.
+
+En-tête d'un instantané : « relu le <date> ; texte servi de <url> ; empreinte <16 hex> (<n> phrases) ». L'empreinte
+(SHA-256 des phrases relues) remplace depuis le 30/11/2026 la référence au commit du build, que les réécritures
+d'historique rendaient fausse ; un en-tête de l'ancien format est accepté et compté, jusqu'à la relecture suivante.
 
 Le texte servi comprend, depuis le 27/11/2026 (décision de l'auteur), les alt, les title et les textes des figures
 SVG servies (ressources_build.hors_prose) ; les éléments de figure sans lettre sont écartés et comptés.
-Témoin : --temoin fait quatre mutations sur une page refondue -- un nombre de la prose (copie en mémoire du HTML),
-un alt, un title, le texte d'une figure (copie des SVG du build dans un dossier temporaire) ; chacune doit sortir.
+Témoin (--temoin) : une valeur changée dans la prose doit PASSER (valeur seule) ; un mot ajouté à la prose, un alt, un
+title, le texte d'une figure doivent SORTIR ; un instantané retouché doit perdre son empreinte ; une tournure nouvelle
+commune à deux pages doit former un seul groupe.
 Condition de mort : aucune -- permanent, réexaminé à la revue annuelle (R2).
 Sortie console ASCII pur.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
-import subprocess
 import sys
 from collections import Counter
 from datetime import date
@@ -40,16 +53,33 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ressources_build as rb  # noqa: E402
 
 DOSSIER = rb.ROOT / "docs" / "relectures"
+MOIS = (r"janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|"
+        r"January|February|March|April|May|June|July|August|September|October|November|December")
 
 
 def nom(p: dict) -> Path:
     return DOSSIER / (p["url"].strip("/").replace("/", "__") + ".txt")
 
 
-def lire(f: Path) -> tuple[str | None, list[str]]:
+def empreinte(phrases: list[str]) -> str:
+    return hashlib.sha256("\n".join(phrases).encode("utf-8")).hexdigest()[:16]
+
+
+def lire(f: Path) -> tuple[str | None, list[str], str]:
+    """(date de relecture, phrases relues, état de l'empreinte : « ok », « ancien format » ou « alteree »)."""
     lignes = f.read_text(encoding="utf-8").splitlines()
     m = re.search(r"relu le (\d{4}-\d{2}-\d{2})", lignes[0]) if lignes else None
-    return (m.group(1) if m else None), [l for l in lignes if l and not l.startswith("# ")]
+    relues = [l for l in lignes if l and not l.startswith("# ")]
+    e = re.search(r"empreinte ([0-9a-f]{16})", lignes[0]) if lignes else None
+    etat = "ancien format" if not e else ("ok" if e.group(1) == empreinte(relues) else "alteree")
+    return (m.group(1) if m else None), relues, etat
+
+
+def ecrire(f: Path, quand: str, url: str, phrases: list[str]) -> None:
+    phrases = [l for l in phrases if l and not l.startswith("# ")]   # ce que lire() retient : empreinte identique
+    tete = "# relu le %s ; texte servi de %s ; empreinte %s (%d phrases) ; une phrase par ligne (scripts/check-relecture.py)" % (
+        quand, url, empreinte(phrases), len(phrases))
+    f.write_text(tete + "\n" + "\n".join(phrases) + "\n", encoding="utf-8", newline="\n")
 
 
 def sans_typo(s: str) -> str:
@@ -59,16 +89,43 @@ def sans_typo(s: str) -> str:
     return re.sub(" +(?=[;:!?%])", "", s)
 
 
-def changees(servies: list[str], relues: list[str]) -> list[str]:
+def squelette(s: str) -> str:
+    """Tournure d'une phrase : typographie neutralisée, noms de mois et nombres masqués. Deux phrases de même squelette
+    ne diffèrent que par une valeur ou une date (règle du relevé du 29/11/2026, classer_relectures.py)."""
+    p = re.sub(MOIS, "MOIS", sans_typo(s))
+    p = re.sub(r"\d[\d\s.,]*\d|\d", "N", p)
+    return " ".join(p.split())
+
+
+def changees(servies: list[str], relues: list[str]) -> tuple[list[str], list[str]]:
+    """Phrases servies absentes de la relecture : (forme nouvelle, valeur ou date seule)."""
     reste = Counter(sans_typo(r) for r in relues)
-    out = []
+    absentes = []
     for s in servies:
         c = sans_typo(s)
         if reste[c] > 0:
             reste[c] -= 1
         else:
-            out.append(s)
-    return out
+            absentes.append(s)
+    tournures = {squelette(r) for r in relues}
+    nouvelles = [s for s in absentes if squelette(s) not in tournures]
+    return nouvelles, [s for s in absentes if squelette(s) in tournures]
+
+
+def regrouper(ecarts: list[tuple[str, str, list[str]]]) -> tuple[list, list]:
+    """Une tournure nouvelle présente sur au moins deux pages est une cause commune : un seul groupe. Rend (pages avec
+    leurs seules phrases propres, groupes communs {exemple, phrases, pages})."""
+    vues: dict[str, set] = {}
+    for url, _q, ch in ecarts:
+        for s in ch:
+            vues.setdefault(squelette(s), set()).add(url)
+    communs = {k for k, u in vues.items() if len(u) >= 2}
+    pages = [(url, q, [s for s in ch if squelette(s) not in communs]) for url, q, ch in ecarts]
+    groupes = []
+    for k in sorted(communs):
+        variantes = sorted({s for _u, _q, ch in ecarts for s in ch if squelette(s) == k})
+        groupes.append({"exemple": variantes[0], "phrases": variantes, "pages": sorted(vues[k])})
+    return [x for x in pages if x[2]], groupes
 
 
 def ascii_(s: str) -> str:
@@ -76,9 +133,6 @@ def ascii_(s: str) -> str:
 
 
 def instantane(build: Path, cible: str | None) -> int:
-    commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=rb.ROOT, capture_output=True, text=True).stdout.strip()
-    sale = subprocess.run(["git", "status", "--porcelain", "content", "data", "layouts", "i18n"], cwd=rb.ROOT,
-                          capture_output=True, text=True).stdout.strip()
     DOSSIER.mkdir(parents=True, exist_ok=True)
     n = 0
     pages = rb.pages(build)
@@ -92,9 +146,7 @@ def instantane(build: Path, cible: str | None) -> int:
         if not p["refonte"] or (cible and not cible.replace("\\", "/").rstrip("/").endswith(p["url"].rstrip("/"))):
             continue
         ph = rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"), build))
-        tete = "# relu le %s ; texte servi de %s, build de %s%s ; une phrase par ligne (scripts/check-relecture.py)" % (
-            date.today().isoformat(), p["url"], commit, " + modifications locales" if sale else "")
-        nom(p).write_text(tete + "\n" + "\n".join(ph) + "\n", encoding="utf-8", newline="\n")
+        ecrire(nom(p), date.today().isoformat(), p["url"], ph)
         n += 1
         print("  instantane  %s : %d phrase(s)" % (p["url"], len(ph)))
     if cible and not n:
@@ -104,8 +156,28 @@ def instantane(build: Path, cible: str | None) -> int:
     return 0
 
 
-def controler(build: Path) -> tuple[list, list, list]:
+def instantane_commune(build: Path, phrase: str) -> int:
+    """Relecture mutualisée (décision n° 6 du 30/11/2026) : la tournure de PHRASE, lue une fois, entre dans l'instantané
+    de chaque page refondue qui la sert sous une forme nouvelle. Le reste de chaque page n'est pas touché, ni la date de
+    sa relecture ; l'empreinte est recalculée."""
+    cible, n = squelette(phrase), 0
+    for p in rb.pages(build):
+        if not p["refonte"] or not nom(p).is_file():
+            continue
+        quand, relues, _e = lire(nom(p))
+        nouvelles, _v = changees(rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"), build)), relues)
+        ajout = [s for s in nouvelles if squelette(s) == cible]
+        if ajout:
+            ecrire(nom(p), quand, p["url"], relues + ajout)
+            n += 1
+            print("  commune     %s : %d phrase(s) attestee(s)" % (p["url"], len(ajout)))
+    print("Relecture commune : tournure attestee dans %d instantane(s)." % n)
+    return 0 if n else 1
+
+
+def controler(build: Path) -> tuple[list, list, list, dict]:
     manquants, ecarts, ecartes = [], [], [0, 0]   # ecartes : [elements de figure ecartes faute de lettre, retenus]
+    compte = {"valeurs": 0, "ancien format": 0}
     for p in rb.pages(build):
         if not p["refonte"]:
             continue
@@ -113,22 +185,29 @@ def controler(build: Path) -> tuple[list, list, list]:
         if not f.is_file():
             manquants.append((p, "aucun instantane relu (%s)" % f.relative_to(rb.ROOT).as_posix()))
             continue
-        quand, relues = lire(f)
+        quand, relues, etat = lire(f)
         if not quand or quand < p["refonte"]:
             manquants.append((p, "instantane du %s anterieur a la refonte du %s" % (quand, p["refonte"])))
             continue
+        if etat == "alteree":
+            manquants.append((p, "instantane retouche : son contenu ne rend plus l'empreinte de son en-tete"))
+            continue
+        compte["ancien format"] += etat == "ancien format"
         h = p["fichier"].read_text(encoding="utf-8")
         hp, e = rb.hors_prose(h, build)
         ecartes[0] += e
         ecartes[1] += len(hp)
-        ch = changees(rb.phrases(rb.texte(h, build)), relues)
-        if ch:
-            ecarts.append((p, quand, ch))
-    return manquants, ecarts, ecartes
+        nouvelles, valeurs = changees(rb.phrases(rb.texte(h, build)), relues)
+        compte["valeurs"] += len(valeurs)
+        if nouvelles:
+            ecarts.append((p["url"], quand, nouvelles))
+    return manquants, ecarts, ecartes, compte
 
 
 def temoin(build: Path) -> int:
-    """Une mutation par source du texte servi : prose, alt, title, texte d'une figure (copie des SVG du build)."""
+    """Mutations : une valeur de la prose doit passer ; un mot de la prose, un alt, un title, le texte d'une figure
+    (copie des SVG du build) doivent sortir ; un instantané retouché doit perdre son empreinte ; une tournure nouvelle
+    commune à deux pages doit former un seul groupe."""
     import shutil
     import tempfile
 
@@ -137,9 +216,9 @@ def temoin(build: Path) -> int:
     p = next(x for x in rb.pages(build) if x["refonte"] and nom(x).is_file()
              and a(x, r"<img\b[^>]*?\salt=") and a(x, r"\stitle=") and a(x, r"\.svg"))
     h = p["fichier"].read_text(encoding="utf-8")
-    _q, relues = lire(nom(p))
-    m = re.search(r"(?<=>)([^<>]*?)(\d+,\d)([^<>]*?)(?=<)", rb.main_html(h))
-    mutes = [("prose", h.replace(m.group(0), m.group(1) + "99,9" + m.group(3), 1), "99,9", build),
+    _q, relues, _e = lire(nom(p))
+    m = re.search(r"(?<=>)([^<>]*?\D)(\d+,\d)([^<>]*?)(?=<)", rb.main_html(h))
+    mutes = [("prose, mot", h.replace(m.group(0), m.group(1) + m.group(2) + " TEMOINMOT" + m.group(3), 1), "TEMOINMOT", build),
              ("alt", re.sub(r"(<img\b[^>]*?\salt=\"?)", r"\1TEMOINALT ", h, count=1), "TEMOINALT", build),
              # une infobulle posée dans le <main>, hors de toute navigation (celles de l'en-tête ne sont pas lues)
              ("title", re.sub(r"(<main\b[^>]*>)", r'\1<span title="TEMOINTITLE">x</span>', h, count=1), "TEMOINTITLE", build)]
@@ -153,9 +232,30 @@ def temoin(build: Path) -> int:
                      encoding="utf-8")
         mutes.append(("figure", h, "TEMOINFIGURE", racine))
         for quoi, hm, marque, rac in mutes:
-            vu = any(marque in s for s in changees(rb.phrases(rb.texte(hm, rac)), relues))
+            nouvelles, _v = changees(rb.phrases(rb.texte(hm, rac)), relues)
+            vu = any(marque in s for s in nouvelles)
             ok = ok and vu
             print("Temoin %s (%s, \"%s\") : %s." % (quoi, p["url"], marque, "phrase detectee" if vu else "PHRASE NON DETECTEE"))
+        # Valeur seule : 99,9 a la place du nombre, rien d'autre -> la phrase doit passer (tournure relue).
+        hv = h.replace(m.group(0), m.group(1) + "99,9" + m.group(3), 1)
+        nouvelles, valeurs = changees(rb.phrases(rb.texte(hv, build)), relues)
+        passe = any("99,9" in s for s in valeurs) and not any("99,9" in s for s in nouvelles)
+        ok = ok and passe
+        print("Temoin prose, valeur seule (%s, \"99,9\") : %s." % (p["url"], "tolere" if passe else "NON TOLERE"))
+        # Empreinte : un instantané dont on retouche une phrase n'est plus reconnu.
+        g = Path(tmp) / "instantane.txt"
+        ecrire(g, "2026-11-30", p["url"], relues)
+        sain = lire(g)[2] == "ok"
+        g.write_text(g.read_text(encoding="utf-8").replace(relues[1], relues[1] + " TEMOINRETOUCHE", 1), encoding="utf-8")
+        vu = sain and lire(g)[2] == "alteree"
+        ok = ok and vu
+        print("Temoin empreinte (instantane retouche) : %s." % ("retouche vue" if vu else "RETOUCHE NON VUE"))
+    # Regroupement : la meme tournure nouvelle sur deux pages, a une date pres -> un groupe ; une phrase propre reste a sa page.
+    pg, grp = regrouper([("/a/", "2026-11-30", ["Source : registre au 3 mai 2026, gabarit TEMOINGABARIT.", "Phrase propre A."]),
+                         ("/b/", "2026-11-30", ["Source : registre au 4 juin 2026, gabarit TEMOINGABARIT."])])
+    vu = len(grp) == 1 and grp[0]["pages"] == ["/a/", "/b/"] and pg == [("/a/", "2026-11-30", ["Phrase propre A."])]
+    ok = ok and vu
+    print("Temoin regroupement (tournure commune a deux pages) : %s." % ("un groupe" if vu else "GROUPE NON FORME"))
     return 0 if ok else 1
 
 
@@ -167,29 +267,38 @@ def main() -> int:
         return 1
     if "--temoin" in sys.argv:
         return temoin(build)
+    if "--instantane-commune" in sys.argv:
+        i = sys.argv.index("--instantane-commune")
+        return instantane_commune(build, sys.argv[i + 1])
     if "--instantane" in sys.argv:
         i = sys.argv.index("--instantane")
         cible = sys.argv[i + 1] if i + 1 < len(sys.argv) and not sys.argv[i + 1].startswith("--") else None
         return instantane(build, cible)
-    manquants, ecarts, ecartes = controler(build)
+    manquants, ecarts, ecartes, compte = controler(build)
+    pages, groupes = regrouper(ecarts)
     for p, raison in manquants:
         print("  ECART  %s : %s" % (p["url"], raison))
-    for p, quand, ch in ecarts:
-        print("  relecture ciblee  %s : %d phrase(s) changee(s) depuis la relecture du %s" % (p["url"], len(ch), quand))
+    for url, quand, ch in pages:
+        print("  relecture ciblee  %s : %d phrase(s) de forme nouvelle depuis la relecture du %s" % (url, len(ch), quand))
         for s in ch:
             print("      " + ascii_(s[:200]))
+    for g in groupes:
+        print("  relecture commune  %d page(s), %d variante(s) : %s" % (len(g["pages"]), len(g["phrases"]), ascii_(g["exemple"][:160])))
+        print("      " + ", ".join(g["pages"]))
     if "--json" in sys.argv:
         sortie = sys.argv[sys.argv.index("--json") + 1]
-        Path(sortie).write_text(json.dumps([dict(url=p["url"], relu_le=q, phrases=ch) for p, q, ch in ecarts],
-                                           ensure_ascii=False), encoding="utf-8")
-    print("Relecture attestee : %d page(s) refondue(s) sans instantane valable, %d avec phrase(s) changee(s)."
-          % (len(manquants), len(ecarts)))
+        Path(sortie).write_text(json.dumps({"pages": [dict(url=u, relu_le=q, phrases=ch) for u, q, ch in pages],
+                                            "communes": groupes, "valeurs": compte["valeurs"]}, ensure_ascii=False),
+                                encoding="utf-8")
+    print("Relecture attestee : %d page(s) refondue(s) sans instantane valable, %d avec phrase(s) de forme nouvelle, "
+          "%d tournure(s) commune(s) ; %d phrase(s) de valeur ou de date seule (tournure relue), non signalee(s)."
+          % (len(manquants), len(pages), len(groupes), compte["valeurs"]))
     print("Hors prose (alt, title, figures) : %d ligne(s) lue(s) ; %d element(s) de figure ecarte(s) faute de lettre "
-          "(valeurs, annees, graduations : exactitude tenue par les gardes et le controle des figures)."
-          % (ecartes[1], ecartes[0]))
+          "(valeurs, annees, graduations : exactitude tenue par les gardes et le controle des figures). Instantanes "
+          "a l'ancien en-tete (sans empreinte) : %d." % (ecartes[1], ecartes[0], compte["ancien format"]))
     if manquants:
         return 1
-    return 2 if (ecarts and "--strict" in sys.argv) else 0
+    return 2 if ((pages or groupes) and "--strict" in sys.argv) else 0
 
 
 if __name__ == "__main__":

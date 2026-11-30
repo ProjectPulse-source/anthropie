@@ -1,5 +1,27 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-30 — Contrôle de relecture : valeurs tolérées, causes regroupées, instantanés à empreinte (étape 2)
+
+- **Tolérance** : une phrase servie dont seuls une valeur ou une date changent, dans une tournure déjà relue (même
+  squelette : typographie neutralisée, chiffres et mois masqués, règle du relevé du 29/11), n'ouvre plus d'issue ; elle
+  est comptée. Une phrase de forme nouvelle reste signalée. Les statuts (adopté, supprimé…) viendront avec le relevé des
+  tournures (étape 3).
+- **Regroupement par cause** : une même tournure nouvelle sur plusieurs pages (gabarit, composant commun) ouvre une seule
+  issue « Relecture ciblée (commune) » ; `--instantane-commune "PHRASE"` l'atteste dans chaque page, une fois lue.
+- **Empreinte** : l'en-tête des instantanés porte l'empreinte (SHA-256) du contenu relu au lieu du commit du build, que
+  les réécritures d'historique rendaient faux ; un instantané retouché sans relecture ne rend plus son empreinte et
+  bloque. Les 61 instantanés à l'ancien en-tête restent acceptés jusqu'à leur prochaine relecture.
+- **Témoin positif** (sept mutations, toutes vues) :
+  - une valeur changée passe ;
+  - un mot, un alt, un title, un texte de figure sortent ;
+  - un instantané retouché perd son empreinte ;
+  - une tournure commune à deux pages forme un groupe.
+
+  Essai sur une page réelle (Budget 2027, FR et EN) : la date du prochain fait change 9 phrases, toutes tolérées ; un mot
+  retiré du libellé en fait sortir 8.
+- `hugo.yml` (tâche `relecture`) lit le nouveau format (pages, communes, valeurs) et ferme toute issue « Relecture ciblée »
+  sans objet.
+
 ## 2026-11-30 — Veille du PLF : publier seulement ce qui change (décision de l'auteur, « C renforcé »)
 
 - **Constat** : du 10 au 29/11, 16 publications automatiques sur 19 ne changeaient que la date, et 112 des 184
