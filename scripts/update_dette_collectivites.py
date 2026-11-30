@@ -1108,6 +1108,9 @@ def textes_senat(r: dict, lang: str) -> dict:
     # Date d'examen de la mission « Relations avec les collectivités territoriales » : celle du vote lu sur l'article 84,
     # sinon celle de l'ordre du jour (une mission reportée au lendemain ne laisse pas une date fausse sur la page).
     t["plf_senat_rct_reel"] = d(r84["date"]) if r84 else d(es["rct"])
+    # 30/11/2026 (vérification contradictoire, Q7) : « séance du Sénat du … » ne distinguait pas le prévu du fait.
+    t["plf_senat_rct_paren"] = (("Senate sitting of %s" if L else "séance du Sénat du %s") % d(r84["date"])) if r84 else \
+        (("scheduled for debate in the Senate on %s" if L else "examen prévu au Sénat le %s") % d(es["rct"]))
     if r84:
         t["plf_senat_dilico"] = "%s %s %s" % (QUE_SENAT[r84["statut"]][L], "on" if L else "le", d(r84["date"]))
     elif au < es["rct"]:
@@ -1143,8 +1146,8 @@ def textes_senat(r: dict, lang: str) -> dict:
             # 29/11/2026 (relectures ciblees) : « ..., dont la commission ... propose la suppression » rattachait la
             # suppression au texte initial (antecedent le plus proche du relatif), non a l'article.
             t["plf_senat_art_%d" % n] = ("in the %s%s" if L else "dans le %s%s") % (
-                t["plf_texte_senat"], (("; the Senate finance committee proposes deleting it" if L else
-                                        " ; la commission des finances du Sénat en propose la suppression") if sup else ""))
+                t["plf_texte_senat"], (("; the Senate finance committee proposes deleting this article" if L else
+                                        " ; la commission des finances du Sénat propose de supprimer cet article") if sup else ""))
     # Phrases de la commission, par mesure (cle de la page) : avant le vote de seance, puis apres.
     cs_txt = commission_textes(r, es, L, d, cs_par_art)
     for cle, n in (("cpeb", 37), ("fctva", 35), ("dgf", 34), ("tva", 36), ("dilico", 84)):

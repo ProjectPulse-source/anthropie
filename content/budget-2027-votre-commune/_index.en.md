@@ -2,7 +2,7 @@
 title: "Budget 2027: what do we actually know for your municipality?"
 url: /en/2027-budget-your-municipality/
 description: "France's draft budget bill for 2027, rejected by the National Assembly on {coll.plf_rejet_date} {coll.plf_senat_desc}: the measures aimed at municipalities, what may affect them, what finance departments can check now and when the amounts will be known. Dated state of the text, primary sources."
-chapo: "On {coll.plf_rejet_date}, the National Assembly rejected the draft budget bill for 2027 ({coll.plf_rejet_pour} votes for, {coll.plf_rejet_contre} against, on its first part as it had amended it): {coll.plf_senat_examen}, which contains the five main measures it aimed at local authorities. On {coll.plf_vote_date}, the Assembly had set aside three of the five measures, including the two largest by amount: it {coll.plf_vote_resume}; those votes fall with the bill. So the municipality may be affected by the progressive contribution, the FCTVA cut, the capping of assigned VAT if it receives a share, the spreading of DILICO repayments, {coll.plf_senat_dilico}, and the distribution of the DGF. It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications."
+chapo: "On {coll.plf_rejet_date}, the National Assembly rejected the draft budget bill for 2027 ({coll.plf_rejet_pour} votes for, {coll.plf_rejet_contre} against, on its first part as it had amended it): {coll.plf_senat_examen}, which contains the five main measures it aimed at local authorities. On {coll.plf_vote_date}, the Assembly had set aside three of the five measures, including the two largest by amount: it {coll.plf_vote_resume}; those votes ceased to have effect when the bill was rejected. So the municipality may be affected by the progressive contribution, the FCTVA cut, the capping of assigned VAT if it receives a share, the spreading of DILICO repayments, {coll.plf_senat_dilico}, and the distribution of the DGF. It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications."
 date: 2026-10-22
 lastmod: 2026-11-30
 # English version of /budget-2027-votre-commune/ (series "Your municipality and central government decisions", author,
@@ -26,9 +26,9 @@ journal:
   - {date: 2026-10-22, texte: "Publication: state of the text after the National Assembly sitting of 19 October 2026."}
 faq:
   - question: "What did the National Assembly decide?"
-    answer: "It rejected the bill on {coll.plf_rejet_date}: its first part, as it had amended it, received {coll.plf_rejet_pour} votes for and {coll.plf_rejet_contre} against, which carries the whole bill with it. Earlier, on {coll.plf_vote_date}, it {coll.plf_vote_resume}, and had raised the national DGF for {coll.plf_edition} to €{coll.plf_dgf_an} billion; those votes fall with the bill. {coll.plf_senat_phrase}"
+    answer: "It rejected the bill on {coll.plf_rejet_date}: its first part, as it had amended it, received {coll.plf_rejet_pour} votes for and {coll.plf_rejet_contre} against, which carries the whole bill with it. Earlier, on {coll.plf_vote_date}, it {coll.plf_vote_resume}, and had raised the national DGF for {coll.plf_edition} to €{coll.plf_dgf_an} billion; those votes ceased to have effect when the bill was rejected. {coll.plf_senat_phrase}"
   - question: "Which measures could still affect my municipality in 2027?"
-    answer: "All those in the initial bill, {coll.plf_senat_examine_rel}: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles (Senate sitting of {coll.plf_senat_rct_reel}), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities. The final act may still amend or remove them."
+    answer: "All those in the initial bill, {coll.plf_senat_examine_rel}: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles ({coll.plf_senat_rct_paren}), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities. The final act may still amend or remove them."
   - question: "Which figures can my municipality check now?"
     answer: "Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that would serve as the base of the progressive contribution if it were adopted."
   - question: "When will my municipality know its amounts for 2027?"
@@ -36,13 +36,13 @@ faq:
 dataset:
   jeu: "dette_collectivites"
   nom: "Draft budget bill for {coll.plf_edition}: measures aimed at local authorities and state of the text in Parliament"
-  description: "Amounts for {coll.plf_edition} of the five main measures of the draft budget bill as tabled aimed at local authorities (explanatory memoranda and opinion of the High Council of Public Finance, archived with their hash), state of each article in Parliament from the official records of the sittings (of the committee for article 84), DGF amount voted by the National Assembly in the first part (a vote that fell with the bill's rejection). Part of the dataset “local authorities and public finances”."
+  description: "Amounts for {coll.plf_edition} of the five main measures of the draft budget bill as tabled aimed at local authorities (explanatory memoranda and opinion of the High Council of Public Finance, archived with their hash), state of each article in Parliament from the official records of the sittings (of the committee for article 84), DGF amount voted by the National Assembly in the first part (a vote rendered ineffective by the rejection of the bill). Part of the dataset “local authorities and public finances”."
   couverture_temporelle: "{coll.plf_edition}"
   couverture_spatiale: "France"
   variables:
     - {nom: "Amount of each measure in the bill as tabled", unite: "€ billion", description: "progressive contribution, FCTVA, assigned VAT, contributions from ministries, DILICO"}
     - {nom: "State of the article in Parliament", unite: "dated text", description: "deleted, not adopted, adopted as amended or not yet examined, with the sitting"}
-    - {nom: "DGF voted by the National Assembly in the first part (a vote that fell with the bill's rejection)", unite: "€ billion"}
+    - {nom: "DGF voted by the National Assembly in the first part (a vote rendered ineffective by the rejection of the bill)", unite: "€ billion"}
   sources:
     - "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
     - "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
@@ -84,7 +84,7 @@ dossier_dette_role: "draft budget bill, state of the text"
 
 {{< mesure-budget titre="DILICO" art="84" statut="plf_statut_dilico" retenir="Repayments that would be spread to 2031, their total unchanged; municipalities are concerned only by the 2025 one" verifier="The amount the municipality placed in reserve in 2025, notified by order; for 2026, that of its inter-municipal body" action="Prepare the repayment schedule for the 2025 DILICO, under current law and under the bill." >}}
 
-{{< mesure-budget titre="Assigned VAT" art="36" statut="plf_statut_tva" retenir="A proposed capping, with effects that differ by recipient" verifier="A share of VAT received by the municipality, or by its inter-municipal body" action="Enter the share under the current rules; the capping, as a conditional scenario." >}}
+{{< mesure-budget titre="Assigned VAT" art="36" statut="plf_statut_tva" retenir="A proposed cap, with effects that differ by recipient" verifier="A share of VAT received by the municipality, or by its inter-municipal body" action="Enter the share under the current rules; the capping, as a conditional scenario." >}}
 
 Next deadline: {{< coll-val "plf_etape_suivante" >}}. Each row is developed [measure by measure](#measure-by-measure), with what it would be misleading to quantify at this stage.
 
@@ -224,7 +224,7 @@ For an existing municipality, outside a year of municipal council elections, the
 
 ## What its published accounts already allow {#in-your-accounts}
 
-The Observatory of Local Public Finance and Management (OFGL) publishes, municipality by municipality on data.ofgl.fr, the 2024 and 2025 accounts: real operating revenue, FCTVA received, DGF, gross savings. These aggregates are not the base of the progressive contribution provided for in the bill, which deducts several items from them; they place an order of magnitude. Gross savings show the margin available to absorb a fall in revenue; that margin also funds the municipality's investment and the repayment of its loan principal. [The page on local authorities](/en/local-government-debt/#your-authority) explains how to read these lines.
+The Observatory of Local Public Finance and Management (OFGL) publishes, municipality by municipality on data.ofgl.fr, the 2024 and 2025 accounts: real operating revenue, FCTVA received, DGF, gross savings. These aggregates are not the base of the progressive contribution provided for in the bill, which deducts several items from them; they provide an indication of scale. Gross savings show the margin available to absorb a fall in revenue; that margin also funds the municipality's investment and the repayment of its loan principal. [The page on local authorities](/en/local-government-debt/#your-authority) explains how to read these lines.
 
 ## What this page does not say {#limits}
 
