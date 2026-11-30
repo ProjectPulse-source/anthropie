@@ -4,8 +4,9 @@ url: /en/who-can-cope-with-an-unexpected-expense/
 description: "In France, {imp.total}% of people could not face an unexpected expense ({imp.annee}, Eurostat). The poverty threshold is not the whole story: above it, {imp.ps_dessus}% of people in single-parent households are in this situation, against {imp.c1_dessus}% of people in two-adult households with one child."
 chapo: "Is being unable to face an unexpected expense a matter of poverty? Only in part. In France, in {imp.annee}, {imp.dessous}% of people below the poverty threshold are in this situation, and {imp.dessus}% above it. But above the threshold, situations differ sharply by household composition: {imp.ps_dessus}% of people in single-parent households could not face an unexpected expense, against {imp.c1_dessus}% of people in two-adult households with one child."
 date: 2026-10-26
-lastmod: 2026-11-13
+lastmod: 2026-11-30
 journal:  # révisions qui changent la lecture de la page
+  - {date: 2026-11-30, texte: "Clarification: the method states that whether people could cover the expense is reported in the survey year, and that their position relative to the poverty threshold is based on income in the previous calendar year."}
   - {date: 2026-11-13, texte: "Correction: the European comparison covers the EU as a whole, France included; “the finding is not specific to France” is replaced by what it establishes."}
   - {date: 2026-11-12, texte: "Revision: the comparison presented for what it can and cannot tell us (two groups, not a household going from two adults to one; other possible differences between these households), instead of a “test”; the one-adult household has one or more children, the two-adult household one child, couple or not; the chart retitled, its note and the share card carry the caveat; the indicator, reported by the household, captures only the financial side of individual fallback capacity."}
   - {date: 2026-11-07, texte: "Correction: the shares are those of people living in each type of household (children included), not of parents or households; the wording, the figures and the share card now say so. Values unchanged."}
@@ -49,10 +50,10 @@ reperes:  # three key results under the standfirst, from 600 px wide (partials/r
     texte: "of people in France live in a household that says it could not meet an unexpected expense of €{imp.montant_question} from its own resources, in {imp.annee}"
   - ancre: "who"
     fort: "{imp.dessous}%"
-    texte: "of people below the poverty threshold could not face the expense, against {imp.dessus}% of those above it, in {imp.annee}"
+    texte: "of people below the poverty threshold could not cover the expense, compared with {imp.dessus}% of those above it, in {imp.annee}"
   - ancre: "test"
     fort: "{imp.ps_dessus}%"
-    texte: "of people in single-parent households could not face the expense, against {imp.c1_dessus}% of those in two-adult households with one child, in both cases above the poverty threshold, in {imp.annee}: a gap between two groups, which does not measure what would happen if a household went from two adults to one"
+    texte: "of people in single-parent households could not cover the expense, compared with {imp.c1_dessus}% of those in two-adult households with one child, in both cases above the poverty threshold, in {imp.annee}: a gap between two groups, which does not measure what would happen if a household went from two adults to one"
 ---
 
 {{< reutiliser-ancre >}}
@@ -65,7 +66,7 @@ In France, in {{< imp-val "annee" >}}, {{< imp-val "total" >}}% of people live i
 
 <div class="grille-reperes" role="table" aria-label="Share of people whose household could not face an unexpected expense, by position relative to the poverty threshold, France, {{< imp-val "annee" >}}">
 <div class="grille-reperes__rang grille-reperes__tete" role="row"><span role="columnheader"></span> <span role="columnheader">below the poverty threshold</span> <span role="columnheader">above the threshold</span></div>
-<div class="grille-reperes__rang" role="row"><span role="rowheader">could not face the expense, in {{< imp-val "annee" >}}</span> <span class="grille-reperes__val" role="cell"><b>about two thirds</b> <small>{{< imp-val "dessous" >}}%</small> <span class="barre-part" style="--v:{{< imp-val "dessous" "css" >}}"><i></i></span></span> <span class="grille-reperes__val" role="cell"><b>about one in five</b> <small>{{< imp-val "dessus" >}}%</small> <span class="barre-part" style="--v:{{< imp-val "dessus" "css" >}}"><i></i></span></span></div>
+<div class="grille-reperes__rang" role="row"><span role="rowheader">could not cover the expense, in {{< imp-val "annee" >}}</span> <span class="grille-reperes__val" role="cell"><b>about two thirds</b> <small>{{< imp-val "dessous" >}}%</small> <span class="barre-part" style="--v:{{< imp-val "dessous" "css" >}}"><i></i></span></span> <span class="grille-reperes__val" role="cell"><b>about one in five</b> <small>{{< imp-val "dessus" >}}%</small> <span class="barre-part" style="--v:{{< imp-val "dessus" "css" >}}"><i></i></span></span></div>
 </div>
 
 But being above or below the threshold is not the whole story. Above the threshold, where an income-based classification says "not poor", situations differ sharply by household composition.
@@ -111,7 +112,8 @@ In the EU-27, {{< imp-val "ue_total" >}}% of people could not face an unexpected
 
 - **A statement, not a bank balance.** The question asks whether the household could pay an unexpected expense without outside help or new borrowing; it measures neither savings nor available assets.
 - **An amount below the one set by the common rule.** In France, the {{< imp-val "annee" >}} survey asks about an expense of €{{< imp-val "montant_question" >}} (Insee). Eurostat's guidelines set this amount, country by country, at one twelfth of the poverty threshold taken from the survey two years earlier, rounded to within 5%: about €{{< imp-val "douzieme" >}} for France in {{< imp-val "annee" >}}, based on the {{< imp-val "annee_seuil" >}} threshold. The French question therefore asks about a smaller sum, which matters when the French share is compared with that of other countries. It does not bias comparisons between French households in a given year, since they all answer the same question; but the size of the gaps may depend on the amount asked, which may have changed from one year to the next.
-- **People, not households.** Shares are computed over people: a child in a household that could not face the expense is counted among the people concerned.
+- **People, not households.** Shares are computed over people: a child in a household that could not cover the expense is counted among the people concerned.
+- **Two years.** Whether people could cover the expense is reported in the survey year; their position relative to the poverty threshold is based on income in the previous calendar year (Eurostat).
 - **The poverty threshold is relative.** It is 60% of national median equivalised disposable income, after social transfers; it accounts for household size and composition, not for the reserve the household holds.
 - **An association, not a cause.** The chart shows that household composition and inability to face an unexpected expense go together, not that one produces the other; how far incomes lie from the threshold is not taken into account.
 - **Margin of error not published.** Eurostat publishes no confidence intervals for these subgroups; none of the values used carries Eurostat's "low reliability" flag, but EU values before 2019 are flagged as estimated. The absence of that flag does not make a gap of a few tenths of a point significant: the page comments only on gaps of several points, without being able to say, for lack of published intervals, how large a gap between these small groups must be to be reliable.

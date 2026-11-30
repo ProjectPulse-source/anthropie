@@ -26,7 +26,7 @@ du même dépôt de recherche (protocoles 1 à 4 du bâti) ; balances DGFiP annu
 rattrapage en juillet 2027 (exercice 2026) — relancer les tests du bâti puis extrait_bati.py, recopier l'extrait et son empreinte.
 Page en français seulement (exclusion déclarée : débat, programme et statistique français).
 
-Usage : python scripts/update_lycee_professeurs.py [--check] [--mutation=organisation|classes|concours|concours26|eleves|ocde|bati|complements|agregation|meca|depense|chute2011]
+Usage : python scripts/update_lycee_professeurs.py [--check] [--mutation=organisation|classes|classes30|concours|concours26|eleves|ocde|bati|complements|agregation|meca|depense|chute2011]
 Sorties : data/ et static/lycee_professeurs.json, static/lycee_professeurs.csv, data/figures_lycee.json,
           static/img/lycee-{heures,classes,concours}.svg + .png
 """
@@ -326,6 +326,8 @@ def mutation(c):
     elif m == "classes":      # la part des divisions de 35+ serait remontée au-dessus de 2015
         c["tr"] = json.loads(json.dumps(c["tr"]))
         c["tr"]["2025"]["div_35"] = 25.0
+    elif m == "classes30":    # frontière de « plus de 30 » (30/11/2026) : une année à 30,0 exactement doit arrêter le script
+        c["ed_depuis20"] = [30.0] + list(c["ed_depuis20"][1:])
     elif m == "concours":     # le CAPES de mathématiques serait pourvu à 85 % en 2024
         c["maths"] = dict(c["maths"], **{"2024": 85.0})
     elif m == "eleves":       # les élèves seraient plus nombreux en 2027 qu'en 2017

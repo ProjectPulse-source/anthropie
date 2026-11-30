@@ -33,7 +33,7 @@ dataset:  # JSON-LD Dataset (partials/schema-dataset-page.html) ; tokens resolve
   fichiers: ["data_centers.csv", "data_centers.json"]
 faq:
   - question: "How much capacity have data centres reserved on the French transmission grid?"
-    answer: "According to RTE, data centres had reserved nearly {dtc.res_mai2026} gigawatts on its transmission grid in May 2026, for about {dtc.projets_2026} projects, against about {dtc.res_fin2024} GW at end-2024. In November 2025, of {dtc.res_nov2025} GW reserved, {dtc.st_2030} GW was for commissioning from 2030; reservations totalling about {dtc.st_abandon} GW had been abandoned since 2023 (breakdown and abandonments measured on an RTE figure, to within a tenth of a gigawatt)."
+    answer: "According to RTE, data centres had reserved nearly {dtc.res_mai2026} gigawatts on its transmission grid in May 2026, for about {dtc.projets_2026} projects, against about {dtc.res_fin2024} GW at end-2024. In November 2025, of {dtc.res_nov2025} GW reserved, {dtc.st_2030} GW was for commissioning from 2030; reservations totalling about {dtc.st_abandon} GW had been abandoned since 2023 (breakdown and abandonments read off an RTE chart, to within a tenth of a gigawatt)."
   - question: "How much electricity do data centres consume in France?"
     answer: "Dedicated-site data centres connected to RTE's transmission grid consumed nearly {dtc.rpt_2025} TWh in 2025, against {dtc.rpt_2024} TWh in 2024; those on Enedis's distribution grid, {dtc.enedis_2024} TWh in 2024. RTE estimates the consumption of all dedicated sites at {dtc.sd_bas} to {dtc.sd_haut} TWh in 2024, and at {dtc.int_bas} to {dtc.int_haut} TWh including the in-house data centres of companies and public bodies; its two pathways, which are assumptions, give {dtc.l2030} to {dtc.r2030} TWh in 2030 for dedicated sites."
   - question: "Where do these figures come from?"
@@ -54,10 +54,10 @@ reperes:  # three key results under the standfirst, from 600 px wide (partials/r
     texte: "of connection capacity reserved by data centres on the French transmission grid (run by RTE) as of May 2026, against about {dtc.res_fin2024} GW at end-2024"
   - ancre: "timing"
     fort: "{dtc.st_2030} GW out of {dtc.actif_dc} GW"
-    texte: "reserved by data centres as of {dtc.date_fig23} was for commissioning in 2030 or later: more than half of the total (measured on an RTE figure)"
+    texte: "reserved by data centres as of {dtc.date_fig23} was for commissioning in 2030 or later: more than half of the total (read off an RTE chart)"
   - ancre: "timing"
     fort: "About {dtc.st_abandon} GW"
-    texte: "of data-centre reservations abandoned between 2023 and {dtc.date_fig23}, against {dtc.st_raccorde} GW of projects actually connected over the same period (measured on an RTE figure)"
+    texte: "of grid-capacity reservations by data centres abandoned between 2023 and {dtc.date_fig23}, compared with {dtc.st_raccorde} GW of projects actually connected over the same period (read off an RTE chart)"
 ---
 
 {{< reutiliser-ancre >}}
@@ -97,7 +97,7 @@ From reservation to consumption, each step carries its own uncertainty: the proj
 
 The reservation figure lends itself to two readings. The first reads it as consumption that is announced, and imminent. The second reads it as an option on the grid, part of which will materialise slowly and part never, in proportions no one knows: this is the reading of RTE, which grants these reservations and warns that not all connection requests will materialise. This reading is not neutral, however: RTE uses it to argue for reforming the connection queue.
 
-The reservations themselves settle one point between the two readings: timing. On {{< dtc-val "date_fig23" >}}, of the capacity reserved by data centres (measured on an RTE figure, to within 0.1 GW), {{< dtc-val "st_travaux" >}} GW was under construction, {{< dtc-val "st_2529" >}} GW signed for commissioning between 2025 and 2029, {{< dtc-val "st_2030" >}} GW for commissioning from 2030 and {{< dtc-val "st_suspendu" >}} GW suspended.
+The reservations themselves settle one point between the two readings: timing. On {{< dtc-val "date_fig23" >}}, of the capacity reserved by data centres (read off an RTE chart, to within 0.1 GW), {{< dtc-val "st_travaux" >}} GW was under construction, {{< dtc-val "st_2529" >}} GW signed for commissioning between 2025 and 2029, {{< dtc-val "st_2030" >}} GW for commissioning from 2030 and {{< dtc-val "st_suspendu" >}} GW suspended.
 
 More than half of the reserved capacity therefore targeted 2030 or later. And since 2023, reservations totalling about {{< dtc-val "st_abandon" >}} GW had been abandoned, against {{< dtc-val "st_raccorde" >}} GW of projects actually connected. According to RTE's web page updated on {{< dtc-val "date_web" >}}, the {{< dtc-val "sites_rte" >}} data centres directly connected to its grid, whatever their connection date, total {{< dtc-val "rac_mw" >}} megawatts.
 
@@ -157,5 +157,5 @@ What could commit the public for the long term lies elsewhere: in the grid infra
 - SDES, [“La consommation d'électricité des data centers en 2024”](https://www.statistiques.developpement-durable.gouv.fr/la-consommation-delectricite-des-data-centers-en-2024) ({{< dtc-val "date_sdes" >}}): census of centres above 1 GWh and estimate of the total, a cross-check on RTE's figures (the SDES takes its consumption figures primarily from Enedis and RTE databases).
 
 {{< reutiliser figures="figures_data_centers" jeu="data_centers" sources="RTE and SDES" donnees="Capacity reserved by data centres (end-2024, November 2025, May 2026), the November 2025 breakdown by status, and metered, estimated and projected consumption; for each value, its nature (read in the text or measured on the figure) and its source, as CSV in long format." >}}
-In November 2025, data centres had reserved {{< dtc-val "res_nov2025" >}} GW of grid connection capacity with RTE, {{< dtc-val "st_2030" >}} GW of it for commissioning from 2030, and reservations totalling about {{< dtc-val "st_abandon" >}} GW had been abandoned since 2023 (breakdown and abandonments measured on an RTE figure). Data centres connected to RTE's grid consumed nearly {{< dtc-val "rpt_2025" >}} TWh in 2025. RTE's two pathways, which are assumptions, give {{< dtc-val "l2030" >}} to {{< dtc-val "r2030" >}} TWh in 2030 for all dedicated sites.
+In November 2025, data centres had reserved {{< dtc-val "res_nov2025" >}} GW of grid connection capacity with RTE, {{< dtc-val "st_2030" >}} GW of it for commissioning from 2030, and reservations totalling about {{< dtc-val "st_abandon" >}} GW had been abandoned since 2023 (breakdown and abandonments read off an RTE chart). Data centres connected to RTE's grid consumed nearly {{< dtc-val "rpt_2025" >}} TWh in 2025. RTE's two pathways, which are assumptions, give {{< dtc-val "l2030" >}} to {{< dtc-val "r2030" >}} TWh in 2030 for all dedicated sites.
 {{< /reutiliser >}}
