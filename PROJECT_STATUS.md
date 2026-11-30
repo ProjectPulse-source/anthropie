@@ -1,5 +1,19 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-30 — AWP-04 : empreinte matières de la France (Eurostat) ajoutée à la fiche, FR et EN
+
+- Générateur `scripts/update_empreinte_matieres.py` (Eurostat env_ac_mfa, env_ac_rme ; total et MF1 à MF4 ; 2010 à la
+  dernière année sans imputation, 2023) ; jeu `data/` et `static/empreinte_matieres.json`, CSV ; jeton `matieres-val`
+  (FR/EN) ; registre `eurostat-empreinte-matieres` ; lancé par `dette-monde.yml`. Témoin : identité RMC = extraction
+  intérieure + importations - exportations (RME), chaque année ; six gardes de prose vues mordre (mutations).
+- Lecture : empreinte 902 -> 836 Mt, consommation apparente 773 -> 736 Mt ; solde net des échanges (RME) entre 29 et
+  34 % de l'empreinte jusqu'en 2022, 25 % en 2023 (une année ; baisse tenant surtout aux fossiles) ; minerais
+  métalliques : 70 Mt d'empreinte, presque rien extrait en France, rapport de 4,9 qui ne mesure pas un déplacement.
+  Test de la fenêtre : « l'écart s'est réduit » ne tenait qu'à 2023, retiré avant vérification.
+- Vérification contradictoire archivée et arbitrée : `D:/CONTRE_EXPERTISE/2026-11-30_AWP04_MATIERES/` (01_ SHA-256
+  `44440135…`, 02_ARBITRAGE). Refonte de la fiche en grille à quatre mécanismes : rejetée pour la fiche, inscrite
+  comme chantier de recherche « AWP-04 v2 » à ouvrir sur décision de l'auteur.
+
 ## 2026-11-30 — AWP-04 : works.yaml, llms.txt et page de l'effet rebond alignés sur la fiche refondue (`bdeb490a`)
 
 - Trois textes décrivaient encore AWP-04 par sa seule lecture de mars 2026 (rebond = « le désordre qui revient »,

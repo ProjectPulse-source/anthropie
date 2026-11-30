@@ -1,0 +1,14 @@
+{{- /* {{< matieres-val "rmc" >}} — une valeur du bloc affichage (FR) ou affichage_en (EN) de data/empreinte_matieres.json
+       (empreinte matières de la France, scripts/update_empreinte_matieres.py ; fiche AWP-04). Clé inconnue ou données
+       absentes = échec de build. */ -}}
+{{- $k := .Get 0 -}}
+{{- $a := "" -}}
+{{- with site.Data.empreinte_matieres -}}{{- $a = cond (eq $.Page.Lang "en") .affichage_en .affichage -}}{{- end -}}
+{{- if not $a -}}
+  {{- errorf "matieres-val: data/empreinte_matieres.json absent ou sans bloc d'affichage (page %s)" .Page.RelPermalink -}}
+{{- else -}}
+  {{- $v := index $a $k -}}
+  {{- if not $v -}}
+    {{- errorf "matieres-val: cle %q inconnue du bloc d'affichage (page %s)" $k .Page.RelPermalink -}}
+  {{- else -}}{{- $v -}}{{- end -}}
+{{- end -}}

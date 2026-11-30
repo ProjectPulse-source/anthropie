@@ -74,6 +74,11 @@
    "cadence": "trimestrielle", "workflow": "dette-insee.yml"
   },
   {
+   "id": "eurostat-empreinte-matieres", "producteur": "Eurostat", "objet": "empreinte matières (RMC) et consommation intérieure apparente (DMC) de la France, total et quatre grandes catégories (biomasse, minerais métalliques, minéraux non métalliques, combustibles fossiles)", "mode": "api",
+   "pages": ["/awp/awp-04/", "/en/awp/awp-04/"], "generateurs": ["update_empreinte_matieres.py"], "jeu": "data/empreinte_matieres.json",
+   "cadence": "annuelle", "workflow": "dette-monde.yml"
+  },
+  {
    "id": "dette-monde", "producteur": "Eurostat, OCDE, FMI, Banque mondiale, BCE", "objet": "comparaison internationale ; décomposition de la variation du ratio", "mode": "api",
    "pages": ["/dette-publique-comparaison-internationale/", "/pourquoi-la-dette-publique-augmente/", "/dette-publique-peut-elle-baisser/", "/en/can-public-debt-come-down/", "/dette-publique-generations-futures/"],
    "generateurs": ["update_dette_monde.py", "update_dette_dynamique.py", "update_dette_baisse.py", "update_dette_generations.py"], "jeu": "data/dette_monde.json",

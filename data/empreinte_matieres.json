@@ -1,0 +1,2149 @@
+{
+ "releve_le": "2026-11-30",
+ "_licence": "CC BY 4.0 — calcul Stéphane Lalut ; source Eurostat (env_ac_mfa, env_ac_rme), CC BY 4.0",
+ "meta": {
+  "source": "Eurostat, env_ac_mfa (DMC) et env_ac_rme (RMC et composantes), France, milliers de tonnes",
+  "fenetre": [
+   2010,
+   2023
+  ],
+  "unite": "kt",
+  "definitions": "DMC : consommation intérieure apparente de matières (échanges au poids des produits). RMC : empreinte matières (échanges en équivalent matières premières, estimation d'Eurostat). MF2 : minerais métalliques bruts. Années imputées (drapeau i) exclues."
+ },
+ "serie": [
+  {
+   "annee": 2010,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 633156.767
+  },
+  {
+   "annee": 2010,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 799449.306
+  },
+  {
+   "annee": 2010,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 530727.186
+  },
+  {
+   "annee": 2010,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 901878.888
+  },
+  {
+   "annee": 2010,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 773391.098
+  },
+  {
+   "annee": 2011,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 651741.141
+  },
+  {
+   "annee": 2011,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 825642.11
+  },
+  {
+   "annee": 2011,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 524391.273
+  },
+  {
+   "annee": 2011,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 952991.978
+  },
+  {
+   "annee": 2011,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 787435.067
+  },
+  {
+   "annee": 2012,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 634742.73
+  },
+  {
+   "annee": 2012,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 761951.965
+  },
+  {
+   "annee": 2012,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 481381.304
+  },
+  {
+   "annee": 2012,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 915313.391
+  },
+  {
+   "annee": 2012,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 774049.011
+  },
+  {
+   "annee": 2013,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 637733.701
+  },
+  {
+   "annee": 2013,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 774804.952
+  },
+  {
+   "annee": 2013,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 494497.19
+  },
+  {
+   "annee": 2013,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 918041.464
+  },
+  {
+   "annee": 2013,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 774908.601
+  },
+  {
+   "annee": 2014,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 640786.964
+  },
+  {
+   "annee": 2014,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 766019.743
+  },
+  {
+   "annee": 2014,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 497628.438
+  },
+  {
+   "annee": 2014,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 909178.268
+  },
+  {
+   "annee": 2014,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 770574.005
+  },
+  {
+   "annee": 2015,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 594931.56
+  },
+  {
+   "annee": 2015,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 772124.609
+  },
+  {
+   "annee": 2015,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 513287.404
+  },
+  {
+   "annee": 2015,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 853768.765
+  },
+  {
+   "annee": 2015,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 727696.092
+  },
+  {
+   "annee": 2016,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 578319.188
+  },
+  {
+   "annee": 2016,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 806951.978
+  },
+  {
+   "annee": 2016,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 507321.484
+  },
+  {
+   "annee": 2016,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 877949.683
+  },
+  {
+   "annee": 2016,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 712245.128
+  },
+  {
+   "annee": 2017,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 632003.772
+  },
+  {
+   "annee": 2017,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 853676.273
+  },
+  {
+   "annee": 2017,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 536864.586
+  },
+  {
+   "annee": 2017,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 948815.459
+  },
+  {
+   "annee": 2017,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 773711.056
+  },
+  {
+   "annee": 2018,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 624543.324
+  },
+  {
+   "annee": 2018,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 837742.463
+  },
+  {
+   "annee": 2018,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 531052.222
+  },
+  {
+   "annee": 2018,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 931233.565
+  },
+  {
+   "annee": 2018,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 759167.422
+  },
+  {
+   "annee": 2019,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 647623.329
+  },
+  {
+   "annee": 2019,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 802784.929
+  },
+  {
+   "annee": 2019,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 511957.949
+  },
+  {
+   "annee": 2019,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 938450.309
+  },
+  {
+   "annee": 2019,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 780883.53
+  },
+  {
+   "annee": 2020,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 592705.043
+  },
+  {
+   "annee": 2020,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 702493.787
+  },
+  {
+   "annee": 2020,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 444788.893
+  },
+  {
+   "annee": 2020,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 850409.937
+  },
+  {
+   "annee": 2020,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 707943.151
+  },
+  {
+   "annee": 2021,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 667765.275
+  },
+  {
+   "annee": 2021,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 768453.382
+  },
+  {
+   "annee": 2021,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 497706.158
+  },
+  {
+   "annee": 2021,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 938512.499
+  },
+  {
+   "annee": 2021,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 784771.648
+  },
+  {
+   "annee": 2022,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 620007.698
+  },
+  {
+   "annee": 2022,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 748260.591
+  },
+  {
+   "annee": 2022,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 487504.01
+  },
+  {
+   "annee": 2022,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 880764.279
+  },
+  {
+   "annee": 2022,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 730975.55
+  },
+  {
+   "annee": 2023,
+   "matiere": "TOTAL",
+   "indicateur": "DE",
+   "kt": 628809.322
+  },
+  {
+   "annee": 2023,
+   "matiere": "TOTAL",
+   "indicateur": "IMP_RME",
+   "kt": 643361.914
+  },
+  {
+   "annee": 2023,
+   "matiere": "TOTAL",
+   "indicateur": "EXP_RME",
+   "kt": 435855.322
+  },
+  {
+   "annee": 2023,
+   "matiere": "TOTAL",
+   "indicateur": "RMC",
+   "kt": 836315.914
+  },
+  {
+   "annee": 2023,
+   "matiere": "TOTAL",
+   "indicateur": "DMC",
+   "kt": 735775.582
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 252560.311
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 75545.812
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 133041.454
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 195064.669
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 228564.311
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 254154.733
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 82263.455
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 121521.02
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 214897.169
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 223530.733
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 264379.181
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 78985.077
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 113838.595
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 229525.663
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 240810.181
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 264046.99
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 84369.4
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 121055.188
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 227361.203
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 238249.99
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 288321.734
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 85690.618
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 121161.86
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 252850.492
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 262341.734
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 257340.211
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 82764.722
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 121723.645
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 218381.288
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 229153.211
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 237844.425
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 85558.635
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 115319.794
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 208083.266
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 214470.425
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 275831.099
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 89783.865
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 113060.985
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 252553.979
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 253864.099
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 250671.01
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 88195.932
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 117147.063
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 221719.88
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 223113.01
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 253412.169
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 89291.435
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 117015.645
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 225687.958
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 228742.169
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 229002.627
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 87313.611
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 112361.83
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 203954.408
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 204880.627
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 276662.856
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 89838.182
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 112554.248
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 253946.79
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 254680.195
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 236011.897
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 87694.875
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 113152.814
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 210553.959
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 208488.615
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF1",
+   "indicateur": "DE",
+   "kt": 261333.212
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF1",
+   "indicateur": "IMP_RME",
+   "kt": 86828.963
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF1",
+   "indicateur": "EXP_RME",
+   "kt": 108029.706
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF1",
+   "indicateur": "RMC",
+   "kt": 240132.469
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF1",
+   "indicateur": "DMC",
+   "kt": 240874.622
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 156.0
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 227324.43
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 137169.357
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 90311.073
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 17386.0
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 100.0
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 226955.05
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 137333.019
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 89722.031
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 18358.0
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 66.0
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 198269.604
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 123185.902
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 75149.703
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 14969.0
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 177.0
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 202905.572
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 127519.291
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 75563.282
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 17792.0
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 118.0
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 212242.765
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 134399.433
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 77961.331
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 18983.0
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 96.0
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 206053.146
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 132953.889
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 73195.257
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 20937.0
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 165.0
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 228723.678
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 138395.128
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 90493.55
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 19937.0
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 212.0
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 226777.194
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 137132.893
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 89856.301
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 20250.0
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 186.0
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 233854.597
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 138364.359
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 95676.238
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 21131.0
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 193.0
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 212835.73
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 125506.375
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 87522.354
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 19616.0
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 208.0
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 187626.963
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 107370.77
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 80464.193
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 17481.0
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 236.508
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 225648.835
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 138924.05
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 86961.293
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 18879.18
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 220.515
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 216624.794
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 136748.833
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 80096.476
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 17415.132
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF2",
+   "indicateur": "DE",
+   "kt": 203.588
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF2",
+   "indicateur": "IMP_RME",
+   "kt": 185468.566
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF2",
+   "indicateur": "EXP_RME",
+   "kt": 115255.899
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF2",
+   "indicateur": "RMC",
+   "kt": 70416.255
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF2",
+   "indicateur": "DMC",
+   "kt": 14277.74
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 378850.0
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 167670.72
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 136263.819
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 410256.9
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 399007.0
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 396038.0
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 170336.247
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 132909.565
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 433464.682
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 417683.0
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 368994.0
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 153049.229
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 120604.049
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 401439.179
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 392243.0
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 372391.0
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 151512.091
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 119913.201
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 403989.89
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 394193.0
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 351552.0
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 148028.989
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 118550.743
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 381030.246
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 374012.0
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 336623.0
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 165101.536
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 134712.222
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 367012.314
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 359080.0
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 339459.0
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 164765.135
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 129981.082
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 374243.053
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 361191.0
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 355172.0
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 200514.837
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 158521.266
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 397165.57
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 379498.0
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 372888.0
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 187898.486
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 149450.889
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 411335.597
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 397725.0
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 393263.0
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 188228.707
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 148185.05
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 433306.658
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 418237.0
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 362815.0
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 167091.945
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 128518.043
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 401388.901
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 388217.0
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 390173.455
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 176737.763
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 141071.615
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 425839.603
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 411654.652
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 383149.146
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 159010.233
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 125010.404
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 417148.976
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 402375.437
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF3",
+   "indicateur": "DE",
+   "kt": 366659.823
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF3",
+   "indicateur": "IMP_RME",
+   "kt": 144290.571
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF3",
+   "indicateur": "EXP_RME",
+   "kt": 115994.441
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF3",
+   "indicateur": "RMC",
+   "kt": 394955.953
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF3",
+   "indicateur": "DMC",
+   "kt": 385244.254
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 1590.456
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 328908.345
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 124252.556
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 206246.245
+  },
+  {
+   "annee": 2010,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 118621.786
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 1448.408
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 346087.357
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 132627.67
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 214908.096
+  },
+  {
+   "annee": 2011,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 118423.334
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 1303.549
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 331648.055
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 123752.758
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 209198.847
+  },
+  {
+   "annee": 2012,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 117118.83
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 1118.711
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 336017.889
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 126009.51
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 211127.089
+  },
+  {
+   "annee": 2013,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 116664.611
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 795.23
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 320057.371
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 123516.403
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 197336.198
+  },
+  {
+   "annee": 2014,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 107157.271
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 872.349
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 318205.205
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 123897.648
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 195179.906
+  },
+  {
+   "annee": 2015,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 110902.881
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 850.763
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 327904.531
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 123625.48
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 205129.814
+  },
+  {
+   "annee": 2016,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 108051.703
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 788.673
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 336600.377
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 128149.442
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 209239.608
+  },
+  {
+   "annee": 2017,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 111324.956
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 798.314
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 327793.447
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 126089.91
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 202501.851
+  },
+  {
+   "annee": 2018,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 107565.412
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 755.16
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 312429.057
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 121250.879
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 191933.338
+  },
+  {
+   "annee": 2019,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 106075.361
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 679.416
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 260461.268
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 96538.25
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 164602.434
+  },
+  {
+   "annee": 2020,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 89531.524
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 692.456
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 276228.601
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 105156.245
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 171764.813
+  },
+  {
+   "annee": 2021,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 92892.458
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 626.14
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 284930.688
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 112591.96
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 172964.868
+  },
+  {
+   "annee": 2022,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 95098.824
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF4",
+   "indicateur": "DE",
+   "kt": 612.7
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF4",
+   "indicateur": "IMP_RME",
+   "kt": 226773.814
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF4",
+   "indicateur": "EXP_RME",
+   "kt": 96575.276
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF4",
+   "indicateur": "RMC",
+   "kt": 130811.238
+  },
+  {
+   "annee": 2023,
+   "matiere": "MF4",
+   "indicateur": "DMC",
+   "kt": 88786.877
+  }
+ ],
+ "affichage": {
+  "annee_depart": "2010",
+  "annee": "2023",
+  "annee_avant": "2022",
+  "rmc_depart": "902",
+  "rmc": "836",
+  "dmc_depart": "773",
+  "dmc": "736",
+  "part_min": "29",
+  "part_max": "34",
+  "part": "25",
+  "metaux_rmc": "70",
+  "metaux_dmc": "14",
+  "metaux_ratio": "4,9",
+  "metaux_ratio_min": "3,5",
+  "metaux_ratio_max": "5,2"
+ },
+ "affichage_en": {
+  "annee_depart": "2010",
+  "annee": "2023",
+  "annee_avant": "2022",
+  "rmc_depart": "902",
+  "rmc": "836",
+  "dmc_depart": "773",
+  "dmc": "736",
+  "part_min": "29",
+  "part_max": "34",
+  "part": "25",
+  "metaux_rmc": "70",
+  "metaux_dmc": "14",
+  "metaux_ratio": "4.9",
+  "metaux_ratio_min": "3.5",
+  "metaux_ratio_max": "5.2"
+ }
+}
