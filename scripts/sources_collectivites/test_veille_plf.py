@@ -200,6 +200,23 @@ def main():
     ok(fait and [(a["article"], a["statut"]) for a in nouveaux] == [(35, "adopte")] and v["etat_au"] == "2026-11-28"
        and v["etat_au"] == V.date_evolution(v) and t["frontiere"] == "2026-11-28",
        "C renforce : fait confirme -> registre des faits change, derniere evolution integree au 28/11")
+
+    # ------------------------------------------------ Releve des tournures (30/11/2026, G1-3 et G1-5)
+    r = essai("En application de l’article 49, alinéa 3, de la Constitution, le projet de loi de finances pour 2027 est "
+              "considéré comme adopté.")
+    ok(r["ensemble"] and r["articles"] == [], "AN : « considere comme adopte » -> vote sur l'ensemble (ticket), aucune entree")
+    # Vote d'article a l'Assemblee apres le rejet du texte : le vrai passer_an, liste et seance simulees -> ticket seul.
+    listees, reel = V.seances_listees, V.lire_url
+    V.seances_listees = lambda page, ed: [("2026-12-15", "seance/temoin", 1)]
+    V.lire_url = lambda url: (b"" if url == V.LISTE else ("Sommaire " + TETE + "Ordre du jour de la prochaine séance " + TETE +
+                                                         "(L’article 35 est supprimé.)" + FIN).encode("utf-8"))
+    try:
+        v, t, tick = copy.deepcopy(reg), {"frontiere": "2026-11-27", "seances_lues": []}, []
+        fait = V.passer_an(v, t, False, tick)
+    finally:
+        V.seances_listees, V.lire_url = listees, reel
+    ok(not fait and v == reg and any("apres le rejet du texte" in x for x in tick),
+       "AN : vote d'article apres le rejet -> ticket, registre des faits identique")
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 

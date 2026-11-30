@@ -154,7 +154,10 @@ def extraire(t: str, suivis: set[int], edition: int) -> dict:
         res["premiere"] = {"statut": "adoptee", "citation": m.group(0)}
     elif re.search(PREMIERE_REJETEE.replace("{a}", APOS) % edition, plf):
         res["premiere"] = {"statut": "rejetee"}
-    if re.search(ENSEMBLE.replace("{a}", APOS) % (edition, edition), plf):
+    # 30/11/2026 (releve des tournures, G1-5) : un texte « considere comme adopte » (engagement de responsabilite, Const.,
+    # art. 49, al. 3) est aussi un vote sur l'ensemble pour la page : ticket, jamais une entree.
+    if re.search(ENSEMBLE.replace("{a}", APOS) % (edition, edition), plf) or \
+            re.search(r"projet de loi de finances pour %d[^.]{0,120}est considéré comme adopté" % edition, plf):
         res["ensemble"] = True
     p = re.search(r"Prochaine séance, ([^:]{3,80}) : ([^.]{5,300})\.", t)
     if p:
@@ -209,10 +212,10 @@ def date_evolution(v: dict) -> str:
     return max(d)
 
 
-def passer_an(v: dict, t: dict, ecrire: bool, tickets: list) -> bool:
-    """Seances de l'Assemblee depuis la frontiere de lecture (registre technique t). Rend True si un FAIT est integre."""
-    lues = set(t["seances_lues"])
-    depuis = t["frontiere"]
+def passer_an(v: dict, tech: dict, ecrire: bool, tickets: list) -> bool:
+    """Seances de l'Assemblee depuis la frontiere de lecture (registre technique `tech` ; `t` y est le texte d'une page lue). Rend True si un FAIT est integre."""
+    lues = set(tech["seances_lues"])
+    depuis = tech["frontiere"]
     liste = seances_listees(lire_url(LISTE).decode("utf-8", "replace"), v["edition"])
     nouvelles = [s for s in liste if s[0] >= depuis and cle(s[0], s[2]) not in lues and cle(s[0], s[2]) not in v["seances"]]
     print("Assemblee : seances listees : %d ; nouvelles depuis le %s : %d" % (len(liste), depuis, len(nouvelles)))
@@ -233,6 +236,12 @@ def passer_an(v: dict, t: dict, ecrire: bool, tickets: list) -> bool:
                    and x["citation"] == a["citation"] for x in v["articles"]):
                 continue
             retenus.append(dict(a, seance=k))
+        # 30/11/2026 (releve des tournures, G1-3) : apres le rejet du texte, un vote d'article a l'Assemblee releve d'une
+        # nouvelle lecture que les pages ne savent pas dire (elles le placeraient avant le rejet) : ticket, jamais une entree.
+        if retenus and v.get("texte_rejete"):
+            tickets.append("Vote d'article a l'Assemblee apres le rejet du texte (%s, art. %s) : nouvelle lecture ? -- a qualifier "
+                           "a la main, les pages ne le disent pas" % (k, ", ".join(str(a["article"]) for a in retenus)))
+            retenus = []
         if r["inconnus"]:
             tickets.append("Formule non reconnue (%s) : %s -- a qualifier a la main" % (k, " | ".join(r["inconnus"][:5])))
         if r["premiere"] and r["premiere"]["statut"] == "rejetee":
@@ -260,9 +269,9 @@ def passer_an(v: dict, t: dict, ecrire: bool, tickets: list) -> bool:
             change = True
     # 19/11/2026 : tant que le Senat est saisi, une seance de l'Assemblee (sur un autre texte) ne fait pas avancer la
     # lecture. Frontiere et seances lues vont au registre technique : elles ne font jamais publier (30/11/2026).
-    if derniere and derniere > t["frontiere"] and not au_senat(v):
-        t["frontiere"] = derniere
-    t["seances_lues"] = sorted(lues)
+    if derniere and derniere > tech["frontiere"] and not au_senat(v):
+        tech["frontiere"] = derniere
+    tech["seances_lues"] = sorted(lues)
     return change
 
 
@@ -597,9 +606,9 @@ def archiver(k: str, contenu: str, ecrire: bool) -> tuple[str, str]:
     return "comptes_rendus/%s.txt" % k, hashlib.sha256(contenu.encode("utf-8")).hexdigest()
 
 
-def passer_senat(v: dict, t: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | None = None) -> bool:
-    """Transmission, seances et amendements de la commission depuis la frontiere de lecture (registre technique t).
-    Rend True si un FAIT est integre au registre v ; la lecture seule ne change que t."""
+def passer_senat(v: dict, tech: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | None = None) -> bool:
+    """Transmission, seances et amendements de la commission depuis la frontiere de lecture (registre technique `tech` ; `t` y est le texte d'une page lue).
+    Rend True si un FAIT est integre au registre v ; la lecture seule ne change que `tech`."""
     ed, change = v["edition"], False
     aujourdhui = aujourdhui or dt.date.today()
     # 1. Transmission du texte : dossier legislatif.
@@ -627,8 +636,8 @@ def passer_senat(v: dict, t: dict, ecrire: bool, tickets: list, aujourdhui: dt.d
                                 "l'examen devait commencer le %s : verifier le canal." % v["senat"]["debut"], False))
             return change
     # 2. Comptes rendus integraux des seances, depuis la frontiere de lecture.
-    lues = set(t["seances_lues"])
-    depuis = t["frontiere"]
+    lues = set(tech["seances_lues"])
+    depuis = tech["frontiere"]
     listing = []
     for ym in mois_entre((dt.date.fromisoformat(depuis) - dt.timedelta(days=10)).isoformat(), aujourdhui):
         try:
@@ -701,15 +710,15 @@ def passer_senat(v: dict, t: dict, ecrire: bool, tickets: list, aujourdhui: dt.d
                                     "pas lu dans le compte rendu : la page ne le mentionne pas." % (art, s["date"], a["statut"], num), False))
         lues.add(k)
         print("  %s (n° %d%s) : lue%s" % (k, s["numero"], ", provisoire" if prov else "", "" if r["plf"] else ", sans le projet de loi de finances"))
-    t["seances_lues"] = sorted(lues)
+    tech["seances_lues"] = sorted(lues)
     f = frontiere(listing, lues, depuis)
-    if f and f > t["frontiere"]:
-        t["frontiere"] = f
+    if f and f > tech["frontiere"]:
+        tech["frontiere"] = f
         print("Senat : frontiere de lecture au %s (seances lues sans trou dans la numerotation)" % f)
-    trou = [s for s in listing if s["date"] >= t["frontiere"] and cle_senat(s["date"]) not in lues]
+    trou = [s for s in listing if s["date"] >= tech["frontiere"] and cle_senat(s["date"]) not in lues]
     if trou and (aujourdhui - dt.date.fromisoformat(trou[0]["date"])).days > 3:
         tickets.append(("Senat, seance non integree depuis plus de trois jours (%s)" % cle_senat(trou[0]["date"]),
-                        "La frontiere de lecture reste au %s." % t["frontiere"], False))
+                        "La frontiere de lecture reste au %s." % tech["frontiere"], False))
     # 3. Amendements de la commission des finances (jeu Ameli du texte transmis) : seconde partie et nouveaux depots.
     num = re.match(r"n° (\d+) \((\d{4}-\d{4})\)", tr.get("texte_senat", ""))
     if num:
