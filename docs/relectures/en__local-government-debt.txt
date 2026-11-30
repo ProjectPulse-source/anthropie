@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/local-government-debt/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/local-government-debt/, build de 0b87b59c ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Are local authorities the adjustment variable of public finances?
 Local authorities’ debt does not settle the question: the balanced-budget rule forbids them to borrow to offset a lasting fall in the revenue that pays for their day-to-day spending, so a constraint coming from central government would show up in their revenue and spending.
@@ -6,11 +6,11 @@ From 2013 to 2017, local government improved its balance by €9.7 billion.
 Its total spending remained almost flat in current euros, while tax revenue rose and transfers received fell.
 Relative to GDP, its spending fell by 0.82 points, of which 0.50 points for investment.
 These movements are concomitant; on their own, they do not allow the fall in investment to be attributed to the grant cuts.
-Page updated 29 November 2026
+Page updated 30 November 2026
 Public debt dossier
 Data · Eurostat 2025
 ↓ Charts, data and citations to reuseReuse this page
-Draft budget bill for 2027, state on 27 November 2026.
+Draft budget bill for 2027, as of the latest parliamentary development included (26 November 2026).
 The National Assembly rejected the first part of the bill on 4 November 2026, which carries the whole bill with it; its votes on the articles fall with it: on 19 October 2026, the Assembly had deleted the cut in the FCTVA rate (art.
 35) and the progressive contribution to the budgetary effort (art.
 37), had not adopted the capping of assigned VAT (art.
@@ -283,7 +283,7 @@ The state government subsector (S1312) exists in the Eurostat data only in a few
 In Germany and Spain, subnational debt therefore adds the two tiers together; cross-holdings between them amount to at most 0.2 points of GDP: the double counting is marginal and does not change the orders of magnitude.
 In Spain, Organic Law 2/2012 also assigns the surpluses of each level of government to reducing its net debt (article 32).
 What does the draft budget bill ask of local authorities?
-State of the text on 27 November 2026: draft budget bill for 2027 (projet de loi de finances), tabled on 1 October 2026 and rejected by the National Assembly on 4 November 2026; on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
+Where the text stands, as of the latest parliamentary development included (26 November 2026): draft budget bill for 2027 (projet de loi de finances), tabled on 1 October 2026 and rejected by the National Assembly on 4 November 2026; on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
 35) and the progressive contribution to the budgetary effort (art.
 37), had not adopted the capping of assigned VAT (art.
 36), votes that fell with the bill.

@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /dette-publique-collectivites-locales/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /dette-publique-collectivites-locales/, build de 0b87b59c ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Les collectivités locales sont-elles une variable d’ajustement des finances publiques ?
 La dette des collectivités ne permet pas de trancher : la règle d’équilibre de leurs budgets leur interdit d’emprunter pour compenser une baisse durable des recettes qui financent leurs dépenses courantes, si bien qu’une contrainte venue de l’État se lirait dans leurs recettes et leurs dépenses.
@@ -6,11 +6,11 @@ De 2013 à 2017, les administrations publiques locales ont amélioré leur solde
 Leurs dépenses totales sont restées presque stables en euros courants, tandis que les recettes fiscales progressaient et que les transferts reçus reculaient.
 Rapportées au PIB, leurs dépenses ont diminué de 0,82 point, dont 0,50 point pour l’investissement.
 Ces évolutions sont concomitantes ; elles ne permettent pas, à elles seules, d’attribuer le recul de l’investissement à la baisse des dotations.
-Page mise à jour le 29 novembre 2026
+Page mise à jour le 30 novembre 2026
 Dossier dette publique
 Données · Eurostat 2025
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-Projet de loi de finances pour 2027, état au 27 novembre 2026.
+Projet de loi de finances pour 2027, à la dernière évolution parlementaire intégrée (26 novembre 2026).
 L’Assemblée nationale a rejeté la première partie du texte le 4 novembre 2026, ce qui emporte l’ensemble ; ses votes sur les articles tombent avec lui : le 19 octobre 2026, l’Assemblée avait supprimé la baisse du taux du FCTVA (art.
 35) et la contribution progressive à l’effort budgétaire (art.
 37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
@@ -282,7 +282,7 @@ Le sous-secteur des administrations d’États fédérés (S1312) n’existe, da
 En Allemagne et en Espagne, la dette territoriale additionne donc les deux échelons ; les dettes croisées entre eux représentent au plus 0,2 point de PIB : le double compte est marginal et ne modifie pas les ordres de grandeur.
 En Espagne, la loi organique 2/2012 affecte en outre les excédents de chaque niveau d’administration à la réduction de son endettement net (article 32).
 Que demande le projet de loi de finances aux collectivités ?
-État du texte au 27 novembre 2026 : projet de loi de finances pour 2027, déposé le 1er octobre 2026, rejeté par l’Assemblée nationale le 4 novembre 2026 ; le 19 octobre 2026, celle-ci avait supprimé la baisse du taux du FCTVA (art.
+Où en est le texte, à la dernière évolution parlementaire intégrée (26 novembre 2026) : projet de loi de finances pour 2027, déposé le 1er octobre 2026, rejeté par l’Assemblée nationale le 4 novembre 2026 ; le 19 octobre 2026, celle-ci avait supprimé la baisse du taux du FCTVA (art.
 35) et la contribution progressive à l’effort budgétaire (art.
 37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
 36), votes tombés avec le texte.

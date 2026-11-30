@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/, build de 0b87b59c ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Budget 2027: what do we actually know for your municipality?
 On 4 November 2026, the National Assembly rejected the draft budget bill for 2027 (0 votes for, 458 against, on its first part as it had amended it): since 20 November 2026, the Senate has been examining the Government’s initial bill, which contains the five main measures it aimed at local authorities.
@@ -10,10 +10,10 @@ So the municipality may be affected by the progressive contribution, the FCTVA c
 It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications.
 Page updated 30 November 2026
 Public debt dossier
-Source · draft budget bill 2027, status as at 27 November 2026
+Source · draft budget bill 2027, latest parliamentary development included: 26 November 2026
 ↓ Charts, data and citations to reuseReuse this page
 The essentials for your municipality
-State of the draft budget bill for 2027 on 27 November 2026: no measure is settled, and none has been set aside for good.
+Draft budget bill for 2027, as of the latest parliamentary development included (26 November 2026): no measure is settled, and none has been set aside for good.
 This page is revised at each step that changes these measures.
 What did the National Assembly decide?
 It rejected the bill on 4 November 2026: its first part, as it had amended it, received 0 votes for and 458 against, which carries the whole bill with it.
@@ -29,7 +29,7 @@ Which figures can my municipality check now?
 Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that would serve as the base of the progressive contribution if it were adopted.
 When will my municipality know its amounts for 2027?
 After the budget act is finally passed: the prefect then communicates the amount of each DGF grant, and new measures go through their orders or decrees.
-Next step on 27 November 2026: in the Senate, end of the examination of the first part scheduled for 28 November 2026 (possibly 29 November), examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026.
+Next step, as of the latest parliamentary development included (26 November 2026): in the Senate, end of the examination of the first part scheduled for 28 November 2026 (possibly 29 November), examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026.
 What finance departments should note, check and do
 Progressive contribution (art.
 37)
@@ -74,7 +74,7 @@ For the 2027 budget → Enter the share under the current rules; the capping, as
 Next deadline: in the Senate, end of the examination of the first part scheduled for 28 November 2026 (possibly 29 November), examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026.
 Each row is developed measure by measure, with what it would be misleading to quantify at this stage.
 2027 budget: what could change for your municipality
-The municipality’s official figures and the provisional status of each measure as of 27 November 2026.
+The municipality’s official figures and the provisional status of each measure as of the latest parliamentary development included (26 November 2026).
 A sheet to help prepare the 2027 budget and, where applicable, the budget policy debate.
 Your municipality: name, department or INSEE code
 See the sheet
@@ -139,8 +139,7 @@ The progressive contribution to the budgetary effort (article 37)
 What the bill provided for.
 A contribution of €2.5 billion for 2027, owed according to the explanatory memorandum by 40% of municipalities and by inter-municipal bodies, at a rate of 0.5% to 3% of 2024 real operating revenue, after deductions, and deducted every month from the monthly tax advances: a cash effect from notification onwards.
 A support fund of €50 million was planned for contributing municipalities in difficulty (article 87); the bill as tabled still refers to an “article X” there: an unfinished reference, and a fund that depends on the fate of the contribution.
-Where the text stands.
-Status as at 27 November 2026: in the bill sent to the Senate; in the Assembly, art.
+Where the text stands, as of the latest parliamentary development included (26 November 2026): in the bill sent to the Senate; in the Assembly, art.
 37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026.
 Were it adopted, each authority’s amount would be set by an order published in the Journal officiel.
 On 12 November 2026, the Senate finance committee adopted an amendment which, according to the committee, cuts the overall amount of the contribution by €1 billion and brings the number of contributing municipalities down from 14,000 to 4,000; it applies only if the Senate adopts it in plenary.
@@ -167,8 +166,7 @@ The VAT compensation fund (articles 35 and 41)
 What the bill provided for.
 For payments made from 1 January 2027, a rate cut from 16.404% to 11.404%, that is 5 percentage points lower, except for spending on the ecological transition and on roads, kept at 16.404%, and a yield of €2.1 billion.
 The list of accounts qualifying for the maintained rate was left to a forthcoming order.
-Where the text stands.
-Status as at 27 November 2026: in the bill sent to the Senate; in the Assembly, art.
+Where the text stands, as of the latest parliamentary development included (26 November 2026): in the bill sent to the Senate; in the Assembly, art.
 35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026.
 Were the measure adopted, the order setting the accounts at the maintained rate would say which spending benefits.
 On 12 November 2026, the Senate finance committee adopted its deletion; this applies only if the Senate adopts it in plenary.
@@ -224,10 +222,9 @@ Each year under the bill as tabled
 Total received
 €270,000 in both cases
 €270,000 in both cases
-Where the text stands.
-Status as at 27 November 2026: in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art.
+Where the text stands, as of the latest parliamentary development included (26 November 2026): in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art.
 84 deleted in committee on 28 October 2026, before the whole bill was rejected on 4 November 2026.
-In the Senate, amendments on this mission could be tabled until 11 a.m. on 27 November 2026.
+In the Senate, deadline for amendments on this mission: 11 a.m. on 27 November 2026.
 The explanatory memorandum announces a single repayment order.
 The deferral, municipality by municipality.
 The same calculation, applied to the amounts in the published orders, gives the 2027 gap between current law and the bill, broken down by municipality, department and constituency in a spreadsheet, with the method, the limits and a link to each municipality’s sheet: download the Excel file, in French (268 KB, calculations of 23 October 2026).
@@ -245,8 +242,7 @@ The shares of VAT (article 36)
 What the bill provided for.
 For the shares of VAT paid in place of abolished taxes (article 16 of the 2020 budget act and article 55 of the 2023 act), annual growth reduced by the previous year’s inflation excluding tobacco, without that reduction being allowed to make the amount fall from one year to the next.
 The High Council of Public Finance put the capping at €0.6 billion for all recipients.
-Where the text stands.
-Status as at 27 November 2026: in the bill sent to the Senate; in the Assembly, art.
+Where the text stands, as of the latest parliamentary development included (26 November 2026): in the bill sent to the Senate; in the Assembly, art.
 36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026.
 In the Assembly, the amendments deleting the article had first been rejected; it is the amended article that had not been adopted.
 On 12 November 2026, the Senate finance committee adopted a new wording limiting the capping to 2027; it applies only if the Senate adopts it in plenary.
@@ -311,7 +307,7 @@ Draft budget bill for 2027 (no.
 3210) and opinion no.
 2026-5 of the High Council of Public Finance; status: National Assembly, records of the sittings of 19 October 2026 and 4 November 2026; finance committee, amendment II-CF2778 (art.
 84), 28 October 2026; Senate, agenda.
-Status as at 27 November 2026.
+Latest parliamentary development included: 26 November 2026.
 Download PNG
 SVG
 Cite this page
@@ -372,7 +368,7 @@ Draft budget bill for 2027 (no.
 3210) and opinion no.
 2026-5 of the High Council of Public Finance; status: National Assembly, records of the sittings of 19 October 2026 and 4 November 2026; finance committee, amendment II-CF2778 (art.
 84), 28 October 2026; Senate, agenda.
-Status as at 27 November 2026.
+Latest parliamentary development included: 26 November 2026.
 Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it does not measure a net levy.
 The Senate may amend each measure before the final act.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
@@ -402,7 +398,7 @@ Draft budget bill for 2027 (no.
 3210) and opinion no.
 2026-5 of the High Council of Public Finance; status: National Assembly, records of the sittings of 19 October 2026 and 4 November 2026; finance committee, amendment II-CF2778 (art.
 84), 28 October 2026; Senate, agenda.
-Status as at 27 November 2026.
+Latest parliamentary development included: 26 November 2026.
 Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it does not measure a net levy.
 The Senate may amend each measure before the final act.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/2027-budget-your-municipality/
