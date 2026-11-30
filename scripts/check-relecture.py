@@ -75,11 +75,17 @@ def lire(f: Path) -> tuple[str | None, list[str], str]:
     return (m.group(1) if m else None), relues, etat
 
 
-def ecrire(f: Path, quand: str, url: str, phrases: list[str]) -> None:
-    phrases = [l for l in phrases if l and not l.startswith("# ")]   # ce que lire() retient : empreinte identique
+def corps(f: Path) -> list[str]:
+    """Lignes sous l'en-tête : les phrases relues, et les notes « # » de traçabilité, que le contrôle ignore."""
+    return f.read_text(encoding="utf-8").splitlines()[1:]
+
+
+def ecrire(f: Path, quand: str, url: str, lignes: list[str]) -> None:
+    """En-tête à empreinte, puis les lignes telles quelles ; l'empreinte porte sur ce que lire() retient."""
+    phrases = [l for l in lignes if l and not l.startswith("# ")]
     tete = "# relu le %s ; texte servi de %s ; empreinte %s (%d phrases) ; une phrase par ligne (scripts/check-relecture.py)" % (
         quand, url, empreinte(phrases), len(phrases))
-    f.write_text(tete + "\n" + "\n".join(phrases) + "\n", encoding="utf-8", newline="\n")
+    f.write_text(tete + "\n" + "\n".join(lignes) + "\n", encoding="utf-8", newline="\n")
 
 
 def sans_typo(s: str) -> str:
@@ -168,7 +174,7 @@ def instantane_commune(build: Path, phrase: str) -> int:
         nouvelles, _v = changees(rb.phrases(rb.texte(p["fichier"].read_text(encoding="utf-8"), build)), relues)
         ajout = [s for s in nouvelles if squelette(s) == cible]
         if ajout:
-            ecrire(nom(p), quand, p["url"], relues + ajout)
+            ecrire(nom(p), quand, p["url"], corps(nom(p)) + ajout)
             n += 1
             print("  commune     %s : %d phrase(s) attestee(s)" % (p["url"], len(ajout)))
     print("Relecture commune : tournure attestee dans %d instantane(s)." % n)
