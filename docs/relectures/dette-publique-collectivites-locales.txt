@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /dette-publique-collectivites-locales/ ; empreinte 18e60fb19d0c0be5 (592 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /dette-publique-collectivites-locales/ ; empreinte 6b4f1afbb382bc1b (592 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Les collectivités locales sont-elles une variable d’ajustement des finances publiques ?
 La dette des collectivités ne permet pas de trancher : la règle d’équilibre de leurs budgets leur interdit d’emprunter pour compenser une baisse durable des recettes qui financent leurs dépenses courantes, si bien qu’une contrainte venue de l’État se lirait dans leurs recettes et leurs dépenses.
@@ -324,10 +324,10 @@ article 84
 dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
 84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
 Montants pour 2027, tels que le projet déposé les prévoit (cadrage initial du débat).
-Dernière colonne : sort de l’article à l’Assemblée nationale, d’après le compte rendu de la séance (de la commission pour l’article 84) ; une disposition supprimée peut être rétablie d’ici la loi définitive.
+Dernière colonne, à la dernière évolution parlementaire intégrée (26 novembre 2026) : état de la mesure au Sénat, puis son sort à l’Assemblée nationale, d’après les comptes rendus des séances (de la commission, pour l’article 84 à l’Assemblée) ; une disposition supprimée peut être rétablie d’ici la loi définitive.
 Sources : projet de loi de finances (exposés des motifs) pour les deux premières lignes ; avis du Haut Conseil des finances publiques pour les trois suivantes, que le texte du projet ne chiffre pas.
 Le projet déposé ne baissait pas l’enveloppe de la DGF : il prévoyait 150 millions d’euros d’abondements nouveaux et, compte tenu des mesures de périmètre, une hausse de son montant nominal de 137 millions, à 27,5 milliards.
-L’Assemblée l’avait portée à 27,9 milliards (+356 millions), un vote tombé avec le rejet du texte : le Sénat examine le montant initial.
+L’Assemblée l’avait portée à 27,9 milliards (+356 millions), un vote tombé avec le rejet du texte : le Sénat est saisi du montant initial.
 Dans le projet déposé, la mise à contribution passait par les cinq canaux du tableau et, pour les régions, par la suppression d’une fraction d’accises sur les énergies de 157 millions d’euros (article 39).
 Le Haut Conseil des finances publiques réunit ces mesures dans un même paquet de modération des recettes des collectivités.
 Dans le projet déposé, comment les ressources des collectivités pouvaient-elles augmenter de 5 milliards d’euros, alors que la somme arithmétique de ses mesures atteignait 6,2 milliards ?

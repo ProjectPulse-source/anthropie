@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/local-government-debt/ ; empreinte c5b955769fe3b7fe (586 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/local-government-debt/ ; empreinte d1aa98a6777a5fb8 (586 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Are local authorities the adjustment variable of public finances?
 Local authorities’ debt does not settle the question: the balanced-budget rule forbids them to borrow to offset a lasting fall in the revenue that pays for their day-to-day spending, so a constraint coming from central government would show up in their revenue and spending.
@@ -325,10 +325,10 @@ repayment spread out; total amount returned unchanged
 in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art.
 84 deleted in committee on 28 October 2026, before the whole bill was rejected on 4 November 2026
 Amounts for 2027, as provided for in the bill as tabled (initial framing of the debate).
-Last column: fate of the article in the National Assembly, from the record of the sitting (of the committee for article 84); a deleted provision may be reinstated before the final act.
+Last column, as of the latest parliamentary development included (26 November 2026): status of the measure in the Senate, then its fate in the National Assembly, from the records of the sittings (of the committee, for article 84 in the Assembly); a deleted provision may be reinstated before the final act.
 Sources: draft budget bill (explanatory memoranda) for the first two rows; opinion of the High Council of Public Finance for the next three, which the text of the bill does not quantify.
 The bill as tabled did not cut the overall DGF envelope: it provided for €150 million of new increases and, taking scope changes into account, a rise in its nominal amount of €137 million, to €27.5 billion.
-The National Assembly had raised it to €27.9 billion (+€356 million), a vote rendered ineffective by the rejection of the bill: the Senate is examining the initial amount.
+The National Assembly had raised it to €27.9 billion (+€356 million), a vote rendered ineffective by the rejection of the bill: the initial amount is before the Senate.
 In the bill as tabled, the contribution required from local authorities went through the five channels in the table and, for the regions, through the removal of a share of excise duties on energy worth €157 million (article 39).
 The High Council of Public Finance (Haut Conseil des finances publiques) groups these measures in a single package moderating local authority revenue.
 In the bill as tabled, how could local authorities’ resources rise by €5 billion when the arithmetic sum of its measures came to €6.2 billion?
