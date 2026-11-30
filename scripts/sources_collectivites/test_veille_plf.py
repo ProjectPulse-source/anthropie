@@ -2,7 +2,8 @@
 """Essais de l'extracteur de veille_plf.py sur des formules du compte rendu officiel (05/11/2026 ; Senat, 19/11/2026).
 Une formule connue s'integre ; une formule inconnue autour d'un article suivi devient un ticket, jamais une entree ;
 un article d'un autre texte (hors troncon du projet de loi de finances) ne compte pas. Au Senat, la page se lit par sa
-structure (intitule du point, mention d'article, navigation) ; une formule inconnue BLOQUE la seance."""
+structure (intitule du point, mention d'article, navigation) ; une formule inconnue BLOQUE la seance ; une page publiee
+par morceaux n'est pas lue (30/11/2026)."""
 import sys
 from pathlib import Path
 
@@ -135,6 +136,15 @@ def main():
     lst[2]["numero"] = 23
     ok(V.frontiere(lst, {"SENAT-2026-11-19", "SENAT-2026-11-23"}, "2026-11-19") == "2026-11-23", "Senat : frontiere sans trou")
     ok(V.frontiere(lst, {"SENAT-2026-11-23"}, "2026-11-19") is None, "Senat : seance non lue")
+    # 30/11/2026 : page publiee par morceaux (seance du 28/11 : « (À suivre) », sans intitule de point ni navigation).
+    ok(V.incomplet([("P", "Sommaire"), ("ART", "Article 35"), ("P", "(À suivre)")]), "Senat : morceau « (À suivre) » -> incomplet")
+    ok(V.incomplet([("P", "(La séance est levée à minuit.)")]), "Senat : page sans signature -> incomplet")
+    ok(not V.incomplet([("P", "(La séance est levée à minuit.)"), ("P", "Pour le Directeur des comptes rendus du Sénat,"),
+                        ("P", "le Chef de publication")]), "Senat : page signee -> complete")
+    r = sen('<html><body><!-- START : cri --><div id="cri"><p>Sommaire</p><p class="mention_article">Article&#160;35</p>'
+            "<p>M. le président. En conséquence, l&#8217;article&#160;35 est supprimé.</p><p>(À suivre)</p></div>"
+            "<!-- END cri --></body></html>")
+    ok(r["articles"] == [] and any("hors de tout point" in b for b in r["bloquants"]), "Senat : article suivi sans intitule -> blocage")
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 

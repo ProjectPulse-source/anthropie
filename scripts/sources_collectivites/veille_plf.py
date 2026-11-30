@@ -19,7 +19,11 @@ SENAT (19/11/2026). Trois canaux officiels, lus sans contourner quoi que ce soit
   - le compte rendu INTEGRAL de chaque seance (seances/sAAAAMM/sAAAAMMJJ/sAAAAMMJJ_mono.html), decouvert par l'index du
     mois, qui porte le numero de la seance et la mention « version provisoire » ; la version provisoire, complete et
     publiee en 24 a 36 heures, est lue et dite telle dans le registre (la definitive arrive une a deux semaines plus
-    tard). Le compte rendu ANALYTIQUE, en ligne en deux heures, n'est PAS lu : sur la seance du 3/12/2025 il porte
+    tard). Une page publiee par morceaux (« (À suivre) » en dernier paragraphe, ou sans la signature du service des
+    comptes rendus qui clot la page complete) n'est ni lue ni integree, et les seances suivantes attendent avec elle
+    (30/11/2026 : le morceau du 28/11, articles 31 a 37 sans intitule de point, avait ete compte « lue, sans le projet
+    de loi de finances », et l'etat etait passe au 28/11 sans les votes des articles 34 a 36). Le compte rendu
+    ANALYTIQUE, en ligne en deux heures, n'est PAS lu : sur la seance du 3/12/2025 il porte
     « L'article 40, modifie, n'est pas adopte. » la ou le compte rendu integral et le texte adopte par le Senat (n° 29,
     2025-2026) disent l'article adopte (temoin du 19/11/2026) ;
   - le jeu des amendements (Ameli, CSV du texte) : un amendement de la commission des finances sur un article suivi,
@@ -294,6 +298,18 @@ def plat(lignes: list[tuple[str, str]]) -> str:
     return " ".join(txt for typ, txt in lignes if typ != "NAV")
 
 
+FIN_CRI = "Pour le Directeur des comptes rendus du Sénat"
+
+
+def incomplet(lignes: list[tuple[str, str]]) -> bool:
+    """Compte rendu integral publie par morceaux : il se clot par « (À suivre) », ou il lui manque la signature du service
+    des comptes rendus qui termine la page complete. Temoins : seance du 28/11/2026, morceau publie le 29/11 (articles 31
+    a 37, dernier paragraphe « (À suivre) ») ; pages completes des 26 et 27/11/2026 et du 3/12/2025 (signature presente)."""
+    if not lignes or lignes[-1][1] == "(À suivre)":
+        return True
+    return not any(txt.startswith(FIN_CRI) for _, txt in lignes[-12:])
+
+
 def numero_article(txt: str):
     """« Article 31 », « Article 36 (suite) » -> 31, 36 ; « Article 1er » -> 1 ; tout le reste (bis, liminaire,
     « Après l'article 34 ») -> None : un article additionnel ne se confond pas avec l'article qu'il suit."""
@@ -392,6 +408,15 @@ def extraire_senat(lignes: list[tuple[str, str]], suivis_: set[int], edition: in
                 res["bloquants"].append("article du dossier %s hors du point « Loi de finances pour %d » (ligne %d)" % (dossier, edition, k))
             if dedans and txt != dossier:
                 res["bloquants"].append("navigation vers %s dans le point « Loi de finances pour %d » (ligne %d)" % (txt, edition, k))
+    # Mention d'un article suivi hors de tout point de l'ordre du jour (page sans intitule, ni navigation) : la page ne dit
+    # pas de quel texte il s'agit, elle ne se lit donc pas « sans le projet de loi de finances » (morceau du 28/11/2026).
+    point = None
+    for k, (typ, txt) in enumerate(lignes):
+        if typ == "S1" and not re.match(r"pr[ée]sidence de", txt, re.I):
+            point = txt
+        elif typ == "ART" and point is None and numero_article(txt) in suivis_:
+            res["bloquants"].append("article %d suivi hors de tout point de l'ordre du jour (page sans intitulé, ligne %d)"
+                                    % (numero_article(txt), k))
     for ri, run in enumerate(troncons_senat(lignes, edition)):
         res["plf"] = True
         parts, arts, pos = [], [], 0
@@ -600,6 +625,12 @@ def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | Non
             tickets.append(("Senat, compte rendu illisible (%s)" % k, "Seance du %s (n° %d) : contenu ou titre non reconnu "
                             "(%s) -- la date de l'etat s'arrete avant elle." % (s["date"], s["numero"], s["url"]), True))
             continue
+        if incomplet(L):
+            # Ni lue ni integree ; les seances suivantes attendent (sinon la page dirait un vote posterieur sans celui-ci).
+            # Au-dela de trois jours, le ticket « seance non integree » ci-dessous prend le relais.
+            print("  %s (n° %d) : compte rendu publie par morceaux (« (À suivre) » ou sans signature) -- non lu ; "
+                  "les seances suivantes attendent" % (k, s["numero"]))
+            break
         r = extraire_senat(L, S_, ed, amdts)
         if r["bloquants"]:
             tickets.append(("Senat, seance a qualifier (%s)" % k, "Seance du %s (n° %d, %s) : %s -- rien n'est integre de cette "
@@ -742,8 +773,12 @@ def temoin_senat(source: str = "archive") -> int:
     et la lit par le meme chemin que la veille (le canal et la structure n'ont pas change). Puis temoin NEGATIF : une
     formule inconnue sur un article suivi doit bloquer la seance, sans aucune entree."""
     T = TEMOIN_SENAT
+    complet = True
     if source == "ligne":
         L = lignes_senat(lire_url(T["url"]).decode("utf-8", "replace"))
+        # Temoin positif de la page complete : sans lui, incomplet() pourrait tout refuser en silence (signature changee).
+        complet = not incomplet(L)
+        print("Temoin Senat (ligne) : page complete reconnue -> %s" % ("oui" if complet else "NON (signature absente ?)"))
     else:
         brut = (ARCHIVE / T["archive"]).read_bytes()
         if hashlib.sha256(brut).hexdigest() != T["sha256"]:
@@ -763,7 +798,7 @@ def temoin_senat(source: str = "archive") -> int:
     mord = any("article 40" in b for b in r2["bloquants"]) and not any(a["article"] == 40 for a in r2["articles"])
     print("Temoin negatif Senat : formule inconnue sur l'article 40 -> %s" % ("seance bloquee, aucune entree pour l'article 40"
                                                                             if mord else "NON DETECTEE"))
-    return 0 if ok and mord else 1
+    return 0 if ok and mord and complet else 1
 
 
 def temoin() -> int:
