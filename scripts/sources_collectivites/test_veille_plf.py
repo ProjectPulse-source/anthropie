@@ -152,7 +152,10 @@ def main():
     import copy
     import datetime as dt_
     import json
-    reg = json.loads((Path(__file__).parent / "plf_votes.json").read_text(encoding="utf-8"))
+    # Registre FIGE au 30/11/2026 (derniere evolution au 26/11, frontiere au 27/11) : les essais ne dependent pas du registre
+    # courant, qui avance avec la veille (verification contradictoire du 30/11, n. 13 : sur le registre reel, l'essai 3
+    # echouait des le premier fait posterieur au 28/11, et la veille s'arretait a son premier pas).
+    reg = json.loads((Path(__file__).parent / "temoins" / "plf_votes_2026-11-30.json").read_text(encoding="utf-8"))
     ok(35 in V.suivis(reg), "C renforce : l'article 35 est suivi (premisse des essais)")
     idx = "".join(('<li><a class=\'link\' href="s202611%02d/st202611%02d000.html">\n%d novembre 2026 (séance n°&nbsp;%d) </a>'
                    "<ul class='list-links'>\n<li><a href='s202611%02d/s202611%02d_mono.html'>une page</a></li>\n</ul>")
@@ -164,13 +167,17 @@ def main():
         h = page(*points).replace("Séance du 25 novembre 2026", "Séance du 28 novembre 2026")
         return h.replace("</div><!-- END cri -->", "\n".join(fin) + "</div><!-- END cri -->")
 
-    def veille(html_):
-        """(fait, registre des faits apres, registre technique apres) ; le registre d'origine n'est jamais touche."""
+    def veille(html_, autres=None, index=None):
+        """(fait, registre des faits apres, registre technique apres, tickets) ; le registre d'origine n'est jamais touche.
+        autres : pages d'autres seances {nom de fichier : html} ; index : index du mois a la place de idx."""
+        pages = dict(autres or {}, s20261128_mono=html_)
+
         def lire(url):
             if url.endswith("/s202611.html"):
-                return idx.encode("utf-8")
-            if url.endswith("/s20261128_mono.html"):
-                return html_.encode("utf-8")
+                return (index or idx).encode("utf-8")
+            for nom, h in pages.items():
+                if url.endswith("/%s.html" % nom):
+                    return h.encode("utf-8")
             if url.endswith(".csv"):
                 return ("sep=\nNature \tNuméro \tSubdivision \tAlinéa\tAuteur \tAu nom de \tDate de dépôt \tDispositif \tObjet \t"
                         "Sort \tDate de saisie du sort \tUrl amendement \tFiche Sénateur\n").encode("cp1252")
@@ -180,22 +187,22 @@ def main():
         v, t = copy.deepcopy(reg), {"frontiere": "2026-11-27", "seances_lues": ["SENAT-2026-11-26", "SENAT-2026-11-27"]}
         reel, V.lire_url = V.lire_url, lire
         try:
-            fait, _ = V.passer_tout(v, t, False, dt_.date(2026, 11, 29))
+            fait, tick = V.passer_tout(v, t, False, dt_.date(2026, 11, 29))
         finally:
             V.lire_url = reel
-        return fait, v, t
+        return fait, v, t, tick
 
     vote35 = art(35) + ["<p>Mme la présidente. Je mets aux voix l&#8217;article&#160;35.</p>", PAR % "&#160;35"]
     # 1. Verification sans fait nouveau : seance lue (article non suivi), registre des faits identique, rien a publier.
-    fait, v, t = veille(seance((LF, art(12) + ["<p>Je mets aux voix l&#8217;article&#160;12.</p>", PAR % "&#160;12"])))
+    fait, v, t, _ = veille(seance((LF, art(12) + ["<p>Je mets aux voix l&#8217;article&#160;12.</p>", PAR % "&#160;12"])))
     ok(not fait and v == reg and t["frontiere"] == "2026-11-28" and "SENAT-2026-11-28" in t["seances_lues"],
        "C renforce : verification sans fait -> registre des faits identique, lecture consignee au registre technique")
     # 2. Source incomplete (publiee par morceaux) : ni fait, ni lecture ; rien ne bouge.
-    fait, v, t = veille(seance((LF, vote35), fin=["<p>(À suivre)</p>"]))
+    fait, v, t, _ = veille(seance((LF, vote35), fin=["<p>(À suivre)</p>"]))
     ok(not fait and v == reg and t == {"frontiere": "2026-11-27", "seances_lues": ["SENAT-2026-11-26", "SENAT-2026-11-27"]},
        "C renforce : source incomplete -> etat et lecture inchanges")
     # 3. Fait confirme : vote integre avec sa citation, derniere evolution au jour de la seance, publication.
-    fait, v, t = veille(seance((LF, vote35)))
+    fait, v, t, _ = veille(seance((LF, vote35)))
     nouveaux = [a for a in v["articles"] if a["seance"] == "SENAT-2026-11-28"]
     ok(fait and [(a["article"], a["statut"]) for a in nouveaux] == [(35, "adopte")] and v["etat_au"] == "2026-11-28"
        and v["etat_au"] == V.date_evolution(v) and t["frontiere"] == "2026-11-28",
@@ -217,6 +224,32 @@ def main():
         V.seances_listees, V.lire_url = listees, reel
     ok(not fait and v == reg and any("apres le rejet du texte" in x for x in tick),
        "AN : vote d'article apres le rejet -> ticket, registre des faits identique")
+
+    # ------------------------------------------------ Verification contradictoire du 30/11/2026
+    # n. 9 : premiere partie votee a l'Assemblee apres le rejet du texte (nouvelle lecture) -> ticket, aucune entree.
+    V.seances_listees = lambda page, ed: [("2026-12-15", "seance/temoin", 1)]
+    V.lire_url = lambda url: (b"" if url == V.LISTE else ("Sommaire " + TETE + "Ordre du jour de la prochaine séance " + TETE +
+                                                         "(La première partie du projet de loi de finances pour 2027 est adoptée.)"
+                                                         + FIN).encode("utf-8"))
+    try:
+        v, t, tick = copy.deepcopy(reg), {"frontiere": "2026-11-27", "seances_lues": []}, []
+        fait = V.passer_an(v, t, False, tick)
+    finally:
+        V.seances_listees, V.lire_url = listees, reel
+    ok(not fait and v == reg and any("Premiere partie votee" in x for x in tick),
+       "AN : premiere partie votee apres le rejet -> ticket, registre des faits identique")
+    # n. 1 : seance bloquee (formule inconnue) le 28, seance lisible le 29 : la lecture s'arrete avant la seance bloquee ;
+    # rien du 29 n'entre (sinon un vote ancien, rattrape plus tard, s'inscrirait apres le plus recent), frontiere inchangee.
+    idx2 = idx + ('<li><a class=\'link\' href="s20261129/st20261129000.html">\n29 novembre 2026 (séance n°&nbsp;31) </a>'
+                  "<ul class='list-links'>\n<li><a href='s20261129/s20261129_mono.html'>une page</a></li>\n</ul>")
+    bloquee = seance((LF, art(84) + ["<p>Mme la présidente. Je mets aux voix l&#8217;article&#160;84.</p>",
+                                     '<p><span class="info_entre_parentheses">(L&#8217;article&#160;84 est rétabli.)</span></p>']))
+    lisible = seance((LF, vote35)).replace("Séance du 28 novembre 2026", "Séance du 29 novembre 2026")
+    fait, v, t, tick = veille(bloquee, autres={"s20261129_mono": lisible}, index=idx2)
+    ok(not fait and v == reg and t["frontiere"] == "2026-11-27"
+       and not {"SENAT-2026-11-28", "SENAT-2026-11-29"} & set(t["seances_lues"])
+       and any("SENAT-2026-11-28" in str(x) for x in tick),
+       "Senat : seance bloquee -> la lecture s'arrete avant elle, rien de la seance suivante n'entre")
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 

@@ -26,6 +26,12 @@ permissions:
 env:
   HUGO_VERSION: 0.147.0
 
+# 30/11/2026 (verification contradictoire, n. 14) : shell explicite = bash -eo pipefail. Sans lui (bash -e), un plantage
+# de la veille dans « veille_plf.py integrer | tee » etait masque par le succes de tee : la veille mourait en silence.
+defaults:
+  run:
+    shell: bash
+
 concurrency:
   group: plf-veille
   cancel-in-progress: false
@@ -42,10 +48,24 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Temoins de l'extracteur (Assemblee, 19/10/2026 ; Senat, 03/12/2025, archive et en ligne, et temoin negatif) et essais
+      - name: Temoins de l'extracteur (Assemblee, 19/10/2026 ; Senat, 03/12/2025, archive et en ligne, et temoin negatif), essais et gardes du generateur
         run: |
           python3 scripts/sources_collectivites/test_veille_plf.py
           python3 scripts/sources_collectivites/veille_plf.py temoin
+          # 30/11/2026 (releve des tournures, G2-1) : chaque garde du generateur qui protege une phrase du projet de loi
+          # doit mordre a chaque passage, sinon la veille s'arrete avant de rien lire. Mordre = sortie en echec, message
+          # ARRET, et ni « controle ABSENT » (le generateur s'arrete aussi quand AUCUNE garde n'a mordu) ni « mutation
+          # inconnue ». Hors reseau, sans ecriture, moins d'une seconde chacun. Condition de mort : celle de ce fichier.
+          for m in etat_lecture phase_inconnue an_apres_rejet calendrier senat_coherence senat_main commission_senat; do
+            f="${{ runner.temp }}/temoin_$m.txt"
+            if python3 scripts/update_dette_collectivites.py "--mutation=$m" > "$f" 2>&1; then
+              echo "::error::Temoin $m : le generateur n'a pas echoue -- garde ABSENTE"; exit 1
+            fi
+            if ! grep -q "ARRET" "$f" || grep -q -e "controle ABSENT" -e "mutation inconnue" "$f"; then
+              echo "::error::Temoin $m : la garde n'a pas mordu"; cat "$f"; exit 1
+            fi
+            echo "Temoin $m : la garde mord."
+          done
 
       - name: Lire les seances nouvelles et integrer les resultats sans ambiguite
         run: python3 scripts/sources_collectivites/veille_plf.py integrer | tee "${{ runner.temp }}/veille.txt"
@@ -105,10 +125,13 @@ jobs:
           pushed=0
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then pushed=1; break; fi
-            git pull --rebase origin main || true
+            # n. 17 : un rebase en conflit, ignore, laissait HEAD sur la base distante ; « push » reussissait sans le commit.
+            if ! git pull --rebase origin main; then git rebase --abort || true; echo "::error::Rebase impossible -- rien n'est publie"; exit 1; fi
             sleep $((attempt * 5))
           done
           if [ "$pushed" = 0 ]; then echo "::error::Push impossible -- etat NON publie"; exit 1; fi
+          git fetch -q origin main
+          if ! git merge-base --is-ancestor HEAD origin/main; then echo "::error::Le commit du fait n'est pas sur main -- etat NON publie"; exit 1; fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Consigner la lecture sans fait nouveau (registre technique seul, ni regeneration ni deploiement)
@@ -121,16 +144,23 @@ jobs:
           pushed=0
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then pushed=1; break; fi
-            git pull --rebase origin main || true
+            # n. 17 : un rebase en conflit, ignore, laissait HEAD sur la base distante ; « push » reussissait sans le commit.
+            if ! git pull --rebase origin main; then git rebase --abort || true; echo "::error::Rebase impossible -- rien n'est publie"; exit 1; fi
             sleep $((attempt * 5))
           done
           if [ "$pushed" = 0 ]; then echo "::error::Push impossible -- registre technique non consigne"; exit 1; fi
+          git fetch -q origin main
+          if ! git merge-base --is-ancestor HEAD origin/main; then echo "::error::La lecture n'est pas sur main -- registre technique non consigne"; exit 1; fi
 
       - name: Un ticket par fait a qualifier a la main
+        # n. 16 : aussi quand une etape precedente (regeneration, controles, push) a echoue ; sinon les faits a qualifier,
+        # releves dans veille.txt, se perdaient avec le runner.
+        if: ${{ !cancelled() }}
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             const fs = require('fs');
+            if (!fs.existsSync('${{ runner.temp }}/veille.txt')) { core.info('Veille PLF : aucune lecture faite, rien a qualifier.'); return; }
             const lignes = fs.readFileSync('${{ runner.temp }}/veille.txt', 'utf8').split('\n').filter(l => l.startsWith('VEILLE\t'));
             if (!lignes.length) { core.info('Veille PLF : rien a qualifier a la main.'); return; }
             const tous = await github.paginate(github.rest.issues.listForRepo, { owner: context.repo.owner, repo: context.repo.repo, state: 'all', per_page: 100 });

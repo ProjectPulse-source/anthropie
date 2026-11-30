@@ -242,6 +242,11 @@ def passer_an(v: dict, tech: dict, ecrire: bool, tickets: list) -> bool:
             tickets.append("Vote d'article a l'Assemblee apres le rejet du texte (%s, art. %s) : nouvelle lecture ? -- a qualifier "
                            "a la main, les pages ne le disent pas" % (k, ", ".join(str(a["article"]) for a in retenus)))
             retenus = []
+        if r["premiere"] and v.get("texte_rejete"):
+            # 30/11/2026 (verification contradictoire, n. 9) : de meme pour un vote sur la premiere partie.
+            tickets.append("Premiere partie votee a l'Assemblee apres le rejet du texte (%s, %s) : nouvelle lecture ? -- a "
+                           "qualifier a la main, les pages ne le disent pas" % (k, r["premiere"]["statut"]))
+            r["premiere"] = None
         if r["inconnus"]:
             tickets.append("Formule non reconnue (%s) : %s -- a qualifier a la main" % (k, " | ".join(r["inconnus"][:5])))
         if r["premiere"] and r["premiere"]["statut"] == "rejetee":
@@ -660,7 +665,7 @@ def passer_senat(v: dict, tech: dict, ecrire: bool, tickets: list, aujourdhui: d
         if not L or not titre_ok:
             tickets.append(("Senat, compte rendu illisible (%s)" % k, "Seance du %s (n° %d) : contenu ou titre non reconnu "
                             "(%s) -- la lecture s'arrete avant elle." % (s["date"], s["numero"], s["url"]), True))
-            continue
+            break  # 30/11/2026 (verification contradictoire, n. 1) : le code faisait « continue », contre ce que dit le ticket
         if incomplet(L):
             # Ni lue ni integree ; les seances suivantes attendent (sinon la page dirait un vote posterieur sans celui-ci).
             # Au-dela de trois jours, le ticket « seance non integree » ci-dessous prend le relais.
@@ -672,7 +677,9 @@ def passer_senat(v: dict, tech: dict, ecrire: bool, tickets: list, aujourdhui: d
             tickets.append(("Senat, seance a qualifier (%s)" % k, "Seance du %s (n° %d, %s) : %s -- rien n'est integre de cette "
                             "seance et la lecture s'arrete avant elle ; apres qualification, ajouter %s a "
                             "seances_lues (plf_veille.json)." % (s["date"], s["numero"], s["url"], " | ".join(r["bloquants"][:6]), k), True))
-            continue
+            # 30/11/2026 (verification contradictoire, n. 1) : « continue » laissait integrer la seance suivante ; rattrapee
+            # plus tard, la seance bloquee s'inscrivait APRES un vote plus recent, que la page aurait alors efface.
+            break
         nouveaux = [dict(a, seance=k) for a in r["articles"]
                     if not any(x["article"] == a["article"] and x["seance"] == k and x["statut"] == a["statut"] for x in v["articles"])]
         sorts = [dict(a, seance=k) for a in r["amendements"]
