@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 À quoi tient l’obéissance ?
 Le pouvoir, de Machiavel à Foucault
 La crainte, le pacte, le corps du roi, le peuple souverain, le provisoire, la norme, la nécessité, l’attraction : de −1200 à 2012, le parcours « Pouvoir » de L’Odyssée des idées répond en neuf étapes à la question « pourquoi obéit-on ? ».
@@ -196,7 +196,7 @@ Un parcours n’est pas une histoire de la pensée politique.
 Le choix des étapes est celui du livre, onze escales et trois échos, et il n’est pas représentatif : Locke et Rousseau relèvent, dans L’Odyssée des idées, d’un autre parcours, celui de la liberté, qui part de la question inverse — ce qui tient debout entre l’homme et le pouvoir ; Montesquieu a son escale dans le livre, hors de tout parcours (sur l’autre versant de Locke, la connaissance : la tabula rasa).
 Les résumés sont ceux du livre, qui en développe les nuances ; Surveiller et punir est résumé, non cité ; la formule « There is no alternative » est donnée d’après le livre, et une seule de ses occurrences datées a été relue ici (1980).
 Les trois manières de faire agir sont une grille de cette page ; le livre ne la formule pas sous cette forme.
-Elle a été proposée par une vérification contradictoire, une contre-analyse réalisée par un modèle de langage et arbitrée par écrit, puis retenue avec des modifications.
+Elle est issue d’une contre-analyse réalisée par un modèle de langage, puis a été retenue et remaniée après un arbitrage écrit.
 Suivre les idées dans le temps
 L’Odyssée des idées
 De l’aube de l’humanité à l’ère numérique

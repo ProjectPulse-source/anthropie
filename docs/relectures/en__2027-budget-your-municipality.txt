@@ -1,11 +1,11 @@
-# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Budget 2027: what do we actually know for your municipality?
 On 4 November 2026, the National Assembly rejected the draft budget bill for 2027 (0 votes for, 458 against, on its first part as it had amended it): since 20 November 2026, the Senate has been examining the Government’s initial bill, which contains the five main measures it aimed at local authorities.
 On 19 October 2026, the Assembly had set aside three of the five measures, including the two largest by amount: it had deleted the cut in the FCTVA rate (art.
 35) and the progressive contribution to the budgetary effort (art.
 37), had not adopted the capping of assigned VAT (art.
-36); those votes fall with the bill.
+36); those votes ceased to have effect when the bill was rejected.
 So the municipality may be affected by the progressive contribution, the FCTVA cut, the capping of assigned VAT if it receives a share, the spreading of DILICO repayments, due before the Senate on 2 December 2026, and the distribution of the DGF.
 It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications.
 Page updated 30 November 2026
@@ -20,10 +20,10 @@ It rejected the bill on 4 November 2026: its first part, as it had amended it, r
 Earlier, on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
 35) and the progressive contribution to the budgetary effort (art.
 37), had not adopted the capping of assigned VAT (art.
-36), and had raised the national DGF for 2027 to €27.9 billion; those votes fall with the bill.
+36), and had raised the national DGF for 2027 to €27.9 billion; those votes ceased to have effect when the bill was rejected.
 Since 20 November 2026, the Senate has been examining the Government’s initial bill.
 Which measures could still affect my municipality in 2027?
-All those in the initial bill, which the Senate has been examining since 20 November 2026: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles (Senate sitting of 2 December 2026), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities.
+All those in the initial bill, which the Senate has been examining since 20 November 2026: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles (scheduled for debate in the Senate on 2 December 2026), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities.
 The final act may still amend or remove them.
 Which figures can my municipality check now?
 Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that would serve as the base of the progressive contribution if it were adopted.
@@ -67,7 +67,7 @@ Assigned VAT (art.
 36)
 initial text, before the Senate
 What to note
-A proposed capping, with effects that differ by recipient
+A proposed cap, with effects that differ by recipient
 What can be checked now
 A share of VAT received by the municipality, or by its inter-municipal body
 For the 2027 budget → Enter the share under the current rules; the capping, as a conditional scenario.
@@ -260,8 +260,8 @@ For the 2027 budget.
 Enter the share under the current rules; keep the proposed capping as a conditional scenario.
 Other provisions
 Grant for low-density rural municipalities (article 85, second part): €50 million, reserved for municipalities classed as sparsely or very sparsely populated in the Insee grid whose density is below a reference average, excluding recipients of the rural amenities grant, and shared out by area under a forthcoming decree.
-Post-parking charges (article 53, first part; in the initial bill sent to the Senate; the Senate finance committee proposes deleting it): 1.9% of charges paid after an enforcement order is issued would go to the central government budget, for orders issued from 1 January 2027.
-Greater Paris Metropolis (article 40; in the initial bill sent to the Senate; the Senate finance committee proposes deleting it): the extension of the transitional financing arrangement to 2028, which the Assembly had not adopted on 19 October 2026; the metropolis’s municipalities are concerned through their territorial public body, and the City of Paris directly.
+Post-parking charges (article 53, first part; in the initial bill sent to the Senate; the Senate finance committee proposes deleting this article): 1.9% of charges paid after an enforcement order is issued would go to the central government budget, for orders issued from 1 January 2027.
+Greater Paris Metropolis (article 40; in the initial bill sent to the Senate; the Senate finance committee proposes deleting this article): the extension of the transitional financing arrangement to 2028, which the Assembly had not adopted on 19 October 2026; the metropolis’s municipalities are concerned through their territorial public body, and the City of Paris directly.
 When will the municipality know its amounts?
 In Parliament: in the Senate, end of the examination of the first part scheduled for 28 November 2026 (possibly 29 November), examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026; then, where needed, a joint committee, a new reading and a final reading, before the act is adopted; it may be promulgated after 1 January, as the acts for 2025 and 2026 were, in February.
 For the case where the finance act could not be promulgated before the start of the year, the Constitution (article 47) and the organic law on finance acts (article 45) provide that Parliament first authorises the State to keep collecting existing taxes, through a separate vote on the first part of the bill or a special act; the Government then opens by decree only the appropriations for “services votés”, the minimum it deems essential to continue public services on the terms approved the previous year.
@@ -273,7 +273,7 @@ For an existing municipality, outside a year of municipal council elections, the
 Waiting for another amount, that of a new measure for instance, opens no extra time: the budget is voted on the information available and corrected afterwards by an amending decision.
 What its published accounts already allow
 The Observatory of Local Public Finance and Management (OFGL) publishes, municipality by municipality on data.ofgl.fr, the 2024 and 2025 accounts: real operating revenue, FCTVA received, DGF, gross savings.
-These aggregates are not the base of the progressive contribution provided for in the bill, which deducts several items from them; they place an order of magnitude.
+These aggregates are not the base of the progressive contribution provided for in the bill, which deducts several items from them; they provide an indication of scale.
 Gross savings show the margin available to absorb a fall in revenue; that margin also funds the municipality’s investment and the repayment of its loan principal.
 The page on local authorities explains how to read these lines.
 What this page does not say

@@ -1,10 +1,10 @@
-# relu le 2026-11-29 ; texte servi de /dechets-radioactifs-volume-ou-radioactivite/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /dechets-radioactifs-volume-ou-radioactivite/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Déchets radioactifs : le volume dit-il le problème ?
 En France, les déchets radioactifs se comptent d’abord en mètres cubes : 1,89 million fin 2024 dans les bilans de l’Andra.
 Mais le volume ne dit ni où est la radioactivité, ni ce qui reste sans solution.
-Fin 2021, les déchets de haute activité faisaient 0,25 % du volume et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) ; leur stockage définitif est prévu à Bure, dans le centre Cigéo, qui n’a pas encore reçu son autorisation de création.
-Page mise à jour le 29 novembre 2026
+Fin 2021, les déchets de haute activité faisaient 0,25 % du volume et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) ; leur stockage définitif est prévu à Bure, dans le centre Cigéo, dont aucun décret d’autorisation de création n’avait été publié au Journal officiel au 29 novembre 2026.
+Page mise à jour le 30 novembre 2026
 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) dans 0,25 % du volume : les déchets de haute activité recensés dans les bilans de l’Andra, fin 2021.
 0,12 % de la radioactivité déclarée dans plus de neuf dixièmes du volume, fin 2021 : les déchets de faible et moyenne activité à vie courte et de très faible activité.
 Cigéo n’avait pas encore reçu son autorisation de création au 29 novembre 2026 : le centre de stockage prévu à Bure pour les déchets de haute activité et de moyenne activité à vie longue.
@@ -19,7 +19,7 @@ Les catégories qui concentrent l’essentiel de la radioactivité déclarée ne
 Leur radioactivité ne mesure pas, à elle seule, leur dangerosité ni le risque auquel la population est exposée.
 Volume en équivalent conditionné et radioactivité déclarée, en becquerels, la même année ; filières selon l’Andra (Inventaire national, données ouvertes ; Les Essentiels 2026).
 Le résultat en une phrase.
-En France, fin 2021, les déchets de haute activité faisaient 0,25 % du volume des déchets radioactifs recensés dans les bilans de l’Andra et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) ; leur stockage définitif, prévu à Bure (Cigéo), n’a pas encore reçu son autorisation de création.
+En France, fin 2021, les déchets de haute activité faisaient 0,25 % du volume des déchets radioactifs recensés dans les bilans de l’Andra et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte) ; leur stockage définitif, prévu à Bure (Cigéo), n’avait pas reçu son décret d’autorisation de création au 29 novembre 2026.
 Depuis, le volume a continué de croître : 1,89 million de mètres cubes fin 2024, dont 4 717 m³ de haute activité, toujours 0,25 % du total.
 La radioactivité, elle, n’est déclarée, pour l’essentiel du volume, que dans les fichiers des éditions de l’inventaire, la dernière à fin 2021.
 Ce que le graphe montre, et ce qu’il ne montre pas
@@ -96,7 +96,7 @@ Les déchets radioactifs les plus actifs sont-ils stockés ?
 Non : ils sont entreposés, c’est-à-dire placés à titre temporaire avec l’intention de les retirer, et non stockés, mot que la loi réserve à une conservation potentiellement définitive (code de l’environnement, art.
 L.
 542-1-1).
-Les déchets de haute activité et de moyenne activité à vie longue, qui concentrent 99,9 % de la radioactivité déclarée (fin 2021), sont entreposés sur les sites qui les produisent ou les détiennent : leur stockage géologique profond, Cigéo, est prévu à Bure ; après l’enquête publique de 2026 et l’avis favorable de la commission d’enquête, assorti de deux réserves, aucun décret d’autorisation de création n’avait été publié au 12 novembre 2026.
+Les déchets de haute activité et de moyenne activité à vie longue, qui concentrent 99,9 % de la radioactivité déclarée (fin 2021), sont entreposés sur les sites qui les produisent ou les détiennent : leur stockage géologique profond, Cigéo, est prévu à Bure ; après l’enquête publique de 2026 et l’avis favorable de la commission d’enquête, assorti de deux réserves, aucun décret d’autorisation de création n’avait été publié au Journal officiel au 29 novembre 2026.
 Les déchets de faible et moyenne activité à vie courte et de très faible activité, plus de neuf dixièmes du volume, ont des stockages en service.
 D’où viennent ces chiffres ?
 Des fichiers ouverts de l’Inventaire national de l’Andra (déchets déclarés à fin 2024, et à fin 2021 pour l’activité), lus par un script qui s’arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases de la page.
@@ -126,7 +126,7 @@ Lalut, Stéphane (2026). « Déchets radioactifs : le volume dit-il le problème
 Copier la citation
 En trois phrases
 En France, fin 2021, les déchets de haute activité faisaient 0,25 % du volume des déchets radioactifs recensés dans les bilans de l’Andra et 97,2 % de la radioactivité déclarée (pour l’essentiel un maximum, non une mesure exacte).
-La haute activité et les deux catégories à vie longue (moyenne et faible activité) n’ont pas encore de filière de stockage définitif en exploitation : le stockage de la haute activité et de la moyenne activité à vie longue est prévu à Bure, dans le centre Cigéo, qui n’a pas encore reçu son autorisation de création.
+La haute activité et les deux catégories à vie longue (moyenne et faible activité) n’ont pas encore de filière de stockage définitif en exploitation : le stockage de la haute activité et de la moyenne activité à vie longue est prévu à Bure, dans le centre Cigéo, dont aucun décret d’autorisation de création n’avait été publié au Journal officiel au 29 novembre 2026.
 Le volume, lui, est porté pour l’essentiel par des catégories qui ont un stockage en service.
 Copier le résumé
 Les données

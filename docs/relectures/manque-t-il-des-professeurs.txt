@@ -1,14 +1,14 @@
-# relu le 2026-11-29 ; texte servi de /manque-t-il-des-professeurs/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /manque-t-il-des-professeurs/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 Manque-t-il des professeurs au lycée ?
-Au lycée général et technologique public, 10,4 % des heures de cours prévues n’ont pas été assurées en 2024-2025, une sur dix.
+Au lycée général et technologique public, lycées polyvalents compris (France hors Mayotte), 10,4 % des heures de cours prévues n’ont pas été assurées en 2024-2025, une sur dix.
 Sur ces 10,4 points, les absences individuelles d’enseignants non remplacées en représentent 3,9 ; les fermetures d’établissement, les enseignants mobilisés par les examens ou les commissions et leur formation, 6,6 (arrondies, les parts totalisent 10,5).
 Ce chiffre ne compte pas les professeurs qui manquent.
 La plus récente estimation de ce manque publiée par l’OCDE, sur les données de la France, est de 0,4 % des postes du secondaire public avant ou au début de la rentrée 2023 ; calculée sur les besoins de recrutement prévus, elle n’est pas un décompte des postes restés vacants.
 Cours non assurés, postes non pourvus, classes chargées : trois mesures, qui ne disent pas la même chose.
-Page mise à jour le 29 novembre 2026
-10,4 % des heures de cours prévues n’ont pas eu lieu au lycée général et technologique public en 2024-2025 (dont 3,9 points pour absences individuelles non remplacées).
-3,0 candidats par poste aux concours externes d’enseignants du second degré public en 2025, contre 6,0 en 2005 (ce qui ne dit pas combien de postes restent vacants).
-30,2 élèves par classe en moyenne au lycée général et technologique en 2025, plus de 30 chaque année depuis 2020 (mais moins de classes d’au moins 35 élèves qu’en 2015).
+Page mise à jour le 30 novembre 2026
+10,4 % des heures de cours prévues n’ont pas eu lieu au lycée général et technologique public, lycées polyvalents compris, en 2024-2025, en France hors Mayotte (dont 3,9 points pour absences individuelles non remplacées).
+3,0 candidats présents par poste aux concours externes d’enseignants du second degré public en 2025, contre 6,0 en 2005 (ce qui ne dit pas combien de postes restent vacants).
+30,2 élèves par classe en moyenne dans les formations générales et technologiques des lycées (public et privé sous contrat) en 2025, plus de 30 chaque année depuis 2020 (mais une part moindre de classes d’au moins 35 élèves qu’en 2015).
 École, lycée et université
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 10 octobre 2026 DEPP : Repères et références statistiques 2026, Notes d’Information 26-14, 25-36, 26-38 et 26-42 ; ministère, résultats des concours 2026 ; OCDE, dépense par élève (2012-2023) ; DGFiP, balances comptables des régions ; énoncés relus à leur source.
@@ -16,7 +16,7 @@ Télécharger : CSV · JSON · méthode
 Une heure de cours sur dix n’a pas lieu : pourquoi ?
 Heures d’enseignement prévues et non assurées, par motif, dans les établissements publics du second degré, 2024-2025 (DEPP, Note d’Information 26-14).
 Le résultat en une phrase.
-Au lycée général et technologique public, 10,4 % des heures de cours prévues n’ont pas eu lieu en 2024-2025, une sur dix ; les absences individuelles d’enseignants non remplacées en représentent 3,9 points, les trois autres motifs réunis 6,6 points.
+Au lycée général et technologique public, lycées polyvalents compris, 10,4 % des heures de cours prévues n’ont pas eu lieu en 2024-2025, une sur dix ; les absences individuelles d’enseignants non remplacées en représentent 3,9 points, les trois autres motifs réunis 6,6 points.
 Le chiffre circule : « 10 % d’heures non assurées dans les lycées ».
 Il est exact pour le lycée général et technologique public, lycées polyvalents compris : 10,4 %.
 Une heure non assurée est une heure de cours prévue qui n’a pas eu lieu : l’indicateur ne dit ni ce que les élèves ont appris, ni ce qui a remplacé le cours.
@@ -199,7 +199,7 @@ Manque-t-il des professeurs au lycée ?
 Les données disponibles ne permettent pas de chiffrer le nombre de professeurs qui manqueraient aujourd’hui dans les lycées généraux et technologiques.
 La plus récente estimation publiée par l’OCDE, sur les données de la France, évalue la pénurie à 0,4 % des postes d’enseignant du secondaire public avant ou au début de la rentrée 2023 ; elle repose sur les besoins de recrutement prévus, non sur un décompte des postes restés vacants.
 Trois mesures disent chacune autre chose.
-Les cours : 10,4 % des heures prévues n’ont pas été assurées au lycée général et technologique public en 2024-2025, dont 3,9 points pour absences individuelles non remplacées.
+Les cours : 10,4 % des heures prévues n’ont pas été assurées au lycée général et technologique public, lycées polyvalents compris, en 2024-2025, dont 3,9 points pour absences individuelles non remplacées.
 Le recrutement : les CAPES de mathématiques et de physique-chimie ont pourvu moins de quatre postes sur cinq de 2023 à 2025 (71,4 % et 73,7 % en 2025) ; en 2026, avec deux concours et davantage de postes, 93,1 % et 97,8 %, un résultat qui ne prolonge pas la série.
 Les classes : 30,2 élèves en moyenne en 2025.
 Les enseignants en charge des formations générales et technologiques du lycée, public et privé, sont 118 582 en 2025, 4,0 % de moins qu’en 2017 ; ce sont des enseignants en poste, pas des postes budgétaires.
@@ -298,8 +298,8 @@ Citer cette page
 Lalut, Stéphane (2026). « Manque-t-il des professeurs au lycée ? » Données DEPP, ministère de l’Éducation nationale, OCDE, DGFiP, Eurostat, Cour des comptes, Sénat, relevé du 10 octobre 2026. https://stephane-lalut.com/manque-t-il-des-professeurs/
 Copier la citation
 En trois phrases
-Au lycée général et technologique public, 10,4 % des heures de cours prévues n’ont pas eu lieu en 2024-2025 : 3,9 points pour absences individuelles des enseignants non remplacées, 6,6 pour les trois autres motifs : les fermetures, surtout pendant les examens, la mobilisation des enseignants pour les examens, et leur formation.
-Aux concours externes d’enseignants du second degré public, on compte 3,0 candidats par poste en 2025, contre 6,0 en 2005 ; les CAPES de mathématiques et de physique-chimie ont pourvu moins de quatre postes sur cinq de 2023 à 2025, et la session 2026, à deux concours, ne prolonge pas cette série.
+Au lycée général et technologique public, lycées polyvalents compris, 10,4 % des heures de cours prévues n’ont pas eu lieu en 2024-2025 : 3,9 points pour absences individuelles des enseignants non remplacées, 6,6 pour les trois autres motifs : les fermetures, surtout pendant les examens, la mobilisation des enseignants pour les examens, et leur formation.
+Aux concours externes d’enseignants du second degré public, on compte 3,0 candidats présents par poste en 2025, contre 6,0 en 2005 ; les CAPES de mathématiques et de physique-chimie ont pourvu moins de quatre postes sur cinq de 2023 à 2025, et la session 2026, à deux concours, ne prolonge pas cette série.
 Les classes comptent 30,2 élèves en moyenne en 2025 ; la dépense publique par élève du lycée général dépasse de 36 % l’agrégat de l’OCDE en 2023, et la dépense par lycéen général et technologique mesurée par la DEPP reste 8 % sous son niveau de 2010.
 Aucune série publique ne compte les postes d’enseignant restés vacants.
 Copier le résumé

@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /en/data-centres-reserved-capacity/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/data-centres-reserved-capacity/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Data centres: do reserved gigawatts foretell consumption?
 In France, the figure in circulation is the one for reservations: nearly 18 gigawatts on RTE’s electricity transmission grid in May 2026, against about 5 at end-2024.
@@ -6,8 +6,8 @@ But reserved capacity is not consumption.
 In November 2025, more than half of the 14 gigawatts then reserved were for commissioning from 2030; other reservations have already been abandoned, and the dedicated-site data centres connected to the transmission grid consumed nearly 1 terawatt-hour in 2025.
 Page updated 13 November 2026
 Nearly 18 GW of connection capacity reserved by data centres on the French transmission grid (run by RTE) as of May 2026, against about 5 GW at end-2024.
-7.6 GW out of 13.9 GW reserved by data centres as of 1 November 2025 was for commissioning in 2030 or later: more than half of the total (measured on an RTE figure).
-About 0.9 GW of data-centre reservations abandoned between 2023 and 1 November 2025, against 0.4 GW of projects actually connected over the same period (measured on an RTE figure).
+7.6 GW out of 13.9 GW reserved by data centres as of 1 November 2025 was for commissioning in 2030 or later: more than half of the total (read off an RTE chart).
+About 0.9 GW of grid-capacity reservations by data centres abandoned between 2023 and 1 November 2025, compared with 0.4 GW of projects actually connected over the same period (read off an RTE chart).
 ↓ Charts, data and citations to reuseReuse this page
 Data last updated 11 November 2026 RTE, Bilan prévisionnel 2025-2035 (December 2025), Bilan électrique 2025 (February 2026) and web page “Les data centers en chiffres clés” (updated 1 June 2026); SDES, data-centre census (2 July 2026).
 Values read in the text, breakdown by status measured on a figure.
@@ -34,7 +34,7 @@ The first reads it as consumption that is announced, and imminent.
 The second reads it as an option on the grid, part of which will materialise slowly and part never, in proportions no one knows: this is the reading of RTE, which grants these reservations and warns that not all connection requests will materialise.
 This reading is not neutral, however: RTE uses it to argue for reforming the connection queue.
 The reservations themselves settle one point between the two readings: timing.
-On 1 November 2025, of the capacity reserved by data centres (measured on an RTE figure, to within 0.1 GW), 1.0 GW was under construction, 5.1 GW signed for commissioning between 2025 and 2029, 7.6 GW for commissioning from 2030 and 0.2 GW suspended.
+On 1 November 2025, of the capacity reserved by data centres (read off an RTE chart, to within 0.1 GW), 1.0 GW was under construction, 5.1 GW signed for commissioning between 2025 and 2029, 7.6 GW for commissioning from 2030 and 0.2 GW suspended.
 More than half of the reserved capacity therefore targeted 2030 or later.
 And since 2023, reservations totalling about 0.9 GW had been abandoned, against 0.4 GW of projects actually connected.
 According to RTE’s web page updated on 1 June 2026, the eight data centres directly connected to its grid, whatever their connection date, total 800 megawatts.
@@ -87,7 +87,7 @@ Contents, excerpts and reviews →
 Frequently asked questions
 How much capacity have data centres reserved on the French transmission grid?
 According to RTE, data centres had reserved nearly 18 gigawatts on its transmission grid in May 2026, for about 80 projects, against about 5 GW at end-2024.
-In November 2025, of 14 GW reserved, 7.6 GW was for commissioning from 2030; reservations totalling about 0.9 GW had been abandoned since 2023 (breakdown and abandonments measured on an RTE figure, to within a tenth of a gigawatt).
+In November 2025, of 14 GW reserved, 7.6 GW was for commissioning from 2030; reservations totalling about 0.9 GW had been abandoned since 2023 (breakdown and abandonments read off an RTE chart, to within a tenth of a gigawatt).
 How much electricity do data centres consume in France?
 Dedicated-site data centres connected to RTE’s transmission grid consumed nearly 1 TWh in 2025, against 0.8 TWh in 2024; those on Enedis’s distribution grid, 3 TWh in 2024.
 RTE estimates the consumption of all dedicated sites at 4 to 5 TWh in 2024, and at 5 to 10 TWh including the in-house data centres of companies and public bodies; its two pathways, which are assumptions, give 10 to 15 TWh in 2030 for dedicated sites.
@@ -118,7 +118,7 @@ Lalut, Stéphane (2026).
 “Data centres: do reserved gigawatts foretell consumption?” RTE and SDES data, retrieved 11 November 2026. https://stephane-lalut.com/en/data-centres-reserved-capacity/
 Copy citation
 In three sentences
-In November 2025, data centres had reserved 14 GW of grid connection capacity with RTE, 7.6 GW of it for commissioning from 2030, and reservations totalling about 0.9 GW had been abandoned since 2023 (breakdown and abandonments measured on an RTE figure).
+In November 2025, data centres had reserved 14 GW of grid connection capacity with RTE, 7.6 GW of it for commissioning from 2030, and reservations totalling about 0.9 GW had been abandoned since 2023 (breakdown and abandonments read off an RTE chart).
 Data centres connected to RTE’s grid consumed nearly 1 TWh in 2025.
 RTE’s two pathways, which are assumptions, give 10 to 15 TWh in 2030 for all dedicated sites.
 Copy summary

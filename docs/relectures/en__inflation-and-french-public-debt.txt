@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /en/inflation-and-french-public-debt/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Did inflation really ease France’s debt burden?
 Did the French government gain €150bn from inflation?
@@ -249,7 +249,7 @@ Rule for pooled income: Decision (EU) 2016/2248, consolidated version at 1 Janua
 Yield: interest on monetary-policy securities over their average stock, and monetary-income sharing balances, from the Banque de France’s annual reports.
 Country comparison: ECB, government finance statistics (debt by residual maturity, debt held by the national central bank).
 The income the Eurosystem earns on banknotes and unremunerated reserves is left out.
-A counter-analysis of this calculation, carried out by a language model and arbitrated in writing, led to rewording the result (a shift of the whole yield curve rather than a rise in ECB rates; end-2022 rather than the peak) and to checking, in the accounts, the effect of sharing monetary income among central banks.
+A counter-analysis of this calculation led to rewording the result (a shift of the whole yield curve rather than a rise in ECB rates; end-2022 rather than the peak) and to checking, in the accounts, the effect of sharing monetary income among central banks.
 Reconciliation with Pallotti et al.
 Done on the annual-average version of the calculation (€143.2bn): the reconciliation narrows the initial gap with Pallotti et al. by about 77%; about 1.9 points of GDP remain to be reconciled, that is 13% of their estimate, not of the gap.
 Mechanical allocation of the erosion by end-2020 holdings, which does not identify the ultimate incidence
@@ -300,7 +300,7 @@ Documentary checking.
 Values taken from a document (Cour des comptes report, budget act, Banque de France or Agence France Trésor publication, study) are transcribed with the source the page cites; a study’s figures are reproduced as it publishes them, remain attributed to it and are kept apart from the recalculations made for these pages.
 Editorial judgement.
 The choice of periods, presentation thresholds, comparisons and words is the author’s.
-Calculations check the consequences of these choices, not their relevance: the choices themselves are reviewed, and stated as choices where they matter (a presentation threshold is not a result).
+Calculations check the consequences of these choices, not their suitability: the choices themselves are reviewed, and stated as choices where they matter (a presentation threshold is not a result).
 The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.

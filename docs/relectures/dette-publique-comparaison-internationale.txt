@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /dette-publique-comparaison-internationale/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /dette-publique-comparaison-internationale/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Dette publique : pourquoi 100 % du PIB ne pèse pas partout de la même façon
 En 2025, à dette presque égale, la Hongrie consacre 8,8 % de ses recettes publiques aux intérêts, la Slovénie 2,7 %.
@@ -373,9 +373,9 @@ Combien de temps l’avantage peut-il durer ?
 Part de la dette arrivant à échéance dans l’année (Eurostat, dette par échéance résiduelle) et écart entre le rendement harmonisé à 10 ans et le taux implicite du stock, 2025.
 Repère de pression, non prévision : il ne mesure que la transmission par les refinancements, alors que le coût de la dette indexée ou à taux variable change sans attendre l’échéance.
 Le taux implicite d’une année rémunère une dette émise à des dates différentes : il ne rejoint les conditions de marché, pour l’essentiel, qu’au fil des refinancements.
-Deux mesures situent cette inertie : la part de la dette qui arrive à échéance dans l’année, et l’écart entre le rendement harmonisé à 10 ans et le taux implicite.
+Deux mesures situent cette inertie : la part de la dette qui arrive à échéance dans les douze mois, et l’écart entre le rendement harmonisé à 10 ans et le taux implicite.
 Ni l’une ni l’autre n’est une prévision : un État n’emprunte pas qu’à 10 ans, le rendement d’aujourd’hui n’est pas celui de demain, et la dette à un an au plus n’épuise pas les besoins de financement à venir, auxquels s’ajoutent les déficits futurs et les renouvellements successifs de dette courte.
-En France, 9,3 % de la dette présente à fin 2025 a une échéance résiduelle d’un an au plus, et le rendement à 10 ans dépassait de 1,36 point le taux implicite du stock.
+En France, 9,3 % de l’encours de la dette à la fin de 2025 avait une échéance résiduelle d’un an au plus, et le rendement à 10 ans dépassait de 1,36 point le taux implicite du stock.
 Si les conditions de financement restaient supérieures au coût de la dette remplacée, chaque refinancement rapprocherait le prix du stock de celui du marché : les intérêts pourraient augmenter à dette inchangée.
 Leur part dans les recettes n’augmenterait pas nécessairement pour autant, si les recettes augmentaient elles aussi.
 Le mécanisme est détaillé sur la page Combien coûte la dette publique ?
@@ -562,7 +562,7 @@ Rapportés au PIB, ses intérêts (2,20 %) la placent au huitième rang, et cinq
 La dette de la France lui coûte-t-elle plus cher qu’à ses voisins ?
 Pas systématiquement.
 En 2025, son taux implicite — les intérêts de l’année rapportés à la dette de fin 2024 — est de 1,99 %, un peu sous la moyenne simple des pays de la zone euro (2,2 %) : certains pays paient moins, notamment l’Allemagne (1,82 %), d’autres davantage.
-En 2025, le rendement à 10 ans dépassait ce taux implicite de 1,36 point, et 9,3 % de la dette arrive à échéance dans l’année : si les conditions de financement restaient supérieures au coût de la dette remplacée, les refinancements pousseraient ce coût moyen à la hausse.
+En 2025, le rendement à 10 ans dépassait ce taux implicite de 1,36 point, et 9,3 % de la dette arrivait à échéance dans les douze mois suivants : si les conditions de financement restaient supérieures au coût de la dette remplacée, les refinancements pousseraient ce coût moyen à la hausse.
 L’euro fait-il baisser le coût de la dette ?
 Pas automatiquement.
 Avant 1999, les écarts de taux avec l’Allemagne ont fondu dans les futurs pays de l’euro, mais aussi en Suède, qui n’y est jamais entrée.
@@ -682,7 +682,7 @@ Agrandissement de la zone en tirets du nuage de points précédent, mêmes axes 
 Courbes des écarts de taux à 10 ans avec l'Allemagne, de 1995 à la dernière année de la série, pour la Grèce, l'Italie, le Portugal et la France, membres de la zone euro, et pour la Suède et la Hongrie, restées en dehors.
 Avant 1999, tous les écarts fondent, Suède comprise ; en 2010-2013, ceux des membres fragiles explosent, la Grèce sortant du cadre ; ils se resserrent ensuite.
 Sur la dernière année, le rendement suédois est sous l'allemand, le hongrois bien au-dessus.
-Nuage de points : en abscisse la part de la dette qui arrive à échéance dans l'année, en ordonnée l'écart entre le rendement à 10 ans et le taux implicite du stock.
+Nuage de points : en abscisse la part de la dette qui arrive à échéance dans les douze mois, en ordonnée l'écart entre le rendement à 10 ans et le taux implicite du stock.
 La France se situe parmi les pays où le rendement de marché dépasse le plus le taux implicite ; la Suède et le Portugal ont une part bien plus grande de leur dette à un an au plus ; au Danemark, le rendement à 10 ans est inférieur au taux implicite.
 Barres horizontales de la dette publique en pourcentage du PIB, fin de l'année, pour les 27 pays de l'Union européenne, de la Grèce, la plus endettée, à l'Estonie ; la France est troisième.
 Couverture — Dette Publique : Qui paie vraiment ?

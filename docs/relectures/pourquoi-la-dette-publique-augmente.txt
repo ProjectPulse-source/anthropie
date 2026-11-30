@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /pourquoi-la-dette-publique-augmente/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /pourquoi-la-dette-publique-augmente/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Pourquoi la dette publique augmente-t-elle ?
 Entre 1995 et 2025, la dette publique française est passée de 57,8 % à 115,7 % du PIB : elle a doublé en part de la richesse produite.
@@ -383,7 +383,7 @@ La confrontation documentaire.
 Les valeurs tirées d’un document (rapport de la Cour des comptes, loi de finances, publication de la Banque de France ou de l’Agence France Trésor, étude) sont transcrites avec la source que cite la page ; celles d’une étude sont reprises telles qu’elle les publie, lui restent attribuées et sont distinguées des recalculs du dossier.
 Le jugement éditorial.
 Le choix des périodes, des seuils de présentation, des comparaisons et des mots revient à l’auteur.
-Le calcul contrôle les conséquences de ces choix, non leur pertinence : ces choix sont relus, et dits comme tels quand ils comptent (un seuil de présentation n’est pas un résultat).
+Le calcul contrôle les conséquences de ces choix, non leur pertinence : ces choix sont relus et, quand ils comptent, présentés comme tels (un seuil de présentation n’est pas un résultat).
 La page a aussi été soumise à des vérifications contradictoires : des contre-analyses réalisées par des modèles de langage, arbitrées par écrit point par point avec retour aux sources, et non une évaluation par des pairs.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.

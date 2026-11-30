@@ -1,12 +1,12 @@
-# relu le 2026-11-29 ; texte servi de /decouplage-energie-croissance/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /decouplage-energie-croissance/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’économie mondiale se découple-t-elle de l’énergie ?
 Pour chaque unité de richesse produite, mesurée par le PIB en parité de pouvoir d’achat, l’économie mondiale consomme moins d’énergie : 28,5 % de moins en 2024 qu’en 2000.
 Mais ce PIB a augmenté de 121 %, et la consommation d’énergie de 58 % sur la même période : le découplage est relatif, il n’est pas absolu.
-Page mise à jour le 25 novembre 2026
-+58 % de consommation d’énergie primaire dans le monde, de 2000 à 2024, selon l’EIA, pendant que le PIB augmentait de 121 % en parité de pouvoir d’achat : un découplage relatif, pas absolu.
-−28,5 % d’intensité énergétique mondiale (énergie consommée par unité de PIB) de 2000 à 2024, avec un PIB en parité de pouvoir d’achat, selon l’EIA.
-−18 % de consommation d’énergie primaire dans l’Union européenne à 27, sur son territoire, de 2000 à 2024 selon l’EIA (−15 % selon Eurostat), pendant que le PIB augmentait de 43 % en parité de pouvoir d’achat.
+Page mise à jour le 30 novembre 2026
++58 % de consommation d’énergie primaire dans le monde, de 2000 à 2024, selon l’EIA, pendant que le PIB augmentait de 121 % en parité de pouvoir d’achat, à prix constants : un découplage relatif, pas absolu.
+−28,5 % d’intensité énergétique mondiale (énergie consommée par unité de PIB) de 2000 à 2024, avec un PIB en parité de pouvoir d’achat à prix constants, selon l’EIA.
+−18 % de consommation d’énergie primaire dans l’Union européenne à 27, sur son territoire, de 2000 à 2024 selon l’EIA (−15 % selon Eurostat), pendant que le PIB augmentait de 43 % en parité de pouvoir d’achat, à prix constants.
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 25 novembre 2026 EIA, données internationales : consommation d’énergie primaire, PIB en parité de pouvoir d’achat à prix constants et population, monde et Union européenne, de 1980 à 2024.
 Télécharger : CSV · JSON
@@ -85,7 +85,8 @@ Le résultat dépend-il de la source ?
 Une convention de mesure, vérifiée année par année.
 L’énergie primaire ne se compte pas de la même façon partout.
 Dans les fichiers de l’EIA, nous mesurons, pour chaque année de 1990 à 2024, le rapport entre l’énergie comptée et l’électricité produite : 3 412 Btu par kilowattheure pour l’hydraulique et l’éolien, c’est-à-dire leur contenu électrique, sans rupture de convention ; de 10 400 à 10 700 Btu pour le nucléaire, compté à la chaleur du réacteur.
-Le solaire est compté à 3 460 Btu par kilowattheure en 2024 ; ce rapport était plus élevé les années précédentes, où le solaire pesait très peu.
+Pour le solaire, ce rapport est de 3 460 Btu par kilowattheure en 2024, un peu au-dessus du contenu électrique (3 412 Btu) ; l’écart semble tenir aux données des États-Unis.
+Il était plus élevé les années précédentes, où le solaire pesait très peu.
 L’Energy Institute, qui publie la Statistical Review of World Energy, applique la même logique de contenu physique depuis son édition de 2025 : la comparaison qui suit change de producteur, pas de convention.
 Un autre producteur.
 Avec l’offre totale d’énergie de l’Energy Institute (édition 2026 : 592 exajoules en 2024) et le PIB et la population de la Banque mondiale, la décomposition garde le même ordre : consommation mondiale en hausse de 55 % de 2000 à 2024 ; effet du PIB par habitant 247 exajoules, de la population 133, de l’intensité −170.
