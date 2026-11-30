@@ -597,6 +597,16 @@ figurent au registre pour le tableau d'état) ; `generer_figures_qui_paie.py` se
 registre en mode `veille` — détection validée par le contenu, un ticket par édition nouvelle (`maj_sources.py veille`),
 témoin dans `essai`, intégration humaine puis « lu » porté au registre.
 
+**Vérifier souvent, publier quand l'information change, contrôler à proportion du changement (auteur, 30/11/2026).**
+Une vérification sans fait nouveau ne republie rien et ne change aucune date de page ; une source officielle incomplète
+(compte rendu publié par morceaux, édition partielle) n'avance pas l'état affiché ; un fait nouveau confirmé se publie
+seul, sans mobiliser l'auteur. Vaut pour les données comme pour toute procédure suivie (législative, réglementaire,
+administrative). Pour le contrôle : automatiser ce qui est répétitif, mutualiser ce qui est identique (un composant
+commun se relit une fois, son intégration se vérifie page par page), approfondir ce qui est nouveau, vérifier ce qui est
+publié ; l'intensité d'un contrôle n'est pas sa qualité. Pièce : `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\relectures-ciblees-2911\PIECES_RECUES\Controle_recu_2026-11-30.txt`
+(SHA-256 `7936e849…92b2`). Mise en œuvre pour la veille du projet de loi de finances, qui republie encore chaque séance
+lue : en cours (lot `relectures-ciblees-2911`).
+
 ## Dates des pages — une source, trois canaux (arbitrages PRO-20261016-174136 et PRO-20261016-195302)
 
 Dossier : `D:\PRO\06_PROMOTION\GEO_FRAICHEUR_2026-10-16\` (état des lieux, deux contre-expertises, relevé J0).
