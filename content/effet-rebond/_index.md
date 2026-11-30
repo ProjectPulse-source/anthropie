@@ -5,11 +5,12 @@ og_image_alt: "Carte de partage : « L’effet rebond » et son schéma"
 description: "L'effet rebond désigne le mécanisme par lequel une partie du gain d'efficacité énergétique est reprise par une hausse de l'usage ; quand la reprise dépasse le gain, la consommation totale augmente. Décrit par William Stanley Jevons en 1865, il reste mal intégré aux scénarios énergétiques."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)
 date: 2026-07-24
-lastmod: 2026-11-18
+lastmod: 2026-11-30
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction de la définition : l'effet rebond reprend une partie du gain d'efficacité ; la consommation totale n'augmente que lorsque la reprise dépasse le gain (paradoxe de Jevons)."}
   - {date: 2026-11-16, texte: "Relecture des sources : ne pas l'intégrer aux évaluations risque de surestimer les économies attendues (au lieu de « systématiquement ») ; renvoi exact au GIEC (groupe III, chapitre 5, 2022) ; phrase prêtée à Fressoz retirée, absente des sources lues."}
   - {date: 2026-11-18, texte: "FAQ : le rebond n'est pas toujours à éviter ; dans de nombreux pays en développement, il peut accélérer l'accès à l'énergie moderne (GIEC, groupe III, chapitre 5, 2022)."}
+  - {date: 2026-11-30, texte: "Lecture d'AWP-04 datée de sa version de mars 2026 et précisée par la version 2 d'AWP-07 : le rebond peut ajouter une charge nouvelle sans être, à lui seul, le retour d'un désordre déplacé."}
 og_title: "L'effet rebond (paradoxe de Jevons) — définition et sources — S. Lalut"
 faq:
   - question: "Qu'est-ce que l'effet rebond ?"
@@ -104,7 +105,7 @@ L'effet rebond n'est pas une anomalie comportementale qu'une meilleure informati
 
 Le cadre anthropique de l'économiste Stéphane Lalut propose de lire l'effet rebond comme un cas d'[effet boomerang](/glossaire/#effet-boomerang)&nbsp;: le gain d'efficacité produit un **ordre local** — moins d'énergie par unité produite, un bilan qui s'améliore — dont le coût revient sous forme d'un **désordre global** — moins d'économies que prévu, et, quand la reprise dépasse le gain, plus de consommation totale, plus d'extraction, plus de déchets.
 
-Cette lecture est développée dans [AWP-04 — *Transition énergétique ou transfert entropique&nbsp;?*](/awp/awp-04/) (2026). Ce working paper lit la transition énergétique dans sa forme dominante comme un double transfert — dans l'espace, du fossile vers l'extraction minière, et dans le temps, vers la dette technologique, ce coût de fin de vie (déchets, infrastructures usées) qui sera supporté demain —, masqué par une comptabilité carbone qui compte les émissions du territoire sans celles des importations&nbsp;; l'effet rebond y est le désordre qui revient. Le désordre que la transition prétend éliminer n'y est pas résolu&nbsp;: il est **déplacé** dans l'espace et dans le temps, ou revient par le détour des volumes.
+Cette lecture est développée dans [AWP-04 — *Transition énergétique ou transfert entropique&nbsp;?*](/awp/awp-04/) (2026). Ce working paper, dans sa version de mars 2026, lit la transition énergétique dans sa forme dominante comme un double transfert — dans l'espace, du fossile vers l'extraction minière, et dans le temps, vers la dette technologique, ce coût de fin de vie (déchets, infrastructures usées) qui sera supporté demain —, masqué par une comptabilité carbone qui compte les émissions du territoire sans celles des importations&nbsp;; l'effet rebond y est le désordre qui revient. Le désordre que la transition prétend éliminer n'y est pas résolu&nbsp;: il est **déplacé** dans l'espace et dans le temps, ou revient par le détour des volumes. La version 2 d'[AWP-07](/awp/awp-07/) (novembre 2026) précise cette lecture&nbsp;: le rebond peut ajouter une charge nouvelle sans être, à lui seul, le retour d'un désordre antérieurement déplacé.
 
 L'effet rebond montre au passage pourquoi la question anthropique — *où va le désordre&nbsp;?* — n'est pas rhétorique&nbsp;: dans le cas du rebond, le désordre revient par le canal le moins visible qui soit, l'agrégation de millions de décisions individuellement rationnelles.
 
@@ -118,7 +119,7 @@ La conséquence pratique est connue des scénarios énergétiques sérieux&nbsp;
 
 ## Pour aller plus loin
 
-- [AWP-04 — *Transition énergétique ou transfert entropique&nbsp;?*](/awp/awp-04/) — le working paper qui lit la transition énergétique comme un transfert et l'effet rebond comme le désordre qui revient (DOI&nbsp;: 10.5281/zenodo.19269244, PDF en accès libre).
+- [AWP-04 — *Transition énergétique ou transfert entropique&nbsp;?*](/awp/awp-04/) — le working paper qui lit la transition énergétique comme un transfert, et l'effet rebond, dans sa version de mars 2026, comme le désordre qui revient (DOI&nbsp;: 10.5281/zenodo.19269244, PDF en accès libre).
 - [L'économie mondiale se découple-t-elle de l'énergie&nbsp;?](/decouplage-energie-croissance/) — la page de données&nbsp;: l'énergie consommée par unité de PIB baisse, la consommation mondiale monte. Elle montre un découplage relatif&nbsp;; elle ne mesure pas le rebond.
 - [Qu'est-ce que l'anthropie&nbsp;?](/quest-ce-que-lanthropie/) — le cadre général&nbsp;: ordre local, désordre déplacé, effet boomerang.
 - Le livre [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) (2025, 630 p.) déploie l'hypothèse du déplacement du désordre sur l'histoire longue, des premiers outils à l'Accord de Paris.

@@ -6,11 +6,12 @@ url: /en/rebound-effect/
 description: "The rebound effect is the mechanism by which part of an energy-efficiency gain is taken back by increased use; when the take-back exceeds the gain, total consumption rises. Described by William Stanley Jevons in 1865, it remains poorly built into energy scenarios."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)
 date: 2026-07-24
-lastmod: 2026-11-18
+lastmod: 2026-11-30
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Corrected definition: the rebound effect takes back part of the efficiency gain; total consumption rises only when the take-back exceeds the gain (Jevons paradox)."}
   - {date: 2026-11-16, texte: "Source review: leaving it out of assessments risks overestimating expected savings (instead of “systematically”); exact reference to the IPCC (Working Group III, chapter 5, 2022); a sentence attributed to Fressoz removed, absent from the sources read."}
   - {date: 2026-11-18, texte: "FAQ: rebound is not always to be avoided; in many developing countries it can speed up access to modern energy (IPCC, Working Group III, chapter 5, 2022)."}
+  - {date: 2026-11-30, texte: "AWP-04's reading dated to its March 2026 version and refined by version 2 of AWP-07: the rebound can add a new burden without being, on its own, the return of previously displaced disorder."}
 og_title: "The rebound effect (Jevons paradox) — definition and sources — S. Lalut"
 faq:
   - question: "What is the rebound effect?"
@@ -105,7 +106,7 @@ The rebound effect is not a behavioural anomaly that better information would co
 
 The anthropic framework of the economist Stéphane Lalut proposes to read the rebound effect as a case of [boomerang effect](/en/glossaire/#boomerang-effect): the efficiency gain produces a **local order** — less energy per unit produced, an improving balance sheet — whose cost comes back as a **global disorder** — smaller savings than expected and, when the take-back exceeds the gain, more total consumption, more extraction, more waste.
 
-This reading is developed in [AWP-04 — *Energy transition or entropic transfer?*](/en/awp/awp-04/) (2026). That working paper reads the energy transition, in its dominant form, as a double transfer — in space, from fossil fuels to mining, and in time, toward technological debt, the end-of-life cost (waste, worn-out infrastructure) that will be borne tomorrow — masked by carbon accounting that counts territorial emissions but not those of imports; the rebound effect is, there, the disorder that comes back. The disorder the transition claims to eliminate is not resolved: it is **displaced** in space and time, or comes back by the detour of volumes.
+This reading is developed in [AWP-04 — *Energy transition or entropic transfer?*](/en/awp/awp-04/) (2026). That working paper, in its March 2026 version, reads the energy transition, in its dominant form, as a double transfer — in space, from fossil fuels to mining, and in time, toward technological debt, the end-of-life cost (waste, worn-out infrastructure) that will be borne tomorrow — masked by carbon accounting that counts territorial emissions but not those of imports; the rebound effect is, there, the disorder that comes back. The disorder the transition claims to eliminate is not resolved: it is **displaced** in space and time, or comes back by the detour of volumes. Version 2 of [AWP-07](/en/awp/awp-07/) (November 2026) refines this reading: the rebound can add a new burden without being, on its own, the return of previously displaced disorder.
 
 The rebound effect incidentally shows why the anthropic question — *where does disorder go?* — is not rhetorical: in the case of the rebound, disorder comes back through the least visible channel there is, the aggregation of millions of individually rational decisions.
 
@@ -119,7 +120,7 @@ The practical consequence is known to serious energy scenarios: efficiency is ne
 
 ## Further reading
 
-- [AWP-04 — *Energy transition or entropic transfer?*](/en/awp/awp-04/) — the working paper that reads the energy transition as a transfer and the rebound effect as the disorder that comes back (DOI: 10.5281/zenodo.19269244, open-access PDF).
+- [AWP-04 — *Energy transition or entropic transfer?*](/en/awp/awp-04/) — the working paper that reads the energy transition as a transfer, and the rebound effect, in its March 2026 version, as the disorder that comes back (DOI: 10.5281/zenodo.19269244, open-access PDF).
 - [Is the world economy decoupling from energy?](/en/decoupling-energy-growth/) — the data page: energy used per unit of GDP falls, world consumption rises. It shows relative decoupling; it does not measure the rebound.
 - [What is anthropy?](/en/quest-ce-que-lanthropie/) — the general framework: local order, displaced disorder, boomerang effect.
 - The book [*ANTHROPY – A Big History of Civilization's Hidden Costs*](/en/livres/anthropie-ordre-ici-dette-ailleurs/) (2026, 644 p.) traces the hypothesis of displaced disorder across the long history, from the first tools to the Paris Agreement.
