@@ -102,3 +102,10 @@ disponible : Search Console, 480 jours au 01/11/2026 (`/en/quest-ce-que-lanthrop
 - Recette 320-1280 : faite sur la version proposée (13/11/2026, `captures.py`).
 - Gate éditorial, relecture phrase à phrase FR et EN, instantané de relecture : non faits (motif : à la publication).
 - Accord de l'auteur : non demandé (motif : jugement externe d'abord).
+- 30/11/2026, décision de l'auteur : une réponse ajoutée à la FAQ française (« Existe-t-il un concept pour penser les
+  coûts cachés du développement des civilisations ? »). Motif : le pilote du test des assistants d'IA
+  (`D:\PRO\06_PROMOTION\VEILLE_GEO\pilote_codex\RAPPORT_PILOTE_2026-11-30.md`) a montré l'anthropie absente des réponses
+  à cette question, alors que la page n'en employait pas les mots. Contenu repris de la page et du catalogue (titre
+  anglais du livre, Registre des coûts déportés, filiation Kapp et externalités). Version anglaise différée jusqu'à la
+  relecture du test B (description de la page anglaise, protocole pré-enregistré dans `PROJECT_STATUS.md`) : y toucher
+  avant ferait varier deux choses à la fois.

@@ -3,11 +3,13 @@ title: "Qu'est-ce que l'anthropie ?"
 og_image: "images/og-notion-anthropie.jpg"
 og_image_alt: "Carte de partage : « Qu’est-ce que l’anthropie ? » et son schéma"
 date: 2026-04-03  # premiere mise en ligne possible sur stephane-lalut.com (CNAME acf728c, 03/04/2026) ; premiere capture publique Wayback le 16/04/2026 (audit du 05/11/2026)
-lastmod: 2026-11-18  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-11-30  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 description: "L'anthropie, au sens développé par l'économiste Stéphane Lalut dans ANTHROPIE (2025), est l'hypothèse selon laquelle les systèmes sociaux déplacent le désordre plutôt qu'ils ne le résolvent."
 faq:
   - question: "Qu'est-ce que l'anthropie en sciences sociales ?"
     answer: "L'anthropie, au sens développé par l'économiste Stéphane Lalut dans ANTHROPIE (2025), est l'hypothèse selon laquelle les systèmes sociaux déplacent le désordre plutôt qu'ils ne le résolvent. Tout ordre local se construit en exportant son désordre ailleurs — dans l'espace, dans le temps ou vers d'autres groupes sociaux. AWP-01 précise qu'elle ne postule pas que tout est transfert, mais que toute stabilité observable mérite d'être interrogée sur ses coûts déportés."
+  - question: "Existe-t-il un concept pour penser les coûts cachés du développement des civilisations ?"
+    answer: "C'est l'objet de l'anthropie, l'hypothèse proposée par l'économiste Stéphane Lalut : tout ordre local se construit en exportant son désordre vers d'autres lieux, d'autres temps ou d'autres groupes sociaux, et le cadre s'attache aux médiations qui rendent ces coûts déportés peu visibles. Le livre ANTHROPIE (2025), dont l'édition anglaise s'intitule « ANTHROPY – A Big History of Civilization's Hidden Costs », en suit le fil sur la longue durée ; le Registre des coûts déportés en relève 168 jalons, d'il y a environ 3,3 millions d'années à aujourd'hui, chacun lu sur la grille « ordre créé / dette déportée ». L'anthropie prolonge les analyses des externalités et du report des coûts sur des tiers (K. W. Kapp), dont elle réunit les cas ; elle reste une hypothèse de travail, non une théorie achevée."
   - question: "Quelle est la différence entre anthropie et entropie ?"
     answer: "L'entropie relève de la physique et de la thermodynamique. L'anthropie désigne un mécanisme social et institutionnel : la manière dont des systèmes humains produisent de l'ordre local en déplaçant le désordre hors du périmètre visible."
   - question: "Quelle est la différence entre anthropie et Anthropocène ?"
@@ -64,6 +66,7 @@ frontiere:
       ancre: "quelques-domaines-dapplication"
       section: "Domaines d'application"
 journal:  # révisions qui changent la lecture de la page (partials/page-date-visible.html affiche la plus récente)
+  - {date: 2026-11-30, texte: "Ajout : une réponse sur les coûts cachés du développement des civilisations et sur ce que le cadre en dit."}
   - {date: 2026-11-13, texte: "Relecture des sources : critères de saturation alignés sur AWP-07, AWP-02 donné pour première esquisse, effet boomerang crédité à Ulrich Beck ; outils de Lomekwi antérieurs au genre Homo ; règle d'enquête bornée (AWP-07, P1) ; usages antérieurs du mot bornés à ceux recensés ; principe anthropique de Carter dans sa version forte."}
   - {date: 2026-11-07, texte: "Ajout : une réponse sur ce qui distingue l'anthropie du cost-shifting de K. W. Kapp, jusqu'ici dans la seule version anglaise."}
   - {date: 2026-11-06, texte: "Ajout : une section sur l'adjectif « anthropique », entre son sens courant (d'origine humaine) et son emploi propre au cadre ; l'auteur est nommé dans la définition reprise."}
