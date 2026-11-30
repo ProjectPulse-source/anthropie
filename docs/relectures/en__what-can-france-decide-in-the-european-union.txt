@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/what-can-france-decide-in-the-european-union/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte d17e1801e577ccc1 (696 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 What the Treaties have not conferred on the Union remains with the Member States: France decides alone there, while respecting the common rules.

@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /dette-publique-collectivites-locales/, build de 0b87b59c ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /dette-publique-collectivites-locales/ ; empreinte 18e60fb19d0c0be5 (592 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Les collectivités locales sont-elles une variable d’ajustement des finances publiques ?
 La dette des collectivités ne permet pas de trancher : la règle d’équilibre de leurs budgets leur interdit d’emprunter pour compenser une baisse durable des recettes qui financent leurs dépenses courantes, si bien qu’une contrainte venue de l’État se lirait dans leurs recettes et leurs dépenses.

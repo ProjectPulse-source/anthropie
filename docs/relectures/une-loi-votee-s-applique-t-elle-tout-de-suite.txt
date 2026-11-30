@@ -1,4 +1,4 @@
-# relu le 2026-11-18 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/, build de cc5dc5c9 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-18 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte a64e775eefa954ca (744 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une loi votée s’applique-t-elle tout de suite ?
 Pas du seul fait du vote.

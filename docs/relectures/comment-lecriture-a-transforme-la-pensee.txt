@@ -1,4 +1,4 @@
-# relu le 2026-11-28 ; texte servi de /comment-lecriture-a-transforme-la-pensee/, build de 9a17e069 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-28 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 7cec340809d51a4c (235 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
 Un élève obtient d’une intelligence artificielle une réponse juste.

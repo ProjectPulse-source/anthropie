@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /citations-celebres-verifiees/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /citations-celebres-verifiees/ ; empreinte 2283c000b3d14257 (448 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Citations célèbres : qu’ont vraiment écrit Hugo, Voltaire, Molière, La Fontaine et Wilde ?
 Sur vingt citations célèbres qu’on leur prête, quinze se lisent dans leurs œuvres, deux y sont retouchées et trois n’y ont pas été trouvées. « Je me battrai jusqu’à la mort pour que vous ayez le droit de le dire » ne se lit pas chez Voltaire, dans les sources consultées : la phrase est d’une biographe anglaise, qui l’a reconnue pour sienne en 1939.
 Et plusieurs fois, l’auteur citait déjà quelqu’un d’autre.

@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /le-niveau-des-eleves-baisse-t-il/, build de 58d271b9 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-27 ; texte servi de /le-niveau-des-eleves-baisse-t-il/ ; empreinte d4412bfc374287f9 (557 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Le niveau des élèves baisse-t-il ?
 Selon PISA, oui : de 2015 à 2025, le score moyen des jeunes de 15 ans scolarisés en France a baissé de 43 points en compréhension de l’écrit et de 35 en mathématiques, une baisse significative.
 Plusieurs évaluations passées en classe font apparaître des reculs : CEDRE, l’enquête de la DEPP sur échantillon, dont les scores tiennent compte du passage des épreuves à l’écran, en mathématiques (2014-2019) et, en fin de collège, en sciences (2018 et 2024) ; les évaluations nationales de sixième, de quatrième et de seconde, en français depuis le début des années 2020, sans test publié.

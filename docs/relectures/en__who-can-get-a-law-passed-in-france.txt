@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/who-can-get-a-law-passed-in-france/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-can-get-a-law-passed-in-france/ ; empreinte 65edb276a909ab37 (559 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can get a law passed in France?
 Do laws mostly come from the Government?

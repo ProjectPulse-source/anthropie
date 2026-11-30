@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/ ; empreinte 8b58a3d578055dec (391 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Did inflation really ease France’s debt burden?
 Did the French government gain €150bn from inflation?

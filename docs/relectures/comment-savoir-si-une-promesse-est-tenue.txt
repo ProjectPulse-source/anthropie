@@ -1,4 +1,4 @@
-# relu le 2026-11-26 ; texte servi de /comment-savoir-si-une-promesse-est-tenue/, build de f7cd8dd1 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-26 ; texte servi de /comment-savoir-si-une-promesse-est-tenue/ ; empreinte 4a906a7d359b5310 (386 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment savoir si une promesse est tenue ?
 Deux chiffres exacts peuvent raconter deux histoires différentes.

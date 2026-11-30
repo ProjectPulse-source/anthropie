@@ -1,4 +1,4 @@
-# relu le 2026-11-16 ; texte servi de /tabula-rasa-locke/, build de 3c13f6c + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-16 ; texte servi de /tabula-rasa-locke/ ; empreinte 894674184a68bd50 (157 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 La tabula rasa : Locke a-t-il vraiment parlé d’une page blanche ?
 D’un « papier blanc », oui : l’Essai de 1690 dit « white paper ».
 La formule tabula rasa, elle, n’est pas dans son livre, mais Locke la connaît : il l’emploie dès les années 1660, dans des écrits restés manuscrits, puis dans le résumé de son livre, publié en 1688, avant le livre lui-même.

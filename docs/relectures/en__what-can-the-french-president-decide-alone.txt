@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/what-can-the-french-president-decide-alone/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte 560118b258986c35 (1087 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
 The president appoints the Prime Minister.

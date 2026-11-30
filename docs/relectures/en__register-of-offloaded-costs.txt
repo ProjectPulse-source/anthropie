@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /en/register-of-offloaded-costs/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /en/register-of-offloaded-costs/ ; empreinte 355ccbb934784987 (1611 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 The Register of Offloaded Costs
 Page updated 16 November 2026

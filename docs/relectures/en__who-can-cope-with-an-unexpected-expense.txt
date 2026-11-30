@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/ ; empreinte b97d9cc884a7ce77 (166 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can cope with an unexpected expense?
 Is being unable to face an unexpected expense a matter of poverty?

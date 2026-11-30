@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /cout-de-la-dette-publique/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /cout-de-la-dette-publique/ ; empreinte deb60d1f11920ab6 (465 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Combien coûte la dette publique ?
 En 2025, la charge d’intérêts des administrations publiques s’élève à 65,7 milliards d’euros, soit 4,2 % de leurs recettes.

@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /data-centers-puissance-reservee/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /data-centers-puissance-reservee/ ; empreinte 51988751f09a42bd (213 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Data centers : les gigawatts réservés annoncent-ils la consommation ?
 En France, le chiffre qui circule est celui des réservations : près de 18 gigawatts sur le réseau de transport d’électricité de RTE en mai 2026, contre environ 5 à la fin de 2024.

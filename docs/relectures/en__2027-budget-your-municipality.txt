@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/, build de 0b87b59c ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/ ; empreinte d303582c9310d81a (403 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Budget 2027: what do we actually know for your municipality?
 On 4 November 2026, the National Assembly rejected the draft budget bill for 2027 (0 votes for, 458 against, on its first part as it had amended it): since 20 November 2026, the Senate has been examining the Government’s initial bill, which contains the five main measures it aimed at local authorities.

@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/, build de 2a8dc8e7 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte 8bcd5a7f1bf731ee (518 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Les élèves maîtrisent-ils moins bien la langue française ?
 Pas d’un bloc.
 À la même dictée de CM2, les élèves faisaient 10,7 erreurs en 1987 et 19,4 en 2021 ; mais sur ces 8,7 erreurs supplémentaires, environ 0,9 portent sur l’orthographe des mots eux-mêmes.

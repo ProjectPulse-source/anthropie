@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /inflation-et-dette-publique/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /inflation-et-dette-publique/ ; empreinte 652dd49e5a096723 (397 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’inflation a-t-elle vraiment allégé la dette française ?
 L’État a-t-il gagné 150 milliards grâce à l’inflation ?

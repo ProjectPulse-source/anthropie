@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 5bf7301534a46213 (245 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 À quoi tient l’obéissance ?
 Le pouvoir, de Machiavel à Foucault
 La crainte, le pacte, le corps du roi, le peuple souverain, le provisoire, la norme, la nécessité, l’attraction : de −1200 à 2012, le parcours « Pouvoir » de L’Odyssée des idées répond en neuf étapes à la question « pourquoi obéit-on ? ».

@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte cf02cc0fc860954e (767 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Does a French law apply as soon as it is passed?
 Not by the vote alone.

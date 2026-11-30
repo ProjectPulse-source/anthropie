@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /parcoursup-quelles-chances-d-etre-admis/, build de e9127210 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-27 ; texte servi de /parcoursup-quelles-chances-d-etre-admis/ ; empreinte e85b77fb1f26c989 (414 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Parcoursup : quelles sont vraiment vos chances d’être admis ?
 Le taux d’accès que publie le ministère pour chaque formation de Parcoursup ne mesure pas vos chances d’être admis : il dit quelle part des candidats de l’année précédente ont pu recevoir une proposition.
 D’une année à la suivante, ce taux reste proche pour une formation sur deux parmi celles que l’on retrouve d’une session à l’autre (6 points d’écart ou moins de 2024 à 2025) ; il change parfois beaucoup, même au-dessus de 90 %.

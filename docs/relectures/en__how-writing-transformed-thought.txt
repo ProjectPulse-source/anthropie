@@ -1,4 +1,4 @@
-# relu le 2026-11-28 ; texte servi de /en/how-writing-transformed-thought/, build de 9a17e069 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-28 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte bf264d264d113736 (229 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How did writing transform thought?
 A pupil gets a correct answer from an artificial intelligence.

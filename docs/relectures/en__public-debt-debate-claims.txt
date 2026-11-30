@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-debate-claims/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-debate-claims/ ; empreinte f4df7d25e9fc229d (733 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 French public debt: what do the figures in the political debate prove?
 Does interest on the debt exceed spending on education?

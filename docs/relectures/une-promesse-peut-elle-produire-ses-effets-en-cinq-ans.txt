@@ -1,4 +1,4 @@
-# relu le 2026-11-26 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/, build de f3b348bd + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-26 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte e212c63d5b249ceb (335 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une promesse peut-elle produire ses effets en cinq ans ?
 Un président qui veut faire former davantage de médecins peut-il améliorer l’accès aux soins avant la fin de son mandat ?

@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /pouvoirs-du-president-de-la-republique/, build de 76095530 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte 99b507431a8677d2 (1122 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider le président de la République seul ?
 Le président nomme le Premier ministre.

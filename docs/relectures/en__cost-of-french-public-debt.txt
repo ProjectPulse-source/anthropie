@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/cost-of-french-public-debt/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte 99dff4721f61b97d (460 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What does French public debt actually cost?
 In 2025, French general government interest expenditure amounts to 65.7 billion euros, or 4.2% of its revenue.

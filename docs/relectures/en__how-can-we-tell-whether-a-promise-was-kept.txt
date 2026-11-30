@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte 10305e5c733f7f65 (383 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How can we tell whether a promise was kept?
 Two accurate figures can tell two different stories.

@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /qui-peut-faire-adopter-une-loi/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte 6bdfa31676d331b3 (560 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire adopter une loi ?
 Les lois viennent-elles surtout du Gouvernement ?

@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/local-government-debt/, build de 0b87b59c ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/local-government-debt/ ; empreinte c5b955769fe3b7fe (586 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Are local authorities the adjustment variable of public finances?
 Local authorities’ debt does not settle the question: the balanced-budget rule forbids them to borrow to offset a lasting fall in the revenue that pays for their day-to-day spending, so a constraint coming from central government would show up in their revenue and spending.

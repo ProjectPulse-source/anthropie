@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/can-the-french-president-call-a-referendum/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte a3af61061cf911cd (502 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the French president call a referendum?
 Can a French president put a reform to the voters whenever he wants?

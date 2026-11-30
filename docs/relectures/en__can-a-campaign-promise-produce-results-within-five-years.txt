@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/ ; empreinte a45ca24b31588fc4 (343 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can a campaign promise produce results within five years?
 Can a president who wants more doctors trained in France improve access to care before the end of the term?
