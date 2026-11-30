@@ -326,6 +326,22 @@
    {"date": "2026-12-17", "etape": "relire la page contre les fiches Parcoursup 2027 (taux d'accès affichés, définitions) ; 06_PROMOTION\\INTELLIGIBILITE_RESSOURCES_2026-11-11\\POINTS_OUVERTS_APRES_FINIR_RESSOURCES.md"},
    {"date": "2027-03-31", "etape": "édition suivante des exports Parcoursup"}
   ]
+ },
+ {
+  "id": "cigeo-decret",
+  "producteur": "Journal officiel (données ouvertes du JO, Légifrance)",
+  "objet": "décret d'autorisation de création de Cigéo (Bure), attendu : phrases datées « aucun décret d'autorisation de création n'avait été publié au Journal officiel au 29 novembre 2026 » (corps, repère, chapô, description), FR et EN",
+  "mode": "manuel",
+  "pages": [
+   "/dechets-radioactifs-volume-ou-radioactivite/",
+   "/en/radioactive-waste-volume-or-radioactivity/"
+  ],
+  "generateurs": [],
+  "jeu": "data/dechets_radioactifs.json",
+  "verifie_le": "2026-11-29",
+  "cadence": "mensuelle, provisoire : l'arbitrage de l'auteur du 30/11/2026 préfère une veille événementielle du Journal officiel si elle repose sur une infrastructure existante à faible coût, et le site n'en a pas aujourd'hui ; condition de mort : décret publié et pages mises à jour",
+  "nature": "juridique (décret attendu) : chercher le décret au Journal officiel ; s'il est paru, mettre à jour les phrases datées de la page (FR, EN) ; sinon, poser verifie_le à la date de la recherche et repousser revoir_avant d'un mois",
+  "revoir_avant": "2026-12-31"
  }
  ]
 }
