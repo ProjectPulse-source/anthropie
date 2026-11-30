@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/local-government-debt/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/local-government-debt/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Are local authorities the adjustment variable of public finances?
 Local authorities’ debt does not settle the question: the balanced-budget rule forbids them to borrow to offset a lasting fall in the revenue that pays for their day-to-day spending, so a constraint coming from central government would show up in their revenue and spending.
@@ -428,11 +428,11 @@ The split of the DILICO repayment, taken from Article 186 of the 2025 Finance Ac
 Download the data (CC BY 4.0 licence): CSV, in long format, readable in a spreadsheet; JSON, with the calculations, definitions and the report of the checks (variable names and labels in French).
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Local government investment and transfers received, France, in % of GDP
 From 2013 to 2017, the transfers received by local government fell by €8.9 billion (0.64 points of GDP) and its investment by €7.5 billion (0.50 points); the comparable transfer series stops in 2017.
 These movements are concomitant; on their own, they do not allow the fall in investment to be attributed to the grant cuts.
-Reading caveat.
+Interpretive caveat.
 Transfers received: from central government and social security, all grants combined; this is not the DGF grant.
 Comparable series stops in 2017: in 2018 a grant, then in 2021 the residence tax relief, recorded as a transfer from the State, were replaced by shares of VAT or of property tax, counted as taxes.
 This reclassification changes the category of the revenue; on its own, it does not say whether resources rose or fell.
@@ -444,7 +444,7 @@ Local government balance, 2013-2017: the same change, in euros and in percentage
 From 2013 to 2017, the local government balance improved by €9.7 billion (0.45 points of GDP).
 Total spending stayed almost flat in current euros (+€1.2 billion); relative to GDP, it fell by 0.82 points, of which 0.50 points for investment, while tax revenue rose and transfers received fell.
 These movements are concomitant; on their own, they do not allow the fall in investment to be attributed to the grant cuts.
-Reading caveat.
+Interpretive caveat.
 Bars: each item’s contribution to the change in the balance; for spending, the opposite of its change.
 Other spending rose by €8.7 billion (negative bar) and fell by 0.32 percentage points of GDP (positive bar): nominal GDP rose by 8.1%.
 An accounting reading: the items add up to the balance; they do not say what decided it.
@@ -454,7 +454,7 @@ Download PNG
 SVG
 Subnational government debt and the share held by central government, in % of GDP
 The same subnational debt can conceal opposite architectures: in Spain, 59% of it is held by central government; in France, 1%.
-Reading caveat.
+Interpretive caveat.
 Statistical scope, not responsibilities: France and Italy have no state-government tier (S1312).
 Eurostat gov_10q_ggdebt (4th quarter) and gov_10dd_ggd (holding sector S1311), S1312 + S1313, in % of GDP.
 Data retrieved on 18 November 2026.

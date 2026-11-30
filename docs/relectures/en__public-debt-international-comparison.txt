@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-international-comparison/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-international-comparison/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Public debt: why 100% of GDP does not carry the same burden everywhere
 In 2025, at almost equal debt levels, Hungary devotes 8.8% of its public revenue to interest; Slovenia, 2.7%.
@@ -594,10 +594,10 @@ Download the data (CC BY 4.0 licence): CSV, one row per country, readable in a s
 Method: the burden, the stock and the implicit interest rate satisfy the exact identity given above, using debt at the end of the previous year (the ECB’s implicit interest rate convention, distinct from Eurostat’s “apparent cost”, based on average debt); the robustness of the coefficients is recalculated at each update over inflation windows of two to five years; the statistics are ordinary, descriptive least squares.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Same debt, different burden: 26 EU countries in 2025
 Between two countries that are nearest neighbours by debt, the share of revenue spent on interest can differ by a factor of 3.2; outside the euro area, it rises more steeply, from one country to the next, with the level of debt.
-Reading caveat.
+Interpretive caveat.
 Dotted lines: look-alike pairs (nearest neighbour by debt stock, gap under 10 percentage points, three largest gaps in burden).
 Not named for lack of space: Ireland and Latvia.
 Eurostat gov_10a_main (D41PAY, TR), gov_10dd_edpt1 (GD), nama_10_gdp (B1GQ), 2025; general government S.13, national currency
@@ -606,7 +606,7 @@ SVG
 Average interest cost and recent inflation: Europe in 2025
 Outside the euro area, the implicit interest rate is closely associated with recent inflation; within the euro area, much less so.
 Sweden, outside the euro, pays about the same as Germany.
-Reading caveat.
+Interpretive caveat.
 Descriptive relationship over one year, not causal.
 Dashed box: area enlarged in the next chart.
 Eurostat prc_hicp_aind (HICP), gov_10a_main, gov_10dd_edpt1, 2025
@@ -614,7 +614,7 @@ Download PNG
 SVG
 Close-up of the dense area: inflation from 3.5 to 7.0%
 The dense area of the previous chart, enlarged: every country in it is named, same data.
-Reading caveat.
+Interpretive caveat.
 Same data as the previous chart, enlarged scales.
 Descriptive relationship, not causal.
 Eurostat prc_hicp_aind (HICP), gov_10a_main, gov_10dd_edpt1, 2025
@@ -622,7 +622,7 @@ Download PNG
 SVG
 Refinancing pressure: maturities and rate gap, 2025
 The share of debt falling due and the gap between market yields and the implicit interest rate: a marker of pressure on the average cost, not a forecast, measuring only transmission through refinancing.
-Reading caveat.
+Interpretive caveat.
 10-year convergence yield, not the cost of all new issuance.
 A marker, not a forecast.
 Eurostat gov_10dd_ggd (debt by residual maturity), irt_lt_mcby_a (10-year yields), 2025
@@ -630,14 +630,14 @@ Download PNG
 SVG
 The stock: public debt as a % of GDP, end-2025
 The most quoted ranking: it shows neither the average interest cost of the debt nor the share of revenue it absorbs.
-Reading caveat.
+Interpretive caveat.
 Gross stock, excluding public assets and liabilities outside debt (pensions).
 Eurostat gov_10dd_edpt1, Maastricht debt, end-2025
 Download PNG
 SVG
 Thirty years of yield spreads over Germany, 1995-2025
 Convergence before the euro, Sweden included; the fragile members’ break in 2012, then narrowing: thirty years of spreads over Germany, with countries outside the euro as comparators.
-Reading caveat.
+Interpretive caveat.
 10-year market yields, not the implicit interest rate on the stock.
 Comparators, not a control group.
 Eurostat irt_lt_mcby_a (10-year convergence yields on government bonds)

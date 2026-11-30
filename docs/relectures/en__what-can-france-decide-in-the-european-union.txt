@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /en/what-can-france-decide-in-the-european-union/, build de 58d271b9 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/what-can-france-decide-in-the-european-union/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 What the Treaties have not conferred on the Union remains with the Member States: France decides alone there, while respecting the common rules.
@@ -590,10 +590,10 @@ Download the data (CC BY 4.0 licence): CSV, long format; JSON, with the legal ba
 This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Raw number of votes against and abstentions — different lengths of membership and fields of participation
 In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times; it voted in favour in every other case.
-Reading caveat.
+Interpretive caveat.
 Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
 Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
 Download PNG
@@ -621,7 +621,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 74 phrase(s)
 Horizontal bars, one per Member State, sorted by total: votes against in a dark shade, abstentions in a light shade, with both numbers after each bar; France, in blue, is at the bottom of the list.
 The values are in the table below the figure.
 Raw number of votes against and abstentions — different lengths of membership and fields of participation

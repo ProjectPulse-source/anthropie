@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/public-debt-what-futures/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-what-futures/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the rules of the public debt game be changed?
 Yes, but with no automatic effect: depending on its mechanism and conditions, the same operation can reduce debt, shift burdens or risks onto others, or worsen it.
@@ -405,10 +405,10 @@ Figures attributed to other authors in the matrix (International Monetary Fund, 
 The script stops if a data point no longer meets the conditions on which the sentences it checks depend; their wording is subject to editorial review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Public debt in 2030: several futures, under which assumptions?
 Where the current path leads according to the European Commission, with unchanged policy and under historical shocks, and where the Government’s 2024 and 2026 forecasts stand.
-Reading caveat.
+Interpretive caveat.
 Beyond 2030, outside the fan: the Commission’s unchanged-policy projection for 2035 is 140.8% of GDP, with no new measures after 2026.
 The bands are conditional projections, under unchanged policy, based on historical economic shocks; they do not predict future decisions or their consequences.
 Bands, from lightest to darkest: 10th to 90th, 20th to 80th and 40th to 60th percentiles of the paths simulated by the Commission (8, 6 and 2 in 10).
@@ -419,10 +419,10 @@ Download PNG
 SVG
 Public debt in 2035: how far the primary balance, interest rates and growth move it
 What a primary balance one point of GDP higher, market rates 0.2 points lower or one point higher, or half a point of real growth with inflation unchanged would each change in 2035, on the Commission’s baseline.
-Reading caveat.
+Interpretive caveat.
 Sensitivities: one parameter changed at a time, the others unchanged.
 These are not forecasts, full policy assessments or a cost-benefit ranking.
-Author’s calculations based on the European Commission’s baseline (Debt Sustainability Monitor 2025, France country fiche), engine tested against the Commission and against the sensitivity published by the French Treasury (AFT).
+Author’s calculations based on the European Commission’s baseline (Debt Sustainability Monitor 2025, France country fiche), with the calculation model checked against the Commission’s results and against the sensitivity published by the French Treasury (AFT).
 Download PNG
 SVG
 Cite this page
@@ -448,9 +448,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 1 phrase(s)
-Author's calculations based on the European Commission's baseline (Debt Sustainability Monitor 2025, France country fiche), with the calculation model checked against the Commission's results and against the sensitivity published by the French Treasury (AFT).
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 93 phrase(s)
 Fan of projections of French public debt from 2025 to 2030: three nested bands, from the 10th to the 90th, the 20th to the 80th and the 40th to the 60th percentile, the Commission's unchanged-policy path rising through the middle, the Government's forecast rising until 2028 then falling back towards the lower part of the fan, and the forecast of the October 2024 plan, lower still.
 Horizontal bars showing the gap in debt in 2035 relative to the Commission's baseline, grouped into three families: primary balance, financing conditions and economic activity.
 A primary balance one percentage point of GDP higher every year would lower debt the most, in an accounting calculation drawn as a dotted outline; interest rates 0.2 percentage points lower would do little to lower it; rates one point higher or growth half a point lower would raise it about as much as stronger growth would lower it.

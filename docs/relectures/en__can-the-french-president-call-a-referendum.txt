@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/can-the-french-president-call-a-referendum/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/can-the-french-president-call-a-referendum/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the French president call a referendum?
 Can a French president put a reform to the voters whenever he wants?
@@ -402,10 +402,10 @@ Download the data (CC BY 4.0 licence): CSV, long format; JSON, with the identifi
 This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026, with the grounds quoted; the versions of 7 October, without them, remain available there, and the corrections made since are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 National referendums in France since 1958
 From 4 October 1958 to 5 October 2026, nine national referendums were held; the proposed text was approved in seven and rejected in two; the last one took place on 29 May 2005.
-Reading caveat.
+Interpretive caveat.
 National referendums under articles 11 and 89 only (none was held under article 88-5); excludes the vote of 28 Sept.
 1958 and local consultations.
 Conseil constitutionnel, proclamations of results (DILA CONSTIT database, as at 5 Oct.
@@ -414,7 +414,7 @@ Download PNG
 SVG
 The shared-initiative referendum, 2015 to 5 October 2026
 From 2015 to 5 October 2026, the Conseil constitutionnel received seven Private Members’ Bills under article 11; one was found to meet the statutory conditions and collected 23.2% of the required signatures; none was put to a referendum.
-Reading caveat.
+Interpretive caveat.
 Three other bills tabled 'under article 11' (Senate, National Assembly) gave rise to no decision.
 Conseil constitutionnel, 'RIP’ decisions (DILA CONSTIT database, as at 5 Oct.
 2026); Constitution, art.
@@ -444,7 +444,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 57 phrase(s)
 Timeline from 1958 to 2026: one stem per national referendum, its height giving the share of yes votes among valid votes, filled for an adopted text, hollow for a rejected one; a line marks half of the valid votes; a shaded area covers the years since the last vote, in 2005.
 The values are in the table below the figure.
 Four bars in a funnel, each with its number: bills referred to the Conseil constitutionnel, meeting the statutory conditions, having gathered the support of one tenth of registered voters, put to a referendum; below, a gauge shows the signatures collected for the bill on the Paris airports, against the required threshold.

@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/why-does-public-debt-rise/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/why-does-public-debt-rise/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Why does French public debt rise?
 Between 1995 and 2025, French public debt went from 57.8% to 115.7% of GDP: it doubled as a share of the wealth produced.
@@ -393,10 +393,10 @@ Calculations check the consequences of these choices, not their suitability: the
 The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Why the debt doubled: from 57.8% to 115.7% of GDP, 1995-2025
 Over the period, interest and nominal growth almost cancelled out; the rise in the debt is mostly due to primary deficits, excluding interest.
-Reading caveat.
+Interpretive caveat.
 Cumulative contributions to the ratio, in points of GDP: neither amounts paid nor causes.
 Totals computed before rounding, hence a possible gap of a tenth.
 Eurostat gov_10dd_edpt1 (debt), gov_10a_main (B9, D41PAY), notification GDP, France, 1996-2025; Eurostat release of 21 October 2026
@@ -404,14 +404,14 @@ Download PNG
 SVG
 Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025
 Year by year, what pushed the ratio up or held it back; in 2021-2023, nominal growth brought it down despite the deficits.
-Reading caveat.
+Interpretive caveat.
 Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three bars add up to the change (black dot), to within a hundredth.
 Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025; Eurostat release of 21 October 2026
 Download PNG
 SVG
 The cyclically adjusted primary deficit, according to three estimates, 1996-2025
 Cyclically adjusted, the primary deficit of 2022-2025 remains deeper than in 2015-2019 in all three estimates: the business cycle alone does not explain it.
-Reading caveat.
+Interpretive caveat.
 Three methods: the Commission and the OECD also remove one-off measures, the IMF does not.
 Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
 IMF, Fiscal Monitor, October 2026; European Commission, AMECO, spring 2026; OECD, Economic Outlook No.

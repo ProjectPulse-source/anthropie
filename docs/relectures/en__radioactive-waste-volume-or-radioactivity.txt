@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/radioactive-waste-volume-or-radioactivity/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/radioactive-waste-volume-or-radioactivity/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Radioactive waste: what can volume really tell us?
 In France, radioactive waste is first counted in cubic metres: 1.89 million at end-2024 in Andra’s inventory summaries.
@@ -107,10 +107,10 @@ Légifrance, search for “Cigéo” in the Journal officiel, and Prefecture of 
 AFP dispatch of 14 September 2026, as published by Connaissance des énergies: close of the public inquiry and the commission’s opinion.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Radioactive waste: volume does not show where the radioactivity is
 At end-2021, high-level waste made up 0.25% of the volume and 97.2% of the declared radioactivity (mostly an upper bound); its final disposal is planned.
-Reading caveat.
+Interpretive caveat.
 Volume in conditioned equivalent and declared radioactivity, both at end-2021, five categories of Andra’s inventory summaries, which leave out, among others, uranium mining residues and the historical conversion residues at Malvési; 88.4% of this radioactivity is declared as an upper bound (“<” sign in the inventory), not as an exact measurement.
 The chart does not measure health risk and ranks neither risks nor costs.
 Andra, National Inventory (open data, data.gouv.fr); disposal routes: Andra, Les Essentiels 2026

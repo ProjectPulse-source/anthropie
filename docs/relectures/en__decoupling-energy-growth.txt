@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/decoupling-energy-growth/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/decoupling-energy-growth/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is the world economy decoupling from energy?
 For each unit of output, measured by GDP at purchasing power parity, the world economy uses less energy: 28.5% less in 2024 than in 2000.
@@ -159,13 +159,13 @@ Brockway, Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun and Victor Court
 141, 2021, doi:10.1016/j.rser.2021.110781, read in its open-access version.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Energy consumption, 2000-2024: accounting decomposition of the change
 According to EIA data, world primary energy consumption rose by 58% from 2000 to 2024.
 The accounting decomposition (Divisia index) splits the change into contributions from population (+144 EJ), GDP per head at purchasing power parity (+263 EJ) and energy intensity (−172 EJ).
 These terms measure neither causes nor the consumption that would have been observed without the fall in intensity.
 In the EU-27, primary energy consumption on its territory, as measured by the EIA, fell by 18%; this measure does not include the energy embodied in imported goods and depends on accounting conventions.
-Reading caveat.
+Interpretive caveat.
 Territorial primary energy consumption (energy embodied in imported goods not counted); hydro and wind electricity counted at its electrical content, nuclear at the heat produced.
 The intensity effect combines efficiency, economic structure and the effect of these conventions.
 Accounting decomposition (Divisia index, GDP at purchasing power parity): its terms measure neither causes nor what would have been consumed without the fall in intensity.

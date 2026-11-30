@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/what-can-the-french-president-decide-alone/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/what-can-the-french-president-decide-alone/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
 The president appoints the Prime Minister.
@@ -888,13 +888,13 @@ Download the data (CC BY 4.0 licence): CSV, long format, one row per quotation o
 This dataset is also archived on Zenodo, with the six others of the same series and their methods note: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026, already act by act; the versions of 7 October 2026, one row per provision, remain available there, and the corrections made since are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 The eight provisions of article 19 of the French Constitution, act by act: what the text of each article requires beforehand, whom it brings in afterwards
 The eight provisions that article 19 exempts from countersignature contain twelve acts.
 Nine of these acts bring in, in their own article, another actor before or after the president’s decision.
 Only three provide there for neither a recommendation, consultation or act of another actor before the act nor the intervention of another actor afterwards: appointing the Prime Minister, addressing Parliament by message and appointing the President of the Constitutional Council.
 This count describes the text of each article, not practice.
-Reading caveat.
+Interpretive caveat.
 Filled cell: exact quotation of the article (list and justification on the page).
 Empty cell: nothing in that article; says nothing of other articles or of practice.
 “Required before”: recommendation, consultation or act of another actor; “another actor”: an institution, authority or electorate to which the article assigns a distinct intervention after the act, even an optional one; practical arrangements for carrying out the act are not counted.

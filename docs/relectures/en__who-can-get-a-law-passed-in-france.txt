@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/who-can-get-a-law-passed-in-france/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-can-get-a-law-passed-in-france/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can get a law passed in France?
 Do laws mostly come from the Government?
@@ -292,7 +292,7 @@ The wording of articles 49 and 50
 Article 49, paragraph 3: “The Prime Minister may, after deliberation by the Council of Ministers, make the passing of a Finance Bill or Social Security Financing Bill an issue of a vote of confidence before the National Assembly.
 In that event, the Bill shall be considered passed unless a resolution of no-confidence, tabled within the subsequent twenty-four hours, is carried as provided for in the foregoing paragraph.” And: “In addition, the Prime Minister may use the said procedure for one other Government or Private Members’ Bill per session.” Paragraph 2: “Solely votes cast in favour of the no-confidence resolution shall be counted and the latter shall not be passed unless it secures a majority of the Members of the House.”
 Article 50: “When the National Assembly passes a resolution of no-confidence, or when it fails to endorse the Government programme or general policy statement, the Prime Minister shall tender the resignation of the Government to the President of the Republic.”
-Uses of article 49, paragraph 3, each counted once, by the categories of that paragraph: the public finance programming act falls under “one other bill”.
+Uses of article 49, paragraph 3, each counted once, by the categories of that paragraph: the public finance programming bill counts as an “other bill”.
 This count covers all bills, finance bills included.
 DownloadCiteData
 The figure’s values in a table
@@ -413,14 +413,14 @@ Download the data (CC BY 4.0 licence): CSV, long format; JSON, with definitions 
 This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Who initiated the laws promulgated in France?
 In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), the share of the laws promulgated in France that arose from a private member’s bill is 46% during the 14th legislature, 53% during the 15th (at least 51%), 66% during the 16th and 82% during the 17th, ongoing on 6 October 2026; all kinds except treaties, 42, 46, 58 and 76%.
 Formal origin at the initial tabling, not influence.
-Reading caveat.
+Interpretive caveat.
 Scope: laws promulgated, excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts.
 Origin at the initial tabling, not influence.
-All kinds: same count with institutional, finance and constitutional acts put back in, treaties still excluded.
+All kinds: same count with institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.
 National Assembly (open data, legislative files) and Senate (Dosleg database), 6 October 2026; Journal officiel
 Download PNG
 SVG
@@ -428,10 +428,10 @@ Uses of Article 49(3) on bills
 The Prime Minister made the passing of a bill an issue of a vote of confidence (art.
 49, para.
 3) 6 times during the 14th legislature, once during the 15th, 23 times during the 16th, 21 of them on a Finance Bill or Social Security Financing Bill, and 8 times during the 17th, ongoing on 6 October 2026; each use is counted once.
-Reading caveat.
+Interpretive caveat.
 Categories of art.
 49, para.
-3: the public finance programming act is 'one other bill’.
+3: the public finance programming bill counts as an 'other bill’.
 Each use of Article 49(3) is counted once; the same bill may be subject to several uses, including during the same reading.
 17th ongoing on 6 October 2026.
 National Assembly: legislative files, statistical bulletins, summary sheet no.
@@ -461,11 +461,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 3 phrase(s)
-Uses of article 49, paragraph 3, each counted once, by the categories of that paragraph: the public finance programming bill counts as an “other bill”.
-All kinds: same count with institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.
-3: the public finance programming bill counts as an 'other bill'.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 97 phrase(s)
 100% bars by legislature, from the 14th to the ongoing 17th: share of the laws arising from a private member's bill tabled in the National Assembly, from one tabled in the Senate, from a Government bill; a dotted line marks half, a triangle the lower bound where the origin of some laws rests on a single source.
 The share of parliamentary origin is below half for the 14th and above for the following ones; on the right, the share for all kinds except treaties.
 The values are in the table below the figure.

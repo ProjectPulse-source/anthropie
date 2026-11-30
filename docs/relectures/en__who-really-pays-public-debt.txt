@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/who-really-pays-public-debt/, build de 6f47ce70 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-really-pays-public-debt/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who really pays for public debt?
 The same budgetary effort of €10 billion, allocated using INSEE’s 2023 distributional accounts (an accounting profile at constant structure, not a simulation of its effects), falls on different households depending on the instrument chosen: an adjustment through education weighs proportionally more on low-income households, an adjustment through taxes on income and wealth more on well-off households.
@@ -22,9 +22,9 @@ The population is ranked from the least to the most well-off, then cut into ten 
 The exercise distributes €10 billion three times: through a rise in taxes on income and wealth, a cut in retirement pensions, and a cut in education spending.
 Each time, it allocates the sum in proportion to what each decile already pays or receives, then relates the result to that decile’s income.
 The tax considered is the distributional accounts’ category of “taxes on income and wealth”: the CSG (a broad-based social contribution on income), income tax and the other taxes in this category, such as the CRDS, the housing tax or the tax on real-estate wealth.
-It is neither a forecast nor a measure under consideration: no behaviour and no feedback effect enter it.
+It is neither a forecast nor a measure under consideration: no behavioural response and no feedback effect enter it.
 It is the structure of these items in 2023, the latest year published, made comparable from one decision to another.
-INSEE, distributional national accounts, table CND.101 (standard-of-living twentiles, 2020-2023, base 2020); 2023 vintage.
+INSEE, distributional national accounts, table CND.101 (standard-of-living twentieths, 2020-2023, base 2020); 2023 vintage.
 Accounting profile at constant structure, without modelling behavioural responses or feedback effects.
 The result in one sentence.
 “Who pays for the debt?” has no answer in itself; it has one per decision: in an accounting profile drawn from INSEE’s 2023 accounts, the same adjustment weighs mostly on the least well-off if it passes through education, mostly on the best-off if it passes through taxes.
@@ -44,8 +44,8 @@ For the richest 10%, it would cost 5.5 times the lightest, and 5.5 times for the
 These deciles would not bear less of the adjustment; changing the lever would simply alter their average exposure less, which does not describe the situation of each household in them.
 The convergence appears in all four vintages 2020-2023, published by INSEE as experimental statistics (which share conventions and structures, and are therefore not independent replications), and it holds only for these three levers distributed in this way.
 The trough in D7-D8 put to the test, and the limits of the exercise
-In twentiles.
-With the population split into twenty groups instead of ten, the minimum still falls in the D7-D8 zone: in the 14th or 15th twentile depending on the year.
+In twentieths.
+With the population split into twenty groups instead of ten, the minimum still falls in the D7-D8 zone: in the 14th or 15th twentieth depending on the year.
 The trough does not come from grouping by deciles.
 By pairs of levers.
 The tax curve rises with the standard of living, the education curve falls: taken two at a time, they come closest in D7, and it is their crossing that makes the trough; the pensions curve, almost flat, passes above both at that point.
@@ -63,7 +63,7 @@ The gap measured in percentage points of income, however, does: with another den
 The limits.
 A public service valued in euros is not income: education spending imputed to a household is not paid to it, and cutting it would not cost the household exactly that sum.
 The three decisions are proportional by construction; the figure says nothing about “taxes” or “public spending” in general.
-Finally, the first-decile point is excluded for the tax decision: income tax of the first twentile makes up 60% of the item there while the neighbouring twentiles are at zero, an atypical cell in the source.
+Finally, the first-decile point is excluded for the tax decision: income tax of the first twentieth makes up 60% of the item there while the neighbouring twentieths are at zero, an atypical cell in the source.
 The gap for this decile, computed on the two other levers, is therefore a lower bound.
 Who borrows, who holds, who receives the interest?
 Four questions are often confused: who borrows, who finances and receives the interest, through which mechanisms financing and adjustments operate, and who ultimately bears their effects.
@@ -190,7 +190,7 @@ The third is not decided alone: unanticipated inflation reduces the real value o
 The fourth is an extreme case: restructuring imposes a first-round loss on the holders of the securities, who may pass it on to their shareholders, policyholders or savers.
 A diagram of possible mechanisms: no relative weight or causal effect is measured in it.
 DownloadCiteData
-Refinancing, for its part, renews a maturity on the terms of the day: it can lighten or increase the burden, without designating who will bear it.
+Refinancing, for its part, rolls over maturing debt at current rates: it can lighten or increase the burden, without designating who will bear it.
 And set against these costs is what the debt financed: services, benefits and investment benefit households today and tomorrow, and an analysis that counted only the costs would describe only half of the balance sheet.
 Anticipated or not: how inflation can transfer the burden, and what works in the opposite direction
 In theory, the inflation expected when a security’s rate was set tends to be already built into the rate required at issuance, and then makes no transfer.
@@ -241,7 +241,7 @@ An average per consumption unit is not an individual bill.
 What can be established is the effect of a specific decision — a reform, a freeze, a postponement — on groups defined in advance: it is at that level that “who pays?” receives verifiable answers.
 Tested against the research literature: the direction of the spending/tax contrast recurs in consolidations actually observed; the inherited-claim argument is challenged by the crowding-out of capital in Diamond’s model
 Measured here.
-An accounting profile: the same €10 billion adjustment distributed in proportion to what each decile already pays or receives, according to INSEE, with no behaviour or feedback effects.
+An accounting profile: the same €10 billion adjustment distributed in proportion to what each decile already pays or receives, according to INSEE, with no behavioural response or feedback effects.
 The literature tests the readings drawn from it, not the profile itself.
 Consistent with.
 The direction of the contrast between spending and taxes: in fiscal consolidations actually observed in 18 industrialised countries, France included, from 1978 to 2009, net income inequality rises; spending cuts appear unfavourable, tax rises equalising, although the latter effect is not significant in the baseline specification (Agnello and Sousa).
@@ -379,7 +379,7 @@ Should public debt be repaid?
 Each security that matures is repaid, but the debt as a whole is refinanced: the government issues new securities to repay the old ones, and the stock evolves with the deficit.
 Repaying the whole stock is therefore a largely theoretical hypothesis.
 The operative question is what happens while the debt is continuously rolled over: who bears the interest, which budgets carry the adjustments, who inherits the obligations and what they financed.
-Refinancing renews a maturity on the terms of the day: it can lighten or increase the burden, and on its own it does not identify who will bear it.
+Refinancing rolls over maturing debt at current rates: it can lighten or increase the burden, and on its own it does not identify who will bear it.
 Can France get out of the public debt spiral?
 Rolling over loans does not, by itself, condemn debt to grow.
 Its weight rises when the deficit excluding interest persists and when the rate paid exceeds the economy’s growth; it can grow heavier still if lenders demand higher rates, or if adjustments weaken growth.
@@ -399,7 +399,7 @@ Contents, excerpts and reviews →
 Where these figures come from
 Redistribution by decile and by age: Mathias André, Alexis Barrau and Thomas Renaud (INSEE), “Revenus des ménages élargis à l’ensemble de l’économie en 2023”, Insee Analyses no.
 118, 16 April 2026 (figures 1c, 1e and 2a), in French.
-Exposure to the same adjustment: INSEE, distributional national accounts, table CND.101, twentiles of usual standard of living, 2020-2023, base 2020, released as experimental statistics; the author’s calculation, with robustness tests published with the data.
+Exposure to the same adjustment: INSEE, distributional national accounts, table CND.101, twentieths of usual standard of living, 2020-2023, base 2020, released as experimental statistics; the author’s calculation, with robustness tests published with the data.
 Debt by level of government: INSEE, quarterly Maastricht debt of general government by subsector (series 010777610, 010777613, 010777625 and 010777626 of its macroeconomic database), updated 29 September 2026, end of June 2026.
 The book, based on the accounts for end of 2025, prints 2,823 billion for central government out of 3,460.5; this page follows the latest published data.
 Holders of central-government securities: Banque de France, via Agence France Trésor, Q2 2026, values read from the Agency’s chart (archived screenshot).
@@ -412,23 +412,23 @@ Figures are read by generators from archived documents whose fingerprint is chec
 Where this analysis comes from
 Anthropy is the hypothesis that social systems displace disorder rather than resolve it.
 Applied to public finances, this hypothesis is formalised in the working paper AWP-03 — Public debt and anthropy: who really pays for disorder?
-(DOI: 10.5281/zenodo.19434094, open-access PDF).
+(DOI: 10.5281/zenodo.24368737, open-access PDF).
 The working paper AWP-09 tests this reading against public accounts: the accounting distribution of the same fiscal effort across households depends on the instrument chosen, but the asymmetry between mobile and captive households lies beyond what the accounts can test, since they do not observe the former escaping.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Who borrows?
 Who holds French government securities?
 The levels of government that borrow, then the holders of central-government securities: two separate scopes, with no proportional link.
-Reading caveat.
+Interpretive caveat.
 A: nominal value; B: market value.
 Holding securities does not measure the final burden.
-INSEE, quarterly Maastricht debt by subsector (29 September 2026), end of June 2026 · Banque de France via Agence France Trésor (French Treasury agency), Q2 2026
+Insee, quarterly Maastricht debt by subsector (29 September 2026), end of June 2026 · Banque de France via Agence France Trésor (French Treasury agency), Q2 2026
 Download PNG
 SVG
 Taxes and contributions, and public transfers, by standard-of-living decile, 2023
 Taxes and contributions rise steeply with the standard of living; transfers received, benefits and public services, vary much less.
-Reading caveat.
+Interpretive caveat.
 Distribution based on imputation conventions; does not measure the specific incidence of the debt.
 Insee, distributional national accounts 2023 (Insee Analyses no.
 118, figure 1c)
@@ -436,7 +436,7 @@ Download PNG
 SVG
 Net contributors and net beneficiaries by decile, 2023
 On average per CU, the lower and middle deciles receive more than they pay in, the best-off the reverse; but from the middle of the scale, most people pay in more than they receive.
-Reading caveat.
+Interpretive caveat.
 Averages per CU; pensions and public services valued by imputation included; the balance of one year, not of a lifetime; does not measure the specific effect of the debt.
 Insee, distributional national accounts 2023 (Insee Analyses no.
 118, figure 2a)
@@ -444,7 +444,7 @@ Download PNG
 SVG
 Taxes and contributions, and public transfers, by household age, 2023
 In 2023, under these conventions: what each group pays in and receives, ranked by the mean age of the household’s adults, pensions and public services included.
-Reading caveat.
+Interpretive caveat.
 A snapshot of one year, not the balance sheet of a generation nor of future generations; a household’s age is not the retirement status of its members.
 Insee, distributional national accounts 2023 (Insee Analyses no.
 118, figure 1e)
@@ -452,16 +452,16 @@ Download PNG
 SVG
 The same €10 billion adjustment: who would bear it, depending on the decision taken?
 What the same adjustment would represent for each standard-of-living decile depending on the decision taken (taxes, pensions or education), then how much that choice changes what the same group bears.
-Reading caveat.
-An accounting exposure profile, not a simulation: no behaviour, no feedback effect.
+Interpretive caveat.
+An accounting exposure profile, not a simulation: no behavioural response, no feedback effect.
 A cut in a valued public service is not a loss of cash income.
 The D1 point of the tax decision is excluded; the reason is given in the figure’s footer.
-Insee, distributional national accounts, table CND.101 (standard-of-living twentiles, 2020-2023, base 2020) — 2023 vintage; author’s calculation
+Insee, distributional national accounts, table CND.101 (standard-of-living twentieths, 2020-2023, base 2020) — 2023 vintage; author’s calculation
 Download PNG
 SVG
 Through which channels can the burden be distributed?
-Four possible mechanisms (not an exhaustive list); refinancing, which rolls the maturity over without designating a loser; and, alongside, what the debt has financed.
-Reading caveat.
+Four possible mechanisms (not an exhaustive list); refinancing, which rolls over maturing debt without designating a loser; and, alongside, what the debt has financed.
+Interpretive caveat.
 No relative weight or causal effect is measured here.
 Author’s synthesis, non-quantitative diagram
 Download PNG
@@ -490,17 +490,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 9 phrase(s)
-It is neither a forecast nor a measure under consideration: no behavioural response and no feedback effect enter it.
-INSEE, distributional national accounts, table CND.101 (standard-of-living twentieths, 2020-2023, base 2020); 2023 vintage.
-In twentieths.
-With the population split into twenty groups instead of ten, the minimum still falls in the D7-D8 zone: in the 14th or 15th twentieth depending on the year.
-Finally, the first-decile point is excluded for the tax decision: income tax of the first twentieth makes up 60% of the item there while the neighbouring twentieths are at zero, an atypical cell in the source.
-Refinancing, for its part, rolls over maturing debt at current rates: it can lighten or increase the burden, without designating who will bear it.
-An accounting profile: the same €10 billion adjustment distributed in proportion to what each decile already pays or receives, according to INSEE, with no behavioural response or feedback effects.
-Refinancing rolls over maturing debt at current rates: it can lighten or increase the burden, and on its own it does not identify who will bear it.
-Exposure to the same adjustment: INSEE, distributional national accounts, table CND.101, twentieths of usual standard of living, 2020-2023, base 2020, released as experimental statistics; the author’s calculation, with robustness tests published with the data.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 372 phrase(s)
 Two panels.
 Above, three curves by standard-of-living decile: the cut in education spending starts very high in the first decile and falls steeply; the tax rise does the opposite and climbs in the top decile; pensions stay almost flat.
 Below, bars showing the ratio between the heaviest and the lightest decision for each decile: high at both ends, lowest in D7-D8.
@@ -547,6 +536,7 @@ D8
 D10
 D7-D8: where the choice of lever changes the decile's average exposure least
 Insee, distributional national accounts, table CND.101, 2023 vintage
+An exposure profile, not a simulation: no behavioural response, no feedback effect.
 D1 tax point excluded: income tax of the first twentieth is atypical there; D1 carries “≥”, a lower bound computed on two levers.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 The same €10 billion adjustment: who would bear it, depending on the decision taken?
@@ -583,7 +573,9 @@ D9
 D10
 D7-D8: minimum dispersion across the three levers where the lever changes the decile's average exposure least
 Insee, distributional national accounts, table CND.101 (2023 vintage, base 2020) · France, standard-of-living deciles
+An exposure profile, not a simulation: no behavioural response, no feedback effect.
 A cut in a valued public service is not a loss of cash income.
+D1 tax point excluded: income tax of the first twentieth makes up 60% of the item while the neighbouring twentieths are at zero, and varies from 1 to 2.9 by vintage.
 D1 carries “≥”: the gap there is computed on the two levers kept — a lower bound, which a third point could only raise.
 The trough lies in D7 or D8 in all four vintages 2020-2023, and in the same zone with three measures of dispersion.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
@@ -609,6 +601,7 @@ Resident banks
 Resident insurers
 Resident funds (UCITS)
 * including the Banque de France, which the AFT chart used here does not single out.
+A: Insee, Maastricht debt by subsector (29 September 2026) · B: Banque de France, via Agence France Trésor
 Two separate scopes.
 Rounded shares: they may not sum to 100.
 Holding securities does not measure the final burden.
@@ -636,6 +629,7 @@ Resident banks
 Resident insurers
 Resident funds (UCITS)
 * including the Banque de France (Eurosystem programmes), which the AFT chart used here does not single out.
+A: Insee, quarterly Maastricht debt by subsector (updated 29 September 2026) · B: Banque de France, via Agence France Trésor (French Treasury agency)
 Two separate scopes.
 A: nominal value; B: market value.
 Rounded shares: they may not sum to 100.
@@ -686,7 +680,9 @@ Insee, distributional national accounts 2023 (Insee Analyses no.
 118, 16 April 2026, figure 1c) · France, euros per CU
 Distribution based on imputation conventions; does not measure the specific incidence of the debt.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
+Who pays in more than they receive?
 By decile, 2023
+A · Balance = taxes and contributions minus transfers received
 Average, € thousand per CU · negative: net beneficiary
 receives more than it pays in (left)
 pays in more than it receives (right)
@@ -775,6 +771,7 @@ Extreme case
 Restructuring
 holders of the securities
 Refinancing
+rolls over maturing debt at current rates, without designating a loser
 Alongside: what the debt has financed
 services, benefits, investment, crisis support
 Author's synthesis · non-quantitative diagram
@@ -795,7 +792,9 @@ Extreme case
 Restructuring (extreme case)
 holders of the securities
 Refinancing
+rolls over maturing debt at current rates
 Alongside: what the debt has financed
+services, benefits, investment, crisis support — present and future gains
 Author's synthesis · non-quantitative diagram, arrows of equal thickness
 A diagram of possible mechanisms.
 No relative weight or causal effect is measured here.
@@ -873,20 +872,3 @@ Author's diagram; Agence France Trésor, Banque de France (annual accounts), ECB
 123).
 Simplified: the State is only part of general government, and the Banque de France is not part of it.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
-# 2026-11-28 : figures régénérées avec les corrections arbitrées le 27/11 (empreinte du registre du livre reprise) : textes des figures et phrases du bloc « Réutiliser » écrites par la passe, relus ; 14 phrase(s)
-An exposure profile, not a simulation: no behavioural response, no feedback effect.
-An exposure profile, not a simulation: no behavioural response, no feedback effect.
-D1 tax point excluded: income tax of the first twentieth makes up 60% of the item while the neighbouring twentieths are at zero, and varies from 1 to 2.9 by vintage.
-A: Insee, Maastricht debt by subsector (29 September 2026) · B: Banque de France, via Agence France Trésor
-A: Insee, quarterly Maastricht debt by subsector (updated 29 September 2026) · B: Banque de France, via Agence France Trésor (French Treasury agency)
-A · Balance = taxes and contributions minus transfers received
-Who pays in more than they receive?
-rolls over maturing debt at current rates, without designating a loser
-rolls over maturing debt at current rates
-services, benefits, investment, crisis support — present and future gains
-Insee, quarterly Maastricht debt by subsector (29 September 2026), end of June 2026 · Banque de France via Agence France Trésor (French Treasury agency), Q2 2026
-An accounting exposure profile, not a simulation: no behavioural response, no feedback effect.
-Insee, distributional national accounts, table CND.101 (standard-of-living twentieths, 2020-2023, base 2020) — 2023 vintage; author’s calculation
-Four possible mechanisms (not an exhaustive list); refinancing, which rolls over maturing debt without designating a loser; and, alongside, what the debt has financed.
-# 2026-11-28 : ligne DOI vérifiée à la source (DataCite : version 1.1 du working paper, langue de la page) ; 1 phrase(s)
-(DOI: 10.5281/zenodo.24368737, open-access PDF).

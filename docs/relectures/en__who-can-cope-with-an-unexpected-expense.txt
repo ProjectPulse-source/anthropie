@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can cope with an unexpected expense?
 Is being unable to face an unexpected expense a matter of poverty?
@@ -91,11 +91,11 @@ Amount asked in the survey: Insee, press release of 31 January 2025 launching th
 154; poverty threshold for a single person: Eurostat, dataset ilc_li01, retrieved by the script.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Unexpected expense: being above the poverty threshold is not enough (France, 2025)
 In France, in 2025, above the poverty threshold, 46.9% of people in households of one adult with one or more children could not, according to their household, face an unexpected expense of €1,000, against 18.6% of people in two-adult households with one child.
 Being above the poverty threshold therefore does not guarantee being able to absorb an unexpected expense; this gap reflects an association, not a measured effect of household composition.
-Reading caveat.
+Interpretive caveat.
 Reported by the household; expense of €1,000 in France (2025 survey); poverty threshold: 60% of national median equivalised disposable income.
 “One adult with children”: one or more children, compared with two adults with one child.
 Association, not cause: the groups are not compared at equal income (how far incomes lie from the threshold is not taken into account).

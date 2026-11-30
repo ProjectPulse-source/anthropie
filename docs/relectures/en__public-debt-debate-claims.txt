@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-debate-claims/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-debate-claims/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 French public debt: what do the figures in the political debate prove?
 Does interest on the debt exceed spending on education?
@@ -500,11 +500,11 @@ Calculations check the consequences of these choices, not their suitability: the
 The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Eleven claims from 8 September 2025: what the figures settle, and what they do not
 For most claims, the verdict depends on the question asked: the date, unit, scope or year chosen.
 None of the conclusions drawn is demonstrated by the figure.
-Reading caveat.
+Interpretive caveat.
 Data available on 8 September 2025: public accounts as published at that date for spending, revenue and debt, revised version elsewhere; forecasts published after the debate are excluded from the verdicts.
 Round numbers judged at the stated precision (tolerance grid).
 A case study of one debate, not a sample of the debate.
@@ -513,7 +513,7 @@ Download PNG
 SVG
 Ten-year yields: France above or below Greece, month by month
 France borrows at higher rates than Greece from summer 2025, except from March to May 2026: the claim is accurate for the month of the debate, and would not have been six months earlier.
-Reading caveat.
+Interpretive caveat.
 Monthly averages.
 On 8 September 2025, France’s ten-year borrowing rate was 3.49% (Banque de France) and Greece’s 3.34% (Bank of Greece); on the 4th, a like-for-like measure gave 3.50% against 3.44%.
 A market price gives the current cost of borrowing, not the relative soundness of two countries.

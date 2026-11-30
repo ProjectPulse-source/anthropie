@@ -1,9 +1,9 @@
-# relu le 2026-11-26 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/, build de f3b348bd + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can a campaign promise produce results within five years?
 Can a president who wants more doctors trained in France improve access to care before the end of the term?
 For students who begin their general practice residency from the 2023 academic year onwards, training takes at least ten years from the first year of medical studies, twice the length of a presidential term: an increase in admissions at the start of medical studies therefore cannot produce new qualified general practitioners within the same term.
-Effects on care remain possible before the diploma, because from the second cycle onwards, even before residency, students take part in hospital and outpatient activity, under the responsibility of doctors.
+Effects on care remain possible before graduation, because from the second cycle onwards, even before residency, students take part in hospital and outpatient activity, under the responsibility of doctors.
 But this participation does not by itself establish better access to care, and the training timetable cannot date such an improvement.
 And the number of students admitted does not depend on a single signature: the State sets national training targets, and universities determine their intake capacities.
 The State does, however, have another lever during the term: each year, ministers set the number of residency posts in each specialty, for students already engaged in their training.
@@ -21,7 +21,7 @@ How long does it take to train a general practitioner?
 The curriculum has three cycles: six semesters of first cycle, six of second cycle, then residency.
 In general practice, residency lasts four years for students who started it from the 2023 academic year; this fourth year was created by a law of 23 December 2022.
 The presidential term lasts five years.
-Minimum durations written in the texts in force, without repeating a year, interruption or alternative-entry route.
+Minimum durations set by the rules in force, with no repeated year, interruption or alternative-entry route.
 Comparison of scale only: it measures neither the effect of a policy nor the date on which its first effects can appear.
 The finding in one sentence.
 For students who entered residency from the 2023 academic year onwards, the standard training pathway to become a general practitioner in France takes at least ten years from the first year, twice the length of a presidential term.
@@ -163,8 +163,8 @@ Here, at least ten years from the first year (for students who entered residency
 The clock of capacity: who decides the number of places, and are they already filled?
 Here, each university, every year, within a State target; according to the ONDPS, intake capacities were almost saturated from 2021 to 2025.
 Residency posts follow a different mechanism: their number is set each year by ministerial order, and the number of open posts does not by itself tell how many are filled.
-The clock of the effect: what effects can emerge before the diploma, and which of them can the data measure?
-Here, students take part in hospital and outpatient activity from the second cycle onwards, then during residency: an increase in admissions can therefore translate into additional participation in care before the diploma, as the additional students admitted reach these stages of training.
+The clock of the effect: what effects can emerge before graduation, and which of them can the data measure?
+Here, students take part in hospital and outpatient activity from the second cycle onwards, then during residency: an increase in admissions can therefore translate into additional participation in care before graduation, as the additional students admitted reach these stages of training.
 The data presented here establish neither a net increase in the capacity to provide care nor its effect on access to care, which depends on factors that none of these series measures.
 The same grid applies to any promise whose result depends on people to be trained, provided the texts of each profession are read.
 A promise can begin to produce effects before the measure that implements it has run its course.
@@ -172,10 +172,10 @@ But observing that it has been implemented is not enough to show that the promis
 The clock of a promise Un président peut-il tenir ses promesses?, the author’s book, in French: contents, excerpts and reviews →
 Frequently asked questions
 How long does it take to train a general practitioner in France?
-Under the rules applying to students who enter residency (the third cycle) from the 2023 academic year, at least ten years from the first year: six semesters of first cycle, six semesters of second cycle (order of 8 April 2013), then a general practice residency of four years (Education Code, art.
+Under the rules applying to students who enter residency (the third cycle) from the 2023 academic year onwards, at least ten years from the first year: six semesters of first cycle, six semesters of second cycle (order of 8 April 2013), then a general practice residency of four years (Education Code, art.
 L632-2).
 From admission to the second year, at least nine years remain.
-These are minimum durations, without repeating a year, interruption or alternative-entry route; residents provide care during these years, under supervision.
+These are minimum durations, with no repeated year, interruption or alternative-entry route; residents provide care during these years, under supervision.
 Who decides how many students study medicine in France?
 Since 1 September 2020, three tiers (Education Code, art.
 L631-1): the State sets national multi-year targets for the number of professionals to be trained; each university sets its targets for admission to the second cycle, on the binding opinion of the regional health agency and, since 29 June 2025, of the territorial health councils; each university also sets, every year, its intake capacities in the second and third years of the first cycle.
@@ -225,14 +225,14 @@ The DREES value for 2020 carries an asterisk whose legend was not found.
 The gap is published, not corrected.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Training a general practitioner in France, and the length of a presidential term
 Under the rules in force for students who entered residency from the 2023 academic year, the standard general practice curriculum in France takes at least ten years from the first year (nine from admission to the second year), twice the length of a presidential term.
 Comparison of scale only.
-Reading caveat.
-Minimum durations, without repeating a year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year.
+Interpretive caveat.
+Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards.
 Comparison of scale only: neither the effect of a policy nor the date of its first effects.
-Effects on care remain possible before the diploma: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to care.
+Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to care.
 Order of 8 April 2013, art.
 1; Education Code, art.
 L632-2; Law no.
@@ -243,7 +243,7 @@ Download PNG
 SVG
 Students admitted into the medical curriculum in France, 1972-2025
 Places filled in the second year of French medical studies were divided by 2.5 between 1972 and 1993 (3,500 places filled), then rose again; 55,078 students were admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025.
-Reading caveat.
+Interpretive caveat.
 Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes.
 Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted.
 Each bar at the year published by the source, no shift.
@@ -274,16 +274,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 8 phrase(s)
-Effects on care remain possible before graduation, because from the second cycle onwards, even before residency, students take part in hospital and outpatient activity, under the responsibility of doctors.
-Minimum durations set by the rules in force, with no repeated year, interruption or alternative-entry route.
-The clock of the effect: what effects can emerge before graduation, and which of them can the data measure?
-Here, students take part in hospital and outpatient activity from the second cycle onwards, then during residency: an increase in admissions can therefore translate into additional participation in care before graduation, as the additional students admitted reach these stages of training.
-Under the rules applying to students who enter residency (the third cycle) from the 2023 academic year onwards, at least ten years from the first year: six semesters of first cycle, six semesters of second cycle (order of 8 April 2013), then a general practice residency of four years (Education Code, art.
-These are minimum durations, with no repeated year, interruption or alternative-entry route; residents provide care during these years, under supervision.
-Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards.
-Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to care.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 68 phrase(s)
 Two bars on the same scale, in years.
 Above, the general practice curriculum: first cycle, second cycle, then a single block of general practice residency whose last year, darker, is spent under supervised autonomy; a bracket marks the duration counted from admission to the second year.
 Below, a presidential term, on the same scale.

@@ -1,4 +1,4 @@
-# relu le 2026-11-18 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/, build de cc5dc5c9 + modifications locales ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Does a French law apply as soon as it is passed?
 Not by the vote alone.
@@ -57,7 +57,7 @@ In case of dispute, the court decides, provision by provision.
 In 2021, on buildings for caged laying hens, the Conseil d’État thus held that “ces dispositions ne sont pas suffisamment précises pour permettre leur entrée en vigueur en l’absence du décret d’application dont elles prévoient d’ailleurs l’intervention” [our translation: “these provisions are not precise enough to allow their entry into force in the absence of the implementing decree, whose adoption they moreover provide for”] (CE, 27 May 2021, no.
 441660).
 How many laws are still waiting for a measure?
-Laws promulgated in each session, excluding treaties, and their administrative status at the reading date (5 October 2026), according to the barometer of the application of laws.
+Laws promulgated in each session, excluding treaties, and their administrative status as at 5 October 2026, according to the barometer of the application of laws.
 A “pending” measure is not necessarily late.
 The finding in one sentence.
 On 5 October 2026, according to the barometer, 130 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 124 had received all their measures, 144 were classified as having no measure to take, and one had no schedule.
@@ -246,8 +246,8 @@ The barometer and the Senate, in its annual reports, each classify laws as direc
 The barometer classifies a law this way when its schedule contains no measure other than “not applicable”; the Senate applies its own rules.
 Matched law by law over the 399 laws promulgated from 2017-2018 to 2024-2025, excluding 154 international treaties, the two sources keep exactly the same scope, but classify 24 laws differently.
 Laws promulgated in each session, excluding treaties.
-In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black mark shows half of the session’s laws.
-For 2024-2025, the Senate publishes 22 directly applicable laws in its summary and 24 elsewhere in the same report: the gap is counted in dark grey.
+In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black line shows half of the session’s laws.
+For 2024-2025, the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report: the gap is shown in dark grey.
 DownloadCiteData
 The figure’s values in a table
 Session
@@ -399,9 +399,9 @@ The Senate nevertheless reads a trend across its own breaks: “le Sénat assist
 Its series only allows this reading to be tested segment by segment: 2024-2025 falls under a different definition from the previous sessions.
 Over the segment where the definition stays the same, from 2017-2018 to 2023-2024, the series confirms the decline, from 78% to 59%.
 This decline is not uninterrupted, however: the rate rises from 57% in 2020-2021 to 65% in 2021-2022.
-Implementation rates of laws published by the French Senate, as published.
+Implementation rates of laws, as published by the French Senate.
 The segments correspond to different definitions: do not join them.
-The open circle marks the 2019-2020 figure given by the following report.
+The open circle marks the 2019-2020 figure given by the next year’s report.
 DownloadCiteData
 The values, their document and their definition
 Session
@@ -477,7 +477,7 @@ r19-523
 same calendar, deferred measures included (a second rate excludes them)
 r20-645
 2019-2020
-60% (following report; variant not established)
+60% (next year’s report; variant not established)
 same calendar, deferred measures included (a second rate excludes them)
 r21-658
 2020-2021
@@ -557,12 +557,12 @@ Download the data (CC BY 4.0 licence): CSV, long format; JSON, with definitions,
 The version of this dataset of 12 October 2026 is archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23212664; it carries the Government’s report at 31 December 2025, and the additions and corrections made since (report at 30 June 2026, breakdown by committee, penalty payment) are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Laws promulgated in France from Oct.
 2017 to Sept.
 2025: still waiting for a measure?
 On 5 October 2026, according to the barometer, 130 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 124 had received all their measures, 144 were classified as having no measure to take and one had no schedule.
-Reading caveat.
+Interpretive caveat.
 Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
 Statuses from the barometer’s labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
 Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
@@ -570,25 +570,25 @@ Download PNG
 SVG
 Implementing measures of French laws, by session of the law
 On 5 October 2026, of the 5,398 implementing measures listed by the barometer for the laws promulgated in France from October 2017 to September 2025, 4,378 have an identified published instrument, 567 are pending, 448 are classified as “not applicable” (sans objet) and 5 have an incomplete status.
-Reading caveat.
+Interpretive caveat.
 Measures of the laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
-Status at the reading date: neither a historical rate nor efficiency.
+Status at the reading date: neither a historical rate nor a measure of efficiency.
 Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
 Download PNG
 SVG
 Laws classified as directly applicable by two sources
 Directly applicable laws stay below half in seven sessions out of eight, whatever the source; in 2018-2019, the barometer counts 25 out of 49.
 The two sources classify 24 of the 399 laws differently.
-Reading caveat.
+Interpretive caveat.
 Grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate publishes 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, with no list of names, are in grey.
-Black mark: half of the laws.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
+Black line: half of the laws.
 Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws
 Download PNG
 SVG
-The implementation rate of laws published by the French Senate, 2002-2003 to 2024-2025
+The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
 The rate published by the French Senate rests on six successive definitions since 2002-2003: the segments do not read as a single series.
-Reading caveat.
+Interpretive caveat.
 Six successive definitions: do not join the segments.
 Two values for one session and a change of definition are two distinct facts.
 2009-2010 not shown: cut-off date of the rate not established.
@@ -618,18 +618,6 @@ LinkedIn
 X
 Email
 Copy link
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 10 phrase(s)
-Laws promulgated in each session, excluding treaties, and their administrative status as at 5 October 2026, according to the barometer of the application of laws.
-In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black line shows half of the session’s laws.
-For 2024-2025, the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report: the gap is shown in dark grey.
-Implementation rates of laws, as published by the French Senate.
-The open circle marks the 2019-2020 figure given by the next year’s report.
-60% (next year’s report; variant not established)
-Status at the reading date: neither a historical rate nor a measure of efficiency.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
-Black line: half of the laws.
-The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 148 phrase(s)
 Horizontal bars, one per session from 2017-2018 to 2024-2025: laws waiting for at least one measure, laws that have received all their measures, laws classified as having no measure to take, a law with no schedule.
 Every session has laws still waiting, including the oldest.
 The values are in the table below the figure.

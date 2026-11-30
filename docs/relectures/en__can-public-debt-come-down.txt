@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/can-public-debt-come-down/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/can-public-debt-come-down/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can public debt come down?
 Yes.
@@ -534,10 +534,10 @@ Calculations check the consequences of these choices, not their suitability: the
 The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 France: what pushed the weight of debt up or down, decade by decade
 From one decade to the next, the term pushing French debt up changes; over the last one, interest and growth pulled it down and primary deficits pushed it up by more.
-Reading caveat.
+Interpretive caveat.
 An accounting decomposition, not a causal one: the three terms are not independent.
 Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
 Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, 1996-2025
@@ -545,7 +545,7 @@ Download PNG
 SVG
 Seven countries with debt above 90% of GDP at end-2015: what moved their ratio in ten years
 Among countries that started from debt at least as high, the interest-growth effect pulled the ratio down everywhere; where the ratio fell markedly, it weighed about twice as much as primary surpluses.
-Reading caveat.
+Interpretive caveat.
 Greece, Cyprus and Portugal received official financing (2010-2018).
 An accounting comparison: it does not attribute the fall to any policy.
 Change computed on unrounded values; the sum of the contributions shown may differ by 0.1 points.
@@ -554,7 +554,7 @@ Download PNG
 SVG
 France: the observed primary balance and the one that would have stabilised the debt
 The primary balance that stabilises the debt changes every year with interest rates and growth; the observed balance mostly stayed below it.
-Reading caveat.
+Interpretive caveat.
 In % of GDP; stabilising balance = (implicit interest rate − nominal growth) / (1 + growth) × debt-to-GDP ratio at the end of the previous year, excluding other adjustments (stock-flow).
 An accounting marker for the year, not a target.
 Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), France, 1996-2025
@@ -562,7 +562,7 @@ Download PNG
 SVG
 Euro area, 2016-2025: France’s interest rate, growth and primary balance
 In the euro area, France pays one of the lowest implicit interest rates; what sets it apart is among the weakest nominal growth and the lowest primary balance.
-Reading caveat.
+Interpretive caveat.
 An accounting comparison: it says neither whether the gap comes from spending or revenue, nor which adjustment would be desirable.
 Implicit rate = interest paid / debt at the end of the previous year.
 Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025

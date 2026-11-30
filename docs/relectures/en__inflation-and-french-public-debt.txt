@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/, build de 49b908ab ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/, build de 416714b0 ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Did inflation really ease France’s debt burden?
 Did the French government gain €150bn from inflation?
@@ -304,10 +304,10 @@ Calculations check the consequences of these choices, not their suitability: the
 The page has also undergone adversarial checking: counter-analyses carried out by language models and arbitrated in writing, point by point, against the sources; this is not peer review.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
-Each chart carries its source, period and reading caveat inside the image: reused in a lecture or an article, it is not separated from what makes it readable.
+Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 End-2020 fixed-rate government debt: erosion from the inflation surprise, as payments fall due
 In this counterfactual the erosion is locked in by end-2023, but it materialises as payments fall due: about 55% by end-2027.
-Reading caveat.
+Interpretive caveat.
 Undiscounted sum of the real-value differences in promised payments, €bn in 2020 euros at French consumer prices: not debt written off, not a net fiscal gain, not a final loss.
 Counterfactual: inflation expected in early 2021; after 2023, the price gap is assumed to persist.
 AFT (outstanding debt, 31/12/2020), Eurostat (monthly HICP, France), ECB (SPF, January 2021); author’s calculation
@@ -315,7 +315,7 @@ Download PNG
 SVG
 A lasting one-percentage-point rise in rates: how much extra interest in the first year?
 At end-2022, had the whole yield curve risen by one point, the first-year interest bill of the government and the Banque de France together would have risen 2.8 times as much as that of market debt alone; the gap has narrowed since, without closing.
-Reading caveat.
+Interpretive caveat.
 Scenario: +1 point across the whole curve, constant stock; Banque de France holdings at the ECB reference rate.
 Not a forecast, not a series of recorded spending, not the cost of QE.
 AFT (monthly bulletins, line by line), Banque de France (Webstat), ECB; Decision (EU) 2016/2248; author’s calculation
