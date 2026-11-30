@@ -673,8 +673,8 @@ def etat(controle: bool) -> int:
     retards = []
     for s in reg["sources"]:
         jeu = ROOT / s["jeu"]
-        # `date_cle` (23/10/2026) : un jeu qui date son etat sous une autre cle que releve_le (registre des votes du projet
-        # de loi : `etat_au`).
+        # `date_cle` (23/10/2026) : un jeu qui date son etat sous une autre cle que releve_le (veille du projet de loi de
+        # finances : `frontiere` du registre technique plf_veille.json, date de la verification, depuis le 30/11/2026).
         releve = json.loads(jeu.read_text(encoding="utf-8")).get(s.get("date_cle", "releve_le"), "?") if jeu.is_file() else "ABSENT"
         p = prochaine(s) if s["mode"] == "fichier" and "fenetre" in s else None
         suite = ("attendu : %s, fenetre close le %s" % (p[0], p[1].isoformat())) if p else \

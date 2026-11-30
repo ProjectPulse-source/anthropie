@@ -32,7 +32,7 @@ faq:
   - question: "Which figures can my municipality check now?"
     answer: "Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that would serve as the base of the progressive contribution if it were adopted."
   - question: "When will my municipality know its amounts for 2027?"
-    answer: "After the budget act is finally passed: the prefect then communicates the amount of each DGF grant, and new measures go through their orders or decrees. Next step on {coll.plf_etat_au}: {coll.plf_etape_suivante}."
+    answer: "After the budget act is finally passed: the prefect then communicates the amount of each DGF grant, and new measures go through their orders or decrees. Next step, as of the latest parliamentary development included ({coll.plf_etat_au}): {coll.plf_etape_suivante}."
 dataset:
   jeu: "dette_collectivites"
   nom: "Draft budget bill for {coll.plf_edition}: measures aimed at local authorities and state of the text in Parliament"
@@ -70,7 +70,7 @@ dossier_dette_role: "draft budget bill, state of the text"
 
 ## The essentials for your municipality {#essentials}
 
-*State of the draft budget bill for {{< coll-val "plf_edition" >}} on {{< coll-val "plf_etat_au" >}}: no measure is settled, and none has been set aside for good. This page is revised at each step that changes these measures.*
+*Draft budget bill for {{< coll-val "plf_edition" >}}, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): no measure is settled, and none has been set aside for good. This page is revised at each step that changes these measures.*
 
 {{< faq-visible colonnes="2" >}}
 
@@ -90,7 +90,7 @@ Next deadline: {{< coll-val "plf_etape_suivante" >}}. Each row is developed [mea
 
 ## 2027 budget: what could change for your municipality {#fiche .fiche-commune__titre data-etiquette="Your municipality's sheet"}
 
-The municipality's official figures and the provisional status of each measure as of {{< coll-val "plf_etat_au" >}}. A sheet to help prepare the 2027 budget and, where applicable, the budget policy debate.
+The municipality's official figures and the provisional status of each measure as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}). A sheet to help prepare the 2027 budget and, where applicable, the budget policy debate.
 
 {{< fiche-commune >}}
 
@@ -125,7 +125,7 @@ That sum described the bill as tabled; it did not measure a net levy, and [the p
 
 **What the bill provided for.** A contribution of €{{< coll-val "plf_cpeb" >}} billion for {{< coll-val "plf_edition" >}}, owed according to the explanatory memorandum by {{< coll-val "plf_cpeb_communes_pct" >}}% of municipalities and by inter-municipal bodies, at a rate of 0.5% to 3% of 2024 real operating revenue, after deductions, and deducted every month from the monthly tax advances: a cash effect from notification onwards. A support fund of €50 million was planned for contributing municipalities in difficulty (article 87); the bill as tabled still refers to an “article X” there: an unfinished reference, and a fund that depends on the fate of the contribution.
 
-**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_cpeb" >}}. Were it adopted, each authority's amount would be set by an order published in the Journal officiel. {{< coll-val "plf_cs_cpeb" >}}
+**Where the text stands**, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): {{< coll-val "plf_etat_cpeb" >}}. Were it adopted, each authority's amount would be set by an order published in the Journal officiel. {{< coll-val "plf_cs_cpeb" >}}
 
 **What it means for a municipality.** Nothing is owed as the text stands. The municipality and its inter-municipal body were targeted by two separate contributions; what the body's contribution would put on its members would depend on their financial relations, which the text does not settle.
 
@@ -145,7 +145,7 @@ Municipalities are ranked on an index that weights their financial potential per
 
 **What the bill provided for.** For payments made from 1 January {{< coll-val "plf_edition" >}}, a rate cut from 16.404% to 11.404%, that is {{< coll-val "plf_fctva_pts" >}} percentage points lower, except for spending on the ecological transition and on roads, kept at 16.404%, and a yield of €{{< coll-val "plf_fctva" >}} billion. The list of accounts qualifying for the maintained rate was left to a forthcoming order.
 
-**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_fctva" >}}. Were the measure adopted, the order setting the accounts at the maintained rate would say which spending benefits. {{< coll-val "plf_cs_fctva" >}}
+**Where the text stands**, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): {{< coll-val "plf_etat_fctva" >}}. Were the measure adopted, the order setting the accounts at the maintained rate would say which spending benefits. {{< coll-val "plf_cs_fctva" >}}
 
 **What it means for a municipality.** The measure bore on **payments made**, not on spending committed. Under article L. 1615-6 of the Code, the payments of a municipality under the standard regime relate to spending of the year before last: in {{< coll-val "plf_edition" >}}, spending of 2025, already carried out at the former rate. For some municipalities, payments relate to the previous year's spending; for new municipalities, to the current year's.
 
@@ -182,7 +182,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 | Each year under the bill as tabled | €36,000 from 2027 to 2031 | €54,000 from 2027 to 2031 |
 | Total received | €270,000 in both cases | €270,000 in both cases |
 
-**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_dilico" >}}. {{< coll-val "plf_senat_dilico_phrases" >}} The explanatory memorandum announces a single repayment order.
+**Where the text stands**, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): {{< coll-val "plf_etat_dilico" >}}. {{< coll-val "plf_senat_dilico_phrases" >}} The explanatory memorandum announces a single repayment order.
 
 **The deferral, municipality by municipality.** The same calculation, applied to the amounts in the published orders, gives the 2027 gap between current law and the bill, broken down by municipality, department and constituency in a spreadsheet, with the method, the limits and a link to each municipality's sheet: [download the Excel file, in French](/dilico_article84_communes.xlsx) (268 KB, calculations of 23 October 2026).
 
@@ -198,7 +198,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 **What the bill provided for.** For the shares of VAT paid in place of abolished taxes (article 16 of the 2020 budget act and article 55 of the 2023 act), annual growth reduced by the previous year's inflation excluding tobacco, without that reduction being allowed to make the amount fall from one year to the next. The High Council of Public Finance put the capping at €{{< coll-val "plf_tva" >}} billion for all recipients.
 
-**Where the text stands.** Status as at {{< coll-val "plf_etat_au" >}}: {{< coll-val "plf_etat_tva" >}}. In the Assembly, the amendments deleting the article had first been rejected; it is the amended article that had not been adopted. {{< coll-val "plf_cs_tva" >}}
+**Where the text stands**, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): {{< coll-val "plf_etat_tva" >}}. In the Assembly, the amendments deleting the article had first been rejected; it is the amended article that had not been adopted. {{< coll-val "plf_cs_tva" >}}
 
 **What it means for a municipality.** Only authorities receiving such a share are concerned; if it is the inter-municipal body, the effect on the municipality would go through their financial relations.
 

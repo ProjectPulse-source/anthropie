@@ -75,7 +75,7 @@ dossier_dette_role: "debt, grants, local investment"
 
 <div class="encadre">
 
-**Draft budget bill for {{< coll-val "plf_edition" >}}, state on {{< coll-val "plf_etat_au" >}}.** The National Assembly rejected the first part of the bill on {{< coll-val "plf_rejet_date" >}}, which carries the whole bill with it; its votes on the articles fall with it: on {{< coll-val "plf_vote_date" >}}, the Assembly {{< coll-val "plf_vote_resume" >}}, and had raised the DGF for {{< coll-val "plf_edition" >}} to €{{< coll-val "plf_dgf_an" >}} billion. The procedure is not over: {{< coll-val "plf_etape_suivante" >}}. {{< coll-val "plf_senat_bilan" >}} The amounts of the bill as tabled are still presented below, as the initial framing of the debate → [measures and state of the text](#draft-budget-bill). What it changes for a municipality, measure by measure: [Budget 2027: what do we actually know for your municipality?](/en/2027-budget-your-municipality/)
+**Draft budget bill for {{< coll-val "plf_edition" >}}, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}).** The National Assembly rejected the first part of the bill on {{< coll-val "plf_rejet_date" >}}, which carries the whole bill with it; its votes on the articles fall with it: on {{< coll-val "plf_vote_date" >}}, the Assembly {{< coll-val "plf_vote_resume" >}}, and had raised the DGF for {{< coll-val "plf_edition" >}} to €{{< coll-val "plf_dgf_an" >}} billion. The procedure is not over: {{< coll-val "plf_etape_suivante" >}}. {{< coll-val "plf_senat_bilan" >}} The amounts of the bill as tabled are still presented below, as the initial framing of the debate → [measures and state of the text](#draft-budget-bill). What it changes for a municipality, measure by measure: [Budget 2027: what do we actually know for your municipality?](/en/2027-budget-your-municipality/)
 
 </div>
 
@@ -245,7 +245,7 @@ The state government subsector (S1312) exists in the Eurostat data only in a few
 
 ## What does the draft budget bill ask of local authorities? {#draft-budget-bill}
 
-*State of the text on {{< coll-val "plf_etat_au" >}}: draft budget bill for {{< coll-val "plf_edition" >}} (*projet de loi de finances*), tabled on {{< coll-val "plf_depot" >}} and rejected by the National Assembly on {{< coll-val "plf_rejet_date" >}}; on {{< coll-val "plf_vote_date" >}}, it {{< coll-val "plf_vote_resume" >}}, votes that fell with the bill. The procedure is not over: {{< coll-val "plf_etape_suivante" >}}. The Senate may amend each measure before the final act. The amounts below are those of the bill as tabled: the initial framing of the debate, not the balance of the text under discussion.*
+*Where the text stands, as of the latest parliamentary development included ({{< coll-val "plf_etat_au" >}}): draft budget bill for {{< coll-val "plf_edition" >}} (*projet de loi de finances*), tabled on {{< coll-val "plf_depot" >}} and rejected by the National Assembly on {{< coll-val "plf_rejet_date" >}}; on {{< coll-val "plf_vote_date" >}}, it {{< coll-val "plf_vote_resume" >}}, votes that fell with the bill. The procedure is not over: {{< coll-val "plf_etape_suivante" >}}. The Senate may amend each measure before the final act. The amounts below are those of the bill as tabled: the initial framing of the debate, not the balance of the text under discussion.*
 
 {{< coll-tableau "plf" >}}
 

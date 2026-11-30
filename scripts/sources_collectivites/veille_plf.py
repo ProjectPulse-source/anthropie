@@ -34,10 +34,20 @@ securite sociale, examine les memes semaines, ne compte pas. Formules integrees 
 modifie]. (L'article N est adopte.) », « (L'article N n'est pas adopte.) », le meme vote par scrutin public (« Le Senat
 a adopte. »), « En consequence, l'article N est supprime » et « ... est ainsi redige » ; adoption de la premiere partie ;
 sort des amendements de la commission des finances deja au registre. BLOQUANT (ticket, seance ni integree ni comptee
-comme lue, date de l'etat arretee avant elle) : formule inconnue autour d'un article suivi, premiere partie non
-adoptee, vote sur l'ensemble, vote unique, article du dossier hors du point de l'ordre du jour ou l'inverse, contenu
-illisible. La date de l'etat avance a la derniere seance lue sans trou dans la numerotation du Senat, et seulement par
-le Senat tant qu'il est saisi du texte (une seance de l'Assemblee sur un autre texte ne date pas l'etat).
+comme lue, lecture arretee avant elle) : formule inconnue autour d'un article suivi, premiere partie non adoptee, vote
+sur l'ensemble, vote unique, article du dossier hors du point de l'ordre du jour ou l'inverse, contenu illisible. La
+frontiere de lecture avance a la derniere seance lue sans trou dans la numerotation du Senat, et seulement par le Senat
+tant qu'il est saisi du texte (une seance de l'Assemblee sur un autre texte ne la fait pas avancer).
+
+PUBLIER SEULEMENT CE QUI CHANGE (decision de l'auteur du 30/11/2026, « C renforce » ; du 10 au 29/11, 16 publications
+sur 19 ne changeaient que la date). Deux registres :
+  - plf_votes.json, registre des FAITS (scelle, lu par les generateurs) : il ne change que pour un fait nouveau
+    confirme, et son `etat_au` est la date de la derniere evolution parlementaire integree (date_evolution : la plus
+    recente des dates des faits), affichee « Derniere evolution parlementaire integree » ;
+  - plf_veille.json, registre TECHNIQUE : frontiere de lecture, seances lues, heure de la derniere lecture qui a fait
+    avancer la lecture. Il ne fait jamais publier : le workflow le consigne seul, sans regenerer ni deployer.
+Trois dates distinctes : evolution integree (page), verification (registre technique et historique du workflow),
+actualisation du contenu (lastmod, au seul changement de fond). Essais de non-regression : test_veille_plf.py.
 
 Chaque resultat garde sa citation verbatim et le texte du compte rendu, archive dans comptes_rendus/ avec son empreinte,
 que verifier_plf_votes.py relit. Rien n'est jamais ecrase : une etape nouvelle est une entree nouvelle.
@@ -58,6 +68,7 @@ from pathlib import Path
 
 ICI = Path(__file__).parent
 REGISTRE = ICI / "plf_votes.json"
+TECHNIQUE = ICI / "plf_veille.json"
 ARCHIVE = ICI / "comptes_rendus"
 LISTE = "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance"
 BASE = "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/"
@@ -184,9 +195,24 @@ def au_senat(v: dict) -> bool:
     return bool(v.get("texte_rejete") or etape(v, "senat_transmis")) and not etape(v, "senat_ensemble")
 
 
-def passer_an(v: dict, ecrire: bool, tickets: list) -> bool:
-    lues = set(v.get("veille_seances_lues", []))
-    depuis = v["etat_au"]
+def date_evolution(v: dict) -> str:
+    """Date de la derniere evolution parlementaire integree : la plus recente des dates des FAITS du registre (vote ou
+    resultat d'article, etape, decision de commission, sort d'amendement, rejet du texte). Jamais une date de lecture :
+    une seance lue sans fait ne la fait pas avancer. update_dette_collectivites.py la recalcule a part (temoin)."""
+    S = v["seances"]
+    d = [S[a["seance"]]["date"] for a in v["articles"]]
+    d += [c["date"] for c in v.get("commission", [])]
+    d += [S[c["seance"]]["date"] for c in v.get("commission_senat", [])]
+    d += [S[x["seance"]]["date"] for x in v.get("amendements_senat", [])]
+    d += [e.get("date") or S[e["seance"]]["date"] for e in v.get("etapes", [])]
+    d += [v["texte_rejete"]["date"]] if v.get("texte_rejete") else []
+    return max(d)
+
+
+def passer_an(v: dict, t: dict, ecrire: bool, tickets: list) -> bool:
+    """Seances de l'Assemblee depuis la frontiere de lecture (registre technique t). Rend True si un FAIT est integre."""
+    lues = set(t["seances_lues"])
+    depuis = t["frontiere"]
     liste = seances_listees(lire_url(LISTE).decode("utf-8", "replace"), v["edition"])
     nouvelles = [s for s in liste if s[0] >= depuis and cle(s[0], s[2]) not in lues and cle(s[0], s[2]) not in v["seances"]]
     print("Assemblee : seances listees : %d ; nouvelles depuis le %s : %d" % (len(liste), depuis, len(nouvelles)))
@@ -232,13 +258,11 @@ def passer_an(v: dict, ecrire: bool, tickets: list) -> bool:
                 v["etape_source"] = {"seance": k, "citation": r["premiere"]["citation"]}
                 print("  %s : premiere partie adoptee -- « %s »" % (k, r["premiere"]["citation"]))
             change = True
-    # 19/11/2026 : tant que le Senat est saisi, une seance de l'Assemblee (sur un autre texte) ne date pas l'etat.
-    if derniere and derniere > v["etat_au"] and not au_senat(v):
-        v["etat_au"] = derniere
-        change = True
-    if sorted(lues) != v.get("veille_seances_lues", []):
-        v["veille_seances_lues"] = sorted(lues)
-        change = change or bool(nouvelles)
+    # 19/11/2026 : tant que le Senat est saisi, une seance de l'Assemblee (sur un autre texte) ne fait pas avancer la
+    # lecture. Frontiere et seances lues vont au registre technique : elles ne font jamais publier (30/11/2026).
+    if derniere and derniere > t["frontiere"] and not au_senat(v):
+        t["frontiere"] = derniere
+    t["seances_lues"] = sorted(lues)
     return change
 
 
@@ -542,13 +566,13 @@ def amendements_commission(brut: bytes, suivis_: set[int]) -> list[dict]:
     return out
 
 
-def frontiere(listing: list[dict], lues: set, etat_au: str) -> str | None:
-    """Derniere date de seance telle que toutes les seances du Senat, de la premiere posterieure a l'etat jusqu'a elle,
-    sont publiees (numeros consecutifs dans l'index) ET lues ; None si rien n'avance."""
-    avant = [s["numero"] for s in listing if s["date"] < etat_au]
+def frontiere(listing: list[dict], lues: set, depuis: str) -> str | None:
+    """Derniere date de seance telle que toutes les seances du Senat, de la premiere posterieure a la frontiere de
+    lecture jusqu'a elle, sont publiees (numeros consecutifs dans l'index) ET lues ; None si rien n'avance."""
+    avant = [s["numero"] for s in listing if s["date"] < depuis]
     attendu = (max(avant) + 1) if avant else None
     f = None
-    for s in [s for s in listing if s["date"] >= etat_au]:
+    for s in [s for s in listing if s["date"] >= depuis]:
         if attendu is not None and s["numero"] != attendu:
             break
         if cle_senat(s["date"]) not in lues:
@@ -573,7 +597,9 @@ def archiver(k: str, contenu: str, ecrire: bool) -> tuple[str, str]:
     return "comptes_rendus/%s.txt" % k, hashlib.sha256(contenu.encode("utf-8")).hexdigest()
 
 
-def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | None = None) -> bool:
+def passer_senat(v: dict, t: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | None = None) -> bool:
+    """Transmission, seances et amendements de la commission depuis la frontiere de lecture (registre technique t).
+    Rend True si un FAIT est integre au registre v ; la lecture seule ne change que t."""
     ed, change = v["edition"], False
     aujourdhui = aujourdhui or dt.date.today()
     # 1. Transmission du texte : dossier legislatif.
@@ -600,16 +626,17 @@ def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | Non
                                 "Le dossier legislatif ne porte pas « Texte n° ... transmis au Senat le ... » alors que "
                                 "l'examen devait commencer le %s : verifier le canal." % v["senat"]["debut"], False))
             return change
-    # 2. Comptes rendus integraux des seances, depuis l'etat.
-    lues = set(v.get("veille_seances_lues", []))
+    # 2. Comptes rendus integraux des seances, depuis la frontiere de lecture.
+    lues = set(t["seances_lues"])
+    depuis = t["frontiere"]
     listing = []
-    for ym in mois_entre((dt.date.fromisoformat(v["etat_au"]) - dt.timedelta(days=10)).isoformat(), aujourdhui):
+    for ym in mois_entre((dt.date.fromisoformat(depuis) - dt.timedelta(days=10)).isoformat(), aujourdhui):
         try:
             listing += seances_senat(lire_url("%s/seances/s%s/s%s.html" % (SENAT, ym, ym)).decode("utf-8", "replace"))
         except Exception as e:  # noqa: BLE001 -- un mois sans seance publiee repond 404
             print("  index %s : %s" % (ym, e))
-    nouvelles = [s for s in listing if s["date"] >= v["etat_au"] and cle_senat(s["date"]) not in lues]
-    print("Senat : seances listees : %d ; nouvelles depuis le %s : %d" % (len(listing), v["etat_au"], len(nouvelles)))
+    nouvelles = [s for s in listing if s["date"] >= depuis and cle_senat(s["date"]) not in lues]
+    print("Senat : seances listees : %d ; nouvelles depuis le %s : %d" % (len(listing), depuis, len(nouvelles)))
     amdts = {c["amendement"]: c["article"] for c in v.get("commission_senat", [])}
     S_ = suivis(v)
     for s in nouvelles:
@@ -623,7 +650,7 @@ def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | Non
         titre_ok = re.search(r"Séance du %s %s %d" % ("1er" if jour.day == 1 else jour.day, MOIS_NOMS[jour.month - 1], jour.year), tete)
         if not L or not titre_ok:
             tickets.append(("Senat, compte rendu illisible (%s)" % k, "Seance du %s (n° %d) : contenu ou titre non reconnu "
-                            "(%s) -- la date de l'etat s'arrete avant elle." % (s["date"], s["numero"], s["url"]), True))
+                            "(%s) -- la lecture s'arrete avant elle." % (s["date"], s["numero"], s["url"]), True))
             continue
         if incomplet(L):
             # Ni lue ni integree ; les seances suivantes attendent (sinon la page dirait un vote posterieur sans celui-ci).
@@ -634,8 +661,8 @@ def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | Non
         r = extraire_senat(L, S_, ed, amdts)
         if r["bloquants"]:
             tickets.append(("Senat, seance a qualifier (%s)" % k, "Seance du %s (n° %d, %s) : %s -- rien n'est integre de cette "
-                            "seance et la date de l'etat s'arrete avant elle ; apres qualification, ajouter %s a "
-                            "veille_seances_lues." % (s["date"], s["numero"], s["url"], " | ".join(r["bloquants"][:6]), k), True))
+                            "seance et la lecture s'arrete avant elle ; apres qualification, ajouter %s a "
+                            "seances_lues (plf_veille.json)." % (s["date"], s["numero"], s["url"], " | ".join(r["bloquants"][:6]), k), True))
             continue
         nouveaux = [dict(a, seance=k) for a in r["articles"]
                     if not any(x["article"] == a["article"] and x["seance"] == k and x["statut"] == a["statut"] for x in v["articles"])]
@@ -674,18 +701,15 @@ def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | Non
                                     "pas lu dans le compte rendu : la page ne le mentionne pas." % (art, s["date"], a["statut"], num), False))
         lues.add(k)
         print("  %s (n° %d%s) : lue%s" % (k, s["numero"], ", provisoire" if prov else "", "" if r["plf"] else ", sans le projet de loi de finances"))
-    if sorted(lues) != v.get("veille_seances_lues", []):
-        v["veille_seances_lues"] = sorted(lues)
-        change = True
-    f = frontiere(listing, lues, v["etat_au"])
-    if f and f > v["etat_au"]:
-        v["etat_au"] = f
-        change = True
-        print("Senat : etat au %s (seances lues sans trou dans la numerotation)" % f)
-    trou = [s for s in listing if s["date"] >= v["etat_au"] and cle_senat(s["date"]) not in lues]
+    t["seances_lues"] = sorted(lues)
+    f = frontiere(listing, lues, depuis)
+    if f and f > t["frontiere"]:
+        t["frontiere"] = f
+        print("Senat : frontiere de lecture au %s (seances lues sans trou dans la numerotation)" % f)
+    trou = [s for s in listing if s["date"] >= t["frontiere"] and cle_senat(s["date"]) not in lues]
     if trou and (aujourdhui - dt.date.fromisoformat(trou[0]["date"])).days > 3:
         tickets.append(("Senat, seance non integree depuis plus de trois jours (%s)" % cle_senat(trou[0]["date"]),
-                        "La date de l'etat reste au %s." % v["etat_au"], False))
+                        "La frontiere de lecture reste au %s." % t["frontiere"], False))
     # 3. Amendements de la commission des finances (jeu Ameli du texte transmis) : seconde partie et nouveaux depots.
     num = re.match(r"n° (\d+) \((\d{4}-\d{4})\)", tr.get("texte_senat", ""))
     if num:
@@ -726,28 +750,45 @@ def passer_senat(v: dict, ecrire: bool, tickets: list, aujourdhui: dt.date | Non
     return change
 
 
+def passer_tout(v: dict, t: dict, ecrire: bool, aujourdhui: dt.date | None = None) -> tuple[bool, list]:
+    """Une veille complete sur les registres en memoire : rend (fait, tickets). Un fait integre fait avancer `etat_au` a
+    la date de la derniere evolution integree ; une lecture sans fait ne change que le registre technique t."""
+    tickets, an = [], []
+    fait = passer_an(v, t, ecrire, an)
+    tickets += [(x.split(" : ")[0], x, False) for x in an]
+    fait = passer_senat(v, t, ecrire, tickets, aujourdhui) or fait
+    if fait:
+        v["etat_au"] = date_evolution(v)
+    return fait, tickets
+
+
 def passer(ecrire: bool) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     v = json.loads(REGISTRE.read_text(encoding="utf-8"))
     if v.get("termine"):
         print("Registre clos (loi promulguee) : veille terminee.")
         return 0
-    tickets = []
-    an = []
-    change = passer_an(v, ecrire, an)
-    tickets += [(x.split(" : ")[0], x, False) for x in an]
-    change = passer_senat(v, ecrire, tickets) or change
+    t = json.loads(TECHNIQUE.read_text(encoding="utf-8"))
+    lecture_avant = (t["frontiere"], sorted(t["seances_lues"]))
+    fait, tickets = passer_tout(v, t, ecrire)
     for titre, detail, bloquant in tickets:
         # Titre (unique : un ticket par fait) puis detail, separes par une tabulation (format de maj-sources.yml).
         sys.stdout.buffer.write(("VEILLE\tProjet de loi de finances : %s\t%s%s\n" % (
-            titre, detail, " [BLOQUANT : la date de l'etat ne passe pas cette seance]" if bloquant else "")).encode("utf-8"))
-    if change and ecrire:
+            titre, detail, " [BLOQUANT : la lecture ne passe pas cette seance]" if bloquant else "")).encode("utf-8"))
+    lecture = (t["frontiere"], sorted(t["seances_lues"])) != lecture_avant
+    if fait and ecrire:
         REGISTRE.write_text(json.dumps(v, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        print("Registre ecrit : etat au %s" % v["etat_au"])
-    elif change:
-        print("(releve) changements possibles : etat au %s ; rien ecrit" % v["etat_au"])
+        print("Registre des faits ecrit : derniere evolution parlementaire integree le %s" % v["etat_au"])
+    elif fait:
+        print("(releve) fait nouveau : derniere evolution integree le %s ; rien ecrit" % v["etat_au"])
     else:
-        print("Aucun changement.")
+        print("Aucun fait nouveau : rien a publier.")
+    if lecture:
+        t["derniere_lecture"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        if ecrire:
+            TECHNIQUE.write_text(json.dumps(t, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("Registre technique%s : frontiere de lecture au %s, %d seance(s) lue(s)" % (
+            " ecrit" if ecrire else " (releve, rien ecrit)", t["frontiere"], len(t["seances_lues"])))
     return 0
 
 

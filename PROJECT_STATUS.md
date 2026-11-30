@@ -1,5 +1,35 @@
 # Project Status — stephane-lalut.com
 
+## 2026-11-30 — Veille du PLF : publier seulement ce qui change (décision de l'auteur, « C renforcé »)
+
+- **Constat** : du 10 au 29/11, 16 publications automatiques sur 19 ne changeaient que la date, et 112 des 184
+  phrases en attente de relecture venaient de cette seule veille.
+- **Deux registres** :
+  - `plf_votes.json` (faits, scellé) ne change plus que pour un fait nouveau confirmé. Son `etat_au` est désormais la
+    date de la dernière évolution parlementaire intégrée (`veille_plf.date_evolution`), recalculée par
+    `update_dette_collectivites.py` (garde, témoin `--mutation=etat_lecture`).
+  - `plf_veille.json` (technique, nouveau) : frontière de lecture, séances lues, heure de la dernière lecture.
+- **Workflow** : une lecture sans fait consigne le seul registre technique (`[skip ci]`), sans régénération ni
+  déploiement.
+- **Libellé public** : « dernière évolution parlementaire intégrée » remplace « état au » (pages FR et EN, fiche par
+  commune, encart du dossier, notes des figures, cartes de partage). La date affichée passe du 27/11 (frontière de
+  lecture) au 26/11 (amendement II-64 de la commission du Sénat, dernier fait).
+- **Tournure intemporelle** : la phrase du délai de dépôt des amendements, qui se lisait au présent comme une
+  invitation, est désormais vraie avant comme après l'échéance. Les autres bascules de temps se rapportent à la date
+  affichée.
+- **Péremption** (`data/sources_maj.json`, `plf-2027-etat`) : datée par la frontière de lecture (`plf_veille.json`),
+  comme avant.
+- **Essais** : trois tests de non-régression dans `test_veille_plf.py`, sur le vrai `passer_tout` et des pages du Sénat
+  simulées :
+  - vérification sans fait : registre des faits identique ;
+  - page incomplète : rien ne bouge ;
+  - fait confirmé : fait intégré, date au jour de la séance.
+
+  Témoin positif : remis dans l'ancien comportement, la date suivant la lecture, deux essais échouent.
+- **Figures** : seules les quatre PNG de la figure du projet de loi sont rendues sur le poste (note changée) ; le rendu
+  Windows serre légèrement Inter. Les autres PNG restent celles de l'intégration continue, qui rendra tout au prochain
+  fait.
+
 ## 2026-11-30 — AWP-04 : empreinte matières de la France (Eurostat) ajoutée à la fiche, FR et EN
 
 - Générateur `scripts/update_empreinte_matieres.py` (Eurostat env_ac_mfa, env_ac_rme ; total et MF1 à MF4 ; 2010 à la

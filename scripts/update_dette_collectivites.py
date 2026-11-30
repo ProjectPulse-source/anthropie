@@ -21,7 +21,7 @@ de PROSE sur la page elle-meme (une phrase d'attribution sur 2013-2017 porte ses
 dette ; la somme des mesures du projet de loi n'est jamais un prelevement net) ; versions telephone (-m.svg) et pied
 commun (pied_figure.py) ; langue generee par langue_generee.py pour toute cle nouvelle.
 
-Usage : python scripts/update_dette_collectivites.py [--check] [--mutation=unite|verdict|plf_net|reclassement|plf_ecart|perime|stables|cahors|doublon]
+Usage : python scripts/update_dette_collectivites.py [--check] [--mutation=unite|verdict|plf_net|reclassement|plf_ecart|perime|stables|cahors|doublon|etat_lecture]
   --mutation : temoin positif d'une garde (prose ou donnee) ; la garde DOIT mordre (sortie 1), rien n'est ecrit.
 Histoire : prototype contre-expertise en trois tours de raisonnement et trois de faits (01/10/2026), arbitrages dans
 D:\PRO\.claude\external-audits\ARBITRATIONS\ (ENTRANTE_2026-10-01_Collectivites, PRO-20261001-145721, -152012, -153529).
@@ -654,7 +654,7 @@ def plf_mesures() -> dict:
 
 
 PLF_VOTES = DON / "plf_votes.json"
-PLF_VOTES_SHA = "c45dfdf357b76ace61137fed898ea1ba09e4627808c6547808912f211e8fb8d4"  # 19/11/2026 : commission des finances du Senat (12/11), etat au 19/11
+PLF_VOTES_SHA = "9ff7203a4d0242afb6e60dfe7f358204518dac376c3903dbfc233e15cc50c208"  # 19/11/2026 : commission des finances du Senat (12/11), etat au 19/11
 # Etat du projet au Parlement (22/10/2026, arbitrage de l'auteur, piece 1807_Communes.txt) : chaque resultat est une
 # citation verbatim du compte rendu officiel, retrouvee par sources_collectivites/verifier_plf_votes.py dans le compte
 # rendu archive (empreinte dans plf_votes.json). Mesure -> article qui la porte ; None = credits de seconde partie.
@@ -891,6 +891,18 @@ SEN_COURT = {"supprime": ("supprimé par le Sénat", "deleted by the Senate"), "
              "redige": ("réécrit par le Sénat", "rewritten by the Senate")}
 
 
+def derniere_evolution(v: dict) -> str:
+    """Date de la derniere evolution parlementaire integree (30/11/2026, « C renforce ») : la plus recente des dates des
+    FAITS du registre. Recalculee ici a part de veille_plf.date_evolution, pour verifier `etat_au` (temoin)."""
+    S = v["seances"]
+    faits = ([S[a["seance"]]["date"] for a in v["articles"]] + [c["date"] for c in v.get("commission", [])]
+             + [S[c["seance"]]["date"] for c in v.get("commission_senat", [])]
+             + [S[x["seance"]]["date"] for x in v.get("amendements_senat", [])]
+             + [e.get("date") or S[e["seance"]]["date"] for e in v.get("etapes", [])]
+             + ([v["texte_rejete"]["date"]] if v.get("texte_rejete") else []))
+    return max(faits)
+
+
 def plf_votes(r: dict) -> dict:
     """Ajoute a chaque mesure son etat au Parlement, et les jetons de l'etat du texte. Un article sans entree reste
     « non examiné » (seconde partie) ; l'article 34 doit porter les deux montants de la DGF. Depuis le 19/11/2026, les
@@ -903,6 +915,14 @@ def plf_votes(r: dict) -> dict:
     v = json.loads(brut)
     if v["edition"] != r["plf_edition"]:
         fail("registre des votes : edition %s != projet de loi archive %s" % (v["edition"], r["plf_edition"]))
+    # 30/11/2026 (decision de l'auteur, « C renforce ») : `etat_au`, affiche « derniere evolution parlementaire
+    # integree », est la date du fait le plus recent, jamais une date de lecture (la frontiere de lecture vit dans
+    # plf_veille.json, qui ne fait pas publier). Temoin : --mutation=etat_lecture.
+    if MUTATION == "etat_lecture":
+        v["etat_au"] = "2026-12-31"
+    if v["etat_au"] != derniere_evolution(v):
+        fail("registre des votes : etat_au %s n'est pas la date de la derniere evolution integree (%s)"
+             % (v["etat_au"], derniere_evolution(v)))
     an_arts = [a for a in v["articles"] if v["seances"][a["seance"]].get("assemblee") != "Sénat"]
     arts = {a["article"]: a for a in an_arts}
     cion = {c["article"]: c for c in v.get("commission", []) if c["statut"] == "suppression_adoptee"}
@@ -1132,10 +1152,11 @@ def textes_senat(r: dict, lang: str) -> dict:
                                   "the Senate was due to examine it on %s, with %s") if L else
                                  ("le Sénat doit l'examiner le %s, avec %s" if au < es["rct"] else "le Sénat devait l'examiner le %s, avec %s"))
                                 % (d(es["rct"]), RCT[L]))
-    t["plf_senat_amdt_phrase"] = (("In the Senate, amendments on this mission may be tabled until 11 a.m. on %s." if au < es["amdt"] else
-                                   "In the Senate, amendments on this mission could be tabled until 11 a.m. on %s.") if L else
-                                  ("Au Sénat, les amendements sur cette mission se déposent jusqu'au %s à 11 heures." if au < es["amdt"] else
-                                   "Au Sénat, les amendements sur cette mission pouvaient être déposés jusqu'au %s à 11 heures.")) % d(es["amdt"])
+    # 30/11/2026 (« C renforce ») : tournure sans temps, vraie avant comme apres l'echeance. Les autres bascules de temps
+    # se rapportent a `au`, la date affichee (derniere evolution integree) ; celle-ci se lisait comme une invitation a
+    # deposer, fausse des que le delai expire sans fait nouveau (la page ne se republie plus pour une date).
+    t["plf_senat_amdt_phrase"] = ("In the Senate, deadline for amendments on this mission: 11 a.m. on %s." if L else
+                                  "Au Sénat, date limite de dépôt des amendements sur cette mission : le %s à 11 heures.") % d(es["amdt"])
     # Etat d'un article des « Autres dispositions » (40, 53) : vote de seance, sinon texte initial et proposition de la commission.
     for n in (40, 53):
         x = res.get(str(n))
@@ -2451,9 +2472,9 @@ PLF_TXT = {
                desc="Montants pour {ed} des cinq mesures du projet de loi de finances déposé visant les collectivités, en "
                     "milliards d'euros : {liste}. Leur somme arithmétique, {somme}, ne mesure pas un prélèvement net. "
                     "Barres évidées : articles supprimés ou non adoptés par l'Assemblée nationale le {vote} ; barres "
-                    "pleines : mesures non encore examinées. État au {etat}.",
+                    "pleines : mesures non encore examinées. Dernière évolution parlementaire intégrée : {etat}.",
                src="Projet de loi de finances pour {ed} (n° 3210) et avis n° 2026-5 du Haut Conseil des finances "
-                   "publiques ; état : Assemblée nationale, comptes rendus des séances du {vote}{cion}. État au {etat}.",
+                   "publiques ; état : Assemblée nationale, comptes rendus des séances du {vote}{cion}. Dernière évolution parlementaire intégrée : {etat}.",
                note="Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : "
                     "elle ne mesure pas un prélèvement net. Une disposition supprimée peut être rétablie avant la loi "
                     "définitive.",
@@ -2467,9 +2488,9 @@ PLF_TXT = {
                desc="Amounts for {ed} of the five measures of the draft budget bill as tabled aimed at local authorities, "
                     "in billions of euros: {liste}. Their arithmetic sum, {somme}, does not measure a net levy. Hollow "
                     "bars: articles deleted or not adopted by the National Assembly on {vote}; solid bars: measures not "
-                    "yet examined. Status as at {etat}.",
+                    "yet examined. Latest parliamentary development included: {etat}.",
                src="Draft budget bill for {ed} (no. 3210) and opinion no. 2026-5 of the High Council of Public Finance; "
-                   "status: National Assembly, records of the sittings of {vote}{cion}. Status as at {etat}.",
+                   "status: National Assembly, records of the sittings of {vote}{cion}. Latest parliamentary development included: {etat}.",
                note="Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it "
                     "does not measure a net levy. A deleted provision may be reinstated before the final act.",
                montre="The bill as tabled provided for five measures aimed at local authorities, whose arithmetic sum came "
@@ -2487,10 +2508,10 @@ PLF_TXT_REJET = {
                desc="Montants pour {ed} des cinq principales mesures du projet de loi de finances déposé visant les collectivités, en "
                     "milliards d'euros : {liste}. Leur somme arithmétique, {somme}, ne mesure pas un prélèvement net. "
                     "L'Assemblée nationale {resume} le {vote}, puis a rejeté l'ensemble du texte le {rejet} : les cinq "
-                    "mesures figurent dans le texte transmis au Sénat. État au {etat}.",
+                    "mesures figurent dans le texte transmis au Sénat. Dernière évolution parlementaire intégrée : {etat}.",
                src="Projet de loi de finances pour {ed} (n° 3210) et avis n° 2026-5 du Haut Conseil des finances "
                    "publiques ; état : Assemblée nationale, comptes rendus des séances du {vote} et du {rejet}{cion} ; "
-                   "Sénat, ordre du jour{sen}. État au {etat}.",
+                   "Sénat, ordre du jour{sen}. Dernière évolution parlementaire intégrée : {etat}.",
                note="Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : "
                     "elle ne mesure pas un prélèvement net. Le Sénat peut modifier chaque mesure avant la loi définitive.",
                montre="Le projet déposé prévoyait cinq principales mesures visant les collectivités, dont la somme "
@@ -2503,10 +2524,10 @@ PLF_TXT_REJET = {
                desc="Amounts for {ed} of the five main measures of the draft budget bill as tabled aimed at local authorities, "
                     "in billions of euros: {liste}. Their arithmetic sum, {somme}, does not measure a net levy. The "
                     "National Assembly {resume} on {vote}, then rejected the whole bill on {rejet}: all five measures are "
-                    "in the bill sent to the Senate. Status as at {etat}.",
+                    "in the bill sent to the Senate. Latest parliamentary development included: {etat}.",
                src="Draft budget bill for {ed} (no. 3210) and opinion no. 2026-5 of the High Council of Public Finance; "
                    "status: National Assembly, records of the sittings of {vote} and {rejet}{cion}; Senate, agenda{sen}. "
-                   "Status as at {etat}.",
+                   "Latest parliamentary development included: {etat}.",
                note="Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it "
                     "does not measure a net levy. The Senate may amend each measure before the final act.",
                montre="The bill as tabled provided for five main measures aimed at local authorities, whose arithmetic sum "
@@ -2839,7 +2860,7 @@ def main() -> int:
 def _main() -> int:
     check = "--check" in sys.argv[1:] or MUTATION is not None
     if MUTATION is not None and MUTATION not in MUTATIONS_PROSE and MUTATION not in ("stables", "cahors", "doublon", "contre_epreuve",
-                                                                                    "senat_coherence"):
+                                                                                    "senat_coherence", "etat_lecture"):
         fail("mutation inconnue : %s" % MUTATION)
     if MUTATION == "senat_coherence":
         temoin_coherence_senat()

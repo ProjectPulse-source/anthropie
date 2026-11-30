@@ -145,6 +145,61 @@ def main():
             "<p>M. le président. En conséquence, l&#8217;article&#160;35 est supprimé.</p><p>(À suivre)</p></div>"
             "<!-- END cri --></body></html>")
     ok(r["articles"] == [] and any("hors de tout point" in b for b in r["bloquants"]), "Senat : article suivi sans intitule -> blocage")
+
+    # ------------------------------------------------ Non-regression « C renforce » (30/11/2026) : publier ce qui change
+    # Le vrai passer_tout (Assemblee et Senat) sur le vrai registre des faits, reseau simule : index du mois (seances du
+    # 26 au 28/11/2026), page de la seance du 28/11, jeu des amendements vide, aucune seance de l'Assemblee.
+    import copy
+    import datetime as dt_
+    import json
+    reg = json.loads((Path(__file__).parent / "plf_votes.json").read_text(encoding="utf-8"))
+    ok(35 in V.suivis(reg), "C renforce : l'article 35 est suivi (premisse des essais)")
+    idx = "".join(('<li><a class=\'link\' href="s202611%02d/st202611%02d000.html">\n%d novembre 2026 (séance n°&nbsp;%d) </a>'
+                   "<ul class='list-links'>\n<li><a href='s202611%02d/s202611%02d_mono.html'>une page</a></li>\n</ul>")
+                  % (j, j, j, n, j, j) for j, n in ((26, 28), (27, 29), (28, 30)))
+    signe = ["<p>(La séance est levée à vingt-trois heures.)</p>", "<p>Pour le Directeur des comptes rendus du Sénat,</p>",
+             "<p>le Chef de publication</p>"]
+
+    def seance(*points, fin=signe):
+        h = page(*points).replace("Séance du 25 novembre 2026", "Séance du 28 novembre 2026")
+        return h.replace("</div><!-- END cri -->", "\n".join(fin) + "</div><!-- END cri -->")
+
+    def veille(html_):
+        """(fait, registre des faits apres, registre technique apres) ; le registre d'origine n'est jamais touche."""
+        def lire(url):
+            if url.endswith("/s202611.html"):
+                return idx.encode("utf-8")
+            if url.endswith("/s20261128_mono.html"):
+                return html_.encode("utf-8")
+            if url.endswith(".csv"):
+                return ("sep=\nNature \tNuméro \tSubdivision \tAlinéa\tAuteur \tAu nom de \tDate de dépôt \tDispositif \tObjet \t"
+                        "Sort \tDate de saisie du sort \tUrl amendement \tFiche Sénateur\n").encode("cp1252")
+            if url == V.LISTE:
+                return b""
+            raise OSError("adresse non simulee : %s" % url)
+        v, t = copy.deepcopy(reg), {"frontiere": "2026-11-27", "seances_lues": ["SENAT-2026-11-26", "SENAT-2026-11-27"]}
+        reel, V.lire_url = V.lire_url, lire
+        try:
+            fait, _ = V.passer_tout(v, t, False, dt_.date(2026, 11, 29))
+        finally:
+            V.lire_url = reel
+        return fait, v, t
+
+    vote35 = art(35) + ["<p>Mme la présidente. Je mets aux voix l&#8217;article&#160;35.</p>", PAR % "&#160;35"]
+    # 1. Verification sans fait nouveau : seance lue (article non suivi), registre des faits identique, rien a publier.
+    fait, v, t = veille(seance((LF, art(12) + ["<p>Je mets aux voix l&#8217;article&#160;12.</p>", PAR % "&#160;12"])))
+    ok(not fait and v == reg and t["frontiere"] == "2026-11-28" and "SENAT-2026-11-28" in t["seances_lues"],
+       "C renforce : verification sans fait -> registre des faits identique, lecture consignee au registre technique")
+    # 2. Source incomplete (publiee par morceaux) : ni fait, ni lecture ; rien ne bouge.
+    fait, v, t = veille(seance((LF, vote35), fin=["<p>(À suivre)</p>"]))
+    ok(not fait and v == reg and t == {"frontiere": "2026-11-27", "seances_lues": ["SENAT-2026-11-26", "SENAT-2026-11-27"]},
+       "C renforce : source incomplete -> etat et lecture inchanges")
+    # 3. Fait confirme : vote integre avec sa citation, derniere evolution au jour de la seance, publication.
+    fait, v, t = veille(seance((LF, vote35)))
+    nouveaux = [a for a in v["articles"] if a["seance"] == "SENAT-2026-11-28"]
+    ok(fait and [(a["article"], a["statut"]) for a in nouveaux] == [(35, "adopte")] and v["etat_au"] == "2026-11-28"
+       and v["etat_au"] == V.date_evolution(v) and t["frontiere"] == "2026-11-28",
+       "C renforce : fait confirme -> registre des faits change, derniere evolution integree au 28/11")
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 

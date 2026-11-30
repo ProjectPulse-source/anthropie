@@ -6,6 +6,9 @@ name: Veille du projet de loi de finances (etat au Parlement)
 # amendements de la commission), integre seul tout resultat ecrit dans la formule officielle pour un article suivi
 # (citation verbatim, texte du compte rendu archive dans le depot et relu par verifier_plf_votes.py), regenere les pages
 # collectivites et Budget 2027 et publie. Le reste devient un ticket.
+# Publier seulement ce qui change (decision de l'auteur du 30/11/2026, « C renforce ») : un fait nouveau confirme
+# change plf_votes.json (registre des faits) et seul il fait regenerer et publier ; une lecture sans fait ne change que
+# plf_veille.json (registre technique : frontiere de lecture, seances lues), consigne seul, sans regenerer ni deployer.
 # Condition de mort : veille_plf.py ne fait plus rien quand plf_votes.json porte "termine": true (loi de finances
 # promulguee) ; ce fichier se retire dans le meme commit que ce drapeau.
 
@@ -47,13 +50,18 @@ jobs:
       - name: Lire les seances nouvelles et integrer les resultats sans ambiguite
         run: python3 scripts/sources_collectivites/veille_plf.py integrer | tee "${{ runner.temp }}/veille.txt"
 
-      - name: Detecter un changement du registre
+      - name: Detecter un fait nouveau (registre des faits) ou une lecture nouvelle (registre technique)
         id: diff
         run: |
           if git diff --quiet -- scripts/sources_collectivites/plf_votes.json; then
-            echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Registre inchange."
+            echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Aucun fait nouveau : rien n'est publie."
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"; git diff --stat
+          fi
+          if git diff --quiet -- scripts/sources_collectivites/plf_veille.json; then
+            echo "lecture=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "lecture=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Relire les citations, sceller le registre, regenerer les pages
@@ -90,10 +98,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/sources_collectivites/plf_votes.json scripts/sources_collectivites/comptes_rendus \
+          git add scripts/sources_collectivites/plf_votes.json scripts/sources_collectivites/plf_veille.json scripts/sources_collectivites/comptes_rendus \
                   scripts/update_dette_collectivites.py data/dette_collectivites.json data/figures_collectivites.json data/figures_plf_communes.json static/dette_collectivites.json static/dette_collectivites.csv data/dates_affichage.json \
                   'static/img/collectivites-*' 'static/images/og-collectivites*' 'static/images/vig-collectivites*' 'static/images/og-budget-2027-commune*' 'static/images/vig-budget-2027-commune*'
-          git commit -m "data(plf): etat du projet de loi de finances au $(python3 -c "import json;print(json.load(open('scripts/sources_collectivites/plf_votes.json'))['etat_au'])") (veille automatique)"
+          git commit -m "data(plf): evolution parlementaire du $(python3 -c "import json;print(json.load(open('scripts/sources_collectivites/plf_votes.json'))['etat_au'])") integree (veille automatique)"
           pushed=0
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then pushed=1; break; fi
@@ -102,6 +110,21 @@ jobs:
           done
           if [ "$pushed" = 0 ]; then echo "::error::Push impossible -- etat NON publie"; exit 1; fi
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Consigner la lecture sans fait nouveau (registre technique seul, ni regeneration ni deploiement)
+        if: steps.diff.outputs.changed == 'false' && steps.diff.outputs.lecture == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/sources_collectivites/plf_veille.json
+          git commit -m "chore(plf): lecture sans fait nouveau, frontiere au $(python3 -c "import json;print(json.load(open('scripts/sources_collectivites/plf_veille.json'))['frontiere'])") [skip ci]"
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then pushed=1; break; fi
+            git pull --rebase origin main || true
+            sleep $((attempt * 5))
+          done
+          if [ "$pushed" = 0 ]; then echo "::error::Push impossible -- registre technique non consigne"; exit 1; fi
 
       - name: Un ticket par fait a qualifier a la main
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0

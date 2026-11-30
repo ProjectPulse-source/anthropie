@@ -34,7 +34,7 @@ faq:
   - question: "Quels chiffres ma commune peut-elle vérifier dès maintenant ?"
     answer: "Ses propres comptes, pas des montants pour 2027 : les sommes qu'elle a mises en réserve au DILICO en 2025, notifiées par arrêté (les communes n'y contribuent pas en 2026) ; le FCTVA qu'elle perçoit et l'année des dépenses sur laquelle il porte ; ses recettes réelles de fonctionnement de 2024, exercice qui servirait d'assiette à la contribution progressive si elle était adoptée."
   - question: "Quand ma commune connaîtra-t-elle ses montants pour 2027 ?"
-    answer: "Après le vote définitif de la loi de finances : le préfet communique alors le montant de chacune des dotations de la DGF, et les mesures nouvelles passent par leurs arrêtés ou décrets. Prochaine étape au {coll.plf_etat_au} : {coll.plf_etape_suivante}."
+    answer: "Après le vote définitif de la loi de finances : le préfet communique alors le montant de chacune des dotations de la DGF, et les mesures nouvelles passent par leurs arrêtés ou décrets. Prochaine étape, à la dernière évolution parlementaire intégrée ({coll.plf_etat_au}) : {coll.plf_etape_suivante}."
 dataset:  # JSON-LD Dataset (partials/schema-dataset-page.html) ; jetons résolus au build
   jeu: "dette_collectivites"
   nom: "Projet de loi de finances pour {coll.plf_edition} : mesures visant les collectivités et état du texte au Parlement"
@@ -74,7 +74,7 @@ dossier_dette_role_en: "draft budget bill, state of the text"
 
 ## L'essentiel pour votre commune {#essentiel}
 
-*État du projet de loi de finances pour {{< coll-val "plf_edition" >}} au {{< coll-val "plf_etat_au" >}}&nbsp;: aucune mesure n'est définitivement acquise ni définitivement écartée. Cette page est révisée à chaque étape qui modifie ces mesures.*
+*Projet de loi de finances pour {{< coll-val "plf_edition" >}}, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: aucune mesure n'est définitivement acquise ni définitivement écartée. Cette page est révisée à chaque étape qui modifie ces mesures.*
 
 {{< faq-visible colonnes="2" >}}
 
@@ -94,7 +94,7 @@ Prochaine échéance&nbsp;: {{< coll-val "plf_etape_suivante" >}}. Chaque ligne 
 
 ## Budget 2027&nbsp;: ce qui pourrait changer pour votre commune {#fiche .fiche-commune__titre data-etiquette="La fiche de votre commune"}
 
-Les chiffres officiels de la commune et le statut, provisoire, de chaque mesure au {{< coll-val "plf_etat_au" >}}. Une fiche pour préparer le budget 2027 et, s'il y a lieu, le débat d'orientation budgétaire.
+Les chiffres officiels de la commune et le statut, provisoire, de chaque mesure à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}}). Une fiche pour préparer le budget 2027 et, s'il y a lieu, le débat d'orientation budgétaire.
 
 {{< fiche-commune >}}
 
@@ -129,7 +129,7 @@ Cette somme décrivait le projet déposé&nbsp;; elle ne mesurait pas un prélè
 
 **Ce que prévoyait le projet.** Une contribution de {{< coll-val "plf_cpeb" >}}&nbsp;milliards d'euros pour {{< coll-val "plf_edition" >}}, due selon l'exposé des motifs par {{< coll-val "plf_cpeb_communes_pct" >}}&nbsp;% des communes et par les intercommunalités, à un taux de 0,5&nbsp;% à 3&nbsp;% des recettes réelles de fonctionnement de 2024, retraitées, et prélevée chaque mois sur les douzièmes de fiscalité&nbsp;: un effet de trésorerie dès la notification. Un fonds de soutien de 50&nbsp;millions d'euros était prévu pour les communes contributrices en difficulté (article 87), dont le texte déposé renvoie encore à un «&nbsp;article X&nbsp;»&nbsp;: une référence non finalisée, et un fonds qui dépend du sort de la contribution.
 
-**Où en est le texte.** État au {{< coll-val "plf_etat_au" >}}&nbsp;: {{< coll-val "plf_etat_cpeb" >}}. Si elle était adoptée, le montant de chaque collectivité serait fixé par un arrêté publié au Journal officiel. {{< coll-val "plf_cs_cpeb" >}}
+**Où en est le texte**, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: {{< coll-val "plf_etat_cpeb" >}}. Si elle était adoptée, le montant de chaque collectivité serait fixé par un arrêté publié au Journal officiel. {{< coll-val "plf_cs_cpeb" >}}
 
 **Ce que cela signifie pour une commune.** Rien n'est dû en l'état du texte. La commune et son intercommunalité étaient visées par deux contributions distinctes&nbsp;; ce que celle de l'intercommunalité ferait peser sur ses membres dépendrait de leurs relations financières, que le texte ne règle pas.
 
@@ -149,7 +149,7 @@ Les communes sont classées selon un indice qui pondère à 75&nbsp;% leur poten
 
 **Ce que prévoyait le projet.** Pour les attributions versées à compter du 1er&nbsp;janvier {{< coll-val "plf_edition" >}}, un taux ramené de 16,404&nbsp;% à 11,404&nbsp;%, soit {{< coll-val "plf_fctva_pts" >}}&nbsp;points de moins, sauf pour les dépenses liées à la transition écologique et à la voirie, maintenues à 16,404&nbsp;%, et un rendement de {{< coll-val "plf_fctva" >}}&nbsp;milliards d'euros. La liste des comptes ouvrant droit au taux maintenu relevait d'un arrêté à venir.
 
-**Où en est le texte.** État au {{< coll-val "plf_etat_au" >}}&nbsp;: {{< coll-val "plf_etat_fctva" >}}. Si la mesure était adoptée, l'arrêté fixant les comptes au taux maintenu dirait quelles dépenses en bénéficient. {{< coll-val "plf_cs_fctva" >}}
+**Où en est le texte**, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: {{< coll-val "plf_etat_fctva" >}}. Si la mesure était adoptée, l'arrêté fixant les comptes au taux maintenu dirait quelles dépenses en bénéficient. {{< coll-val "plf_cs_fctva" >}}
 
 **Ce que cela signifie pour une commune.** La mesure portait sur les **attributions versées**, pas sur les dépenses engagées. Selon l'article L.&nbsp;1615-6 du code, les attributions d'une commune au régime de droit commun portent sur les dépenses de l'avant-dernière année&nbsp;: en {{< coll-val "plf_edition" >}}, celles de 2025, déjà réalisées sous l'ancien taux. Pour certaines communes, elles portent sur les dépenses de l'année précédente&nbsp;; pour les communes nouvelles, sur celles de l'année en cours.
 
@@ -186,7 +186,7 @@ Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une p
 | Chaque année, selon le projet déposé | 36&nbsp;000&nbsp;€ de 2027 à 2031 | 54&nbsp;000&nbsp;€ de 2027 à 2031 |
 | Total reçu | 270&nbsp;000&nbsp;€ dans les deux cas | 270&nbsp;000&nbsp;€ dans les deux cas |
 
-**Où en est le texte.** État au {{< coll-val "plf_etat_au" >}}&nbsp;: {{< coll-val "plf_etat_dilico" >}}. {{< coll-val "plf_senat_dilico_phrases" >}} L'exposé des motifs annonce un arrêté unique de reversement.
+**Où en est le texte**, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: {{< coll-val "plf_etat_dilico" >}}. {{< coll-val "plf_senat_dilico_phrases" >}} L'exposé des motifs annonce un arrêté unique de reversement.
 
 **Le report, commune par commune.** Le même calcul, appliqué aux montants des arrêtés publiés, donne l'écart de 2027 entre le droit actuel et le projet, détaillé par commune, département et circonscription dans un tableur, avec la méthode, les limites et un lien vers la fiche de chaque commune&nbsp;: [télécharger le fichier Excel](/dilico_article84_communes.xlsx) (268&nbsp;Ko, calculs du 23&nbsp;octobre 2026).
 
@@ -202,7 +202,7 @@ Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une p
 
 **Ce que prévoyait le projet.** Pour les fractions de TVA versées en remplacement d'impôts supprimés (articles 16 de la loi de finances pour 2020 et 55 de celle pour 2023), une progression annuelle diminuée de l'inflation hors tabac de l'année précédente, sans que cette réduction puisse faire baisser le montant d'une année sur l'autre. Le Haut Conseil des finances publiques chiffrait l'écrêtement à {{< coll-val "plf_tva" >}}&nbsp;milliard d'euros pour l'ensemble des bénéficiaires.
 
-**Où en est le texte.** État au {{< coll-val "plf_etat_au" >}}&nbsp;: {{< coll-val "plf_etat_tva" >}}. À l'Assemblée, les amendements qui supprimaient l'article avaient d'abord été rejetés&nbsp;; c'est l'article amendé qui n'avait pas été adopté. {{< coll-val "plf_cs_tva" >}}
+**Où en est le texte**, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: {{< coll-val "plf_etat_tva" >}}. À l'Assemblée, les amendements qui supprimaient l'article avaient d'abord été rejetés&nbsp;; c'est l'article amendé qui n'avait pas été adopté. {{< coll-val "plf_cs_tva" >}}
 
 **Ce que cela signifie pour une commune.** Seules sont concernées les collectivités qui perçoivent une telle fraction&nbsp;; si c'est l'intercommunalité, l'effet sur la commune passerait par leurs relations financières.
 

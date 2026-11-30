@@ -78,7 +78,7 @@ dossier_dette_role_en: "debt, grants, local investment"
 
 <div class="encadre">
 
-**Projet de loi de finances pour {{< coll-val "plf_edition" >}}, état au {{< coll-val "plf_etat_au" >}}.** L'Assemblée nationale a rejeté la première partie du texte le {{< coll-val "plf_rejet_date" >}}, ce qui emporte l'ensemble&nbsp;; ses votes sur les articles tombent avec lui&nbsp;: le {{< coll-val "plf_vote_date" >}}, l'Assemblée {{< coll-val "plf_vote_resume" >}}, et avait porté la DGF pour {{< coll-val "plf_edition" >}} à {{< coll-val "plf_dgf_an" >}}&nbsp;milliards d'euros. La procédure n'est pas achevée&nbsp;: {{< coll-val "plf_etape_suivante" >}}. {{< coll-val "plf_senat_bilan" >}} Les montants du projet déposé restent présentés plus bas comme le cadrage initial du débat → [mesures et état du texte](#projet-de-loi-de-finances). Ce que cela change pour une commune, mesure par mesure&nbsp;: [Budget 2027&nbsp;: que sait-on réellement pour votre commune&nbsp;?](/budget-2027-votre-commune/)
+**Projet de loi de finances pour {{< coll-val "plf_edition" >}}, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}}).** L'Assemblée nationale a rejeté la première partie du texte le {{< coll-val "plf_rejet_date" >}}, ce qui emporte l'ensemble&nbsp;; ses votes sur les articles tombent avec lui&nbsp;: le {{< coll-val "plf_vote_date" >}}, l'Assemblée {{< coll-val "plf_vote_resume" >}}, et avait porté la DGF pour {{< coll-val "plf_edition" >}} à {{< coll-val "plf_dgf_an" >}}&nbsp;milliards d'euros. La procédure n'est pas achevée&nbsp;: {{< coll-val "plf_etape_suivante" >}}. {{< coll-val "plf_senat_bilan" >}} Les montants du projet déposé restent présentés plus bas comme le cadrage initial du débat → [mesures et état du texte](#projet-de-loi-de-finances). Ce que cela change pour une commune, mesure par mesure&nbsp;: [Budget 2027&nbsp;: que sait-on réellement pour votre commune&nbsp;?](/budget-2027-votre-commune/)
 
 </div>
 
@@ -254,7 +254,7 @@ Le sous-secteur des administrations d'États fédérés (S1312) n'existe, dans l
 
 ## Que demande le projet de loi de finances aux collectivités&nbsp;? {#projet-de-loi-de-finances}
 
-*État du texte au {{< coll-val "plf_etat_au" >}}&nbsp;: projet de loi de finances pour {{< coll-val "plf_edition" >}}, déposé le {{< coll-val "plf_depot" >}}, rejeté par l'Assemblée nationale le {{< coll-val "plf_rejet_date" >}}&nbsp;; le {{< coll-val "plf_vote_date" >}}, celle-ci {{< coll-val "plf_vote_resume" >}}, votes tombés avec le texte. La procédure n'est pas achevée&nbsp;: {{< coll-val "plf_etape_suivante" >}}. Le Sénat peut modifier chaque mesure d'ici la loi définitive. Les montants ci-dessous sont ceux du projet déposé&nbsp;: le cadrage initial du débat, pas le bilan du texte en discussion.*
+*Où en est le texte, à la dernière évolution parlementaire intégrée ({{< coll-val "plf_etat_au" >}})&nbsp;: projet de loi de finances pour {{< coll-val "plf_edition" >}}, déposé le {{< coll-val "plf_depot" >}}, rejeté par l'Assemblée nationale le {{< coll-val "plf_rejet_date" >}}&nbsp;; le {{< coll-val "plf_vote_date" >}}, celle-ci {{< coll-val "plf_vote_resume" >}}, votes tombés avec le texte. La procédure n'est pas achevée&nbsp;: {{< coll-val "plf_etape_suivante" >}}. Le Sénat peut modifier chaque mesure d'ici la loi définitive. Les montants ci-dessous sont ceux du projet déposé&nbsp;: le cadrage initial du débat, pas le bilan du texte en discussion.*
 
 {{< coll-tableau "plf" >}}
 

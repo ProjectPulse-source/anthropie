@@ -32,7 +32,7 @@
   var T = {
     fr: {
       nd: 'non disponible', pop: 'habitants', aucune: 'sans intercommunalité à fiscalité propre publiée', insee: 'code Insee',
-      sous: function (a) { return 'Statuts au ' + etat + ', provisoires' + NB + ': la procédure parlementaire continue · comptes de la commune ' + a; },
+      sous: function (a) { return 'Statuts provisoires à la dernière évolution parlementaire intégrée (' + etat + ')' + NB + ': la procédure parlementaire continue · comptes de la commune ' + a; },
       et: ' et ',
       n1: '01 — La réponse', n2: '02 — Principales mesures examinées et leur statut', n3: '03 — Comprendre la conséquence',
       n4: function (n, a) { return n + ' — Situation financière (comptes ' + a + ')'; },
@@ -124,7 +124,7 @@
     },
     en: {
       nd: 'not available', pop: 'inhabitants', aucune: 'no inter-municipal body with own tax published', insee: 'INSEE code',
-      sous: function (a) { return 'Statuses as of ' + etat + ', provisional: the parliamentary procedure continues · municipal accounts ' + a; },
+      sous: function (a) { return 'Provisional statuses as of the latest parliamentary development included (' + etat + '): the parliamentary procedure continues · municipal accounts ' + a; },
       et: ' and ',
       n1: '01 — The answer', n2: '02 — Main measures examined and their status', n3: '03 — Understanding the consequence',
       n4: function (n, a) { return n + ' — Financial position (' + a + ' accounts)'; },
