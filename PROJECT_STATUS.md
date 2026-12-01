@@ -1,5 +1,32 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-01 — Projet de loi de finances : relevé des tournures (étape 3) et vérification contradictoire technique
+
+- **Relevé** des 60 jetons du projet de loi de finances et de leurs gardes : 21 lacunes, dont 7 graves. Gravité 1
+  corrigée : phrases sans temps (« inscrit à l'ordre du jour du Sénat du… », « le Sénat est saisi du montant
+  initial ») ; calendrier, « Où en est le texte », fiche par commune et note du tableau ancrés à la dernière évolution
+  parlementaire intégrée ; promesse de révision exacte ; arrêt de la régénération sur une étape non prévue (vote du Sénat
+  sur l'ensemble, procédure terminée) ou sur un vote de l'Assemblée postérieur au rejet ; calendrier du Sénat confronté,
+  champ par champ, à l'objet de sa séance dans l'ordre du jour archivé.
+- **Vérification contradictoire en lecture seule** (31 constats, arbitrés hors dépôt). Corrigés, chacun avec un essai vu
+  échouer avant correction :
+  - ordre des séances (une séance bloquée arrête la lecture ; la décision la plus récente l'emporte) ;
+  - citation d'orateur prise pour une décision ;
+  - plage d'articles votée en bloc ;
+  - article modifié ou réécrit, sur les pages et dans la fiche (montants rattachés au projet déposé) ;
+  - sort d'amendement lu avant le vote de l'article ; amendement modifié au scrutin public ;
+  - nouvelle lecture après rejet ;
+  - crédits de la mission (ticket).
+- **Workflow de la veille** : `pipefail` (sous `bash -e`, un plantage dans `| tee` passait pour un succès) ; rebase en
+  conflit -> échec, et commit vérifié sur `main` ; tickets émis même après l'échec d'une étape ; les sept témoins du
+  générateur rejoués à chaque passage (critère : ARRET, ni « controle ABSENT » ni « mutation inconnue »).
+- **Production** : du 30/11 au soir jusqu'à la poussée de ces correctifs, la veille a planté en silence sur la séance de
+  l'Assemblée du 30/11 (`TypeError`, introduit par « C renforcé »). Les pages sont restées datées du 26/11, sans phrase
+  fausse.
+- **Restent ouverts** : frontière de lecture par chambre ; trous de numérotation des séances ; redéploiement d'un fait
+  déjà commité ; tolérance de relecture (`%s` absorbe l'objet d'un statut) ; empreinte d'instantané abîmée ; titres de
+  ticket communs.
+
 ## 2026-12-01 — Extraits « voix » des fiches livres : Promesses remplacé, quatre raccords (`81849ebc`, `bbe187e9`)
 
 - Promesses (demande de l'auteur) : la scène du médecin (ch. 1) cède la place à la scène d'ouverture (« Un soir de
