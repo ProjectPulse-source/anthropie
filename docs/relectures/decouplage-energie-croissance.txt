@@ -1,9 +1,9 @@
-# relu le 2026-11-30 ; texte servi de /decouplage-energie-croissance/ ; empreinte 33213d19a5a4a41e (241 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-01 ; texte servi de /decouplage-energie-croissance/ ; empreinte 38783dff2cc5b621 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’économie mondiale se découple-t-elle de l’énergie ?
 Pour chaque unité de richesse produite, mesurée par le PIB en parité de pouvoir d’achat, l’économie mondiale consomme moins d’énergie : 28,5 % de moins en 2024 qu’en 2000.
 Mais ce PIB a augmenté de 121 %, et la consommation d’énergie de 58 % sur la même période : le découplage est relatif, il n’est pas absolu.
-Page mise à jour le 30 novembre 2026
+Page mise à jour le 1er décembre 2026
 +58 % de consommation d’énergie primaire dans le monde, de 2000 à 2024, selon l’EIA, pendant que le PIB augmentait de 121 % en parité de pouvoir d’achat, à prix constants : un découplage relatif, pas absolu.
 −28,5 % d’intensité énergétique mondiale (énergie consommée par unité de PIB) de 2000 à 2024, avec un PIB en parité de pouvoir d’achat à prix constants, selon l’EIA.
 −18 % de consommation d’énergie primaire dans l’Union européenne à 27, sur son territoire, de 2000 à 2024 selon l’EIA (−15 % selon Eurostat), pendant que le PIB augmentait de 43 % en parité de pouvoir d’achat, à prix constants.
@@ -104,6 +104,10 @@ Sur le constat, nos chiffres concordent avec le leur : de 1971 à 2018, écriven
 Sur l’explication, cette page ne teste pas la leur.
 Les mêmes auteurs soulignent qu’une amélioration de l’efficacité, mesurée d’une façon ou à un niveau, n’entraîne pas nécessairement une amélioration mesurée d’une autre façon ou à un autre niveau.
 Une intensité énergétique agrégée ne mesure donc pas l’efficacité, et aucun taux de rebond ne se déduit d’une décomposition comme celle-ci.
+Le résultat dépend aussi de l’édition des données de PIB.
+Gregor Semieniuk, économiste à l’université du Massachusetts à Amherst, a comparé en 2024 dix éditions successives des indicateurs mondiaux de l’Agence internationale de l’énergie, de 2013 à 2023 : d’une édition à l’autre, la baisse annuelle de l’intensité énergétique mondiale de 1971 à 2010 va de 0,76 % à 0,94 % avec un PIB aux taux de change de marché, et de 1,08 % à 1,21 % en parité de pouvoir d’achat.
+La consommation d’énergie, elle, change peu d’une édition à l’autre : c’est la révision du PIB qui déplace le résultat.
+Cette page fait varier la conversion du PIB sur une seule édition des séries de l’EIA ; elle ne teste pas la sensibilité à l’édition, et le rapport entre l’effet de l’intensité et celui de la population, qui s’inverse aux taux de change de marché, pourrait y être sensible.
 Ce que ces données ne disent pas
 Une décomposition, pas une cause.
 Les trois effets ont pour somme exacte la variation de la consommation ; ils n’en attribuent aucune part à une cause.
@@ -115,7 +119,7 @@ Si on la comptait comme le combustible fossile qu’elle remplace (méthode dite
 Le territoire, pas l’empreinte.
 L’énergie incorporée dans les biens importés n’est pas comptée : c’est une limite de la comparaison avec l’Union européenne.
 Un PIB en parité de pouvoir d’achat.
-Il dépend d’une année de base et de révisions ; le PIB à prix constants de l’EIA est confronté à celui de la Banque mondiale à chaque mise à jour, et la variante aux taux de change de marché est donnée plus haut.
+Il dépend d’une année de base et de révisions, donc de l’édition des données (voir la confrontation à la recherche) ; le PIB à prix constants de l’EIA est confronté à celui de la Banque mondiale à chaque mise à jour, et la variante aux taux de change de marché est donnée plus haut.
 Une méthode de décomposition.
 Les effets sont ceux de l’indice de Divisia à moyenne logarithmique (LMDI) ; une autre méthode de décomposition n’a pas été essayée.
 Un agrégat mondial.
@@ -154,12 +158,15 @@ EIA (U.S.
 Energy Information Administration), données internationales, fichier groupé INTL.zip lu par script : consommation totale d’énergie, PIB en parité de pouvoir d’achat, population.
 Convention de mesure relevée dans le même fichier (production d’électricité et consommation d’énergie primaire hydraulique, éolienne, solaire et nucléaire).
 Calculs de l’auteur : décomposition par l’indice de Divisia à moyenne logarithmique (LMDI).
+Ces séries sont révisées d’une édition à l’autre : la page lit leur dernière mise à jour par l’EIA à la date du relevé (« Données mises à jour le », dans le bloc « Réutiliser cette page »), et le fichier JSON donne la date de cette mise à jour (champ eia_mis_a_jour).
 Energy Institute, Statistical Review of World Energy, édition 2026, offre totale d’énergie (méthode du contenu physique), lue dans le jeu de données d’Our World in Data (owid_energy) ; le total mondial de 2024 est confronté à celui que publie le rapport de l’édition 2026 (592,18 exajoules), valeur transcrite du rapport.
 Banque mondiale, PIB à prix constants en parité de pouvoir d’achat et aux taux de change de marché, et population.
 Eurostat, bilans énergétiques complets, consommation d’énergie primaire (indicateur de la directive sur l’efficacité énergétique), Union européenne à 27, depuis 1990.
 Paul E.
 Brockway, Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun et Victor Court, « Energy efficiency and economy-wide rebound effects : A review of the evidence and its implications », Renewable and Sustainable Energy Reviews, vol.
 141, 2021, doi:10.1016/j.rser.2021.110781, lu dans sa version en accès libre.
+Gregor Semieniuk, « Inconsistent definitions of GDP : Implications for estimates of decoupling », Ecological Economics, vol.
+215, 2024, article 108000, doi:10.1016/j.ecolecon.2023.108000, tableau 2 (ratios 2010/1971 et taux annuels de l’intensité énergétique mondiale, éditions 2013 à 2023 des indicateurs de l’Agence internationale de l’énergie), valeurs transcrites de l’article.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.

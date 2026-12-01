@@ -1,9 +1,9 @@
-# relu le 2026-11-30 ; texte servi de /en/decoupling-energy-growth/ ; empreinte 31e9cbe96d2f0d91 (238 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-01 ; texte servi de /en/decoupling-energy-growth/ ; empreinte ffc77556cc01b299 (245 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is the world economy decoupling from energy?
 For each unit of output, measured by GDP at purchasing power parity, the world economy uses less energy: 28.5% less in 2024 than in 2000.
 But over the same period, that GDP rose by 121%, and energy consumption by 58%: the decoupling is relative, not absolute.
-Page updated 30 November 2026
+Page updated 1 December 2026
 +58% in world primary energy consumption from 2000 to 2024 according to the EIA, with GDP up 121% at purchasing power parity in constant prices: the decoupling is relative, not absolute.
 −28.5% in world energy intensity (energy used per unit of GDP) from 2000 to 2024, with GDP at purchasing power parity in constant prices, according to the EIA.
 −18% in primary energy consumption within the EU-27 from 2000 to 2024 according to the EIA (−15% according to Eurostat), with GDP up 43% at purchasing power parity in constant prices.
@@ -104,6 +104,10 @@ On what is observed, our figures agree with theirs: from 1971 to 2018, they writ
 On the explanation, this page does not test theirs.
 The same authors stress that an improvement in efficiency, measured in one way or at one level, does not necessarily bring an improvement measured in another way or at another level.
 An aggregate energy intensity therefore does not measure efficiency, and no rebound rate can be derived from a decomposition like this one.
+The result also depends on the vintage of the GDP data.
+In 2024, Gregor Semieniuk, an economist at the University of Massachusetts Amherst, compared ten successive vintages of the International Energy Agency’s world indicators, from 2013 to 2023: from one vintage to the next, the annual fall in world energy intensity from 1971 to 2010 ranges from 0.76% to 0.94% with GDP at market exchange rates, and from 1.08% to 1.21% at purchasing power parity.
+Energy consumption changes little from one vintage to another: it is the revision of GDP that shifts the result.
+This page varies the GDP conversion on a single vintage of the EIA series; it does not test sensitivity to the vintage, and the balance between the intensity effect and the population effect, which reverses at market exchange rates, could be sensitive to it.
 What these data do not say
 A decomposition, not a cause.
 The three effects add up exactly to the change in consumption; they attribute no part of it to a cause.
@@ -115,7 +119,7 @@ If it were counted as the fossil fuel it replaces (known as the substitution met
 Territory, not footprint.
 Energy embodied in imported goods is not counted: this is one limitation of the comparison with the European Union.
 GDP at purchasing power parity.
-It depends on a base year and on revisions; the EIA’s constant-price GDP is checked against the World Bank’s at each update, and the variant at market exchange rates is given above.
+It depends on a base year and on revisions, hence on the vintage of the data (see the comparison with research); the EIA’s constant-price GDP is checked against the World Bank’s at each update, and the variant at market exchange rates is given above.
 One decomposition method.
 The effects are those of the logarithmic mean Divisia index (LMDI); no other decomposition method has been tried.
 A world aggregate.
@@ -151,12 +155,15 @@ EIA (U.S.
 Energy Information Administration), international data, bulk file INTL.zip read by script: total energy consumption, GDP at purchasing power parity, population.
 Measurement convention read from the same file (hydro, wind, solar and nuclear electricity generation and primary energy consumption).
 Author’s calculations: logarithmic mean Divisia index (LMDI) decomposition.
+These series are revised from one vintage to the next: the page reads their latest EIA update at the date of retrieval (“Data last updated”, in the “Reuse this page” box), and the JSON file gives the date of that update (field eia_mis_a_jour).
 Energy Institute, Statistical Review of World Energy, 2026 edition, total energy supply (physical energy content method), read from Our World in Data’s dataset (owid_energy); the 2024 world total is checked against the one published in the report of the 2026 edition (592.18 exajoules), a value transcribed from the report.
 World Bank, GDP in constant prices at purchasing power parity and at market exchange rates, and population.
 Eurostat, complete energy balances, primary energy consumption (Energy Efficiency Directive indicator), EU-27, from 1990.
 Paul E.
 Brockway, Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun and Victor Court, “Energy efficiency and economy-wide rebound effects: A review of the evidence and its implications”, Renewable and Sustainable Energy Reviews, vol.
 141, 2021, doi:10.1016/j.rser.2021.110781, read in its open-access version.
+Gregor Semieniuk, “Inconsistent definitions of GDP: Implications for estimates of decoupling”, Ecological Economics, vol.
+215, 2024, article 108000, doi:10.1016/j.ecolecon.2023.108000, Table 2 (2010/1971 ratios and annual rates of world energy intensity, 2013 to 2023 vintages of the International Energy Agency’s indicators), values transcribed from the article.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
