@@ -77,16 +77,17 @@ related_awp:
     awp: "awp-08"
   - chapter: "Ce que les comptes publics permettent d'établir sur le déplacement de la charge de la dette"
     awp: "awp-09"
-# Extrait « voix » (07/11/2026, à la demande de l'auteur) : scène verbatim de la dernière édition, vérifiée
-# 01/12/2026 : ajout de la phrase qui annonce « Qui paie ? » (même source, vérifiée mot pour mot).
-# mot pour mot contre la source : manuscrit de la génération n+47 (630 p., en vente), AUDIT_EXACTITUDE/navettes/retour_cloture/ANTHROPIE_FINALE_FR.html.
+# Extrait « voix » (01/12/2026, arbitrage de la vérification contradictoire « Anthropie_accroche », pièce archivée
+# 06_PROMOTION/EXTRAITS_VOIX_ANTHROPIE_2026-12-01/PIECES_RECUES, SHA-256 d523b972…) : escale Monnaie, à la place
+# d'Uruk (07/11). Verbatim vérifié mot pour mot contre le manuscrit n+47 (630 p., en vente),
+# AUDIT_EXACTITUDE/navettes/retour_cloture/ANTHROPIE_FINALE_FR.html. Phrase « l'humanité n'invente pas l'échange »
+# gardée exprès : elle date la scène et écarte le contresens « la monnaie invente l'échange entre inconnus ».
 extrait_voix:
-  source: "Âge 2 · « −3 200 Cunéiforme : graver pour durer »"
+  source: "Âge 3 · « −650 Monnaie : confiance frappée au sceau du doute »"
   paragraphes:
-    - "Uruk, entrepôt du temple d'Inanna. Un comptable incline son calame de roseau. Angle, pression : le bout rond s'enfonce dans l'argile. Cinq empreintes, un signe tracé : cinq moutons. Geste d'inventaire ; bascule de monde. Non que le signe représente l'animal : il le remplace ; et, surtout, il reste quand la laine se déchire et que la bête meurt. La chose passe, la marque tient."
-    - "Là s'ouvre la nouvelle mécanique : réduire l'incertitude locale (qui doit quoi, à qui, quand) en déplaçant la facture ailleurs. […]"
-  ligne: "La chose passe, la marque tient."
-  chute: "Qui paie ?"
+    - "Vous tendez la carte. Le terminal bipe. Un rectangle de plastique vient de déplacer le monde. Vous avez confiance, sans savoir en qui. […] Au VIIe siècle av. J.‑C., en Lydie, l'humanité n'invente pas l'échange — elle invente la confiance portable. […]"
+    - "Au gué du Pactole, deux inconnus s'avancent. L'un pose des peaux encore tièdes, l'autre un statère au lion. Ni parenté, ni langue partagée, ni témoin. […] L'ordre monétaire s'installe ; la dette apparaît aussitôt : mines à ouvrir, bois à brûler, fours à nourrir, pièces à surveiller."
+  chute: "La paix de l'échange se paie en chaleur et en corvées."
 ---
 
 L'ouvrage fondateur du cadre anthropique.

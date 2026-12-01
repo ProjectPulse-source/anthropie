@@ -61,16 +61,15 @@ related_awp:
     awp: "awp-08"
   - chapter: "What public accounts can establish about the displacement of the public debt burden"
     awp: "awp-09"
-# Extrait « voix » (07/11/2026, à la demande de l'auteur) : scène verbatim de la dernière édition, vérifiée
-# 01/12/2026 : ajout de la phrase qui annonce « Who pays? » (même source, vérifiée mot pour mot).
-# mot pour mot contre la source : édition révisée de 644 p. (en vente), 02_FABRIQUE/chaine-broche/08-PDF/complet_en/pdf_complet_source.html.
+# Extrait « voix » (01/12/2026, même arbitrage que la fiche française) : escale Coinage, à la place d'Uruk.
+# Verbatim vérifié mot pour mot contre l'édition révisée de 644 p. (en vente),
+# 02_FABRIQUE/chaine-broche/08-PDF/complet_en/pdf_complet_source.html ; mêmes coupes que la version française.
 extrait_voix:
-  source: "Age 2 · “3,200 BCE Cuneiform: Carved to Last”"
+  source: "Age 3 · “650 BCE Coinage: Trust Struck with the Seal of Doubt”"
   paragraphes:
-    - "Uruk, storehouse of the temple of Inanna. An accountant tilts his reed stylus. Angle, pressure: the round tip sinks into the clay. Five impressions, one traced sign: five sheep. An inventory move; the tipping of a world. Not that the sign represents the animal: it replaces it—and, above all, it remains when the wool tears and the beast dies. The thing passes; the mark holds."
-    - "This is where the new mechanism begins: reducing local uncertainty (who owes what, to whom, when) by shifting the bill elsewhere. […]"
-  ligne: "The thing passes; the mark holds."
-  chute: "Who pays?"
+    - "You hold out the card. The terminal beeps. A rectangle of plastic has just moved the world. You trust, without knowing whom. […] In the seventh century BCE, in Lydia, humanity does not invent exchange—it invents portable trust. […]"
+    - "At the ford of the Pactolus, two strangers step forward. One sets down hides still warm, the other a stater stamped with a lion. No kinship, no shared tongue, no witness. […] The monetary order settles in; debt appears at once: mines to open, wood to burn, furnaces to feed, coins to police."
+  chute: "The peace of exchange is paid for in heat and drudgery."
 ---
 
 The foundational work of the anthropic framework.
