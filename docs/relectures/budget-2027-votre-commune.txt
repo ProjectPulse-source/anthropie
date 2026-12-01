@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /budget-2027-votre-commune/ ; empreinte a4dceb50b9d25aa0 (402 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-01 ; texte servi de /budget-2027-votre-commune/ ; empreinte 8204ba696282f1f9 (402 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Budget 2027 : que sait-on réellement pour votre commune ?
 Le 4 novembre 2026, l’Assemblée nationale a rejeté le projet de loi de finances pour 2027 (0 voix pour, 458 contre, sur sa première partie telle qu’elle l’avait amendée) : depuis le 20 novembre 2026, le Sénat examine le texte initial du Gouvernement, où figurent les cinq principales mesures qu’il destinait aux collectivités.
@@ -8,7 +8,7 @@ Le 19 octobre 2026, l’Assemblée avait écarté trois des cinq mesures, dont l
 36) ; ces votes tombent avec le texte.
 Peuvent donc concerner la commune la contribution progressive, la baisse du FCTVA, l’écrêtement de la TVA affectée si elle en perçoit une fraction, l’étalement du DILICO, inscrit à l’ordre du jour du Sénat du 2 décembre 2026, et la répartition de la DGF.
 Elle peut vérifier dès maintenant ses comptes de 2024, son FCTVA et ses sommes mises en réserve ; ses montants pour 2027 viendront de la loi votée, puis des notifications.
-Page mise à jour le 30 novembre 2026
+Page mise à jour le 1er décembre 2026
 Dossier dette publique
 Source · PLF 2027, dernière évolution parlementaire intégrée : 26 novembre 2026
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
@@ -23,7 +23,7 @@ Auparavant, le 19 octobre 2026, elle avait supprimé la baisse du taux du FCTVA 
 36), et avait porté la DGF nationale pour 2027 à 27,9 milliards d’euros ; ces votes tombent avec le texte.
 Depuis le 20 novembre 2026, le Sénat examine le projet initial du Gouvernement.
 Quelles mesures pourraient encore concerner ma commune en 2027 ?
-Toutes celles du projet initial, que le Sénat examine depuis le 20 novembre 2026 : en première partie, la contribution progressive, la baisse du taux du FCTVA et l’écrêtement de la TVA affectée ; en seconde partie, avec la mission « Relations avec les collectivités territoriales » et ses articles (examen prévu au Sénat le 2 décembre 2026), l’étalement du reversement des sommes mises en réserve en 2025 (DILICO ; celui de 2026 ne vise que les intercommunalités, les départements et les régions), la répartition de la DGF et une nouvelle dotation pour les communes rurales de faible densité.
+Toutes celles du projet initial, que le Sénat examine depuis le 20 novembre 2026 : en première partie, la contribution progressive, la baisse du taux du FCTVA et l’écrêtement de la TVA affectée ; en seconde partie, avec la mission « Relations avec les collectivités territoriales » et ses articles (ordre du jour du Sénat du 2 décembre 2026), l’étalement du reversement des sommes mises en réserve en 2025 (DILICO ; celui de 2026 ne vise que les intercommunalités, les départements et les régions), la répartition de la DGF et une nouvelle dotation pour les communes rurales de faible densité.
 Le texte définitif peut encore les modifier ou les supprimer.
 Quels chiffres ma commune peut-elle vérifier dès maintenant ?
 Ses propres comptes, pas des montants pour 2027 : les sommes qu’elle a mises en réserve au DILICO en 2025, notifiées par arrêté (les communes n’y contribuent pas en 2026) ; le FCTVA qu’elle perçoit et l’année des dépenses sur laquelle il porte ; ses recettes réelles de fonctionnement de 2024, exercice qui servirait d’assiette à la contribution progressive si elle était adoptée.
@@ -51,7 +51,7 @@ DGF (art.
 34)
 texte initial, au Sénat
 Ce qu’il faut retenir
-Une enveloppe nationale en hausse, sans garantie de hausse pour chaque commune
+Une enveloppe nationale en hausse dans le projet déposé, sans garantie de hausse pour chaque commune
 Ce que l’on peut vérifier dès maintenant
 La composition de la DGF de la commune : dotation forfaitaire, dotations de péréquation
 Pour préparer le budget 2027 → Ne pas lire la hausse nationale comme une recette garantie pour la commune.
@@ -59,7 +59,7 @@ DILICO (art.
 84)
 texte initial, au Sénat
 Ce qu’il faut retenir
-Des restitutions qui seraient étalées jusqu’en 2031, sans changer leur total ; les communes ne sont concernées que par celui de 2025
+Des restitutions qui seraient étalées jusqu’en 2031 selon le projet déposé, sans changer leur total ; les communes ne sont concernées que par celui de 2025
 Ce que l’on peut vérifier dès maintenant
 Le montant mis en réserve par la commune en 2025, notifié par arrêté ; pour 2026, celui de son intercommunalité
 Pour préparer le budget 2027 → Préparer l’échéancier des reversements du DILICO 2025, selon le droit actuel et selon le projet.
@@ -236,7 +236,7 @@ Si le texte est voté tel quel, le calcul ci-dessus s’applique à ces montants
 Ce qu’il serait trompeur de chiffrer.
 Rien de plus que ce calcul : il ne vaut que pour le projet déposé.
 Pour préparer le budget 2027.
-Établir l’échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon le projet ; retenir la seconde si l’article 84 est voté ; signaler, dans les relations financières avec l’intercommunalité, l’étalement de son propre DILICO 2026.
+Établir l’échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon le projet ; retenir la seconde si l’article 84 est adopté sans modification ; signaler, dans les relations financières avec l’intercommunalité, l’étalement de son propre DILICO 2026.
 Les fractions de TVA (article 36)
 Ce que prévoyait le projet.
 Pour les fractions de TVA versées en remplacement d’impôts supprimés (articles 16 de la loi de finances pour 2020 et 55 de celle pour 2023), une progression annuelle diminuée de l’inflation hors tabac de l’année précédente, sans que cette réduction puisse faire baisser le montant d’une année sur l’autre.

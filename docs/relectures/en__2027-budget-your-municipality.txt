@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/2027-budget-your-municipality/ ; empreinte d3de13710f17d784 (402 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-01 ; texte servi de /en/2027-budget-your-municipality/ ; empreinte ef5a0e0866f77869 (402 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Budget 2027: what do we actually know for your municipality?
 On 4 November 2026, the National Assembly rejected the draft budget bill for 2027 (0 votes for, 458 against, on its first part as it had amended it): since 20 November 2026, the Senate has been examining the Government’s initial bill, which contains the five main measures it aimed at local authorities.
@@ -8,7 +8,7 @@ On 19 October 2026, the Assembly had set aside three of the five measures, inclu
 36); those votes ceased to have effect when the bill was rejected.
 So the municipality may be affected by the progressive contribution, the FCTVA cut, the capping of assigned VAT if it receives a share, the spreading of DILICO repayments, on the Senate’s agenda for 2 December 2026, and the distribution of the DGF.
 It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications.
-Page updated 30 November 2026
+Page updated 1 December 2026
 Public debt dossier
 Source · draft budget bill 2027, latest parliamentary development included: 26 November 2026
 ↓ Charts, data and citations to reuseReuse this page
@@ -23,7 +23,7 @@ Earlier, on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
 36), and had raised the national DGF for 2027 to €27.9 billion; those votes ceased to have effect when the bill was rejected.
 Since 20 November 2026, the Senate has been examining the Government’s initial bill.
 Which measures could still affect my municipality in 2027?
-All those in the initial bill, which the Senate has been examining since 20 November 2026: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles (scheduled for debate in the Senate on 2 December 2026), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities.
+All those in the initial bill, which the Senate has been examining since 20 November 2026: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles (Senate agenda for 2 December 2026), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities.
 The final act may still amend or remove them.
 Which figures can my municipality check now?
 Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that would serve as the base of the progressive contribution if it were adopted.
@@ -51,7 +51,7 @@ DGF (art.
 34)
 initial text, before the Senate
 What to note
-A larger national envelope, with no guaranteed rise for each municipality
+A larger national envelope in the bill as tabled, with no guaranteed rise for each municipality
 What can be checked now
 The make-up of the municipality’s DGF: lump-sum grant, equalisation grants
 For the 2027 budget → Do not read the national rise as guaranteed revenue for the municipality.
@@ -59,7 +59,7 @@ DILICO (art.
 84)
 initial text, before the Senate
 What to note
-Repayments that would be spread to 2031, their total unchanged; municipalities are concerned only by the 2025 one
+Repayments that would be spread to 2031 under the bill as tabled, their total unchanged; municipalities are concerned only by the 2025 one
 What can be checked now
 The amount the municipality placed in reserve in 2025, notified by order; for 2026, that of its inter-municipal body
 For the 2027 budget → Prepare the repayment schedule for the 2025 DILICO, under current law and under the bill.
@@ -236,7 +236,7 @@ If the text is passed as it stands, the calculation above applies to these amoun
 What it would be misleading to quantify.
 Anything beyond that calculation: it holds only for the bill as tabled.
 For the 2027 budget.
-Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under the bill; use the second if article 84 is passed; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
+Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under the bill; use the second if article 84 is passed unamended; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
 The shares of VAT (article 36)
 What the bill provided for.
 For the shares of VAT paid in place of abolished taxes (article 16 of the 2020 budget act and article 55 of the 2023 act), annual growth reduced by the previous year’s inflation excluding tobacco, without that reduction being allowed to make the amount fall from one year to the next.
