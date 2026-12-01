@@ -1051,12 +1051,12 @@
     "mesure_en": "Progressive contribution to the budgetary effort, levied on tax advances",
     "texte_en": "article 37",
     "nature_en": "levy on tax advances, introduced for 2027",
-    "etat": "dans le texte transmis au Sénat ; à l'Assemblée, art. 37 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
-    "etat_en": "in the bill sent to the Senate; in the Assembly, art. 37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
-    "statut_court": "texte initial, au Sénat",
-    "statut_court_en": "initial text, before the Senate",
-    "etat_fig": "texte transmis au Sénat ; Assemblée : art. 37 supprimé en séance le 19 octobre 2026",
-    "etat_fig_en": "bill sent to the Senate; Assembly: art. 37 deleted in plenary on 19 October 2026"
+    "etat": "art. 37 adopté modifié par le Sénat le 28 novembre 2026 ; à l'Assemblée, art. 37 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
+    "etat_en": "art. 37 adopted as amended by the Senate on 28 November 2026; in the Assembly, art. 37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
+    "statut_court": "adopté modifié par le Sénat",
+    "statut_court_en": "adopted as amended by the Senate",
+    "etat_fig": "Sénat : adopté modifié le 28 novembre 2026 ; Assemblée : art. 37 supprimé en séance le 19 octobre 2026",
+    "etat_fig_en": "Senate: adopted as amended on 28 November 2026; Assembly: art. 37 deleted in plenary on 19 October 2026"
    },
    {
     "cle": "fctva",
@@ -1068,12 +1068,12 @@
     "mesure_en": "VAT compensation fund: rate cut by 5 percentage points, except green spending and roads",
     "texte_en": "articles 35 and 41",
     "nature_en": "cut in a central government grant tied to eligible investment spending",
-    "etat": "dans le texte transmis au Sénat ; à l'Assemblée, art. 35 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
-    "etat_en": "in the bill sent to the Senate; in the Assembly, art. 35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
-    "statut_court": "texte initial, au Sénat",
-    "statut_court_en": "initial text, before the Senate",
-    "etat_fig": "texte transmis au Sénat ; Assemblée : art. 35 supprimé en séance le 19 octobre 2026",
-    "etat_fig_en": "bill sent to the Senate; Assembly: art. 35 deleted in plenary on 19 October 2026"
+    "etat": "art. 35 supprimé par le Sénat le 28 novembre 2026 ; à l'Assemblée, art. 35 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
+    "etat_en": "art. 35 deleted by the Senate on 28 November 2026; in the Assembly, art. 35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
+    "statut_court": "supprimé par le Sénat",
+    "statut_court_en": "deleted by the Senate",
+    "etat_fig": "Sénat : supprimé le 28 novembre 2026 ; Assemblée : art. 35 supprimé en séance le 19 octobre 2026",
+    "etat_fig_en": "Senate: deleted on 28 November 2026; Assembly: art. 35 deleted in plenary on 19 October 2026"
    },
    {
     "cle": "tva",
@@ -1085,12 +1085,12 @@
     "mesure_en": "Assigned VAT, excluding regions: annual increase reduced by inflation",
     "texte_en": "article 36",
     "nature_en": "capping of the growth of assigned VAT, excluding regions",
-    "etat": "dans le texte transmis au Sénat ; à l'Assemblée, art. 36 non adopté en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
-    "etat_en": "in the bill sent to the Senate; in the Assembly, art. 36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
-    "statut_court": "texte initial, au Sénat",
-    "statut_court_en": "initial text, before the Senate",
-    "etat_fig": "texte transmis au Sénat ; Assemblée : art. 36 non adopté en séance le 19 octobre 2026",
-    "etat_fig_en": "bill sent to the Senate; Assembly: art. 36 not adopted in plenary on 19 October 2026"
+    "etat": "art. 36 adopté dans une nouvelle rédaction par le Sénat le 28 novembre 2026 ; à l'Assemblée, art. 36 non adopté en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
+    "etat_en": "art. 36 adopted in a new wording by the Senate on 28 November 2026; in the Assembly, art. 36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
+    "statut_court": "réécrit par le Sénat",
+    "statut_court_en": "rewritten by the Senate",
+    "etat_fig": "Sénat : adopté dans une nouvelle rédaction le 28 novembre 2026 ; Assemblée : art. 36 non adopté en séance le 19 octobre 2026",
+    "etat_fig_en": "Senate: adopted in a new wording on 28 November 2026; Assembly: art. 36 not adopted in plenary on 19 October 2026"
    },
    {
     "cle": "ministeres",
@@ -1154,8 +1154,80 @@
    "discussion": "2026-11-20",
    "ouverture": "2026-11-20",
    "premiere": false,
-   "res": {},
-   "sorts": {},
+   "res": {
+    "34": {
+     "statut": "adopte_modifie",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "35": {
+     "statut": "supprime",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "36": {
+     "statut": "redige",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "37": {
+     "statut": "adopte_modifie",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "39": {
+     "statut": "redige",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "40": {
+     "statut": "supprime",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "41": {
+     "statut": "adopte",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    },
+    "53": {
+     "statut": "supprime",
+     "date": "2026-11-28",
+     "seance": "SENAT-2026-11-28"
+    }
+   },
+   "sorts": {
+    "I-45": {
+     "sort": "rejete",
+     "date": "2026-11-28",
+     "article": 34
+    },
+    "I-46": {
+     "sort": "adopte",
+     "date": "2026-11-28",
+     "article": 35
+    },
+    "I-47": {
+     "sort": "adopte",
+     "date": "2026-11-28",
+     "article": 36
+    },
+    "I-48": {
+     "sort": "adopte_modifie",
+     "date": "2026-11-28",
+     "article": 37
+    },
+    "I-51": {
+     "sort": "adopte",
+     "date": "2026-11-28",
+     "article": 40
+    },
+    "I-61": {
+     "sort": "adopte",
+     "date": "2026-11-28",
+     "article": 53
+    }
+   },
    "cs": [
     {
      "article": 34,
@@ -1213,8 +1285,10 @@
    "vote": "2026-12-09",
    "pp_fin": "2026-11-28",
    "pp_fin_ev": "2026-11-29",
-   "etat_au": "2026-11-26",
-   "seances": []
+   "etat_au": "2026-11-28",
+   "seances": [
+    "2026-11-28"
+   ]
   },
   "plf_senat_phase": "discussion",
   "plf_cs_date": "2026-11-12",
@@ -1286,9 +1360,9 @@
   "plf_vote_dates": [
    "2026-10-19"
   ],
-  "plf_etat_au": "2026-11-26",
-  "plf_statut_dgf": "texte initial, au Sénat",
-  "plf_statut_dgf_en": "initial text, before the Senate",
+  "plf_etat_au": "2026-11-28",
+  "plf_statut_dgf": "adopté modifié par le Sénat",
+  "plf_statut_dgf_en": "adopted as amended by the Senate",
   "plf_etape_suivante": "examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre, puis vote sur l'ensemble le 9 décembre",
   "plf_etape_suivante_en": "examination by the Senate, subject to its transmission, of the Government's initial bill from 20 November, of the “Relations with local authorities” mission and article 84 on 2 December, then vote on the whole bill on 9 December",
   "plf_dgf_an_m": 356.019258,
@@ -1477,8 +1551,8 @@
   "plf_ressources_md": "5",
   "plf_ressources_pct": "1,7",
   "plf_vote_date": "19 octobre 2026",
-  "plf_etat_au": "26 novembre 2026",
-  "plf_etape_suivante": "au Sénat, fin de l'examen de la première partie prévue le 28 novembre 2026 (éventuellement le 29), examen de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre 2026, puis vote sur l'ensemble le 9 décembre 2026",
+  "plf_etat_au": "28 novembre 2026",
+  "plf_etape_suivante": "au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre 2026, puis vote sur l'ensemble le 9 décembre 2026",
   "plf_dgf_an_m": "356",
   "plf_dgf_an": "27,9",
   "plf_vote_resume": "avait supprimé la baisse du taux du FCTVA (art. 35) et la contribution progressive à l'effort budgétaire (art. 37), n'avait pas adopté l'écrêtement de la TVA affectée (art. 36)",
@@ -1489,17 +1563,17 @@
   "plf_senat_rct": "2 décembre 2026",
   "plf_senat_amdt": "27 novembre 2026",
   "plf_senat_vote": "9 décembre 2026",
-  "plf_etat_cpeb": "dans le texte transmis au Sénat ; à l'Assemblée, art. 37 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
-  "plf_etat_fctva": "dans le texte transmis au Sénat ; à l'Assemblée, art. 35 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
-  "plf_etat_tva": "dans le texte transmis au Sénat ; à l'Assemblée, art. 36 non adopté en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
+  "plf_etat_cpeb": "art. 37 adopté modifié par le Sénat le 28 novembre 2026 ; à l'Assemblée, art. 37 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
+  "plf_etat_fctva": "art. 35 supprimé par le Sénat le 28 novembre 2026 ; à l'Assemblée, art. 35 supprimé en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
+  "plf_etat_tva": "art. 36 adopté dans une nouvelle rédaction par le Sénat le 28 novembre 2026 ; à l'Assemblée, art. 36 non adopté en séance le 19 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
   "plf_etat_ministeres": "dans le texte transmis au Sénat ; seconde partie, que l'Assemblée n'a pas examinée avant de rejeter l'ensemble du texte le 4 novembre 2026",
   "plf_etat_dilico": "dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l'Assemblée, art. 84 supprimé en commission le 28 octobre 2026, avant le rejet de l'ensemble du texte le 4 novembre 2026",
-  "plf_statut_cpeb": "texte initial, au Sénat",
-  "plf_statut_fctva": "texte initial, au Sénat",
-  "plf_statut_tva": "texte initial, au Sénat",
+  "plf_statut_cpeb": "adopté modifié par le Sénat",
+  "plf_statut_fctva": "supprimé par le Sénat",
+  "plf_statut_tva": "réécrit par le Sénat",
   "plf_statut_ministeres": "texte initial, au Sénat",
   "plf_statut_dilico": "texte initial, au Sénat",
-  "plf_statut_dgf": "texte initial, au Sénat",
+  "plf_statut_dgf": "adopté modifié par le Sénat",
   "plf_cs_date": "12 novembre 2026",
   "plf_cs_cpeb_md": "1",
   "plf_cs_var_m": "371",
@@ -1642,22 +1716,22 @@
   "plf_senat_min": "le Sénat examine depuis le 20 novembre 2026 le projet initial du Gouvernement",
   "plf_senat_examine_rel": "que le Sénat examine depuis le 20 novembre 2026",
   "plf_senat_texte_rel": "le texte initial que le Sénat examine",
-  "plf_senat_cinq": "les cinq mesures sont dans le texte initial que le Sénat examine",
+  "plf_senat_cinq": "le Sénat, qui examine le texte initial, a adopté avec modifications l'article qui portait la contribution progressive à l'effort budgétaire (art. 37), a supprimé la baisse du taux du FCTVA (art. 35) et a adopté une nouvelle rédaction de l'article qui portait l'écrêtement de la TVA affectée (art. 36)",
   "plf_senat_rct_reel": "2 décembre 2026",
   "plf_senat_rct_paren": "ordre du jour du Sénat du 2 décembre 2026",
   "plf_senat_dilico": "inscrit à l'ordre du jour du Sénat du 2 décembre 2026",
-  "plf_senat_dgf_court": "le Sénat est saisi du montant initial",
-  "plf_senat_dgf": "et le Sénat est saisi du montant initial de 27,5 milliards",
+  "plf_senat_dgf_court": "le Sénat a adopté l'article 34 modifié le 28 novembre 2026",
+  "plf_senat_dgf": "et le Sénat a adopté l'article 34 modifié le 28 novembre 2026",
   "plf_senat_art83": "il est inscrit à l'ordre du jour du Sénat du 2 décembre 2026, avec la mission « Relations avec les collectivités territoriales »",
   "plf_senat_amdt_phrase": "Au Sénat, date limite de dépôt des amendements sur cette mission : le 27 novembre 2026 à 11 heures.",
-  "plf_senat_art_40": "dans le texte initial transmis au Sénat ; la commission des finances du Sénat propose de supprimer cet article",
-  "plf_senat_art_53": "dans le texte initial transmis au Sénat ; la commission des finances du Sénat propose de supprimer cet article",
-  "plf_cs_cpeb": "La commission des finances du Sénat a adopté le 12 novembre 2026 un amendement qui, selon elle, réduit de 1 milliard d'euros le montant global de la contribution et ramène de 14 000 à 4 000 le nombre de communes contributrices ; il ne vaut que si le Sénat l'adopte en séance.",
-  "plf_cs_fctva": "La commission des finances du Sénat en a adopté la suppression le 12 novembre 2026 ; celle-ci ne vaut que si le Sénat l'adopte en séance.",
-  "plf_cs_dgf": "La commission des finances du Sénat a adopté le 12 novembre 2026 un amendement à cet article qui baisse de 371 millions d'euros supplémentaires d'autres concours de l'État, les dotations dites variables d'ajustement ; il ne vaut que si le Sénat l'adopte en séance.",
-  "plf_cs_tva": "La commission des finances du Sénat a adopté le 12 novembre 2026 une nouvelle rédaction qui limite l'écrêtement à 2027 ; elle ne vaut que si le Sénat l'adopte en séance.",
+  "plf_senat_art_40": "supprimé par le Sénat le 28 novembre 2026",
+  "plf_senat_art_53": "supprimé par le Sénat le 28 novembre 2026",
+  "plf_cs_cpeb": "En séance, le 28 novembre 2026, le Sénat a adopté cet article modifié ; l'amendement de sa commission des finances (n° I-48) y a été adopté après modification.",
+  "plf_cs_fctva": "En séance, le 28 novembre 2026, le Sénat a supprimé cet article, comme le proposait sa commission des finances (amendement n° I-46).",
+  "plf_cs_dgf": "En séance, le 28 novembre 2026, le Sénat a adopté cet article modifié ; l'amendement de sa commission des finances (n° I-45) a été rejeté.",
+  "plf_cs_tva": "En séance, le 28 novembre 2026, le Sénat a adopté une nouvelle rédaction de cet article ; l'amendement de sa commission des finances (n° I-47), qui limite l'écrêtement à 2027, y a été adopté.",
   "plf_senat_dilico_phrases": "Au Sénat, date limite de dépôt des amendements sur cette mission : le 27 novembre 2026 à 11 heures.",
-  "plf_senat_bilan": "Le 12 novembre 2026, la commission des finances du Sénat a adopté des amendements qui suppriment la baisse du taux du FCTVA, réduisent de 1 milliard d'euros, selon elle, la contribution progressive et limitent à 2027 l'écrêtement de la TVA affectée, en contrepartie d'une baisse supplémentaire de 371 millions d'euros des dotations dites variables d'ajustement ; ils ne modifient le texte que si le Sénat les adopte en séance."
+  "plf_senat_bilan": "En séance, le Sénat a adopté avec modifications l'article qui portait la contribution progressive à l'effort budgétaire (art. 37) le 28 novembre 2026, a supprimé la baisse du taux du FCTVA (art. 35) le 28 novembre 2026, a adopté une nouvelle rédaction de l'article qui portait l'écrêtement de la TVA affectée (art. 36) le 28 novembre 2026 et a adopté avec modifications l'article qui portait l'article sur la DGF et les variables d'ajustement (art. 34) le 28 novembre 2026."
  },
  "affichage_en": {
   "an_fin": "2025",
@@ -1753,8 +1827,8 @@
   "plf_ressources_md": "5",
   "plf_ressources_pct": "1.7",
   "plf_vote_date": "19 October 2026",
-  "plf_etat_au": "26 November 2026",
-  "plf_etape_suivante": "in the Senate, end of the examination of the first part scheduled for 28 November 2026 (possibly 29 November), examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026",
+  "plf_etat_au": "28 November 2026",
+  "plf_etape_suivante": "in the Senate, examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026",
   "plf_dgf_an_m": "356",
   "plf_dgf_an": "27.9",
   "plf_vote_resume": "had deleted the cut in the FCTVA rate (art. 35) and the progressive contribution to the budgetary effort (art. 37), had not adopted the capping of assigned VAT (art. 36)",
@@ -1765,17 +1839,17 @@
   "plf_senat_rct": "2 December 2026",
   "plf_senat_amdt": "27 November 2026",
   "plf_senat_vote": "9 December 2026",
-  "plf_etat_cpeb": "in the bill sent to the Senate; in the Assembly, art. 37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
-  "plf_etat_fctva": "in the bill sent to the Senate; in the Assembly, art. 35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
-  "plf_etat_tva": "in the bill sent to the Senate; in the Assembly, art. 36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
+  "plf_etat_cpeb": "art. 37 adopted as amended by the Senate on 28 November 2026; in the Assembly, art. 37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
+  "plf_etat_fctva": "art. 35 deleted by the Senate on 28 November 2026; in the Assembly, art. 35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
+  "plf_etat_tva": "art. 36 adopted in a new wording by the Senate on 28 November 2026; in the Assembly, art. 36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026",
   "plf_etat_ministeres": "in the bill sent to the Senate; second part, which the Assembly did not examine before rejecting the whole bill on 4 November 2026",
   "plf_etat_dilico": "in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art. 84 deleted in committee on 28 October 2026, before the whole bill was rejected on 4 November 2026",
-  "plf_statut_cpeb": "initial text, before the Senate",
-  "plf_statut_fctva": "initial text, before the Senate",
-  "plf_statut_tva": "initial text, before the Senate",
+  "plf_statut_cpeb": "adopted as amended by the Senate",
+  "plf_statut_fctva": "deleted by the Senate",
+  "plf_statut_tva": "rewritten by the Senate",
   "plf_statut_ministeres": "initial text, before the Senate",
   "plf_statut_dilico": "initial text, before the Senate",
-  "plf_statut_dgf": "initial text, before the Senate",
+  "plf_statut_dgf": "adopted as amended by the Senate",
   "plf_cs_date": "12 November 2026",
   "plf_cs_cpeb_md": "1",
   "plf_cs_var_m": "371",
@@ -1918,21 +1992,21 @@
   "plf_senat_min": "the Senate has been examining the Government's initial bill since 20 November 2026",
   "plf_senat_examine_rel": "which the Senate has been examining since 20 November 2026",
   "plf_senat_texte_rel": "the initial bill the Senate is examining",
-  "plf_senat_cinq": "all five measures are in the initial bill the Senate is examining",
+  "plf_senat_cinq": "the Senate, examining the initial bill, adopted with amendments the article that carried the progressive contribution to the budgetary effort (art. 37), deleted the cut in the FCTVA rate (art. 35) and adopted a new wording of the article that carried the capping of assigned VAT (art. 36)",
   "plf_senat_rct_reel": "2 December 2026",
   "plf_senat_rct_paren": "Senate agenda for 2 December 2026",
   "plf_senat_dilico": "on the Senate's agenda for 2 December 2026",
-  "plf_senat_dgf_court": "the initial amount is before the Senate",
-  "plf_senat_dgf": "and the initial amount of €27.5 billion is before the Senate",
+  "plf_senat_dgf_court": "the Senate adopted article 34 as amended on 28 November 2026",
+  "plf_senat_dgf": "and the Senate adopted article 34 as amended on 28 November 2026",
   "plf_senat_art83": "it is on the Senate's agenda for 2 December 2026, with the “Relations with local authorities” mission",
   "plf_senat_amdt_phrase": "In the Senate, deadline for amendments on this mission: 11 a.m. on 27 November 2026.",
-  "plf_senat_art_40": "in the initial bill sent to the Senate; the Senate finance committee proposes deleting this article",
-  "plf_senat_art_53": "in the initial bill sent to the Senate; the Senate finance committee proposes deleting this article",
-  "plf_cs_cpeb": "On 12 November 2026, the Senate finance committee adopted an amendment which, according to the committee, cuts the overall amount of the contribution by €1 billion and brings the number of contributing municipalities down from 14,000 to 4,000; it applies only if the Senate adopts it in plenary.",
-  "plf_cs_fctva": "On 12 November 2026, the Senate finance committee adopted its deletion; this applies only if the Senate adopts it in plenary.",
-  "plf_cs_dgf": "On 12 November 2026, the Senate finance committee adopted an amendment to this article cutting other State transfers, the grants known as adjustment variables, by a further €371 million; it applies only if the Senate adopts it in plenary.",
-  "plf_cs_tva": "On 12 November 2026, the Senate finance committee adopted a new wording limiting the capping to 2027; it applies only if the Senate adopts it in plenary.",
+  "plf_senat_art_40": "deleted by the Senate on 28 November 2026",
+  "plf_senat_art_53": "deleted by the Senate on 28 November 2026",
+  "plf_cs_cpeb": "In plenary, on 28 November 2026, the Senate adopted this article as amended; its finance committee's amendment (no. I-48) was adopted after being amended.",
+  "plf_cs_fctva": "In plenary, on 28 November 2026, the Senate deleted this article, as its finance committee proposed (amendment no. I-46).",
+  "plf_cs_dgf": "In plenary, on 28 November 2026, the Senate adopted this article as amended; its finance committee's amendment (no. I-45) was rejected.",
+  "plf_cs_tva": "In plenary, on 28 November 2026, the Senate adopted a new wording of this article; its finance committee's amendment (no. I-47), which limits the capping to 2027, was adopted.",
   "plf_senat_dilico_phrases": "In the Senate, deadline for amendments on this mission: 11 a.m. on 27 November 2026.",
-  "plf_senat_bilan": "On 12 November 2026, the Senate finance committee adopted amendments that delete the cut in the FCTVA rate, reduce the progressive contribution by €1 billion according to the committee, and limit the capping of assigned VAT to 2027, in return for a further cut of €371 million in the grants known as adjustment variables; they change the text only if the Senate adopts them in plenary."
+  "plf_senat_bilan": "In plenary, the Senate adopted with amendments the article that carried the progressive contribution to the budgetary effort (art. 37) on 28 November 2026, deleted the cut in the FCTVA rate (art. 35) on 28 November 2026, adopted a new wording of the article that carried the capping of assigned VAT (art. 36) on 28 November 2026 and adopted with amendments the article that carried the article on the DGF and the adjustment variables (art. 34) on 28 November 2026."
  }
 }
