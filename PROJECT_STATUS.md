@@ -1,5 +1,21 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-01 — « Qu'est-ce que l'anthropie ? » : mise en page éditoriale D (FR ; EN après le test B)
+
+- Décision de l'auteur après trois maquettes, une vérification contradictoire, B+ et trois directions artistiques
+  (pièces : `D:\PRO_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01\`). Texte inchangé ; sections réordonnées par des
+  repères `<!--dz:…-->` que compose `layouts/quest-ce-que-lanthropie/list.html` ; schéma des trois axes en HTML
+  (`layouts/shortcodes/trois-axes.html`, données `trois_axes` du front matter, organe `.figure-lecture`) ; styles
+  `assets/scss/_anthropie-editoriale.scss` ; boucle anthropique non modifiée ; FAQ sur deux colonnes (organe du site),
+  questions en gras sur cette page ; encart d'exemplaire ajouté (FR).
+- **Page anglaise inchangée** : test B en cours (description, 13/09/2026 ; relecture trois mois après) ; le gabarit garde
+  l'ancienne mise en page pour toute page sans `editoriale`, condition de mort écrite en tête du gabarit. NB : le corps
+  anglais a déjà changé sept fois depuis le 13/09 (30/10 au 18/11), le test n'est plus parfaitement isolé.
+- Contrôles : `check-all --ci`, typographie, liens, dates, rendu, relecture à 0 ; comparaison du build à la page servie
+  (tous les blocs de texte présents, ancres présentes, témoin vu mordre) ; débordement nul à 390 et 1 280 px.
+- Hors champ, existant : figure de la boucle sans pied commun (`check-rendu-ressources`, non bloquant ; figure
+  intouchable) ; tiret suivi d'une virgule dans la Définition anglaise (texte non réécrit).
+
 ## 2026-12-01 — Projet de loi de finances : relevé des tournures (étape 3) et vérification contradictoire technique
 
 - **Relevé** des 60 jetons du projet de loi de finances et de leurs gardes : 21 lacunes, dont 7 graves. Gravité 1

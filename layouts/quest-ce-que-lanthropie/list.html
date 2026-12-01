@@ -1,4 +1,123 @@
 {{ define "main" }}
+{{- /* Deux mises en page tant que le test B de la page anglaise court (description de la page, protocole pré-enregistré
+       dans PROJECT_STATUS.md, 13/09/2026 ; relecture trois mois après) : y changer le corps ferait varier deux choses à la
+       fois. La page qui déclare `editoriale` (FR, 01/12/2026) prend la mise en page D ; l'autre garde l'ancienne.
+       CONDITION DE MORT de la branche ancienne : la page anglaise déclare `editoriale` (après la relecture du test B et
+       l'accord de l'auteur) ; retirer alors ce `if`, la branche `else` et les styles .anthropie-phrase / .anthropie-sommaire
+       de _components.scss s'ils ne servent plus. */ -}}
+{{- if .Params.editoriale }}
+{{- /* Page « Qu'est-ce que l'anthropie ? » — mise en page éditoriale D (arbitrage de l'auteur du 01/12/2026 ; étude,
+       maquettes et contrôles : D:\PRO\06_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01). Le texte de la page ne change pas.
+       Ouverture : le titre en surtitre (il reste le h1), la définition canonique (partial single-source) en grand corps,
+       la phrase « proposée par », « ne postule pas » (front matter `editoriale`), la date.
+       Corps : le Markdown est découpé par des repères <!--dz:TYPE--> :
+         haut      rangée avec la marge (notions voisines tirées du contenu, références, sommaire), collante à l'ordinateur ;
+         large     pleine largeur (schéma des trois axes et sa lecture, questions fréquentes) ;
+         boucle    la boucle anthropique, pleine largeur, sans retouche ;
+         plein     pleine largeur, texte ;
+         duo       deux colonnes à l'ordinateur, la seconde ouverte par <!--dz:colonne--> ;
+         frontiere « ce que l'hypothèse affirme / n'affirme pas » (front matter `frontiere`, chaque ligne liée à sa section) ;
+         objection une objection, son intitulé en marge (front matter `editoriale.objections`, dans l'ordre).
+       Un repère inconnu arrête le build. Les anciennes adresses des notions (#anthropie-et-entropie…) ouvrent la notion
+       (script en fin de page). */ -}}
+{{- $isEn := eq .Lang "en" -}}
+{{- $e := .Params.editoriale -}}
+{{- $contenu := replace .Content "<!--dz:colonne-->" "</div><div class=\"dz-duo__col\">" -}}
+{{- $notions := findRESubmatch `<details class="notion" id="([^"]+)"><summary><span class="notion__avec">([^<]+)</span>` $contenu -}}
+<div class="home-section anthropie-page dz">
+  <header class="page-header dz-ouv">
+    <h1 class="page-header__title dz-titre">{{ partial "fr-typo.html" .Title }}</h1>
+    <div class="dz-def">{{ partial "canonical-definition.html" . }}</div>
+    <div class="dz-ouv__pied">
+      {{- with .Params.proposee_par }}<p class="dz-qui">{{ partial "fr-typo.html" (. | markdownify) }}</p>{{ end }}
+      <p class="dz-nepostule">{{ partial "fr-typo.html" $e.nepostule }} <a {{ printf `href="#%s"` (index $e.sommaire 0).ancre | safeHTMLAttr }}>{{ partial "fr-typo.html" $e.lien_regles }}&nbsp;↓</a></p>
+      {{- if .Params.ressource }}{{ partial "page-date-visible.html" . }}{{ end }}
+    </div>
+  </header>
+
+  {{- $obj := 0 -}}
+  {{- range $i, $p := split $contenu "<!--dz:" -}}
+    {{- if eq $i 0 -}}
+      {{- if ne (trim $p " \n\r\t") "" }}{{ errorf "quest-ce-que-lanthropie : texte avant le premier repère (%s)" $.File.Path }}{{ end -}}
+      {{- continue -}}
+    {{- end -}}
+    {{- $type := index (split $p "-->") 0 -}}
+    {{- $corps := strings.TrimPrefix (printf "%s-->" $type) $p -}}
+    {{- if eq $type "haut" }}
+  <div class="dz-rang dz-rang--haut">
+    <aside class="dz-marge" aria-label="{{ $e.voisines }}">
+      <p class="dz-m-titre">{{ $e.voisines }}</p>
+      <ul class="dz-m-liste">{{ range $notions }}<li><a {{ printf `href="#%s"` (index . 1) | safeHTMLAttr }}>{{ index . 2 | safeHTML }}</a></li>{{ end }}</ul>
+      <p class="dz-m-titre">{{ $e.references }}</p>
+      <ul class="dz-m-liste dz-m-refs">{{ range $e.refs }}<li><a href="{{ printf "awp/%s/" .awp | relLangURL }}">{{ upper .awp }}</a> {{ partial "fr-typo.html" .texte }}</li>{{ end }}</ul>
+      <nav class="dz-sommaire" aria-label="{{ $e.sommaire_titre }}">
+        <p class="dz-m-titre">{{ $e.sommaire_titre }}</p>
+        <ul class="dz-m-liste">{{ range $e.sommaire }}<li><a {{ printf `href="#%s"` .ancre | safeHTMLAttr }}>{{ partial "fr-typo.html" .libelle }}</a></li>{{ end }}</ul>
+      </nav>
+    </aside>
+    <div class="dz-texte article__body">{{ $corps | safeHTML }}</div>
+  </div>
+    {{- else if eq $type "large" }}
+  <div class="dz-rang dz-rang--plein dz-rang--large"><div class="dz-texte article__body">{{ $corps | safeHTML }}</div></div>
+    {{- else if eq $type "boucle" }}
+  <div class="dz-boucle article__body">{{ $corps | safeHTML }}</div>
+    {{- else if eq $type "plein" }}
+  <div class="dz-rang dz-rang--plein"><div class="dz-texte article__body">{{ $corps | safeHTML }}</div></div>
+    {{- else if eq $type "duo" }}
+  <div class="dz-rang dz-rang--plein"><div class="dz-texte article__body"><div class="dz-duo"><div class="dz-duo__col">{{ $corps | safeHTML }}</div></div></div></div>
+    {{- else if eq $type "frontiere" }}
+      {{- with $.Params.frontiere }}
+  <div class="dz-rang dz-rang--plein">
+  <section class="anthropie-frontiere dz-texte" aria-labelledby="anthropie-frontiere-titre">
+    <h2 id="anthropie-frontiere-titre" class="anthropie-frontiere__titre section-title">{{ if $isEn }}What the hypothesis claims — and what it does not{{ else }}Ce que l'hypothèse affirme — et ce qu'elle n'affirme pas{{ end }}</h2>
+    <div class="anthropie-frontiere__cols">
+      {{- range $col := slice (dict "lignes" .affirme "cls" "oui" "fr" "Elle affirme" "en" "It claims")
+                              (dict "lignes" .naffirme "cls" "non" "fr" "Elle n'affirme pas" "en" "It does not claim") }}
+      <div class="anthropie-frontiere__col anthropie-frontiere__col--{{ $col.cls }}">
+        <p class="anthropie-frontiere__col-titre">{{ if $isEn }}{{ $col.en }}{{ else }}{{ $col.fr }}{{ end }}</p>
+        <ul class="anthropie-frontiere__liste">
+          {{- range $col.lignes }}
+          <li class="anthropie-frontiere__ligne">{{ partial "fr-typo.html" .texte }} <a class="anthropie-frontiere__src" {{ printf `href="#%s"` .ancre | safeHTMLAttr }}>{{ .section }}</a></li>
+          {{- end }}
+        </ul>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+  </div>
+      {{- end }}
+    {{- else if eq $type "objection" }}
+      {{- $titre := index $e.objections $obj -}}
+      {{- if not $titre }}{{ errorf "quest-ce-que-lanthropie : intitulé manquant pour l'objection %d (%s)" (add $obj 1) $.File.Path }}{{ end }}
+  <div class="dz-rang dz-rang--obj">
+    <p class="dz-marge dz-obj__n"><span>{{ add $obj 1 }}</span>{{ partial "fr-typo.html" $titre }}</p>
+    <div class="dz-texte article__body">{{ $corps | safeHTML }}</div>
+  </div>
+      {{- $obj = add $obj 1 -}}
+    {{- else -}}
+      {{- errorf "quest-ce-que-lanthropie : repère inconnu dz:%s (%s)" $type $.File.Path -}}
+    {{- end -}}
+  {{- end }}
+  {{- if ne $obj (len $e.objections) }}{{ errorf "quest-ce-que-lanthropie : %d objections pour %d intitulés (%s)" $obj (len $e.objections) .File.Path }}{{ end }}
+
+  {{- partial "ressource-retour.html" . -}}
+  {{- partial "transmettre.html" . -}}
+</div>
+<script>
+  // Une adresse qui vise une notion voisine (#anthropie-et-entropie…) ouvre son <details> : les liens publiés
+  // avant le 01/10/2026 menaient à un titre de section, ils mènent maintenant au texte déplié.
+  (function () {
+    function ouvrir() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var el = id && document.getElementById(id);
+      if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+    }
+    window.addEventListener('hashchange', ouvrir);
+    ouvrir();
+  })();
+</script>
+{{- else }}
+{{- /* Mise en page antérieure (variante B du 01/10/2026), inchangée. */ -}}
 {{- /* Page « Qu'est-ce que l'anthropie ? » (variante B retenue par l'auteur, 01/10/2026). Le texte de la page ne
        change pas ; l'en-tête donne avant la lecture : la phrase (définition canonique, partial single-source, et
        « proposée par »), la frontière de l'hypothèse (front matter `frontiere`, chaque ligne tirée de la page et
@@ -73,4 +192,5 @@
     ouvrir();
   })();
 </script>
+{{- end }}
 {{ end }}

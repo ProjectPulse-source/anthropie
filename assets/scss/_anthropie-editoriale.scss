@@ -1,0 +1,163 @@
+// =======================================================================
+// _anthropie-editoriale.scss — page « Qu'est-ce que l'anthropie ? », mise en page D « Éditoriale »
+// (arbitrage de l'auteur du 01/12/2026 ; maquettes et mesures : D:\PRO\06_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01).
+// Une marge d'appareil savant à gauche (haut de page, objections), toute la largeur du conteneur ailleurs, comme le
+// reste du site ; peu d'encadrés et de filets, les espaces portent la hiérarchie. Couleurs : marine = brins de la
+// boucle ; l'orange reste réservé au retour, dans la boucle. Organes du site réemployés : .figure-lecture,
+// .faq-visible--colonnes (_ressource-relief.scss). Gabarit : layouts/quest-ce-que-lanthropie/list.html.
+// =======================================================================
+
+$dz-marine: #1B2A4E;
+$dz-gris: #6f6c66;          // encre atténuée du site (5,2:1 sur blanc)
+$dz-texte-2: #3A3A40;
+$dz-marge: 200px;
+$dz-goutt: 56px;
+$dz-filet: rgba(15, 15, 18, 0.18);
+
+.dz {
+  h2 {
+    font: 400 clamp(26px, 2.8vw, 34px)/1.15 var(--font-serif);
+    letter-spacing: -0.01em; color: $dz-marine;
+    border: 0 !important; padding-top: 0 !important; margin: 72px 0 18px;
+  }
+}
+
+// ----- ouverture -----
+.dz-ouv { margin: 28px 0 64px; border: 0; padding: 0; }
+.dz .dz-titre {
+  font: 500 13px/1.3 var(--font-sans) !important; letter-spacing: 0.16em; text-transform: uppercase;
+  color: $dz-gris; margin: 0 0 26px;
+}
+.dz-def .canonical-definition {
+  font: 300 clamp(31px, 4.7vw, 60px)/1.07 var(--font-serif) !important; letter-spacing: -0.018em;
+  color: var(--color-text-body, #1A1A1F); margin: 0 0 34px; max-width: 1120px;
+}
+.dz-ouv__pied { max-width: 960px; }
+.dz-qui { font: 15px/1.55 var(--font-sans); color: $dz-texte-2; margin: 0 0 14px; padding-top: 18px; border-top: 1px solid currentColor; }
+.dz-nepostule { font: italic 400 21px/1.4 var(--font-serif); color: $dz-marine; margin: 0 0 14px; }
+.dz-nepostule a { font: 14px/1.4 var(--font-sans); font-style: normal; white-space: nowrap; }
+.dz .page-header__date { font: 13px/1.4 var(--font-sans); color: $dz-gris; margin: 0; }
+
+// ----- rangées -----
+.dz-rang { margin-top: 72px; }
+.dz-rang--obj { margin-top: 34px; }
+.dz-ouv + .dz-rang { margin-top: 0; }
+.dz-texte > :first-child, .dz-duo__col > :first-child { margin-top: 0; }
+@media (min-width: 980px) {
+  .dz-ouv__pied { margin-left: $dz-marge + $dz-goutt; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }
+  .dz-ouv__pied .dz-qui { grid-row: 1 / span 2; }
+  .dz-rang--haut, .dz-rang--obj { display: grid; grid-template-columns: $dz-marge minmax(0, 1fr); column-gap: $dz-goutt; }
+  .dz-rang--haut .dz-marge { position: sticky; top: 96px; align-self: start; padding-top: 8px; }
+}
+
+// ----- marge : appareil savant -----
+.dz-m-titre { font: 600 12px/1.3 var(--font-sans); letter-spacing: 0.12em; text-transform: uppercase; color: $dz-marine; margin: 0 0 8px; }
+.dz ul.dz-m-liste { list-style: none; margin: 0 0 26px; padding: 0 !important; font: 14px/1.5 var(--font-sans); }
+main .dz .dz-m-liste li { margin: 0 0 3px !important; padding: 0 !important; }
+main .dz .dz-m-liste li::before { content: none !important; }
+.dz-m-refs li { color: $dz-gris; }
+.dz-m-refs a { font-weight: 600; margin-right: 4px; }
+.dz-sommaire a { color: $dz-marine; text-decoration: none; }
+.dz-sommaire a:hover { text-decoration: underline; }
+@media (max-width: 979px) {
+  // téléphone et tablette : la marge précède le texte, en lignes compactes
+  .dz-rang--haut .dz-marge { margin: 0 0 36px; padding-bottom: 20px; border-bottom: 1px solid rgba(15, 15, 18, 0.12); }
+  .dz ul.dz-m-liste { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-bottom: 18px; }
+  .dz ul.dz-m-refs { display: block; }
+}
+
+// ----- haut de page : exergue, trois questions en cascade -----
+.dz h2#la-discipline-du-regard + p, .dz h2#the-discipline-of-attention + p {
+  margin: 6px 0 24px; font: italic 300 clamp(26px, 3vw, 38px)/1.18 var(--font-serif); color: $dz-marine;
+}
+.dz ol.trois-questions { display: block !important; list-style: none; margin: 26px 0 24px; padding: 0 !important; counter-reset: none; }
+main .dz ol.trois-questions li {
+  display: flex; gap: 16px; align-items: baseline; margin: 0 !important; padding: 8px 0 !important;
+  border: 0 !important; background: none !important;
+  font: italic 400 clamp(24px, 2.8vw, 34px)/1.18 var(--font-serif); color: var(--color-text-body, #1A1A1F);
+}
+main .dz ol.trois-questions li::before { content: none !important; }
+main .dz ol.trois-questions li:nth-child(2) { padding-left: 9% !important; }
+main .dz ol.trois-questions li:nth-child(3) { padding-left: 18% !important; }
+.dz .trois-questions__n {
+  position: static !important; width: auto !important; height: auto !important; background: none !important;
+  font: normal 600 13px/1 var(--font-sans) !important; color: $dz-gris !important; letter-spacing: 0.08em; flex: none;
+}
+@media (max-width: 599px) {
+  main .dz ol.trois-questions li:nth-child(2) { padding-left: 5% !important; }
+  main .dz ol.trois-questions li:nth-child(3) { padding-left: 10% !important; }
+}
+
+// ----- schéma de principe des trois axes (shortcode trois-axes) -----
+.trois-axes { margin: 0; }
+.figure-lecture > figure.trois-axes { margin: 0; }
+.trois-axes__schema { display: grid; grid-template-columns: 170px minmax(0, 1fr); align-items: center; }
+.trois-axes__ici { position: relative; margin: 0; display: flex; justify-content: center; align-self: stretch; align-items: center; }
+.trois-axes__ici::after { content: ""; position: absolute; right: 0; top: 50%; width: calc(50% - 58px); border-top: 2px dashed $dz-marine; }
+.trois-axes__disque {
+  width: 116px; height: 116px; border-radius: 50%; background: $dz-marine; color: #fff;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 2px;
+}
+.trois-axes__disque strong { font: 700 13px/1.2 var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; }
+.trois-axes__disque em { font: italic 400 15px/1.2 var(--font-serif); }
+.trois-axes__ailleurs { position: relative; padding: 2px 0 2px 34px; border-left: 2px dashed $dz-marine; }
+.trois-axes__ailleurs-titre { font: 600 13px/1.3 var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase; color: $dz-gris; margin: 0 0 6px; }
+.trois-axes__axe { position: relative; padding: 9px 0 9px 26px; }
+.trois-axes__axe::before { content: ""; position: absolute; left: -34px; top: 22px; width: 38px; border-top: 2px dashed $dz-marine; }
+.trois-axes__axe::after {
+  content: ""; position: absolute; left: 4px; top: 15px; width: 14px; height: 14px; box-sizing: border-box;
+  border: 2px solid $dz-marine; border-radius: 50%; background: var(--color-bg, #FAFAF6);
+}
+.trois-axes__forme { display: block; font: 400 19px/1.3 var(--font-serif); color: $dz-marine; }
+.trois-axes__nom { display: block; font: 600 13px/1.4 var(--font-sans); letter-spacing: 0.05em; color: $dz-gris; }
+.trois-axes__ex { display: block; font: 14px/1.45 var(--font-sans); color: $dz-texte-2; }
+.trois-axes__legende { font: 13px/1.45 var(--font-sans); color: $dz-gris; margin-top: 14px; max-width: 600px; }
+@media (max-width: 699px) {
+  .trois-axes__schema { display: block; }
+  .trois-axes__ici { justify-content: flex-start; margin-bottom: 0; }
+  .trois-axes__ici::after { display: none; }
+  .trois-axes__disque { width: 84px; height: 84px; }
+  .trois-axes__disque em { font-size: 13px; }
+  .trois-axes__ailleurs { margin-left: 41px; padding-top: 10px; }
+}
+
+// ----- la boucle, pièce maîtresse : de l'air, aucune retouche -----
+.dz-boucle { margin: 64px 0 8px; padding-top: 40px; border-top: 1px solid $dz-filet; }
+
+// ----- deux colonnes -----
+@media (min-width: 980px) {
+  .dz-duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }
+  .dz-duo .exemplaire { margin-top: 0; }
+}
+
+// ----- frontière : sans boîte -----
+.dz .anthropie-frontiere { border: 0; padding: 0; background: none; margin: 0; }
+.dz .anthropie-frontiere__titre {
+  font: 400 clamp(26px, 2.8vw, 34px)/1.15 var(--font-serif) !important; letter-spacing: -0.01em;
+  text-transform: none !important; color: $dz-marine; border: 0 !important; padding: 0 !important; margin: 0 0 22px;
+}
+.dz .anthropie-frontiere__col { border: 0 !important; }
+
+// ----- objections : un dossier, intitulés en marge -----
+.dz-obj__n { font: 600 12px/1.45 var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase; color: $dz-marine; margin: 6px 0 0; }
+.dz-obj__n span { display: block; font: 300 40px/1 var(--font-serif); letter-spacing: 0; margin-bottom: 8px; }
+.dz-rang--obj .dz-texte > p > strong:first-child {
+  display: block; margin-bottom: 10px; font: italic 400 clamp(22px, 2.3vw, 27px)/1.25 var(--font-serif); color: $dz-marine;
+}
+@media (max-width: 979px) {
+  .dz-rang--obj .dz-obj__n { margin: 0 0 6px; }
+  .dz-obj__n span { display: inline; font-size: 26px; margin: 0 10px 0 0; }
+}
+
+// ----- notions voisines : nom, puis distinction -----
+@media (min-width: 980px) {
+  .dz .notion > summary { display: grid !important; grid-template-columns: $dz-marge minmax(0, 1fr) auto; column-gap: $dz-goutt; }
+  .dz .notion__suite { margin-left: $dz-marge + $dz-goutt; }
+}
+.dz .notion__avec::before { content: "≠ "; color: $dz-marine; font-weight: 700; }
+.dz #anthropie-et-anthropique .notion__avec::before { content: none; }  // l'adjectif a un emploi propre au cadre : pas d'opposition
+
+// ----- livre, questions fréquentes -----
+.dz .exemplaire { border: 0; border-top: 1px solid $dz-filet; background: none; padding-left: 0; padding-right: 0; }
+.dz .faq-visible h3 { font-weight: 700 !important; }  // questions en gras (auteur, 01/12/2026)
+@media (max-width: 1279px) { .figure-lecture > figure.trois-axes { margin-bottom: 24px; } }  // figure et lecture se suivent : de l'air entre elles

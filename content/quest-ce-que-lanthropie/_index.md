@@ -65,6 +65,35 @@ frontiere:
     - texte: "Apporter une réponse unique : elle fournit une manière de poser les questions avec plus de netteté."
       ancre: "quelques-domaines-dapplication"
       section: "Domaines d'application"
+# Mise en page éditoriale (maquette D, arbitrage de l'auteur du 01/12/2026 ; pièces dans
+# D:\PRO\06_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01). Lu par layouts/quest-ce-que-lanthropie/list.html (ouverture,
+# marge, intitulés des objections) et par le shortcode trois-axes (schéma de principe, HTML : texte lisible et indexable).
+editoriale:
+  nepostule: "Elle ne postule pas que tout est transfert."
+  lien_regles: "Règle d'enquête, règle d'arrêt"
+  voisines: "Notions voisines"
+  references: "Références"
+  refs:
+    - {awp: "awp-01", texte: "définition canonique"}
+    - {awp: "awp-07", texte: "règle d'arrêt, protocole de réfutation"}
+  sommaire_titre: "Sur cette page"
+  sommaire:
+    - {ancre: "définition", libelle: "Définition"}
+    - {ancre: "les-trois-axes-de-transfert", libelle: "Le mécanisme"}
+    - {ancre: "objections-et-limites", libelle: "Objections et limites"}
+    - {ancre: "notions-voisines", libelle: "Notions voisines"}
+    - {ancre: "le-livre", libelle: "Le livre"}
+    - {ancre: "questions-frequentes", libelle: "Questions"}
+  objections: ["Une filiation intellectuelle assumée", "Une hypothèse susceptible d'être éprouvée", "Un apport conceptuel délimité"]
+trois_axes:
+  ici: "Ici"
+  ordre: "un ordre local"
+  ailleurs: "Ailleurs"
+  legende: "Schéma de principe, illustratif&nbsp;: les trois directions possibles du déplacement. Le mécanisme complet est la boucle anthropique, plus bas."
+  axes:
+    - {nom: "Spatial", forme: "Externalisation vers d'autres lieux", vers: "autre lieu", exemples: "pollution déplacée, extraction lointaine, relégation territoriale"}
+    - {nom: "Temporel", forme: "Report vers d'autres temps", vers: "autre temps", exemples: "dette, sous-investissement, charge transmise aux générations futures"}
+    - {nom: "Social", forme: "Déplacement vers d'autres groupes", vers: "autre groupe", exemples: "exclusion, précarisation, captation asymétrique des coûts"}
 journal:  # révisions qui changent la lecture de la page (partials/page-date-visible.html affiche la plus récente)
   - {date: 2026-11-30, texte: "Ajout : une réponse sur les coûts cachés du développement des civilisations et sur ce que le cadre en dit."}
   - {date: 2026-11-13, texte: "Relecture des sources : critères de saturation alignés sur AWP-07, AWP-02 donné pour première esquisse, effet boomerang crédité à Ulrich Beck ; outils de Lomekwi antérieurs au genre Homo ; règle d'enquête bornée (AWP-07, P1) ; usages antérieurs du mot bornés à ceux recensés ; principe anthropique de Carter dans sa version forte."}
@@ -82,6 +111,7 @@ ressource:  # index /ressources/ : en tête du cadre d'analyse (arbitrage PRO-20
   bouton: "Lire la définition"
   livres: ["anthropie-ordre-ici-dette-ailleurs"]
 ---
+<!--dz:haut-->
 
 ## Définition
 
@@ -89,15 +119,13 @@ Selon sa définition canonique ([AWP-01](/awp/awp-01/), § 1.2), tout ordre loca
 
 L'anthropie ne prétend pas constituer une théorie achevée. Il s'agit d'une hypothèse de travail à valeur heuristique&nbsp;: elle permet de poser des questions que d'autres cadres analytiques ne formulent pas, ou qu'ils tendent à neutraliser. Elle ne postule pas que tout est transfert&nbsp;: elle en tire une règle d'enquête — devant un ordre stable, chercher où va le désordre avant de conclure qu'il est résolu —, bornée par une règle d'arrêt qui dit quand conclure qu'un désordre a été résorbé sur place, aucun ailleurs n'en recevant plus qu'un seuil fixé d'avance ([AWP-07](/awp/awp-07/), proposition P1).
 
-## Le mot, ses usages, le concept
+## La discipline du regard
 
-Le mot «&nbsp;anthropie&nbsp;» dérive du grec *ánthrôpos*, «&nbsp;l'être humain&nbsp;». Il appartient à une famille lexicale ancienne — philanthropie, misanthropie, lycanthropie — où le suffixe *-anthropie* forme des termes relatifs à l'humain.
+L'anthropie propose une posture analytique simple&nbsp;: devant tout ordre stable, demander où s'écoule le désordre.
 
-Le mot lui-même, ou des formes voisines, a connu des usages dispersés chez plusieurs auteurs, le plus souvent par proximité avec l'entropie, dans des contextes philosophiques, anthropologiques ou technologiques — Bernard Stiegler, notamment, l'a employé pour désigner une entropie d'origine humaine, à laquelle il opposait la «&nbsp;néguanthropie&nbsp;». Aucun des usages que nous avons recensés n'en avait fixé une définition opératoire en sciences sociales.
+Cette discipline du regard conduit à interroger les zones d'ombre de la stabilité apparente&nbsp;: ce qui est reporté, ce qui est externalisé, ce qui est rendu supportable ici parce qu'il devient moins visible ailleurs.
 
-Stéphane Lalut n'invente donc pas le mot&nbsp;: il en propose un usage conceptuel spécifique. Dans le livre *ANTHROPIE — Ordre ici. Dette ailleurs* (2025), puis dans les *Anthropie Working Papers* (2026), l'anthropie désigne l'hypothèse selon laquelle les systèmes sociaux produisent de l'ordre local en déplaçant leur désordre vers d'autres lieux, d'autres temps ou d'autres groupes sociaux. L'originalité ne tient pas à la création du mot, mais à sa stabilisation comme hypothèse opératoire — dotée d'une définition canonique, de critères observables et d'un corpus daté (DOI).
-
-Le cadre anthropique se construit comme une discipline du regard&nbsp;: devant tout ordre stable, il invite à demander non seulement comment cet ordre tient, mais aussi où s'écoule le désordre qu'il produit ou qu'il déplace.
+Elle s'applique à de nombreux domaines&nbsp;: finances publiques, transition énergétique, recherche académique, organisation territoriale, politiques sociales, infrastructures techniques.
 
 ## Les trois questions fondamentales
 
@@ -115,21 +143,70 @@ Ces trois questions déplacent le regard. Elles conduisent à ne plus prendre l'
 
 Le déplacement du désordre peut prendre plusieurs formes. Le cadre anthropique en distingue trois principales&nbsp;:
 
-| Axe de transfert | Forme | Exemples typiques |
-|---|---|---|
-| **Spatial** | Externalisation vers d'autres lieux | pollution déplacée, extraction lointaine, relégation territoriale |
-| **Temporel** | Report vers d'autres temps | dette, sous-investissement, charge transmise aux générations futures |
-| **Social** | Déplacement vers d'autres groupes | exclusion, précarisation, captation asymétrique des coûts |
+<!--dz:large-->
 
+{{< trois-axes >}}
 Ces trois axes ne s'excluent pas. Dans de nombreuses configurations, ils se combinent.
 
 Les trois axes disent où la charge est déplacée&nbsp;; la boucle anthropique dit ce qu'elle peut devenir.
+{{< /trois-axes >}}
+
+<!--dz:boucle-->
 
 {{< boucle-anthropique legende="renvoi" >}}
+
+<!--dz:plein-->
 
 La page [Qu'est-ce que la boucle anthropique&nbsp;?](/boucle-anthropique/) la présente en détail, et [AWP-07 — *La boucle anthropique*](/awp/awp-07/) la formalise&nbsp;: définitions, états et conditions de réfutation.
 
 Dans le métaprogramme numérique contemporain, les trois axes atteignent un réceptacle que le corpus traite comme un cas limite&nbsp;: l'attention. L'extériorisation cognitive est aussi ancienne que l'outil, la main et le langage&nbsp;; la cognition outillée a permis d'étendre les déplacements du désordre dans l'espace, le temps et le social. Mais, quand les espaces qui reçoivent le désordre — lieux, temps, groupes — saturent, le désordre peut revenir vers les prises concrètes de la cognition — attention captée, jugement délégué, dispositifs qui les prolongent. Il ne s'agit pas d'un quatrième axe, mais d'une forme de retour anthropique, dirigée vers la capacité même qui avait rendu le déplacement possible.
+
+<!--dz:duo-->
+
+## Une hypothèse opératoire
+
+Le cadre anthropique ne consiste pas à dénoncer abstraitement un désordre du monde. Il cherche au contraire à identifier, dans chaque configuration concrète, le mécanisme par lequel un ordre local se maintient en exportant une part de ses coûts.
+
+Autrement dit, l'enjeu n'est pas seulement de constater qu'un ordre existe, mais de comprendre&nbsp;:
+
+- sur quoi il repose&nbsp;;
+- qui en supporte le coût&nbsp;;
+- et par quelles médiations ce coût devient peu lisible, peu dicible ou politiquement secondaire.
+
+<!--dz:colonne-->
+
+## Quelques domaines d'application
+
+L'anthropie peut être mobilisée dans des champs très différents&nbsp;:
+
+- **Finances publiques**&nbsp;: à qui le coût est-il reporté, dans le temps ou entre groupes sociaux&nbsp;? Appliqué à la dette, le cadre déplace la question du volume vers [qui décide aujourd'hui et qui devra s'adapter demain](/dette-publique-generations-futures/#anthropie).
+- **Transition énergétique**&nbsp;: où le désordre matériel est-il déplacé, et sous quelle forme revient-il&nbsp;?
+- **Recherche académique**&nbsp;: quelles marges absorbent le coût de l'ordre institutionnel&nbsp;? Le cadre s'applique à lui-même dans [la position du chercheur indépendant](/chercheur-independant/).
+- **Organisation territoriale**&nbsp;: quels territoires héritent des charges que d'autres centres rendent invisibles&nbsp;?
+
+Le cadre n'apporte pas une réponse unique à ces questions. Il fournit une manière de les poser avec plus de netteté.
+
+<!--dz:frontiere-->
+
+<!--dz:plein-->
+
+## Objections et limites
+
+Une hypothèse se juge aussi à ce qu'elle concède. Trois objections reviennent — les voici, avec ce qu'elles ont de fondé.
+
+<!--dz:objection-->
+
+**«&nbsp;L'anthropie ne fait que renommer les externalités.&nbsp;»** L'objection a un socle réel&nbsp;: l'économie décrit depuis longtemps les coûts reportés sur des tiers, et la tradition du report des coûts (*cost-shifting*) issue de K. W. Kapp a montré dès 1950 que ces transferts sont systémiques plutôt qu'accidentels. Le cadre anthropique assume cette filiation. Sa différence&nbsp;: là où l'externalité isole des cas de «&nbsp;défaillance du marché&nbsp;», l'anthropie unifie les trois axes — spatial, temporel, social — en un mécanisme unique, et interroge ce que l'externalité laisse hors champ&nbsp;: les médiations qui rendent le transfert invisible.
+
+<!--dz:objection-->
+
+**«&nbsp;L'hypothèse est trop générale pour être réfutable.&nbsp;»** Concession&nbsp;: une grille qui peut tout relire risque de ne rien expliquer. C'est pourquoi le cadre se donne des conditions observables de saturation — capacité du réceptacle atteinte, ou contestation qui ne permet plus de rendre le transfert invisible — et un protocole qui dit ce qui le réfuterait ([AWP-07](/awp/awp-07/))&nbsp;; [AWP-02](/awp/awp-02/) en avait donné une première esquisse, le coût marginal croissant de la déportation et l'effet boomerang (le mot est d'Ulrich Beck). Il se présente comme hypothèse de travail à valeur heuristique, non comme théorie achevée (voir [AWP-01](/awp/awp-01/)).
+
+<!--dz:objection-->
+
+**«&nbsp;Rien de neuf&nbsp;: la longue durée, les systèmes-mondes, l'écologie politique disaient déjà cela.&nbsp;»** En partie vrai — le cadre dialogue explicitement avec ces traditions. L'apport revendiqué n'est pas la découverte du transfert, mais sa stabilisation opératoire&nbsp;: une définition canonique, un vocabulaire ([glossaire](/glossaire/)), des critères et un corpus daté qui permettent de le citer et de le tester.
+
+<!--dz:plein-->
 
 ## Notions voisines {#notions-voisines}
 
@@ -198,44 +275,19 @@ L'anthropologie est une discipline&nbsp;: la science des sociétés humaines, de
 
 </div>
 
-## La discipline du regard
+<!--dz:plein-->
 
-L'anthropie propose une posture analytique simple&nbsp;: devant tout ordre stable, demander où s'écoule le désordre.
+## Le mot, ses usages, le concept
 
-Cette discipline du regard conduit à interroger les zones d'ombre de la stabilité apparente&nbsp;: ce qui est reporté, ce qui est externalisé, ce qui est rendu supportable ici parce qu'il devient moins visible ailleurs.
+Le mot «&nbsp;anthropie&nbsp;» dérive du grec *ánthrôpos*, «&nbsp;l'être humain&nbsp;». Il appartient à une famille lexicale ancienne — philanthropie, misanthropie, lycanthropie — où le suffixe *-anthropie* forme des termes relatifs à l'humain.
 
-Elle s'applique à de nombreux domaines&nbsp;: finances publiques, transition énergétique, recherche académique, organisation territoriale, politiques sociales, infrastructures techniques.
+Le mot lui-même, ou des formes voisines, a connu des usages dispersés chez plusieurs auteurs, le plus souvent par proximité avec l'entropie, dans des contextes philosophiques, anthropologiques ou technologiques — Bernard Stiegler, notamment, l'a employé pour désigner une entropie d'origine humaine, à laquelle il opposait la «&nbsp;néguanthropie&nbsp;». Aucun des usages que nous avons recensés n'en avait fixé une définition opératoire en sciences sociales.
 
-## Une hypothèse opératoire
+Stéphane Lalut n'invente donc pas le mot&nbsp;: il en propose un usage conceptuel spécifique. Dans le livre *ANTHROPIE — Ordre ici. Dette ailleurs* (2025), puis dans les *Anthropie Working Papers* (2026), l'anthropie désigne l'hypothèse selon laquelle les systèmes sociaux produisent de l'ordre local en déplaçant leur désordre vers d'autres lieux, d'autres temps ou d'autres groupes sociaux. L'originalité ne tient pas à la création du mot, mais à sa stabilisation comme hypothèse opératoire — dotée d'une définition canonique, de critères observables et d'un corpus daté (DOI).
 
-Le cadre anthropique ne consiste pas à dénoncer abstraitement un désordre du monde. Il cherche au contraire à identifier, dans chaque configuration concrète, le mécanisme par lequel un ordre local se maintient en exportant une part de ses coûts.
+Le cadre anthropique se construit comme une discipline du regard&nbsp;: devant tout ordre stable, il invite à demander non seulement comment cet ordre tient, mais aussi où s'écoule le désordre qu'il produit ou qu'il déplace.
 
-Autrement dit, l'enjeu n'est pas seulement de constater qu'un ordre existe, mais de comprendre&nbsp;:
-
-- sur quoi il repose&nbsp;;
-- qui en supporte le coût&nbsp;;
-- et par quelles médiations ce coût devient peu lisible, peu dicible ou politiquement secondaire.
-
-## Objections et limites
-
-Une hypothèse se juge aussi à ce qu'elle concède. Trois objections reviennent — les voici, avec ce qu'elles ont de fondé.
-
-**«&nbsp;L'anthropie ne fait que renommer les externalités.&nbsp;»** L'objection a un socle réel&nbsp;: l'économie décrit depuis longtemps les coûts reportés sur des tiers, et la tradition du report des coûts (*cost-shifting*) issue de K. W. Kapp a montré dès 1950 que ces transferts sont systémiques plutôt qu'accidentels. Le cadre anthropique assume cette filiation. Sa différence&nbsp;: là où l'externalité isole des cas de «&nbsp;défaillance du marché&nbsp;», l'anthropie unifie les trois axes — spatial, temporel, social — en un mécanisme unique, et interroge ce que l'externalité laisse hors champ&nbsp;: les médiations qui rendent le transfert invisible.
-
-**«&nbsp;L'hypothèse est trop générale pour être réfutable.&nbsp;»** Concession&nbsp;: une grille qui peut tout relire risque de ne rien expliquer. C'est pourquoi le cadre se donne des conditions observables de saturation — capacité du réceptacle atteinte, ou contestation qui ne permet plus de rendre le transfert invisible — et un protocole qui dit ce qui le réfuterait ([AWP-07](/awp/awp-07/))&nbsp;; [AWP-02](/awp/awp-02/) en avait donné une première esquisse, le coût marginal croissant de la déportation et l'effet boomerang (le mot est d'Ulrich Beck). Il se présente comme hypothèse de travail à valeur heuristique, non comme théorie achevée (voir [AWP-01](/awp/awp-01/)).
-
-**«&nbsp;Rien de neuf&nbsp;: la longue durée, les systèmes-mondes, l'écologie politique disaient déjà cela.&nbsp;»** En partie vrai — le cadre dialogue explicitement avec ces traditions. L'apport revendiqué n'est pas la découverte du transfert, mais sa stabilisation opératoire&nbsp;: une définition canonique, un vocabulaire ([glossaire](/glossaire/)), des critères et un corpus daté qui permettent de le citer et de le tester.
-
-## Quelques domaines d'application
-
-L'anthropie peut être mobilisée dans des champs très différents&nbsp;:
-
-- **Finances publiques**&nbsp;: à qui le coût est-il reporté, dans le temps ou entre groupes sociaux&nbsp;? Appliqué à la dette, le cadre déplace la question du volume vers [qui décide aujourd'hui et qui devra s'adapter demain](/dette-publique-generations-futures/#anthropie).
-- **Transition énergétique**&nbsp;: où le désordre matériel est-il déplacé, et sous quelle forme revient-il&nbsp;?
-- **Recherche académique**&nbsp;: quelles marges absorbent le coût de l'ordre institutionnel&nbsp;? Le cadre s'applique à lui-même dans [la position du chercheur indépendant](/chercheur-independant/).
-- **Organisation territoriale**&nbsp;: quels territoires héritent des charges que d'autres centres rendent invisibles&nbsp;?
-
-Le cadre n'apporte pas une réponse unique à ces questions. Il fournit une manière de les poser avec plus de netteté.
+<!--dz:plein-->
 
 ## Explorer le cadre
 
@@ -243,10 +295,18 @@ Le cadre n'apporte pas une réponse unique à ces questions. Il fournit une mani
 
 Plusieurs pages prolongent le cadre sur ses terrains d'application&nbsp;: [Qu'est-ce que la dette technologique&nbsp;?](/dette-technologique/), [Qui paie vraiment la dette publique&nbsp;?](/qui-paie-la-dette-publique/), [Qu'est-ce que l'effet rebond&nbsp;?](/effet-rebond/), [Qu'est-ce que la boucle anthropique&nbsp;?](/boucle-anthropique/), [Qu'est-ce que la réversibilité sociale&nbsp;?](/reversibilite-sociale/) et [Qu'est-ce que les communs négatifs&nbsp;?](/communs-negatifs/) L'application du cadre à l'histoire longue est documentée jalon par jalon dans [le Registre des coûts déportés](/registre-des-couts-deportes/), l'appareil documentaire du livre en consultation libre. Ces pages, les données sur la dette publique et les guides sont rassemblés dans les [Ressources](/ressources/).
 
+<!--dz:duo-->
+
 ## Le livre
 
 Le cadre présenté sur cette page est déployé dans le livre [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) (630 pages)&nbsp;: sept configurations historiques, l'appareil conceptuel complet et ses applications contemporaines. Pour l'application aux finances publiques, voir [*Dette Publique&nbsp;: Qui paie vraiment&nbsp;?*](/livres/dette-publique-qui-paie-vraiment/)
 
+<!--dz:colonne-->
+
+{{< consultation slug="anthropie-ordre-ici-dette-ailleurs" >}}
+
+<!--dz:large-->
+
 ## Questions fréquentes {#questions-frequentes}
 
-{{< faq-visible >}}
+{{< faq-visible colonnes="2" >}}

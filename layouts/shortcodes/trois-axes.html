@@ -1,0 +1,34 @@
+{{- /* {{< trois-axes >}}lecture en Markdown{{< /trois-axes >}} — schéma de principe des trois axes de transfert
+       (page « Qu'est-ce que l'anthropie ? », maquette D, arbitrage de l'auteur du 01/12/2026).
+       Illustratif : il ne remplace pas la boucle anthropique et le dit dans sa légende. HTML et CSS, comme
+       notion-schema : le texte reste lisible, traduit et indexable ; une seule version, en colonne sur téléphone.
+       Convention de la boucle : flèches en tirets (transitions possibles), marine (couleur des brins) ; pas d'orange,
+       qui y marque le retour. Données : front matter `trois_axes` (ici, ordre, ailleurs, legende, axes[nom, forme,
+       vers, exemples]). La lecture (texte intérieur) se pose à droite par l'organe du site `.figure-lecture`
+       (_ressource-relief.scss : figure de 864 px et lecture, à partir de 1 280 px). */ -}}
+{{- $s := .Page.Params.trois_axes -}}
+{{- if not $s -}}{{- errorf "trois-axes : front matter trois_axes absent sur %s" .Page.RelPermalink -}}{{- end -}}
+{{- if ne (len $s.axes) 3 -}}{{- errorf "trois-axes : trois axes attendus sur %s" .Page.RelPermalink -}}{{- end -}}
+<div class="figure-lecture">
+<figure class="trois-axes">
+  <div class="trois-axes__schema">
+    <p class="trois-axes__ici"><span class="trois-axes__disque"><strong>{{ $s.ici }}</strong><em>{{ $s.ordre }}</em></span></p>
+    <div class="trois-axes__ailleurs">
+      <p class="trois-axes__ailleurs-titre">{{ $s.ailleurs }}</p>
+      <div class="trois-axes__liste">
+        {{- range $s.axes }}
+        <div class="trois-axes__axe">
+          <span class="trois-axes__forme">{{ partial "fr-typo.html" .forme }}</span>
+          <span class="trois-axes__nom">{{ .nom }} · {{ .vers }}</span>
+          <span class="trois-axes__ex">{{ partial "fr-typo.html" .exemples }}</span>
+        </div>
+        {{- end }}
+      </div>
+    </div>
+  </div>
+  <figcaption class="trois-axes__legende">{{ partial "fr-typo.html" ($s.legende | markdownify) }}</figcaption>
+</figure>
+<div class="figure-lecture__texte">
+{{ .Inner | markdownify }}
+</div>
+</div>
