@@ -1,5 +1,18 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-01 — Extraits « voix » des fiches livres : Promesses remplacé, quatre raccords (`81849ebc`, `bbe187e9`)
+
+- Promesses (demande de l'auteur) : la scène du médecin (ch. 1) cède la place à la scène d'ouverture (« Un soir de
+  campagne… ») et à la thèse en chute (« La campagne parle le langage du mandat impératif dans un système
+  constitutionnel fondé sur le mandat représentatif. ») ; ligne de carte « C'est ainsi que parle une campagne… ».
+- Revue des six autres extraits avec le même critère (la scène mène à la chute, la thèse est visible, aucun départ sans
+  contexte) : Dette et Livresque gardés ; raccord ajouté à Premier coup (ouverture du prologue avant « Mais suivez
+  l'erreur »), ANTHROPIE FR et EN (phrase de la « facture ailleurs » avant « Qui paie ? »), Odyssée (« La presse ne
+  sait pas ce qu'elle imprime » avant la chute). Option non retenue à ce jour : ouverture d'ANTHROPIE (centre de
+  données) à la place d'Uruk, décision de l'auteur.
+- Verbatim contrôlé contre les éditions en vente ; hugo 0, typo_build 0, check-all --ci 0 ; pages servies relues après
+  déploiement. Reste nommé : l'extrait de Dette se revérifie contre la prochaine édition (`/reprise-dette`, point « Propagation (R3) »).
+
 ## 2026-11-30 — Contrôle de relecture : valeurs tolérées, causes regroupées, instantanés à empreinte (étape 2)
 
 - **Tolérance** : une phrase servie dont seuls une valeur ou une date changent, dans une tournure déjà relue (même
