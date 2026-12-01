@@ -62,11 +62,13 @@ related_awp:
   - chapter: "What public accounts can establish about the displacement of the public debt burden"
     awp: "awp-09"
 # Extrait « voix » (07/11/2026, à la demande de l'auteur) : scène verbatim de la dernière édition, vérifiée
+# 01/12/2026 : ajout de la phrase qui annonce « Who pays? » (même source, vérifiée mot pour mot).
 # mot pour mot contre la source : édition révisée de 644 p. (en vente), 02_FABRIQUE/chaine-broche/08-PDF/complet_en/pdf_complet_source.html.
 extrait_voix:
   source: "Age 2 · “3,200 BCE Cuneiform: Carved to Last”"
   paragraphes:
-    - "Uruk, storehouse of the temple of Inanna. An accountant tilts his reed stylus. Angle, pressure: the round tip sinks into the clay. Five impressions, one traced sign: five sheep. An inventory move; the tipping of a world. Not that the sign represents the animal: it replaces it—and, above all, it remains when the wool tears and the beast dies. The thing passes; the mark holds. […]"
+    - "Uruk, storehouse of the temple of Inanna. An accountant tilts his reed stylus. Angle, pressure: the round tip sinks into the clay. Five impressions, one traced sign: five sheep. An inventory move; the tipping of a world. Not that the sign represents the animal: it replaces it—and, above all, it remains when the wool tears and the beast dies. The thing passes; the mark holds."
+    - "This is where the new mechanism begins: reducing local uncertainty (who owes what, to whom, when) by shifting the bill elsewhere. […]"
   ligne: "The thing passes; the mark holds."
   chute: "Who pays?"
 ---

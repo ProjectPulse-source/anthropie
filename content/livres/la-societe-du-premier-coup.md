@@ -52,9 +52,12 @@ surtitre: "Essai · Axe social du cadre anthropique"
 accroche: "Nous ne disposons pas tous du même nombre d'essais. Certains peuvent rater, revenir, retenter — d'autres n'ont droit qu'à un seul essai."
 # Verbatim du manuscrit révisé (03_LIVRES/premier-coup/01_SOURCE/LIVRE_MANUSCRIT_COMPLET_LECTURE.md, prologue),
 # coupé AVANT la phrase statistique : un chiffre détaché de sa note n'a pas sa place dans un extrait (arbitrage Audit-05).
+# Extrait « voix » (01/12/2026) : le prologue s'ouvre désormais sur sa scène (l'amphithéâtre) au lieu de commencer
+# par « Mais » ; verbatim vérifié mot pour mot contre l'EPUB en vente, 03_LIVRES/premier-coup/03_LIVRABLES/PREMIER_COUP_KINDLE_FINAL.epub.
 extrait_voix:
   source: "Prologue · « La même erreur »"
   paragraphes:
+    - "L'amphithéâtre n'était pas le bon. La matière ne ressemblait pas à sa brochure ; le métier entrevu s'est défait à mesure qu'on s'en approchait. […] Se tromper de voie à dix-huit ans n'est le monopole de personne."
     - "Mais suivez l'erreur un an de plus, et les chemins se séparent. Chez les uns, elle s'appelle bientôt une réorientation : on change de filière à la rentrée suivante, le loyer continue d'être payé, et dans le récit familial l'épisode devient « l'année où il s'est cherché ». Chez les autres, le même faux départ n'a pas de rentrée suivante : il faut travailler, le loyer n'attend pas, et l'on quitte les études sans titre — non parce que l'erreur était plus grave, mais parce que rien n'était là pour l'amortir. […]"
   chute: "La même erreur. Deux avenirs."
 # Prolongements en cartes (type, titre, note) : reprend la section « Pour prolonger » du corps, retirée le 07/11/2026.
