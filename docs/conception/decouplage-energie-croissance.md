@@ -301,3 +301,18 @@ Méthode `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\METHODE_REPRISE_RES
   `hugo.yml` n° 43393816179 réussi (build, mise en ligne, contrôle de fumée, relecture). Attestation de la version
   servie : faite le 13/11/2026 à 9 h 33 (heure de Paris) ; HTML servi identique au build contrôlé, aux empreintes de
   cache des feuilles et scripts près ; fichiers statiques servis (figures, cartes de partage) identiques au commit.
+
+### Sensibilité au millésime du PIB (01/12/2026)
+
+- Origine : réponse de D. Wiedenhofer (BOKU, 01/12) au fil du radar I02, qui signale Semieniuk (2024) ; arbitrage
+  `06_PROMOTION/REPONSES_COURRIELS/ARBITRAGE_2026-12-01/ARBITRAGE.md` (point ouvert A), sur décision de l'auteur.
+- Fait : paragraphe ajouté à « Confrontation à la recherche » (FR, EN) ; limite « PIB en parité de pouvoir d'achat »
+  complétée ; édition des séries EIA documentée dans les sources (champ `eia_mis_a_jour` du JSON) ; référence ajoutée.
+  Valeurs du tableau 2 transcrites de l'article publié (Ecological Economics 215, 2024), relues sur le PDF le 01/12 :
+  intensité 1971-2010, éditions IEA 2013 à 2023, de −0,76 % à −0,94 % par an (MER), de −1,08 % à −1,21 % (PPA).
+- Non fait (motif) : test de robustesse par millésime. L'EIA ne publie pas d'archives de son fichier groupé ; les
+  archives de la base WDI de la Banque mondiale le permettraient pour le PIB seul : à examiner, sans refonte.
+- Contrôles : build (`$?` = 0), `typo_build` 0 défaut, `check-all --ci` à 0, `check-dates-build` concordant ;
+  relecture phrase à phrase du texte servi (FR, EN) et instantanés refaits le 01/12 ; journal daté du 01/12 ;
+  `dates_affichage.json` : 30/11 inscrit à l'historique (jour de fond d'une entrée du journal, qui ne tenait que par
+  `lastmod`).
