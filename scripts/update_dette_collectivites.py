@@ -1128,6 +1128,20 @@ VERBE_SENAT = {"supprime": ("a supprimé %s", "deleted %s"), "adopte": ("a adopt
                "non_adopte": ("n'a pas adopté %s", "did not adopt %s"),
                "redige": ("a adopté une nouvelle rédaction de l'article qui portait %s",
                           "adopted a new wording of the article that carried %s")}
+# 01/12/2026 : quand le libellé désigne déjà l'article (art. 34, « l'article sur la DGF… »), « l'article qui portait »
+# le redoublait (« l'article qui portait l'article sur la DGF », servi le 01/12 après la première intégration réelle).
+VERBE_ARTICLE = {"adopte_modifie": ("a adopté avec modifications %s", "adopted with amendments %s"),
+                 "redige": ("a adopté une nouvelle rédaction de %s", "adopted a new wording of %s")}
+
+
+def verbe_senat(statut: str, n: int, L: int) -> str:
+    """Vote de séance du Sénat sur l'article n, nommé par son libellé (LIB_SENAT) : jamais « l'article qui portait
+    l'article … » ; un témoin le vérifie (temoin_coherence_senat)."""
+    lib = LIB_SENAT[n][L]
+    v = VERBE_ARTICLE if statut in VERBE_ARTICLE and lib.startswith(("l'article", "the article")) else VERBE_SENAT
+    return v[statut][L] % ("%s (art. %d)" % (lib, n))
+
+
 ART_SEANCE = {"supprime": ("a supprimé cet article", "deleted this article"),
               "adopte": ("a adopté cet article sans modification", "adopted this article unchanged"),
               "adopte_modifie": ("a adopté cet article modifié", "adopted this article as amended"),
@@ -1207,7 +1221,7 @@ def textes_senat(r: dict, lang: str) -> dict:
     # Les cinq mesures : bilan des votes de seance du Senat sur leurs articles.
     faits = [(n, res[str(n)]) for n in MESURES_ORDRE if str(n) in res]
     if faits:
-        items = [VERBE_SENAT[x["statut"]][L] % ("%s (art. %d)" % (LIB_SENAT[n][L], n)) for n, x in faits]
+        items = [verbe_senat(x["statut"], n, L) for n, x in faits]
         t["plf_senat_cinq"] = ("the Senate, examining the initial bill, %s" if L else "le Sénat, qui examine le texte initial, %s") % lg.enumere(items, lang)
     else:
         t["plf_senat_cinq"] = ("all five measures are in %s" if L else "les cinq mesures sont dans %s") % t["plf_senat_texte_rel"]
@@ -1379,7 +1393,12 @@ def bilan_senat(r: dict, es: dict, L: int, d) -> str:
     sur les articles 34 a 37 ; ensuite, le bilan des votes de seance."""
     faits = [(n, es["res"][str(n)]) for n in (37, 35, 36, 34, 84) if str(n) in es["res"]]
     if faits:
-        items = [("%s on %s" if L else "%s le %s") % (VERBE_SENAT[x["statut"]][L] % ("%s (art. %d)" % (LIB_SENAT[n][L], n)), d(x["date"]))
+        # 01/12/2026 : votes du même jour -> la date une seule fois, en tête (« le 28 novembre 2026 » revenait quatre fois).
+        if len({x["date"] for _, x in faits}) == 1:
+            items = [verbe_senat(x["statut"], n, L) for n, x in faits]
+            return (("In plenary, on %s, the Senate %s." if L else "En séance, le %s, le Sénat %s.")
+                    % (d(faits[0][1]["date"]), lg.enumere(items, "en" if L else "fr")))
+        items = [("%s on %s" if L else "%s le %s") % (verbe_senat(x["statut"], n, L), d(x["date"]))
                  for n, x in faits]
         return ("In plenary, the Senate %s." if L else "En séance, le Sénat %s.") % lg.enumere(items, "en" if L else "fr")
     if not r.get("plf_cs_date"):
@@ -1499,6 +1518,10 @@ def temoin_coherence_senat() -> None:
     import copy
     r0 = copy.deepcopy(r)
     r0["plf_senat"]["res"].pop("35", None)
+    # 01/12/2026 : et sans sort de séance des amendements de l'article 35 (la phrase d'avant le sort ne porte plus la
+    # condition : le témoin cessait de mordre dès l'intégration réelle du 28/11).
+    for a_ in [a_ for a_, x_ in r0["plf_senat"]["sorts"].items() if x_["article"] == 35]:
+        r0["plf_senat"]["sorts"].pop(a_)
     avant = textes_senat(r0, "fr")["plf_cs_fctva"]
     # n. 7 : amendement I-48 de la commission rejeté en séance, article 37 pas encore voté : les phrases produites passent la
     # garde, et la phrase d'avant le sort, laissée, la fait mordre.
@@ -1515,6 +1538,17 @@ def temoin_coherence_senat() -> None:
             fail("mutation senat_coherence : faux positif sur un sort de séance sans vote de l'article : " + " | ".join(faux))
     if not coherence_senat(s2, dict(textes_senat(s2, "fr"), plf_cs_cpeb=avant37), "fr"):
         fail("mutation senat_coherence : phrase d'avant le sort de séance non vue (controle ABSENT)")
+    # 01/12/2026 : pour chaque article et chaque vote, la tournure ne redouble jamais « l'article » (« l'article qui portait
+    # l'article sur la DGF » a été servi le 01/12) ; le motif du contrôle doit voir la tournure fautive (témoin positif).
+    import re
+    double = re.compile(r"l'article qui portait l'article|the article that carried the article")
+    if not double.search(VERBE_SENAT["adopte_modifie"][0] % ("%s (art. 34)" % LIB_SENAT[34][0])):
+        fail("mutation senat_coherence : le motif du redoublement ne voit pas la tournure fautive (controle ABSENT)")
+    for n_ in LIB_SENAT:
+        for st_ in VERBE_SENAT:
+            for L_ in (0, 1):
+                if double.search(verbe_senat(st_, n_, L_)):
+                    fail("tournure du Sénat qui redouble l'article : « %s »" % verbe_senat(st_, n_, L_))
     perime = dict(textes_senat(s, "fr"), plf_cs_fctva=avant)
     inc = coherence_senat(s, perime, "fr")
     if inc:
