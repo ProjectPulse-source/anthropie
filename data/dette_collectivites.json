@@ -17,8 +17,8 @@
    },
    "pib": {
     "jeu": "nama_10_gdp",
-    "maj_source": "2026-11-27T23:00:00+0100",
-    "sha256": "099e63fc3b77d4fc1ed5278fd407be31dca5cb4819e3a5d08b34bc5ad85780f6"
+    "maj_source": "2026-11-30T23:00:00+0100",
+    "sha256": "6fcbbc941b8c0704625e6ae40e056b85962d9021a4da3eeccc7ca89e248b2ced"
    },
    "dette": {
     "jeu": "gov_10q_ggdebt",
@@ -32,7 +32,7 @@
    },
    "ofgl": {
     "jeu": "data.ofgl.fr (4 bases consolidees)",
-    "maj_source": "2026-11-30T",
+    "maj_source": "2026-12-01T",
     "sha256": "c924192f0552b859d6837582dc5875f8ddf7ef1bbb41823aebb284e77dcc93a0"
    },
    "notif": {
@@ -1644,7 +1644,7 @@
   "plf_senat_texte_rel": "le texte initial que le Sénat examine",
   "plf_senat_cinq": "les cinq mesures sont dans le texte initial que le Sénat examine",
   "plf_senat_rct_reel": "2 décembre 2026",
-  "plf_senat_rct_paren": "examen prévu au Sénat le 2 décembre 2026",
+  "plf_senat_rct_paren": "ordre du jour du Sénat du 2 décembre 2026",
   "plf_senat_dilico": "inscrit à l'ordre du jour du Sénat du 2 décembre 2026",
   "plf_senat_dgf_court": "le Sénat est saisi du montant initial",
   "plf_senat_dgf": "et le Sénat est saisi du montant initial de 27,5 milliards",
@@ -1920,7 +1920,7 @@
   "plf_senat_texte_rel": "the initial bill the Senate is examining",
   "plf_senat_cinq": "all five measures are in the initial bill the Senate is examining",
   "plf_senat_rct_reel": "2 December 2026",
-  "plf_senat_rct_paren": "scheduled for debate in the Senate on 2 December 2026",
+  "plf_senat_rct_paren": "Senate agenda for 2 December 2026",
   "plf_senat_dilico": "on the Senate's agenda for 2 December 2026",
   "plf_senat_dgf_court": "the initial amount is before the Senate",
   "plf_senat_dgf": "and the initial amount of €27.5 billion is before the Senate",

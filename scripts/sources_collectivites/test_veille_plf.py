@@ -250,6 +250,26 @@ def main():
        and not {"SENAT-2026-11-28", "SENAT-2026-11-29"} & set(t["seances_lues"])
        and any("SENAT-2026-11-28" in str(x) for x in tick),
        "Senat : seance bloquee -> la lecture s'arrete avant elle, rien de la seance suivante n'entre")
+    # n. 2 : la formule « En conséquence, l'article 84 est supprimé » citée par un orateur n'est pas une décision.
+    r = sen(page((LF, art(84) + ["<p>Mme Christine Durand. Hier, le président a dit : « En conséquence, l&#8217;article&#160;84 "
+                                 "est supprimé ». Je le regrette.</p>"])))
+    ok(r["articles"] == [] and r["bloquants"], "Senat : formule citee par un orateur -> aucune entree, seance bloquee")
+    r = sen(page((LF, art(84) + ["<p>Mme la présidente. Je mets aux voix les amendements identiques.</p>",
+                                 "<p>(Les amendements sont adoptés.)</p>",
+                                 "<p>Mme la présidente. En conséquence, l&#8217;article&#160;84 est supprimé.</p>"])))
+    ok([(a["article"], a["statut"]) for a in r["articles"]] == [(84, "supprime")], "Senat : la presidence annonce la suppression")
+    # n. 22 : vote groupe d'une plage d'articles qui contient un article suivi -> seance bloquee.
+    r = sen(page((LF, ["<p>Mme la présidente. Je mets aux voix les articles 80 à 90.</p>",
+                       '<p><span class="info_entre_parentheses">(Les articles 80 à 90 sont adoptés.)</span></p>'])))
+    ok(r["articles"] == [] and any("80 à 90" in x for x in r["bloquants"]), "Senat : plage d'articles contenant un article suivi -> blocage")
+    # n. 6 : vote des credits de la mission « Relations avec les collectivites territoriales » -> a relire (ticket), sans blocage.
+    r = sen(page((LF, ["<p>Mme la présidente. Je mets aux voix les crédits de la mission « Relations avec les collectivités "
+                       "territoriales », figurant à l&#8217;état B.</p>", "<p>(Ces crédits sont adoptés.)</p>"])))
+    ok(r.get("a_relire") and not r["bloquants"], "Senat : credits de la mission RCT mis aux voix -> a relire, sans blocage")
+    # n. 8 : amendement adopte apres modification au scrutin public -> « adopte_modifie », jamais « adopte ».
+    s_ = ("Je mets aux voix l’amendement n° I-48, modifié. J’ai été saisie d’une demande de scrutin public. Voici le résultat "
+          "du scrutin n° 81 : Nombre de votants 340 Pour l’adoption 200 Le Sénat a adopté.")
+    ok([x[1] for x in V.sort_amendement(s_, "I-48")] == ["adopte_modifie"], "Senat : amendement modifie adopte au scrutin public")
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 

@@ -80,9 +80,9 @@ dossier_dette_role: "draft budget bill, state of the text"
 
 {{< mesure-budget titre="FCTVA" art="35" statut="plf_statut_fctva" retenir="The proposed cut may hit investment already carried out" verifier="The year of spending the payment relates to, and the share of ecological transition and road spending" action="Enter the payment at the current rate; the cut, as a conditional scenario." >}}
 
-{{< mesure-budget titre="DGF" art="34" statut="plf_statut_dgf" retenir="A larger national envelope, with no guaranteed rise for each municipality" verifier="The make-up of the municipality's DGF: lump-sum grant, equalisation grants" action="Do not read the national rise as guaranteed revenue for the municipality." >}}
+{{< mesure-budget titre="DGF" art="34" statut="plf_statut_dgf" retenir="A larger national envelope in the bill as tabled, with no guaranteed rise for each municipality" verifier="The make-up of the municipality's DGF: lump-sum grant, equalisation grants" action="Do not read the national rise as guaranteed revenue for the municipality." >}}
 
-{{< mesure-budget titre="DILICO" art="84" statut="plf_statut_dilico" retenir="Repayments that would be spread to 2031, their total unchanged; municipalities are concerned only by the 2025 one" verifier="The amount the municipality placed in reserve in 2025, notified by order; for 2026, that of its inter-municipal body" action="Prepare the repayment schedule for the 2025 DILICO, under current law and under the bill." >}}
+{{< mesure-budget titre="DILICO" art="84" statut="plf_statut_dilico" retenir="Repayments that would be spread to 2031 under the bill as tabled, their total unchanged; municipalities are concerned only by the 2025 one" verifier="The amount the municipality placed in reserve in 2025, notified by order; for 2026, that of its inter-municipal body" action="Prepare the repayment schedule for the 2025 DILICO, under current law and under the bill." >}}
 
 {{< mesure-budget titre="Assigned VAT" art="36" statut="plf_statut_tva" retenir="A proposed cap, with effects that differ by recipient" verifier="A share of VAT received by the municipality, or by its inter-municipal body" action="Enter the share under the current rules; the capping, as a conditional scenario." >}}
 
@@ -192,7 +192,7 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 **What it would be misleading to quantify.** Anything beyond that calculation: it holds only for the bill as tabled.
 
-**For the 2027 budget.** Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under the bill; use the second if article 84 is passed; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
+**For the 2027 budget.** Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under the bill; use the second if article 84 is passed unamended; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
 
 ### The shares of VAT (article 36) {#vat}
 

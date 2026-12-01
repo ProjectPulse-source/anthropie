@@ -84,9 +84,9 @@ dossier_dette_role_en: "draft budget bill, state of the text"
 
 {{< mesure-budget titre="FCTVA" art="35" statut="plf_statut_fctva" retenir="La baisse envisagée peut toucher des investissements déjà réalisés" verifier="L'année des dépenses sur laquelle porte l'attribution, et la part des dépenses de transition écologique et de voirie" action="Inscrire l'attribution au taux en vigueur&nbsp;; la baisse, en scénario conditionnel." >}}
 
-{{< mesure-budget titre="DGF" art="34" statut="plf_statut_dgf" retenir="Une enveloppe nationale en hausse, sans garantie de hausse pour chaque commune" verifier="La composition de la DGF de la commune&nbsp;: dotation forfaitaire, dotations de péréquation" action="Ne pas lire la hausse nationale comme une recette garantie pour la commune." >}}
+{{< mesure-budget titre="DGF" art="34" statut="plf_statut_dgf" retenir="Une enveloppe nationale en hausse dans le projet déposé, sans garantie de hausse pour chaque commune" verifier="La composition de la DGF de la commune&nbsp;: dotation forfaitaire, dotations de péréquation" action="Ne pas lire la hausse nationale comme une recette garantie pour la commune." >}}
 
-{{< mesure-budget titre="DILICO" art="84" statut="plf_statut_dilico" retenir="Des restitutions qui seraient étalées jusqu'en 2031, sans changer leur total&nbsp;; les communes ne sont concernées que par celui de 2025" verifier="Le montant mis en réserve par la commune en 2025, notifié par arrêté&nbsp;; pour 2026, celui de son intercommunalité" action="Préparer l'échéancier des reversements du DILICO 2025, selon le droit actuel et selon le projet." >}}
+{{< mesure-budget titre="DILICO" art="84" statut="plf_statut_dilico" retenir="Des restitutions qui seraient étalées jusqu'en 2031 selon le projet déposé, sans changer leur total&nbsp;; les communes ne sont concernées que par celui de 2025" verifier="Le montant mis en réserve par la commune en 2025, notifié par arrêté&nbsp;; pour 2026, celui de son intercommunalité" action="Préparer l'échéancier des reversements du DILICO 2025, selon le droit actuel et selon le projet." >}}
 
 {{< mesure-budget titre="TVA affectée" art="36" statut="plf_statut_tva" retenir="Un écrêtement envisagé, d'effet différent selon les bénéficiaires" verifier="Une fraction de TVA perçue par la commune, ou par son intercommunalité" action="Inscrire la fraction selon les règles actuelles&nbsp;; l'écrêtement, en scénario conditionnel." >}}
 
@@ -196,7 +196,7 @@ Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une p
 
 **Ce qu'il serait trompeur de chiffrer.** Rien de plus que ce calcul&nbsp;: il ne vaut que pour le projet déposé.
 
-**Pour préparer le budget 2027.** Établir l'échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon le projet&nbsp;; retenir la seconde si l'article 84 est voté&nbsp;; signaler, dans les relations financières avec l'intercommunalité, l'étalement de son propre DILICO 2026.
+**Pour préparer le budget 2027.** Établir l'échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon le projet&nbsp;; retenir la seconde si l'article 84 est adopté sans modification&nbsp;; signaler, dans les relations financières avec l'intercommunalité, l'étalement de son propre DILICO 2026.
 
 ### Les fractions de TVA (article 36) {#tva}
 

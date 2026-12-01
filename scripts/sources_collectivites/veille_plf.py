@@ -416,7 +416,11 @@ def sort_amendement(S: str, num: str) -> list[tuple[int, str, str]]:
          "adopte"),
         (r"Je mets aux voix les amendements identiques nos? [^.()]*?(?<![\w-])%s(?![\w-])[^.()]*\. \(Les amendements ne sont pas adoptés\.\)" % n,
          "rejete"),
-        (r"Je mets aux voix l{a}amendement n[°o] ?%s(?:, modifié)?\.(?:(?!Je mets aux voix).){0,1500}?résultat du scrutin n° ?\d+ ?:"
+        # 30/11/2026 (verification contradictoire, n. 8) : « , modifié » avant le scrutin -> « adopte_modifie » ; la page ne
+        # prete alors plus a l'amendement le contenu de sa version initiale.
+        (r"Je mets aux voix l{a}amendement n[°o] ?%s, modifié\.(?:(?!Je mets aux voix).){0,1500}?résultat du scrutin n° ?\d+ ?:"
+         r"(?:(?!Je mets aux voix).){0,300}?Le Sénat a adopté\." % n, "adopte_modifie"),
+        (r"Je mets aux voix l{a}amendement n[°o] ?%s\.(?:(?!Je mets aux voix).){0,1500}?résultat du scrutin n° ?\d+ ?:"
          r"(?:(?!Je mets aux voix).){0,300}?Le Sénat a adopté\." % n, "adopte"),
         (r"Je mets aux voix l{a}amendement n[°o] ?%s(?:, modifié)?\.(?:(?!Je mets aux voix).){0,1500}?résultat du scrutin n° ?\d+ ?:"
          r"(?:(?!Je mets aux voix).){0,300}?Le Sénat n{a}a pas adopté\." % n, "rejete"),
@@ -433,7 +437,7 @@ def extraire_senat(lignes: list[tuple[str, str]], suivis_: set[int], edition: in
     vote) : articles suivis, premiere partie, sort des amendements de commission `amdts` ({numero: article}), et ce qui
     BLOQUE (formule inconnue autour d'un article suivi, premiere partie non adoptee, vote sur l'ensemble, vote unique,
     article du dossier hors du point de l'ordre du jour)."""
-    res = {"articles": [], "premiere": None, "amendements": [], "bloquants": [], "ouverture": None, "plf": False}
+    res = {"articles": [], "premiere": None, "amendements": [], "bloquants": [], "ouverture": None, "plf": False, "a_relire": []}
     dossier = "pjlf%d" % edition
     dans = set(k for run in troncons_senat(lignes, edition) for k in run)
     # Temoin structurel : la navigation nomme le dossier du texte ; elle doit concorder avec le point de l'ordre du jour.
@@ -457,21 +461,34 @@ def extraire_senat(lignes: list[tuple[str, str]], suivis_: set[int], edition: in
                                     % (numero_article(txt), k))
     for ri, run in enumerate(troncons_senat(lignes, edition)):
         res["plf"] = True
-        parts, arts, pos = [], [], 0
+        parts, arts, pos, tours, preside = [], [], 0, [], False
         for k in run:
             typ, txt = lignes[k]
             if typ == "NAV":
                 continue
             if typ == "ART":
                 arts.append((pos, numero_article(txt)))
+            # Tour de parole (30/11/2026, verification contradictoire, n. 2) : « M. le président. » ou « Mme la présidente. »
+            # ouvre un tour de la presidence ; tout autre orateur (« M. X. », « Mme Y, rapporteur. ») le ferme ; un
+            # paragraphe sans orateur prolonge le tour en cours.
+            if re.match(r"(?:M\.\s*le\s+président|Mme\s+la\s+présidente)\.", txt):
+                preside = True
+            elif re.match(r"(?:M\.|Mme)\s+[^.]{1,200}\.(?:\s|$)", txt):
+                preside = False
+            tours.append((pos, preside))
             parts.append(txt)
             pos += len(txt) + 1
         S = " ".join(parts)
+
+        def presidence(i):
+            return next((p_ for q_, p_ in reversed(tours) if q_ <= i), False)
         if res["ouverture"] is None and len(run) > 1:
             res["ouverture"] = " ".join(lignes[k][1] for k in run[:2] if lignes[k][0] != "NAV")
         couverts, debuts = [], set()
         for motif, statut in F_SEN:
             for m in re.finditer(_f(motif), S):
+                if motif.startswith("[Ee]n conséquence") and not presidence(m.start()):
+                    continue  # n. 2 : formule citee par un orateur, pas une decision ; non couverte, elle bloque la seance
                 n = int(m.group(1))
                 couverts.append((m.start(), m.end()))
                 if n not in suivis_ or (statut == "scrutin" and m.start() in debuts):
@@ -497,6 +514,9 @@ def extraire_senat(lignes: list[tuple[str, str]], suivis_: set[int], edition: in
                     continue  # « l'article 3 sexies » : un autre article que le 3
                 nums = {int(x) for x in re.findall(r"\b(\d+)\b(?!%s)" % SUFFIXE_ARTICLE[len("(?:er)?"):], m.group(0))} \
                     if motif.startswith(r"\(Les") else {int(m.group(1))}
+                if motif.startswith(r"\(Les"):  # n. 22 : « (Les articles 80 à 90 sont adoptés.) » couvre 81 a 89
+                    for a_, b_ in re.findall(r"\b(\d+)\s+à\s+(\d+)\b", m.group(0)):
+                        nums |= set(range(int(a_), int(b_) + 1))
                 if nums & suivis_ and not couvert(m.start()):
                     res["bloquants"].append("formule non reconnue : « %s »" % m.group(0)[:200])
         for m in re.finditer(r"\(Adopté\.\)", S):
@@ -514,6 +534,10 @@ def extraire_senat(lignes: list[tuple[str, str]], suivis_: set[int], edition: in
                                     "paritaire et pages à écrire à la main, puis étape « senat_ensemble » au registre")
         if re.search(F_VOTE_UNIQUE, S):
             res["bloquants"].append("vote unique (article 44, alinéa 3, de la Constitution) : à qualifier")
+        # n. 6 : vote des credits de la mission que les pages nomment ; ni article ni statut au registre, donc a relire.
+        for m in re.finditer(r"Je mets aux voix les crédits de la mission « ?Relations avec les collectivités territoriales »?[^.]{0,200}\.", S):
+            res["a_relire"].append("crédits de la mission « Relations avec les collectivités territoriales » mis aux voix : « %s »"
+                                   % m.group(0)[:200])
         for num, art in (amdts or {}).items():
             for pos_, s, cit in sort_amendement(S, num):
                 res["amendements"].append({"amendement": num, "article": art, "sort": s, "citation": cit, "_pos": (ri, pos_)})
@@ -715,6 +739,9 @@ def passer_senat(v: dict, tech: dict, ecrire: bool, tickets: list, aujourdhui: d
                     tickets.append(("Senat, sort de l'amendement %s non lu" % num,
                                     "Art. %d vote le %s (%s) ; le sort de l'amendement %s de la commission des finances n'est "
                                     "pas lu dans le compte rendu : la page ne le mentionne pas." % (art, s["date"], a["statut"], num), False))
+        for x in r.get("a_relire", []):
+            tickets.append(("Senat, credits de la mission RCT votes (%s)" % k, "%s -- ni la ligne « Contributions de certains "
+                            "ministères » ni la FAQ ne le disent : relire et qualifier a la main." % x, False))
         lues.add(k)
         print("  %s (n° %d%s) : lue%s" % (k, s["numero"], ", provisoire" if prov else "", "" if r["plf"] else ", sans le projet de loi de finances"))
     tech["seances_lues"] = sorted(lues)

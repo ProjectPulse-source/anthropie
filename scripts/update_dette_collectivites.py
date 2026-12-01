@@ -1217,8 +1217,10 @@ def textes_senat(r: dict, lang: str) -> dict:
     # sinon celle de l'ordre du jour (une mission reportée au lendemain ne laisse pas une date fausse sur la page).
     t["plf_senat_rct_reel"] = d(r84["date"]) if r84 else d(es["rct"])
     # 30/11/2026 (vérification contradictoire, Q7) : « séance du Sénat du … » ne distinguait pas le prévu du fait.
-    t["plf_senat_rct_paren"] = (("Senate sitting of %s" if L else "séance du Sénat du %s") % d(r84["date"])) if r84 else \
-        (("scheduled for debate in the Senate on %s" if L else "examen prévu au Sénat le %s") % d(es["rct"]))
+    # 30/11/2026 (vérification contradictoire, n. 6) : la mission et ses articles se datent par l'ordre du jour, jamais par
+    # le vote de l'article 84, qui peut être réservé et voté un autre jour (plf_senat_rct_reel, que nulle page n'affiche,
+    # garde la date de ce vote).
+    t["plf_senat_rct_paren"] = ("Senate agenda for %s" if L else "ordre du jour du Sénat du %s") % d(es["rct"])
     if r84:
         t["plf_senat_dilico"] = "%s %s %s" % (QUE_SENAT[r84["statut"]][L], "on" if L else "le", d(r84["date"]))
     else:
@@ -1308,6 +1310,26 @@ def commission_textes(r: dict, es: dict, L: int, d, cs_par_art: dict) -> dict:
         ph = []
         for c in cs:
             num, sup = c["amendement"], c["statut"] == "suppression_adoptee"
+            sort_ = es["sorts"].get(num)
+            if not res and sort_:
+                # 30/11/2026 (vérification contradictoire, n. 7) : sort de séance de l'amendement lu, article pas encore
+                # voté : la phrase dit ce sort et sa date, et plus la condition « ne vaut que si le Sénat l'adopte ».
+                st_ = SORT_TXT[sort_["sort"]][L].replace("y a été", "a été")
+                if c["source"] == "ameli":
+                    ph.append(("The Senate finance committee proposed to delete article %d (amendment no. %s, tabled on %s); in "
+                               "plenary, on %s, this amendment %s." if L else
+                               "La commission des finances du Sénat proposait de supprimer l'article %d (amendement n° %s, déposé "
+                               "le %s) ; en séance, le %s, cet amendement %s.") % (n, num, d(c["date"]), d(sort_["date"]), st_))
+                elif sup:
+                    ph.append(("On %s, the Senate finance committee adopted its deletion (amendment no. %s); in plenary, on %s, "
+                               "this amendment %s." if L else
+                               "La commission des finances du Sénat en a adopté la suppression le %s (amendement n° %s) ; en "
+                               "séance, le %s, cet amendement %s.") % (d(c["date"]), num, d(sort_["date"]), st_))
+                elif num in OBJET:
+                    ph.append(("On %s, the Senate finance committee adopted %s (no. %s); in plenary, on %s, this amendment %s."
+                               if L else "La commission des finances du Sénat a adopté le %s %s (n° %s) ; en séance, le %s, cet "
+                               "amendement %s.") % (d(c["date"]), OBJET[num][L].format(**W), num, d(sort_["date"]), st_))
+                continue
             if not res:  # avant le vote de seance : proposition de la commission, valable seulement si la seance l'adopte
                 if c["source"] == "ameli":
                     ph.append(("The Senate finance committee proposes to delete article %d (amendment no. %s, tabled on %s); the "
@@ -1423,8 +1445,15 @@ def coherence_senat(r: dict, aff: dict, lang: str) -> list[str]:
                        % (lang, n, res["date"], cond))
         if res and a_commission and (date_en(date_fr(res["date"])) if L else date_fr(res["date"])) not in x:
             out.append("[%s] art. %d : la phrase ne cite pas la date du vote de séance (%s)" % (lang, n, res["date"]))
-        if not res and a_commission and cond not in x:
+        # 30/11/2026 (n. 7) : sans vote de l'article, la condition se dit tant qu'un amendement de la commission attend son
+        # sort de séance, et ne se dit plus quand tous l'ont reçu.
+        cs_n = [c["amendement"] for c in es["cs"] if c["article"] == n]
+        lus = [a_ for a_ in cs_n if a_ in es["sorts"]]
+        if not res and cs_n and len(lus) < len(cs_n) and cond not in x:
             out.append("[%s] art. %d : proposition de la commission sans la condition « %s »" % (lang, n, cond))
+        if not res and cs_n and len(lus) == len(cs_n) and cond in x:
+            out.append("[%s] art. %d : sort de séance de l'amendement de la commission au registre (%s), mais la phrase dit "
+                       "encore « %s »" % (lang, n, es["sorts"][lus[-1]]["date"], cond))
     # « Attendu » : le texte n'est pas encore transmis (en anglais, « due before » dit aussi une date prevue : seules les
     # tournures de la phase « attendu » comptent).
     attendu = (r"initial bill due before the Senate|due before the Senate in its initial form|initial text, due before the Senate|"
@@ -1471,6 +1500,21 @@ def temoin_coherence_senat() -> None:
     r0 = copy.deepcopy(r)
     r0["plf_senat"]["res"].pop("35", None)
     avant = textes_senat(r0, "fr")["plf_cs_fctva"]
+    # n. 7 : amendement I-48 de la commission rejeté en séance, article 37 pas encore voté : les phrases produites passent la
+    # garde, et la phrase d'avant le sort, laissée, la fait mordre.
+    s2 = copy.deepcopy(r0)
+    s2["plf_senat"]["res"].pop("37", None)
+    for x_ in [a_ for a_ in s2["plf_senat"]["sorts"] if s2["plf_senat"]["sorts"][a_]["article"] == 37]:
+        s2["plf_senat"]["sorts"].pop(x_)
+    avant37 = textes_senat(s2, "fr")["plf_cs_cpeb"]
+    for c_ in [c_ for c_ in s2["plf_senat"]["cs"] if c_["article"] == 37]:
+        s2["plf_senat"]["sorts"][c_["amendement"]] = {"sort": "rejete", "date": s2["plf_senat"]["etat_au"], "article": 37}
+    for lang in ("fr", "en"):
+        faux = coherence_senat(s2, textes_senat(s2, lang), lang)
+        if faux:
+            fail("mutation senat_coherence : faux positif sur un sort de séance sans vote de l'article : " + " | ".join(faux))
+    if not coherence_senat(s2, dict(textes_senat(s2, "fr"), plf_cs_cpeb=avant37), "fr"):
+        fail("mutation senat_coherence : phrase d'avant le sort de séance non vue (controle ABSENT)")
     perime = dict(textes_senat(s, "fr"), plf_cs_fctva=avant)
     inc = coherence_senat(s, perime, "fr")
     if inc:

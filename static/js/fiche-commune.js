@@ -39,6 +39,9 @@
       col: ['Mesure', 'Statut au ' + etat, 'Pour la commune', 'Pour préparer 2027'],
       qDil: function (n, x) { return n + NB + ': ' + x + ' de reversement DILICO différés en 2027' + NB + '?'; },
       rDil: 'C’est l’écart entre le calendrier actuel de restitution du DILICO et celui du projet de loi déposé (article 84). Le montant total restitué ne change pas' + NB + '; seule sa répartition dans le temps serait modifiée si l’article était adopté en l’état, ce qui peut avoir un coût de trésorerie.',
+      // 30/11/2026 (vérification contradictoire, n. 4) : la réponse dit le statut de l'article 84 quand il n'est plus le texte initial.
+      rDilSup: ' Statut de l’article 84' + NB + ': ' + statuts.dilico + NB + '; ce décalage ne vaudrait que s’il était rétabli.',
+      rDilMod: ' Statut de l’article 84' + NB + ': ' + statuts.dilico + NB + '; l’effet de sa rédaction actuelle sur ce calendrier reste à établir.',
       qDgf: function (n, x, m, a) { return n + NB + ': en ' + a + ', la DGF représente ' + x + ' des recettes de fonctionnement, contre ' + m + ' pour la médiane des communes de même taille'; },
       pDgf: function () { return 'Cet écart décrit la structure des recettes de la commune' + NB + '; il ne permet, à lui seul, ni d’apprécier sa fragilité financière ni de prévoir sa DGF 2027, qui ne sera connue qu’à la notification.'; },
       qExo: function (n, sup) { return n + NB + (sup ? ': exonérée si la contribution sur les recettes était rétablie' : ': exonérée de la contribution sur les recettes selon le texte déposé'); },
@@ -58,7 +61,7 @@
       article: 'article ', retab: NB + '; rétablissement possible',
       mDil: 'Restitution du DILICO', mCp: 'Contribution sur les recettes', mFc: 'FCTVA (TVA sur l’investissement)', mDgf: 'Dotation globale de fonctionnement',
       art: function (n) { return 'art.' + NB + n; },
-      dilDiff: function (x) { return '<strong class="fiche-commune__cout">' + x + ' différés</strong> en 2027 (scénario chiffrable)'; },
+      dilDiff: function (x) { return '<strong class="fiche-commune__cout">' + x + ' différés</strong> en 2027 selon le projet déposé'; },
       dilNon: 'non concernée' + NB + ': pas de prélèvement en 2025', dilPrep: 'comparer deux scénarios de trésorerie',
       cpSupExo: 'aucune à ce stade' + NB + '; exonérée si elle était rétablie',
       cpSupPos: 'aucune à ce stade' + NB + '; exonération possible, à confirmer, si elle était rétablie',
@@ -66,6 +69,7 @@
       cpMt: 'montant non déterminé', cpPrep: 'ne pas l’inscrire comme une charge certaine',
       fcSup: function (x, a) { return 'taux de 16,404' + NB + '% maintenu à ce stade' + NB + '; perçu en ' + a + NB + ': ' + x; },
       fcAct: function (x, a) { return 'baisse du taux envisagée' + NB + '; perçu en ' + a + NB + ': ' + x; },
+      fcMod: function (x, a) { return 'rédaction modifiée par le Sénat' + NB + '; effet sur le taux à établir' + NB + '; perçu en ' + a + NB + ': ' + x; },
       fcPrep: 'suivre la suite de l’examen',
       dgfCom: function (x) { return 'montant individuel 2027 encore inconnu' + NB + '; notifiée pour 2026' + NB + ': ' + x; },
       dgfPrep: 'distinguer l’hypothèse de DGF 2027 du montant qui sera notifié',
@@ -131,6 +135,8 @@
       col: ['Measure', 'Status as of ' + etat, 'For the municipality', 'To prepare 2027'],
       qDil: function (n, x) { return n + ': ' + x + ' of DILICO repayment deferred in 2027?'; },
       rDil: 'This is the gap between the current DILICO repayment schedule and that of the bill as tabled (article 84). The total repaid does not change; only its spread over time would change if the article were adopted as it stands, which may carry a cash-flow cost.',
+      rDilSup: ' Status of article 84: ' + statuts.dilico + '; this shift would apply only if it were reinstated.',
+      rDilMod: ' Status of article 84: ' + statuts.dilico + '; the effect of its current wording on this schedule remains to be established.',
       qDgf: function (n, x, m, a) { return n + ': in ' + a + ', the DGF makes up ' + x + ' of operating revenue, against ' + m + ' for the median municipality of the same size'; },
       pDgf: function () { return 'This gap describes the structure of the municipality’s revenue; on its own, it neither measures its financial fragility nor predicts its 2027 DGF, which will be known only on notification.'; },
       qExo: function (n, sup) { return n + (sup ? ': exempt if the revenue contribution were reinstated' : ': exempt from the revenue contribution under the bill as tabled'); },
@@ -150,7 +156,7 @@
       article: 'article ', retab: '; may be reinstated',
       mDil: 'DILICO repayment', mCp: 'Revenue contribution', mFc: 'FCTVA (VAT on investment)', mDgf: 'General operating grant',
       art: function (n) { return 'art. ' + n; },
-      dilDiff: function (x) { return '<strong class="fiche-commune__cout">' + x + ' deferred</strong> in 2027 (quantifiable scenario)'; },
+      dilDiff: function (x) { return '<strong class="fiche-commune__cout">' + x + ' deferred</strong> in 2027 under the bill as tabled'; },
       dilNon: 'not concerned: no levy in 2025', dilPrep: 'compare two cash-flow scenarios',
       cpSupExo: 'none at this stage; exempt if it were reinstated',
       cpSupPos: 'none at this stage; exemption possible, to be confirmed, if it were reinstated',
@@ -158,6 +164,7 @@
       cpMt: 'amount not determined', cpPrep: 'do not enter it as a certain charge',
       fcSup: function (x, a) { return '16.404% rate maintained at this stage; received in ' + a + ': ' + x; },
       fcAct: function (x, a) { return 'rate cut envisaged; received in ' + a + ': ' + x; },
+      fcMod: function (x, a) { return 'wording amended by the Senate; effect on the rate to be established; received in ' + a + ': ' + x; },
       fcPrep: 'follow the rest of the examination',
       dgfCom: function (x) { return 'individual 2027 amount still unknown; notified for 2026: ' + x; },
       dgfPrep: 'distinguish the 2027 DGF assumption from the amount that will be notified',
@@ -252,6 +259,9 @@
   function lien(k) { var d = DOCS[k]; return d ? '<a href="' + esc(d.url) + '">' + esc(L === 'en' ? d.titre_en : d.titre) + '</a>' : ''; }
   // Article supprime ou non adopte : la phrase devient conditionnelle (« si … était rétabli ») ; sinon, texte en discussion.
   function supprime(k) { return /supprim|non adopt|deleted|not adopted/i.test(statuts[k] || ''); }
+  // Article adopté modifié ou réécrit (30/11/2026, vérification contradictoire, n. 4 et 5) : ni le montant ni la baisse du
+  // projet déposé ne valent plus pour lui ; la fiche le dit au lieu de les prêter à la nouvelle rédaction.
+  function modifie(k) { return /modifi|réécrit|amended|rewritten/i.test(statuts[k] || ''); }
 
   var index = null, champ = document.getElementById('fiche-commune-champ'), liste = document.getElementById('fiche-commune-liste'),
       sortie = document.getElementById('fiche-commune-resultat'), cacheDep = {};
@@ -333,7 +343,7 @@
     else phraseExo = T.aucunCritere;
     var q, rep, prec = '';
     var faitDgf = partDgf !== null && medDgf !== null && medDgf !== undefined && partDgf >= 1.5 * medDgf && partDgf - medDgf >= 0.05;
-    if (dil) { q = T.qDil(nom + (insee === '75056' ? T.partCom : ''), eur(ecart)); rep = T.rDil; }
+    if (dil) { q = T.qDil(nom + (insee === '75056' ? T.partCom : ''), eur(ecart)); rep = T.rDil + (supprime('dilico') ? T.rDilSup : modifie('dilico') ? T.rDilMod : ''); }
     else if (!d) { q = T.qRien(nom); rep = T.sansDot + T.dgfReste + T.autres; }
     else if (faitDgf) { q = T.qDgf(nom, pct(partDgf), pct(medDgf), a1); rep = T.nonContrib + phraseExo; prec = T.pDgf(); }
     else if (exoDoc) { q = T.qExo(nom, sup); rep = T.nonContrib + phraseExo + T.aucuneAutre + T.dgfReste; }
@@ -352,7 +362,7 @@
     var lignesM = [
       [T.mDil, T.art(84), st('dilico'), !d ? T.nd : (dil ? T.dilDiff(eur(ecart)) + (insee === '75056' ? T.partComT : '') : T.dilNon), dil ? T.dilPrep : '—'],
       [T.mCp, T.art(37), st('cpeb'), !d ? T.nd : (sup ? (exoDoc ? T.cpSupExo : exoPos ? T.cpSupPos : T.cpSup) : (exoDoc ? T.cpExo : exoPos ? T.cpPos : T.cpMt)), T.cpPrep],
-      [T.mFc, T.art(35), st('fctva'), (supprime('fctva') ? T.fcSup : T.fcAct)(meur(v1.fctva), a1), T.fcPrep],
+      [T.mFc, T.art(35), st('fctva'), (supprime('fctva') ? T.fcSup : modifie('fctva') ? T.fcMod : T.fcAct)(meur(v1.fctva), a1), T.fcPrep],
       [T.mDgf, T.art(34), st('dgf'), d && d.dgf !== null ? T.dgfCom(meur(d.dgf)) : T.nd, T.dgfPrep]
     ];
     var tab = '<div class="fiche-commune__mesures" role="table"><div role="row" class="fiche-commune__mrow fiche-commune__mtete">' +
