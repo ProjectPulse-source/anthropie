@@ -39,6 +39,10 @@
   données) à la place d'Uruk, décision de l'auteur.
 - Verbatim contrôlé contre les éditions en vente ; hugo 0, typo_build 0, check-all --ci 0 ; pages servies relues après
   déploiement. Reste nommé : l'extrait de Dette se revérifie contre la prochaine édition (`/reprise-dette`, point « Propagation (R3) »).
+- ANTHROPIE tranché après vérification contradictoire (neuf extraits candidats, réponse archivée et arbitrée,
+  `ENTRANTE_2026-12-01_Anthropie_accroche_arbitrage.md`) : escale « −650 Monnaie » en FR et « Coinage » en EN
+  (`f3545954`), chute « La paix de l'échange se paie en chaleur et en corvées », qui sert aussi de ligne de carte.
+  L'ouverture du livre (centre de données) reste l'extrait du corps de la fiche. Pages servies relues après déploiement.
 
 ## 2026-11-30 — Contrôle de relecture : valeurs tolérées, causes regroupées, instantanés à empreinte (étape 2)
 
