@@ -8,7 +8,8 @@ partenaire: "Comité d'essai"
 og_title: "Votre comité vous offre un livre numérique"  # « Comité d'essai vous offre… » se lisait sans article
 public: "bénéficiaires"
 intro: "Six livres pour découvrir, comprendre ou s'évader : choisissez celui qui vous tente."
-ordre: ["lodyssee-des-idees", "livresque-des-mots", "la-societe-du-premier-coup", "anthropie-ordre-ici-dette-ailleurs", "dette-publique-qui-paie-vraiment", "un-president-peut-il-tenir-ses-promesses"]
+ordre: ["lodyssee-des-idees", "dette-publique-qui-paie-vraiment", "livresque-des-mots", "la-societe-du-premier-coup", "un-president-peut-il-tenir-ses-promesses", "anthropie-ordre-ici-dette-ailleurs"]
+# Ordre de présentation générale (auteur, 02/12/2026 : « pour une présentation générale, cet ordre me paraît bon », modèle atscaf-24) ; une page ciblée garde l'ordre le plus pertinent pour sa cible.
 fin: 2027-03-31
 noindex: true
 lang_repli: "/en/books/"

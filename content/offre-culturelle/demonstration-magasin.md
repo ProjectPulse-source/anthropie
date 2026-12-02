@@ -14,7 +14,8 @@ public_singulier: "client"
 surtitre: "Un livre offert avec votre liseuse Kindle"
 initiative: "Une initiative culturelle de l'auteur, qui finance les livres ; votre magasin la relaie auprès de ses clients. Ce n'est pas une offre d'Amazon."
 intro: "Votre liseuse est prête : choisissez le premier livre à y lire, il vous est offert."
-ordre: ["lodyssee-des-idees", "livresque-des-mots", "anthropie-ordre-ici-dette-ailleurs", "la-societe-du-premier-coup", "dette-publique-qui-paie-vraiment", "un-president-peut-il-tenir-ses-promesses"]
+ordre: ["lodyssee-des-idees", "dette-publique-qui-paie-vraiment", "livresque-des-mots", "la-societe-du-premier-coup", "un-president-peut-il-tenir-ses-promesses", "anthropie-ordre-ici-dette-ailleurs"]
+# Ordre de présentation générale (auteur, 02/12/2026 : « pour une présentation générale, cet ordre me paraît bon », modèle atscaf-24) ; une page ciblée garde l'ordre le plus pertinent pour sa cible.
 fin: 2027-03-31
 noindex: true
 lang_repli: "/en/books/"
