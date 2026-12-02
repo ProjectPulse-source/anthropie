@@ -57,8 +57,11 @@ fichier du site (*Insee Première* n° 2130, octobre 2026, relevé du 16/10) :
 | 2008-2025 | −30,3 % | −30,5 % | **−29,0 %** |
 | 1990-2025 | −32,4 % | −19,1 % | +5,0 % |
 
-L'image d'une baisse intérieure compensée par les importations décrirait 1990-2008, non les années suivantes : depuis
-2008, les importées baissent au même rythme que les émissions intérieures.
+**Hypothèse infirmée le 02/12** par la famille des pentes (toutes les années de départ de 2000 à 2015,
+`06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\PHASE_A_SCENARIOS_PAGE_EMISSIONS_2026-12-02.md`). Le « même rythme depuis
+2008 » est un artefact du pic de 2008. **Quelle que soit l'année de départ, les importées baissent moins vite que les
+émissions des résidents** : l'écart va de 1,3 point (départ 2008) à 40 points (2001), et depuis 2000 les importées
+augmentent (+6,5 %). La découverte principale devient cette sensibilité, sans cause présumée.
 
 **Points ouverts :**
 - **2008 a été choisi après lecture de la série**, comme maximum de l'empreinte et des importées. La page donnera aussi
@@ -250,8 +253,20 @@ les déchets radioactifs. Ce n'est ni un onglet de dossier, ni un prolongement.
   - **France, 2010-2019 : indéterminé** (écart de 5,3 points). Le verdict dépend de la période : la page le présente en
     deux périodes.
 - Protocole du type `quantitatif` : non fait (après la lecture des études).
-- Scénarios d'architecture : non fait. Les trois niveaux voulus par l'auteur en donnent l'ossature ; les scénarios portent
-  sur la figure signature.
+- Scénarios d'architecture : fait (2026-12-02). Trois scénarios, arbitrés par l'auteur le 02/12
+  (`06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\ARBITRAGE_PhaseA_Emissions_2026-12-02.md`).
+  - **Figure signature (C)** : « La conclusion change-t-elle selon l'année de départ ? ». Variations cumulées jusqu'en
+    2025 des deux composantes de l'empreinte (produite en France, produite à l'étranger, pour la demande française),
+    pour les 26 départs de 1990 à 2015 : trait discontinu jusqu'en 2009 (rétropolé), plein ensuite. Ligne zéro, aplat
+    entre les courbes, libellés directs.
+  - **Architecture (A)** : sept questions du lecteur. Réponse immédiate ; évolutions comparées ; conventions
+    comptables ; mécanismes économiques ; Europe (nuage des 27, quatre configurations, diagonale) ; études causales ;
+    généralisation anthropique.
+  - **Phrase-résultat** : « La France a réduit son empreinte carbone, mais les émissions produites à l'étranger pour
+    satisfaire sa demande ont moins reculé que celles produites en France. Cela ne signifie pas nécessairement qu'elle
+    a déplacé sa pollution. »
+  - **Contrôles** : sens de l'écart 16/16 (2000-2015), arrivée en 2025 comme en 2024, et 26/26 avec la fenêtre étendue
+    (arrivée 2025).
 - Panel avant : non fait. La page est neuve ; panel prévu si elle est déclarée pilote.
 - Contre-expertise de phase A : non fait (si une décision en dépend : critère d'arrêt, choix de la figure).
 - Gardes vues mordre, figures téléphone (`controle-figures`), relecture de langue, recette 320-1 280 (`recette.py`) :
