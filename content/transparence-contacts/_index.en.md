@@ -11,7 +11,7 @@ rights](#droits-images).
 
 ## Why you may have received a message {#contacts-professionnels}
 
-In connection with my books, articles and *Anthropie Working Papers*, I sometimes
+In connection with my books, articles and *Anthropy Working Papers*, I sometimes
 write individually to professionals — journalists, researchers, teachers, editorial
 managers, elected officials or institutions — when their activity has a direct link
 with the text, the data, the resource or the book I am pointing to.

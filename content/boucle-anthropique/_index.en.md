@@ -5,8 +5,9 @@ og_image_alt: "Share card: “The anthropic loop” and its diagram"
 url: /en/anthropic-loop/
 description: "The anthropic loop follows, through five conditional states, what becomes of a displaced cost: displacement, accumulation, saturation, return, bifurcation. It extends K. William Kapp's cost-shifting and is distinct from Bernard Stiegler's neganthropy — and from the AI company Anthropic."
 date: 2026-07-24
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 journal:  # révisions qui changent la lecture de la page
+  - {date: 2026-12-02, texte: "Kapp section: Kapp already had threshold, latency and return; the three directions credited to Wolfgang Sachs (2003); protocol: the three closed cases of AWP-07 v2 (asbestos, forest transitions, carbon leakage not detected) and the stopping rule."}
   - {date: 2026-11-29, texte: "AWP-07 version 2 deposited: the page cites its version DOI and no longer refers to a revision under way."}
   - {date: 2026-11-13, texte: "Source check: the page states that it follows the revised version of AWP-07; AWP-08 quoted exactly (transfer rather than absorb); debt at 115.7% of GDP at end-2025, general government net worth, growth and interest 2017-2025; emissions and footprint read as a consistent gap, not a measure; asbestos: no further turn established."}
 date_suit: [dette_dynamique]  # “Over time, and up close” box of the Debt button (partials/figures/boucle-dette-echelles.html)
@@ -25,7 +26,7 @@ faq:
   - question: "Why engage with Georgescu-Roegen if anthropy is not thermodynamic?"
     answer: "Nicholas Georgescu-Roegen (The Entropy Law and the Economic Process, 1971), founder of bioeconomics, argues that no economic process cancels disorder. The anthropic loop takes this thesis as background, not foundation: it imports no thermodynamics — its receptacles are social, territorial and attentional. The lesson retained is that of the closed system: there is no infinite elsewhere."
   - question: "Is the anthropic loop falsifiable?"
-    answer: "That is the requirement AWP-07 sets for itself: an ex ante protocol requires naming the receptacle and the order of magnitude of the latency before the analysis, which disciplines both the claim that a displacement exists and the certification that a cost has been internalised. One case external to the corpus — asbestos — is coded in full to show how the grid is used, not to validate it."
+    answer: "That is the requirement AWP-07 sets for itself: an ex ante protocol requires naming the receptacle and the order of magnitude of the latency before the analysis, which disciplines both the claim that a displacement exists and the certification that a cost has been internalised. Three closed cases, coded after the fact, show how the grid is used without validating it: asbestos, forest transitions (a displacement without return) and carbon leakage under the EU Emissions Trading System, where the presumed displacement of emissions is not detected. Finding no transfer is an admissible conclusion."
   - question: "Is the anthropic loop a metaphor?"
     answer: "No: it is a conceptual state machine, with definitions, transition conditions and propositions, some of them testable. The short definition is in the glossary."
   - question: "Where can the loop be observed?"
@@ -70,7 +71,7 @@ For one turn to open another, the outcome must be a new displacement: the emitte
 
 ## Kapp: cost-shifting is systemic
 
-The first lineage is economic. As early as 1950, in *The Social Costs of Private Enterprise*, K. William Kapp established that shifting costs onto third parties is not an accidental market failure but a systemic practice: private enterprise is structurally incentivised to move part of its costs onto workers, neighbours, the environment, the future. The anthropic loop extends Kapp on two points: it generalises the mechanism to *any* order-producing system — not only the firm — and it follows what becomes of it: the displaced cost does not vanish into a memoryless elsewhere, and the loop asks under what conditions it accumulates, saturates its receptacle and returns.
+The first lineage is economic. As early as 1950, in *The Social Costs of Private Enterprise*, K. William Kapp established that shifting costs onto third parties is not an accidental market failure but a systemic practice: private enterprise is structurally incentivised to move part of its costs onto workers, neighbours, the environment, the future. Kapp already had a capacity threshold, a latency, an incidental return to the emitter and tendencies that offset it. The three directions of cost-shifting — from present to future, from centre to periphery, from upper to lower classes — were stated by Wolfgang Sachs as early as 2003, in the context of environmental justice (*Environment and Human Rights*, Wuppertal Papers no. 137, p. 6). The anthropic loop extends cost-shifting to *any* order-producing system — not only the firm — and formalises what follows: what it adds is not the sequence, but a procedure for establishing or ruling it out, case by case.
 
 ## Georgescu-Roegen: there is no infinite elsewhere
 
@@ -88,7 +89,7 @@ Two pieces of the apparatus carry its added value. The first is the third satura
 
 ## A formalisation built to be refuted
 
-The formalisation — nine definitions, five states, three conditions, four forms of return, six propositions with differentiated status — has value only if it increases refutability. AWP-07 sets an *ex ante* protocol: name the receptacle and the order of magnitude of the latency **before** the analysis, so that one can neither assert an untraceable displacement nor certify a complacent internalisation. One case external to the corpus — asbestos — is coded in full to show how the grid is used, not to validate it.
+The formalisation — nine definitions, five states, three conditions, four forms of return, six propositions with differentiated status — has value only if it increases refutability. AWP-07 sets an *ex ante* protocol: name the receptacle and the order of magnitude of the latency **before** the analysis, so that one can neither assert an untraceable displacement nor certify a complacent internalisation. It codes outcomes at two levels, so that finding no displacement, or no return within the set horizon, is an admissible conclusion; it requires a causal test to attribute a return, and a stopping rule on net, consolidated quantities. Three closed cases, coded after the fact, show how the grid is used without validating it. Asbestos runs through the loop from end to end (above). **Forest transitions** document a displacement without return: in seven countries that moved from net deforestation to net reforestation, the land-use change shifted abroad through trade offsets in net terms, agriculture included, according to Meyfroidt, Rudel and Lambin (2010), 22% of the reforested area, and 52% over the last five years studied; the global gain is real but reduced. **Carbon leakage** under the EU Emissions Trading System gives the opposite outcome: the presumed displacement of emissions is not detected by the studies that test it (Naegele and Zaklan, 2019; Dechezleprêtre et al., 2022), while the relocation of production remains undetermined. Finding no transfer is a conclusion the grid must be able to reach.
 
 ## Frequently asked questions
 

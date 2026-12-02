@@ -84,7 +84,7 @@ This question runs through his work. He has made it a framework of analysis, the
 
 <div class="apropos-tete"><h2 id="researcher" class="apropos-tete__titre section-title">Research</h2></div>
 
-<p id="anthropie-working-papers" class="apropos-nature"><strong>Anthropie Working Papers</strong> — open-access working papers deposited on Zenodo with a DOI, not peer-reviewed.</p>
+<p id="anthropie-working-papers" class="apropos-nature"><strong>Anthropy Working Papers</strong> — open-access working papers deposited on Zenodo with a DOI, not peer-reviewed.</p>
 
 {{< liste-awp n="3" >}}
 

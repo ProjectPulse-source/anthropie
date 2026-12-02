@@ -3,7 +3,7 @@
   title        = { {{- .Title -}} },
   year         = { {{- .Date.Format "2006" -}} },
   number       = { {{- .Params.awp_number -}} },
-  institution  = {Anthropie Working Papers},
+  institution  = { {{- cond (eq .Lang "en") "Anthropy Working Papers" "Anthropie Working Papers" -}} },
   type         = {Working Paper},
   doi          = { {{- .Params.doi_zenodo -}} },
   url          = {https://doi.org/{{ .Params.doi_zenodo }}},

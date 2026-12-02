@@ -5,7 +5,7 @@ PY  - {{ .Date.Format "2006" }}
 DA  - {{ .Date.Format "2006/01/02" }}
 DO  - {{ .Params.doi_zenodo }}
 UR  - {{ .Permalink }}
-PB  - Anthropie Working Papers
+PB  - {{ cond (eq .Lang "en") "Anthropy Working Papers" "Anthropie Working Papers" }}
 M3  - {{ .Params.awp_number }}
 LA  - {{ .Lang }}
 ER  -

@@ -88,7 +88,7 @@ The framework's definition and its operative vocabulary are set out on the [What
 <div>
 <p class="book-enbref__t">Who it is for</p>
 
-For the essay reader looking for an overall reading grid — political economy, deep history, ecology — rather than topical commentary. No technical prerequisite: the conceptual apparatus is built step by step. Readers of the *Anthropie Working Papers* will find here the complete framework from which each paper develops a theorem or an application.
+For the essay reader looking for an overall reading grid — political economy, deep history, ecology — rather than topical commentary. No technical prerequisite: the conceptual apparatus is built step by step. Readers of the *Anthropy Working Papers* will find here the complete framework from which each paper develops a theorem or an application.
 
 </div>
 <div>

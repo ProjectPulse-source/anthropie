@@ -1,12 +1,13 @@
 ---
 date: 2026-04-02  # premier commit de la page (git log --follow)
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction : l'entrée « Boucle anthropique » donne désormais la définition d'AWP-07 (cinq états, du déplacement à la bifurcation) ; le retour vers la cognition en devient un cas, propre au métaprogramme numérique."}
   - {date: 2026-11-05, texte: "Corrections : effet Jevons (cas extrême de l'effet rebond), effet boomerang (crédit à Ulrich Beck, bilan non affirmé), registres de la dette (un déplacement possible, à établir cas par cas)."}
   - {date: 2026-11-16, texte: "Relecture des sources : définitions alignées sur les working papers déposés (dont la saturation, et la boucle anthropique selon la version révisée d'AWP-07) ; « externalisation entropique » présentée comme une recherche que l'hypothèse oriente, sans en préjuger le résultat."}
   - {date: 2026-11-18, texte: "Entrée « Anthropie » alignée sur la définition canonique d'AWP-01 (§ 1.2)."}
   - {date: 2026-11-29, texte: "Entrée « Boucle anthropique » : renvoi à la version 2 d'AWP-07, déposée le 29/11/2026."}
+  - {date: 2026-12-02, texte: "Entrée « Transfert anthropique » : les trois directions sont créditées à Wolfgang Sachs (2003) ; entrée « Effet Jevons » alignée sur la version 2 d'AWP-07 (une charge ajoutée, pas forcément un retour)."}
 title: "Glossaire"
 og_title: "Glossaire — les notions, définies et sourcées — S. Lalut"
 description: "Glossaire des termes clés du cadre anthropique."
@@ -81,7 +82,7 @@ L'anthropie repose sur une hypothèse unique — les systèmes sociaux déplacen
 
 <div class="glossaire-entry" id="transfert-anthropique">
 <dt>Transfert anthropique</dt>
-<dd>Mécanisme par lequel le désordre est déplacé d'un lieu, d'un temps ou d'un groupe vers un autre. Le transfert peut être spatial (vers d'autres territoires), temporel (vers l'avenir) ou social (vers des groupes captifs). Il constitue l'opération centrale du cadre anthropique&nbsp;: ce que d'autres cadres classent séparément comme externalité, dette, inégalité ou risque se lit ici comme les variantes d'un même mécanisme. Voir <a href="/awp/awp-01/">AWP-01</a>.</dd>
+<dd>Mécanisme par lequel le désordre est déplacé d'un lieu, d'un temps ou d'un groupe vers un autre. Le transfert peut être spatial (vers d'autres territoires), temporel (vers l'avenir) ou social (vers des groupes captifs). Les trois directions sont formulées par Wolfgang Sachs dès 2003, à propos de la justice environnementale (<em>Environment and Human Rights</em>, Wuppertal Papers n°&nbsp;137, p.&nbsp;6). Le transfert constitue l'opération centrale du cadre anthropique, qui l'étend à tout ordre social local&nbsp;: ce que d'autres cadres classent séparément comme externalité, dette, inégalité ou risque se lit ici comme les variantes d'un même mécanisme. Voir <a href="/awp/awp-01/">AWP-01</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="externalisation-entropique">
@@ -126,7 +127,7 @@ L'anthropie repose sur une hypothèse unique — les systèmes sociaux déplacen
 
 <div class="glossaire-entry" id="effet-jevons">
 <dt>Effet Jevons (paradoxe de Jevons)</dt>
-<dd>Cas extrême de l'effet rebond&nbsp;: la hausse de l'usage reprend plus que le gain d'efficacité, et la consommation totale de la ressource augmente au lieu de baisser (Jevons, <em>The Coal Question</em>, 1865). Le cadre anthropique peut le lire comme un effet boomerang&nbsp;: selon AWP-04, les gains d'efficacité de la transition énergétique ouvrent de nouveaux espaces de consommation, donc de nouveaux transferts. Voir la page <a href="/effet-rebond/">Qu'est-ce que l'effet rebond&nbsp;?</a> et <a href="/awp/awp-04/">AWP-04</a>.</dd>
+<dd>Cas extrême de l'effet rebond&nbsp;: la hausse de l'usage reprend plus que le gain d'efficacité, et la consommation totale de la ressource augmente au lieu de baisser (Jevons, <em>The Coal Question</em>, 1865). AWP-04 le lisait comme un effet boomerang&nbsp;: les gains d'efficacité de la transition énergétique ouvrent de nouveaux espaces de consommation, donc de nouveaux transferts. La version&nbsp;2 d'<a href="/awp/awp-07/">AWP-07</a> précise qu'une telle reprise peut ajouter une charge nouvelle sans être, à elle seule, le retour d'un désordre antérieurement déplacé. Voir la page <a href="/effet-rebond/">Qu'est-ce que l'effet rebond&nbsp;?</a> et <a href="/awp/awp-04/">AWP-04</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="metaprogramme">

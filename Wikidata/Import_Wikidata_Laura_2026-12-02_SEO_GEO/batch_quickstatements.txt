@@ -1,0 +1,12 @@
+-Q138827949|P973|"https://stephane-lalut.com/quest-ce-que-lanthropie/"
+Q138827949|P973|"https://stephane-lalut.com/quest-ce-que-lanthropie/"|P407|Q150
+-Q138827949|P973|"https://stephane-lalut.com/en/what-is-anthropy/"
+Q138827949|P973|"https://stephane-lalut.com/en/quest-ce-que-lanthropie/"|P407|Q1860
+-Q138909233|P856|"https://stephane-lalut.com/"
+Q138909233|P856|"https://stephane-lalut.com/"|P407|Q150|P407|Q1860|S854|"https://stephane-lalut.com/"
+Q138909233|P856|"https://stephane-lalut.com/"|S854|"https://stephane-lalut.com/en/"
+Q140446195|P953|"https://zenodo.org/records/21200286"|P407|Q150
+Q140446195|P953|"https://stephane-lalut.com/awp/awp-07/"|P407|Q150
+Q140446195|P953|"https://stephane-lalut.com/en/awp/awp-07/"|P407|Q1860
+Q139040913|Len|"Anthropy Working Papers"
+Q139040913|Aen|"Anthropie Working Papers"

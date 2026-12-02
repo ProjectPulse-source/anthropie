@@ -124,7 +124,7 @@
 <meta name="citation_language" content="{{ .Params.text_language | default .Params.language | default .Language.Lang }}">
 <meta name="citation_abstract_html_url" content="{{ .Permalink }}">
 {{ with .Params.awp_number }}<meta name="citation_technical_report_number" content="{{ . }}">{{ end }}
-<meta name="citation_technical_report_institution" content="Anthropie Working Papers">
+<meta name="citation_technical_report_institution" content="{{ cond (eq .Lang "en") "Anthropy Working Papers" "Anthropie Working Papers" }}">
 {{ with .Params.keywords }}<meta name="citation_keywords" content="{{ delimit . "; " }}">{{ end }}
 {{ with (or .Params.abstract .Params.description) }}<meta name="citation_abstract" content="{{ . }}">{{ end }}
 {{- /* Bibliographie (data/bibliographies/<awp-NN>.yaml, 20/11/2026) : une balise par référence, texte dans la langue

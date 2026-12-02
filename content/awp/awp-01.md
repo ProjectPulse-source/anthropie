@@ -3,7 +3,7 @@ title: "Qu'est-ce que l'anthropie ? Principes d'une hypothèse"
 awp_number: "AWP-01"
 accueil_awp: true  # repère montré sur l'accueil, avec le dernier paru (04/11/2026)
 date: 2026-02-01
-lastmod: 2026-11-18  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-12-02  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 draft: false
 outputs:
   - HTML
@@ -41,6 +41,12 @@ related_book: "anthropie-ordre-ici-dette-ailleurs"
 {{< canonical-definition >}}
 
 Plus précisément&nbsp;: tout ordre social local se construit en exportant son désordre vers d'autres lieux, d'autres temps ou d'autres groupes sociaux. Ce texte fondateur pose les principes du [cadre anthropique](/quest-ce-que-lanthropie/#anthropie-et-anthropique).
+
+**Pour prolonger la lecture.** Ce texte présente l'hypothèse dans sa formulation initiale (février 2026)&nbsp;; les travaux suivants en ont précisé les conditions de validité et les modalités de mise à l'épreuve.
+
+- [Comprendre l'anthropie](/quest-ce-que-lanthropie/) — définition, schéma et applications.
+- [Éprouver l'hypothèse — AWP-07](/awp/awp-07/) — protocole, conditions de validité et limites.
+- [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) — une lecture des civilisations sur la longue durée.
 
 ## Le point de départ
 

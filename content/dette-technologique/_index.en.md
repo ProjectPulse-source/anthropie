@@ -20,7 +20,7 @@ faq:
   - question: "Who bears technological debt?"
     answer: "The public budgets that guarantee, and above all those who did not sign the commitments: the territories that host the infrastructures and their energy and water needs, the populations exposed to the mines, factories and waste of the supply chain, the generations that will inherit the equipment and its maintenance or dismantling costs, and possibly the users, whose attention may become a fourth register of cost."
   - question: "Where is the concept formalised?"
-    answer: "In AWP-06, “Digital Infrastructures and Technological Debt” (Stéphane Lalut, 2026, DOI 10.5281/zenodo.20077993), sixth of the Anthropie Working Papers. The book ANTHROPY – A Big History of Civilization's Hidden Costs deploys the general framework of which this concept is one application."
+    answer: "In AWP-06, “Digital Infrastructures and Technological Debt” (Stéphane Lalut, 2026, DOI 10.5281/zenodo.20077993), sixth of the Anthropy Working Papers. The book ANTHROPY – A Big History of Civilization's Hidden Costs deploys the general framework of which this concept is one application."
 fiche:  # "The notion at a glance" box (notion-fiche shortcode): restates the page, no new fact
   lignes:
     - t: "Definition"

@@ -47,8 +47,8 @@ faq:
   - question: "How does anthropy differ from cost-shifting (K. W. Kapp)?"
     answer: "Kapp's cost-shifting tradition showed as early as 1950 that shifting costs onto third parties is systemic rather than accidental. Kapp already had a capacity threshold, a latency and an incidental return to the emitter; Wolfgang Sachs stated in 2003 the three directions of cost-shifting — from present to future, from centre to periphery, from upper to lower classes. Anthropy embraces this lineage, extends cost-shifting to any local social order, articulates what follows, and focuses on the mediations that keep the transfer invisible; what it adds lies mainly in a procedure for establishing or ruling out a transfer, case by case (AWP-07)."
   - question: "Who developed the framework of anthropy?"
-    answer: "Stéphane Lalut, economist, independent researcher and essayist, proposed the framework of anthropy in 2025 in the book ANTHROPIE — Ordre ici. Dette ailleurs, then formalised it from 2026 onwards in a series of working papers published on Zenodo under the label Anthropie Working Papers (AWP)."
-proposee_par: "The hypothesis was proposed by the economist Stéphane Lalut (in the book *ANTHROPIE*, 2025; English edition *ANTHROPY*, 2026) and formalised in the *Anthropie Working Papers* (2026)."
+    answer: "Stéphane Lalut, economist, independent researcher and essayist, proposed the framework of anthropy in 2025 in the book ANTHROPIE — Ordre ici. Dette ailleurs, then formalised it from 2026 onwards in a series of working papers published on Zenodo under the label Anthropy Working Papers (AWP)."
+proposee_par: "The hypothesis was proposed by the economist Stéphane Lalut (in the book *ANTHROPIE*, 2025; English edition *ANTHROPY*, 2026) and formalised in the *Anthropy Working Papers* (2026)."
 frontiere:
   affirme:
     - texte: "Every local order is built by exporting its disorder elsewhere: across space, across time, or towards other social groups."
@@ -109,7 +109,7 @@ The word "anthropy" derives from the Greek *ánthrōpos*, "human being". It belo
 
 The word itself, or neighbouring forms, has had scattered uses among several authors, most often by proximity with entropy, in philosophical, anthropological, or technological contexts — Bernard Stiegler, notably, used it to designate an entropy of human origin, to which he opposed "neganthropy". None of the uses we have found had fixed an operational definition of it in social science.
 
-Stéphane Lalut therefore does not invent the word: he proposes a specific conceptual use of it. In the book *ANTHROPIE — Ordre ici. Dette ailleurs* (2025), then in the *Anthropie Working Papers* (2026), anthropy designates the hypothesis that social systems produce local order by displacing their disorder toward other places, other times, or other social groups. The originality lies not in coining the word, but in stabilising it as an operational hypothesis — with a canonical definition, observable criteria, and a dated corpus (DOI).
+Stéphane Lalut therefore does not invent the word: he proposes a specific conceptual use of it. In the book *ANTHROPIE — Ordre ici. Dette ailleurs* (2025), then in the *Anthropy Working Papers* (2026), anthropy designates the hypothesis that social systems produce local order by displacing their disorder toward other places, other times, or other social groups. The originality lies not in coining the word, but in stabilising it as an operational hypothesis — with a canonical definition, observable criteria, and a dated corpus (DOI).
 
 The framework of anthropy is conceived as a discipline of attention: confronted with any stable order, it invites us to ask not only how that order holds, but also where the disorder it produces or displaces is transferred.
 

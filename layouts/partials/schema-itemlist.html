@@ -14,8 +14,8 @@
 {{- $list := dict
     "@context" "https://schema.org"
     "@type" "ItemList"
-    "name" "Anthropie Working Papers"
-    "description" "Série de working papers sur l'anthropie par Stéphane Lalut"
+    "name" (cond (eq .Lang "en") "Anthropy Working Papers" "Anthropie Working Papers")
+    "description" (cond (eq .Lang "en") "Working paper series on anthropy by Stéphane Lalut" "Série de working papers sur l'anthropie par Stéphane Lalut")
     "itemListElement" $items -}}
 <script type="application/ld+json">
 {{ $list | jsonify (dict "indent" "  ") | safeJS }}

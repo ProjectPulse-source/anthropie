@@ -3,7 +3,7 @@ title: "What is anthropy? Principles of a hypothesis"
 awp_number: "AWP-01"
 accueil_awp: true  # repère montré sur l'accueil, avec le dernier paru (04/11/2026)
 date: 2026-04-05
-lastmod: 2026-11-18  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-12-02  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 draft: false
 outputs:
   - HTML
@@ -42,6 +42,12 @@ related_book: "anthropie-ordre-ici-dette-ailleurs"
 {{< canonical-definition >}}
 
 More precisely: every stable local social order is built by exporting its disorder to other places, other times, or other social groups. This founding text establishes the principles of the framework.
+
+**Further reading.** This text presents the hypothesis in its initial formulation (February 2026); later papers have specified its conditions of validity and how it is put to the test.
+
+- [Understanding anthropy](/en/quest-ce-que-lanthropie/) — definition, diagram and applications.
+- [Testing the hypothesis — AWP-07](/en/awp/awp-07/) — protocol, conditions of validity and limits.
+- [*ANTHROPY – A Big History of Civilization's Hidden Costs*](/en/livres/anthropie-ordre-ici-dette-ailleurs/) — a long-run reading of civilisations.
 
 ## The starting point
 

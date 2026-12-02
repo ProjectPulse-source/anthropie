@@ -24,7 +24,7 @@ faq:
   - question: "Can social reversibility be measured?"
     answer: "That is the programme opened by AWP-08: a measurement architecture (V = f(C, T, A)), four families of testable propositions and a refutability matrix. Published studies have already estimated the average effect of some erasures, including the removal of the 040 indicator from the Banque de France's FIBEN file; what AWP-08 adds for testing, notably on the insurance right-to-be-forgotten of the Lemoine Act, is the complementarity between fallback and trace. It is a refutable framework, not yet an empirical result."
   - question: "Who proposed the concept of social reversibility?"
-    answer: "Stéphane Lalut, economist and independent researcher, in the working paper AWP-08 — Social Reversibility as a Dimension of Inequality (2026, DOI 10.5281/zenodo.24364810), eighth of the Anthropie Working Papers. The concept extends the framework of anthropy: the stratified price of failure is a mechanism of social disorder distribution."
+    answer: "Stéphane Lalut, economist and independent researcher, in the working paper AWP-08 — Social Reversibility as a Dimension of Inequality (2026, DOI 10.5281/zenodo.24364810), eighth of the Anthropy Working Papers. The concept extends the framework of anthropy: the stratified price of failure is a mechanism of social disorder distribution."
   - question: "Is social reversibility a synonym for resilience?"
     answer: "No. In the psychological sense used here, resilience describes an individual capacity to overcome hardship. Social reversibility describes a structural position — fallback, price, readmission — that exists before any hardship and independently of a person's psychological dispositions."
   - question: "Why \"reversibility\"?"

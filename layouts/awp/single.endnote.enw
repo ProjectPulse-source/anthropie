@@ -3,7 +3,7 @@
 %T {{ .Title }}
 %D {{ .Date.Format "2006" }}
 %N {{ .Params.awp_number }}
-%I Anthropie Working Papers
+%I {{ cond (eq .Lang "en") "Anthropy Working Papers" "Anthropie Working Papers" }}
 %R {{ .Params.doi_zenodo }}
 %U {{ .Permalink }}
 %G {{ .Lang }}

@@ -1,12 +1,13 @@
 ---
 date: 2026-04-15  # premier commit de la page (git log --follow)
-lastmod: 2026-11-29
+lastmod: 2026-12-02
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction: the “Anthropic loop” entry now gives the AWP-07 definition (five states, from displacement to bifurcation); the return toward cognition becomes one case of it, specific to the digital metaprogramme."}
   - {date: 2026-11-05, texte: "Corrections: Jevons effect (extreme case of the rebound effect), boomerang effect (credit to Ulrich Beck, balance not asserted), registers of debt (a possible displacement, to be established case by case)."}
   - {date: 2026-11-16, texte: "Source review: definitions aligned with the deposited working papers (including saturation, and the anthropic loop following the revised AWP-07); “entropic externalisation” presented as an inquiry the hypothesis directs, without prejudging its outcome."}
   - {date: 2026-11-18, texte: "“Anthropy” entry aligned with AWP-01's canonical definition (§ 1.2)."}
   - {date: 2026-11-29, texte: "“Anthropic loop” entry: reference to version 2 of AWP-07, deposited on 29/11/2026."}
+  - {date: 2026-12-02, texte: "“Anthropic transfer” entry: the three directions are credited to Wolfgang Sachs (2003); “Jevons effect” entry aligned with version 2 of AWP-07 (an added load, not necessarily a return)."}
 title: "Glossary"
 og_title: "Glossary — the concepts, defined and sourced — S. Lalut"
 description: "Key terms of the anthropic framework."
@@ -66,7 +67,7 @@ onglet:  # barre du dossier de son bloc (partials/barre-bloc.html, posée par le
   long: "Glossary"
 ---
 
-This glossary brings together the terms specific to the anthropic framework. It is not a general dictionary: each entry gives the meaning that a term, coined by the framework or borrowed from other authors, takes in the anthropic hypothesis. Definitions refer to the *Anthropie Working Papers* and to the book [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) (in French), which develop them; two names, flagged in their entry, are specific to this glossary.
+This glossary brings together the terms specific to the anthropic framework. It is not a general dictionary: each entry gives the meaning that a term, coined by the framework or borrowed from other authors, takes in the anthropic hypothesis. Definitions refer to the *Anthropy Working Papers* and to the book [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) (in French), which develop them; two names, flagged in their entry, are specific to this glossary.
 
 Anthropy rests on a single hypothesis — social systems displace disorder rather than resolve it — and the terms below constitute its working vocabulary. They are organised around three sets — the **mechanism** (anthropic transfer and its three dimensions), the **thresholds** (saturation, rising marginal cost, boomerang effect), and the **configurations** (historical arrangements of transfer over 3.3 million years) — to which is added an analytical posture: the **discipline of attention**.
 
@@ -81,7 +82,7 @@ Anthropy rests on a single hypothesis — social systems displace disorder rathe
 
 <div class="glossaire-entry" id="anthropic-transfer">
 <dt>Anthropic transfer</dt>
-<dd>The mechanism by which disorder is displaced from one place, one time, or one group to another. Transfer may be spatial (toward other territories), temporal (toward the future), or social (toward captive groups). It is the central operation of the anthropic framework: what other frameworks classify separately as externality, debt, inequality, or risk is read here as variations of a single mechanism. See <a href="/en/awp/awp-01/">AWP-01</a>.</dd>
+<dd>The mechanism by which disorder is displaced from one place, one time, or one group to another. Transfer may be spatial (toward other territories), temporal (toward the future), or social (toward captive groups). The three directions were stated by Wolfgang Sachs as early as 2003, in the context of environmental justice (<em>Environment and Human Rights</em>, Wuppertal Papers no. 137, p. 6). Transfer is the central operation of the anthropic framework, which extends it to any local social order: what other frameworks classify separately as externality, debt, inequality, or risk is read here as variations of a single mechanism. See <a href="/en/awp/awp-01/">AWP-01</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="spatial-transfer">
@@ -126,7 +127,7 @@ Anthropy rests on a single hypothesis — social systems displace disorder rathe
 
 <div class="glossaire-entry" id="jevons-effect">
 <dt>Jevons effect (Jevons paradox)</dt>
-<dd>The extreme case of the rebound effect: increased use takes back more than the efficiency gain, and total consumption of the resource rises instead of falling (Jevons, <em>The Coal Question</em>, 1865). The anthropic framework can read it as a boomerang effect: according to AWP-04, the efficiency gains of the energy transition open new spaces of consumption, hence new transfers. See the page <a href="/en/rebound-effect/">What is the rebound effect?</a> and <a href="/en/awp/awp-04/">AWP-04</a>.</dd>
+<dd>The extreme case of the rebound effect: increased use takes back more than the efficiency gain, and total consumption of the resource rises instead of falling (Jevons, <em>The Coal Question</em>, 1865). AWP-04 read it as a boomerang effect: the efficiency gains of the energy transition open new spaces of consumption, hence new transfers. Version 2 of <a href="/en/awp/awp-07/">AWP-07</a> specifies that such a take-back can add a new load without being, by itself, the return of a previously displaced disorder. See the page <a href="/en/rebound-effect/">What is the rebound effect?</a> and <a href="/en/awp/awp-04/">AWP-04</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="metaprogramme">

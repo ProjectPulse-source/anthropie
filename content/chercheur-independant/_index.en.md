@@ -75,7 +75,7 @@ Without credit a priori, it falls to method to carry the burden of proof. In pra
 
 </div>
 
-This is the protocol the series of [*Anthropie Working Papers*](/en/serie-awp/) (AWP) sets itself, the corpus that serves as the concrete case for this page: nine numbered working papers, each in French and English, each version with its own Zenodo DOI and linked to the other; explicit refutation conditions in five of them (AWP-01, 05, 07, 08 and 09).
+This is the protocol the series of [*Anthropy Working Papers*](/en/serie-awp/) (AWP) sets itself, the corpus that serves as the concrete case for this page: nine numbered working papers, each in French and English, each version with its own Zenodo DOI and linked to the other; explicit refutation conditions in five of them (AWP-01, 05, 07, 08 and 09).
 
 Method does not, for all that, replace what the institution, when it functions, provides. AWP-05 calls it "the forge": the regulated contradiction of seminars, defences and peer review, in which a thesis only stands if it has withstood its contradictors; without it, a hypothesis "may harden into conviction before it has been sufficiently tested".
 
@@ -98,5 +98,5 @@ This page is written from the position it describes. Stéphane Lalut, an economi
 ## Further reading
 
 - [AWP-05 — *Thinking Beyond the Walls: Notes on Independent Research in Economics*](/en/awp/awp-05/) (DOI: 10.5281/zenodo.19440866, open-access PDF) — the full analysis of the position.
-- [The Anthropie Working Papers series](/en/serie-awp/) — the corpus that applies this method.
+- [The Anthropy Working Papers series](/en/serie-awp/) — the corpus that applies this method.
 - [About](/en/a-propos/) — the author's work, and [What is anthropy?](/en/quest-ce-que-lanthropie/) — the general framework.
