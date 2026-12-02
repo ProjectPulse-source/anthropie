@@ -213,7 +213,15 @@ les déchets radioactifs. Ce n'est ni un onglet de dossier, ni un prolongement.
   - panel de lecteurs, si page pilote.
 - Vérification des chiffres à la source :
   - écart −35 % / −32,4 % : fait (2026-12-02 ; publication SDES du 13/10/2026 lue ; recalcul sur `static/empreinte_carbone.csv`) ;
-  - écart Insee-Eurostat de 2010 : non fait (avant tout chiffre européen).
+  - écart Insee-Eurostat de 2010 : expliqué, en partie seulement vérifié (2026-12-02).
+    - Note méthodologique SDES d'octobre 2026, § 3.2, p. 40-41 (copie et empreinte :
+      `D:\PRO_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\sources_lues\`) : la méthode française (SNAC simplifiée) donne
+      +6 % par rapport à FIGARO brut en 2023 (583 contre 549 Mt) et +8 % en 2010. L'écart porte surtout sur les
+      importations destinées aux consommations intermédiaires. Les évolutions concordent : −22 % contre −21 % de 2010 à 2023.
+    - **Inférence, à confirmer par les métadonnées d'Eurostat** : le jeu `env_ac_ghgfp` exclurait les émissions directes
+      des ménages. En 2010 : 754 / 1,08 ≈ 698 Mt, moins 141 Mt de ménages ≈ 557 Mt, contre 559,7 Mt publiés.
+    - Conséquence pour la page : la comparaison des 27 se fera sur Eurostat seul, en évolutions, sans mêler ses niveaux
+      à ceux de l'Insee.
 - Lecture de la concurrence (condition 5 : *Trésor-Éco* n° 280, Focus 101 du CAE, deux manuels de SES) : non fait
   (décide du critère d'arrêt).
 - Études lues au texte (condition 4) : non fait. Naegele et Zaklan, et Dechezleprêtre et al. ne sont lus que dans leurs

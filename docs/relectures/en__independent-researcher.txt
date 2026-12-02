@@ -1,4 +1,4 @@
-# relu le 2026-11-16 ; texte servi de /en/independent-researcher/ ; empreinte cee6262121686215 (87 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /en/independent-researcher/ ; empreinte 8e6308518d4c17cb (87 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Independent researcher: working and publishing outside an institution
 How does an independent researcher publish citable work without a university affiliation?
@@ -31,7 +31,7 @@ dated, versioned texts with DOIs — so that every claim has a stable source;
 canonical definitions — a fixed vocabulary, reused identically from one text to the next;
 explicit criteria for refutation — stating what, if observed, would invalidate the hypothesis;
 an organised corpus — a numbered series rather than scattered texts, so that the work can be cited as a programme.
-This is the protocol the series of Anthropie Working Papers (AWP) sets itself, the corpus that serves as the concrete case for this page: nine numbered working papers, each in French and English, each version with its own Zenodo DOI and linked to the other; explicit refutation conditions in five of them (AWP-01, 05, 07, 08 and 09).
+This is the protocol the series of Anthropy Working Papers (AWP) sets itself, the corpus that serves as the concrete case for this page: nine numbered working papers, each in French and English, each version with its own Zenodo DOI and linked to the other; explicit refutation conditions in five of them (AWP-01, 05, 07, 08 and 09).
 Method does not, for all that, replace what the institution, when it functions, provides.
 AWP-05 calls it “the forge”: the regulated contradiction of seminars, defences and peer review, in which a thesis only stands if it has withstood its contradictors; without it, a hypothesis “may harden into conviction before it has been sufficiently tested”.
 The position analysed: a margin that may be no accident
@@ -76,7 +76,7 @@ Sometimes by choice — freedom of questions, formats and pace — and sometimes
 The working paper AWP-05 holds both together: the margin is endured, and it frees — there one can explore cross-disciplinary hypotheses without having to negotiate one’s place in a department — but it exposes one to risks of its own: the absence of institutionalised contradiction, difficult access to data, theoretical complacency.
 Further reading
 AWP-05 — Thinking Beyond the Walls: Notes on Independent Research in Economics (DOI: 10.5281/zenodo.19440866, open-access PDF) — the full analysis of the position.
-The Anthropie Working Papers series — the corpus that applies this method.
+The Anthropy Working Papers series — the corpus that applies this method.
 About — the author’s work, and What is anthropy? — the general framework.
 All resources: data, explainers and reference material →
 Share
