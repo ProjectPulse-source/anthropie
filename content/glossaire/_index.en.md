@@ -7,7 +7,7 @@ journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-16, texte: "Source review: definitions aligned with the deposited working papers (including saturation, and the anthropic loop following the revised AWP-07); “entropic externalisation” presented as an inquiry the hypothesis directs, without prejudging its outcome."}
   - {date: 2026-11-18, texte: "“Anthropy” entry aligned with AWP-01's canonical definition (§ 1.2)."}
   - {date: 2026-11-29, texte: "“Anthropic loop” entry: reference to version 2 of AWP-07, deposited on 29/11/2026."}
-  - {date: 2026-12-02, texte: "“Anthropic transfer” entry: the three directions are credited to Wolfgang Sachs (2003); “Jevons effect” entry aligned with version 2 of AWP-07 (an added load, not necessarily a return)."}
+  - {date: 2026-12-02, texte: "“Anthropic transfer” entry: the three dimensions are credited to Joan Martinez-Alier (1995, then with Martin O'Connor in 1996), the explicit directions of cost-shifting, linked to asymmetries of power, to Wolfgang Sachs (2003); “Jevons effect” entry aligned with version 2 of AWP-07 (an added load, not necessarily a return)."}
 title: "Glossary"
 og_title: "Glossary — the concepts, defined and sourced — S. Lalut"
 description: "Key terms of the anthropic framework."
@@ -82,7 +82,7 @@ Anthropy rests on a single hypothesis — social systems displace disorder rathe
 
 <div class="glossaire-entry" id="anthropic-transfer">
 <dt>Anthropic transfer</dt>
-<dd>The mechanism by which disorder is displaced from one place, one time, or one group to another. Transfer may be spatial (toward other territories), temporal (toward the future), or social (toward captive groups). The three directions were stated by Wolfgang Sachs as early as 2003, in the context of environmental justice (<em>Environment and Human Rights</em>, Wuppertal Papers no. 137, p. 6). Transfer is the central operation of the anthropic framework, which extends it to any local social order: what other frameworks classify separately as externality, debt, inequality, or risk is read here as variations of a single mechanism. See <a href="/en/awp/awp-01/">AWP-01</a>.</dd>
+<dd>The mechanism by which disorder is displaced from one place, one time, or one group to another. Transfer may be spatial (toward other territories), temporal (toward the future), or social (toward captive groups). The three dimensions, social, spatial and temporal, were distinguished by Joan Martinez-Alier in 1995 for “ecological distribution”, a grid developed with Martin O'Connor in 1996; in 2003 Wolfgang Sachs in turn made explicit the directions of these shifts and linked them to asymmetries of power, in the context of environmental justice (<em>Environment and Human Rights</em>, Wuppertal Papers no. 137, p. 6). Transfer is the central operation of the anthropic framework, which extends it to any local social order: what other frameworks classify separately as externality, debt, inequality, or risk is read here as variations of a single mechanism. See <a href="/en/awp/awp-01/">AWP-01</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="spatial-transfer">

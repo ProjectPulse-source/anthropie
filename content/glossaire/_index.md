@@ -7,7 +7,7 @@ journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-16, texte: "Relecture des sources : définitions alignées sur les working papers déposés (dont la saturation, et la boucle anthropique selon la version révisée d'AWP-07) ; « externalisation entropique » présentée comme une recherche que l'hypothèse oriente, sans en préjuger le résultat."}
   - {date: 2026-11-18, texte: "Entrée « Anthropie » alignée sur la définition canonique d'AWP-01 (§ 1.2)."}
   - {date: 2026-11-29, texte: "Entrée « Boucle anthropique » : renvoi à la version 2 d'AWP-07, déposée le 29/11/2026."}
-  - {date: 2026-12-02, texte: "Entrée « Transfert anthropique » : les trois directions sont créditées à Wolfgang Sachs (2003) ; entrée « Effet Jevons » alignée sur la version 2 d'AWP-07 (une charge ajoutée, pas forcément un retour)."}
+  - {date: 2026-12-02, texte: "Entrée « Transfert anthropique » : les trois dimensions sont créditées à Joan Martinez-Alier (1995, puis avec Martin O'Connor en 1996), l'explicitation des directions de report, reliées aux asymétries de pouvoir, à Wolfgang Sachs (2003) ; entrée « Effet Jevons » alignée sur la version 2 d'AWP-07 (une charge ajoutée, pas forcément un retour)."}
 title: "Glossaire"
 og_title: "Glossaire — les notions, définies et sourcées — S. Lalut"
 description: "Glossaire des termes clés du cadre anthropique."
@@ -82,7 +82,7 @@ L'anthropie repose sur une hypothèse unique — les systèmes sociaux déplacen
 
 <div class="glossaire-entry" id="transfert-anthropique">
 <dt>Transfert anthropique</dt>
-<dd>Mécanisme par lequel le désordre est déplacé d'un lieu, d'un temps ou d'un groupe vers un autre. Le transfert peut être spatial (vers d'autres territoires), temporel (vers l'avenir) ou social (vers des groupes captifs). Les trois directions sont formulées par Wolfgang Sachs dès 2003, à propos de la justice environnementale (<em>Environment and Human Rights</em>, Wuppertal Papers n°&nbsp;137, p.&nbsp;6). Le transfert constitue l'opération centrale du cadre anthropique, qui l'étend à tout ordre social local&nbsp;: ce que d'autres cadres classent séparément comme externalité, dette, inégalité ou risque se lit ici comme les variantes d'un même mécanisme. Voir <a href="/awp/awp-01/">AWP-01</a>.</dd>
+<dd>Mécanisme par lequel le désordre est déplacé d'un lieu, d'un temps ou d'un groupe vers un autre. Le transfert peut être spatial (vers d'autres territoires), temporel (vers l'avenir) ou social (vers des groupes captifs). Les trois dimensions, sociale, spatiale et temporelle, sont distinguées par Joan Martinez-Alier en 1995 pour la «&nbsp;distribution écologique&nbsp;», grille développée avec Martin O'Connor en 1996&nbsp;; Wolfgang Sachs, en 2003, explicite à son tour les directions de ces reports et les relie aux asymétries de pouvoir, à propos de la justice environnementale (<em>Environment and Human Rights</em>, Wuppertal Papers n°&nbsp;137, p.&nbsp;6). Le transfert constitue l'opération centrale du cadre anthropique, qui l'étend à tout ordre social local&nbsp;: ce que d'autres cadres classent séparément comme externalité, dette, inégalité ou risque se lit ici comme les variantes d'un même mécanisme. Voir <a href="/awp/awp-01/">AWP-01</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="externalisation-entropique">
