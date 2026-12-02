@@ -133,8 +133,11 @@
     <noscript><p class="oc-aide">Le choix d'un livre nécessite JavaScript. Vous pouvez aussi
     <a href="{{ "/contact/" | relLangURL }}" target="_blank" rel="noopener">m'écrire</a>&nbsp;: je vous transmets votre exemplaire.</p></noscript>
 
-    <p class="oc-aide">Vous choisissez le livre, puis vous l'acceptez gratuitement sur Amazon.fr. Pas besoin de
-    liseuse&nbsp;: l'application Kindle est gratuite sur téléphone, tablette et ordinateur. Un livre par {{ $p.public_singulier | default (cond (eq $structure "association") "adhérent" "bénéficiaire") }}.</p>
+    {{- /* Magasins vendant des liseuses (auteur, 02/12/2026) : « pas besoin de liseuse » disparaît chez qui vend des
+           liseuses ; pour tous les autres publics, lire sans liseuse reste un avantage et la phrase demeure. */}}
+    <p class="oc-aide">Vous choisissez le livre, puis vous l'acceptez gratuitement sur Amazon.fr.{{ if eq $structure "magasin" }} Il s'ajoute à votre
+    liseuse Kindle, et vous pouvez aussi le lire avec l'application Kindle gratuite sur téléphone, tablette et ordinateur.{{ else }} Pas besoin de
+    liseuse&nbsp;: l'application Kindle est gratuite sur téléphone, tablette et ordinateur.{{ end }} Un livre par {{ $p.public_singulier | default (cond (eq $structure "association") "adhérent" "bénéficiaire") }}.</p>
 
     {{- /* Chaîne de lecteurs (auteur, 25/10 : « valoriser le comité et inciter le lecteur à prendre un livre ») : trois
            maillons, chacun porté par un acteur, sans mécanisme économique (audit du 25/10 : les recettes et les ventes

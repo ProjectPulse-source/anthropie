@@ -1,0 +1,24 @@
+---
+title: "Livres offerts — page d'essai pour les magasins"
+description: "Démonstration de la page qu'un magasin propose aux acheteurs d'une liseuse Kindle : un livre numérique offert par son auteur."
+# Page d'ESSAI RÉEL du pilote « magasins vendant des Kindle » (arbitrage du 02/12/2026, 06_PROMOTION/PARTENARIATS/
+# POINT_EXHAUSTIF_2026-12-02/CONTRE_EXPERTISE/ARBITRAGE.md : 12 magasins, 3 enseignes, 20 exemplaires par magasin).
+# Lien du courrier au directeur (M7, MESSAGES_V2.md). Même guichet que les autres pages d'essai (essai-comites).
+# Aucune marque d'enseigne ici : le nom et le logo d'un magasin n'apparaissent que sur SA page, avec son accord.
+essai: true
+partner: "essai-comites"
+partenaire: "Votre magasin"
+structure: "magasin"
+public: "clients"
+public_singulier: "client"
+surtitre: "Un livre offert avec votre liseuse Kindle"
+initiative: "Une initiative culturelle de l'auteur, qui finance les livres ; votre magasin la relaie auprès de ses clients. Ce n'est pas une offre d'Amazon."
+intro: "Votre liseuse est prête : choisissez le premier livre à y lire, il vous est offert."
+ordre: ["lodyssee-des-idees", "livresque-des-mots", "anthropie-ordre-ici-dette-ailleurs", "la-societe-du-premier-coup", "dette-publique-qui-paie-vraiment", "un-president-peut-il-tenir-ses-promesses"]
+fin: 2027-03-31
+noindex: true
+lang_repli: "/en/books/"
+_build:
+  list: never
+  render: always
+---
