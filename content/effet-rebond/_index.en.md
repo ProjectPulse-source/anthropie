@@ -6,7 +6,7 @@ url: /en/rebound-effect/
 description: "The rebound effect is the mechanism by which part of an energy-efficiency gain is taken back by increased use; when the take-back exceeds the gain, total consumption rises. Described by William Stanley Jevons in 1865, it remains poorly built into energy scenarios."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)
 date: 2026-07-24
-lastmod: 2026-11-30
+lastmod: 2026-12-02
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Corrected definition: the rebound effect takes back part of the efficiency gain; total consumption rises only when the take-back exceeds the gain (Jevons paradox)."}
   - {date: 2026-11-16, texte: "Source review: leaving it out of assessments risks overestimating expected savings (instead of “systematically”); exact reference to the IPCC (Working Group III, chapter 5, 2022); a sentence attributed to Fressoz removed, absent from the sources read."}
@@ -23,7 +23,7 @@ faq:
   - question: "Does the rebound effect cancel every efficiency gain?"
     answer: "No — the size of the rebound varies by use, sector and period, and is the subject of an abundant literature. But it is structural, not anecdotal: leaving it out of assessments risks overestimating the energy savings expected from efficiency policies. This is why serious scenarios distinguish efficiency from sufficiency."
   - question: "What is the link between the rebound effect and anthropy?"
-    answer: "In the anthropic framework (Stéphane Lalut), the rebound effect can be read as a case of boomerang effect: the efficiency gain produces a local order — less energy per unit — whose cost comes back as a global disorder — smaller savings than expected, or even more total consumption. The analysis is developed in AWP-04, “Energy transition or entropic transfer?” (2026, DOI 10.5281/zenodo.19269244)."
+    answer: "In the anthropic framework (Stéphane Lalut), the rebound effect reads as a local order — less energy per unit — accompanied by a global load: smaller savings than expected, or even more total consumption. AWP-04, “Energy transition or entropic transfer?” (2026, DOI 10.5281/zenodo.19269244), read it as a boomerang effect; version 2 of AWP-07 (November 2026) specifies that the rebound can add a new load without being, by itself, the return of a previously displaced disorder."
   - question: "Rebound effect, Jevons effect, Jevons paradox: are they the same thing?"
     answer: "The rebound effect is the general phenomenon — any recovery of consumption that eats into an efficiency gain. We speak of the Jevons paradox (or effect) in the extreme case where the recovery exceeds the gain: total consumption rises. The short definition is in the glossary."
   - question: "Does the rebound effect apply outside energy?"
@@ -43,7 +43,7 @@ fiche:  # "The notion at a glance" box (notion-fiche shortcode): restates the pa
     - t: "Limit"
       d: "Its size varies by use, sector and period: it does not cancel every efficiency gain, but ignoring it leads to overestimating the expected savings."
     - t: "Anthropic reading"
-      d: "A [boomerang effect](/en/glossaire/#boomerang-effect): the local order (less energy per unit) comes back as global disorder (smaller savings than expected, or even more total consumption). Analysis developed in [AWP-04](/en/awp/awp-04/)."
+      d: "A local order (less energy per unit) accompanied by a global load (smaller savings than expected, or even more total consumption): an added load, not necessarily a return. Analysis developed in [AWP-04](/en/awp/awp-04/), specified by [AWP-07](/en/awp/awp-07/)."
       anthropie: true
 schemas:  # mechanism diagram (notion-schema shortcode)
   mecanisme:
@@ -102,9 +102,9 @@ The size of each channel varies by use and sector; their sum is the subject of a
 
 The rebound effect is not a behavioural anomaly that better information would correct. It follows from the very logic of prices: efficiency makes the energy service cheaper, and a cheaper service is more in demand — from households, from firms, from uses that did not yet exist. That is why efficiency alone, without constraints on volumes, guarantees no fall in total consumption. The historian Jean-Baptiste Fressoz (*Sans transition*, 2024, in French) observes, over two centuries, that at world scale energies tended to **add up** rather than replace one another — coal does not replace wood, it is added to it; oil is added to coal.
 
-## The anthropic reading: a boomerang effect
+## The anthropic reading: a local gain, an added load {#the-anthropic-reading-a-boomerang-effect}
 
-The anthropic framework of the economist Stéphane Lalut proposes to read the rebound effect as a case of [boomerang effect](/en/glossaire/#boomerang-effect): the efficiency gain produces a **local order** — less energy per unit produced, an improving balance sheet — whose cost comes back as a **global disorder** — smaller savings than expected and, when the take-back exceeds the gain, more total consumption, more extraction, more waste.
+The anthropic framework of the economist Stéphane Lalut proposes to read the rebound effect through the question of displacement: the efficiency gain produces a **local order** — less energy per unit produced, an improving balance sheet — accompanied by a **global disorder** — smaller savings than expected and, when the take-back exceeds the gain, more total consumption, more extraction, more waste.
 
 This reading is developed in [AWP-04 — *Energy transition or entropic transfer?*](/en/awp/awp-04/) (2026). That working paper, in its March 2026 version, reads the energy transition, in its dominant form, as a double transfer — in space, from fossil fuels to mining, and in time, toward technological debt, the end-of-life cost (waste, worn-out infrastructure) that will be borne tomorrow — masked by carbon accounting that counts territorial emissions but not those of imports; the rebound effect is, there, the disorder that comes back. The disorder the transition claims to eliminate is not resolved: it is **displaced** in space and time, or comes back by the detour of volumes. Version 2 of [AWP-07](/en/awp/awp-07/) (November 2026) refines this reading: the rebound can add a new burden without being, on its own, the return of previously displaced disorder.
 

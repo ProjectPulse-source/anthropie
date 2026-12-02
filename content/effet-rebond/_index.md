@@ -5,7 +5,7 @@ og_image_alt: "Carte de partage : « L’effet rebond » et son schéma"
 description: "L'effet rebond désigne le mécanisme par lequel une partie du gain d'efficacité énergétique est reprise par une hausse de l'usage ; quand la reprise dépasse le gain, la consommation totale augmente. Décrit par William Stanley Jevons en 1865, il reste mal intégré aux scénarios énergétiques."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)
 date: 2026-07-24
-lastmod: 2026-11-30
+lastmod: 2026-12-02
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction de la définition : l'effet rebond reprend une partie du gain d'efficacité ; la consommation totale n'augmente que lorsque la reprise dépasse le gain (paradoxe de Jevons)."}
   - {date: 2026-11-16, texte: "Relecture des sources : ne pas l'intégrer aux évaluations risque de surestimer les économies attendues (au lieu de « systématiquement ») ; renvoi exact au GIEC (groupe III, chapitre 5, 2022) ; phrase prêtée à Fressoz retirée, absente des sources lues."}
@@ -22,7 +22,7 @@ faq:
   - question: "L'effet rebond annule-t-il tout gain d'efficacité ?"
     answer: "Non — l'ampleur du rebond varie selon les usages, les secteurs et les périodes, et fait l'objet d'une littérature abondante. Mais il est structurel, pas anecdotique : ne pas l'intégrer aux évaluations risque de surestimer les économies d'énergie attendues des politiques d'efficacité. C'est pourquoi les scénarios sérieux distinguent efficacité et sobriété."
   - question: "Quel est le lien entre l'effet rebond et l'anthropie ?"
-    answer: "Dans le cadre anthropique (Stéphane Lalut), l'effet rebond peut se lire comme un cas d'effet boomerang : le gain d'efficacité produit un ordre local — moins d'énergie par unité — dont le coût revient sous forme d'un désordre global — moins d'économies que prévu, voire plus de consommation totale. L'analyse est développée dans AWP-04, « Transition énergétique ou transfert entropique ? » (2026, DOI 10.5281/zenodo.19269244)."
+    answer: "Dans le cadre anthropique (Stéphane Lalut), l'effet rebond se lit comme un ordre local — moins d'énergie par unité — qui s'accompagne d'une charge globale : moins d'économies que prévu, voire plus de consommation totale. AWP-04, « Transition énergétique ou transfert entropique ? » (2026, DOI 10.5281/zenodo.19269244), le lisait comme un effet boomerang ; la version 2 d'AWP-07 (novembre 2026) précise que le rebond peut ajouter une charge nouvelle sans être, à lui seul, le retour d'un désordre antérieurement déplacé."
   - question: "Effet rebond, effet Jevons, paradoxe de Jevons : est-ce la même chose ?"
     answer: "L'effet rebond est le phénomène général — toute reprise de consommation qui rogne un gain d'efficacité. On parle de paradoxe (ou effet) de Jevons dans le cas extrême où la reprise dépasse le gain : la consommation totale augmente. La définition courte est au glossaire."
   - question: "L'effet rebond vaut-il en dehors de l'énergie ?"
@@ -42,7 +42,7 @@ fiche:  # encadré « La notion en bref » (shortcode notion-fiche) : reprend la
     - t: "Limite"
       d: "Son ampleur varie selon les usages, les secteurs et les périodes&nbsp;: il n'annule pas tout gain d'efficacité, mais l'ignorer conduit à surestimer les économies attendues."
     - t: "Lecture anthropique"
-      d: "Un [effet boomerang](/glossaire/#effet-boomerang)&nbsp;: l'ordre local (moins d'énergie par unité) revient en désordre global (moins d'économies que prévu, voire plus de consommation totale). Analyse développée dans [AWP-04](/awp/awp-04/)."
+      d: "Un ordre local (moins d'énergie par unité) qui s'accompagne d'une charge globale (moins d'économies que prévu, voire plus de consommation totale)&nbsp;: une charge ajoutée, pas forcément un retour. Analyse développée dans [AWP-04](/awp/awp-04/), précisée par [AWP-07](/awp/awp-07/)."
       anthropie: true
 schemas:  # schéma de mécanisme (shortcode notion-schema)
   mecanisme:
@@ -101,9 +101,9 @@ L'ampleur de chaque canal varie selon les usages et les secteurs&nbsp;; leur som
 
 L'effet rebond n'est pas une anomalie comportementale qu'une meilleure information corrigerait. Il découle de la logique même des prix&nbsp;: l'efficacité rend le service énergétique moins cher, et un service moins cher est plus demandé — par les ménages, par les entreprises, par les usages qui n'existaient pas encore. C'est pourquoi l'efficacité seule, sans contrainte sur les volumes, ne garantit aucune baisse de la consommation totale. L'historien Jean-Baptiste Fressoz (*Sans transition*, 2024) observe, sur deux siècles, qu'à l'échelle mondiale les énergies ont eu tendance à s'**additionner** plutôt qu'à se substituer — le charbon ne remplace pas le bois, il s'y ajoute&nbsp;; le pétrole s'ajoute au charbon.
 
-## La lecture anthropique&nbsp;: un effet boomerang
+## La lecture anthropique&nbsp;: un gain local, une charge ajoutée {#la-lecture-anthropique-un-effet-boomerang}
 
-Le cadre anthropique de l'économiste Stéphane Lalut propose de lire l'effet rebond comme un cas d'[effet boomerang](/glossaire/#effet-boomerang)&nbsp;: le gain d'efficacité produit un **ordre local** — moins d'énergie par unité produite, un bilan qui s'améliore — dont le coût revient sous forme d'un **désordre global** — moins d'économies que prévu, et, quand la reprise dépasse le gain, plus de consommation totale, plus d'extraction, plus de déchets.
+Le cadre anthropique de l'économiste Stéphane Lalut propose de lire l'effet rebond à travers la question du déplacement&nbsp;: le gain d'efficacité produit un **ordre local** — moins d'énergie par unité produite, un bilan qui s'améliore — qui s'accompagne d'un **désordre global** — moins d'économies que prévu, et, quand la reprise dépasse le gain, plus de consommation totale, plus d'extraction, plus de déchets.
 
 Cette lecture est développée dans [AWP-04 — *Transition énergétique ou transfert entropique&nbsp;?*](/awp/awp-04/) (2026). Ce working paper, dans sa version de mars 2026, lit la transition énergétique dans sa forme dominante comme un double transfert — dans l'espace, du fossile vers l'extraction minière, et dans le temps, vers la dette technologique, ce coût de fin de vie (déchets, infrastructures usées) qui sera supporté demain —, masqué par une comptabilité carbone qui compte les émissions du territoire sans celles des importations&nbsp;; l'effet rebond y est le désordre qui revient. Le désordre que la transition prétend éliminer n'y est pas résolu&nbsp;: il est **déplacé** dans l'espace et dans le temps, ou revient par le détour des volumes. La version 2 d'[AWP-07](/awp/awp-07/) (novembre 2026) précise cette lecture&nbsp;: le rebond peut ajouter une charge nouvelle sans être, à lui seul, le retour d'un désordre antérieurement déplacé.
 

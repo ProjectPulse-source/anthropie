@@ -3,7 +3,7 @@ title: "Qu'est-ce que l'anthropie ?"
 og_image: "images/og-notion-anthropie.jpg"
 og_image_alt: "Carte de partage : « Qu’est-ce que l’anthropie ? » et son schéma"
 date: 2026-04-03  # premiere mise en ligne possible sur stephane-lalut.com (CNAME acf728c, 03/04/2026) ; premiere capture publique Wayback le 16/04/2026 (audit du 05/11/2026)
-lastmod: 2026-11-30  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-12-02  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 description: "L'anthropie, au sens développé par l'économiste Stéphane Lalut dans ANTHROPIE (2025), est l'hypothèse selon laquelle les systèmes sociaux déplacent le désordre plutôt qu'ils ne le résolvent."
 faq:
   - question: "Qu'est-ce que l'anthropie en sciences sociales ?"
@@ -29,9 +29,9 @@ faq:
   - question: "Comment l'anthropie s'applique-t-elle à la dette publique ?"
     answer: "La dette publique peut déplacer des charges entre périodes et entre groupes sociaux. Ce déplacement n'est ni automatique ni nécessairement défavorable aux générations futures : il dépend de l'usage de l'emprunt, de ses bénéficiaires et de la répartition des charges et des actifs. L'anthropie en fait une hypothèse à examiner, non une conséquence établie de tout endettement : le working paper AWP-03 la formule, l'AWP-09 la confronte aux comptes publics, et la page « La dette publique est-elle un fardeau pour les générations futures ? » en présente l'examen."
   - question: "Quelles sont les limites du concept d'anthropie ?"
-    answer: "L'anthropie se présente comme une hypothèse de travail, non comme une théorie achevée. Trois limites sont assumées : elle prolonge des traditions existantes (externalités, cost-shifting de K. W. Kapp) dont elle unifie les cas ; sa généralité exige des conditions observables de saturation et un protocole de réfutation pour rester réfutable ; et son apport tient moins à la découverte du transfert qu'à sa stabilisation opératoire (définition canonique, vocabulaire, critères, corpus daté)."
+    answer: "L'anthropie se présente comme une hypothèse de travail, non comme une théorie achevée. Trois limites sont assumées : elle prolonge des traditions existantes (externalités, cost-shifting de K. W. Kapp, triade du report des coûts formulée par Wolfgang Sachs en 2003) dont elle articule les cas ; sa généralité exige des conditions observables de saturation et un protocole de réfutation pour rester réfutable ; et son apport tient moins à la découverte du transfert qu'à sa stabilisation opératoire (définition canonique, vocabulaire, critères, corpus daté) et à une procédure pour établir ou écarter un transfert, cas par cas."
   - question: "En quoi l'anthropie se distingue-t-elle du cost-shifting de K. W. Kapp ?"
-    answer: "La tradition du cost-shifting de K. W. Kapp a montré dès 1950 que le report des coûts sur des tiers est systémique plutôt qu'accidentel. L'anthropie reprend cette filiation et la prolonge : elle réunit les déplacements dans l'espace, dans le temps et entre groupes sociaux en un seul mécanisme, ajoute des conditions de saturation et une analyse du retour et s'attache aux médiations qui rendent le transfert invisible. La section « Objections et limites » développe la comparaison."
+    answer: "La tradition du cost-shifting de K. W. Kapp a montré dès 1950 que le report des coûts sur des tiers est systémique plutôt qu'accidentel. Kapp tenait déjà un seuil de capacité, une latence et un retour incident vers l'émetteur ; Wolfgang Sachs a formulé en 2003 les trois directions du report, du présent vers l'avenir, du centre vers la périphérie, des classes supérieures vers les classes inférieures. L'anthropie reprend cette filiation, étend le report à tout ordre social local, en articule la suite et s'attache aux médiations qui rendent le transfert invisible ; ce qu'elle ajoute tient surtout à une procédure pour établir ou écarter un transfert, cas par cas (AWP-07). La section « Objections et limites » développe la comparaison."
   - question: "Qui a développé le cadre anthropique ?"
     answer: "Stéphane Lalut, économiste, chercheur indépendant et essayiste, a proposé le cadre anthropique en 2025 dans le livre ANTHROPIE — Ordre ici. Dette ailleurs, puis l'a formalisé à partir de 2026 dans une série de working papers publiés sur Zenodo sous le label Anthropie Working Papers (AWP)."
 # En-tête de la page (auteur, 01/10/2026, variante B) : la phrase « proposée par » (déplacée de la section Définition,
@@ -196,7 +196,7 @@ Une hypothèse se juge aussi à ce qu'elle concède. Trois objections reviennent
 
 <!--dz:objection-->
 
-**«&nbsp;L'anthropie ne fait que renommer les externalités.&nbsp;»** L'objection a un socle réel&nbsp;: l'économie décrit depuis longtemps les coûts reportés sur des tiers, et la tradition du report des coûts (*cost-shifting*) issue de K. W. Kapp a montré dès 1950 que ces transferts sont systémiques plutôt qu'accidentels. Le cadre anthropique assume cette filiation. Sa différence&nbsp;: là où l'externalité isole des cas de «&nbsp;défaillance du marché&nbsp;», l'anthropie unifie les trois axes — spatial, temporel, social — en un mécanisme unique, et interroge ce que l'externalité laisse hors champ&nbsp;: les médiations qui rendent le transfert invisible.
+**«&nbsp;L'anthropie ne fait que renommer les externalités.&nbsp;»** L'objection a un socle réel&nbsp;: l'économie décrit depuis longtemps les coûts reportés sur des tiers, et la tradition du report des coûts (*cost-shifting*) issue de K. W. Kapp a montré dès 1950 que ces transferts sont systémiques plutôt qu'accidentels. Le cadre anthropique assume cette filiation, comme il reconnaît que les trois directions du report — du présent vers l'avenir, du centre vers la périphérie, des classes supérieures vers les classes inférieures — sont formulées par Wolfgang Sachs dès 2003, à propos de la justice environnementale (*Environment and Human Rights*, Wuppertal Papers n°&nbsp;137, p.&nbsp;6). Sa différence&nbsp;: là où l'externalité isole des cas de «&nbsp;défaillance du marché&nbsp;», l'anthropie étend le report à tout ordre social local, en articule la suite — ce que devient la charge déplacée — et interroge ce que l'externalité laisse hors champ&nbsp;: les médiations qui rendent le transfert invisible.
 
 <!--dz:objection-->
 
@@ -204,7 +204,7 @@ Une hypothèse se juge aussi à ce qu'elle concède. Trois objections reviennent
 
 <!--dz:objection-->
 
-**«&nbsp;Rien de neuf&nbsp;: la longue durée, les systèmes-mondes, l'écologie politique disaient déjà cela.&nbsp;»** En partie vrai — le cadre dialogue explicitement avec ces traditions. L'apport revendiqué n'est pas la découverte du transfert, mais sa stabilisation opératoire&nbsp;: une définition canonique, un vocabulaire ([glossaire](/glossaire/)), des critères et un corpus daté qui permettent de le citer et de le tester.
+**«&nbsp;Rien de neuf&nbsp;: la longue durée, les systèmes-mondes, l'écologie politique disaient déjà cela.&nbsp;»** En partie vrai — le cadre dialogue explicitement avec ces traditions. L'apport revendiqué n'est pas la découverte du transfert, mais l'articulation de mécanismes connus en un cadre commun et sa stabilisation opératoire&nbsp;: une définition canonique, un vocabulaire ([glossaire](/glossaire/)), des critères, un corpus daté, et une procédure pour établir ou écarter un transfert cas par cas ([AWP-07](/awp/awp-07/)).
 
 <!--dz:plein-->
 
