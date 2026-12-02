@@ -157,8 +157,8 @@ d'écrire, est ce que proposent déjà :
 - le Focus 101 du CAE ;
 - deux manuels de SES.
 
-Si l'un d'eux propose déjà cette réunion sous une forme équivalente, la page n'a pas d'apport propre (critère d'arrêt
-ci-dessous).
+Lecture du 02/12 (concurrence, ci-dessus dans « Étapes ») : aucun ne propose cette réunion. La singularité tient donc,
+sous réserve des sources non lues ; la page cite l'Insee Analyses n° 126 et Cotterlaz et Gouel (2026), et s'en démarque.
 
 ### Raccords
 
@@ -218,12 +218,19 @@ les déchets radioactifs. Ce n'est ni un onglet de dossier, ni un prolongement.
       `D:\PRO_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\sources_lues\`) : la méthode française (SNAC simplifiée) donne
       +6 % par rapport à FIGARO brut en 2023 (583 contre 549 Mt) et +8 % en 2010. L'écart porte surtout sur les
       importations destinées aux consommations intermédiaires. Les évolutions concordent : −22 % contre −21 % de 2010 à 2023.
-    - **Inférence, à confirmer par les métadonnées d'Eurostat** : le jeu `env_ac_ghgfp` exclurait les émissions directes
-      des ménages. En 2010 : 754 / 1,08 ≈ 698 Mt, moins 141 Mt de ménages ≈ 557 Mt, contre 559,7 Mt publiés.
+    - **Confirmé par les métadonnées d'Eurostat** (27/01/2026) : l'agrégat `TOTAL` du jeu `env_ac_ghgfp` exclut les émissions
+      directes des ménages ; `TOTAL_HH` les inclut. Le calcul retrouve le niveau publié : en 2010, 754 / 1,08 ≈ 698 Mt, moins
+      141 Mt de ménages ≈ 557 Mt, contre 559,7 Mt. Le choix change la part importée (UE 2018 : 40 % sans les ménages, 33 %
+      avec) ; il s'écrit et s'applique de la même façon aux 27 pays.
     - Conséquence pour la page : la comparaison des 27 se fera sur Eurostat seul, en évolutions, sans mêler ses niveaux
       à ceux de l'Insee.
-- Lecture de la concurrence (condition 5 : *Trésor-Éco* n° 280, Focus 101 du CAE, deux manuels de SES) : non fait
-  (décide du critère d'arrêt).
+- Lecture de la concurrence (condition 5) : fait (2026-12-02, `06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\CONCURRENCE_PAGE_EMISSIONS_2026-12-02.md`).
+  **Critère d'arrêt non atteint.** Aucune publication lue ne propose la lecture par périodes chiffrée, la comparaison des
+  27, le verdict daté des études ni la distinction explicite entre comptable, économique et causal. Points restants :
+  - à citer, et dont se démarquer : Insee Analyses n° 126 ; Cotterlaz et Gouel (CEPII 2025, *Ecological Economics* 2026) ;
+  - confusion à corriger dans les sources : Rexecode, Repères n° 21 (juillet 2026), lit l'écart comme une fuite ; Insee
+    Première n° 2130 et SDES citent la délocalisation sans la tester ;
+  - non lus : Lelivrescolaire et Nathan 2024 (accès refusés), rapport du HCC 2020, presse et think tanks.
 - Études lues au texte (condition 4) : non fait. Naegele et Zaklan, et Dechezleprêtre et al. ne sont lus que dans leurs
   résumés ; Meyfroidt et al. sont lus dans AWP-07 v2.
 - Protocole du type `quantitatif` : non fait (après la vérification des chiffres).
