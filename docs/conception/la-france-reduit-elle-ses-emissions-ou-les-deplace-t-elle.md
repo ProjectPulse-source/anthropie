@@ -255,7 +255,9 @@ les déchets radioactifs. Ce n'est ni un onglet de dossier, ni un prolongement.
 - Protocole du type `quantitatif` : non fait (après la lecture des études).
 - Scénarios d'architecture : fait (2026-12-02). Trois scénarios, arbitrés par l'auteur le 02/12
   (`06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\ARBITRAGE_PhaseA_Emissions_2026-12-02.md`).
-  - **Figure signature (C)** : « La conclusion change-t-elle selon l'année de départ ? ». Variations cumulées jusqu'en
+  - **Figure signature (C)**, titre révisé le 02/12 (`ARBITRAGE_Figure_Signature_Emissions_2026-12-02.md`) : « Pour
+    satisfaire la demande française, les émissions ont évolué plus favorablement en France qu'à l'étranger » ; aide à la
+    lecture : « Chaque point indique la variation des émissions entre l'année choisie et 2025. » Variations cumulées jusqu'en
     2025 des deux composantes de l'empreinte (produite en France, produite à l'étranger, pour la demande française),
     pour les 26 départs de 1990 à 2015 : trait discontinu jusqu'en 2009 (rétropolé), plein ensuite. Ligne zéro, aplat
     entre les courbes, libellés directs.
@@ -265,8 +267,9 @@ les déchets radioactifs. Ce n'est ni un onglet de dossier, ni un prolongement.
   - **Phrase-résultat** : « La France a réduit son empreinte carbone, mais les émissions produites à l'étranger pour
     satisfaire sa demande ont moins reculé que celles produites en France. Cela ne signifie pas nécessairement qu'elle
     a déplacé sa pollution. »
-  - **Contrôles** : sens de l'écart 16/16 (2000-2015), arrivée en 2025 comme en 2024, et 26/26 avec la fenêtre étendue
-    (arrivée 2025).
+  - **Contrôles** : sens de l'écart 26/26 (1990-2015) avant arrondi, arrivée en 2025 comme en 2024 ; écart de 3,1 points
+    (2008) à 64,5 points (1993) ; seconde voie de calcul concordante à 0,5 point près. Maquette v2 :
+    `06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\maquettes_emissions\`.
 - Panel avant : non fait. La page est neuve ; panel prévu si elle est déclarée pilote.
 - Contre-expertise de phase A : non fait (si une décision en dépend : critère d'arrêt, choix de la figure).
 - Gardes vues mordre, figures téléphone (`controle-figures`), relecture de langue, recette 320-1 280 (`recette.py`) :
