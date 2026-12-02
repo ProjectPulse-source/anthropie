@@ -90,7 +90,7 @@
       {{- $titre := index $e.objections $obj -}}
       {{- if not $titre }}{{ errorf "quest-ce-que-lanthropie : intitulé manquant pour l'objection %d (%s)" (add $obj 1) $.File.Path }}{{ end }}
   <div class="dz-rang dz-rang--obj">
-    <p class="dz-marge dz-obj__n"><span>{{ add $obj 1 }}</span>{{ partial "fr-typo.html" $titre }}</p>
+    <p class="dz-marge dz-obj__n"><span>{{ add $obj 1 }}</span> {{ partial "fr-typo.html" $titre }}</p>
     <div class="dz-texte article__body">{{ $corps | safeHTML }}</div>
   </div>
       {{- $obj = add $obj 1 -}}
