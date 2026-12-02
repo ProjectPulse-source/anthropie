@@ -1,5 +1,23 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-02 — Relectures ciblées : lot clos ; suivi du projet de loi de finances confié à `/suivi-plf-2027`
+
+- **Clos le 02/12** (décision de l'auteur) : 27 pages relues, publiées et attestées depuis le 29/11 ; séances du Sénat
+  des 28 et 29/11 intégrées par la veille et vérifiées au compte rendu intégral. Lot rangé dans
+  `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\_ARCHIVE\relectures-ciblees-2911\`.
+- **Derniers commits** (`38bba1d3`, `8abac7be`, poussés le 02/12, `b214e809..8abac7be`) : ligne des sources « des
+  séances des 28 et 29 novembre 2026 » ; la veille retente deux fois une panne de réseau passagère, une panne durable
+  restant signalée ; Budget 2027 et collectivités réattestées, FR et EN. Servi identique au build (191 pages,
+  8 statiques) ; tickets n° 197 à 199 fermés. Veille relancée après l'échec réseau de 11 h 04 UTC : réussie, ticket
+  n° 201 fermé, aucun fait nouveau.
+- **`CLAUDE.md`** (principe « vérifier souvent, publier quand l'information change ») : pièce renvoyée vers l'archive du
+  lot ; mise en œuvre pour la veille du PLF dite faite (`0b87b59c`, 30/11).
+- **Suite** : commande `/suivi-plf-2027` de `D:\PRO`. Votes du Sénat du 2/12 (mission « Relations avec les collectivités
+  territoriales », articles 83 à 87 ; II-61 change les critères de l'article 85, décrits à la main) ; vote sur l'ensemble
+  du 9/12 (la garde de phase arrête alors la régénération) ; puis commission mixte paritaire, lectures et promulgation.
+  Constats ouverts de la vérification contradictoire technique du 30/11 : dans la commande (veille, générateur) et dans
+  `POINTS_OUVERTS_APRES_FINIR_RESSOURCES.md` (contrôle de relecture, fiche par commune).
+
 ## 2026-12-02 — « What is anthropy? » : la page anglaise passe à son tour en mise en page D
 
 - Décision de l'auteur du 02/12/2026, après la clôture du test B (entrée suivante). Texte inchangé, repris d'`origin/main`

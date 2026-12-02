@@ -603,9 +603,10 @@ Une vérification sans fait nouveau ne republie rien et ne change aucune date de
 seul, sans mobiliser l'auteur. Vaut pour les données comme pour toute procédure suivie (législative, réglementaire,
 administrative). Pour le contrôle : automatiser ce qui est répétitif, mutualiser ce qui est identique (un composant
 commun se relit une fois, son intégration se vérifie page par page), approfondir ce qui est nouveau, vérifier ce qui est
-publié ; l'intensité d'un contrôle n'est pas sa qualité. Pièce : `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\relectures-ciblees-2911\PIECES_RECUES\Controle_recu_2026-11-30.txt`
-(SHA-256 `7936e849…92b2`). Mise en œuvre pour la veille du projet de loi de finances, qui republie encore chaque séance
-lue : en cours (lot `relectures-ciblees-2911`).
+publié ; l'intensité d'un contrôle n'est pas sa qualité. Pièce : `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\_ARCHIVE\relectures-ciblees-2911\PIECES_RECUES\Controle_recu_2026-11-30.txt`
+(SHA-256 `7936e849…92b2`). Mise en œuvre pour la veille du projet de loi de finances : faite le 30/11 (`0b87b59c`) ;
+une séance lue sans fait nouveau ne s'inscrit qu'au registre technique (`plf_veille.json`), sans régénération ni
+déploiement. Suivi jusqu'à la promulgation : commande `/suivi-plf-2027` de `D:\PRO`.
 
 ## Dates des pages — une source, trois canaux (arbitrages PRO-20261016-174136 et PRO-20261016-195302)
 
