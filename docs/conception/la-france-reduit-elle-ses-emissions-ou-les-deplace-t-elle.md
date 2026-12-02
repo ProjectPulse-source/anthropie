@@ -231,9 +231,25 @@ les déchets radioactifs. Ce n'est ni un onglet de dossier, ni un prolongement.
   - confusion à corriger dans les sources : Rexecode, Repères n° 21 (juillet 2026), lit l'écart comme une fuite ; Insee
     Première n° 2130 et SDES citent la délocalisation sans la tester ;
   - non lus : Lelivrescolaire et Nathan 2024 (accès refusés), rapport du HCC 2020, presse et think tanks.
-- Études lues au texte (condition 4) : non fait. Naegele et Zaklan, et Dechezleprêtre et al. ne sont lus que dans leurs
-  résumés ; Meyfroidt et al. sont lus dans AWP-07 v2.
-- Protocole du type `quantitatif` : non fait (après la vérification des chiffres).
+- Études lues au texte (condition 4) : fait (2026-12-02, `06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\ETUDES_FUITES_LUES_2026-12-02.md` ;
+  pièces et SHA-256 dans `sources_luesuites\`). Verdicts codés selon la note de méthode :
+  - Naegele et Zaklan (2019) : non détecté ;
+  - Dechezleprêtre et al. (2022) : absence établie au-dessus de 14,4 %, non-détection en dessous ;
+  - Colmer et al. (2023, France) : non détecté ;
+  - OCDE (2024, 2015-2021) : environ 13 %, moyenne simple du ciment et de l'acier, sans intervalle ;
+  - Meyfroidt et al. (2010) : déplacement de niveau 1 ; chiffres d'AWP-07 v2 exacts ; la France figure dans l'étude.
+  **Phrase d'ensemble** : ni délocalisation massive établie, ni absence établie ; le verdict change avec la période et
+  le prix ; aucune étude lue ne mesure des émissions déplacées de la France vers l'étranger.
+  **À contrôler avant tout usage public** (calculs de Fable, pas des auteurs) : la lecture « 3 % » plutôt que « 0,031 % »
+  chez Naegele et Zaklan (variable en logarithme), et la portée de leur borne sur flux nets.
+- Calcul européen annoncé avant d'être fait : fait (2026-12-02).
+  - Protocole : `06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\PROTOCOLE_CALCUL_EMISSIONS_2026-12-02.md`.
+  - Résultats : `calcul_27\RESULTATS_CALCUL_27_2026-12-02.md` ; témoins exacts.
+  - **Entre les 27 pays : indéterminé** (rho de −0,11 à +0,13 selon la variante).
+  - **France, 2010-2024 : compatible avec un déplacement** au sens du protocole (C2 ; intérieur −30,2 %, étranger −8,4 %).
+  - **France, 2010-2019 : indéterminé** (écart de 5,3 points). Le verdict dépend de la période : la page le présente en
+    deux périodes.
+- Protocole du type `quantitatif` : non fait (après la lecture des études).
 - Scénarios d'architecture : non fait. Les trois niveaux voulus par l'auteur en donnent l'ossature ; les scénarios portent
   sur la figure signature.
 - Panel avant : non fait. La page est neuve ; panel prévu si elle est déclarée pilote.
