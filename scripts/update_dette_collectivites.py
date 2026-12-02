@@ -939,6 +939,21 @@ def calendrier_hors_odj(cal: dict, odj: str) -> list:
     return err
 
 
+def dates_seances(isos: list, en: bool) -> str:
+    """« des 28 et 29 novembre 2026 » (même mois) ; « du 28 novembre 2026 et du 2 décembre 2026 » ; « du 28 novembre
+    2026 » (une séance). Anglais : « of 28 and 29 November 2026 », « of 28 November 2026 and 2 December 2026 »."""
+    import re
+    isos = sorted(set(isos))
+    dates = [date_en(date_fr(x)) if en else date_fr(x) for x in isos]
+    if len(isos) > 1 and len({x[:7] for x in isos}) == 1:
+        jours = [re.split(r"\s", x, maxsplit=1)[0] for x in dates]
+        reste = re.split(r"\s", dates[0], maxsplit=1)[1]
+        return ("of %s %s" if en else "des %s %s") % (lg.enumere(jours, "en" if en else "fr"), reste)
+    if en:
+        return "of " + lg.enumere(dates, "en")
+    return lg.enumere(["du " + x for x in dates], "fr")
+
+
 def derniere_evolution(v: dict) -> str:
     """Date de la derniere evolution parlementaire integree (30/11/2026, « C renforce ») : la plus recente des dates des
     FAITS du registre. Recalculee ici a part de veille_plf.date_evolution, pour verifier `etat_au` (temoin)."""
@@ -2726,8 +2741,10 @@ def _plf_vals(r, A, lang):
     liste = ("; " if L == "en" else " ; ").join("%s %s" % (lib, v) for _, lib, v, *_ in lignes)
     # Sources de l'état au Sénat (19/11/2026) : comptes rendus intégraux des séances dont le registre cite un résultat.
     sea = (r.get("plf_senat") or {}).get("seances") or []
-    dts = lg.enumere([date_en(date_fr(x)) if L == "en" else date_fr(x) for x in sea], L) if sea else ""
-    sen = ((" and full records of the sittings of %s" if L == "en" else " et comptes rendus intégraux des séances du %s") % dts) if sea else ""
+    # 02/12/2026 : « des séances du 28 novembre 2026 et 29 novembre 2026 » (servi le 02/12) -> « des séances des 28 et
+    # 29 novembre 2026 » ; mois différents : « du 28 novembre 2026 et du 2 décembre 2026 ».
+    sen = ((" and full records of the sittings %s" if L == "en" else " et comptes rendus intégraux des séances %s")
+           % dates_seances(sea, L == "en")) if sea else ""
     V = dict(ed=r["plf_edition"], somme=A["plf_somme"], vote=A["plf_vote_date"], etat=A["plf_etat_au"], sen=sen,
              resume=A["plf_vote_resume"], liste=liste, rejet=A.get("plf_rejet_date", ""),
              # Décision de commission citée comme source de l'état qu'elle fonde (05/11/2026).

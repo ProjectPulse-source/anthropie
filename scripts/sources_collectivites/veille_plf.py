@@ -63,6 +63,8 @@ import io
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -80,8 +82,20 @@ APOS = "[’']"
 
 
 def lire_url(url: str) -> bytes:
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
-        return r.read()
+    """Une page, en trois tentatives au plus pour une panne de reseau (02/12/2026 : deux passages arretes par « Network is
+    unreachable » vers senat.fr, le suivant passait). Une reponse HTTP d'erreur (404 : mois sans seance) n'est jamais
+    retentee ; une panne qui dure fait toujours echouer la veille (sans quoi elle lirait « zero seance » en silence)."""
+    for essai in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
+                return r.read()
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, OSError) as e:
+            if essai == 2:
+                raise
+            print("  reseau : %s -- nouvelle tentative dans %d s (%s)" % (e, (5, 20)[essai], url))
+            time.sleep((5, 20)[essai])
 
 
 def texte(brut: str) -> str:

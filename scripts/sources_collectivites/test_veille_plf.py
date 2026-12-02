@@ -270,6 +270,32 @@ def main():
     s_ = ("Je mets aux voix l’amendement n° I-48, modifié. J’ai été saisie d’une demande de scrutin public. Voici le résultat "
           "du scrutin n° 81 : Nombre de votants 340 Pour l’adoption 200 Le Sénat a adopté.")
     ok([x[1] for x in V.sort_amendement(s_, "I-48")] == ["adopte_modifie"], "Senat : amendement modifie adopte au scrutin public")
+    # Panne de reseau passagere (02/12/2026 : deux passages arretes par « Network is unreachable » vers senat.fr, le suivant
+    # passait) : lire_url retente deux fois ; une reponse HTTP d'erreur (404 : mois sans seance) n'est jamais retentee.
+    import io
+    import urllib.error
+    import urllib.request
+    appels, vraie, attente = [], urllib.request.urlopen, V.time.sleep
+
+    def faux(req, timeout=None):
+        appels.append(req.full_url)
+        if len(appels) < 3:
+            raise urllib.error.URLError(OSError(101, "Network is unreachable"))
+        return io.BytesIO(b"page")
+    urllib.request.urlopen, V.time.sleep = faux, (lambda s: None)
+    try:
+        lu = V.lire_url("https://www.senat.fr/essai.html")
+        appels.clear()
+        urllib.request.urlopen = lambda req, timeout=None: (appels.append(1), (_ for _ in ()).throw(
+            urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, None)))[1]
+        try:
+            V.lire_url("https://www.senat.fr/absent.html")
+            http_relu = "aucune erreur"
+        except urllib.error.HTTPError:
+            http_relu = "%d appel(s)" % len(appels)
+    finally:
+        urllib.request.urlopen, V.time.sleep = vraie, attente
+    ok(lu == b"page" and http_relu == "1 appel(s)", "lire_url : panne passagere retentee, 404 jamais retente (%s)" % http_relu)
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 
