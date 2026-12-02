@@ -1,4 +1,4 @@
-# relu le 2026-12-01 ; texte servi de /en/local-government-debt/ ; empreinte 79428249ba4ba8c8 (594 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /en/local-government-debt/ ; empreinte ed0b55b02e6eba83 (594 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Are local authorities the adjustment variable of public finances?
 Local authorities’ debt does not settle the question: the balanced-budget rule forbids them to borrow to offset a lasting fall in the revenue that pays for their day-to-day spending, so a constraint coming from central government would show up in their revenue and spending.
@@ -6,11 +6,11 @@ From 2013 to 2017, local government improved its balance by €9.7 billion.
 Its total spending remained almost flat in current euros, while tax revenue rose and transfers received fell.
 Relative to GDP, its spending fell by 0.82 points, of which 0.50 points for investment.
 These movements are concomitant; on their own, they do not allow the fall in investment to be attributed to the grant cuts.
-Page updated 1 December 2026
+Page updated 2 December 2026
 Public debt dossier
 Data · Eurostat 2025
 ↓ Charts, data and citations to reuseReuse this page
-Draft budget bill for 2027, as of the latest parliamentary development included (28 November 2026).
+Draft budget bill for 2027, as of the latest parliamentary development included (29 November 2026).
 The National Assembly rejected the first part of the bill on 4 November 2026, which carries the whole bill with it; its votes on the articles fall with it: on 19 October 2026, the Assembly had deleted the cut in the FCTVA rate (art.
 35) and the progressive contribution to the budgetary effort (art.
 37), had not adopted the capping of assigned VAT (art.
@@ -287,7 +287,7 @@ The state government subsector (S1312) exists in the Eurostat data only in a few
 In Germany and Spain, subnational debt therefore adds the two tiers together; cross-holdings between them amount to at most 0.2 points of GDP: the double counting is marginal and does not change the orders of magnitude.
 In Spain, Organic Law 2/2012 also assigns the surpluses of each level of government to reducing its net debt (article 32).
 What does the draft budget bill ask of local authorities?
-Where the text stands, as of the latest parliamentary development included (28 November 2026): draft budget bill for 2027 (projet de loi de finances), tabled on 1 October 2026 and rejected by the National Assembly on 4 November 2026; on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
+Where the text stands, as of the latest parliamentary development included (29 November 2026): draft budget bill for 2027 (projet de loi de finances), tabled on 1 October 2026 and rejected by the National Assembly on 4 November 2026; on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
 35) and the progressive contribution to the budgetary effort (art.
 37), had not adopted the capping of assigned VAT (art.
 36), votes that fell with the bill.
@@ -332,7 +332,7 @@ repayment spread out; total amount returned unchanged
 in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art.
 84 deleted in committee on 28 October 2026, before the whole bill was rejected on 4 November 2026
 Amounts for 2027, as provided for in the bill as tabled (initial framing of the debate).
-Last column, as of the latest parliamentary development included (28 November 2026): status of the measure in the Senate, then its fate in the National Assembly, from the records of the sittings (of the committee, for article 84 in the Assembly); a deleted provision may be reinstated before the final act.
+Last column, as of the latest parliamentary development included (29 November 2026): status of the measure in the Senate, then its fate in the National Assembly, from the records of the sittings (of the committee, for article 84 in the Assembly); a deleted provision may be reinstated before the final act.
 Sources: draft budget bill (explanatory memoranda) for the first two rows; opinion of the High Council of Public Finance for the next three, which the text of the bill does not quantify.
 The bill as tabled did not cut the overall DGF envelope: it provided for €150 million of new increases and, taking scope changes into account, a rise in its nominal amount of €137 million, to €27.5 billion.
 The National Assembly had raised it to €27.9 billion (+€356 million), a vote rendered ineffective by the rejection of the bill: the Senate adopted article 34 as amended on 28 November 2026.

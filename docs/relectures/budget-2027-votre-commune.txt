@@ -1,4 +1,4 @@
-# relu le 2026-12-01 ; texte servi de /budget-2027-votre-commune/ ; empreinte 3c7dbe3a8d438b18 (417 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /budget-2027-votre-commune/ ; empreinte a995a754eaa4154a (417 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Budget 2027 : que sait-on réellement pour votre commune ?
 Le 4 novembre 2026, l’Assemblée nationale a rejeté le projet de loi de finances pour 2027 (0 voix pour, 458 contre, sur sa première partie telle qu’elle l’avait amendée) : depuis le 20 novembre 2026, le Sénat examine le texte initial du Gouvernement, où figurent les cinq principales mesures qu’il destinait aux collectivités.
@@ -8,12 +8,12 @@ Le 19 octobre 2026, l’Assemblée avait écarté trois des cinq mesures, dont l
 36) ; ces votes tombent avec le texte.
 Peuvent donc concerner la commune la contribution progressive, la baisse du FCTVA, l’écrêtement de la TVA affectée si elle en perçoit une fraction, l’étalement du DILICO, inscrit à l’ordre du jour du Sénat du 2 décembre 2026, et la répartition de la DGF.
 Elle peut vérifier dès maintenant ses comptes de 2024, son FCTVA et ses sommes mises en réserve ; ses montants pour 2027 viendront de la loi votée, puis des notifications.
-Page mise à jour le 1er décembre 2026
+Page mise à jour le 2 décembre 2026
 Dossier dette publique
-Source · PLF 2027, dernière évolution parlementaire intégrée : 28 novembre 2026
+Source · PLF 2027, dernière évolution parlementaire intégrée : 29 novembre 2026
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 L’essentiel pour votre commune
-Projet de loi de finances pour 2027, à la dernière évolution parlementaire intégrée (28 novembre 2026) : aucune mesure n’est définitivement acquise ni définitivement écartée.
+Projet de loi de finances pour 2027, à la dernière évolution parlementaire intégrée (29 novembre 2026) : aucune mesure n’est définitivement acquise ni définitivement écartée.
 Cette page est révisée chaque fois qu’un compte rendu officiel confirme un fait parlementaire touchant ces mesures ; les autres étapes de la procédure y sont reprises à la main.
 Qu’a décidé l’Assemblée nationale ?
 Elle a rejeté le projet le 4 novembre 2026 : sa première partie, telle qu’elle l’avait amendée, a recueilli 0 voix pour et 458 contre, ce qui emporte l’ensemble du texte.
@@ -29,7 +29,7 @@ Quels chiffres ma commune peut-elle vérifier dès maintenant ?
 Ses propres comptes, pas des montants pour 2027 : les sommes qu’elle a mises en réserve au DILICO en 2025, notifiées par arrêté (les communes n’y contribuent pas en 2026) ; le FCTVA qu’elle perçoit et l’année des dépenses sur laquelle il porte ; ses recettes réelles de fonctionnement de 2024, exercice qui servirait d’assiette à la contribution progressive si elle était adoptée.
 Quand ma commune connaîtra-t-elle ses montants pour 2027 ?
 Après le vote définitif de la loi de finances : le préfet communique alors le montant de chacune des dotations de la DGF, et les mesures nouvelles passent par leurs arrêtés ou décrets.
-Prochaine étape, à la dernière évolution parlementaire intégrée (28 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
+Prochaine étape, à la dernière évolution parlementaire intégrée (29 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
 Ce que le service financier doit retenir, vérifier et en faire
 Contribution progressive (art.
 37)
@@ -71,10 +71,10 @@ Un écrêtement envisagé, d’effet différent selon les bénéficiaires
 Ce que l’on peut vérifier dès maintenant
 Une fraction de TVA perçue par la commune, ou par son intercommunalité
 Pour préparer le budget 2027 → Inscrire la fraction selon les règles actuelles ; l’écrêtement, en scénario conditionnel.
-Prochaine étape, à la dernière évolution parlementaire intégrée (28 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
+Prochaine étape, à la dernière évolution parlementaire intégrée (29 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
 Chaque ligne est développée mesure par mesure, avec ce qu’il serait trompeur de chiffrer à ce stade.
 Budget 2027 : ce qui pourrait changer pour votre commune
-Les chiffres officiels de la commune et le statut, provisoire, de chaque mesure à la dernière évolution parlementaire intégrée (28 novembre 2026).
+Les chiffres officiels de la commune et le statut, provisoire, de chaque mesure à la dernière évolution parlementaire intégrée (29 novembre 2026).
 Une fiche pour préparer le budget 2027 et, s’il y a lieu, le débat d’orientation budgétaire.
 Votre commune : nom, département ou code Insee
 Voir la fiche
@@ -138,14 +138,14 @@ article 84
 dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
 84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
 Montants pour 2027, tels que le projet déposé les prévoit (cadrage initial du débat).
-Dernière colonne, à la dernière évolution parlementaire intégrée (28 novembre 2026) : état de la mesure au Sénat, puis son sort à l’Assemblée nationale, d’après les comptes rendus des séances (de la commission, pour l’article 84 à l’Assemblée) ; une disposition supprimée peut être rétablie d’ici la loi définitive.
+Dernière colonne, à la dernière évolution parlementaire intégrée (29 novembre 2026) : état de la mesure au Sénat, puis son sort à l’Assemblée nationale, d’après les comptes rendus des séances (de la commission, pour l’article 84 à l’Assemblée) ; une disposition supprimée peut être rétablie d’ici la loi définitive.
 Sources : projet de loi de finances (exposés des motifs) pour les deux premières lignes ; avis du Haut Conseil des finances publiques pour les trois suivantes, que le texte du projet ne chiffre pas.
 Mesure par mesure
 La contribution progressive à l’effort budgétaire (article 37)
 Ce que prévoyait le projet.
 Une contribution de 2,5 milliards d’euros pour 2027, due selon l’exposé des motifs par 40 % des communes et par les intercommunalités, à un taux de 0,5 % à 3 % des recettes réelles de fonctionnement de 2024, retraitées, et prélevée chaque mois sur les douzièmes de fiscalité : un effet de trésorerie dès la notification.
 Un fonds de soutien de 50 millions d’euros était prévu pour les communes contributrices en difficulté (article 87), dont le texte déposé renvoie encore à un « article X » : une référence non finalisée, et un fonds qui dépend du sort de la contribution.
-Où en est le texte, à la dernière évolution parlementaire intégrée (28 novembre 2026) : art.
+Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : art.
 37 adopté modifié par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
 37 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
 Si elle était adoptée, le montant de chaque collectivité serait fixé par un arrêté publié au Journal officiel.
@@ -173,7 +173,7 @@ Le fonds de compensation pour la TVA (articles 35 et 41)
 Ce que prévoyait le projet.
 Pour les attributions versées à compter du 1er janvier 2027, un taux ramené de 16,404 % à 11,404 %, soit 5 points de moins, sauf pour les dépenses liées à la transition écologique et à la voirie, maintenues à 16,404 %, et un rendement de 2,1 milliards d’euros.
 La liste des comptes ouvrant droit au taux maintenu relevait d’un arrêté à venir.
-Où en est le texte, à la dernière évolution parlementaire intégrée (28 novembre 2026) : art.
+Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : art.
 35 supprimé par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
 35 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
 Si la mesure était adoptée, l’arrêté fixant les comptes au taux maintenu dirait quelles dépenses en bénéficient.
@@ -196,7 +196,7 @@ Un montant national de 27,5 milliards d’euros ; une hausse des dotations de so
 L’article 83 fixe lui-même, dans le code (article L.
 2334-13), la répartition de cette hausse entre les deux dotations, la même qu’en 2026 ; la présentation générale du projet en inverse les deux montants.
 Le Comité des finances locales peut majorer ces dotations au-delà de cette hausse.
-Où en est le texte, à la dernière évolution parlementaire intégrée (28 novembre 2026) : le 19 octobre 2026, l’Assemblée avait adopté l’article 34 modifié, portant la DGF pour 2027 à 27,9 milliards d’euros, soit 356 millions de plus que le projet ; ce vote tombe avec le rejet du texte le 4 novembre 2026, et le Sénat a adopté l’article 34 modifié le 28 novembre 2026.
+Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : le 19 octobre 2026, l’Assemblée avait adopté l’article 34 modifié, portant la DGF pour 2027 à 27,9 milliards d’euros, soit 356 millions de plus que le projet ; ce vote tombe avec le rejet du texte le 4 novembre 2026, et le Sénat a adopté l’article 34 modifié le 28 novembre 2026.
 En séance, le 28 novembre 2026, le Sénat a adopté cet article modifié ; l’amendement de sa commission des finances (n° I-45) a été rejeté.
 L’article 83 relève de la seconde partie ; il est inscrit à l’ordre du jour du Sénat du 2 décembre 2026, avec la mission « Relations avec les collectivités territoriales ».
 Ce que cela signifie pour une commune.
@@ -229,7 +229,7 @@ Chaque année, selon le projet déposé
 Total reçu
 270 000 € dans les deux cas
 270 000 € dans les deux cas
-Où en est le texte, à la dernière évolution parlementaire intégrée (28 novembre 2026) : dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
+Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
 84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
 Au Sénat, date limite de dépôt des amendements sur cette mission : le 27 novembre 2026 à 11 heures.
 L’exposé des motifs annonce un arrêté unique de reversement.
@@ -249,7 +249,7 @@ Les fractions de TVA (article 36)
 Ce que prévoyait le projet.
 Pour les fractions de TVA versées en remplacement d’impôts supprimés (articles 16 de la loi de finances pour 2020 et 55 de celle pour 2023), une progression annuelle diminuée de l’inflation hors tabac de l’année précédente, sans que cette réduction puisse faire baisser le montant d’une année sur l’autre.
 Le Haut Conseil des finances publiques chiffrait l’écrêtement à 0,6 milliard d’euros pour l’ensemble des bénéficiaires.
-Où en est le texte, à la dernière évolution parlementaire intégrée (28 novembre 2026) : art.
+Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : art.
 36 adopté dans une nouvelle rédaction par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
 36 non adopté en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
 À l’Assemblée, les amendements qui supprimaient l’article avaient d’abord été rejetés ; c’est l’article amendé qui n’avait pas été adopté.
@@ -267,7 +267,7 @@ Dotation pour les communes rurales de faible densité (article 85, seconde parti
 Forfaits de post-stationnement (article 53, première partie ; supprimé par le Sénat le 28 novembre 2026) : 1,9 % des forfaits acquittés après l’émission d’un titre exécutoire reversés au budget de l’État, pour les titres émis à compter du 1er janvier 2027.
 Métropole du Grand Paris (article 40 ; supprimé par le Sénat le 28 novembre 2026) : la prolongation du financement transitoire jusqu’en 2028, que l’Assemblée n’avait pas adoptée le 19 octobre 2026 ; les communes de la métropole sont concernées par l’intermédiaire de leur établissement public territorial, et la Ville de Paris directement.
 Quand la commune connaîtra-t-elle ses montants ?
-Au Parlement, à la dernière évolution parlementaire intégrée (28 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026 ; puis, le cas échéant, une commission mixte paritaire, une nouvelle lecture et une lecture définitive, avant l’adoption de la loi, qui peut être promulguée après le 1er janvier, comme celles pour 2025 et pour 2026, promulguées en février.
+Au Parlement, à la dernière évolution parlementaire intégrée (29 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026 ; puis, le cas échéant, une commission mixte paritaire, une nouvelle lecture et une lecture définitive, avant l’adoption de la loi, qui peut être promulguée après le 1er janvier, comme celles pour 2025 et pour 2026, promulguées en février.
 Pour le cas où la loi de finances ne pourrait pas être promulguée avant le début de l’année, la Constitution (article 47) et la loi organique relative aux lois de finances (article 45) prévoient que le Parlement autorise d’abord l’État à continuer de percevoir les impôts existants, par un vote séparé de la première partie du projet ou par une loi spéciale ; le Gouvernement ouvre ensuite par décret les seuls crédits des « services votés », le minimum qu’il juge indispensable pour poursuivre les services publics dans les conditions approuvées l’année précédente.
 Après la loi : les arrêtés et décrets qu’elle prévoit, puis les informations que le préfet communique aux maires, dont le montant de chacune des dotations de la DGF (article D.
 1612-1 du code).
@@ -311,8 +311,8 @@ Précaution d’interprétation.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
 Le Sénat peut modifier chaque mesure avant la loi définitive.
 Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques ; état : Assemblée nationale, comptes rendus des séances du 19 octobre 2026 et du 4 novembre 2026 ; commission des finances, amendement II-CF2778 (art.
-84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances du 28 novembre 2026.
-Dernière évolution parlementaire intégrée : 28 novembre 2026.
+84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances des 28 et 29 novembre 2026.
+Dernière évolution parlementaire intégrée : 29 novembre 2026.
 Télécharger en PNG
 SVG
 Citer cette page
@@ -382,8 +382,8 @@ DILICO, reversement étalé (art.
 84) texte transmis au Sénat, examen prévu le 2 décembre 2026 ; Assemblée : art.
 84 supprimé en commission le 28 octobre 2026
 Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques ; état : Assemblée nationale, comptes rendus des séances du 19 octobre 2026 et du 4 novembre 2026 ; commission des finances, amendement II-CF2778 (art.
-84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances du 28 novembre 2026.
-Dernière évolution parlementaire intégrée : 28 novembre 2026.
+84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances des 28 et 29 novembre 2026.
+Dernière évolution parlementaire intégrée : 29 novembre 2026.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
 Le Sénat peut modifier chaque mesure avant la loi définitive.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
@@ -411,8 +411,8 @@ texte transmis au Sénat, examen prévu le 2 décembre 2026 ;
 Assemblée : art.
 84 supprimé en commission le 28 octobre 2026
 Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques ; état : Assemblée nationale, comptes rendus des séances du 19 octobre 2026 et du 4 novembre 2026 ; commission des finances, amendement II-CF2778 (art.
-84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances du 28 novembre 2026.
-Dernière évolution parlementaire intégrée : 28 novembre 2026.
+84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances des 28 et 29 novembre 2026.
+Dernière évolution parlementaire intégrée : 29 novembre 2026.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
 Le Sénat peut modifier chaque mesure avant la loi définitive.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/budget-2027-votre-commune/
