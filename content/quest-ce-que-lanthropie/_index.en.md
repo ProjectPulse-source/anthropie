@@ -16,7 +16,8 @@ aliases: ["/en/what-is-anthropy/", "/what-is-anthropy/"]
 # Elle laissait ~67 caracteres d'extrait inutilises sur ~155. Reference d'avant-test,
 # grappe definitionnelle de cette page sur 3 mois au 13/09 : 12 987 impressions,
 # 41 clics, 0,32 %. Regle de lecture ecrite d'avance dans PROJECT_STATUS.md.
-# NE PAS reverter sans lire cette entree : ce champ porte une mesure en cours.
+# TEST B CLOS le 2026-12-02 (arbitrage de l'auteur) : aucun effet detectable de la description ;
+# la hausse du CTR precedait le changement (01/09, gain de position). Voir PROJECT_STATUS.md, entree du 02/12.
 description: "Anthropy is the hypothesis, developed by economist Stéphane Lalut in ANTHROPIE (2025; English edition ANTHROPY, 2026), that social systems produce order locally by displacing disorder elsewhere rather than resolving it."
 faq:
   - question: "What is anthropy in social science?"

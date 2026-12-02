@@ -1,5 +1,23 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-02 — Test B clos : aucun effet détectable de la description anglaise ; référence bibliographique du livre corrigée
+
+- **Test B** (description de `/en/quest-ce-que-lanthropie/`, posée le 13/09/2026, protocole plus bas, entrée « Test B
+  posé ») : **clos par décision de l'auteur** (arbitrage du 02/12, `D:\PRO_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\`).
+  Sur les cinq requêtes du protocole, le CTR vaut 0,17 % en août, **0,97 % du 01 au 13/09, avant le changement**, puis
+  0,96 % (14-30/09) et 0,95 % (octobre). La hausse suit le gain de position du 1er septembre (5,1 → 3,5). La référence
+  du protocole (0,32 % sur trois mois) mêlait l'avant-saut et l'après-saut : la règle aurait conclu à tort à un « levier
+  réel » le 13/12. **Aucun effet détectable**, ce qui n'est pas une preuve d'absence d'effet : effectifs faibles, corps
+  changé sept fois et description retouchée le 06/11. **Rien à généraliser.** La description actuelle est gardée :
+  elle n'a rien dégradé et nomme l'auteur. La page anglaise n'attend plus ce test (D6 : la mise en page éditoriale D peut
+  lui être appliquée).
+- **Référence du livre dans les bibliographies d'AWP-01, AWP-04 et AWP-07 (versions `en`)** : « ANTHROPY — Order here.
+  Debt elsewhere. 606 pp. » présentait une traduction comme un titre. Google Scholar en a tiré une œuvre fantôme
+  (« ANTHROPY—Order here », 4 citations). Désormais : titre original puis traduction entre crochets, « In French »,
+  pagination de l'édition consultée **conservée** (606 ; 622 pour AWP-07). Les PDF déposés ne sont pas touchés.
+  `data/works.yaml` (`canonical_title.en`, décision du 05/07, forme de citation des PDF anglais) n'est pas modifié :
+  il ne sert qu'à l'audit ORCID. Rendu vérifié dans `citation_reference` des trois pages EN.
+
 ## 2026-12-01 — « Qu'est-ce que l'anthropie ? » : mise en page éditoriale D (FR ; EN après le test B)
 
 - Décision de l'auteur après trois maquettes, une vérification contradictoire, B+ et trois directions artistiques
