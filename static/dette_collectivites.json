@@ -32,7 +32,7 @@
    },
    "ofgl": {
     "jeu": "data.ofgl.fr (4 bases consolidees)",
-    "maj_source": "2026-12-01T",
+    "maj_source": "2026-12-02T",
     "sha256": "c924192f0552b859d6837582dc5875f8ddf7ef1bbb41823aebb284e77dcc93a0"
    },
    "notif": {
@@ -1153,7 +1153,7 @@
    "transmis": "2026-11-19",
    "discussion": "2026-11-20",
    "ouverture": "2026-11-20",
-   "premiere": false,
+   "premiere": true,
    "res": {
     "34": {
      "statut": "adopte_modifie",
@@ -1186,9 +1186,9 @@
      "seance": "SENAT-2026-11-28"
     },
     "41": {
-     "statut": "adopte",
-     "date": "2026-11-28",
-     "seance": "SENAT-2026-11-28"
+     "statut": "redige",
+     "date": "2026-11-29",
+     "seance": "SENAT-2026-11-29"
     },
     "53": {
      "statut": "supprime",
@@ -1285,9 +1285,10 @@
    "vote": "2026-12-09",
    "pp_fin": "2026-11-28",
    "pp_fin_ev": "2026-11-29",
-   "etat_au": "2026-11-28",
+   "etat_au": "2026-11-29",
    "seances": [
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
    ]
   },
   "plf_senat_phase": "discussion",
@@ -1360,7 +1361,7 @@
   "plf_vote_dates": [
    "2026-10-19"
   ],
-  "plf_etat_au": "2026-11-28",
+  "plf_etat_au": "2026-11-29",
   "plf_statut_dgf": "adopté modifié par le Sénat",
   "plf_statut_dgf_en": "adopted as amended by the Senate",
   "plf_etape_suivante": "examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre, puis vote sur l'ensemble le 9 décembre",
@@ -1551,7 +1552,7 @@
   "plf_ressources_md": "5",
   "plf_ressources_pct": "1,7",
   "plf_vote_date": "19 octobre 2026",
-  "plf_etat_au": "28 novembre 2026",
+  "plf_etat_au": "29 novembre 2026",
   "plf_etape_suivante": "au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre 2026, puis vote sur l'ensemble le 9 décembre 2026",
   "plf_dgf_an_m": "356",
   "plf_dgf_an": "27,9",
@@ -1827,7 +1828,7 @@
   "plf_ressources_md": "5",
   "plf_ressources_pct": "1.7",
   "plf_vote_date": "19 October 2026",
-  "plf_etat_au": "28 November 2026",
+  "plf_etat_au": "29 November 2026",
   "plf_etape_suivante": "in the Senate, examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026",
   "plf_dgf_an_m": "356",
   "plf_dgf_an": "27.9",

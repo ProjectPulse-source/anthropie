@@ -1,7 +1,7 @@
 {
  "_role": "Etat du projet de loi de finances au Parlement, article par article, pour la page collectivites. Chaque resultat est une citation VERBATIM du compte rendu officiel de la seance ; le compte rendu est archive hors depot (06_PROMOTION/RECHERCHE_VOTRE_COMMUNE_2026-10-22/_SOURCES, SHA256SUMS.txt) et chaque citation y a ete retrouvee par verifier_plf_votes.py le jour de l'ecriture. Une decision de commission (amendement adopte) entre dans `commission`, citee sur la page de l'amendement archivee : en premiere lecture, la seance discute le texte du Gouvernement (Constitution, art. 42), la decision de commission n'y vaut que si la seance la reprend. A completer a chaque etape (27/10-2/11, vote solennel du 3/11, Senat, CMP, loi promulguee) : une etape = une entree datee, jamais une ecrasee. 06/11/2026 : texte rejeté par l'Assemblée le 4/11 (`texte_rejete`) ; les entrées `articles` et `commission` restent comme historique, sans effet sur le texte transmis au Sénat ; calendrier du Sénat dans `senat` (ordre du jour archivé).",
  "edition": 2027,
- "etat_au": "2026-11-28",
+ "etat_au": "2026-11-29",
  "etape_suivante": "examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre, puis vote sur l'ensemble le 9 décembre",
  "etape_suivante_en": "examination by the Senate, subject to its transmission, of the Government's initial bill from 20 November, of the “Relations with local authorities” mission and article 84 on 2 December, then vote on the whole bill on 9 December",
  "etape_source": {
@@ -134,6 +134,18 @@
    "format": "lignes",
    "texte": "comptes_rendus/SENAT-2026-11-28.txt",
    "sha256_texte": "0b2761072e658b6c9cf255defa0403a1432e80da42ba1341237b983954e7a88c"
+  },
+  "SENAT-2026-11-29": {
+   "date": "2026-11-29",
+   "assemblee": "Sénat",
+   "seance": "séance du dimanche 29 novembre 2026 (n° 32), compte rendu intégral, version provisoire",
+   "numero": 32,
+   "version": "provisoire",
+   "url": "https://www.senat.fr/seances/s202611/s20261129/s20261129_mono.html",
+   "sha256_html": "3d36b68674c42627081c575ada7b6cbf2e0d23cc0bf82881957538068bf8898e",
+   "format": "lignes",
+   "texte": "comptes_rendus/SENAT-2026-11-29.txt",
+   "sha256_texte": "166611e6b3cd433500bfca05f52d6932d542bd4e2d71e7cb542c3c10d7938cfd"
   }
  },
  "articles": [
@@ -242,6 +254,12 @@
    "statut": "supprime",
    "citation": "En conséquence, l'article 53 est supprimé",
    "seance": "SENAT-2026-11-28"
+  },
+  {
+   "article": 41,
+   "statut": "redige",
+   "citation": "En conséquence, l’article 41 est ainsi rédigé",
+   "seance": "SENAT-2026-11-29"
   }
  ],
  "commission": [
@@ -318,6 +336,11 @@
    "etape": "senat_discussion",
    "seance": "SENAT-2026-11-20",
    "citation": "Loi de finances pour 2027 Discussion d'un projet de loi"
+  },
+  {
+   "etape": "senat_premiere_partie_adoptee",
+   "seance": "SENAT-2026-11-29",
+   "citation": "Je mets aux voix, modifié, l’ensemble de la première partie du projet de loi de finances pour 2027. En application de l’article 59 du règlement, le scrutin public ordinaire est de droit. Il va y être procédé dans les conditions fixées par l’article 56 du règlement. Le scrutin est ouvert. (Le scrutin a lieu.) M. le président. Personne ne demande plus à voter ?… Le scrutin est clos. Voici, compte tenu de l’ensemble des délégations de vote accordées par les sénateurs aux groupes politiques et notifiées à la présidence, le résultat du scrutin n° 209 : Nombre de votants 345 Nombre de suffrages exprimés 313 Pour l’adoption 194 Contre 119 Le Sénat a adopté."
   }
  ],
  "texte_rejete": {
