@@ -119,3 +119,5 @@ disponible : Search Console, 480 jours au 01/11/2026 (`/en/quest-ce-que-lanthrop
   présentes, témoin vu mordre ; largeurs calées sur le conteneur du site (1 216 px) ; débordement nul à 390 et 1 280 ;
   boutons de la boucle et ancres anciennes des notions essayés. Recette 320 et 768 px, relecture phrase à phrase des
   textes nouveaux : non faites (motif : texte inchangé ; textes nouveaux = libellés, relus à l'écriture).
+- 02/12/2026, décision de l'auteur après la clôture du test B : la page anglaise passe à son tour en mise en page D.
+  Même contrôle sur le build (blocs de la page servie, ancres, témoin, largeurs) ; ancienne mise en page et ses styles retirés.

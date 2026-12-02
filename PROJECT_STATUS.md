@@ -1,5 +1,13 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-02 — « What is anthropy? » : la page anglaise passe à son tour en mise en page D
+
+- Décision de l'auteur du 02/12/2026, après la clôture du test B (entrée suivante). Texte inchangé, repris d'`origin/main`
+  après les corrections du même jour (Sachs crédité, « Anthropy Working Papers ») ; `lastmod` gardé au 02/12. Même
+  composition que la page française, sans encart d'exemplaire (exemplaires Amazon.fr). Le double gabarit a atteint sa
+  condition de mort : branche ancienne retirée de `layouts/quest-ce-que-lanthropie/list.html` (erreur de build si
+  `editoriale` manque), styles `.anthropie-phrase` et `.anthropie-sommaire` retirés de `_components.scss` (plus aucun usage).
+
 ## 2026-12-02 — Test B clos : aucun effet détectable de la description anglaise ; référence bibliographique du livre corrigée
 
 - **Test B** (description de `/en/quest-ce-que-lanthropie/`, posée le 13/09/2026, protocole plus bas, entrée « Test B

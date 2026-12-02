@@ -1042,17 +1042,7 @@ a.livre-porte__btn--achat:hover { border-color: var(--color-accent); }
 @media (max-width: 767px) { a.livre-porte__btn { min-height: 44px; display: flex; align-items: center; justify-content: center; } }
 @media (max-width: 374px) { .livre-porte__actions { flex-direction: column; } }
 
-// ----- Page « Qu'est-ce que l'anthropie ? » (variante B, 01/10/2026) -----
-// La phrase : définition canonique (partial single-source) et « proposée par ».
-.anthropie-phrase {
-  display: grid; gap: 0.5rem; margin: 0 0 2rem; padding: 1.25rem 1.4rem;
-  background: var(--color-bg-elevated); border-left: 3px solid var(--color-accent);
-  box-shadow: 0 0 0 1px var(--color-accent-soft);
-}
-.anthropie-phrase__eyebrow { font-family: var(--font-sans); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-subtle); margin: 0; }
-.anthropie-phrase .canonical-definition { font-family: var(--font-serif); font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.35; color: var(--color-text); margin: 0; }
-.anthropie-phrase__qui { font-size: var(--fs-small); color: var(--color-text-muted); margin: 0; }
-
+// ----- Page « Qu'est-ce que l'anthropie ? » : frontière et trois questions (mise en page : _anthropie-editoriale.scss) -----
 // Ce que l'hypothèse affirme / n'affirme pas.
 .anthropie-frontiere { margin: 0 0 1.75rem; }
 .anthropie-frontiere__titre.section-title { font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-accent); margin: 0 0 0.6rem; }
@@ -1074,7 +1064,6 @@ main .anthropie-frontiere__ligne { padding-left: 1.5em !important; margin-bottom
   .anthropie-frontiere__col, .anthropie-frontiere__col + .anthropie-frontiere__col { padding: 0.8rem 0; border-left: 0; }
   .anthropie-frontiere__col + .anthropie-frontiere__col { border-top: 1px solid var(--color-rule-soft); }
 }
-.anthropie-sommaire { margin: 0 0 1rem; }
 
 // Les trois questions, en grand.
 main ol.trois-questions { list-style: none; padding: 0 !important; margin: 1rem 0 1.5rem !important; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }

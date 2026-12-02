@@ -80,6 +80,35 @@ frontiere:
 # (Audit-19, 07/11/2026). En anglais, « anthropic » et « anthropogenic » sont deux mots distincts : l'ambiguïté
 # française (adjectif courant d'origine humaine / emploi propre au cadre) ne se pose pas ; la page anglaise traite
 # déjà le principe anthropique (FAQ) et l'homonyme britannique « Anthropy ». À rouvrir si une requête anglophone le demande.
+# Editorial layout (mock-up D, author's decision of 01/12/2026; files in
+# D:\PRO\06_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01). Read by layouts/quest-ce-que-lanthropie/list.html and by the
+# trois-axes shortcode (illustrative diagram, HTML: readable and indexable text).
+editoriale:
+  nepostule: "It does not postulate that everything is transfer."
+  lien_regles: "Rule of inquiry, stopping rule"
+  voisines: "Neighbouring notions"
+  references: "References"
+  refs:
+    - {awp: "awp-01", texte: "canonical definition"}
+    - {awp: "awp-07", texte: "stopping rule, refutation protocol"}
+  sommaire_titre: "On this page"
+  sommaire:
+    - {ancre: "definition", libelle: "Definition"}
+    - {ancre: "the-three-axes-of-transfer", libelle: "The mechanism"}
+    - {ancre: "objections-and-limits", libelle: "Objections and limits"}
+    - {ancre: "neighbouring-notions", libelle: "Neighbouring notions"}
+    - {ancre: "the-book", libelle: "The book"}
+    - {ancre: "faq", libelle: "Questions"}
+  objections: ["An acknowledged intellectual lineage", "A hypothesis that can be tested", "A delimited contribution"]
+trois_axes:
+  ici: "Here"
+  ordre: "a local order"
+  ailleurs: "Elsewhere"
+  legende: "Illustrative diagram: the three possible directions of displacement. The complete mechanism is the anthropic loop, below."
+  axes:
+    - {nom: "Spatial", forme: "Externalisation to other places", vers: "another place", exemples: "displaced pollution, remote extraction, territorial relegation"}
+    - {nom: "Temporal", forme: "Deferral to other times", vers: "another time", exemples: "public debt, underinvestment, costs transmitted to future generations"}
+    - {nom: "Social", forme: "Displacement to other groups", vers: "another group", exemples: "exclusion, precarisation, asymmetrical capture of costs"}
 journal:  # révisions qui changent la lecture de la page (partials/page-date-visible.html affiche la plus récente)
   - {date: 2026-11-13, texte: "Source check: saturation criteria aligned with AWP-07, AWP-02 given as a first sketch, the boomerang effect credited to Ulrich Beck; Lomekwi tools predate the genus Homo; rule of inquiry bounded (AWP-07, P1); earlier uses of the word limited to those found; Carter's anthropic principle in its strong version."}
   - {date: 2026-11-07, texte: "Correction: the British Anthropy gathering has been held since 2022, not every year (editions in 2022, 2023, 2025 and 2026)."}
@@ -96,6 +125,7 @@ ressource:  # /en/resources/ index: head of the analytical framework (PRO-202610
   bouton: "Read the definition"
   livres: ["anthropie-ordre-ici-dette-ailleurs"]
 ---
+<!--dz:haut-->
 
 ## Definition
 
@@ -103,15 +133,13 @@ In its canonical definition ([AWP-01](/en/awp/awp-01/), § 1.2), every local ord
 
 Anthropy does not claim to constitute a fully developed theory. It is a working hypothesis with heuristic value: it makes it possible to ask questions that other analytical frameworks do not formulate, or tend to neutralise. It does not postulate that everything is transfer: it derives from it a rule of inquiry — faced with a stable order, look for where the disorder goes before concluding that it has been resolved —, bounded by a stopping rule that says when to conclude that a disorder has been absorbed locally, no elsewhere receiving more of it than a threshold set in advance ([AWP-07](/en/awp/awp-07/), proposition P1).
 
-## The word, its uses, the concept
+## The discipline of attention
 
-The word "anthropy" derives from the Greek *ánthrōpos*, "human being". It belongs to an old lexical family — philanthropy, misanthropy, lycanthropy — in which the suffix *-anthropy* forms terms relating to the human.
+The framework of anthropy proposes a simple analytical posture: whenever confronted with a stable order, ask where disorder is displaced.
 
-The word itself, or neighbouring forms, has had scattered uses among several authors, most often by proximity with entropy, in philosophical, anthropological, or technological contexts — Bernard Stiegler, notably, used it to designate an entropy of human origin, to which he opposed "neganthropy". None of the uses we have found had fixed an operational definition of it in social science.
+This discipline of attention leads us to interrogate the shadow zones of apparent stability: what is deferred, what is externalised, what is made bearable here because it becomes less visible elsewhere.
 
-Stéphane Lalut therefore does not invent the word: he proposes a specific conceptual use of it. In the book *ANTHROPIE — Ordre ici. Dette ailleurs* (2025), then in the *Anthropy Working Papers* (2026), anthropy designates the hypothesis that social systems produce local order by displacing their disorder toward other places, other times, or other social groups. The originality lies not in coining the word, but in stabilising it as an operational hypothesis — with a canonical definition, observable criteria, and a dated corpus (DOI).
-
-The framework of anthropy is conceived as a discipline of attention: confronted with any stable order, it invites us to ask not only how that order holds, but also where the disorder it produces or displaces is transferred.
+It applies to many domains: public finance, energy transition, academic research, territorial organisation, social policy, technical infrastructure.
 
 ## The three fundamental questions
 
@@ -129,21 +157,70 @@ These three questions shift the gaze. They lead us to stop taking order as a giv
 
 The displacement of disorder can take several forms. The framework of anthropy distinguishes three main axes:
 
-| Axis | Form | Typical examples |
-|---|---|---|
-| **Spatial** | Externalisation to other places | displaced pollution, remote extraction, territorial relegation |
-| **Temporal** | Deferral to other times | public debt, underinvestment, costs transmitted to future generations |
-| **Social** | Displacement to other groups | exclusion, precarisation, asymmetrical capture of costs |
+<!--dz:large-->
 
+{{< trois-axes >}}
 These three axes are not mutually exclusive. In many configurations, they combine.
 
 The three axes say where the burden is shifted; the anthropic loop says what may become of it.
+{{< /trois-axes >}}
+
+<!--dz:boucle-->
 
 {{< boucle-anthropique legende="renvoi" >}}
+
+<!--dz:plein-->
 
 The page [What is the anthropic loop?](/en/anthropic-loop/) presents it in detail, and [AWP-07 — *The Anthropic Loop*](/en/awp/awp-07/) formalises it: definitions, states, and conditions of refutation.
 
 In the contemporary digital metaprogram, the three axes reach a receptacle that the corpus treats as a limit case: attention. Cognitive externalization is as old as the hand, the tool, and language; tool-mediated cognition has made it possible to extend the displacement of disorder across space, across time, and between social groups. Once the spaces that receive disorder — places, times, groups — saturate, however, the disorder can turn back toward cognition in its concrete forms — captured attention, delegated judgment, and the devices that extend them. This is not a fourth axis, but one form of anthropic return, directed at the very capacity that made displacement possible.
+
+<!--dz:duo-->
+
+## An operational hypothesis
+
+The framework of anthropy does not consist in abstractly denouncing the disorder of the world. It seeks instead to identify, in each concrete configuration, the mechanism by which a local order maintains itself by exporting part of its costs.
+
+In other words, the challenge is not merely to observe that an order exists, but to understand:
+
+- what it rests on;
+- who bears its cost;
+- and through what mediations that cost becomes difficult to read, difficult to articulate, or politically secondary.
+
+<!--dz:colonne-->
+
+## Some domains of application
+
+The framework can be applied across very different fields:
+
+- **Public finance**: to whom is the cost deferred, in time or between social groups? Applied to debt, the framework moves the question from volume to [who decides today and who will have to adjust tomorrow](/en/public-debt-future-generations/#anthropic-reading).
+- **Energy transition**: where is material disorder displaced, and in what form does it return?
+- **Academic research**: which margins absorb the cost of institutional order? The framework applies to itself in [the position of the independent researcher](/en/independent-researcher/).
+- **Territorial organisation**: which territories inherit the charges that other centres render invisible?
+
+The framework does not provide a single answer to these questions. It provides a clearer way of asking them.
+
+<!--dz:frontiere-->
+
+<!--dz:plein-->
+
+## Objections and limits
+
+A hypothesis is also judged by what it concedes. Three objections recur — here they are, with what is sound in each.
+
+<!--dz:objection-->
+
+**"Anthropy merely renames externalities."** The objection has a real basis: economics has long described costs shifted onto third parties, and the cost-shifting tradition stemming from K. W. Kapp showed as early as 1950 that these transfers are systemic rather than accidental. The anthropic framework embraces this lineage, and acknowledges that the three directions of cost-shifting — from present to future, from centre to periphery, from upper to lower classes — were stated by Wolfgang Sachs as early as 2003, in the context of environmental justice (*Environment and Human Rights*, Wuppertal Papers no. 137, p. 6). Its difference: where externality isolates cases of "market failure", anthropy extends cost-shifting to any local social order, articulates what follows — what becomes of the displaced load — and interrogates what externality leaves out of frame: the mediations that keep the transfer invisible.
+
+<!--dz:objection-->
+
+**"The hypothesis is too general to be falsifiable."** Concession: a grid that can reread everything risks explaining nothing. This is why the framework gives itself observable conditions of saturation — the receptacle's capacity reached, or contestation that no longer allows the transfer to be kept invisible — and a protocol stating what would refute it ([AWP-07](/en/awp/awp-07/)); [AWP-02](/en/awp/awp-02/) had given a first sketch of them, the rising marginal cost of displacement and the boomerang effect (the term is Ulrich Beck's). It presents itself as a working hypothesis with heuristic value, not a finished theory (see [AWP-01](/en/awp/awp-01/)).
+
+<!--dz:objection-->
+
+**"Nothing new: longue-durée history, world-systems theory, political ecology already said this."** Partly true — the framework explicitly dialogues with these traditions. The claimed contribution is not the discovery of transfer, but the articulation of known mechanisms within a common framework and its operational stabilisation: a canonical definition, a vocabulary ([glossary](/en/glossaire/)), criteria, a dated corpus, and a procedure for establishing or ruling out a transfer case by case ([AWP-07](/en/awp/awp-07/)).
+
+<!--dz:plein-->
 
 ## Neighbouring notions {#neighbouring-notions}
 
@@ -206,44 +283,19 @@ Anthropology is a discipline: the science of human societies, their practices an
 
 </div>
 
-## The discipline of attention
+<!--dz:plein-->
 
-The framework of anthropy proposes a simple analytical posture: whenever confronted with a stable order, ask where disorder is displaced.
+## The word, its uses, the concept
 
-This discipline of attention leads us to interrogate the shadow zones of apparent stability: what is deferred, what is externalised, what is made bearable here because it becomes less visible elsewhere.
+The word "anthropy" derives from the Greek *ánthrōpos*, "human being". It belongs to an old lexical family — philanthropy, misanthropy, lycanthropy — in which the suffix *-anthropy* forms terms relating to the human.
 
-It applies to many domains: public finance, energy transition, academic research, territorial organisation, social policy, technical infrastructure.
+The word itself, or neighbouring forms, has had scattered uses among several authors, most often by proximity with entropy, in philosophical, anthropological, or technological contexts — Bernard Stiegler, notably, used it to designate an entropy of human origin, to which he opposed "neganthropy". None of the uses we have found had fixed an operational definition of it in social science.
 
-## An operational hypothesis
+Stéphane Lalut therefore does not invent the word: he proposes a specific conceptual use of it. In the book *ANTHROPIE — Ordre ici. Dette ailleurs* (2025), then in the *Anthropy Working Papers* (2026), anthropy designates the hypothesis that social systems produce local order by displacing their disorder toward other places, other times, or other social groups. The originality lies not in coining the word, but in stabilising it as an operational hypothesis — with a canonical definition, observable criteria, and a dated corpus (DOI).
 
-The framework of anthropy does not consist in abstractly denouncing the disorder of the world. It seeks instead to identify, in each concrete configuration, the mechanism by which a local order maintains itself by exporting part of its costs.
+The framework of anthropy is conceived as a discipline of attention: confronted with any stable order, it invites us to ask not only how that order holds, but also where the disorder it produces or displaces is transferred.
 
-In other words, the challenge is not merely to observe that an order exists, but to understand:
-
-- what it rests on;
-- who bears its cost;
-- and through what mediations that cost becomes difficult to read, difficult to articulate, or politically secondary.
-
-## Objections and limits
-
-A hypothesis is also judged by what it concedes. Three objections recur — here they are, with what is sound in each.
-
-**"Anthropy merely renames externalities."** The objection has a real basis: economics has long described costs shifted onto third parties, and the cost-shifting tradition stemming from K. W. Kapp showed as early as 1950 that these transfers are systemic rather than accidental. The anthropic framework embraces this lineage, and acknowledges that the three directions of cost-shifting — from present to future, from centre to periphery, from upper to lower classes — were stated by Wolfgang Sachs as early as 2003, in the context of environmental justice (*Environment and Human Rights*, Wuppertal Papers no. 137, p. 6). Its difference: where externality isolates cases of "market failure", anthropy extends cost-shifting to any local social order, articulates what follows — what becomes of the displaced load — and interrogates what externality leaves out of frame: the mediations that keep the transfer invisible.
-
-**"The hypothesis is too general to be falsifiable."** Concession: a grid that can reread everything risks explaining nothing. This is why the framework gives itself observable conditions of saturation — the receptacle's capacity reached, or contestation that no longer allows the transfer to be kept invisible — and a protocol stating what would refute it ([AWP-07](/en/awp/awp-07/)); [AWP-02](/en/awp/awp-02/) had given a first sketch of them, the rising marginal cost of displacement and the boomerang effect (the term is Ulrich Beck's). It presents itself as a working hypothesis with heuristic value, not a finished theory (see [AWP-01](/en/awp/awp-01/)).
-
-**"Nothing new: longue-durée history, world-systems theory, political ecology already said this."** Partly true — the framework explicitly dialogues with these traditions. The claimed contribution is not the discovery of transfer, but the articulation of known mechanisms within a common framework and its operational stabilisation: a canonical definition, a vocabulary ([glossary](/en/glossaire/)), criteria, a dated corpus, and a procedure for establishing or ruling out a transfer case by case ([AWP-07](/en/awp/awp-07/)).
-
-## Some domains of application
-
-The framework can be applied across very different fields:
-
-- **Public finance**: to whom is the cost deferred, in time or between social groups? Applied to debt, the framework moves the question from volume to [who decides today and who will have to adjust tomorrow](/en/public-debt-future-generations/#anthropic-reading).
-- **Energy transition**: where is material disorder displaced, and in what form does it return?
-- **Academic research**: which margins absorb the cost of institutional order? The framework applies to itself in [the position of the independent researcher](/en/independent-researcher/).
-- **Territorial organisation**: which territories inherit the charges that other centres render invisible?
-
-The framework does not provide a single answer to these questions. It provides a clearer way of asking them.
+<!--dz:plein-->
 
 ## Explore the framework
 
@@ -251,10 +303,14 @@ The framework does not provide a single answer to these questions. It provides a
 
 Several pages extend the framework to its fields of application: [What is technological debt?](/en/technological-debt/), [Who really pays public debt?](/en/who-really-pays-public-debt/), [What is the rebound effect (Jevons paradox)?](/en/rebound-effect/), [What is the anthropic loop?](/en/anthropic-loop/), [What is social reversibility?](/en/social-reversibility/) and [What are negative commons?](/en/negative-commons/) The application of the framework to long-run history is documented milestone by milestone in [The Register of Offloaded Costs](/en/register-of-offloaded-costs/), the book's documentary apparatus, freely browsable across the seven ages. These pages, the public-debt data and the guides are gathered in the [Resources](/en/resources/).
 
+<!--dz:plein-->
+
 ## The book
 
 The framework presented on this page is developed in full in the book [*ANTHROPY – A Big History of Civilization's Hidden Costs*](/en/livres/anthropie-ordre-ici-dette-ailleurs/) (2026, 644 pages): seven historical configurations, the complete conceptual apparatus, and its contemporary applications. For the application to public finance, see [*Dette Publique&nbsp;: Qui paie vraiment&nbsp;?*](/livres/dette-publique-qui-paie-vraiment/) (in French).
 
+<!--dz:large-->
+
 ## Frequently asked questions {#faq}
 
-{{< faq-visible >}}
+{{< faq-visible colonnes="2" >}}
