@@ -1140,3 +1140,36 @@ main ol.trois-questions li {
   .reperes-auteur p:nth-child(3) { padding-left: 0; border-left: 0; }
   .reperes-auteur p:nth-child(n+3) { border-top: 1px solid var(--color-rule-soft); }
 }
+
+// ── « Pour aller plus loin » / « Further reading » (shortcodes/aller-plus-loin.html, 03/12/2026, décision C3) ──
+// Une ou deux enquêtes complémentaires, puis l'appel au livre existant, resserré sous elles. Même carte que
+// l'appel au livre (fond relevé, filet fin), en plus compact : c'est un prolongement, pas une annonce.
+ul.aller-plus-loin { display: grid; gap: 12px; margin: 0 !important; }
+.aller-plus-loin__entree {
+  padding: 16px 20px;
+  background: var(--color-bg-elevated);
+  border: 0.5px solid var(--color-rule-strong);
+}
+.aller-plus-loin__nature {
+  font-family: var(--font-sans); font-size: var(--fs-tiny);
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--color-text-faint); margin: 0 0 6px !important;
+}
+.aller-plus-loin__lien {
+  font-family: var(--font-serif); font-size: 1.15rem; line-height: 1.35; margin: 0 !important;
+  a::after { content: "\00a0→"; }
+}
+.aller-plus-loin + .appel-livre,
+.aller-plus-loin + .appel-livre-ligne { margin-top: 12px; }
+
+// Signature d'une ressource, sous le H1 (partials/signature-auteur.html, 03/12/2026, décision C2) : une ligne
+// discrète, sans date ; elle ne doit pas accroître la densité du premier écran au téléphone (avis, § 13, étape 2).
+.page-header__signature {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;  // même corps que la ligne de date ; deux lignes à 390 px (+47 px, mesuré le 03/12/2026 : à 12,8 px aussi)
+  line-height: 1.4;
+  color: var(--color-text-muted);
+  margin: -0.25rem 0 0.75rem;
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 0.5px; text-underline-offset: 2px; }
+  a:hover, a:focus-visible { color: var(--color-text-body); }
+}

@@ -1,7 +1,8 @@
-# relu le 2026-11-19 ; texte servi de /cout-de-la-dette-publique/ ; empreinte deb60d1f11920ab6 (465 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /cout-de-la-dette-publique/ ; empreinte e13310abebdd82db (467 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Combien coûte la dette publique ?
-En 2025, la charge d’intérêts des administrations publiques s’élève à 65,7 milliards d’euros, soit 4,2 % de leurs recettes.
+Par Stéphane Lalut, économiste et chercheur indépendant.
+En France, en 2025, la charge d’intérêts des administrations publiques s’élève à 65,7 milliards d’euros, soit 2,2 % du PIB et 4,2 % de leurs recettes (Eurostat).
 Elle a augmenté de 121 % en euros courants depuis son creux de 2020.
 La remontée est rapide, mais le niveau n’est pas inédit : en part du PIB, la charge retrouve celui de 2014 et reste sous celui de 1995.
 Pendant vingt-cinq ans, la dette a doublé en part de PIB tandis que sa charge, mesurée de même, baissait ; en euros courants, en revanche, celle de 2025 est la plus élevée depuis 1995.
@@ -17,7 +18,7 @@ Dette publique (T2 2026 : 119,0 % du PIB, INSEE, trimestriel) et charge d’int�
 Deux échelles distinctes, une même unité : le pourcentage du PIB.
 De 1995 au tournant des années 2020, les deux courbes évoluent en ciseaux, jusqu’au creux de la charge d’intérêts en 2020 (29,7 Md€).
 Le résultat en une phrase.
-De 1995 à 2020, la dette est passée de 57,8 % à plus de 100 % du PIB pendant que sa charge d’intérêts tombait de 3,5 % à 1,3 % du PIB : la baisse du coût moyen du stock compensait la hausse de l’encours.
+En France, de 1995 à 2020, la dette publique est passée de 57,8 % à 114,9 % du PIB pendant que sa charge d’intérêts tombait de 3,5 % à 1,3 % du PIB : la baisse du coût moyen du stock compensait la hausse de l’encours.
 Depuis, les deux forces jouent de nouveau dans le même sens.
 TéléchargerCiterDonnées
 Ce qui fait la facture
@@ -200,7 +201,7 @@ Nette des intérêts que les administrations reçoivent, elle vaut 62,2 milliard
 Quel est le montant de la dette publique française ?
 3 595,5 milliards d’euros au T2 2026, soit 119,0 % du PIB (INSEE, dette de Maastricht des administrations publiques).
 Sur la série INSEE disponible (depuis 1995), le maximum du ratio dette/PIB est atteint au T2 2026 (119,0 %).
-Pourquoi la charge de la dette augmente-t-elle si vite ?
+Pourquoi la charge de la dette française augmente-t-elle si vite ?
 Parce que deux termes montent ensemble : la quantité de dette et son coût moyen, le taux implicite.
 De 2020 à 2025, la charge augmente de 36,0 milliards d’euros ; en décomposition comptable, 15,1 tiennent à la hausse de l’encours et 20,9 à celle du taux implicite.
 Depuis 2019, avant la crise sanitaire, le partage s’inverse : 16,1 pour l’encours, 12,7 pour le taux.
@@ -211,12 +212,15 @@ En 2024, dernier millésime où toutes les séries sont comparables, les intér�
 Les tribunaux, au sens de la nomenclature internationale COFOG qu’emploie Eurostat (poste GF0303, et non le budget total de la mission Justice), représentent 8,3 milliards.
 Ces comparaisons disent un ordre de grandeur : aucun euro d’intérêts n’est réputé pris à l’un de ces postes.
 La hausse des intérêts a-t-elle déjà fait baisser les dépenses de santé ou d’éducation ?
-Pas dans les agrégats observés : en euros, les dépenses publiques de santé (261,2 milliards d’euros en 2024) et d’enseignement (148,6 milliards) ont continué de croître depuis 2019, l’enseignement après un recul en 2020 ; en part du PIB, elles sont au-dessus de 2019, un peu sous leur pic de 2020-2021.
+Pas dans les agrégats observés : en France, en euros, les dépenses publiques de santé (261,2 milliards d’euros en 2024) et d’enseignement (148,6 milliards) ont continué de croître depuis 2019, l’enseignement après un recul en 2020 ; en part du PIB, elles sont au-dessus de 2019, un peu sous leur pic de 2020-2021.
 Cela ne veut pas dire qu’il n’y a pas eu d’éviction : un budget qui passe de 100 à 105 au lieu de 110 n’a pas baissé, et a pourtant subi une éviction.
 Ces séries ne permettent ni d’attribuer leur trajectoire à la dette, ni d’exclure qu’elles auraient été plus élevées sans la contrainte d’intérêts.
 Ce qu’elles établissent : une charge plus élevée augmente, par construction, le besoin de financement à politiques inchangées, et ses conséquences sur les dépenses, les prélèvements et le déficit dépendent ensuite des arbitrages ; qui absorbera l’ajustement est l’objet de la page « Qui paie vraiment la dette publique ? ».
 Reste une question que ces chiffres ne tranchent pas : qui supporte in fine cette charge, et une partie de son coût est-elle déplacée vers d’autres ?
 C’est l’objet de la page suivante.
+Pour aller plus loin
+Enquête complémentaire
+Qui paie vraiment la dette publique ?
 Pour prolonger l’analyse
 Dette Publique : Qui paie vraiment ?
 La question n’est pas « combien ? » mais « qui paie ? » — et par quels canaux le coût se déplace.
@@ -236,7 +240,7 @@ Données en accès libre : dette_officielle.json, licence CC BY 4.0.
 Séries INSEE et Eurostat, intérêts en droits constatés, taux implicite sur la dette de fin d’année précédente, valeurs saisies datées ; compilation sous licence CC BY 4.0
 Valeurs dérivées automatiquement des sources officielles : dette de Maastricht trimestrielle de l’INSEE (séries 010777616 — encours en milliards d’euros — et 010777608 — % du PIB) ; intérêts dus (D41PAY), intérêts reçus (D41REC) et recettes totales (TR) des administrations publiques (Eurostat, gov_10a_main) ; dépenses par fonction COFOG, dont les dix grandes fonctions (Eurostat, gov_10a_exp) ; taux à 10 ans (Eurostat, irt_lt_mcby_a).
 Le taux implicite est calculé comme intérêts de l’année rapportés à l’encours de fin d’année précédente ; la décomposition partage la variation de la charge entre encours et taux implicite, par contributions à mi-chemin.
-La charge d’intérêts retenue est la série D41PAY, enregistrée en droits constatés — rattachée à l’année où les intérêts sont dus, non à la date de paiement, ce qui y fait entrer l’indexation des titres indexés dès qu’elle est acquise — et portant sur le même ensemble, toutes administrations publiques, que les recettes auxquelles elle est rapportée ; les comptes de l’INSEE présentent les intérêts hors correction SIFIM (services d’intermédiation financière indirectement mesurés) et affichent, pour la même année, un montant légèrement différent : deux conventions voisines, non deux mesures contradictoires.
+La charge d’intérêts retenue est la série D41PAY, enregistrée en droits constatés — rattachée à l’année où les intérêts sont dus, non à la date de paiement, ce qui y fait entrer la revalorisation des titres indexés sur l’inflation dès qu’elle est acquise — et portant sur le même ensemble, toutes administrations publiques, que les recettes auxquelles elle est rapportée ; les comptes de l’INSEE présentent les intérêts hors correction SIFIM (services d’intermédiation financière indirectement mesurés) et affichent, pour la même année, un montant légèrement différent : deux conventions voisines, non deux mesures contradictoires.
 Valeurs saisies.
 Les prévisions du Gouvernement pour 2026 et 2027 et sa sensibilité aux taux et à l’inflation sont lues dans l’avis du Haut Conseil des finances publiques sur les projets de lois de finances pour 2027 (paragraphes 113, 115 et 116), qui les rapporte ; l’avis est archivé avec son empreinte.
 Elles ne sont pas soustraites de l’observation d’Eurostat : l’avis ne donne la charge de 2025 qu’arrondie (66 milliards, tableau 10), dans un tableau qui mêle conventions de comptabilité nationale et budgétaire.
@@ -280,7 +284,7 @@ SVG
 Taux de marché et coût moyen du stock, 1996-2025
 Le coût moyen du stock suit le taux à 10 ans avec des années de retard : il descend moins bas, et remonte moins vite.
 Précaution d’interprétation.
-Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu’au fil des renouvellements, et inclut l’indexation des titres indexés sur l’inflation.
+Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu’au fil des renouvellements, et inclut l’indexation d’une partie des titres sur l’inflation.
 Eurostat irt_lt_mcby_a (taux à 10 ans) · taux implicite : Eurostat gov_10a_main et INSEE, 1996-2025
 Télécharger en PNG
 SVG
@@ -325,10 +329,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 2 phrase(s)
-La charge d’intérêts retenue est la série D41PAY, enregistrée en droits constatés — rattachée à l’année où les intérêts sont dus, non à la date de paiement, ce qui y fait entrer la revalorisation des titres indexés sur l’inflation dès qu’elle est acquise — et portant sur le même ensemble, toutes administrations publiques, que les recettes auxquelles elle est rapportée ; les comptes de l’INSEE présentent les intérêts hors correction SIFIM (services d’intermédiation financière indirectement mesurés) et affichent, pour la même année, un montant légèrement différent : deux conventions voisines, non deux mesures contradictoires.
-Le taux à 10 ans est un indicateur de référence, non le coût effectif des émissions ; le taux implicite, coût moyen de tout le stock, ne suit les taux de marché qu'au fil des renouvellements, et inclut l'indexation d'une partie des titres sur l'inflation.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 137 phrase(s)
 Deux courbes en pourcentage du PIB : en haut, la dette publique française monte presque continûment depuis 1995 ; en bas, la charge d'intérêts des administrations publiques baisse jusqu'en 2020, puis remonte.
 Barres empilées par année depuis 2021, en milliards d'euros : la contribution de la hausse de l'encours, en bleu, et celle du taux implicite, en orange, à la variation de la charge d'intérêts ; la barre de 2022 est dominée par le taux implicite, celles des années suivantes surtout par l'encours.
 Deux courbes en pourcentage par an, sur la même échelle : le taux à 10 ans et le taux implicite de la dette publique restent proches jusqu'au début des années 2010 ; ensuite le taux à 10 ans descend jusqu'à zéro puis remonte fortement, tandis que le taux implicite descend moins bas et remonte plus lentement.

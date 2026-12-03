@@ -145,7 +145,8 @@ main .book-others__list--grille > li,
 main .book-sommaire li,
 main .ro-chiffres li,
 main .awp-breadcrumb li,
-main .related-awp__list > li {
+main .related-awp__list > li,
+main .aller-plus-loin > li {
   padding-left: 0 !important;
   margin-bottom: 0 !important;
 }
@@ -159,7 +160,8 @@ main ol.book-parcours__ch,
 main .book-others__list--grille,
 main .book-sommaire ol,
 main .awp-breadcrumb ol,
-main .awp-sidebar__series {
+main .awp-sidebar__series,
+main ul.aller-plus-loin {
   padding-left: 0 !important;
   margin: 0 !important;
   list-style: none !important;

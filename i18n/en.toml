@@ -67,3 +67,14 @@ other = "{{ .Count }} topics"
 [dossier_avenir]
 one = "{{ .Count }} coming soon"
 other = "{{ .Count }} coming soon"
+
+# Resource byline (partials/signature-auteur.html, 03/12/2026, decision C2)
+[signature_par]
+other = "By"
+[signature_qualite]
+other = "economist and independent researcher"
+# "Further reading" block (shortcodes/aller-plus-loin.html, decision C3)
+[aller_plus_loin]
+other = "Further reading"
+[aller_plus_loin_enquete]
+other = "Related enquiry"

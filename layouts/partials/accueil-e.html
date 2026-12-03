@@ -99,7 +99,10 @@
 {{- if not (and $d20n $d95n) }}{{ errorf "accueil F+ : dette T4 1995 ou T4 %s absente de la serie" $v.an }}{{ end -}}
 {{- /* Garde : le 57,8 % affiché vient du bloc d'affichage ; il doit être la valeur T4 1995 de la même série. */ -}}
 {{- if ne (printf "%.1f" (float $d95n)) (replace $v.d95 "," ".") }}{{ errorf "accueil F+ : dette 1995 %s != serie T4 %v" $v.d95 $d95n }}{{ end -}}
-{{- $d20 := printf "%.1f" (float $d20n) -}}{{- $d20fr := replace $d20 "." "," -}}
+{{- /* 114,9 % : organe commun avec la page du coût de la dette (partials/dette-encours-creux.html, 03/12/2026). */ -}}
+{{- $dc := partial "dette-encours-creux.html" . -}}
+{{- if ne $dc.annee $v.an }}{{ errorf "accueil F+ : annee du creux %s != %s" $dc.annee $v.an }}{{ end -}}
+{{- $d20 := $dc.en -}}{{- $d20fr := $dc.fr -}}
 {{- $pAnth := site.GetPage "/quest-ce-que-lanthropie" -}}
 {{- $pPres := site.GetPage "/pouvoirs-du-president-de-la-republique" -}}
 {{- if not (and $pAnth $pPres) }}{{ errorf "accueil F+ : page anthropie ou president introuvable (%s)" $p.Lang }}{{ end -}}

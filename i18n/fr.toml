@@ -67,3 +67,14 @@ other = "{{ .Count }} thèmes"
 [dossier_avenir]
 one = "{{ .Count }} à venir"
 other = "{{ .Count }} à venir"
+
+# Signature des ressources (partials/signature-auteur.html, transposition du 03/12/2026, décision C2)
+[signature_par]
+other = "Par"
+[signature_qualite]
+other = "économiste et chercheur indépendant"
+# Bloc « Pour aller plus loin » (shortcodes/aller-plus-loin.html, décision C3)
+[aller_plus_loin]
+other = "Pour aller plus loin"
+[aller_plus_loin_enquete]
+other = "Enquête complémentaire"

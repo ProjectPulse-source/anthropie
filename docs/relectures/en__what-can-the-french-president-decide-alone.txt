@@ -1,9 +1,9 @@
-# relu le 2026-11-30 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte 560118b258986c35 (1087 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte f904d5ca4664bf0f (1087 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
 The president appoints the Prime Minister.
 Can he dismiss him?
-In law, no: the Constitution provides that he terminates the Prime Minister’s appointment only when the latter tenders the resignation of the Government.
+In law, no: the 1958 Constitution provides that he terminates the Prime Minister’s appointment only when the latter tenders the resignation of the Government.
 As a general rule, an instrument of the president also bears the signature of the Prime Minister and, where required, of the ministers concerned: this is countersignature.
 Article 19 exempts the instruments of eight provisions from it; even there, the text most often brings in someone else, before or after the president.
 His most visible powers (the armed forces, pardon, treaties, appointments to civil and military posts) are not on that list: they are countersigned.
@@ -22,7 +22,7 @@ The table: one row per act, grouped by provision of article 19; one column per e
 Filled cell: the article itself contains an exact quotation of the element; empty cell: that article does not contain it, which says nothing of other articles or of practice.
 Another actor afterwards: an institution, authority or electorate to which the article assigns a distinct intervention, after the president’s act, including an optional one; mere practical arrangements for carrying out the act are not counted.
 The finding in one sentence.
-Of the twelve acts that article 19 exempts from countersignature, nine bring in someone else, before or after the president, in the very text of their article.
+Within the eight provisions whose acts article 19 of the Constitution exempts from countersignature, this page distinguishes twelve acts: nine bring in someone else, before or after the president, in the very text of their article.
 This count reads the text of each article, not practice nor the rest of the Constitution.
 Stepping in does not always mean blocking: before dissolving, the president must consult the Prime Minister, not obtain his agreement.
 That leaves three acts: appointing the Prime Minister, addressing Parliament by message and appointing the President of the Constitutional Council.
@@ -827,7 +827,7 @@ Frequently asked questions
 What can the French president decide alone?
 The Constitution does not speak of deciding alone.
 Article 19 exempts from countersignature (that of the Prime Minister and, where required, of the ministers concerned) the instruments of eight provisions: appointing the Prime Minister and terminating his appointment, submitting a text to a referendum, dissolving the National Assembly, exercising emergency powers, addressing Parliament, referring a treaty or a statute to the Constitutional Council, appointing to the Constitutional Council.
-Of the twelve acts they contain, nine bring in, in their own article, another actor before or after the president: a recommendation for the referendum, a consultation and then an election for dissolution.
+Of the twelve acts they contain as this page divides them, nine bring in, in their own article, another actor before or after the president: a recommendation for the referendum, a consultation and then an election for dissolution.
 Stepping in does not always mean blocking.
 The president’s other instruments are countersigned.
 Can the French president dismiss the Prime Minister?

@@ -1,9 +1,10 @@
-# relu le 2026-11-29 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte 99b507431a8677d2 (1122 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte a9aba9f3714bf86a (1126 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider le président de la République seul ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Le président nomme le Premier ministre.
 Peut-il le révoquer ?
-En droit, non : la Constitution prévoit qu’il ne met fin à ses fonctions que sur la présentation, par le Premier ministre, de la démission du Gouvernement.
+En droit, non : la Constitution de 1958 prévoit qu’il ne met fin à ses fonctions que sur la présentation, par le Premier ministre, de la démission du Gouvernement.
 En règle générale, un acte du président porte aussi la signature du Premier ministre et, le cas échéant, des ministres responsables : c’est le contreseing.
 L’article 19 en dispense les actes de huit dispositions ; même là, le texte fait le plus souvent intervenir quelqu’un d’autre, avant ou après le président.
 Ses pouvoirs les plus visibles (armées, grâce, traités, nominations aux emplois civils et militaires) ne sont pas dans cette liste : ils sont contresignés.
@@ -21,7 +22,7 @@ Le tableau : une ligne par acte, regroupées par disposition de l’article 19 ;
 Case pleine : l’article lui-même contient une citation exacte de l’élément ; case vide : cet article ne le contient pas, ce qui ne dit rien des autres articles ni de la pratique.
 Autre acteur pour la suite : institution, autorité ou corps électoral auquel l’article attribue une intervention distincte, postérieure à l’acte présidentiel, y compris facultative ; les simples modalités matérielles d’exécution de l’acte ne sont pas comptées.
 Le résultat en une phrase.
-Sur les douze actes que l’article 19 dispense de contreseing, neuf font intervenir quelqu’un d’autre, avant ou après le président, dans le texte même de leur article.
+Dans les huit dispositions dont l’article 19 de la Constitution dispense les actes de contreseing, l’auteur distingue douze actes : neuf font intervenir quelqu’un d’autre, avant ou après le président, dans le texte même de leur article.
 Ce compte lit le texte de chaque article, pas la pratique ni le reste de la Constitution.
 Intervenir ne veut pas toujours dire empêcher : avant de dissoudre, le président doit consulter le Premier ministre, pas obtenir son accord.
 Restent trois actes : nommer le Premier ministre, adresser un message au Parlement et désigner le président du Conseil constitutionnel.
@@ -859,6 +860,9 @@ Elle s’en tient aux textes lus sur Légifrance, en vigueur (et à l’article 
 Elle ne décrit pas la pratique des institutions au-delà de ce que la section sur la politique de la Nation en dit, et elle n’est pas un avis juridique.
 Là où le texte se tait, par exemple sur la possibilité, pour le président, de refuser de signer une ordonnance, la page le dit sans trancher.
 Les comptes ne mesurent ni l’autonomie du président ni le nombre de ses pouvoirs propres.
+Pour aller plus loin
+Enquête complémentaire
+Neuf promesses de campagne : que peut vraiment faire un président ?
 Suivre une promesse au-delà de la signature
 Un président peut-il tenir ses promesses ?
 Ce qu’il peut vraiment décider — et ce qui lui échappe
@@ -875,7 +879,7 @@ Questions fréquentes
 Que peut décider le président de la République seul ?
 La Constitution ne parle pas de décider seul.
 L’article 19 dispense de contreseing (celui du Premier ministre et, le cas échéant, des ministres responsables) les actes de huit dispositions : nommer le Premier ministre et mettre fin à ses fonctions, soumettre un texte au référendum, dissoudre l’Assemblée nationale, exercer les pouvoirs exceptionnels, s’adresser au Parlement, saisir le Conseil constitutionnel d’un traité ou d’une loi, nommer au Conseil constitutionnel.
-Sur les douze actes qu’elles contiennent, neuf font intervenir, dans leur propre article, un autre acteur avant ou après le président : une proposition pour le référendum, une consultation puis des élections pour la dissolution.
+Sur les douze actes qu’elles contiennent selon le découpage de l’auteur, neuf font intervenir, dans leur propre article, un autre acteur avant ou après le président : une proposition pour le référendum, une consultation puis des élections pour la dissolution.
 Intervenir ne veut pas toujours dire empêcher.
 Les autres actes du président sont contresignés.
 Le président peut-il renvoyer le Premier ministre ?

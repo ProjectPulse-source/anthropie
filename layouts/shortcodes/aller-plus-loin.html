@@ -1,0 +1,29 @@
+{{- /* aller-plus-loin.html — « Pour aller plus loin » / « Further reading » (transposition aux pages thématiques,
+       arbitrage du 03/12/2026, décision C3 ; D:\CONTRE_EXPERTISE\promotion\2026-12-03_ACCUEIL_ACCROCHES\ARBITRAGE.md).
+
+       {{< aller-plus-loin pages="/qui-paie-la-dette-publique/" >}}
+       {{< appel-livre slug="…" … >}}…{{< /appel-livre >}}
+
+       CONDITIONNEL : posé à la main, page par page, seulement quand une destination prolonge réellement la question
+       (une ou deux, jamais un gabarit de trois liens, jamais le catalogue entier, jamais l'anthropie par défaut — C5, C9).
+       Placé après la synthèse, juste AVANT l'appel au livre existant, qui reste tel quel et se lit sous cet intitulé :
+       le titre de niveau 2 couvre tout ce qui suit jusqu'au titre suivant. Ordre de la hiérarchie de l'avis (§ 7.1) :
+       l'enquête complémentaire, puis le livre. Aucune phrase nouvelle : le libellé de chaque destination est le titre
+       de la page cible, lu sur elle. Une destination introuvable arrête le build (un lien muet passerait inaperçu).
+       Le titre n'entre pas au sommaire (collecté des titres Markdown) : délibéré, ce n'est pas une section de preuve. */ -}}
+{{- $chemins := split (.Get "pages") "," -}}
+{{- if not (.Get "pages") }}{{ errorf "aller-plus-loin : parametre pages manquant (%s)" .Page.File.Path }}{{ end -}}
+{{- if gt (len $chemins) 2 }}{{ errorf "aller-plus-loin : %d destinations sur %s, deux au plus (decision C3)" (len $chemins) .Page.File.Path }}{{ end -}}
+<h2 id="aller-plus-loin" class="aller-plus-loin__titre">{{ i18n "aller_plus_loin" }}</h2>
+<ul class="aller-plus-loin">
+{{- range $chemins }}
+  {{- $c := trim . " " -}}
+  {{- $p := site.GetPage $c -}}
+  {{- if not $p }}{{ errorf "aller-plus-loin : destination %q introuvable (%s)" $c $.Page.File.Path }}{{ end -}}
+  {{- if ne $p.Lang $.Page.Lang }}{{ errorf "aller-plus-loin : destination %q en %s sur une page en %s (%s)" $c $p.Lang $.Page.Lang $.Page.File.Path }}{{ end }}
+  <li class="aller-plus-loin__entree">
+    <p class="aller-plus-loin__nature">{{ i18n "aller_plus_loin_enquete" }}</p>
+    <p class="aller-plus-loin__lien"><a href="{{ $p.RelPermalink }}">{{ partial "fr-typo.html" $p.Title }}</a></p>
+  </li>
+{{- end }}
+</ul>

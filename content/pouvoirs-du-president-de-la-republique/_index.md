@@ -1,7 +1,7 @@
 ---
 title: "Que peut décider le président de la République seul ?"
 description: "Ce que la Constitution permet au président de faire sans contreseing, à quelles conditions, et qui d'autre intervient : les {pv.n_renvois} dispositions de l'article 19 lues acte par acte, chaque élément appuyé sur une citation exacte. Données ouvertes."
-chapo: "Le président nomme le Premier ministre. Peut-il le révoquer ? En droit, non : la Constitution prévoit qu'il ne met fin à ses fonctions que sur la présentation, par le Premier ministre, de la démission du Gouvernement. En règle générale, un acte du président porte aussi la signature du Premier ministre et, le cas échéant, des ministres responsables : c'est le contreseing. L'article 19 en dispense les actes de {pv.n_renvois} dispositions ; même là, le texte fait le plus souvent intervenir quelqu'un d'autre, avant ou après le président. Ses pouvoirs les plus visibles (armées, grâce, traités, nominations aux emplois civils et militaires) ne sont pas dans cette liste : ils sont contresignés."
+chapo: "Le président nomme le Premier ministre. Peut-il le révoquer ? En droit, non : la Constitution de 1958 prévoit qu'il ne met fin à ses fonctions que sur la présentation, par le Premier ministre, de la démission du Gouvernement. En règle générale, un acte du président porte aussi la signature du Premier ministre et, le cas échéant, des ministres responsables : c'est le contreseing. L'article 19 en dispense les actes de {pv.n_renvois} dispositions ; même là, le texte fait le plus souvent intervenir quelqu'un d'autre, avant ou après le président. Ses pouvoirs les plus visibles (armées, grâce, traités, nominations aux emplois civils et militaires) ne sont pas dans cette liste : ils sont contresignés."
 date: 2026-09-30
 lastmod: 2026-11-29
 journal:  # révisions qui changent la lecture de la page (partials/page-date-visible.html affiche la plus récente)
@@ -30,12 +30,13 @@ dataset:  # JSON-LD Dataset (partials/schema-dataset-page.html)
   apropos: "promesses électorales et institutions politiques françaises"
 faq:
   - question: "Que peut décider le président de la République seul ?"
-    answer: "La Constitution ne parle pas de décider seul. L'article 19 dispense de contreseing (celui du Premier ministre et, le cas échéant, des ministres responsables) les actes de {pv.n_renvois} dispositions : nommer le Premier ministre et mettre fin à ses fonctions, soumettre un texte au référendum, dissoudre l'Assemblée nationale, exercer les pouvoirs exceptionnels, s'adresser au Parlement, saisir le Conseil constitutionnel d'un traité ou d'une loi, nommer au Conseil constitutionnel. Sur les {pv.n_actes} actes qu'elles contiennent, {pv.n_encadres_acte} font intervenir, dans leur propre article, un autre acteur avant ou après le président : une proposition pour le référendum, une consultation puis des élections pour la dissolution. Intervenir ne veut pas toujours dire empêcher. Les autres actes du président sont contresignés."
+    answer: "La Constitution ne parle pas de décider seul. L'article 19 dispense de contreseing (celui du Premier ministre et, le cas échéant, des ministres responsables) les actes de {pv.n_renvois} dispositions : nommer le Premier ministre et mettre fin à ses fonctions, soumettre un texte au référendum, dissoudre l'Assemblée nationale, exercer les pouvoirs exceptionnels, s'adresser au Parlement, saisir le Conseil constitutionnel d'un traité ou d'une loi, nommer au Conseil constitutionnel. Sur les {pv.n_actes} actes qu'elles contiennent selon le découpage de l'auteur, {pv.n_encadres_acte} font intervenir, dans leur propre article, un autre acteur avant ou après le président : une proposition pour le référendum, une consultation puis des élections pour la dissolution. Intervenir ne veut pas toujours dire empêcher. Les autres actes du président sont contresignés."
   - question: "Le président peut-il renvoyer le Premier ministre ?"
     answer: "Non, pas en droit. L'article 8 décrit une seule voie : le président met fin aux fonctions du Premier ministre « sur la présentation par celui-ci de la démission du Gouvernement ». L'article 50 décrit le cas où cette démission devient obligatoire : lorsque l'Assemblée nationale adopte une motion de censure ou désapprouve le programme ou une déclaration de politique générale du Gouvernement. Cette obligation naît d'un vote de l'Assemblée ; le texte ne la confie pas au président. En pratique, un Premier ministre peut quitter ses fonctions à la demande du président : même alors, elles ne prennent fin, en droit, que sur la démission qu'il présente."
   - question: "Qui fixe les impôts : le président, le Gouvernement ou le Parlement ?"
     answer: "L'article 34 réserve à la loi « l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures ». Une promesse fiscale relève donc de la loi, mais pas toujours d'un vote sur le texte : sur un projet de loi de finances, le Premier ministre peut, après délibération du Conseil des ministres, engager la responsabilité du Gouvernement, et le projet est considéré comme adopté si aucune motion de censure n'est adoptée (article 49, alinéa 3). Et si le Parlement ne s'est pas prononcé dans le délai que fixe l'article 47, les dispositions du projet peuvent être mises en vigueur par ordonnance. Dans aucun de ces cas la signature du président ne suffit."
 ressource:  # index /ressources/ (layouts/ressources/list.html)
+  signature: true  # signature sous le H1 (partials/signature-auteur.html ; pilote de la transposition, 03/12/2026)
   accueil: 3  # ordre sur l'accueil (maquette du 04/11/2026, arbitrage PRO-20261104-181823)
   type: ["juridique-institutionnel"]  # protocole de la page (CLAUDE.md du site, « Production des ressources »)
   conception: "docs/conception/pouvoirs-du-president-de-la-republique.md"  # fiche de conception (règle 12 du site)
@@ -63,7 +64,7 @@ Pour confronter l'image d'un président qui décide seul à ce que dit le texte,
 <div class="figure-lecture__texte">
 <div class="resultat-phrase">
 
-**Le résultat en une phrase.** Sur les {{< pv-val "n_actes" >}} actes que l'article&nbsp;19 dispense de contreseing, {{< pv-val "n_encadres_acte" >}} font intervenir quelqu'un d'autre, avant ou après le président, dans le texte même de leur article.
+**Le résultat en une phrase.** Dans les {{< pv-val "n_renvois" >}} dispositions dont l'article&nbsp;19 de la Constitution dispense les actes de contreseing, l'auteur distingue {{< pv-val "n_actes" >}} actes&nbsp;: {{< pv-val "n_encadres_acte" >}} font intervenir quelqu'un d'autre, avant ou après le président, dans le texte même de leur article.
 
 **Ce compte lit le texte de chaque article, pas la pratique ni le reste de la Constitution.**
 
@@ -154,6 +155,8 @@ L'acte qui échappait au premier compte est la désignation du président du Con
 ## Ce que cette page ne dit pas {#limites}
 
 Elle s'en tient aux textes lus sur Légifrance, en vigueur (et à l'article&nbsp;17 dans sa version de 1958, pour comparaison), et à trois décisions du Conseil d'État lues dans leur texte intégral. Elle ne décrit pas la pratique des institutions au-delà de ce que la section sur la politique de la Nation en dit, et elle n'est pas un avis juridique. Là où le texte se tait, par exemple sur la possibilité, pour le président, de refuser de signer une ordonnance, la page le dit sans trancher. Les comptes ne mesurent ni l'autonomie du président ni le nombre de ses pouvoirs propres.
+
+{{< aller-plus-loin pages="/que-peut-faire-un-president-promesse-par-promesse" >}}
 
 {{< appel-livre slug="un-president-peut-il-tenir-ses-promesses" sur="Suivre une promesse au-delà de la signature" avis="non" >}}
 Cette page dit qui signe. Le livre pose la question suivante&nbsp;: une promesse de campagne, une fois l'élu en place, passe par quelle chaîne&nbsp;? Il propose une grille en quatre zones — ce qu'un président décide dans sa propre chaîne de pouvoir, ce qu'il doit faire voter, ce qu'il doit négocier avec ceux dont la signature manque, et ce qui ne dépendra jamais de lui — et l'éprouve sur neuf promesses écrites, datées et signées. Il ne donne aucun conseil de vote.

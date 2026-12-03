@@ -1,0 +1,12 @@
+{{- /* dette-encours-creux.html — dette publique en % du PIB au T4 de l'année du creux de la charge d'intérêts
+       (114,9 % au T4 2020 au relevé du 03/12/2026), lue dans la série trimestrielle de data/dette_officielle.json.
+       UN organe pour l'accueil (accueil-e.html) et pour « Le résultat en une phrase » de /cout-de-la-dette-publique/
+       (shortcode dette-encours-creux) : un même fait, une même source de vérité (décision C6 du 03/12/2026).
+       Rend dict { fr: "114,9", en: "114.9", annee: "2020" }. Valeur absente : le build s'arrête. */ -}}
+{{- $j := site.Data.dette_officielle -}}
+{{- $an := index $j "affichage" "interets_creux_annee" -}}
+{{- $serie := index $j "dette_trimestrielle" "series" "pct_pib" -}}
+{{- $v := index $serie (printf "%s-Q4" $an) -}}
+{{- if not $v }}{{ errorf "dette-encours-creux : dette T4 %s absente de la serie trimestrielle" $an }}{{ end -}}
+{{- $en := printf "%.1f" (float $v) -}}
+{{- return dict "fr" (replace $en "." ",") "en" $en "annee" $an -}}

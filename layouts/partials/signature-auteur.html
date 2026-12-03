@@ -1,0 +1,16 @@
+{{- /* signature-auteur.html — « Par Stéphane Lalut, économiste et chercheur indépendant. » sous le H1 d'une ressource,
+       avant le chapô (transposition aux pages thématiques, arbitrage du 03/12/2026, décision C2 ;
+       D:\CONTRE_EXPERTISE\promotion\2026-12-03_ACCUEIL_ACCROCHES\ARBITRAGE.md).
+
+       Activable page par page : `ressource.signature: true` dans le front matter. Retirer la clé suffit à la suspendre,
+       sans toucher au contenu de la page. Nom lu dans l'entité auteur unique (data/author.toml), qualité dans l'i18n
+       (`signature_qualite`) ; le nom mène à « À propos » dans la langue de la page.
+       SANS DATE, délibérément : publication, révision, données et période restent sur la ligne de date qui suit le
+       chapô (partials/page-date-visible.html) ; les confondre créerait une ambiguïté documentaire (décision C2).
+       Ni doctorat, ni nombre de livres, ni revues : le lecteur juge l'auteur sur le travail, puis le vérifie
+       (« ne pas survendre », CLAUDE.md du site). */ -}}
+{{- with .Params.ressource -}}{{- if .signature -}}
+{{- $a := site.Data.author.author -}}
+{{- if not $a.name }}{{ errorf "signature-auteur : data/author.toml sans nom (page %s)" $.RelPermalink }}{{ end -}}
+<p class="page-header__signature">{{ i18n "signature_par" }} <a href="{{ "a-propos/" | relLangURL }}" rel="author">{{ $a.name }}</a>, {{ i18n "signature_qualite" }}.</p>
+{{- end -}}{{- end -}}
