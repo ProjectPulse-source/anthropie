@@ -83,6 +83,7 @@ def en(t: str) -> str:
     t = t.replace(FINE, " ")
     t = re.sub(rf"(?<=\d){BLANC}+%", "%", t)
     t = t.replace("...", "…")
+    t = t.replace("—,", "—")  # incise fermée par un tiret : la virgule française qui suit ne se garde pas en anglais (03/12/2026)
     return PREFIXE.sub(lambda m: m.group(1) + NB, t)
 
 
@@ -174,6 +175,7 @@ DEFAUTS = {
     "en": [("espace devant la ponctuation", re.compile(rf"[ {NB}{FINE}][;:!?](?=\s|$)")),
            ("guillemet français", re.compile(r"[«»]")),
            ("espace devant %", re.compile(rf"\d[ {NB}{FINE}]%")),
+           ("virgule après un tiret fermant", re.compile(r"—,")),
            ("guillemet droit", re.compile(r'"')),
            ("apostrophe droite", re.compile(r"\w'\w|[^\W\d_]'"))],
 }
@@ -211,17 +213,17 @@ def defauts(html: str):
 
 def temoin(titres: Titres) -> int:
     brut_fr = """<html lang=fr><body><p>Coût : 3 536,1 milliards, soit 5 %, l'an 1 234 ; "oui" ? MaPrimeRénov' Livresque des mots <em>Candide</em></p></body></html>"""
-    brut_en = "<html lang=en><body><p>DOI : « yes » 5 % <a>Livresque des mots</a></p></body></html>"
+    brut_en = "<html lang=en><body><p>DOI : « yes » 5 % <a>Livresque des mots</a> a rule — look first —, bounded</p></body></html>"
     brut_zone = """<html lang=fr><body><code>a : b</code><a title="x : y">z</a><script>a ? b : c</script></body></html>"""
     a, b = transformer(brut_fr, titres), transformer(brut_en, titres)
     essais = {
         "fr insecables": all(x in a for x in (f"Coût{NB}:", f"536,1{NB}milliards", f"5{NB}%", f"1{NB}234{NB};")),
         "fr apostrophe et guillemets": "l’an" in a and "Rénov’ " in a and f"«{NB}oui{NB}»" in a,
         "fr titre": "<em>Livresque des mots</em>" in a and "<em><em>" not in a,
-        "en": "DOI:" in b and "“yes”" in b and "5%" in b and "<em>Livresque" in b,
+        "en": "DOI:" in b and "“yes”" in b and "5%" in b and "<em>Livresque" in b and "first — bounded" in b,
         "idempotence": transformer(a, titres) == a and transformer(b, titres) == b,
         "zones brutes": transformer(brut_zone, titres) == brut_zone,
-        "le controle mord": len(list(defauts(brut_fr))) >= 4 and len(list(defauts(brut_en))) >= 3,
+        "le controle mord": len(list(defauts(brut_fr))) >= 4 and len(list(defauts(brut_en))) >= 4 and any(n.startswith("virgule") for _, n, _ in defauts(brut_en)),
         "resultat propre": not list(defauts(a)) and not list(defauts(b)),
     }
     for k, v in essais.items():

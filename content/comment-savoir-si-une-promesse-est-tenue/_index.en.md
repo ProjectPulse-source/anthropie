@@ -208,7 +208,7 @@ A promise to reduce unemployment, taken as an example and aimed at no one, is ju
 It does not say which of the two measures is the right one: one describes people's situation, the other their registration. It measures the effect of no policy, including the full employment act. The cross-tabulation is an Insee estimate for the 2024 average: it describes neither 2025 nor 2026, which the matching does not cover.
 
 {{< appel-livre slug="un-president-peut-il-tenir-ses-promesses" sur="Judging a promise to the end" avis="non" >}}
-This page shows that a promise cannot be judged without choosing its indicator and checking its rule. The book applies these questions, and the four that precede them — what exactly is promised, who can decide it, with whose consent, within what time —, to nine written, dated and signed promises, one of them on employment. It gives no voting advice. The book exists in French only.
+This page shows that a promise cannot be judged without choosing its indicator and checking its rule. The book applies these questions, and the four that precede them — what exactly is promised, who can decide it, with whose consent, within what time — to nine written, dated and signed promises, one of them on employment. It gives no voting advice. The book exists in French only.
 {{< /appel-livre >}}
 
 ## Frequently asked questions {#questions-frequentes}

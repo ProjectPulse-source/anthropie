@@ -132,7 +132,7 @@ ressource:  # /en/resources/ index: head of the analytical framework (PRO-202610
 
 In its canonical definition ([AWP-01](/en/awp/awp-01/), § 1.2), every local order — whether an institution, a territory, an organisation, or an economy — is built by exporting its disorder elsewhere: across space, across time, or towards other social groups. This is not fatalism but an analytical grid meant to reveal the invisible transfers of cost that underpin every stability.
 
-Anthropy does not claim to constitute a fully developed theory. It is a working hypothesis with heuristic value: it makes it possible to ask questions that other analytical frameworks do not formulate, or tend to neutralise. It does not postulate that everything is transfer: it derives from it a rule of inquiry — faced with a stable order, look for where the disorder goes before concluding that it has been resolved —, bounded by a stopping rule that says when to conclude that a disorder has been absorbed locally, no elsewhere receiving more of it than a threshold set in advance ([AWP-07](/en/awp/awp-07/), proposition P1).
+Anthropy does not claim to constitute a fully developed theory. It is a working hypothesis with heuristic value: it makes it possible to ask questions that other analytical frameworks do not formulate, or tend to neutralise. It does not postulate that everything is transfer: it derives from it a rule of inquiry — faced with a stable order, look for where the disorder goes before concluding that it has been resolved — bounded by a stopping rule that says when to conclude that a disorder has been absorbed locally, no elsewhere receiving more of it than a threshold set in advance ([AWP-07](/en/awp/awp-07/), proposition P1).
 
 ## The discipline of attention
 

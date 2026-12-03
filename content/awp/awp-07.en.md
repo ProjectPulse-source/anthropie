@@ -58,7 +58,7 @@ K. William Kapp established as early as 1950 that shifting costs onto third part
 
 ## The apparatus: a conditional state machine
 
-The formalisation holds in nine definitions, five states, three conditions — two of saturation, one of transfer arrest —, four forms of return and six propositions of differentiated status (three empirical, one postulate, one corollary, one conditional proposition), recapitulated in a synoptic table. Two contributions stand out: condition C3, which treats the invisibility of a transfer as a maintenance cost, observable before any return; and the distinction between the transmutation of a return, which comes back in another form than that in which the disorder was exported, and its disattribution, the loss of the recognised link between the return and its origin. Neither implies the other.
+The formalisation holds in nine definitions, five states, three conditions — two of saturation, one of transfer arrest — four forms of return and six propositions of differentiated status (three empirical, one postulate, one corollary, one conditional proposition), recapitulated in a synoptic table. Two contributions stand out: condition C3, which treats the invisibility of a transfer as a maintenance cost, observable before any return; and the distinction between the transmutation of a return, which comes back in another form than that in which the disorder was exported, and its disattribution, the loss of the recognised link between the return and its origin. Neither implies the other.
 
 ## Falsifiability: a protocol
 

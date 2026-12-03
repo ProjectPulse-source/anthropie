@@ -47,7 +47,7 @@ Social reversibility is the capacity, assessed *before* an attempt, to withstand
 
 ## Three objects the literature conflates
 
-The apparatus separates three objects often aggregated: the institutional tariff of failure (T) — what a failure recorded somewhere costs, in law and in practice —, the individual fallback capacity (C) — holding the interval after the fall — and the access environment (A). Their combination yields effective reversibility, *V = f(C, T, A)*. The framework's own proposition is their complementarity, whose sign is predicted and refuted terrain by terrain: a solid fallback is worth little if the record of failure locks readmission; and open readmission protects no one who cannot hold the interval.
+The apparatus separates three objects often aggregated: the institutional tariff of failure (T) — what a failure recorded somewhere costs, in law and in practice — the individual fallback capacity (C) — holding the interval after the fall — and the access environment (A). Their combination yields effective reversibility, *V = f(C, T, A)*. The framework's own proposition is their complementarity, whose sign is predicted and refuted terrain by terrain: a solid fallback is worth little if the record of failure locks readmission; and open readmission protects no one who cannot hold the interval.
 
 ## Institutional memory and readmission
 

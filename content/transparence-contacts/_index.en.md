@@ -87,7 +87,7 @@ provide the service requested; your rights are exercised as indicated above.
 Book covers and images published on this site are
 © Stéphane Lalut, all rights reserved. Reproducing a cover is permitted in a press,
 review or quotation context, with credit (“© Stéphane Lalut”). For any other use —
-commercial, editorial or distribution —, permission is requested through the
+commercial, editorial or distribution — permission is requested through the
 [Contact page](/en/contact/); the reply specifies the applicable conditions.
 
 *Last updated: 19 September 2026.*
