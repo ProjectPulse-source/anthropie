@@ -1,9 +1,10 @@
-# relu le 2026-12-01 ; texte servi de /decouplage-energie-croissance/ ; empreinte 11c32f04f35ef6ac (249 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /decouplage-energie-croissance/ ; empreinte 67cdfe17b51b4ff8 (249 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’économie mondiale se découple-t-elle de l’énergie ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Pour chaque unité de richesse produite, mesurée par le PIB en parité de pouvoir d’achat, l’économie mondiale consomme moins d’énergie : 28,5 % de moins en 2024 qu’en 2000.
 Mais ce PIB a augmenté de 121 %, et la consommation d’énergie de 58 % sur la même période : le découplage est relatif, il n’est pas absolu.
-Page mise à jour le 1er décembre 2026
+Page mise à jour le 3 décembre 2026
 +58 % de consommation d’énergie primaire dans le monde, de 2000 à 2024, selon l’EIA, pendant que le PIB augmentait de 121 % en parité de pouvoir d’achat, à prix constants : un découplage relatif, pas absolu.
 −28,5 % d’intensité énergétique mondiale (énergie consommée par unité de PIB) de 2000 à 2024, avec un PIB en parité de pouvoir d’achat à prix constants, selon l’EIA.
 −18 % de consommation d’énergie primaire dans l’Union européenne à 27, sur son territoire, de 2000 à 2024 selon l’EIA (−15 % selon Eurostat), pendant que le PIB augmentait de 43 % en parité de pouvoir d’achat, à prix constants.
@@ -126,7 +127,7 @@ Un agrégat mondial.
 Il additionne des trajectoires très différentes d’une région à l’autre, que cette page ne détaille pas.
 Une lecture de l’auteur, non testée ici.
 La notion d’effet rebond désigne la reprise de consommation qui rogne un gain d’efficacité.
-Dans le working paper AWP-04, l’économiste Stéphane Lalut la range parmi les mécanismes de transfert de la transition énergétique.
+Dans le working paper AWP-04, l’économiste Stéphane Lalut la range, depuis la version 2 (décembre 2026), parmi les charges qu’engendre un gain d’efficacité, et non parmi les transferts.
 Les chiffres mondiaux de cette page décrivent un découplage relatif ; ils ne mesurent pas un rebond et ne démontrent pas cette lecture.
 Pour prolonger la question
 ANTHROPIE – Ordre ici.
@@ -247,4 +248,3 @@ L'effet de l'intensité mêle efficacité, structure de l'économie et effet de 
 Décomposition comptable (indice de Divisia, PIB en parité de pouvoir d'achat) : ses termes ne mesurent ni des causes ni ce qu'on aurait consommé sans la baisse de l'intensité.
 Effets arrondis au dixième : leur somme peut s'écarter du total de 0,1 point.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/decouplage-energie-croissance/
-Par Stéphane Lalut, économiste et chercheur indépendant.

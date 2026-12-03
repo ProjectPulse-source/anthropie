@@ -27,6 +27,10 @@ meta:
   total_works: 44
   source_registry: "registre_soumissions_v73.xlsx"
   changelog:
+    v1_29: |
+      AWP-04 version 2 (FR 10.5281/zenodo.24768004, EN 24768021 ; concepts 19269243 / 19439920 inchangés),
+      publiée le 2026-12-03 sous un nouveau titre : effet de périmètre distingué du transfert, deux comptabilités du
+      carbone et des matières pour la France, transfert codé indéterminé, règle d'évaluation. Même œuvre : total_works inchangé.
     v1_28: |
       AWP-07 version 2 (FR 10.5281/zenodo.24650321, EN 24650322 ; concepts 21200285 / 21200287 inchangés),
       publiée le 2026-11-29 : boucle en machine à états conditionnelle, protocole, P6 conditionnelle, trois cas.
@@ -343,21 +347,21 @@ works:
     series: "Anthropie Working Papers"
     series_number: 4
     canonical_title:
-      fr: "Transition énergétique ou transfert entropique ?"
-      en: "Energy Transition, or Anthropic Transfer?"
+      fr: "Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ?"  # v2 ; v1 : « Transition énergétique ou transfert entropique ? »
+      en: "Energy Transition: Do Environmental Gains Hold Across System Boundaries?"  # v2 ; v1 : “Energy Transition, or Anthropic Transfer?”
     publication_date_fr: "2026-03-10"
     publication_date_en: "2026-04-06"
     license: "CC-BY 4.0"
     abstract_short:
-      fr: "La transition énergétique réduit-elle le désordre ou le déplace-t-elle ? Ce working paper (mars 2026) examine les mécanismes anthropiques dans les politiques énergétiques contemporaines : déplacement du désordre dans l'espace (du fossile vers le minier) et dans le temps (vers la dette technologique), moins visible dans une comptabilité carbone territoriale qui ne compte pas les importations ; il lit l'effet rebond comme le désordre qui revient, lecture que la version 2 d'AWP-07 (novembre 2026) précise : le rebond peut ajouter une charge nouvelle sans être, à lui seul, le retour d'un désordre déplacé."
-      en: "Does the energy transition reduce disorder or merely displace it? This working paper (March 2026) examines anthropic mechanisms in contemporary energy policies: disorder displaced across space (from fossil fuels to mining) and across time (towards technological debt), less visible in territorial carbon accounting, which does not count imports; it reads the rebound effect as disorder that returns, a reading that version 2 of AWP-07 (November 2026) refines: the rebound can add a new burden without being, on its own, the return of previously displaced disorder."
+      fr: "Quand la transition énergétique fait baisser une charge environnementale là où elle est mesurée, que devient cette charge au dehors ? La version 2 (décembre 2026) applique le protocole d'AWP-07 à deux comptabilités du carbone (France, 1990-2025) et des matières (2010-2023), distingue l'effet de périmètre, constat comptable, du transfert, mécanisme à établir, laisse le transfert indéterminé pour les deux périodes étudiées, montre que l'indicateur légal de productivité des matières peut s'améliorer sans baisse de l'extraction mondiale mobilisée, et en tire une règle : juger une solution aussi hors du périmètre où elle réussit."
+      en: "When the energy transition reduces an environmental burden where it is measured, what happens to that burden outside? Version 2 (December 2026) applies the AWP-07 protocol to two carbon accounts (France, 1990-2025) and two material accounts (2010-2023), separates the boundary effect, an accounting finding, from transfer, a mechanism to be established, leaves transfer undetermined for both periods studied, shows that the statutory material productivity indicator can improve without any fall in the global extraction required, and derives a rule: judge a solution also outside the boundary within which it succeeds."
     keywords:
-      fr: [transition énergétique, anthropie, transfert entropique, extraction minière, effet rebond, effet Jevons]
-      en: [energy transition, anthropy, entropic transfer, mining, rebound effect, Jevons paradox]
-    jel_codes: [Q42, Q56, O33]
+      fr: [anthropie, transition énergétique, transfert anthropique, effet de périmètre, empreinte carbone, empreinte matières, déplacement de problème, effet rebond]
+      en: [anthropy, energy transition, anthropic transfer, boundary effect, carbon footprint, material footprint, problem shifting, rebound effect]
+    jel_codes: [Q42, Q56, Q57, O33]
     deposits:
-      zenodo_fr: { doi: "10.5281/zenodo.19269244", url: "https://doi.org/10.5281/zenodo.19269244", status: published }
-      zenodo_en: { doi: "10.5281/zenodo.19439921", url: "https://doi.org/10.5281/zenodo.19439921", status: published }
+      zenodo_fr: { doi: "10.5281/zenodo.24768004", url: "https://doi.org/10.5281/zenodo.24768004", status: published, date: "2026-12-03", version: "2", concept_doi: "10.5281/zenodo.19269243", previous_doi: "10.5281/zenodo.19269244" }  # v1 : 19269244 (2026-03-10)
+      zenodo_en: { doi: "10.5281/zenodo.24768021", url: "https://doi.org/10.5281/zenodo.24768021", status: published, date: "2026-12-03", version: "2", concept_doi: "10.5281/zenodo.19439920", previous_doi: "10.5281/zenodo.19439921" }  # v1 : 19439921 (2026-04-06) ; SSRN et MPRA portent la v1
       ssrn_en: { abstract_id: "6615305", doi: "10.2139/ssrn.6615305", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6615305", status: approved }
       mpra_en: { item_id: "128607", url: "https://mpra.ub.uni-muenchen.de/id/eprint/128607", status: in_review, deposit_date: "2026-04-07" }
     site_pages:

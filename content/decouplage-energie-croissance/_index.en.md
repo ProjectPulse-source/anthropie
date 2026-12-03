@@ -4,7 +4,7 @@ url: "/en/decoupling-energy-growth/"
 description: "From {dc.an0} to {dc.an1}, the energy used per unit of world GDP, measured at purchasing power parity, fell by {dc.di_pct}%, and energy consumption rose by {dc.de_pct}%. In the decomposition, the GDP-per-head effect exceeds the population effect; in the European Union, consumption fell on its territory (EIA, author's calculation)."
 chapo: "For each unit of output, measured by GDP at purchasing power parity, the world economy uses less energy: {dc.di_pct}% less in {dc.an1} than in {dc.an0}. But over the same period, that GDP rose by {dc.dy_pct}%, and energy consumption by {dc.de_pct}%: the decoupling is relative, not absolute."
 date: 2026-10-26
-lastmod: 2026-12-01
+lastmod: 2026-12-03
 journal:
   - {date: 2026-12-01, texte: "Addition: the result also depends on the vintage of the GDP data (Semieniuk, 2024, Table 2), a sensitivity this page does not test; the vintage of the EIA series read is documented in the sources."}
   - {date: 2026-11-30, texte: "Clarification: for solar, the ratio of energy counted to electricity generated (3,460 Btu per kilowatt-hour in 2024) is a calculated ratio, slightly above the electrical content, not a counting convention; the key figures state GDP at purchasing power parity in constant prices."}
@@ -171,7 +171,7 @@ The result also depends on the vintage of the GDP data. In 2024, Gregor Semieniu
 
 <aside class="encadre">
 
-**A reading by the author, not tested here.** The [rebound effect](/en/rebound-effect/) refers to the extra consumption that erodes an efficiency gain. In the working paper [AWP-04](/en/awp/awp-04/), the economist Stéphane Lalut places it among the transfer mechanisms of the energy transition. The world figures on this page describe relative decoupling; they do not measure a rebound and do not demonstrate that reading.
+**A reading by the author, not tested here.** The [rebound effect](/en/rebound-effect/) refers to the extra consumption that erodes an efficiency gain. In the working paper [AWP-04](/en/awp/awp-04/), the economist Stéphane Lalut classes it, since version 2 (December 2026), among the burdens that an efficiency gain generates, not among transfers. The world figures on this page describe relative decoupling; they do not measure a rebound and do not demonstrate that reading.
 
 </aside>
 

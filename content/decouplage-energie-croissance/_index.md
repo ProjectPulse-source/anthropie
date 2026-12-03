@@ -3,7 +3,7 @@ title: "L'économie mondiale se découple-t-elle de l'énergie ?"
 description: "De {dc.an0} à {dc.an1}, l'énergie consommée par unité de PIB, mesuré en parité de pouvoir d'achat, a baissé de {dc.di_pct} % dans le monde, et la consommation d'énergie a augmenté de {dc.de_pct} %. Dans la décomposition, l'effet du PIB par habitant dépasse celui de la population ; dans l'Union européenne, la consommation a baissé sur son territoire (EIA, calcul de l'auteur)."
 chapo: "Pour chaque unité de richesse produite, mesurée par le PIB en parité de pouvoir d'achat, l'économie mondiale consomme moins d'énergie : {dc.di_pct} % de moins en {dc.an1} qu'en {dc.an0}. Mais ce PIB a augmenté de {dc.dy_pct} %, et la consommation d'énergie de {dc.de_pct} % sur la même période : le découplage est relatif, il n'est pas absolu."
 date: 2026-10-26
-lastmod: 2026-12-01
+lastmod: 2026-12-03
 journal:  # révisions qui changent la lecture de la page (contre-expertise du 26/10/2026)
   - {date: 2026-12-01, texte: "Ajout : le résultat dépend aussi de l'édition des données de PIB (Semieniuk, 2024, tableau 2), sensibilité que la page ne teste pas ; l'édition des séries de l'EIA lue est documentée dans les sources."}
   - {date: 2026-11-30, texte: "Précision : pour le solaire, le rapport de l'énergie comptée à l'électricité produite (3 460 Btu par kilowattheure en 2024) est un rapport calculé, un peu au-dessus du contenu électrique, non une convention de comptage ; les repères disent le PIB en parité de pouvoir d'achat à prix constants."}
@@ -175,7 +175,7 @@ Le résultat dépend aussi de l'édition des données de PIB. Gregor Semieniuk, 
 
 <aside class="encadre">
 
-**Une lecture de l'auteur, non testée ici.** La notion d'[effet rebond](/effet-rebond/) désigne la reprise de consommation qui rogne un gain d'efficacité. Dans le working paper [AWP-04](/awp/awp-04/), l'économiste Stéphane Lalut la range parmi les mécanismes de transfert de la transition énergétique. Les chiffres mondiaux de cette page décrivent un découplage relatif&nbsp;; ils ne mesurent pas un rebond et ne démontrent pas cette lecture.
+**Une lecture de l'auteur, non testée ici.** La notion d'[effet rebond](/effet-rebond/) désigne la reprise de consommation qui rogne un gain d'efficacité. Dans le working paper [AWP-04](/awp/awp-04/), l'économiste Stéphane Lalut la range, depuis la version&nbsp;2 (décembre 2026), parmi les charges qu'engendre un gain d'efficacité, et non parmi les transferts. Les chiffres mondiaux de cette page décrivent un découplage relatif&nbsp;; ils ne mesurent pas un rebond et ne démontrent pas cette lecture.
 
 </aside>
 

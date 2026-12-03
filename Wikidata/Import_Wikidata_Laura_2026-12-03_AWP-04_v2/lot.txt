@@ -1,0 +1,9 @@
+Q139771992|Lfr|"Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ?"
+Q139771992|Len|"Energy Transition: Do Environmental Gains Hold Across System Boundaries?"
+Q139771992|Afr|"Transition énergétique ou transfert entropique ?"
+Q139771992|Aen|"Energy transition or entropic transfer?"
+Q139771992|Aen|"Energy Transition, or Anthropic Transfer?"
+Q139771992|Dfr|"Working paper de Stéphane Lalut sur la transition énergétique et les effets de périmètre (AWP-04, 2026)"
+Q139771992|Den|"Working paper by Stéphane Lalut on the energy transition and boundary effects (AWP-04, 2026)"
+Q139771992|P953|"https://zenodo.org/records/24768004"|P407|Q150
+Q139771992|P953|"https://zenodo.org/records/24768021"|P407|Q1860

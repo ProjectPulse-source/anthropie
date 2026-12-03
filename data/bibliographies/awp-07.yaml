@@ -1,34 +1,64 @@
-# Bibliographie de AWP-07 (PDF servis par Zenodo, version en cours, FR et EN), produite par
-# 06_PROMOTION/WIKIDATA_GRAPHE_DIFFUSION_2026-11-20/BIBLIOGRAPHIES/ecrire.py : DOI cités par la référence, ou
-# vérifiés chez Crossref et relus (décisions_<awp>.json). Alimente citation_reference et le JSON-LD « citation »
-# de la fiche (layouts/partials/head.html) et les liens « cites » du dépôt Zenodo.
+# Bibliographie de AWP-07, version 2 (publiée le 29/11/2026, FR 10.5281/zenodo.24650321, EN 24650322), lue le 03/12/2026
+# dans les sources du papier (WORKING PAPERS/AWP-07/REVISION_V2/07_V2/AWP-07_{FR,EN}_v2_source.md). Remplace la
+# bibliographie de la v1 (20/11). DOI : cités par la référence ; Georgescu-Roegen 1971 et 1975, Harvey 2003, Jessop
+# 2006 : décisions relues le 20/11 (06_PROMOTION/WIKIDATA_GRAPHE_DIFFUSION_2026-11-20/BIBLIOGRAPHIES/decisions_awp-07.json).
+# Alimente citation_reference et le JSON-LD « citation » de la fiche (layouts/partials/head.html).
 references:
   - cle: beck-1986
-    fr: "Beck, Ulrich (1986). Risikogesellschaft. Auf dem Weg in eine andere Moderne. Francfort, Suhrkamp. Trad. fr. : La Société du risque. Sur la voie d’une autre modernité, trad. Laure Bernardi, Paris, Aubier, 2001 ; rééd. Flammarion, coll. « Champs essais », 2008."
+    fr: "Beck, Ulrich (1986). Risikogesellschaft. Auf dem Weg in eine andere Moderne. Francfort, Suhrkamp. Trad. fr. : La Société du risque. Sur la voie d'une autre modernité, trad. Laure Bernardi, Paris, Aubier, 2001 ; rééd. Flammarion, coll. « Champs essais », 2008."
     en: "Beck, Ulrich (1986). Risikogesellschaft. Auf dem Weg in eine andere Moderne. Frankfurt, Suhrkamp. English trans.: Risk Society: Towards a New Modernity, trans. Mark Ritter, London, Sage, 1992."
   - cle: berger-2015
-    fr: "Berger, Sebastian (2015). « K. William Kapp’s Social Theory of Social Costs ». History of Political Economy, vol. 47, suppl. 1, p. 227–252."
-    en: "Berger, Sebastian (2015). 'K. William Kapp's Social Theory of Social Costs'. History of Political Economy, vol. 47, suppl. 1, pp. 227–252."
+    fr: "Berger, Sebastian (2015). « K. William Kapp's Social Theory of Social Costs ». History of Political Economy, vol. 47, suppl. 1, p. 227–252. https://doi.org/10.1215/00182702-3130523"
+    en: "Berger, Sebastian (2015). ‘K. William Kapp’s Social Theory of Social Costs’. History of Political Economy, vol. 47, suppl. 1, pp. 227–252. https://doi.org/10.1215/00182702-3130523"
+    doi: "10.1215/00182702-3130523"
+  - cle: blanchard-2013
+    fr: "Blanchard, Olivier J. et Leigh, Daniel (2013). « Growth Forecast Errors and Fiscal Multipliers ». American Economic Review, vol. 103, n° 3, p. 117–120. https://doi.org/10.1257/aer.103.3.117"
+    en: "Blanchard, Olivier J. and Leigh, Daniel (2013). ‘Growth Forecast Errors and Fiscal Multipliers’. American Economic Review, vol. 103, no. 3, pp. 117–120. https://doi.org/10.1257/aer.103.3.117"
+    doi: "10.1257/aer.103.3.117"
+  - cle: borghesi-2020
+    fr: "Borghesi, Simone, Franco, Chiara et Marin, Giovanni (2020). « Outward Foreign Direct Investment Patterns of Italian Firms in the European Union's Emission Trading Scheme ». Scandinavian Journal of Economics, vol. 122, n° 1, p. 219–256. https://doi.org/10.1111/sjoe.12323"
+    en: "Borghesi, Simone, Franco, Chiara and Marin, Giovanni (2020). ‘Outward Foreign Direct Investment Patterns of Italian Firms in the European Union’s Emission Trading Scheme’. Scandinavian Journal of Economics, vol. 122, no. 1, pp. 219–256. https://doi.org/10.1111/sjoe.12323"
+    doi: "10.1111/sjoe.12323"
   - cle: bunker-1985
     fr: "Bunker, Stephen G. (1985). Underdeveloping the Amazon: Extraction, Unequal Exchange, and the Failure of the Modern State. Urbana, University of Illinois Press."
     en: "Bunker, Stephen G. (1985). Underdeveloping the Amazon: Extraction, Unequal Exchange, and the Failure of the Modern State. Urbana, University of Illinois Press."
+  - cle: carton-2019
+    fr: "Carton, Wim (2019). « “Fixing” Climate Change by Mortgaging the Future: Negative Emissions, Spatiotemporal Fixes, and the Political Economy of Delay ». Antipode, vol. 51, n° 3, p. 750–769. https://doi.org/10.1111/anti.12532"
+    en: "Carton, Wim (2019). ‘“Fixing” Climate Change by Mortgaging the Future: Negative Emissions, Spatiotemporal Fixes, and the Political Economy of Delay’. Antipode, vol. 51, no. 3, pp. 750–769. https://doi.org/10.1111/anti.12532"
+    doi: "10.1111/anti.12532"
+  - cle: clark-2008
+    fr: "Clark, Brett et York, Richard (2008). « Rifts and Shifts: Getting to the Root of Environmental Crises ». Monthly Review, vol. 60, n° 6. https://doi.org/10.14452/mr-060-06-2008-10_2"
+    en: "Clark, Brett and York, Richard (2008). ‘Rifts and Shifts: Getting to the Root of Environmental Crises’. Monthly Review, vol. 60, no. 6. https://doi.org/10.14452/mr-060-06-2008-10_2"
+    doi: "10.14452/mr-060-06-2008-10_2"
+  - cle: dechezlepretre-2022
+    fr: "Dechezleprêtre, Antoine, Gennaioli, Caterina, Martin, Ralf, Muûls, Mirabelle et Stoerk, Thomas (2022). « Searching for carbon leaks in multinational companies ». Journal of Environmental Economics and Management, vol. 112, 102601. https://doi.org/10.1016/j.jeem.2021.102601"
+    en: "Dechezleprêtre, Antoine, Gennaioli, Caterina, Martin, Ralf, Muûls, Mirabelle and Stoerk, Thomas (2022). ‘Searching for carbon leaks in multinational companies’. Journal of Environmental Economics and Management, vol. 112, 102601. https://doi.org/10.1016/j.jeem.2021.102601"
+    doi: "10.1016/j.jeem.2021.102601"
   - cle: georgescu-1971
-    fr: "Georgescu-Roegen, Nicholas (1971). The Entropy Law and the Economic Process. Cambridge (MA), Harvard University Press."
-    en: "Georgescu-Roegen, Nicholas (1971). The Entropy Law and the Economic Process. Cambridge (MA), Harvard University Press."
+    fr: "Georgescu-Roegen, Nicholas (1971). The Entropy Law and the Economic Process. Cambridge (MA), Harvard University Press. https://doi.org/10.4159/harvard.9780674281653"
+    en: "Georgescu-Roegen, Nicholas (1971). The Entropy Law and the Economic Process. Cambridge (MA), Harvard University Press. https://doi.org/10.4159/harvard.9780674281653"
     doi: "10.4159/harvard.9780674281653"
   - cle: georgescu-1975
-    fr: "Georgescu-Roegen, Nicholas (1975). « Energy and Economic Myths ». Southern Economic Journal, vol. 41, n° 3, p. 347–381."
-    en: "Georgescu-Roegen, Nicholas (1975). 'Energy and Economic Myths'. Southern Economic Journal, vol. 41, no. 3, pp. 347–381."
+    fr: "Georgescu-Roegen, Nicholas (1975). « Energy and Economic Myths ». Southern Economic Journal, vol. 41, n° 3, p. 347–381. https://doi.org/10.2307/1056148"
+    en: "Georgescu-Roegen, Nicholas (1975). ‘Energy and Economic Myths’. Southern Economic Journal, vol. 41, no. 3, pp. 347–381. https://doi.org/10.2307/1056148"
     doi: "10.2307/1056148"
   - cle: georgescu-1979
-    fr: "Georgescu-Roegen, Nicholas (1979). Demain la décroissance : entropie, écologie, économie. Trad. et présentation Jacques Grinevald et Ivo Rens. Lausanne, Pierre-Marcel Favre. Rééd. augmentée : La Décroissance. Entropie – Écologie – Économie, Paris, Sang de la terre, 1995."
-    en: "Georgescu-Roegen, Nicholas (1979). Demain la décroissance : entropie, écologie, économie [Tomorrow, Degrowth: Entropy, Ecology, Economy]. Trans. and presentation Jacques Grinevald and Ivo Rens. Lausanne, Pierre-Marcel Favre. Expanded reissue: La Décroissance. Entropie – Écologie – Économie, Paris, Sang de la terre, 1995."
+    fr: "Georgescu-Roegen, Nicholas (1979). Demain la décroissance. Préface et trad. Ivo Rens et Jacques Grinevald. Paris ; Lausanne, Pierre-Marcel Favre. Nouvelle édition : La Décroissance. Entropie – Écologie – Économie, présentation et trad. Jacques Grinevald et Ivo Rens, Paris, Sang de la terre, 1995."
+    en: "Georgescu-Roegen, Nicholas (1979). Demain la décroissance [Tomorrow, Degrowth]. Preface and trans. Ivo Rens and Jacques Grinevald. Paris; Lausanne, Pierre-Marcel Favre. New edition: La Décroissance. Entropie – Écologie – Économie, presentation and trans. Jacques Grinevald and Ivo Rens, Paris, Sang de la terre, 1995."
+  - cle: hammond-2009
+    fr: "Hammond, Geoffrey P. et Winnett, Adrian B. (2009). « The Influence of Thermodynamic Ideas on Ecological Economics: An Interdisciplinary Critique ». Sustainability, vol. 1, n° 4, p. 1195–1225. https://doi.org/10.3390/su1041195"
+    en: "Hammond, Geoffrey P. and Winnett, Adrian B. (2009). ‘The Influence of Thermodynamic Ideas on Ecological Economics: An Interdisciplinary Critique’. Sustainability, vol. 1, no. 4, pp. 1195–1225. https://doi.org/10.3390/su1041195"
+    doi: "10.3390/su1041195"
+  - cle: harvey-1981
+    fr: "Harvey, David (1981). « The Spatial Fix – Hegel, von Thunen, and Marx ». Antipode, vol. 13, n° 3, p. 1–12. https://doi.org/10.1111/j.1467-8330.1981.tb00312.x"
+    en: "Harvey, David (1981). ‘The Spatial Fix – Hegel, von Thunen, and Marx’. Antipode, vol. 13, no. 3, pp. 1–12. https://doi.org/10.1111/j.1467-8330.1981.tb00312.x"
+    doi: "10.1111/j.1467-8330.1981.tb00312.x"
   - cle: harvey-1982
     fr: "Harvey, David (1982). The Limits to Capital. Oxford, Basil Blackwell."
     en: "Harvey, David (1982). The Limits to Capital. Oxford, Basil Blackwell."
   - cle: harvey-2001
-    fr: "Harvey, David (2001). « Globalization and the “spatial fix” ». Geographische Revue, vol. 3, n° 2, p. 23– 30."
-    en: "Harvey, David (2001). 'Globalization and the \"spatial fix\"'. Geographische Revue, vol. 3, no. 2, pp. 23–30."
+    fr: "Harvey, David (2001). « Globalization and the “spatial fix” ». Geographische Revue, vol. 3, n° 2, p. 23–30."
+    en: "Harvey, David (2001). ‘Globalization and the “spatial fix”’. Geographische Revue, vol. 3, no. 2, pp. 23–30."
   - cle: harvey-2003
     fr: "Harvey, David (2003). The New Imperialism. Oxford, Oxford University Press."
     en: "Harvey, David (2003). The New Imperialism. Oxford, Oxford University Press."
@@ -36,67 +66,145 @@ references:
   - cle: hornborg-2001
     fr: "Hornborg, Alf (2001). The Power of the Machine: Global Inequalities of Economy, Technology, and Environment. Walnut Creek (CA), AltaMira Press."
     en: "Hornborg, Alf (2001). The Power of the Machine: Global Inequalities of Economy, Technology, and Environment. Walnut Creek (CA), AltaMira Press."
+  - cle: jessop-2000
+    fr: "Jessop, Bob (2000). « The Crisis of the National Spatio-Temporal Fix and the Tendential Ecological Dominance of Globalizing Capitalism ». International Journal of Urban and Regional Research, vol. 24, n° 2, p. 323–360. https://doi.org/10.1111/1468-2427.00251. Cité d'après la version de l'auteur antérieure à la publication (université de Lancaster)."
+    en: "Jessop, Bob (2000). ‘The Crisis of the National Spatio-Temporal Fix and the Tendential Ecological Dominance of Globalizing Capitalism’. International Journal of Urban and Regional Research, vol. 24, no. 2, pp. 323–360. https://doi.org/10.1111/1468-2427.00251. Quoted from the author’s pre-publication version (Lancaster University)."
+    doi: "10.1111/1468-2427.00251"
+  - cle: jessop-2001
+    fr: "Jessop, Bob (2001). « Regulationist and Autopoieticist Reflections on Polanyi's Account of Market Economies and the Market Society ». New Political Economy, vol. 6, n° 2, p. 213–232. https://doi.org/10.1080/13563460120060616. Cité d'après la version de l'auteur antérieure à la publication (université de Lancaster)."
+    en: "Jessop, Bob (2001). ‘Regulationist and Autopoieticist Reflections on Polanyi’s Account of Market Economies and the Market Society’. New Political Economy, vol. 6, no. 2, pp. 213–232. https://doi.org/10.1080/13563460120060616. Quoted from the author’s pre-publication version (Lancaster University)."
+    doi: "10.1080/13563460120060616"
   - cle: jessop-2006
-    fr: "Jessop, Bob (2006). « Spatial Fixes, Temporal Fixes and Spatio-Temporal Fixes ». In Noel Castree et Derek Gregory (dir.), David Harvey: A Critical Reader, Oxford, Blackwell, p. 142–166."
-    en: "Jessop, Bob (2006). 'Spatial Fixes, Temporal Fixes and Spatio-Temporal Fixes'. In Noel Castree and Derek Gregory (eds.), David Harvey: A Critical Reader, Oxford, Blackwell, pp. 142–166."
+    fr: "Jessop, Bob (2006). « Spatial Fixes, Temporal Fixes and Spatio-Temporal Fixes ». In Noel Castree et Derek Gregory (dir.), David Harvey: A Critical Reader, Malden (MA) et Oxford, Blackwell, p. 142–166. https://doi.org/10.1002/9780470773581.ch8. Cité d'après la version de l'auteur antérieure à la publication (université de Lancaster)."
+    en: "Jessop, Bob (2006). ‘Spatial Fixes, Temporal Fixes and Spatio-Temporal Fixes’. In Noel Castree and Derek Gregory (eds.), David Harvey: A Critical Reader, Malden (MA) and Oxford, Blackwell, pp. 142–166. https://doi.org/10.1002/9780470773581.ch8. Quoted from the author’s pre-publication version (Lancaster University)."
     doi: "10.1002/9780470773581.ch8"
+  - cle: jessop-2016
+    fr: "Jessop, Bob (2016). « Territory, Politics, Governance and Multispatial Metagovernance ». Territory, Politics, Governance, vol. 4, n° 1, p. 8–32. https://doi.org/10.1080/21622671.2015.1123173"
+    en: "Jessop, Bob (2016). ‘Territory, Politics, Governance and Multispatial Metagovernance’. Territory, Politics, Governance, vol. 4, no. 1, pp. 8–32. https://doi.org/10.1080/21622671.2015.1123173"
+    doi: "10.1080/21622671.2015.1123173"
+  - cle: jessop-2019-a
+    fr: "Jessop, Bob (2019). « Valid construals and/or correct readings? On the symptomatology of crises ». In Bob Jessop et Karim Knio (dir.), The Pedagogy of Economic, Political and Social Crises: Dynamics, Construals and Lessons, Abingdon et New York, Routledge, p. 49–72. https://doi.org/10.4324/9781315161587-3"
+    en: "Jessop, Bob (2019). ‘Valid construals and/or correct readings? On the symptomatology of crises’. In Bob Jessop and Karim Knio (eds.), The Pedagogy of Economic, Political and Social Crises: Dynamics, Construals and Lessons, Abingdon and New York, Routledge, pp. 49–72. https://doi.org/10.4324/9781315161587-3"
+    doi: "10.4324/9781315161587-3"
+  - cle: jessop-2019-b
+    fr: "Jessop, Bob et Knio, Karim (2019). « Critical realism, symptomatology and the pedagogy of crisis ». In Bob Jessop et Karim Knio (dir.), The Pedagogy of Economic, Political and Social Crises: Dynamics, Construals and Lessons, Abingdon et New York, Routledge, p. 265–283. https://doi.org/10.4324/9781315161587-14"
+    en: "Jessop, Bob and Knio, Karim (2019). ‘Critical realism, symptomatology and the pedagogy of crisis’. In Bob Jessop and Karim Knio (eds.), The Pedagogy of Economic, Political and Social Crises: Dynamics, Construals and Lessons, Abingdon and New York, Routledge, pp. 265–283. https://doi.org/10.4324/9781315161587-14"
+    doi: "10.4324/9781315161587-14"
   - cle: kapp-1950
-    fr: "Kapp, K. William (1950). The Social Costs of Private Enterprise. Cambridge (MA), Harvard University Press. Éd. révisée : The Social Costs of Business Enterprise, Bombay/Londres, Asia Publishing House, 1963. Trad. fr. : Les Coûts sociaux de l’entreprise privée, trad. Blanche Bronstein-Vinaver, Paris, Les Petits Matins / Institut Veblen, 2015."
-    en: "Kapp, K. William (1950). The Social Costs of Private Enterprise. Cambridge (MA), Harvard University Press. Revised edition: The Social Costs of Business Enterprise, Bombay/London, Asia Publishing House, 1963. French trans.: Les Coûts sociaux de l'entreprise privée, trans. Blanche Bronstein-Vinaver, Paris, Les Petits Matins / Institut Veblen, 2015."
+    fr: "Kapp, K. William (1950). The Social Costs of Private Enterprise. Cambridge (MA), Harvard University Press."
+    en: "Kapp, K. William (1950). The Social Costs of Private Enterprise. Cambridge (MA), Harvard University Press."
+  - cle: kapp-1963
+    fr: "Kapp, K. William (1963). Social Costs of Business Enterprise. 2e éd., révisée et réécrite. Bombay et Londres, Asia Publishing House. Trad. fr. de l'édition de 1963 : Les Coûts sociaux dans l'économie de marché, trad. Blanche Bronstein-Vinaver, Paris, Flammarion, 1975 ; nouvelle édition sous le titre Les Coûts sociaux de l'entreprise privée, préface d'I. Sachs et J. Richard, Paris, Les Petits Matins / Institut Veblen, 2015."
+    en: "Kapp, K. William (1963). Social Costs of Business Enterprise. 2nd ed., extensively revised and rewritten. Bombay and London, Asia Publishing House. French trans. of the 1963 edition: Les Coûts sociaux dans l’économie de marché, trans. Blanche Bronstein-Vinaver, Paris, Flammarion, 1975; new edition as Les Coûts sociaux de l’entreprise privée, preface by I. Sachs and J. Richard, Paris, Les Petits Matins / Institut Veblen, 2015."
+  - cle: kim-2016
+    fr: "Kim, Rakhyun E. et van Asselt, Harro (2016). « Global governance: Problem shifting in the Anthropocene and the limits of international law ». In Elisa Morgera et Kati Kulovesi (dir.), Research Handbook on International Law and Natural Resources, Cheltenham, Edward Elgar. https://doi.org/10.4337/9781783478330.00039"
+    en: "Kim, Rakhyun E. and van Asselt, Harro (2016). ‘Global governance: Problem shifting in the Anthropocene and the limits of international law’. In Elisa Morgera and Kati Kulovesi (eds.), Research Handbook on International Law and Natural Resources, Cheltenham, Edward Elgar. https://doi.org/10.4337/9781783478330.00039"
+    doi: "10.4337/9781783478330.00039"
+  - cle: koch-2019
+    fr: "Koch, Nicolas et Basse Mama, Houdou (2019). « Does the EU Emissions Trading System induce investment leakage? Evidence from German multinational firms ». Energy Economics, vol. 81, p. 479–492. https://doi.org/10.1016/j.eneco.2019.04.018"
+    en: "Koch, Nicolas and Basse Mama, Houdou (2019). ‘Does the EU Emissions Trading System induce investment leakage? Evidence from German multinational firms’. Energy Economics, vol. 81, pp. 479–492. https://doi.org/10.1016/j.eneco.2019.04.018"
+    doi: "10.1016/j.eneco.2019.04.018"
   - cle: lalut-2025
-    fr: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs. 622 p."
-    en: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs [ANTHROPY — Order here. Debt elsewhere]. 622 pp. In French."
+    fr: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs. 630 p. ISBN 978-2-9586347-2-8. Édition anglaise : ANTHROPY – A Big History of Civilization's Hidden Costs, 2026, 644 p. ISBN 978-2-9586347-5-9."
+    en: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs. 630 pp. ISBN 978-2-9586347-2-8. English edition: ANTHROPY – A Big History of Civilization’s Hidden Costs, 2026, 644 pp. ISBN 978-2-9586347-5-9."
   - cle: lalut-2026-a
-    fr: "Lalut, Stéphane (2026a). Qu’est-ce que l’anthropie ? Principes d’une hypothèse. Anthropie Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19266862"
+    fr: "Lalut, Stéphane (2026a). Qu'est-ce que l'anthropie ? Principes d'une hypothèse. Anthropie Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19266862"
     en: "Lalut, Stéphane (2026a). What is Anthropy? Principles of a Hypothesis. Anthropy Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19431208"
-    doi: "10.5281/zenodo.19431208"
+    doi: "10.5281/zenodo.19266862"
   - cle: lalut-2026-b
-    fr: "Lalut, Stéphane (2026b). 3,3 millions d’années en un principe : l’anthropie dans la longue durée. Anthropie Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19268037"
+    fr: "Lalut, Stéphane (2026b). 3,3 millions d'années en un principe : l'anthropie dans la longue durée. Anthropie Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19268037"
     en: "Lalut, Stéphane (2026b). 3.3 million years distilled into one principle: anthropy in the longue durée. Anthropy Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19433086"
-    doi: "10.5281/zenodo.19433086"
+    doi: "10.5281/zenodo.19268037"
   - cle: lalut-2026-c
     fr: "Lalut, Stéphane (2026c). Dette publique et anthropie : qui paie vraiment le désordre ? Anthropie Working Papers, AWP-03. Zenodo. https://doi.org/10.5281/zenodo.19268769"
     en: "Lalut, Stéphane (2026c). Public Debt and Anthropy: Who Really Pays for Disorder? Anthropy Working Papers, AWP-03. Zenodo. https://doi.org/10.5281/zenodo.19434094"
-    doi: "10.5281/zenodo.19434094"
+    doi: "10.5281/zenodo.19268769"
   - cle: lalut-2026-d
     fr: "Lalut, Stéphane (2026d). Transition énergétique ou transfert entropique ? Anthropie Working Papers, AWP-04. Zenodo. https://doi.org/10.5281/zenodo.19269244"
     en: "Lalut, Stéphane (2026d). Energy Transition, or Anthropic Transfer? Anthropy Working Papers, AWP-04. Zenodo. https://doi.org/10.5281/zenodo.19439921"
-    doi: "10.5281/zenodo.19439921"
+    doi: "10.5281/zenodo.19269244"
   - cle: lalut-2026-e
     fr: "Lalut, Stéphane (2026e). Penser hors les murs : notes sur la recherche indépendante en économie. Anthropie Working Papers, AWP-05. Zenodo. https://doi.org/10.5281/zenodo.19269487"
     en: "Lalut, Stéphane (2026e). Thinking Beyond the Walls: Notes on Independent Research in Economics. Anthropy Working Papers, AWP-05. Zenodo. https://doi.org/10.5281/zenodo.19440866"
-    doi: "10.5281/zenodo.19440866"
+    doi: "10.5281/zenodo.19269487"
   - cle: lalut-2026-f
     fr: "Lalut, Stéphane (2026f). Infrastructures numériques et dette technologique : data centers, IA et déplacement du désordre. Anthropie Working Papers, AWP-06. Zenodo. https://doi.org/10.5281/zenodo.20025421"
-    en: "Lalut, Stéphane (2026f). Digital Infrastructures and Technological Debt: Data Centers, AI, and the of Disorder. Papers, AWP-06. Zenodo. https://doi.org/10.5281/zenodo.20077993"
-    doi: "10.5281/zenodo.20077993"
+    en: "Lalut, Stéphane (2026f). Digital Infrastructures and Technological Debt: Data Centers, AI, and the Displacement of Disorder. Anthropy Working Papers, AWP-06. Zenodo. https://doi.org/10.5281/zenodo.20077993"
+    doi: "10.5281/zenodo.20025421"
+  - cle: lalut-2026-g
+    fr: "Lalut, Stéphane (2026g). La réversibilité sociale comme dimension de l'inégalité : repli, mémoire institutionnelle et agenda de mesure. Anthropie Working Papers, AWP-08. Zenodo. https://doi.org/10.5281/zenodo.21506320"
+    en: "Lalut, Stéphane (2026g). Social Reversibility as a Dimension of Inequality: Fallback, Institutional Memory, and a Measurement Agenda. Anthropy Working Papers, AWP-08. Zenodo. https://doi.org/10.5281/zenodo.21507249"
+    doi: "10.5281/zenodo.21506320"
   - cle: lessenich-2016
-    fr: "Lessenich, Stephan (2016). Neben uns die Sintflut. Die Externalisierungsgesellschaft und ihr Preis. Berlin, Hanser Berlin. Trad. fr. : À côté de nous le déluge. La société d’externalisation et son prix, Montréal, Écosociété, 2019."
-    en: "Lessenich, Stephan (2016). Neben uns die Sintflut. Die Externalisierungsgesellschaft und ihr Preis. Berlin, Hanser Berlin. English trans.: Living Well at Others' Expense: The Hidden Costs of Western Prosperity, trans. Nick Somers, Cambridge, Polity, 2019."
+    fr: "Lessenich, Stephan (2016). Neben uns die Sintflut. Die Externalisierungsgesellschaft und ihr Preis. Berlin, Hanser Berlin. Trad. fr. : À côté de nous le déluge. La société d'externalisation et son prix, Montréal, Écosociété, 2019. Trad. angl. : Living Well at Others' Expense: The Hidden Costs of Western Prosperity, trad. Nick Somers, Cambridge, Polity, 2019."
+    en: "Lessenich, Stephan (2016). Neben uns die Sintflut. Die Externalisierungsgesellschaft und ihr Preis. Berlin, Hanser Berlin. English trans.: Living Well at Others’ Expense: The Hidden Costs of Western Prosperity, trans. Nick Somers, Cambridge, Polity, 2019."
   - cle: martinez-2002
     fr: "Martinez-Alier, Joan (2002). The Environmentalism of the Poor: A Study of Ecological Conflicts and Valuation. Cheltenham, Edward Elgar."
     en: "Martinez-Alier, Joan (2002). The Environmentalism of the Poor: A Study of Ecological Conflicts and Valuation. Cheltenham, Edward Elgar."
+  - cle: marx-1894
+    fr: "Marx, Karl (1894). Das Kapital, livre III, ch. 14. Trad. angl. : Capital: A Critique of Political Economy, vol. III. Cité d'après la traduction anglaise reproduite sur marxists.org (source : Institut du marxisme-léninisme, URSS, 1959 ; International Publishers, New York, s. d.)."
+    en: "Marx, Karl (1894). Capital: A Critique of Political Economy, vol. III, ch. 14. Quoted from the English translation as reproduced on marxists.org (source: Institute of Marxism-Leninism, USSR, 1959; International Publishers, New York, n.d.)."
   - cle: meadows-1972
     fr: "Meadows, Donella H., Meadows, Dennis L., Randers, Jørgen et Behrens III, William W. (1972). The Limits to Growth. New York, Universe Books."
     en: "Meadows, Donella H., Meadows, Dennis L., Randers, Jørgen and Behrens III, William W. (1972). The Limits to Growth. New York, Universe Books."
+  - cle: meadows-1992
+    fr: "Meadows, Donella H., Meadows, Dennis L. et Randers, Jørgen (1992). Beyond the Limits: Global Collapse or a Sustainable Future. Londres, Earthscan."
+    en: "Meadows, Donella H., Meadows, Dennis L. and Randers, Jørgen (1992). Beyond the Limits: Global Collapse or a Sustainable Future. London, Earthscan."
+  - cle: meyfroidt-2010
+    fr: "Meyfroidt, Patrick, Rudel, Thomas K. et Lambin, Eric F. (2010). « Forest transitions, trade, and the global displacement of land use ». Proceedings of the National Academy of Sciences, vol. 107, n° 49, p. 20917–20922. https://doi.org/10.1073/pnas.1014773107"
+    en: "Meyfroidt, Patrick, Rudel, Thomas K. and Lambin, Eric F. (2010). ‘Forest transitions, trade, and the global displacement of land use’. Proceedings of the National Academy of Sciences, vol. 107, no. 49, pp. 20917–20922. https://doi.org/10.1073/pnas.1014773107"
+    doi: "10.1073/pnas.1014773107"
+  - cle: moore-2015
+    fr: "Moore, Jason W. (2015). Capitalism in the Web of Life: Ecology and the Accumulation of Capital. Londres, Verso."
+    en: "Moore, Jason W. (2015). Capitalism in the Web of Life: Ecology and the Accumulation of Capital. London, Verso."
+  - cle: myrdal-1957
+    fr: "Myrdal, Gunnar (1957). Rich Lands and Poor: The Road to World Prosperity. New York, Harper."
+    en: "Myrdal, Gunnar (1957). Rich Lands and Poor: The Road to World Prosperity. New York, Harper."
+  - cle: naegele-2019
+    fr: "Naegele, Helene et Zaklan, Aleksandar (2019). « Does the EU ETS cause carbon leakage in European manufacturing? ». Journal of Environmental Economics and Management, vol. 93, p. 125–147. https://doi.org/10.1016/j.jeem.2018.11.004"
+    en: "Naegele, Helene and Zaklan, Aleksandar (2019). ‘Does the EU ETS cause carbon leakage in European manufacturing?’. Journal of Environmental Economics and Management, vol. 93, pp. 125–147. https://doi.org/10.1016/j.jeem.2018.11.004"
+    doi: "10.1016/j.jeem.2018.11.004"
+  - cle: oconnor-1988
+    fr: "O'Connor, James (1988). « Capitalism, nature, socialism: a theoretical introduction ». Capitalism Nature Socialism, vol. 1, n° 1, p. 11–38. https://doi.org/10.1080/10455758809358356"
+    en: "O’Connor, James (1988). ‘Capitalism, nature, socialism: a theoretical introduction’. Capitalism Nature Socialism, vol. 1, no. 1, pp. 11–38. https://doi.org/10.1080/10455758809358356"
+    doi: "10.1080/10455758809358356"
+  - cle: polanyi-1944
+    fr: "Polanyi, Karl (1944). The Great Transformation. Avant-propos de Robert M. MacIver. New York, Farrar & Rinehart. Pages citées dans cette édition, en traduction de l'auteur. 2e éd. : The Great Transformation: The Political and Economic Origins of Our Time, avant-propos de Joseph E. Stiglitz, introduction de Fred Block, Boston, Beacon Press, 2001. Trad. fr. : La Grande Transformation. Aux origines politiques et économiques de notre temps, trad. C. Malamoud [avec M. Angeno], préface de L. Dumont, Paris, Gallimard, 1983."
+    en: "Polanyi, Karl (1944). The Great Transformation. Foreword by Robert M. MacIver. New York, Farrar & Rinehart. Pages cited from this edition. 2nd edition: The Great Transformation: The Political and Economic Origins of Our Time, foreword by Joseph E. Stiglitz, introduction by Fred Block, Boston, Beacon Press, 2001."
+  - cle: ross-2021
+    fr: "Ross, Daniel (2021). « Carbon and Silicon: Contribution to an Elemental Critique of Political Economy ». In Bernard Stiegler (dir.) avec le collectif Internation, Bifurcate: 'There Is No Alternative', trad. Daniel Ross, Londres, Open Humanities Press, p. 249–277."
+    en: "Ross, Daniel (2021). ‘Carbon and Silicon: Contribution to an Elemental Critique of Political Economy’. In Bernard Stiegler (ed.) with the Internation Collective, Bifurcate: ‘There Is No Alternative’, trans. Daniel Ross, London, Open Humanities Press, pp. 249–277."
   - cle: schnaiberg-1980
     fr: "Schnaiberg, Allan (1980). The Environment: From Surplus to Scarcity. New York, Oxford University Press."
     en: "Schnaiberg, Allan (1980). The Environment: From Surplus to Scarcity. New York, Oxford University Press."
+  - cle: senat-2005
+    fr: "Sénat (2005). Rapport d'information fait au nom de la mission commune d'information sur le bilan et les conséquences de la contamination par l'amiante, par Gérard Dériot (rapporteur) et Jean-Pierre Godefroy (rapporteur adjoint), n° 37 (2005-2006), tome I. Paris, Sénat. https://www.senat.fr/rap/r05-037-1/r05-037-11.pdf"
+    en: "Sénat (2005). Rapport d’information fait au nom de la mission commune d’information sur le bilan et les conséquences de la contamination par l’amiante, by Gérard Dériot (rapporteur) and Jean-Pierre Godefroy (deputy rapporteur), no. 37 (2005–2006), vol. I. Paris, Sénat. https://www.senat.fr/rap/r05-037-1/r05-037-11.pdf"
   - cle: senge-1990
-    fr: "Senge, Peter M. (1990). The Fifth Discipline: The Art and Practice of the Learning Organization. New York, Doubleday."
-    en: "Senge, Peter M. (1990). The Fifth Discipline: The Art and Practice of the Learning Organization. New York, Doubleday."
+    fr: "Senge, Peter M. (1990). The Fifth Discipline: The Art and Practice of the Learning Organization. New York, Doubleday/Currency."
+    en: "Senge, Peter M. (1990). The Fifth Discipline: The Art and Practice of the Learning Organization. New York, Doubleday/Currency."
+  - cle: silver-2003
+    fr: "Silver, Beverly J. (2003). Forces of Labor: Workers' Movements and Globalization since 1870. Cambridge, Cambridge University Press. https://doi.org/10.1017/CBO9780511615702"
+    en: "Silver, Beverly J. (2003). Forces of Labor: Workers’ Movements and Globalization since 1870. Cambridge, Cambridge University Press. https://doi.org/10.1017/CBO9780511615702"
+    doi: "10.1017/CBO9780511615702"
   - cle: stiegler-2015-a
-    fr: "Stiegler, Bernard (2015a). La Société automatique. 1. L’avenir du travail. Paris, Fayard."
-    en: "Stiegler, Bernard (2015a). La Société automatique. 1. L'avenir du travail. Paris, Fayard. English trans.: Automatic Society, Volume 1: The Future of Work, trans. Daniel Ross, Cambridge, Polity, 2016."
+    fr: "Stiegler, Bernard (2015a). La Société automatique. 1. L'avenir du travail. Paris, Fayard."
+    en: "Stiegler, Bernard (2015a). La Société automatique. 1. L’avenir du travail. Paris, Fayard. English trans.: Automatic Society, Volume 1: The Future of Work, trans. Daniel Ross, Cambridge, Polity, 2016."
   - cle: stiegler-2015-b
-    fr: "Stiegler, Bernard (2015b). « Sortir de l’anthropocène ». Multitudes, 2015/3, n° 60, p. 137–146."
-    en: "Stiegler, Bernard (2015b). 'Sortir de l'anthropocène' ['Escaping the Anthropocene']. Multitudes, 2015/3, no. 60, pp. 137–146."
-  - cle: stiegler-2016
-    fr: "Stiegler, Bernard (2016). Dans la disruption. Comment ne pas devenir fou ? Paris, Les Liens qui libèrent."
-    en: "Stiegler, Bernard (2016). Dans la disruption. Comment ne pas devenir fou ? Paris, Les Liens qui libèrent. English trans.: The Age of Disruption: Technology and Madness in Computational Capitalism, trans. Daniel Ross, Cambridge, Polity, 2019."
+    fr: "Stiegler, Bernard (2015b). « Sortir de l'anthropocène ». Multitudes, n° 60, p. 137–146. https://doi.org/10.3917/mult.060.0137"
+    en: "Stiegler, Bernard (2015b). ‘Sortir de l’anthropocène’ [‘Escaping the Anthropocene’]. Multitudes, no. 60, pp. 137–146. https://doi.org/10.3917/mult.060.0137"
+    doi: "10.3917/mult.060.0137"
   - cle: stiegler-2018
     fr: "Stiegler, Bernard (2018). The Neganthropocene. Trad. et éd. Daniel Ross. Londres, Open Humanities Press."
     en: "Stiegler, Bernard (2018). The Neganthropocene. Trans. and ed. Daniel Ross. London, Open Humanities Press."
   - cle: stiegler-2020
-    fr: "Stiegler, Bernard et Collectif Internation (2020). Bifurquer. « Il n’y a pas d’alternative ». Paris, Les Liens qui libèrent."
-    en: "Stiegler, Bernard and the Internation Collective (2020). Bifurquer. « Il n'y a pas d'alternative ». Paris, Les Liens qui libèrent. English trans.: Bifurcate: 'There Is No Alternative', trans. Daniel Ross, London, Open Humanities Press, 2021."
+    fr: "Stiegler, Bernard (dir.) et collectif Internation (2020). Bifurquer. « Il n'y a pas d'alternative ». Paris, Les Liens qui libèrent. Trad. angl. : Bifurcate: 'There Is No Alternative', trad. Daniel Ross, Londres, Open Humanities Press, 2021."
+    en: "Stiegler, Bernard (ed.) and the Internation Collective (2020). Bifurquer. « Il n’y a pas d’alternative ». Paris, Les Liens qui libèrent. English trans.: Bifurcate: ‘There Is No Alternative’, trans. Daniel Ross, London, Open Humanities Press, 2021."
+  - cle: verde-2020
+    fr: "Verde, Stefano F. (2020). « The Impact of the EU Emissions Trading System on Competitiveness and Carbon Leakage: The Econometric Evidence ». Journal of Economic Surveys, vol. 34, n° 2, p. 320–343. https://doi.org/10.1111/joes.12356"
+    en: "Verde, Stefano F. (2020). ‘The Impact of the EU Emissions Trading System on Competitiveness and Carbon Leakage: The Econometric Evidence’. Journal of Economic Surveys, vol. 34, no. 2, pp. 320–343. https://doi.org/10.1111/joes.12356"
+    doi: "10.1111/joes.12356"
+  - cle: wood-2024
+    fr: "Wood Hansen, Oskar et van den Bergh, Jeroen C. J. M. (2024). « Environmental problem shifting from climate change mitigation: A mapping review ». PNAS Nexus, vol. 3, n° 1, pgad448 (mise en ligne le 19 décembre 2023). https://doi.org/10.1093/pnasnexus/pgad448"
+    en: "Wood Hansen, Oskar and van den Bergh, Jeroen C. J. M. (2024). ‘Environmental problem shifting from climate change mitigation: A mapping review’. PNAS Nexus, vol. 3, no. 1, pgad448 (first published online 19 December 2023). https://doi.org/10.1093/pnasnexus/pgad448"
+    doi: "10.1093/pnasnexus/pgad448"

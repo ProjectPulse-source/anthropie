@@ -1,5 +1,32 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-03 — AWP-04 version 2 publiée sur Zenodo (FR 10.5281/zenodo.24768004, EN 24768021) ; site aligné ; Wikidata à jour
+
+- Nouveau titre : « Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? » (EN
+  « Energy Transition: Do Environmental Gains Hold Across System Boundaries? ») ; concepts 19269243 / 19439920 inchangés.
+  Dépôt : `WORKING PAPERS/AWP-04/REVISION_V2/10_DEPOT_V2/`.
+- Fiches `/awp/awp-04/` FR/EN réécrites sur la v2 (titre, description, FAQ, mots-clés et JEL du papier, DOI, PDF,
+  traduction) : effet de périmètre distingué du transfert, deux périodes carbone, deux millésimes matières, objectif
+  légal de productivité des matières (article 74, exemple fictif), quatre dimensions de Cigéo, tableau « ce que le papier
+  établit ». Ancres publiées gardées ; trois ancres nouvelles (`#deux-comptabilites-matieres`, `#objectif-legal-matieres`,
+  `#ce-que-le-papier-etablit`).
+- Bibliographie `data/bibliographies/awp-04.yaml` : 35 références, 11 DOI, lues dans les sources gelées FR et EN (l'extracteur
+  PDF fondait Wiedmann dans Smil et perdait 7 entrées sur ce PDF).
+- Pages qui portaient la lecture de mars 2026, alignées : effet rebond (FR, EN : le rebond est une charge engendrée, non un
+  effet boomerang ; ancre `#la-lecture-anthropique-un-effet-boomerang` gardée), découplage (FR, EN ; instantanés de
+  relecture refaits), page de la boucle (FAQ, paragraphe de la spirale) et exemple « Environnement » : E1 recodé
+  « hypothèse » dans `exemples.py` (AWP-07/REVISION_V2/21_MAQUETTE_SITE), quatre figures régénérées, textes et alt ; contrôle indépendant : sur téléphone, la marque « ? » de E1 couvrait le départ du brin spatial, déplacée en haut à gauche (`spirale.py`), seules les quatre figures énergie changent.
+- `works.yaml` (v1_29), `llms.txt`, `zenodo_audit_complet.py`, `awp_short_titles.yaml` ; historique des dates de fond
+  complété (effet rebond, découplage : 30/11 ; boucle : 29/11).
+- Contrôles : build, `typo_build` 0, `check-all --ci` 0, `check-dates-build` 0, `audit-liens-build` 0 critique,
+  `check-rendu-ressources` 0, `check-relecture` 0, audit Zenodo 0 bloquant sur 19, parité Wikidata OK.
+- Wikidata : lot `Wikidata/Import_Wikidata_Laura_2026-12-03_AWP-04_v2/` (libellés v2, titres v1 en alias, descriptions,
+  deux P953), lu sans écriture par QuickStatements (OK, 11 commandes), exécuté par Laura le 03/12 et relu : `lire_item.py`
+  sortie 0 (révision 2577209190 ; sortie 1 avant le lot), parité Wikidata OK.
+- Bibliographie du site d'AWP-07 (`data/bibliographies/awp-07.yaml`) : décrivait encore la v1 (non refaite au dépôt du
+  29/11) ; reconstruite depuis les sources v2 (57 références, 33 DOI ; quatre DOI décidés le 20/11, mêmes œuvres relues).
+- ORCID : mis à jour seul par DataCite ; dans le groupe français, la version affichée est celle de la v1 (« préférée » à
+  changer, geste de l'auteur).
 ## 2026-12-02 — Relectures ciblées : lot clos ; suivi du projet de loi de finances confié à `/suivi-plf-2027`
 
 - **Clos le 02/12** (décision de l'auteur) : 27 pages relues, publiées et attestées depuis le 29/11 ; séances du Sénat

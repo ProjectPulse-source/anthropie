@@ -1,83 +1,122 @@
-# Bibliographie de AWP-04 (PDF servis par Zenodo, version en cours, FR et EN), produite par
-# 06_PROMOTION/WIKIDATA_GRAPHE_DIFFUSION_2026-11-20/BIBLIOGRAPHIES/ecrire.py : DOI cités par la référence, ou
-# vérifiés chez Crossref et relus (décisions_<awp>.json). Alimente citation_reference et le JSON-LD « citation »
-# de la fiche (layouts/partials/head.html) et les liens « cites » du dépôt Zenodo.
+# Bibliographie de AWP-04, version 2 (publiée le 03/12/2026, FR 10.5281/zenodo.24768004, EN 24768021), lue dans les
+# sources gelées du papier (WORKING PAPERS/AWP-04/REVISION_V2/07_V2/AWP-04_{FR,EN}_v2_source.md), texte même des PDF
+# servis. L'extracteur PDF de 06_PROMOTION/WIKIDATA_GRAPHE_DIFFUSION_2026-11-20/BIBLIOGRAPHIES/ fondait une entrée
+# dans une autre sur ce PDF : non employé ici. DOI : cités par la référence ; Smil 2017 : décision relue le 20/11.
+# Alimente citation_reference et le JSON-LD « citation » de la fiche (layouts/partials/head.html).
 references:
   - cle: amnesty-2016
-    fr: "Amnesty International (2016). « This is What We Die For » : les violations des droits humains en République démocratique du Congo alimentent le commerce mondial du cobalt. Londres, Amnesty International."
-    en: "Amnesty International (2016). “This Is What We Die For”: Human Rights Abuses in the Democratic Republic of the Congo Power the Global Trade in Cobalt. London: Amnesty International."
-  - cle: andra-2025
-    fr: "Andra (Agence nationale pour la gestion des déchets radioactifs) (2025). « Mise à jour de l'évaluation du chiffrage de Cigéo ». Rapport remis au ministre de l'Industrie et de l'Énergie, 12 mai 2025."
-    en: "Andra (Agence nationale pour la gestion des déchets radioactifs) (2025). Mise à jour de l’évaluation du chiffrage de Cigéo [Update of the Cost Assessment of the Cigéo Project]. Report submitted to the Minister for Industry and Energy, 12 May 2025."
+    fr: "Amnesty International (2016). « This Is What We Die For » : les violations des droits humains en République démocratique du Congo alimentent le commerce mondial du cobalt. Londres, Amnesty International."
+    en: "Amnesty International (2016). “This Is What We Die For”: Human Rights Abuses in the Democratic Republic of the Congo Power the Global Trade in Cobalt. London, Amnesty International."
+  - cle: andra-sd
+    fr: "Andra (Agence nationale pour la gestion des déchets radioactifs) (s. d.). « Stockage profond ». https://www.andra.fr/les-solutions-de-gestion/stockage-profond. Consulté le 2 décembre 2026."
+    en: "Andra (Agence nationale pour la gestion des déchets radioactifs, French national radioactive waste management agency) (n.d.). “Stockage profond” [Deep disposal]. https://www.andra.fr/les-solutions-de-gestion/stockage-profond. Accessed 2 December 2026."
+  - cle: arrete-2026
+    fr: "Arrêté du 30 mars 2026 relatif aux coûts afférents à la mise en œuvre de la gestion à long terme des déchets radioactifs de haute activité et de moyenne activité à vie longue par stockage en couche géologique profonde (projet Cigéo). Journal officiel, n° 0078, 1er avril 2026. NOR ECOR2530270A. https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053743160"
+    en: "Arrêté du 30 mars 2026 relatif aux coûts afférents à la mise en œuvre de la gestion à long terme des déchets radioactifs de haute activité et de moyenne activité à vie longue par stockage en couche géologique profonde (projet Cigéo) [Order of 30 March 2026 on the costs of implementing the long-term management of high-level and intermediate-level long-lived radioactive waste by deep geological disposal (Cigéo project)]. Journal officiel, no. 0078, 1 April 2026. NOR ECOR2530270A. https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053743160"
   - cle: bihouix-2014
     fr: "Bihouix, Philippe (2014). L'Âge des low tech. Vers une civilisation techniquement soutenable. Paris, Seuil."
-    en: "Bihouix, Philippe (2014). L’Âge des low tech. Vers une civilisation techniquement soutenable. Paris: Seuil. English edition: The Age of Low Tech: Towards a Technologically Sustainable Civilization, Bristol University Press, 2020."
+    en: "Bihouix, Philippe (2014). L’Âge des low tech. Vers une civilisation techniquement soutenable. Paris, Seuil."
   - cle: brockway-2021
-    fr: "Brockway, Paul E., Sorrell, Steve, Semieniuk, Gregor, Heun, Matthew K. et Court, Victor (2021). « Energy efficiency and economy-wide rebound effects: A review of the evidence and its implications ». Renewable and Sustainable Energy Reviews, vol. 141, 110781. DOI : 10.1016/j.rser.2021.110781."
-    en: "Brockway, Paul E., Sorrell, Steve, Semieniuk, Gregor, Heun, Matthew K., and Court, Victor (2021). 10.1016/j.rser.2021.110781."
+    fr: "Brockway, Paul E., Sorrell, Steve, Semieniuk, Gregor, Heun, Matthew Kuperus et Court, Victor (2021). « Energy efficiency and economy-wide rebound effects: A review of the evidence and its implications ». Renewable and Sustainable Energy Reviews, vol. 141, 110781. https://doi.org/10.1016/j.rser.2021.110781"
+    en: "Brockway, Paul E., Sorrell, Steve, Semieniuk, Gregor, Heun, Matthew Kuperus and Court, Victor (2021). “Energy efficiency and economy-wide rebound effects: A review of the evidence and its implications”. Renewable and Sustainable Energy Reviews, vol. 141, 110781. https://doi.org/10.1016/j.rser.2021.110781"
     doi: "10.1016/j.rser.2021.110781"
   - cle: callon-2001
     fr: "Callon, Michel, Lascoumes, Pierre et Barthe, Yannick (2001). Agir dans un monde incertain. Essai sur la démocratie technique. Paris, Seuil."
-    en: "Callon, Michel, Lascoumes, Pierre, and Barthe, Yannick (2001). Agir dans un monde incertain. Essai sur la démocratie technique. Paris: Seuil. English edition: Acting in an Uncertain World: An Essay on Technical Democracy, MIT Press, 2009."
-  - cle: crutzen-2000
-    fr: "Crutzen, Paul J. et Stoermer, Eugene F. (2000). « The \"Anthropocene\" ». Global Change Newsletter, n° 41, p. 17-18."
-    en: "Crutzen, Paul J., and Stoermer, Eugene F. (2000). “The ‘Anthropocene’”. Global Change Newsletter, no. 41, pp. 17–18."
-  - cle: commission-2023
-    fr: "Commission européenne (2023). Règlement (UE) 2023/956 du 10 mai 2023 établissant un mécanisme d'ajustement carbone aux frontières. Journal officiel de l'Union européenne, L 130."
-    en: "European Commission (2023). Regulation (EU) 2023/956 of 10 May 2023 establishing a Carbon Border Adjustment Mechanism. Official Journal of the European Union, L 130."
+    en: "Callon, Michel, Lascoumes, Pierre and Barthe, Yannick (2001). Agir dans un monde incertain. Essai sur la démocratie technique. Paris, Seuil."
+  - cle: clark-2008
+    fr: "Clark, Brett et York, Richard (2008). « Rifts and Shifts: Getting to the Root of Environmental Crises ». Monthly Review, vol. 60, n° 6. https://doi.org/10.14452/mr-060-06-2008-10_2"
+    en: "Clark, Brett and York, Richard (2008). “Rifts and Shifts: Getting to the Root of Environmental Crises”. Monthly Review, vol. 60, no. 6. https://doi.org/10.14452/mr-060-06-2008-10_2"
+    doi: "10.14452/mr-060-06-2008-10_2"
+  - cle: code-2026
+    fr: "Code de l'environnement, articles L. 222-1 B, L. 594-1 et L. 594-2 (version en vigueur au 1er décembre 2026). Légifrance."
+    en: "Code de l’environnement [Environment Code], Articles L. 222-1 B, L. 594-1 and L. 594-2 (version in force on 1 December 2026). Légifrance."
+  - cle: eurostat-2026
+    fr: "Eurostat (2026). Comptes de flux de matières (env_ac_mfa) et empreinte matières (env_ac_rme), France, 2010-2023. Extraction du 30 novembre 2026. https://ec.europa.eu/eurostat/databrowser/view/env_ac_rme/default/table"
+    en: "Eurostat (2026). Material flow accounts (env_ac_mfa) and material footprint (env_ac_rme), France, 2010–2023. Extracted 30 November 2026. https://ec.europa.eu/eurostat/databrowser/view/env_ac_rme/default/table"
+  - cle: eurostat-sd
+    fr: "Eurostat (s. d.). « Glossary: Resource productivity » et « Material flow accounts and resource productivity », Statistics Explained, consultés le 1er décembre 2026 ; « Material flow accounts (env_ac_mfa) », métadonnées de référence, consultées le 2 décembre 2026. https://ec.europa.eu/eurostat/cache/metadata/en/env_ac_mfa_sims.htm"
+    en: "Eurostat (n.d.). “Glossary: Resource productivity” and “Material flow accounts and resource productivity”, Statistics Explained, accessed 1 December 2026; “Material flow accounts (env_ac_mfa)”, reference metadata, accessed 2 December 2026. https://ec.europa.eu/eurostat/cache/metadata/en/env_ac_mfa_sims.htm"
   - cle: fressoz-2024
     fr: "Fressoz, Jean-Baptiste (2024). Sans transition : une nouvelle histoire de l'énergie. Paris, Seuil."
-    en: "Fressoz, Jean-Baptiste (2024). Sans transition : une nouvelle histoire de l’énergie. Paris: Seuil. English edition: More and More and More: An All-Consuming History of Energy, London: Allen Lane / Penguin, 2024."
-  - cle: ghg-2004
-    fr: "GHG Protocol (2004, révisé 2015). A Corporate Accounting and Reporting Standard. World Resources Institute et World Business Council for Sustainable Development."
-    en: "GHG Protocol (2004, revised 2015). A Corporate Accounting and Reporting Standard. World Resources Institute and World Business Council for Sustainable Development."
-  - cle: gorz-2008
-    fr: "Gorz, André (2008). Écologica. Paris, Galilée."
-    en: "Gorz, André (2008). Écologica. Paris: Galilée. English edition: Ecologica, Seagull Books, 2010."
-  - cle: hickel-2020
-    fr: "Hickel, Jason et Kallis, Giorgos (2020). « Is Green Growth Possible? ». New Political Economy, vol. 25, n° 4, p. 469-486. DOI : 10.1080/13563467.2019.1598964."
-    en: "Hickel, Jason, and Kallis, Giorgos (2020). “Is Green Growth Possible?”. New Political Economy, vol. 25, no. 4, pp. 469–486. DOI: 10.1080/13563467.2019.1598964."
-    doi: "10.1080/13563467.2019.1598964"
-  - cle: aie-2023
-    fr: "IEA (International Energy Agency) (2023). Critical Minerals Market Review 2023. Paris, IEA."
-    en: "IEA (International Energy Agency) (2023). Critical Minerals Market Review 2023. Paris: IEA."
-  - cle: aie-2025
-    fr: "IEA (International Energy Agency) (2025). Energy and AI. Paris, IEA."
-    en: "IEA (International Energy Agency) (2025). Energy and AI. Paris: IEA."
-  - cle: ipcc-2022
-    fr: "IPCC (2022). Climate Change 2022: Mitigation of Climate Change. Contribution of Working Group III to the Sixth Assessment Report. Cambridge, Cambridge University Press."
-    en: "IPCC (2022). Climate Change 2022: Mitigation of Climate Change. Cont Cambridge University Press."
+    en: "Fressoz, Jean-Baptiste (2024). Sans transition : une nouvelle histoire de l’énergie. Paris, Seuil."
+  - cle: aie-2023-a
+    fr: "IEA (International Energy Agency) (2023a). Critical Minerals Market Review 2023. Paris, IEA."
+    en: "IEA (International Energy Agency) (2023a). Critical Minerals Market Review 2023. Paris, IEA."
+  - cle: aie-2023-b
+    fr: "IEA (International Energy Agency) (2023b). Energy Technology Perspectives 2023. Paris, IEA."
+    en: "IEA (International Energy Agency) (2023b). Energy Technology Perspectives 2023. Paris, IEA."
+  - cle: aie-2026
+    fr: "IEA (International Energy Agency) (2026). Key Questions on Energy and AI. Paris, IEA."
+    en: "IEA (International Energy Agency) (2026). Key Questions on Energy and AI. Paris, IEA."
+  - cle: insee-2026-a
+    fr: "Insee (2026a). « Émissions de gaz à effet de serre et empreinte carbone de la France en 2025 ». Insee Première, n° 2130, 13 octobre 2026, et fichier de données (figures 1 et 3, tableau complémentaire 2). https://www.insee.fr/fr/statistiques/9074153"
+    en: "Insee (2026a). “Émissions de gaz à effet de serre et empreinte carbone de la France en 2025” [Greenhouse gas emissions and carbon footprint of France in 2025]. Insee Première, no. 2130, 13 October 2026, and data file (figures 1 and 3, supplementary table 2). https://www.insee.fr/fr/statistiques/9074153"
+  - cle: insee-2026-b
+    fr: "Insee (2026b). « Entre 2010 et 2025, demande finale intérieure en hausse mais empreinte carbone en baisse, principalement grâce à la décarbonation des produits ». Insee Analyses, n° 126, 13 octobre 2026. https://www.insee.fr/fr/statistiques/9070970"
+    en: "Insee (2026b). “Entre 2010 et 2025, demande finale intérieure en hausse mais empreinte carbone en baisse, principalement grâce à la décarbonation des produits” [Between 2010 and 2025, final domestic demand up but carbon footprint down, mainly thanks to the decarbonisation of products]. Insee Analyses, no. 126, 13 October 2026. https://www.insee.fr/fr/statistiques/9070970"
+  - cle: insee-2026-c
+    fr: "Insee (2026c). Indicateurs pour le suivi national des objectifs de développement durable, objectif 12, indicateurs 12.i1 « Consommation intérieure de matières » et 12.i2 « Empreinte matières », tableaux (parus le 27 mai 2026) et métadonnées (janvier 2026). https://www.insee.fr/fr/statistiques/4997335?sommaire=2654964. Consulté le 1er décembre 2026."
+    en: "Insee (2026c). Indicateurs pour le suivi national des objectifs de développement durable [Indicators for the national monitoring of the Sustainable Development Goals], goal 12, indicators 12.i1 “Consommation intérieure de matières” [Domestic material consumption] and 12.i2 “Empreinte matières” [Material footprint], tables (released 27 May 2026) and metadata (January 2026). https://www.insee.fr/fr/statistiques/4997335?sommaire=2654964. Accessed 1 December 2026."
   - cle: jackson-2017
     fr: "Jackson, Tim (2017). Prosperity Without Growth. Foundations for the Economy of Tomorrow, 2e éd. Londres, Routledge."
-    en: "Jackson, Tim (2017). Prosperity Without Growth: Foundations for the Economy of Tomorrow, 2nd edn. London: Routledge."
+    en: "Jackson, Tim (2017). Prosperity Without Growth. Foundations for the Economy of Tomorrow, 2nd ed. London, Routledge."
   - cle: jevons-1865
     fr: "Jevons, William Stanley (1865). The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines. Londres, Macmillan."
-    en: "Jevons, William Stanley (1865). The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines. London: Macmillan."
+    en: "Jevons, William Stanley (1865). The Coal Question: An Inquiry Concerning the Progress of the Nation, and the Probable Exhaustion of Our Coal-Mines. London, Macmillan."
   - cle: lalut-2025
-    fr: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs. 606 p."
-    en: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs [ANTHROPY — Order here. Debt elsewhere]. 606 pp. In French."
+    fr: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs. 630 p. ISBN 978-2-9586347-2-8. Édition anglaise : ANTHROPY – A Big History of Civilization's Hidden Costs, 2026, 644 p. ISBN 978-2-9586347-5-9."
+    en: "Lalut, Stéphane (2025). ANTHROPIE — Ordre ici. Dette ailleurs. 630 pp. ISBN 978-2-9586347-2-8. English edition: ANTHROPY – A Big History of Civilization’s Hidden Costs, 2026, 644 pp. ISBN 978-2-9586347-5-9."
   - cle: lalut-2026-a
-    fr: "Lalut, Stéphane (2026a). « Qu'est-ce que l'anthropie ? Principes d'une hypothèse ». Anthropie Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19266862"
-    en: "Lalut, Stéphane (2026a). “What Is Anthropy? Principles of a Hypothesis”. Anthropy Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19266862"
+    fr: "Lalut, Stéphane (2026a). Qu'est-ce que l'anthropie ? Principes d'une hypothèse. Anthropie Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19266862"
+    en: "Lalut, Stéphane (2026a). What is Anthropy? Principles of a Hypothesis. Anthropy Working Papers, AWP-01. Zenodo. https://doi.org/10.5281/zenodo.19431208"
     doi: "10.5281/zenodo.19266862"
   - cle: lalut-2026-b
-    fr: "Lalut, Stéphane (2026b). « 3,3 millions d'années en un principe : l'anthropie dans la longue durée ». Anthropie Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19268037"
-    en: "Lalut, Stéphane (2026b). “3.3 Million Years in a Single Principle: Anthropy in the Long Duration”. Anthropy Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19268037"
+    fr: "Lalut, Stéphane (2026b). 3,3 millions d'années en un principe : l'anthropie dans la longue durée. Anthropie Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19268037"
+    en: "Lalut, Stéphane (2026b). 3.3 million years distilled into one principle: anthropy in the longue durée. Anthropy Working Papers, AWP-02. Zenodo. https://doi.org/10.5281/zenodo.19433086"
     doi: "10.5281/zenodo.19268037"
   - cle: lalut-2026-c
-    fr: "Lalut, Stéphane (2026c). « Dette publique et anthropie : qui paie vraiment le désordre ? ». Anthropie Working Pa-pers, AWP-03. Zenodo. https://doi.org/10.5281/zenodo.19268769"
-    en: "Lalut, Stéphane (2026c). “Public Debt and Anthropy: Who Really Pays for Disorder?”. Anthropy Working Papers, AWP-03. Zenodo. https://doi.org/10.5281/zenodo.19268769"
+    fr: "Lalut, Stéphane (2026c). Dette publique et anthropie : qui paie vraiment le désordre ? Anthropie Working Papers, AWP-03. Zenodo. https://doi.org/10.5281/zenodo.19268769"
+    en: "Lalut, Stéphane (2026c). Public Debt and Anthropy: Who Really Pays for Disorder? Anthropy Working Papers, AWP-03. Zenodo. https://doi.org/10.5281/zenodo.19434094"
     doi: "10.5281/zenodo.19268769"
+  - cle: lalut-2026-d
+    fr: "Lalut, Stéphane (2026d). Infrastructures numériques et dette technologique : data centers, IA et déplacement du désordre. Anthropie Working Papers, AWP-06. Zenodo. https://doi.org/10.5281/zenodo.20025421"
+    en: "Lalut, Stéphane (2026d). Digital Infrastructures and Technological Debt: Data Centers, AI, and the Displacement of Disorder. Anthropy Working Papers, AWP-06. Zenodo. https://doi.org/10.5281/zenodo.20077993"
+    doi: "10.5281/zenodo.20025421"
+  - cle: lalut-2026-e
+    fr: "Lalut, Stéphane (2026e). La boucle anthropique : déplacement, saturation, retour — formaliser un mécanisme, de Kapp à Stiegler. Anthropie Working Papers, AWP-07, version 2. Zenodo. https://doi.org/10.5281/zenodo.24650321"
+    en: "Lalut, Stéphane (2026e). The Anthropic Loop: Displacement, Saturation, Return — Formalizing a Mechanism, from Kapp to Stiegler. Anthropy Working Papers, AWP-07, version 2. Zenodo. https://doi.org/10.5281/zenodo.24650322"
+    doi: "10.5281/zenodo.24650321"
   - cle: latouche-2006
     fr: "Latouche, Serge (2006). Le Pari de la décroissance. Paris, Fayard."
-    en: "Latouche, Serge (2006). Le Pari de la décroissance. Paris: Fayard."
+    en: "Latouche, Serge (2006). Le Pari de la décroissance. Paris, Fayard."
+  - cle: loi-2015
+    fr: "Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte, article 74. Journal officiel, 18 août 2015. https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031048033"
+    en: "Loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte [Law no. 2015-992 of 17 August 2015 on the energy transition for green growth], Article 74. Journal officiel, 18 August 2015. https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000031048033"
   - cle: moore-2015
     fr: "Moore, Jason W. (2015). Capitalism in the Web of Life. Ecology and the Accumulation of Capital. Londres, Verso."
-    en: "Moore, Jason W. (2015). Capitalism in the Web of Life: Ecology and the Accumulation of Capital. London: Verso."
-  - cle: sdes-2024
-    fr: "SDES (Service des données et études statistiques) (2024). « L'empreinte carbone de la France de 1990 à 2023 ». Paris, Ministère de la Transition écologique."
-    en: "SDES (Service des données et études statistiques) (2024). L’empreinte carbone de la France de 1990 à 2023 [The Carbon Footprint of France, 1990–2023]. Paris: Ministry of Ecological Transition."
+    en: "Moore, Jason W. (2015). Capitalism in the Web of Life. Ecology and the Accumulation of Capital. London, Verso."
+  - cle: peters-2011
+    fr: "Peters, Glen P., Minx, Jan C., Weber, Christopher L. et Edenhofer, Ottmar (2011). « Growth in emission transfers via international trade from 1990 to 2008 ». Proceedings of the National Academy of Sciences, vol. 108, n° 21, p. 8903-8908. https://doi.org/10.1073/pnas.1006388108"
+    en: "Peters, Glen P., Minx, Jan C., Weber, Christopher L. and Edenhofer, Ottmar (2011). “Growth in emission transfers via international trade from 1990 to 2008”. Proceedings of the National Academy of Sciences, vol. 108, no. 21, pp. 8903–8908. https://doi.org/10.1073/pnas.1006388108"
+    doi: "10.1073/pnas.1006388108"
+  - cle: reglement-2023
+    fr: "Règlement (UE) 2023/956 du Parlement européen et du Conseil du 10 mai 2023 établissant un mécanisme d'ajustement carbone aux frontières. Journal officiel de l'Union européenne, L 130."
+    en: "Regulation (EU) 2023/956 of the European Parliament and of the Council of 10 May 2023 establishing a carbon border adjustment mechanism. Official Journal of the European Union, L 130."
+  - cle: sdes-2026
+    fr: "SDES (Service des données et études statistiques) (2026). « L'empreinte matières de la France en 2023 : un indicateur de notre consommation effective de matières premières », dossier « Matières mobilisées par l'économie française », publié le 8 juin 2026. https://www.statistiques.developpement-durable.gouv.fr/matieres-mobilisees-par-leconomie-francaise"
+    en: "SDES (Service des données et études statistiques, statistical office of the French ministry for the ecological transition) (2026). “L’empreinte matières de la France en 2023 : un indicateur de notre consommation effective de matières premières” [France’s material footprint in 2023: an indicator of our actual consumption of raw materials], in the report collection “Matières mobilisées par l’économie française”, published 8 June 2026. https://www.statistiques.developpement-durable.gouv.fr/matieres-mobilisees-par-leconomie-francaise"
   - cle: smil-2017
     fr: "Smil, Vaclav (2017). Energy and Civilization: A History. Cambridge (MA), MIT Press."
-    en: "Smil, Vaclav (2017). Energy and Civilization: A History. Cambridge, MA: MIT Press."
+    en: "Smil, Vaclav (2017). Energy and Civilization: A History. Cambridge (MA), MIT Press."
     doi: "10.7551/mitpress/9780262035774.001.0001"
+  - cle: wiedmann-2015
+    fr: "Wiedmann, Thomas O., Schandl, Heinz, Lenzen, Manfred, Moran, Daniel, Suh, Sangwon, West, James et Kanemoto, Keiichiro (2015). « The material footprint of nations ». Proceedings of the National Academy of Sciences, vol. 112, n° 20, p. 6271-6276 (mis en ligne en 2013). https://doi.org/10.1073/pnas.1220362110"
+    en: "Wiedmann, Thomas O., Schandl, Heinz, Lenzen, Manfred, Moran, Daniel, Suh, Sangwon, West, James and Kanemoto, Keiichiro (2015). “The material footprint of nations”. Proceedings of the National Academy of Sciences, vol. 112, no. 20, pp. 6271–6276 (published online 2013). https://doi.org/10.1073/pnas.1220362110"
+    doi: "10.1073/pnas.1220362110"
+  - cle: wood-2024
+    fr: "Wood Hansen, Oskar et van den Bergh, Jeroen C. J. M. (2024). « Environmental problem shifting from climate change mitigation: A mapping review ». PNAS Nexus, vol. 3, n° 1, pgad448 (mis en ligne le 19 décembre 2023). https://doi.org/10.1093/pnasnexus/pgad448"
+    en: "Wood Hansen, Oskar and van den Bergh, Jeroen C. J. M. (2024). “Environmental problem shifting from climate change mitigation: A mapping review”. PNAS Nexus, vol. 3, no. 1, pgad448 (published online 19 December 2023). https://doi.org/10.1093/pnasnexus/pgad448"
+    doi: "10.1093/pnasnexus/pgad448"
+  - cle: wri-2011
+    fr: "WRI et WBCSD (World Resources Institute et World Business Council for Sustainable Development) (2011). Corporate Value Chain (Scope 3) Accounting and Reporting Standard. Washington et Genève, WRI et WBCSD."
+    en: "WRI and WBCSD (World Resources Institute and World Business Council for Sustainable Development) (2011). Corporate Value Chain (Scope 3) Accounting and Reporting Standard. Washington and Geneva, WRI and WBCSD."

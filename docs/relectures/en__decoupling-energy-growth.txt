@@ -1,9 +1,10 @@
-# relu le 2026-12-01 ; texte servi de /en/decoupling-energy-growth/ ; empreinte 7e3b4efdd28960b0 (246 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /en/decoupling-energy-growth/ ; empreinte 288a16f7c89d01a9 (246 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is the world economy decoupling from energy?
+By Stéphane Lalut, economist and independent researcher.
 For each unit of output, measured by GDP at purchasing power parity, the world economy uses less energy: 28.5% less in 2024 than in 2000.
 But over the same period, that GDP rose by 121%, and energy consumption by 58%: the decoupling is relative, not absolute.
-Page updated 1 December 2026
+Page updated 3 December 2026
 +58% in world primary energy consumption from 2000 to 2024 according to the EIA, with GDP up 121% at purchasing power parity in constant prices: the decoupling is relative, not absolute.
 −28.5% in world energy intensity (energy used per unit of GDP) from 2000 to 2024, with GDP at purchasing power parity in constant prices, according to the EIA.
 −18% in primary energy consumption within the EU-27 from 2000 to 2024 according to the EIA (−15% according to Eurostat), with GDP up 43% at purchasing power parity in constant prices.
@@ -126,7 +127,7 @@ A world aggregate.
 It adds up very different regional trajectories, which this page does not detail.
 A reading by the author, not tested here.
 The rebound effect refers to the extra consumption that erodes an efficiency gain.
-In the working paper AWP-04, the economist Stéphane Lalut places it among the transfer mechanisms of the energy transition.
+In the working paper AWP-04, the economist Stéphane Lalut classes it, since version 2 (December 2026), among the burdens that an efficiency gain generates, not among transfers.
 The world figures on this page describe relative decoupling; they do not measure a rebound and do not demonstrate that reading.
 To take the question further
 ANTHROPY – A Big History of Civilization’s Hidden Costs
@@ -244,4 +245,3 @@ The intensity effect combines efficiency, economic structure and the effect of t
 Accounting decomposition (Divisia index, GDP at purchasing power parity): its terms measure neither causes nor what would have been consumed without the fall in intensity.
 Effects rounded to one decimal place: their sum may differ from the total by 0.1 points.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/decoupling-energy-growth/
-By Stéphane Lalut, economist and independent researcher.
