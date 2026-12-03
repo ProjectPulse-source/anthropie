@@ -8,7 +8,7 @@
 {{- /* Titre complet (H1 court + sous-titre) pour <title>, citation_title et JSON-LD headline, aligné sur Zenodo. Le H1 visible reste court. AWP sans subtitle et autres pages : inchangés. */ -}}
 {{- $fullTitle := .Title -}}
 {{- if and (eq .Type "awp") .Params.subtitle -}}{{- $fullTitle = printf "%s%s%s" .Title (cond (eq .Lang "en") ": " " : ") .Params.subtitle -}}{{- end -}}
-<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $fullTitle }} — {{ .Site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}{{ .Params.titre_balise | default .Site.Title }}{{ else }}{{ $fullTitle }} — {{ .Site.Title }}{{ end }}</title>
 
 <!-- hreflang -->
 {{ if .IsTranslated }}
@@ -35,7 +35,7 @@
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:site_name" content="Stéphane Lalut — Anthropie">
 <meta property="og:locale" content="{{ if eq .Lang "en" }}en_US{{ else }}fr_FR{{ end }}">
-{{- $defTitle := cond .IsHome .Site.Title (printf "%s — %s" .Title .Site.Title) -}}
+{{- $defTitle := cond .IsHome (.Params.titre_balise | default .Site.Title) (printf "%s — %s" .Title .Site.Title) -}}
 {{- $defDesc := "" -}}{{- with .Description -}}{{- $defDesc = partial "desc-figures.html" (dict "text" . "isbn" $.Params.isbn) -}}{{- else -}}{{- $defDesc = $.Site.Params.description -}}{{- end -}}
 {{- $ogTitle := .Params.og_title | default $defTitle -}}
 {{- $ogDesc := .Params.og_description | default $defDesc -}}

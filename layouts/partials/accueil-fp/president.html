@@ -1,0 +1,19 @@
+{{- /* accueil-fp/president.html — porte « président » de l'accueil F+ (FR et EN). Reçoit la page, la langue, les nombres
+       en lettres (nact, nenc) et en chiffres (nA, nE), et les marques déjà composées. */ -}}
+{{- $p := .p -}}
+<article class="acc-porte" id="porte-president">
+  <p class="acc-porte__k">{{ cond .en "Institutions" "Institutions" }}</p>
+  <h3 class="acc-porte__t"><a href="{{ $p.RelPermalink }}">{{ partial "fr-typo.html" $p.Title }}</a></h3>
+  <div class="acc-gros acc-gros--un">
+    <p><b>{{ .nE }} {{ cond .en "acts of" "actes sur" }} {{ .nA }}</b><span class="acc-marques" aria-hidden="true">{{ .marques | safeHTML }}</span></p>
+  </div>
+  {{- if .en }}
+  <p class="acc-porte__r">Of the {{ .nact }} acts the author identifies in the provisions that article 19 of the French Constitution exempts from countersignature, {{ .nenc }} bring in another actor, mandatorily or optionally, before or after the president, in the very text of their article.</p>
+  <p class="acc-porte__src">Constitution, article 19 · the author's breakdown and count</p>
+  <a class="acc-porte__go" href="{{ $p.RelPermalink }}">Understand the president's powers&nbsp;→</a>
+  {{- else }}
+  <p class="acc-porte__r">Parmi les {{ .nact }} actes que l'auteur recense dans les dispositions dispensées de contreseing par l'article&nbsp;19 de la Constitution, {{ .nenc }} font intervenir un autre acteur, de façon obligatoire ou facultative, avant ou après le président, dans le texte même de leur article.</p>
+  <p class="acc-porte__src">Constitution, article&nbsp;19 · découpage et décompte de l'auteur</p>
+  <a class="acc-porte__go" href="{{ $p.RelPermalink }}">Comprendre les pouvoirs du président&nbsp;→</a>
+  {{- end }}
+</article>
