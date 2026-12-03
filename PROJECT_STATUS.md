@@ -29,7 +29,7 @@
 ## 2026-12-02 — Test B clos : aucun effet détectable de la description anglaise ; référence bibliographique du livre corrigée
 
 - **Test B** (description de `/en/quest-ce-que-lanthropie/`, posée le 13/09/2026, protocole plus bas, entrée « Test B
-  posé ») : **clos par décision de l'auteur** (arbitrage du 02/12, `D:\PRO_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\`).
+  posé ») : **clos par décision de l'auteur** (arbitrage du 02/12, `D:\PRO\06_PROMOTION\AUDIT_ANTHROPIE_FR_EN_2026-12-01\`).
   Sur les cinq requêtes du protocole, le CTR vaut 0,17 % en août, **0,97 % du 01 au 13/09, avant le changement**, puis
   0,96 % (14-30/09) et 0,95 % (octobre). La hausse suit le gain de position du 1er septembre (5,1 → 3,5). La référence
   du protocole (0,32 % sur trois mois) mêlait l'avant-saut et l'après-saut : la règle aurait conclu à tort à un « levier
@@ -47,7 +47,7 @@
 ## 2026-12-01 — « Qu'est-ce que l'anthropie ? » : mise en page éditoriale D (FR ; EN après le test B)
 
 - Décision de l'auteur après trois maquettes, une vérification contradictoire, B+ et trois directions artistiques
-  (pièces : `D:\PRO_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01\`). Texte inchangé ; sections réordonnées par des
+  (pièces : `D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ANTHROPIE_2026-12-01\`). Texte inchangé ; sections réordonnées par des
   repères `<!--dz:…-->` que compose `layouts/quest-ce-que-lanthropie/list.html` ; schéma des trois axes en HTML
   (`layouts/shortcodes/trois-axes.html`, données `trois_axes` du front matter, organe `.figure-lecture`) ; styles
   `assets/scss/_anthropie-editoriale.scss` ; boucle anthropique non modifiée ; FAQ sur deux colonnes (organe du site),
@@ -321,7 +321,7 @@
 - Contrôles : `check-all --ci`, build, liens, rendu, dates, recette 320-1 600, relecture du texte servi, instantanés.
 - Forme : maquette B consolidée (face-à-face écrit / IA, deux exergues, grille sourcée, citation du livre en exergue ;
   `_ressource-relief.scss`, exemption de liste dans `_typography.scss`), arbitrée sur trois maquettes
-  (`D:\PRO_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-28\`) ; premier écran testé par deux lecteurs simulés.
+  (`D:\PRO\06_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-28\`) ; premier écran testé par deux lecteurs simulés.
 
 ## 2026-11-26 (soir) — Passe de forme : France Travail (A5) et Langue (A15)
 

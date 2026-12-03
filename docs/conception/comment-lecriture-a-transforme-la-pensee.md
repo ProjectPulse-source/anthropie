@@ -311,7 +311,7 @@ refonte. Relevés : J+30 et J+60. Une reprise est un résultat à observer, jama
   (ancre inchangée) ; grille dite tirée par la page. Contrôles refaits : `check-all --ci` 0, build 0, `typo_build` 0,
   liens 0 critique, rendu 0, dates 0 ; phrases nouvelles relues sur le texte servi ; instantanés refaits.
 - Forme : trois maquettes concurrentes sur la page réellement construite
-  (`D:\PRO_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-28\`, `fabriquer_maquettes.py`) — A « Lecture guidée », B
+  (`D:\PRO\06_PROMOTION\MAQUETTES_ECRITURE_PENSEE_2026-11-28\`, `fabriquer_maquettes.py`) — A « Lecture guidée », B
   « Face-à-face », C « Fil et repères » ; aucun débordement à 390 et 1 280 px, aucune orpheline après correction.
   Choix tranché au troisième niveau (ci-dessous).
 - Troisième niveau (pièce « Ecriture-02txt.txt », SHA-256 `d3305e59…9879`, archivée avant lecture ; arbitrage, section

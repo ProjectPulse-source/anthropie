@@ -111,7 +111,7 @@ disponible : Search Console, 480 jours au 01/11/2026 (`/en/quest-ce-que-lanthrop
   avant ferait varier deux choses à la fois.
 - 01/12/2026, décision de l'auteur : mise en page D « Éditoriale », page française (l'anglaise attend la relecture du test B) (trois maquettes, vérification contradictoire,
   B+, trois directions artistiques, direction retenue par l'auteur ; pièces et arbitrage :
-  `D:\PRO_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01\`). Texte inchangé, sections réordonnées ; tableau des trois
+  `D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ANTHROPIE_2026-12-01\`). Texte inchangé, sections réordonnées ; tableau des trois
   axes repris par un schéma de principe HTML (shortcode `trois-axes`, illustratif, légende qui le dit) ; marge
   d'appareil savant ; boucle inchangée ; questions fréquentes sur deux colonnes, en gras ; encart d'exemplaire ajouté
   (règle du 02/10/2026, absent jusque-là). Contrôlé sur le build : tout titre, paragraphe, élément de liste, cellule et

@@ -81,7 +81,7 @@ frontiere:
 # française (adjectif courant d'origine humaine / emploi propre au cadre) ne se pose pas ; la page anglaise traite
 # déjà le principe anthropique (FAQ) et l'homonyme britannique « Anthropy ». À rouvrir si une requête anglophone le demande.
 # Editorial layout (mock-up D, author's decision of 01/12/2026; files in
-# D:\PRO\06_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01). Read by layouts/quest-ce-que-lanthropie/list.html and by the
+# D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ANTHROPIE_2026-12-01). Read by layouts/quest-ce-que-lanthropie/list.html and by the
 # trois-axes shortcode (illustrative diagram, HTML: readable and indexable text).
 editoriale:
   nepostule: "It does not postulate that everything is transfer."

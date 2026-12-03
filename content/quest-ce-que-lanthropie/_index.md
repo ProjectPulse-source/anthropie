@@ -66,7 +66,7 @@ frontiere:
       ancre: "quelques-domaines-dapplication"
       section: "Domaines d'application"
 # Mise en page éditoriale (maquette D, arbitrage de l'auteur du 01/12/2026 ; pièces dans
-# D:\PRO\06_PROMOTION\MAQUETTES_ANTHROPIE_2026-12-01). Lu par layouts/quest-ce-que-lanthropie/list.html (ouverture,
+# D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ANTHROPIE_2026-12-01). Lu par layouts/quest-ce-que-lanthropie/list.html (ouverture,
 # marge, intitulés des objections) et par le shortcode trois-axes (schéma de principe, HTML : texte lisible et indexable).
 editoriale:
   nepostule: "Elle ne postule pas que tout est transfert."
