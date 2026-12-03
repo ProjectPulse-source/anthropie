@@ -1,4 +1,4 @@
-# relu le 2026-12-01 ; texte servi de /en/decoupling-energy-growth/ ; empreinte ffc77556cc01b299 (245 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-01 ; texte servi de /en/decoupling-energy-growth/ ; empreinte 7e3b4efdd28960b0 (246 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is the world economy decoupling from energy?
 For each unit of output, measured by GDP at purchasing power parity, the world economy uses less energy: 28.5% less in 2024 than in 2000.
@@ -244,3 +244,4 @@ The intensity effect combines efficiency, economic structure and the effect of t
 Accounting decomposition (Divisia index, GDP at purchasing power parity): its terms measure neither causes nor what would have been consumed without the fall in intensity.
 Effects rounded to one decimal place: their sum may differ from the total by 0.1 points.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/decoupling-energy-growth/
+By Stéphane Lalut, economist and independent researcher.

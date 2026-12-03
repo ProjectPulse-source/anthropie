@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /qui-peut-faire-face-a-une-depense-imprevue/ ; empreinte ada99fadde5d4fe9 (171 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /qui-peut-faire-face-a-une-depense-imprevue/ ; empreinte a8746118cd2c30f6 (172 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire face à une dépense imprévue ?
 Ne pas pouvoir faire face à une dépense imprévue, est-ce une affaire de pauvreté ?
@@ -170,3 +170,4 @@ Eurostat, enquête EU-SILC (ilc_mdes04), en % des personnes
 Déclaration du ménage ; dépense de 1 000 € en France (enquête 2025) ; seuil de pauvreté : 60 % du revenu disponible médian national par unité de consommation. « Un adulte avec enfants » : un ou plusieurs enfants, comparé à deux adultes avec un enfant.
 Association, non cause : les groupes ne sont pas comparés à revenu égal (la distance au seuil n’est pas prise en compte).
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-face-a-une-depense-imprevue/
+Par Stéphane Lalut, économiste et chercheur indépendant.

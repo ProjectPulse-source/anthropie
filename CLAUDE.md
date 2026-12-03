@@ -490,6 +490,44 @@ reproductibles et des procédures de vérification documentées… » (texte com
 `grep -rniE "contre-(expertise|analyse)s? externes?|external (review|counter|critical)|juge interne|blind review|PRO-2026" content`
 sur le texte servi (hors commentaires `#`) doit être vide.
 
+## Attribution, prolongements et autonomie des ressources (transposition, auteur, 03/12/2026) — RÈGLE DU SITE
+
+Arbitrages : `D:\CONTRE_EXPERTISE\promotion6-12-03_ACCUEIL_ACCROCHES\ARBITRAGE.md` (partie B, C1-C14) et
+`D:\PRO_PROMOTION\TRANSPOSITION_RESSOURCES_2026-12-03\ARBITRAGE_QUESTIONS_2026-12-03.md` (arbitrage final).
+Finalité : que la découverte d'une enquête conduise à son auteur et à son œuvre, sans entamer l'indépendance des enquêtes.
+**Trois opérations, trois rythmes, jamais liées** : généraliser ce qui relève de l'attribution ; sélectionner ce qui
+relève de la recommandation ; corriger ce qui relève de l'exactitude.
+
+1. **Signature — systématique.** « Par Stéphane Lalut, économiste et chercheur indépendant. » / « By Stéphane Lalut,
+   economist and independent researcher. », sous le H1, avant le chapô, nom vers « À propos », **sans date** (les dates
+   restent sur la ligne de date). Organe : `partials/signature-auteur.html`, posé par **défaut** sur toute page à
+   `ressource:` par `_default/list.html` et `premier-coup/list.html` ; un gabarit de ressource neuf l'appelle aussi.
+   Retrait page par page : `ressource.signature: false`, motif en commentaire (seule exception :
+   `/quest-ce-que-lanthropie/`, qui nomme l'auteur au premier écran). Ni doctorat, ni nombre de livres, ni revues.
+2. **« Pour aller plus loin » / « Further reading » — sélectionné page par page**, jamais en gabarit
+   (`{{< aller-plus-loin pages="/chemin" >}}`, une ou deux destinations, juste avant l'appel au livre existant, qui
+   reste inchangé). Critères d'admission, tous requis : la destination prolonge réellement la question ; elle **apporte
+   une lecture que la navigation déjà visible n'offre pas** (barre du dossier, phrase d'annonce du texte, livre — cas
+   fondateur : « Qui paie » proposé sous l'onglet « Qui paie », remplacé par « La dette publique peut-elle baisser ? ») ;
+   l'anthropie seulement si le rapprochement est fondé, avec son statut d'hypothèse ; aucune phrase nouvelle sur un
+   livre sans l'auteur. Jamais les trois boutons de l'accueil, jamais de teasing.
+3. **Autonomie des résultats — corriger ce qui est constaté, seulement.** Chapô, « Le résultat en une phrase »,
+   synthèse et réponses de FAQ doivent garder leur sens extraits de la page : grille de neuf dimensions (périmètre,
+   population, période, indicateur, unité, comparateur, statut, source, limite décisive), seules les nécessaires dans
+   chaque phrase. Indices automatiques (`06_PROMOTION\TRANSPOSITION_RESSOURCES_2026-12-03\scripts\inventaire.py`),
+   jugement par vérification contradictoire, **aucune réécriture en masse**. Un décompte ou un découpage de l'auteur
+   lui est attribué partout où il est repris (phrase, FAQ, figure). Un même fait, une même source de vérité : une
+   valeur citée par l'accueil et par la page passe par le même organe (ex. `partials/dette-encours-creux.html`).
+4. **Provenance hors du site** : figures (« Compilation Stéphane Lalut, CC BY 4.0 · URL ») et JSON (`_licence`,
+   `meta.page`) la portent déjà ; les **CSV servis** reçoivent au build une dernière colonne `provenance`
+   (`scripts/provenance_csv.py`, bloquant dans `hugo.yml` ; ceux du dépôt ne changent pas). Un CSV nouveau se déclare
+   (`dataset.fichiers` ou table `PAGE` du script), sinon le déploiement s'arrête.
+5. **Hors périmètre** : AWP, notions dans leur architecture propre, fiches livres, accueil (clos).
+6. **Mesure** : fiche D0 des pilotes (relevés 02/01 et 03/03/2027 ; fiche livre, guichet de l'exemplaire offert et
+   Amazon comptés séparément) ; test de compréhension (`pilotes\FICHE_TEST_COMPREHENSION.md`). Critère d'arrêt (C11) :
+   auteur identifié, résultats exacts et autonomes, sources accessibles, passerelles pertinentes, contrôles verts, ajouts
+   réversibles, plus de gain substantiel identifiable. Aucun tableau de bord nouveau.
+
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 
 Une page d'**usage** pour les enseignants, qui transforme les ressources en activités sans les recopier ; les pages de

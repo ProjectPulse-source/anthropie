@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-what-futures/ ; empreinte 8498f750fa4e1762 (542 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-what-futures/ ; empreinte 0d84c3022a983d54 (543 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the rules of the public debt game be changed?
 Yes, but with no automatic effect: depending on its mechanism and conditions, the same operation can reduce debt, shift burdens or risks onto others, or worsen it.
@@ -541,3 +541,4 @@ Author's calculations based on the European Commission's baseline (Debt Sustaina
 Sensitivities: one parameter changed at a time, the others unchanged.
 These are not forecasts, full policy assessments or a cost-benefit ranking.
 Chart: Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-what-futures/
+By Stéphane Lalut, economist and independent researcher.

@@ -27,7 +27,6 @@ faq:
   - question: "La hausse des intérêts a-t-elle déjà fait baisser les dépenses de santé ou d'éducation ?"
     answer: "Pas dans les agrégats observés : en France, en euros, les dépenses publiques de santé ({dette.sante_mdeur} milliards d'euros en {dette.equiv_annee}) et d'enseignement ({dette.education_mdeur} milliards) ont continué de croître depuis 2019, l'enseignement après un recul en 2020 ; en part du PIB, elles sont au-dessus de 2019, un peu sous leur pic de 2020-2021. Cela ne veut pas dire qu'il n'y a pas eu d'éviction : un budget qui passe de 100 à 105 au lieu de 110 n'a pas baissé, et a pourtant subi une éviction. Ces séries ne permettent ni d'attribuer leur trajectoire à la dette, ni d'exclure qu'elles auraient été plus élevées sans la contrainte d'intérêts. Ce qu'elles établissent : une charge plus élevée augmente, par construction, le besoin de financement à politiques inchangées, et ses conséquences sur les dépenses, les prélèvements et le déficit dépendent ensuite des arbitrages ; qui absorbera l'ajustement est l'objet de la page « Qui paie vraiment la dette publique ? »."
 ressource:  # index /ressources/ (layouts/ressources/list.html)
-  signature: true  # signature sous le H1 (partials/signature-auteur.html ; pilote de la transposition, 03/12/2026)
   accueil: 1  # ordre sur l'accueil (maquette du 04/11/2026, arbitrage PRO-20261104-181823)
   type: ["quantitatif"]  # protocole de la page (CLAUDE.md du site, « Production des ressources »)
   refonte: "2026-10-11"  # date de la relecture attestée ; absente = page pas encore refondue
@@ -229,7 +228,7 @@ Une règle gouverne toutes les comparaisons de masses de cette page&nbsp;: **le 
 
 Reste une question que ces chiffres ne tranchent pas&nbsp;: qui supporte in fine cette charge, et une partie de son coût est-elle déplacée vers d'autres&nbsp;? C'est l'objet de la page suivante.
 
-{{< aller-plus-loin pages="/qui-paie-la-dette-publique" >}}
+{{< aller-plus-loin pages="/dette-publique-peut-elle-baisser" >}}
 
 {{< appel-livre slug="dette-publique-qui-paie-vraiment" sur="Pour prolonger l’analyse" avis="non" >}}
 Cette page chiffre la facture. Elle ne dit pas qui la règle — et c'est là que tout se joue&nbsp;: le coût d'une dette peut se déplacer — vers le contribuable, vers l'épargnant par l'inflation, vers des services publics dont la marge se resserrerait, vers ceux qui ne votent pas encore — selon les décisions prises pour l'ajuster. Le livre suit ces canaux un par un, chiffres officiels à l'appui, et conduit aux scénarios 2025-2035. Vous saurez, à la fin, reconnaître celui qui est en train de se réaliser.

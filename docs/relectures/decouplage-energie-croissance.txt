@@ -1,4 +1,4 @@
-# relu le 2026-12-01 ; texte servi de /decouplage-energie-croissance/ ; empreinte 38783dff2cc5b621 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-01 ; texte servi de /decouplage-energie-croissance/ ; empreinte 11c32f04f35ef6ac (249 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’économie mondiale se découple-t-elle de l’énergie ?
 Pour chaque unité de richesse produite, mesurée par le PIB en parité de pouvoir d’achat, l’économie mondiale consomme moins d’énergie : 28,5 % de moins en 2024 qu’en 2000.
@@ -247,3 +247,4 @@ L'effet de l'intensité mêle efficacité, structure de l'économie et effet de 
 Décomposition comptable (indice de Divisia, PIB en parité de pouvoir d'achat) : ses termes ne mesurent ni des causes ni ce qu'on aurait consommé sans la baisse de l'intensité.
 Effets arrondis au dixième : leur somme peut s'écarter du total de 0,1 point.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/decouplage-energie-croissance/
+Par Stéphane Lalut, économiste et chercheur indépendant.

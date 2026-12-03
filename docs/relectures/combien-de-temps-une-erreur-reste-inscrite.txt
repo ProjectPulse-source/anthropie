@@ -1,4 +1,4 @@
-# relu le 2026-11-26 ; texte servi de /combien-de-temps-une-erreur-reste-inscrite/ ; empreinte 942eb29e26f382fe (551 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-26 ; texte servi de /combien-de-temps-une-erreur-reste-inscrite/ ; empreinte 30f492798144deaf (552 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Combien de temps une erreur reste-t-elle inscrite ?
 Fichier bancaire, casier, permis, assurance
 Six mois pour récupérer un point de permis quand l’infraction n’en a retiré qu’un, deux années consécutives sans sinistre pour effacer un malus, cinq ans au plus pour une interdiction d’émettre des chèques, quarante ans pour la fiche d’une condamnation pour crime ou délit — parfois davantage.
@@ -551,3 +551,4 @@ Chaque délai s'écoule sans démarche et vaut dans les conditions du tableau ; 
 Certains s'abrègent : démarche de la personne (stage de récupération de points, une fois par an ; régularisation d'un chèque ; justification du règlement de toutes les dettes d'un plan ou d'un jugement de surendettement ; requête en exclusion du bulletin n° 2, sauf exceptions), déclaration d'un tiers (paiement déclaré par l'établissement), délais plus courts que la convention AERAS peut fixer pour certaines pathologies.
 Les effets de la réhabilitation sont reportés en cas d'interdiction, d'incapacité ou de déchéance prononcée à titre définitif comme peine complémentaire, de suivi socio-judiciaire ou d'interdiction d'activité au contact de mineurs.
 Figure Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/combien-de-temps-une-erreur-reste-inscrite/
+Par Stéphane Lalut, économiste et chercheur indépendant.

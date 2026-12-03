@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte d17e1801e577ccc1 (696 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 68ceb17036274ebf (697 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 What the Treaties have not conferred on the Union remains with the Member States: France decides alone there, while respecting the common rules.
@@ -695,3 +695,4 @@ France
 Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
 Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
+By Stéphane Lalut, economist and independent researcher.

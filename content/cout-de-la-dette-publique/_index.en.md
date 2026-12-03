@@ -30,7 +30,6 @@ faq:
   - question: "Has the rise in interest already cut health or education spending?"
     answer: "Not in the observed aggregates: in France, in euros, public spending on health ({dette.sante_mdeur} billion euros in {dette.equiv_annee}) and education ({dette.education_mdeur} billion) kept rising after 2019, education after a dip in 2020; as a share of GDP, both are above 2019, slightly below their 2020-2021 peak. That does not mean there was no crowding out: a budget that goes from 100 to 105 instead of 110 has not fallen, and has still been crowded out. These series allow neither an attribution of their path to the debt, nor a conclusion that they would not have been higher without the interest constraint. What they do establish: a higher burden raises, by construction, the borrowing requirement under unchanged policies, and its consequences for spending, taxes and the deficit then depend on the choices made; who will absorb the adjustment is the subject of the page “Who really pays for public debt?”."
 ressource:  # index /ressources/ (layouts/ressources/list.html)
-  signature: true  # signature sous le H1 (partials/signature-auteur.html ; pilote de la transposition, 03/12/2026)
   accueil: 1  # ordre sur l'accueil (maquette du 04/11/2026, arbitrage PRO-20261104-181823)
   type: ["quantitatif"]  # protocole de la page (CLAUDE.md du site, « Production des ressources »)
   refonte: "2026-10-11"  # date de la relecture attestée ; absente = page pas encore refondue
@@ -216,7 +215,7 @@ One rule governs every comparison of magnitudes on this page: **the most recent 
 
 Which leaves a question these figures do not settle: who ultimately bears this burden, and is part of its cost shifted onto others? That is the subject of the next page.
 
-{{< aller-plus-loin pages="/qui-paie-la-dette-publique" >}}
+{{< aller-plus-loin pages="/dette-publique-peut-elle-baisser" >}}
 
 {{< appel-livre slug="dette-publique-qui-paie-vraiment" sur="To take the analysis further" avis="non" >}}
 This page prices the bill. It does not say who settles it — and that is where everything is decided: the cost of a debt can be shifted — onto the taxpayer, onto the saver through inflation, onto public services whose resources would be squeezed, onto those who cannot yet vote — depending on the decisions taken to adjust it. The book follows each of these channels in turn, on official figures, and ends in scenarios for 2025-2035. By the end you will recognise which one is unfolding.

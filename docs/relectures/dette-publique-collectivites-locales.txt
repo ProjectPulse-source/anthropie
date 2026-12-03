@@ -1,4 +1,4 @@
-# relu le 2026-12-02 ; texte servi de /dette-publique-collectivites-locales/ ; empreinte 01da1947f16529e3 (600 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /dette-publique-collectivites-locales/ ; empreinte 2ea6d19bec613abc (601 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Les collectivités locales sont-elles une variable d’ajustement des finances publiques ?
 La dette des collectivités ne permet pas de trancher : la règle d’équilibre de leurs budgets leur interdit d’emprunter pour compenser une baisse durable des recettes qui financent leurs dépenses courantes, si bien qu’une contrainte venue de l’État se lirait dans leurs recettes et leurs dépenses.
@@ -599,3 +599,4 @@ Eurostat gov_10q_ggdebt (4e trimestre) et gov_10dd_ggd (secteur détenteur S1311
 Données relevées le 18 novembre 2026.
 Périmètre statistique, non compétences : la France et l'Italie n'ont pas d'échelon d'États fédérés (S1312).
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-collectivites-locales/
+Par Stéphane Lalut, économiste et chercheur indépendant.

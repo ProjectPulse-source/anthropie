@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /manque-t-il-des-professeurs/ ; empreinte a3ab0251f116f367 (389 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /manque-t-il-des-professeurs/ ; empreinte c33d0827a0e37fd6 (390 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Manque-t-il des professeurs au lycée ?
 Au lycée général et technologique public, lycées polyvalents compris (France hors Mayotte), 10,4 % des heures de cours prévues n’ont pas été assurées en 2024-2025, une sur dix.
 Sur ces 10,4 points, les absences individuelles d’enseignants non remplacées en représentent 3,9 ; les fermetures d’établissement, les enseignants mobilisés par les examens ou les commissions et leur formation, 6,6 (arrondies, les parts totalisent 10,5).
@@ -388,3 +388,4 @@ DEPP, Repères et références statistiques 2026, fiches 2.05 et 2.06 (public et
 Nombre moyen d'élèves par division (classe entière).
 Devant un professeur, les élèves sont moins nombreux : une partie des heures se fait en groupe.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/manque-t-il-des-professeurs/
+Par Stéphane Lalut, économiste et chercheur indépendant.

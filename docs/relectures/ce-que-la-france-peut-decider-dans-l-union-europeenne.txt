@@ -1,4 +1,4 @@
-# relu le 2026-11-27 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte 49cae4fe2dd47777 (705 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-27 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte e57c136159cc04e0 (706 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider la France dans l’Union européenne ?
 Ce que les traités n’ont pas attribué à l’Union reste aux États : la France y décide seule, en respectant les règles communes.
@@ -705,3 +705,4 @@ France
 Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
 Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/
+Par Stéphane Lalut, économiste et chercheur indépendant.

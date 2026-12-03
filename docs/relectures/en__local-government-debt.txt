@@ -1,4 +1,4 @@
-# relu le 2026-12-02 ; texte servi de /en/local-government-debt/ ; empreinte ed0b55b02e6eba83 (594 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /en/local-government-debt/ ; empreinte 7bafe8d4d2150b1d (595 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Are local authorities the adjustment variable of public finances?
 Local authorities’ debt does not settle the question: the balanced-budget rule forbids them to borrow to offset a lasting fall in the revenue that pays for their day-to-day spending, so a constraint coming from central government would show up in their revenue and spending.
@@ -593,3 +593,4 @@ Eurostat gov_10q_ggdebt (4th quarter) and gov_10dd_ggd (holding sector S1311), S
 Data retrieved on 18 November 2026.
 Statistical scope, not responsibilities: France and Italy have no state-government tier (S1312).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/local-government-debt/
+By Stéphane Lalut, economist and independent researcher.

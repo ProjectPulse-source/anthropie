@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /cout-de-la-dette-publique/ ; empreinte e13310abebdd82db (467 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /cout-de-la-dette-publique/ ; empreinte 825b0137ca4fe9e8 (467 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Combien coûte la dette publique ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -220,7 +220,7 @@ Reste une question que ces chiffres ne tranchent pas : qui supporte in fine cett
 C’est l’objet de la page suivante.
 Pour aller plus loin
 Enquête complémentaire
-Qui paie vraiment la dette publique ?
+La dette publique peut-elle baisser ?
 Pour prolonger l’analyse
 Dette Publique : Qui paie vraiment ?
 La question n’est pas « combien ? » mais « qui paie ? » — et par quels canaux le coût se déplace.

@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-debate-claims/ ; empreinte f4df7d25e9fc229d (733 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-debate-claims/ ; empreinte d3ee8a9006722171 (734 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 French public debt: what do the figures in the political debate prove?
 Does interest on the debt exceed spending on education?
@@ -732,3 +732,4 @@ Monthly averages.
 On 8 September 2025, France's ten-year borrowing rate was 3.49% (Banque de France) and Greece's 3.34% (Bank of Greece); on the 4th, a like-for-like measure gave 3.50% against 3.44%.
 A market price gives the current cost of borrowing, not the relative soundness of two countries.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-debate-claims/
+By Stéphane Lalut, economist and independent researcher.

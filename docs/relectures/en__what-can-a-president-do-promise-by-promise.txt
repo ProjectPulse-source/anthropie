@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte e6647ff62965aa05 (372 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 6cd3f74e0c660b3e (373 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Nine campaign promises: what can a president really do?
 Can a president raise wages, lower prices, get people hired, make the country safer, deport more people?
@@ -371,3 +371,4 @@ LinkedIn
 X
 Email
 Copy link
+By Stéphane Lalut, economist and independent researcher.

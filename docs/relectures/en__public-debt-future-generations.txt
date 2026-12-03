@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-future-generations/ ; empreinte 0ae3c135405ace41 (612 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-future-generations/ ; empreinte f7aab5bfc9ab7162 (613 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is public debt a burden on future generations?
 A debt can leave the next generations a charge, but also schools, roads and other equipment.
@@ -611,3 +611,4 @@ Current pension spending is in the initial position; the second term measures on
 The previous edition is another set of projections, not an observed change.
 Projections conditional on the Commission's assumptions (2024 Ageing Report, 2023 pension reform applied).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-future-generations/
+By Stéphane Lalut, economist and independent researcher.

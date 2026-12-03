@@ -1,4 +1,4 @@
-# relu le 2026-11-28 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 7cec340809d51a4c (235 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-28 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 26fc05b4aa54f1d9 (236 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
 Un élève obtient d’une intelligence artificielle une réponse juste.
@@ -235,3 +235,4 @@ E-mail
 Copier le lien
 # 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 1 phrase(s)
 Couverture — L'Odyssée des idées
+Par Stéphane Lalut, économiste et chercheur indépendant.

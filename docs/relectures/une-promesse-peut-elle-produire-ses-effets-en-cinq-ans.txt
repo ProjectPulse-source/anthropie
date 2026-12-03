@@ -1,4 +1,4 @@
-# relu le 2026-11-26 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte e212c63d5b249ceb (335 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-26 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte b15e3e9245f78886 (336 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une promesse peut-elle produire ses effets en cinq ans ?
 Un président qui veut faire former davantage de médecins peut-il améliorer l’accès aux soins avant la fin de son mandat ?
@@ -335,3 +335,4 @@ Admissions en deuxième année du premier cycle, ou directement en troisième po
 Jusqu'en 2020, places pourvues du numerus clausus, élargi aux passerelles et aux droits au remords à partir de 2010-2011 ; depuis 2021, admis.
 Chaque barre à l'année publiée par la source, sans décalage.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/
+Par Stéphane Lalut, économiste et chercheur indépendant.

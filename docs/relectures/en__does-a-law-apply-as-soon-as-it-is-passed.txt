@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte cf02cc0fc860954e (767 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte d6163b63d6f40085 (768 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Does a French law apply as soon as it is passed?
 Not by the vote alone.
@@ -766,3 +766,4 @@ Six successive definitions: do not join the segments.
 Two values for one session and a change of definition are two distinct facts.
 2009-2010 not shown: cut-off date of the rate not established.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
+By Stéphane Lalut, economist and independent researcher.

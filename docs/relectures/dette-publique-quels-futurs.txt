@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /dette-publique-quels-futurs/ ; empreinte 30996e65d17cf0c7 (551 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /dette-publique-quels-futurs/ ; empreinte 97272691e5e15a77 (552 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Peut-on changer les règles du jeu de la dette publique ?
 Oui, mais sans effet automatique : selon son mécanisme et ses conditions, une même opération peut réduire la dette, déplacer des charges ou des risques vers d’autres, ou l’aggraver.
@@ -552,3 +552,4 @@ Croissance réelle plus faible de 0,5 point par an, à inflation inchangée
 Calculs de l'auteur à partir de la référence de la Commission européenne (Debt Sustainability Monitor 2025, fiche France), moteur de calcul confronté aux résultats de la Commission et à la sensibilité publiée par l'AFT.
 Sensibilités : un seul paramètre modifié à la fois, les autres inchangés ; ni prévisions, ni évaluations complètes de politiques, ni classement coût-bénéfice.
 Graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-quels-futurs/
+Par Stéphane Lalut, économiste et chercheur indépendant.

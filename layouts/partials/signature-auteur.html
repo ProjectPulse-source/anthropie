@@ -2,14 +2,15 @@
        avant le chapô (transposition aux pages thématiques, arbitrage du 03/12/2026, décision C2 ;
        D:\CONTRE_EXPERTISE\promotion\2026-12-03_ACCUEIL_ACCROCHES\ARBITRAGE.md).
 
-       Activable page par page : `ressource.signature: true` dans le front matter. Retirer la clé suffit à la suspendre,
-       sans toucher au contenu de la page. Nom lu dans l'entité auteur unique (data/author.toml), qualité dans l'i18n
+       Pilote du 03/12/2026 (`ressource.signature: true`), puis GÉNÉRALISÉE le même jour (arbitrage final, point 5) :
+       posée par défaut sur toute page à `ressource:` ; retrait page par page par `ressource.signature: false`, avec son
+       motif en commentaire (ex. /quest-ce-que-lanthropie/, qui nomme déjà l'auteur de l'hypothèse au premier écran). Nom lu dans l'entité auteur unique (data/author.toml), qualité dans l'i18n
        (`signature_qualite`) ; le nom mène à « À propos » dans la langue de la page.
        SANS DATE, délibérément : publication, révision, données et période restent sur la ligne de date qui suit le
        chapô (partials/page-date-visible.html) ; les confondre créerait une ambiguïté documentaire (décision C2).
        Ni doctorat, ni nombre de livres, ni revues : le lecteur juge l'auteur sur le travail, puis le vérifie
        (« ne pas survendre », CLAUDE.md du site). */ -}}
-{{- with .Params.ressource -}}{{- if .signature -}}
+{{- with .Params.ressource -}}{{- if ne (printf "%v" .signature) "false" -}}
 {{- $a := site.Data.author.author -}}
 {{- if not $a.name }}{{ errorf "signature-auteur : data/author.toml sans nom (page %s)" $.RelPermalink }}{{ end -}}
 <p class="page-header__signature">{{ i18n "signature_par" }} <a href="{{ "a-propos/" | relLangURL }}" rel="author">{{ $a.name }}</a>, {{ i18n "signature_qualite" }}.</p>

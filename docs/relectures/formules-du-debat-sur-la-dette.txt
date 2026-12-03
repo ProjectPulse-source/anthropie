@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /formules-du-debat-sur-la-dette/ ; empreinte f98364a7495a8b51 (737 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /formules-du-debat-sur-la-dette/ ; empreinte 4639bd66bd16912e (738 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Dette publique : que prouvent les chiffres du débat politique ?
 Les intérêts de la dette dépassent-ils les dépenses d’éducation ?
@@ -736,3 +736,4 @@ Moyennes mensuelles.
 Le 8 septembre 2025, la France empruntait à dix ans à 3,49 % (Banque de France) et la Grèce à 3,34 % (Banque de Grèce) ; le 4, la même mesure pour les deux pays donnait 3,50 % contre 3,44 %.
 Un prix de marché dit le coût d'emprunt du moment, pas la solidité relative de deux pays.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/formules-du-debat-sur-la-dette/
+Par Stéphane Lalut, économiste et chercheur indépendant.

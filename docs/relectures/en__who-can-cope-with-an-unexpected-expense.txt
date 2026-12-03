@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/ ; empreinte b97d9cc884a7ce77 (166 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-can-cope-with-an-unexpected-expense/ ; empreinte e56d1a97777435ce (167 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can cope with an unexpected expense?
 Is being unable to face an unexpected expense a matter of poverty?
@@ -165,3 +165,4 @@ Reported by the household; expense of €1,000 in France (2025 survey); poverty 
 “One adult with children”: one or more children, compared with two adults with one child.
 Association, not cause: the groups are not compared at equal income (how far incomes lie from the threshold is not taken into account).
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-can-cope-with-an-unexpected-expense/
+By Stéphane Lalut, economist and independent researcher.

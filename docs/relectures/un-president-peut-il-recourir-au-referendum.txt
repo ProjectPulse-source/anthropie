@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /un-president-peut-il-recourir-au-referendum/ ; empreinte 427aad16d99fd011 (478 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /un-president-peut-il-recourir-au-referendum/ ; empreinte d9bd4ce3948d98d7 (479 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Un président peut-il recourir au référendum ?
 Un président peut-il soumettre une réforme aux électeurs quand il le veut ?
@@ -478,3 +478,4 @@ Conseil constitutionnel, décisions « RIP » (stock CONSTIT, arrêté au 05/10/
 11
 Trois autres propositions déposées « en application de l'article 11 » (Sénat, Assemblée) n'ont fait l'objet d'aucune décision.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/un-president-peut-il-recourir-au-referendum/
+Par Stéphane Lalut, économiste et chercheur indépendant.

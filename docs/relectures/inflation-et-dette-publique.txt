@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /inflation-et-dette-publique/ ; empreinte 652dd49e5a096723 (397 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /inflation-et-dette-publique/ ; empreinte d3817d9bdeb62dcb (398 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’inflation a-t-elle vraiment allégé la dette française ?
 L’État a-t-il gagné 150 milliards grâce à l’inflation ?
@@ -396,3 +396,4 @@ AFT (bulletins mensuels, ligne à ligne), Banque de France (Webstat), BCE ; déc
 Scénario : +1 point sur toute la courbe, encours constant ; titres de la Banque de France au taux de référence de la BCE.
 Ni une prévision, ni une série de dépenses constatées, ni le coût du QE.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/inflation-et-dette-publique/
+Par Stéphane Lalut, économiste et chercheur indépendant.

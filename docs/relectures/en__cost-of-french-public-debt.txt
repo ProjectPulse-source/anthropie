@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte 3d23fef135163b35 (464 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte af94065656c625fe (464 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What does French public debt actually cost?
 By Stéphane Lalut, economist and independent researcher.
@@ -219,7 +219,7 @@ Which leaves a question these figures do not settle: who ultimately bears this b
 That is the subject of the next page.
 Further reading
 Related enquiry
-Who really pays for public debt?
+Can public debt come down?
 To take the analysis further Dette Publique: Qui paie vraiment?, the author’s book, in French: contents, excerpts and reviews →
 The same question over the long run
 ANTHROPY – A Big History of Civilization’s Hidden Costs

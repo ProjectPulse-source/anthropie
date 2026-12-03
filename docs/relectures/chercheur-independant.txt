@@ -1,4 +1,4 @@
-# relu le 2026-11-16 ; texte servi de /chercheur-independant/ ; empreinte 1b3d7ef2d569d6f9 (87 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-16 ; texte servi de /chercheur-independant/ ; empreinte 4de2e29cdf6a88d3 (88 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Chercheur indépendant : travailler et publier hors institution
 Comment un chercheur indépendant publie-t-il des travaux citables sans affiliation universitaire ?
@@ -86,3 +86,4 @@ LinkedIn
 X
 E-mail
 Copier le lien
+Par Stéphane Lalut, économiste et chercheur indépendant.

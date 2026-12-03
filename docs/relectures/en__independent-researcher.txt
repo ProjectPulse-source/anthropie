@@ -1,4 +1,4 @@
-# relu le 2026-12-02 ; texte servi de /en/independent-researcher/ ; empreinte 8e6308518d4c17cb (87 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /en/independent-researcher/ ; empreinte 144aa2dd9303d7f3 (88 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Independent researcher: working and publishing outside an institution
 How does an independent researcher publish citable work without a university affiliation?
@@ -86,3 +86,4 @@ LinkedIn
 X
 Email
 Copy link
+By Stéphane Lalut, economist and independent researcher.

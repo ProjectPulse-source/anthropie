@@ -1,4 +1,4 @@
-# relu le 2026-11-29 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte 8bcd5a7f1bf731ee (518 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-29 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte 9200934474ec06c8 (519 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Les élèves maîtrisent-ils moins bien la langue française ?
 Pas d’un bloc.
 À la même dictée de CM2, les élèves faisaient 10,7 erreurs en 1987 et 19,4 en 2021 ; mais sur ces 8,7 erreurs supplémentaires, environ 0,9 portent sur l’orthographe des mots eux-mêmes.
@@ -517,3 +517,4 @@ Score moyen fixé à 250 en 2015 ; valeur de 2021 en gras.
 Orange : baisse significative selon la DEPP ; gris : sans évolution significative.
 Aucun test de l'évolution des écarts entre groupes n'est publié.
 Données : DEPP ; graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
+Par Stéphane Lalut, économiste et chercheur indépendant.

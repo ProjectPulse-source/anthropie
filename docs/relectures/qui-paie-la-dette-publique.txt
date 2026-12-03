@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /qui-paie-la-dette-publique/ ; empreinte 601dd498b3528792 (860 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /qui-paie-la-dette-publique/ ; empreinte eda66f8fd12b5f8e (861 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui paie vraiment la dette publique ?
 Un même effort budgétaire de 10 milliards d’euros, réparti selon les comptes distribués de l’Insee de 2023 (un profil comptable à structure constante, non une simulation de ses effets), n’atteint pas les mêmes ménages selon l’instrument choisi : un ajustement par l’enseignement pèse proportionnellement davantage sur les ménages modestes, un ajustement par l’impôt sur le revenu et le patrimoine davantage sur les ménages aisés.
@@ -863,3 +863,4 @@ Insee, dette trimestrielle de Maastricht par sous-secteur (29/09/2026), fin juin
 Profil d’exposition comptable, non une simulation : ni effet de comportement ni effet en retour.
 # 2026-11-28 : ligne DOI vérifiée à la source (DataCite : version 1.1 du working paper, langue de la page) ; 1 phrase(s)
 (DOI : 10.5281/zenodo.24368736, PDF en accès libre).
+Par Stéphane Lalut, économiste et chercheur indépendant.

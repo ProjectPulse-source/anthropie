@@ -103,6 +103,7 @@ journal:  # révisions qui changent la lecture de la page (partials/page-date-vi
   - {date: 2026-11-05, texte: "Correction : la réponse sur la dette publique présentait comme un fait ce que le site traite comme une hypothèse ; elle dit désormais que le déplacement de charges n'est ni automatique ni nécessairement défavorable, et où l'hypothèse est examinée. L'Anthropocène est une époque géologique proposée, non retenue comme unité formelle en 2024. La date de publication affichée était fausse (première mise en ligne : avril 2026)."}
   - {date: 2026-11-18, texte: "Définition alignée sur la définition canonique d'AWP-01 (§ 1.2) : tout ordre local se construit en exportant son désordre ailleurs ; grille d'analyse, non fatalisme."}
 ressource:  # index /ressources/ : en tête du cadre d'analyse (arbitrage PRO-20261025-225715, 25/10/2026) ; garde son entrée de menu
+  signature: false  # l'auteur est déjà nommé au premier écran (`proposee_par`) ; mise en page D validée le 01-02/12/2026
   type: ["notion"]
   conception: "docs/conception/quest-ce-que-lanthropie.md"  # fiche de conception (regle 12), reprise du lot notions-a du 13/11/2026
   bloc: "notions"

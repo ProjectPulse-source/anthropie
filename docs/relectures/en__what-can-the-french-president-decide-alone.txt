@@ -1,6 +1,7 @@
-# relu le 2026-12-03 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte f904d5ca4664bf0f (1087 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte cc077677b0ca90d2 (1088 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
+By Stéphane Lalut, economist and independent researcher.
 The president appoints the Prime Minister.
 Can he dismiss him?
 In law, no: the 1958 Constitution provides that he terminates the Prime Minister’s appointment only when the latter tenders the resignation of the Government.
@@ -934,7 +935,7 @@ Copy link
 Matrix of twelve rows, one per act contained in the eight provisions that article 19 exempts from countersignature, grouped by article, and four columns: required before the act (recommendation, consultation or act of another actor), another actor afterwards, power shared with other authorities, other written limit.
 The filled cells are listed, quotation by quotation, in the section on method.
 The eight provisions of article 19 of the French Constitution, act by act: what the text of each article requires beforehand, whom it brings in afterwards
-Article 19 exempts eight provisions from countersignature: act by act, what each article says
+Article 19 exempts eight provisions from countersignature: act by act, as divided by the author, what each article says
 Appointing the Prime Minister
 art.
 8, para.
@@ -1032,7 +1033,7 @@ Filled cell: exact quotation of the article; empty cell: nothing in that article
 Definitions and quotations: section “How is the table established?” on the page.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Article 19 exempts eight provisions from countersignature
-act by act, what the text of each article requires or brings in
+act by act, as divided by the author: what the text of each article requires or brings in
 Required before the act
 Another actor afterwards
 Shared power

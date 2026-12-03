@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte a9aba9f3714bf86a (1126 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte 0be80c99ee4d54b1 (1126 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider le président de la République seul ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -983,7 +983,7 @@ Matrice de douze lignes, une par acte que contiennent les huit dispositions disp
 Les cases pleines sont énumérées, citation par citation, dans la section sur la méthode.
 Couverture — Un président peut-il tenir ses promesses ?
 Les huit dispositions de l’article 19, acte par acte : ce que le texte de chaque article exige avant, qui il fait intervenir ensuite
-L’article 19 dispense de contreseing huit dispositions : acte par acte, ce que dit chaque article
+L’article 19 dispense de contreseing huit dispositions : acte par acte, selon le découpage de l’auteur, ce que dit chaque article
 Nommer le Premier ministre
 art.
 8, al.
@@ -1077,7 +1077,7 @@ Case pleine : citation exacte de l’article ; case vide : rien dans cet article
 Définitions et citations : section « Comment le tableau est-il établi ? » de la page.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 L’article 19 dispense de contreseing huit dispositions
-acte par acte, ce que le texte de chaque article exige ou fait intervenir
+acte par acte, selon le découpage de l’auteur : ce que le texte de chaque article exige ou fait intervenir
 Exigé avant l'acte
 Autre acteur pour la suite
 Pouvoir partagé

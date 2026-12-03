@@ -60,7 +60,6 @@ faq:
   - question: "La baisse vient-elle du recrutement des professeurs ?"
     answer: "Les données publiques réunies ici ne permettent pas de le dire : aucune ne rapporte le recrutement des enseignants à l'évolution des résultats de leurs élèves. Elles montrent notamment que le nombre de candidats présents par admis au CAPES externe a diminué de {niv.p1_min} % à {niv.p1_max} % entre 2010-2012 et 2023-2025 dans les cinq disciplines suivies ici (lettres modernes, mathématiques, histoire-géographie, anglais, physique-chimie), la première période comprenant la dernière session d'avant la réforme de 2011, qui a porté au master le diplôme exigé, et que la part des contractuels parmi les enseignants du second degré public est passée de {niv.contr_0} % en {niv.contr_a0} à {niv.contr_1} % en {niv.contr_a1}."
 ressource:  # index /ressources/ (layouts/ressources/list.html)
-  signature: true  # signature sous le H1 (partials/signature-auteur.html ; pilote de la transposition, 03/12/2026)
   accueil: 2  # ordre sur l'accueil (maquette du 04/11/2026, arbitrage PRO-20261104-181823)
   type: ["quantitatif"]  # protocole de la page (CLAUDE.md du site, « Production des ressources »)
   refonte: "2026-11-27"  # date de la relecture attestée ; absente = page pas encore refondue

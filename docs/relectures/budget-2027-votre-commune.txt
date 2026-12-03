@@ -1,4 +1,4 @@
-# relu le 2026-12-02 ; texte servi de /budget-2027-votre-commune/ ; empreinte a995a754eaa4154a (417 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-02 ; texte servi de /budget-2027-votre-commune/ ; empreinte 9fde148608c8b7a6 (418 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Budget 2027 : que sait-on réellement pour votre commune ?
 Le 4 novembre 2026, l’Assemblée nationale a rejeté le projet de loi de finances pour 2027 (0 voix pour, 458 contre, sur sa première partie telle qu’elle l’avait amendée) : depuis le 20 novembre 2026, le Sénat examine le texte initial du Gouvernement, où figurent les cinq principales mesures qu’il destinait aux collectivités.
@@ -416,3 +416,4 @@ Dernière évolution parlementaire intégrée : 29 novembre 2026.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
 Le Sénat peut modifier chaque mesure avant la loi définitive.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/budget-2027-votre-commune/
+Par Stéphane Lalut, économiste et chercheur indépendant.

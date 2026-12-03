@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/can-public-debt-come-down/ ; empreinte 86ab75dde2a05231 (778 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/can-public-debt-come-down/ ; empreinte 4c7052d1d9e1b8f5 (779 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can public debt come down?
 Yes.
@@ -777,3 +777,4 @@ Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025
 An accounting comparison: it says neither whether the gap comes from spending or revenue, nor which adjustment would be desirable.
 Implicit rate = interest paid / debt at the end of the previous year.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/
+By Stéphane Lalut, economist and independent researcher.

@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte 3dcaa328f93ec328 (341 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte a916125974a459f2 (342 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Neuf promesses de campagne : que peut vraiment faire un président ?
 Un président peut-il augmenter les salaires, baisser les prix, faire embaucher, rendre le pays plus sûr, expulser davantage ?
@@ -341,3 +341,4 @@ E-mail
 Copier le lien
 # 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 1 phrase(s)
 Couverture — Un président peut-il tenir ses promesses ?
+Par Stéphane Lalut, économiste et chercheur indépendant.

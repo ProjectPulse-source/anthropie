@@ -1,4 +1,4 @@
-# relu le 2026-11-19 ; texte servi de /dette-publique-generations-futures/ ; empreinte d1c62b42cf5969ad (613 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-19 ; texte servi de /dette-publique-generations-futures/ ; empreinte d0942b04c749edef (614 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 La dette publique est-elle un fardeau pour les générations futures ?
 Une dette peut laisser aux générations suivantes une charge, mais aussi des écoles, des routes et d’autres équipements.
@@ -613,3 +613,4 @@ La dépense actuelle de retraite est dans la position de départ ; le second ter
 L'édition précédente est un autre jeu de projections, non une évolution observée.
 Projections conditionnelles aux hypothèses de la Commission (Ageing Report 2024, réforme des retraites de 2023 appliquée).
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-generations-futures/
+Par Stéphane Lalut, économiste et chercheur indépendant.

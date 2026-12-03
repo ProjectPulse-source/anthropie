@@ -58,6 +58,11 @@ jobs:
       # puis contrôlée. Bloquant. AVANT les contrôles du site construit : ils doivent lire ce qui sera servi.
       - name: Typographie du site construit (bloquant)
         run: python3 scripts/typo_build.py public
+      # Provenance des CSV servis (arbitrage de l'auteur du 03/12/2026, point 2) : colonne `provenance` en dernière
+      # position (« Compilation : Stéphane Lalut | CC BY 4.0 | URL de la page »), sur les fichiers du build seulement ;
+      # ceux du dépôt, que relisent générateurs et scripts, ne changent pas. Bloquant : un CSV sans page source arrête.
+      - name: Provenance des CSV servis (bloquant)
+        run: python3 -m pip install --quiet pyyaml && python3 scripts/provenance_csv.py --temoin && python3 scripts/provenance_csv.py public
       # Porte deterministe (2026-09-02) : un depot incoherent ne se deploie pas. Trois controles
       # hors reseau, quelques secondes : compteurs de corpus, parite registre <-> fiches
       # (livres, AWP, articles), encodage console des scripts. Les controles reseau (Wikidata,

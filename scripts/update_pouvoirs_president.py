@@ -496,8 +496,9 @@ TXT = {
     "fr": {"titre": "Les {n} dispositions de l’article 19, acte par acte : ce que le texte de chaque article exige avant, "
                     "qui il fait intervenir ensuite",
            "t1": "L’article 19 dispense de contreseing {n} dispositions",
-           "t2": "acte par acte, ce que le texte de chaque article exige ou fait intervenir",
-           "titre_m": "L’article 19 dispense de contreseing {n} dispositions : acte par acte, ce que dit chaque article",
+           "t2": "acte par acte, selon le découpage de l’auteur : ce que le texte de chaque article exige ou fait intervenir",
+           "titre_m": "L’article 19 dispense de contreseing {n} dispositions : acte par acte, selon le découpage de l’auteur, "
+                       "ce que dit chaque article",
            "source": "Constitution du 4 octobre 1958, art. 8, 11, 12, 16, 18, 19, 54, 56, 61, en vigueur, lus sur "
                      "Légifrance {lu}",
            "note": "Case pleine : citation exacte de l’article (liste et justification sur la page). Case vide : rien "
@@ -514,8 +515,9 @@ TXT = {
     "en": {"titre": "The {n} provisions of article 19 of the French Constitution, act by act: what the text of each "
                     "article requires beforehand, whom it brings in afterwards",
            "t1": "Article 19 exempts {n} provisions from countersignature",
-           "t2": "act by act, what the text of each article requires or brings in",
-           "titre_m": "Article 19 exempts {n} provisions from countersignature: act by act, what each article says",
+           "t2": "act by act, as divided by the author: what the text of each article requires or brings in",
+           "titre_m": "Article 19 exempts {n} provisions from countersignature: act by act, as divided by the author, "
+                       "what each article says",
            "source": "Constitution of 4 October 1958, arts. 8, 11, 12, 16, 18, 19, 54, 56, 61 (Légifrance, read {lu}; "
                      "English translation: Conseil constitutionnel)",
            "note": "Filled cell: exact quotation of the article (list and justification on the page). Empty cell: "
@@ -553,11 +555,11 @@ def lignes_de(inv: list[dict], base: dict, lang: str) -> list[dict]:
 
 def desc_figure(r: dict, A: dict, lang: str) -> str:
     if lang == "fr":
-        return ("Matrice de %s actes répartis entre les %s dispositions de l'article 19, et quatre colonnes. Une case pleine "
+        return ("Matrice de %s actes, selon le découpage de l'auteur, répartis entre les %s dispositions de l'article 19, et quatre colonnes. Une case pleine "
                 "signifie que l'article lui-même contient une citation exacte de l'élément. %s actes n'y ont ni "
                 "élément exigé avant l'acte ni autre acteur pour la suite : %s."
                 % (A["n_actes"], A["n_renvois"], A["n_seuls_acte_maj"], A["seuls_acte_liste"]))
-    return ("Matrix of %s acts spread over the %s provisions of article 19, and four columns. A filled cell means that "
+    return ("Matrix of %s acts, as divided by the author, spread over the %s provisions of article 19, and four columns. A filled cell means that "
             "the article itself contains an exact quotation of the element. %s acts have neither an element required "
             "before the act nor another actor afterwards: %s."
             % (A["n_actes"], A["n_renvois"], A["n_seuls_acte_maj"], A["seuls_acte_liste"]))

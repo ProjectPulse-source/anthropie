@@ -117,6 +117,7 @@ journal:  # révisions qui changent la lecture de la page (partials/page-date-vi
   - {date: 2026-11-05, texte: "Correction: the answer on public debt presented as a fact what the site treats as a hypothesis; it now says that the shift of burdens is neither automatic nor necessarily unfavourable, and where the hypothesis is examined. The Anthropocene is a proposed geological epoch, not adopted as a formal unit in 2024. The displayed publication date was wrong (first online: April 2026)."}
   - {date: 2026-11-18, texte: "Definition aligned with AWP-01's canonical definition (§ 1.2): every local order is built by exporting its disorder elsewhere; an analytical grid, not fatalism."}
 ressource:  # /en/resources/ index: head of the analytical framework (PRO-20261025-225715); keeps its menu entry
+  signature: false  # l'auteur est déjà nommé au premier écran (`proposee_par`) ; mise en page D validée le 01-02/12/2026
   type: ["notion"]
   conception: "docs/conception/quest-ce-que-lanthropie.md"  # fiche de conception (regle 12), reprise du lot notions-a du 13/11/2026
   bloc: "notions"
