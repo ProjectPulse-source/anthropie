@@ -8,11 +8,11 @@
     <p><b>{{ .nE }} {{ cond .en "acts of" "actes sur" }} {{ .nA }}</b><span class="acc-marques" aria-hidden="true">{{ .marques | safeHTML }}</span></p>
   </div>
   {{- if .en }}
-  <p class="acc-porte__r">Of the {{ .nact }} acts the author identifies in the provisions that article 19 of the French Constitution exempts from countersignature, {{ .nenc }} bring in another actor, mandatorily or optionally, before or after the president, in the very text of their article.</p>
-  <p class="acc-porte__src">Constitution, article 19 · the author's breakdown and count</p>
+  <p class="acc-porte__r">Under Article 19 of the French Constitution, the author identifies {{ .nact }} acts exempt from countersignature. For {{ .nenc }} of them, the relevant constitutional article provides for another actor's involvement, whether mandatory or optional, before or after the president acts. <strong>The president appoints the prime minister. Can the president also dismiss the prime minister?</strong></p>
+  <p class="acc-porte__src">French Constitution, Article 19 · author's classification and count</p>
   <a class="acc-porte__go" href="{{ $p.RelPermalink }}">Understand the president's powers&nbsp;→</a>
   {{- else }}
-  <p class="acc-porte__r">Parmi les {{ .nact }} actes que l'auteur recense dans les dispositions dispensées de contreseing par l'article&nbsp;19 de la Constitution, {{ .nenc }} font intervenir un autre acteur, de façon obligatoire ou facultative, avant ou après le président, dans le texte même de leur article.</p>
+  <p class="acc-porte__r">Dans les dispositions dispensées de contreseing par l'article&nbsp;19 de la Constitution, l'auteur recense {{ .nact }} actes. Pour {{ .nenc }} d'entre eux, le texte même de l'article concerné prévoit l'intervention d'un autre acteur, obligatoire ou facultative, avant ou après le président. <strong>Le président nomme le Premier ministre. Peut-il aussi le révoquer&nbsp;?</strong></p>
   <p class="acc-porte__src">Constitution, article&nbsp;19 · découpage et décompte de l'auteur</p>
   <a class="acc-porte__go" href="{{ $p.RelPermalink }}">Comprendre les pouvoirs du président&nbsp;→</a>
   {{- end }}

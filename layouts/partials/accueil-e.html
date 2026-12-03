@@ -127,12 +127,12 @@
         {{/* — Dette — */}}
         <article class="acc-porte" id="porte-dette">
           <p class="acc-porte__k">{{ cond $en "Public finances" "Finances publiques" }}</p>
-          <h3 class="acc-porte__t"><a href="{{ $pDette.RelPermalink }}">{{ if $en }}Rising public debt, falling interest payments: how was that possible?{{ else }}Dette publique en hausse, intérêts en baisse&nbsp;: comment était-ce possible&nbsp;?{{ end }}</a></h3>
+          <h3 class="acc-porte__t"><a href="{{ $pDette.RelPermalink }}">{{ if $en }}Rising public debt, falling interest payments: why is that no longer the case?{{ else }}Dette publique en hausse, intérêts en baisse&nbsp;: pourquoi n'est-ce plus le cas&nbsp;?{{ end }}</a></h3>
           <div class="acc-gros">
             <p><b>{{ if $en }}{{ $v.d95 }}% → {{ $d20 }}%{{ else }}{{ $v.d95 }}&nbsp;% → {{ $d20fr }}&nbsp;%{{ end }}</b><span>{{ cond $en "debt / GDP" "dette / PIB" }}</span></p>
             <p class="acc-gros--orange"><b>{{ if $en }}{{ $v.i95 }}% → {{ $v.ic }}%{{ else }}{{ $v.i95 }}&nbsp;% → {{ $v.ic }}&nbsp;%{{ end }}</b><span>{{ cond $en "interest / GDP" "intérêts / PIB" }}</span></p>
           </div>
-          <p class="acc-porte__r">{{ if $en }}From 1995 to {{ $v.an }}, in France, public debt rose from {{ $v.d95 }}% to {{ $d20 }}% of GDP, while the interest burden fell from {{ $v.i95 }}% to {{ $v.ic }}% of GDP. The burden had risen back to {{ $iNow }}% of GDP by {{ $iAn }}.{{ else }}De 1995 à {{ $v.an }}, en France, la dette publique est passée de {{ $v.d95 }}&nbsp;% à {{ $d20fr }}&nbsp;% du PIB, tandis que la charge d'intérêts baissait de {{ $v.i95 }}&nbsp;% à {{ $v.ic }}&nbsp;% du PIB. Elle est remontée à {{ $iNow }}&nbsp;% du PIB en {{ $iAn }}.{{ end }}</p>
+          <p class="acc-porte__r">{{ if $en }}In France, from 1995 to {{ $v.an }}, public debt rose from {{ $v.d95 }}% to {{ $d20 }}% of GDP, while interest expenditure fell from {{ $v.i95 }}% to {{ $v.ic }}% of GDP: the falling average cost of debt offset the growth in outstanding debt. By {{ $iAn }}, interest expenditure had risen to {{ $iNow }}% of GDP. <strong>Can the interest bill keep rising even if debt stops growing?</strong>{{ else }}En France, de 1995 à {{ $v.an }}, la dette publique est passée de {{ $v.d95 }}&nbsp;% à {{ $d20fr }}&nbsp;% du PIB, mais sa charge d'intérêts est tombée de {{ $v.i95 }}&nbsp;% à {{ $v.ic }}&nbsp;% du PIB&nbsp;: la baisse du coût moyen compensait la hausse de l'encours. En {{ $iAn }}, la charge est remontée à {{ $iNow }}&nbsp;% du PIB. <strong>La facture peut-elle encore augmenter si la dette cesse de croître&nbsp;?</strong>{{ end }}</p>
           <p class="acc-porte__src">Insee · Eurostat · {{ cond $en "author's calculations" "calculs de l'auteur" }}</p>
           <a class="acc-porte__go" href="{{ $pDette.RelPermalink }}">{{ if $en }}Understand the cost of public debt&nbsp;→{{ else }}Comprendre le coût de la dette publique&nbsp;→{{ end }}</a>
         </article>
@@ -153,7 +153,7 @@
             <p><b>{{ $drVol }}%</b><span>of the volume · France, end-{{ $drAn }}</span></p>
             <p><b>{{ $drAct }}%</b><span>of the declared radioactivity</span></p>
           </div>
-          <p class="acc-porte__r">In France, at end-{{ $drAn }}, high-level waste made up {{ $drVol }}% of the volume of radioactive waste and {{ $drAct }}% of the declared radioactivity (mostly an upper bound, not an exact measurement).</p>
+          <p class="acc-porte__r">In France, at the end of {{ $drAn }}, high-level waste accounted for {{ $drVol }}% of radioactive waste by volume and {{ $drAct }}% of declared radioactivity (mostly an upper bound, not an exact measurement). <strong>Can volume alone tell us where radioactivity is concentrated, or which waste still has no disposal route?</strong></p>
           <p class="acc-porte__src">Andra, national inventory · author's calculations</p>
           <a class="acc-porte__go" href="{{ $pDr.RelPermalink }}">Understand what volume can tell us&nbsp;→</a>
         </article>
@@ -171,7 +171,7 @@
             <p><b>−{{ $lect }}</b><span>points en compréhension de l'écrit</span></p>
             <p><b>−{{ $math }}</b><span>points en mathématiques</span></p>
           </div>
-          <p class="acc-porte__r">Selon PISA, de 2015 à 2025, le score moyen des jeunes de 15&nbsp;ans scolarisés en France a baissé de {{ $lect }}&nbsp;points en compréhension de l'écrit et de {{ $math }} en mathématiques. TIMSS et PIRLS, qui portent sur d'autres classes et d'autres périodes, ne mettent pas en évidence la même baisse récente.</p>
+          <p class="acc-porte__r">Selon PISA, de 2015 à 2025, le score moyen des jeunes de 15&nbsp;ans scolarisés en France a baissé de {{ $lect }}&nbsp;points en compréhension de l'écrit et de {{ $math }} en mathématiques. TIMSS et PIRLS, qui portent sur d'autres classes et d'autres périodes, ne mettent pas en évidence la même baisse récente. <strong>Les évaluations se contredisent-elles vraiment&nbsp;?</strong></p>
           <p class="acc-porte__src">OCDE (PISA) · IEA (TIMSS, PIRLS)</p>
           <a class="acc-porte__go" href="{{ $pNiv.RelPermalink }}">Comprendre l'évolution du niveau des élèves&nbsp;→</a>
         </article>
@@ -185,12 +185,12 @@
       <h3 class="acc-porte__t"><a href="{{ $pAnth.RelPermalink }}">{{ partial "fr-typo.html" $pAnth.Title }}</a></h3>
       {{- if $en }}
       <p class="acc-rech__q">Do social systems resolve disorder, or displace it?</p>
-      <p class="acc-porte__r">A hypothesis put forward by Stéphane Lalut: social systems would displace disorder in space, in time or between social groups.</p>
-      <p class="acc-porte__src">Stéphane Lalut · Anthropy Working Paper no.&nbsp;1</p>
+      <p class="acc-porte__r">A hypothesis put forward by Stéphane Lalut: social systems may displace disorder across space, over time or between social groups. <strong>Its rule of inquiry: faced with a stable order, look for where the disorder goes before concluding that it has been resolved.</strong></p>
+      <p class="acc-porte__src">Stéphane Lalut · Anthropy Working Paper No.&nbsp;1</p>
       <a class="acc-porte__go" href="{{ $pAnth.RelPermalink }}">Discover the concept of anthropy&nbsp;→</a>
       {{- else }}
       <p class="acc-rech__q">Les systèmes sociaux résolvent-ils le désordre, ou le déplacent-ils&nbsp;?</p>
-      <p class="acc-porte__r">Une hypothèse proposée par Stéphane Lalut&nbsp;: les systèmes sociaux déplaceraient le désordre dans l'espace, dans le temps ou entre groupes sociaux.</p>
+      <p class="acc-porte__r">Une hypothèse proposée par Stéphane Lalut&nbsp;: les systèmes sociaux déplaceraient le désordre dans l'espace, dans le temps ou entre groupes sociaux. <strong>Face à un ordre stable, sa règle d'enquête invite à chercher où va le désordre avant de conclure qu'il est résolu.</strong></p>
       <p class="acc-porte__src">Stéphane Lalut · Anthropie Working Paper n°&nbsp;1</p>
       <a class="acc-porte__go" href="{{ $pAnth.RelPermalink }}">Découvrir le concept d'anthropie&nbsp;→</a>
       {{- end }}
@@ -198,9 +198,9 @@
   </div>
 
   <p class="acc-acces acc-acces--fp">
-    <a href="{{ $u.res }}">{{ if $en }}All enquiries{{ else }}Toutes les enquêtes{{ end }}</a>
-    <a href="{{ $u.livres }}">{{ if $en }}Discover the {{ lower $nLivres }} books{{ else }}Découvrir les {{ lower $nLivres }} livres{{ end }}</a>
-    <a href="{{ "/publications/" | relLangURL }}">{{ cond $en "Publications" "Les publications" }}</a>
+    <a class="btn btn--secondary" href="{{ $u.res }}">{{ if $en }}All enquiries{{ else }}Toutes les enquêtes{{ end }}&nbsp;→</a>
+    <a class="btn btn--secondary" href="{{ $u.livres }}">{{ if $en }}Explore the {{ lower $nLivres }} books{{ else }}Découvrir les {{ lower $nLivres }} livres{{ end }}&nbsp;→</a>
+    <a class="btn btn--secondary" href="{{ "/publications/" | relLangURL }}">{{ cond $en "Publications" "Les publications" }}&nbsp;→</a>
   </p>
 </section>
 
