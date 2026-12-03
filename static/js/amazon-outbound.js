@@ -3,7 +3,10 @@
 // Amazon Attribution (sept. 2026). Aucune donnée personnelle, aucun cookie.
 (function () {
   'use strict';
-  document.addEventListener('click', function (e) {
+  // `auxclick` (03/12/2026) : le clic du milieu ouvre un onglet sans déclencher `click` ; il échappait au compte
+  // (audit de la mesure, 06_PROMOTION/TRANSPOSITION_RESSOURCES_2026-12-03/AUDIT_MESURE_PASSAGES_LIVRES.md).
+  function compter(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
     var a = e.target && e.target.closest && e.target.closest('a[href*="amazon."]');
     if (!a) return;
     if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return;
@@ -14,5 +17,7 @@
       title: a.href,
       event: true
     });
-  });
+  }
+  document.addEventListener('click', compter);
+  document.addEventListener('auxclick', compter);
 })();
