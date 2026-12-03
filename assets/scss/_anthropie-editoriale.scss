@@ -29,7 +29,7 @@ $dz-filet: rgba(15, 15, 18, 0.18);
   color: $dz-gris; margin: 0 0 26px;
 }
 .dz-def .canonical-definition {
-  font: 300 clamp(31px, 4.7vw, 60px)/1.07 var(--font-serif) !important; letter-spacing: -0.018em;
+  font: 400 clamp(31px, 4.7vw, 60px)/1.1 var(--font-serif) !important; letter-spacing: -0.018em;
   color: var(--color-text-body, #1A1A1F); margin: 0 0 34px; max-width: 1120px;
 }
 .dz-ouv__pied { max-width: 960px; }
@@ -68,7 +68,7 @@ main .dz .dz-m-liste li::before { content: none !important; }
 
 // ----- haut de page : exergue, trois questions en cascade -----
 .dz h2#la-discipline-du-regard + p, .dz h2#the-discipline-of-attention + p {
-  margin: 6px 0 24px; font: italic 300 clamp(26px, 3vw, 38px)/1.18 var(--font-serif); color: $dz-marine;
+  margin: 6px 0 24px; font: italic 400 clamp(26px, 3vw, 38px)/1.18 var(--font-serif); color: $dz-marine;
 }
 .dz ol.trois-questions { display: block !important; list-style: none; margin: 26px 0 24px; padding: 0 !important; counter-reset: none; }
 main .dz ol.trois-questions li {
@@ -140,7 +140,7 @@ main .dz ol.trois-questions li:nth-child(3) { padding-left: 18% !important; }
 
 // ----- objections : un dossier, intitulés en marge -----
 .dz-obj__n { font: 600 12px/1.45 var(--font-sans); letter-spacing: 0.1em; text-transform: uppercase; color: $dz-marine; margin: 6px 0 0; }
-.dz-obj__n span { display: block; font: 300 40px/1 var(--font-serif); letter-spacing: 0; margin-bottom: 8px; }
+.dz-obj__n span { display: block; font: 400 40px/1 var(--font-serif); letter-spacing: 0; margin-bottom: 8px; }
 .dz-rang--obj .dz-texte > p > strong:first-child {
   display: block; margin-bottom: 10px; font: italic 400 clamp(22px, 2.3vw, 27px)/1.25 var(--font-serif); color: $dz-marine;
 }

@@ -121,7 +121,7 @@
   img { display: none; }
 
   .pub-thumb__label {
-    font-family: "Inter", system-ui, sans-serif;
+    font-family: var(--font-sans);
     font-size: 12px;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -131,7 +131,7 @@
   }
 
   .pub-thumb__name {
-    font-family: "Newsreader", Georgia, serif;
+    font-family: var(--font-serif);
     font-size: 22px;
     text-align: center;
     line-height: 1.18;
