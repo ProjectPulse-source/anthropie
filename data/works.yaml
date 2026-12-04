@@ -361,7 +361,7 @@ works:
     jel_codes: [Q42, Q56, Q57, O33]
     deposits:
       zenodo_fr: { doi: "10.5281/zenodo.24768004", url: "https://doi.org/10.5281/zenodo.24768004", status: published, date: "2026-12-03", version: "2", concept_doi: "10.5281/zenodo.19269243", previous_doi: "10.5281/zenodo.19269244" }  # v1 : 19269244 (2026-03-10)
-      zenodo_en: { doi: "10.5281/zenodo.24768021", url: "https://doi.org/10.5281/zenodo.24768021", status: published, date: "2026-12-03", version: "2", concept_doi: "10.5281/zenodo.19439920", previous_doi: "10.5281/zenodo.19439921" }  # v1 : 19439921 (2026-04-06) ; SSRN et MPRA portent la v1
+      zenodo_en: { doi: "10.5281/zenodo.24768021", url: "https://doi.org/10.5281/zenodo.24768021", status: published, date: "2026-12-03", version: "2", concept_doi: "10.5281/zenodo.19439920", previous_doi: "10.5281/zenodo.19439921" }  # v1 : 19439921 (2026-04-06) ; SSRN révisé en v2 le 2026-12-04 (titre, résumé, mots-clés, JEL, PDF de 20 p.) ; MPRA 128607 = v1 en file, archive fermée aux dépôts (constaté le 04/12)
       ssrn_en: { abstract_id: "6615305", doi: "10.2139/ssrn.6615305", url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6615305", status: approved }
       mpra_en: { item_id: "128607", url: "https://mpra.ub.uni-muenchen.de/id/eprint/128607", status: in_review, deposit_date: "2026-04-07" }
     site_pages:
