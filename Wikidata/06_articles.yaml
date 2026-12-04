@@ -7,9 +7,9 @@ articles_published:
 
   # ---------------------------------------------------------------------------
   - id: art-terrestres-2026-01
-    title_fr_works_yaml: 'Résister à la dématérialisation depuis Marseille'  # source : data/works.yaml ligne 362
-    title_fr_in_site_card: 'Sous le cloud, la fournaise'  # source : content/publications/terrestres-sous-le-cloud-la-fournaise.md ligne 2
-    title_resolution_note: 'Titre publié sur Terrestres = "Résister à la dématérialisation depuis Marseille" (URL et works.yaml) ; la fiche site card retient le titre éditorial initial "Sous le cloud, la fournaise" (data/works.yaml ligne 372 confirme : "Soumis sous titre initial").'
+    title_fr_works_yaml: '“Votre cloud, notre fournaise” : résister à la dématérialisation depuis Marseille'  # corrigé le 2026-12-04 (data/works.yaml, carte du site)
+    title_fr_in_site_card: '“Votre cloud, notre fournaise” : résister à la dématérialisation depuis Marseille'
+    title_resolution_note: 'Titre publié, relu sur terrestres.org le 2026-12-03 : "“Votre cloud, notre fournaise” : résister à la dématérialisation depuis Marseille" (titre et sous-titre). L''URL ne porte que le sous-titre ; "Sous le cloud, la fournaise" est le titre de soumission (2025-12-02), jamais publié.'
     publication_date: '2026-01-22'  # source : data/works.yaml ligne 363 + content/publications/terrestres-sous-le-cloud-la-fournaise.md ligne 3
     venue_name: 'Terrestres'  # source : data/works.yaml ligne 364
     venue_type: 'revue'  # source : data/works.yaml ligne 365 publisher_type

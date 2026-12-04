@@ -797,7 +797,7 @@ works:
   - id: art-terrestres-2026-01
     type: article
     status: published
-    canonical_title: { fr: "Résister à la dématérialisation depuis Marseille" }
+    canonical_title: { fr: "“Votre cloud, notre fournaise” : résister à la dématérialisation depuis Marseille" }  # titre publié, relu sur terrestres.org le 2026-12-03
     publication_date: "2026-01-22"
     publisher: "Terrestres"
     publisher_type: "revue"

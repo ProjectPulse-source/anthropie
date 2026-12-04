@@ -1,5 +1,5 @@
 ---
-title: "Sous le cloud, la fournaise"
+title: "“Votre cloud, notre fournaise” : résister à la dématérialisation depuis Marseille"  # titre publié ; « Sous le cloud, la fournaise » = titre de soumission
 date: 2026-01-22
 revue: "Terrestres"
 source_type: "Revue"
