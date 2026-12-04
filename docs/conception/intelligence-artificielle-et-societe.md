@@ -283,5 +283,9 @@ internationales sur l'IA (point 8) sans déplacer les pages qui appartiennent d�
 - `knowsAbout` (quatrième territoire, `data/author.toml`) : non fait (motif : l'auteur reconnaît le territoire quand le
   dossier est « correctement relié aux autres productions » ; les liens de retour se posent avec le chantier des
   relations, point 2 de l'arbitrage d'exécution du 04/12).
-- Publication : commit poussé le 04/12/2026 sur le « pousse » de l'auteur ; attestation de la version servie : à faire
-  au déploiement.
+- Publication : fait (04/12/2026) — commit `9d8b4a1d` poussé sur le « pousse » de l'auteur, après les contrôles refaits
+  sur l'état exact du commit (copie de travail isolée : `check-all --ci`, build, typographie, liens, rendu, dates,
+  relecture, tous à 0) ; déploiement 47404919622 réussi, contrôle de fumée de la production compris.
+- Attestation de la version servie : fait (04/12/2026) — texte servi identique au build contrôlé (FR 110 blocs, EN 111 ;
+  témoin : une ligne altérée est vue) ; phrase-résultat présente FR et EN ; quatre images servies aux octets près ; bloc
+  `#ia` des deux index, `llms.txt`, plans du site FR et EN et lien de langue servis.

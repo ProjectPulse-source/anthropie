@@ -17,6 +17,8 @@
   fil élargi aux six textes, titre, attributions précisées, anglais idiomatique.
 - Contrôles : build 0, `typo_build` 0, `check-all --ci` 0, `audit-liens-build` 0 critique, `check-rendu-ressources` 0,
   `check-dates-build` 0, `check-relecture --strict` 0 ; recette 320-1 600 px FR et EN ; langue relue sur le texte servi.
+- Publié : `9d8b4a1d`, déploiement 47404919622 (contrôle de fumée compris) ; version servie attestée le 04/12 (texte servi
+  identique au build contrôlé, FR et EN ; images, index, `llms.txt` et plans du site servis).
 - Reste : liens de retour vers le dossier (« À propos », fiches des publications et de l'AWP-06, pages liées, pages des
   livres) et `knowsAbout` du quatrième territoire (`data/author.toml`), avec le chantier des relations ; pilote des
   fiches de publications enrichies ; état initial de la mesure non relevé (aucune comparaison avant et après ne sera
