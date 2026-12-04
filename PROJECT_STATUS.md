@@ -1,5 +1,27 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-04 — Dossier « Intelligence artificielle et société » publié (FR et EN), quatrième territoire de l'auteur
+
+- Pages `/intelligence-artificielle-et-societe/` et `/en/artificial-intelligence-and-society/` (type `corpus`, nouveau
+  bloc `ia` de l'index, page seule donc sans barre) : le fil en une phrase, une synthèse, quatre questions (nécessité,
+  coûts, pouvoir, savoir) en six sections, les limites, la grille du corpus (genre, date, lien et apport de chaque
+  production) et une FAQ. Relie les six textes parus en 2026 (*En attendant Nadeau*, quatre ; *Terrestres* ;
+  *Sociologie du travail*), l'AWP-06, des passages d'*ANTHROPIE* et de *L'Odyssée des idées* et les pages liées du
+  site. Commande `/dossier-ia-societe` de `D:\PRO` (décision de l'auteur du 04/12).
+- Fiche de conception `docs/conception/intelligence-artificielle-et-societe.md` (étude préalable, fiche D0, étapes) ;
+  cartes de partage et vignettes (`og_ressources_texte.py`, quatre images) ; `llms.txt` (FR et EN) ;
+  `ressource.refonte: 2026-12-04` et instantanés de relecture FR et EN.
+- Citations : les 44 de la page FR retrouvées mot pour mot dans les textes sources (témoin : une citation altérée est
+  signalée) ; 20 phrases vérifiées sur les versions parues ; DOI résolus. Vérification contradictoire de la page
+  arbitrée le 04/12 (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-04_dossier_ia_societe_arbitrage.md`) :
+  fil élargi aux six textes, titre, attributions précisées, anglais idiomatique.
+- Contrôles : build 0, `typo_build` 0, `check-all --ci` 0, `audit-liens-build` 0 critique, `check-rendu-ressources` 0,
+  `check-dates-build` 0, `check-relecture --strict` 0 ; recette 320-1 600 px FR et EN ; langue relue sur le texte servi.
+- Reste : liens de retour vers le dossier (« À propos », fiches des publications et de l'AWP-06, pages liées, pages des
+  livres) et `knowsAbout` du quatrième territoire (`data/author.toml`), avec le chantier des relations ; pilote des
+  fiches de publications enrichies ; état initial de la mesure non relevé (aucune comparaison avant et après ne sera
+  revendiquée).
+
 ## 2026-12-03 — AWP-04 version 2 publiée sur Zenodo (FR 10.5281/zenodo.24768004, EN 24768021) ; site aligné ; Wikidata à jour
 
 - Nouveau titre : « Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? » (EN

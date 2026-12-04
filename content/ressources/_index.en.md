@@ -32,6 +32,10 @@ blocs:
     titre_barre: "Presidential promises"   # bar badge: the full title overflows at 390 px
     dossier: true
     chapo: "Who can decide, with whose agreement, within what time — and how to check the result? The French case."
+  - id: ia
+    # Fourth territory of the author (decision of 04/12/2026): see content/ressources/_index.md.
+    titre: "Artificial Intelligence and Society"
+    chapo: "Artificial intelligence as an economic, historical, political, cultural and social fact: the author's texts published in journals, books and working papers, and the question that connects them."
   - id: notions
     # Same decision as the French index (PRO-20261025-225715): framework block; `notions` id kept (published anchor).
     titre: "Anthropy: the author’s analytical framework"

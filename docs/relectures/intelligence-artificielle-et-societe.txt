@@ -1,0 +1,167 @@
+# relu le 2026-12-04 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte 87419e4e1d12310b (166 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+ENCette page existe aussi en anglais — English version
+Intelligence artificielle et société : coûts, savoir et pouvoir
+Par Stéphane Lalut, économiste et chercheur indépendant.
+Une nécessité installée avant d’être prouvée, des coûts reportés sur des quartiers et des travailleurs, une administration qui prend le silence pour une approbation, une réponse fluide qui laisse la vérification à l’usager, une lignée d’ancêtres reconstruite après coup : six textes de Stéphane Lalut parus en 2026 dans trois revues, deux de ses livres et le working paper AWP-06 traitent l’intelligence artificielle sous ces angles.
+Cette page dit ce que chacun apporte, et ce qui les relie.
+Page publiée le 4 décembre 2026
+Le fil en une phrase
+Chacun sur son terrain, les six textes que Stéphane Lalut a publiés en revue sur l’intelligence artificielle montrent un signal visible ou mesurable pris pour ce qu’il devait établir : une dépendance pour une nécessité, la fluidité du cloud pour une absence de coûts, une métrique pour le travail accompli, l’absence de recours pour une décision juste, une ressemblance pour une filiation, les traces d’un lecteur pour son jugement.
+Ce qui relie ces textes
+Ce qu’un dispositif ne voit pas ou ne compte pas ne disparaît pas pour autant : il passe à d’autres.
+La chaleur et l’électricité des data centers pèsent sur des quartiers populaires de Marseille ; ce que les métriques ne saisissent pas du travail de relation retombe sur ceux qui l’exercent et sur ceux qu’ils accompagnent ; l’erreur qu’aucun recours ne signale se reproduit chez ceux qui contestent le moins ; la vérification d’une réponse fluide revient à l’usager et à l’enseignant.
+La nécessité, elle, se fabrique en deux temps : un récit, qui présente la technique comme l’infrastructure du futur, puis une installation dans l’école, l’armée, l’hôpital et l’administration, avant même l’usage.
+Récit, installation et report ne forment pas une séquence que chaque texte décrirait : ce sont des mouvements que certains textes documentent, chacun sur son terrain.
+D’où quatre questions, que la page suit dans cet ordre :
+Nécessité : comment une technique devient-elle nécessaire avant d’avoir fait ses preuves ?
+Coûts : où vont les coûts que l’IA ne montre pas, et que devient le travail qu’elle prétend remplacer ?
+Pouvoir : une administration qui calcule peut-elle encore savoir qu’elle se trompe ?
+Savoir : qui vérifie, quand la réponse est fluide, et d’où vient l’intelligence artificielle ?
+Ces textes ne disent pas que l’intelligence artificielle est mauvaise.
+Ils demandent où va ce qu’elle rend fluide, et qui garde les moyens de le voir et de le contester.
+Comment une technique devient-elle nécessaire avant d’avoir fait ses preuves ?
+Dans « La nécessité fabriquée » (En attendant Nadeau, 5 mai 2026), recension de IA.
+Le grand enfumage de Lou Welgryn et Théo Alves Da Costa, Stéphane Lalut dégage un mécanisme que le livre rend visible sans l’isoler comme tel : l’industrie de l’IA « se rend nécessaire avant même d’avoir prouvé sa nécessité ».
+Le livre en établit la raison économique, que la recension résume ainsi : « faute de pouvoir être rentable au sens classique, l’industrie doit devenir indispensable ».
+Le récit est l’instrument central de cette fabrication ; quand il ne suffit plus, l’industrie passe en force, et la recension lit ses quatre points d’enracinement (l’école, l’armée, l’hôpital, l’administration) comme quatre verrous qui « renversent la chronologie habituelle de la dépendance : ordinairement, on s’inquiète d’un assujettissement après qu’il est advenu ; ici, le mouvement précède l’usage ».
+Elle signale enfin le scénario que le livre n’examine pas : celui où la rentabilité finirait par advenir grâce à cette fabrication même.
+Le working paper AWP-06 décrit l’autre face du mécanisme : comment le coût d’une infrastructure numérique devient une dette, par l’engagement, la garantie publique et l’irréversibilisation (notion résumée dans la page « Qu’est-ce que la dette technologique ? »).
+La page de données « Data centers : les gigawatts réservés annoncent-ils la consommation ? » éprouve l’annonce sur les séries du gestionnaire du réseau, RTE : une puissance réservée n’est encore ni une consommation, ni un engagement irréversible.
+Où vont les coûts que l’IA ne montre pas ?
+Dans un article d’intervention paru dans Terrestres, revue d’écologie politique, « “Votre cloud, notre fournaise” : résister à la dématérialisation depuis Marseille » (22 janvier 2026), Stéphane Lalut part d’un lieu, Marseille, où atterrissent des câbles sous-marins et où des data centers s’installent dans des quartiers populaires, pour demander qui en supporte les coûts et qui décide de leur implantation. « Le numérique promet la fluidité.
+Il produit la friction, ailleurs. » Même le verdissement que les opérateurs affichent est, selon lui, « comptable, pas physique ». « Le numérique est un système de transfert » : l’article propose d’enquêter sur ce transfert (qui absorbe le désordre ? où ? par quelles techniques est-il rendu invisible ?) et d’en faire un objet de délibération locale.
+Le jalon « Psittacisme 2.0 » d’ANTHROPIE (2025, p.
+605-608) part du principe des grands modèles de langage, des corrélations apprises pour prédire le mot suivant, et dresse la liste des reports qui accompagnent leur arrivée : vers les infrastructures matérielles, les travailleurs déplacés, les créateurs dont les œuvres servent de carburant, les institutions « sommées de rattraper », chacun de nous « invité à vérifier, contextualiser, assumer ».
+Que devient le travail que l’IA prétend remplacer ?
+Dans son compte rendu de The Last Human Job d’Allison Pugh (Sociologie du travail, vol.
+68, n° 2, 2026, DOI 10.4000/16rju), Stéphane Lalut restitue la thèse de la sociologue américaine : le travail de relation (connective labor) est usé par les scripts et les métriques bien avant l’automatisation.
+Il lit dans l’enquête un mécanisme de transfert : ce que les organisations ne peuvent ni mesurer ni standardiser « ne disparaît pas.
+Ce reste est transféré », sur les personnes qui exercent ce travail et sur celles qu’elles accompagnent, d’autant plus durablement que les métriques tendent à faire disparaître ce qu’elles ne saisissent pas.
+Le livre montre ce transfert socialement asymétrique : la connexion humaine personnalisée tend à devenir un bien de luxe.
+Le compte rendu rapproche enfin l’enquête d’un article paru dans la même revue sur le travail qui fabrique l’IA (Camille Girard-Chanudet, 2025), qu’il lit en miroir : si l’IA repose elle-même sur un travail humain fragile, celui qu’elle prétend remplacer est déjà affaibli par les dispositifs de mesure qui le gouvernent.
+L’Odyssée des idées (2026) consacre une escale à ce travail caché, « Digital Labor : les petites mains de l’intelligence artificielle » (escale 246, p.
+656-658, à partir de l’enquête d’Antonio Casilli), et sa dernière escale prolonge la question vers les robots : « qui décide quels gestes méritent d’être automatisés ? » (escale 250, p.
+670).
+Une administration qui calcule peut-elle encore savoir qu’elle se trompe ?
+« Gouverner sans être contredit » (En attendant Nadeau, 3 novembre 2026) recense Intelligence artificielle & nouveau fascisme du philosophe Rainer Mühlhoff (Agone).
+Le cœur du livre est une expérience de pensée : une administration qui décide de manière à être le moins contestée possible, et n’apprend ses erreurs que par les recours.
+Or ceux qui contestent le moins sont ceux qui en ont le moins les moyens : « leurs erreurs ne remontent pas, le modèle les reproduit », et, pour cette administration, « le silence des administrés vaut approbation ».
+Stéphane Lalut éprouve la thèse sur un précédent européen que le livre ne cite qu’en note : l’affaire néerlandaise des allocations de garde d’enfants, où les garanties existaient et ont longtemps échoué.
+La défaillance n’y était pas seulement celle d’un modèle : la commission d’enquête parlementaire impute le désastre à l’application d’une législation rigide plus qu’au modèle seul, et met en cause la justice administrative.
+La recension en tire une condition : « la correction d’une injustice administrative ne peut reposer sur les seules personnes qu’elle frappe ».
+Et, contre une lecture qui ferait du calcul probabiliste le problème, elle rappelle la loi française de 1898 sur les accidents du travail : ce qui distingue un usage d’un autre « n’est donc pas la probabilité elle-même, mais la destination qu’on lui donne ».
+Sa conclusion : « Le danger commence quand une société perd les moyens de savoir qu’elle se trompe. »
+Le jalon « Algorithmes : prédire sans voir, gouverner sans nom » d’ANTHROPIE (p.
+586-590) suit la même logique dans la justice prédictive américaine : le risque calculé met de l’ordre dans les audiences, l’erreur et la stigmatisation « retombent sur les mêmes populations ».
+Qui vérifie, quand la réponse est fluide ?
+Pour les réponses des grands modèles de langage, ANTHROPIE décrit un report de la vérification : « L’ordre phrastique impeccable déporte le désordre de la vérification » (p.
+589) ; le livre parle plus loin d’une « dette de vérification » qui « bascule sur l’usager, l’éditeur, le juge » (p.
+607).
+Il en suit les effets à l’école, où une part de la charge passe à l’enseignant, « tenu de vérifier, contextualiser, réécrire » (p.
+606).
+Deux pages du site traitent cette question. « Comment l’écriture a-t-elle transformé la pensée ? » confronte les deux objections du Phèdre de Platon à l’écriture aux critères proposés en 2026 pour juger la dépendance à l’IA : une réponse juste n’est pas encore un savoir.
+L’activité de littérature pour la Première fait comparer aux élèves deux réponses sur l’auteur d’une citation célèbre, rédigées sur le modèle de celles d’un assistant d’IA, puis chercher la réponse dans les œuvres elles-mêmes.
+« Parler sans savoir à qui » (En attendant Nadeau, hors-série « États du livre », 11 août 2026) oppose deux régimes culturels.
+Les formes dominantes se règlent désormais sur les traces de leurs destinataires : Spotify « oriente la suite de l’écoute avant même que vous ayez su si vous aimiez la précédente ».
+Le livre, lui, s’adresse à un lecteur qu’il ne peut ni qualifier d’avance ni rectifier en cours de route ; il « vaut sans administrer la preuve de ce qu’il vaut ».
+Ce que le livre conserve, conclut l’article, « c’est un risque : parler sans retour, et tenir que quelque chose vaut même quand rien ne le confirme ».
+L’escale de L’Odyssée des idées consacrée aux algorithmes (escale 244, p.
+651-653) part de la typologie de Dominique Cardon (popularité, autorité, réputation, prédiction) et en tire une leçon : les algorithmes « reconduisent nos habitudes en les donnant pour des choix » ; une société qui « se rêve mesurable, prévisible, optimisable » paie ce rêve, car « ce qui ne se mesure pas s’efface ».
+D’où vient l’intelligence artificielle ?
+« Le passé recalculé » (En attendant Nadeau, 2 septembre 2026) recense l’Histoire culturelle de l’IA dirigée par Alexandre Gefen (CNRS Éditions).
+Stéphane Lalut salue un volume qui défait le mythe d’une naissance en 1956, à Dartmouth, et relève ce qu’il laisse sans règle commune : d’un chapitre à l’autre, préfiguration, généalogie, anticipation et filiation ne sont pas distinguées, et le volume « abandonne au lecteur le soin de distinguer la filiation de l’analogie ».
+Le nom même, note-t-il, « ne décrit pas un objet : il institue un champ, qui se choisira ensuite des ancêtres ».
+Il relève aussi que le passé y est instruit quand le présent n’est que constaté : le livre analyse « beaucoup moins les dispositifs, les travailleurs et les choix qui fabriquent aujourd’hui son évidence ».
+Sa conclusion : « les ancêtres ne sont pas trouvés, ils sont institués ».
+La dernière escale de L’Odyssée des idées (escale 250, p.
+667-668) arrive au même constat en examinant un à un les penseurs dont on fait les ancêtres de la machine pensante : la filiation Descartes, Spinoza, Newton, Leibniz « est une reconstruction, et aucun d’eux n’avait notre projet » ; « la postérité les a enrôlés dans une histoire qu’ils n’avaient pas écrite ».
+L’escale consacrée à Turing (escale 191, p.
+526-527) part de sa conférence du 20 février 1947 devant la London Mathematical Society : refusant à la machine intelligente le privilège de l’infaillibilité, il y plaçait l’erreur au cœur de l’intelligence.
+Ce que ces textes ne sont pas
+Des travaux techniques.
+Aucun n’est une recherche sur le fonctionnement des modèles.
+ANTHROPIE en expose le principe en quelques lignes (p.
+605) pour en lire les effets ; l’auteur, économiste, traite l’intelligence artificielle comme fait économique, historique, politique, culturel et social.
+Des enquêtes de terrain.
+Trois recensions et un compte rendu discutent les enquêtes et les thèses d’autres auteurs, dont ils dégagent un mécanisme, un précédent ou une règle absente ; l’article de Terrestres est un texte d’intervention.
+Seule la page sur les data centers mesure, sur le réseau électrique français.
+Une théorie achevée.
+Le fil décrit ici est une lecture de ces textes, faite après eux, et les quatre questions qui organisent la page n’en font pas une théorie.
+Les textes, un par un
+Texte
+Genre, revue, date
+Ouvrage discuté
+Ce que le texte apporte
+« “Votre cloud, notre fournaise” »
+article, Terrestres, 22/01/2026
+—
+les data centers de Marseille lus comme transfert de coûts vers des quartiers ; la notion de dette entropique
+« La nécessité fabriquée »
+recension, En attendant Nadeau, 05/05/2026
+L.
+Welgryn et T.
+Alves Da Costa, IA.
+Le grand enfumage (Payot)
+la nécessité fabriquée avant d’être prouvée ; quatre verrous ; le scénario non examiné
+AWP-06
+working paper, Zenodo, 07/05/2026
+—
+le coût d’infrastructure devenu dette ; quatre registres de coûts couplés
+« Parler sans savoir à qui »
+article, En attendant Nadeau, 11/08/2026
+—
+le livre, forme qui ne se règle pas sur les traces de ses lecteurs
+« Le passé recalculé »
+recension, En attendant Nadeau, 02/09/2026
+A.
+Gefen (dir.), Histoire culturelle de l’IA (CNRS Éditions)
+filiation ou analogie : la règle historiographique absente ; le présent non instruit
+Compte rendu de The Last Human Job
+compte rendu, Sociologie du travail, 09/09/2026, DOI 10.4000/16rju
+A.
+J.
+Pugh (Princeton University Press)
+le transfert du non-mesuré, lu dans l’enquête ; la lecture en miroir du travail qui fabrique l’IA
+« Gouverner sans être contredit »
+recension, En attendant Nadeau, 03/11/2026
+R.
+Mühlhoff, Intelligence artificielle & nouveau fascisme (Agone)
+le précédent néerlandais ; la loi de 1898 ; les conditions d’une décision révisable
+ANTHROPIE, jalons 2013 et 2022
+livre, 2025
+—
+algorithmes et grands modèles de langage lus comme reports de coûts (p.
+586-590, 605-608)
+L’Odyssée des idées, escales 191, 244, 246 et 250
+livre, 2026
+—
+Turing ; les algorithmes et nos traces ; le travail caché ; la lignée reconstruite et l’automatisation du geste
+Un prolongement possible : l’hypothèse de l’auteur
+Le fil de ces textes rejoint une hypothèse que l’auteur développe dans ses livres et ses working papers, et qu’il présente comme telle :
+L’anthropie est l’hypothèse selon laquelle les systèmes sociaux déplacent le désordre plutôt qu’ils ne le résolvent.
+Les recensions et le compte rendu ne l’appliquent pas : ils discutent les livres d’autres auteurs, et le rapprochement est fait ici, après coup.
+Questions fréquentes
+Qu’a écrit Stéphane Lalut sur l’intelligence artificielle ?
+En 2026, quatre textes dans En attendant Nadeau (recensions des livres de Lou Welgryn et Théo Alves Da Costa, d’Alexandre Gefen et de Rainer Mühlhoff, et un article sur le livre face aux algorithmes), un article dans Terrestres sur les data centers de Marseille et un compte rendu de The Last Human Job d’Allison Pugh dans Sociologie du travail.
+S’y ajoutent le working paper AWP-06 sur les infrastructures numériques, des passages de ses livres ANTHROPIE (2025) et L’Odyssée des idées (2026), et des pages de son site sur les data centers, la dette technologique, le Phèdre de Platon face à l’IA et la vérification d’une citation en classe de Première.
+Quel est le fil commun de ces textes sur l’IA ?
+Chacun sur son terrain, ils montrent un signal visible ou mesurable pris pour ce qu’il devait établir : une dépendance pour une nécessité, la fluidité du cloud pour une absence de coûts, une métrique pour le travail accompli, l’absence de recours pour une décision juste, une ressemblance pour une filiation, les traces d’un lecteur pour son jugement.
+Ce que le signal laisse dehors ne disparaît pas : il passe à des quartiers, à des travailleurs, à des administrés ou à des usagers.
+D’où quatre questions, sur la nécessité, les coûts, le pouvoir de contester et le savoir.
+Ce fil est une lecture de ces textes, faite après eux.
+Ces textes sont-ils des travaux techniques sur l’intelligence artificielle ?
+Non.
+Ce sont trois recensions, un compte rendu, deux articles, le working paper AWP-06 et des passages de livres d’un économiste et essayiste : ils traitent l’IA comme fait économique, historique, politique, culturel et social.
+ANTHROPIE en expose le principe technique en quelques lignes (des corrélations apprises pour prédire le mot suivant) afin d’en lire les effets, sans recherche technique propre.
+Seule une page du site mesure, à partir des séries de RTE, ce que les data centers réservent et consomment sur le réseau électrique français.
+Où lire ces textes ?
+Les textes d’En attendant Nadeau et de Terrestres sont en accès libre sur les sites des revues ; le compte rendu de Sociologie du travail est en libre accès sur OpenEdition (DOI 10.4000/16rju) ; le working paper AWP-06 est déposé sur Zenodo (DOI 10.5281/zenodo.20025421).
+Les liens figurent sur cette page.
+Toutes les ressources : données, dossiers et repères →
+Transmettre
+WhatsApp
+Bluesky
+LinkedIn
+X
+E-mail
+Copier le lien

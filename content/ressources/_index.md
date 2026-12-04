@@ -69,6 +69,12 @@ blocs:
     dossier: true
     chapo: "Qui peut décider, avec quels accords, dans quel délai — et comment vérifier le résultat ?"
     # Remplace le bloc « Pouvoir et institutions » (arbitrage PRO-20261005-153428, décision de l'auteur du 05/10).
+  - id: ia
+    # Quatrième territoire de l'auteur (décision du 04/12/2026, commande /dossier-ia-societe) : le dossier relie ses
+    # textes publiés sur l'IA. Bloc d'une seule page pour l'instant (pas de barre) ; accueillera les ressources
+    # internationales sur l'IA (arbitrage d'exécution du 04/12, point 8). Fiche : docs/conception/intelligence-artificielle-et-societe.md
+    titre: "Intelligence artificielle et société"
+    chapo: "L'intelligence artificielle comme fait économique, historique, politique, culturel et social : les textes de l'auteur parus en revue, ses livres et ses working papers, et la question qui les relie."
   - id: notions
     # Le cadre d'analyse de l'auteur (arbitrage PRO-20261025-225715, 25/10/2026) : la définition, les notions et le
     # Registre des coûts déportés, séparés des dossiers de faits, qui ne sont jamais présentés comme ses démonstrations.

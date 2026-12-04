@@ -167,6 +167,16 @@ def cartes() -> list:
          "Le pouvoir, de Machiavel à Foucault et au-delà.", "le-pouvoir-de-machiavel-a-foucault",
          frise([("1513", "Machiavel"), ("1651", "Hobbes"), ("1789", "Légitimité"), ("1975", "Foucault"), ("1979", "Thatcher")]),
          ["1513", "Machiavel", "1651", "Hobbes", "1789", "légitimité", "1975", "Foucault", "1979", "Thatcher"]),
+        # Dossier « Intelligence artificielle et société » (04/12/2026) : les quatre questions de la grille, dans l'ordre
+        # de la page (arbitrage de la vérification contradictoire du 04/12 : la grille remplace la triade de la synthèse).
+        ("intelligence-artificielle-et-societe", False, "og-texte-ia.jpg", ["Intelligence artificielle", "et société"],
+         "Coûts, savoir et pouvoir", "intelligence-artificielle-et-societe",
+         rangees([(["Nécessité", "Coûts"], og.SEC, False), (["Pouvoir", "Savoir"], og.C1, True)]),
+         ["nécessité", "coûts", "pouvoir", "savoir"]),
+        ("intelligence-artificielle-et-societe", True, "og-texte-ia-en.jpg", ["Artificial Intelligence", "and Society"],
+         "Costs, Knowledge and Power", "en/artificial-intelligence-and-society",
+         rangees([(["Necessity", "Costs"], og.SEC, False), (["Power", "Knowledge"], og.C1, True)]),
+         ["necessity", "costs", "power", "knowledge"]),
         ("tabula-rasa-locke", False, "og-texte-tabula.jpg", ["La tabula rasa"],
          "Locke a-t-il vraiment parlé d’une page blanche ?", "tabula-rasa-locke",
          frise([("", "Tablette"), ("", "Locke"), ("", "Leibniz")]), ["tablette", "Locke", "Leibniz"]),
