@@ -21,7 +21,8 @@
 {{- $public := $p.public | default "bénéficiaires" -}}
 {{- /* Vocabulaire de la structure partenaire (auteur, 02/11/2026 : page d'essai pour universités du temps libre et associations) ; défaut « comité ». */ -}}
 {{- $structure := $p.structure | default "comité" -}}
-{{- $pronom := cond (eq $structure "association") "Elle" "Il" -}}
+{{- /* Pronom accordé au genre de la structure : féminin pour « association » et « académie » (Académie de Lyon, 04/12/2026). */ -}}
+{{- $pronom := cond (in (slice "association" "académie") $structure) "Elle" "Il" -}}
 {{- $fin := time.AsTime ($p.fin | default "2027-03-31") -}}
 <div class="oc" data-partner="{{ $p.partner }}" data-structure="{{ $structure }}">
   <header class="oc-tete">
