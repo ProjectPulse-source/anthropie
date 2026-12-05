@@ -15,11 +15,11 @@ public_singulier: "client"
 partage: true
 # Encadré du décideur et compteur masqué (05/12/2026, avis externe Boulanger-01, point 6, accepté avec modification) :
 # la démonstration tourne sur le compteur d'essai des comités (100) ; l'afficher faisait lire « 100 livres » à un
-# magasin à qui l'on en propose 20. Le plafond est écrit dans l'encadré ; la page /liseuse/ d'un magasin garde son compteur.
+# magasin à qui l'on en propose 50 (20 jusqu'au 05/12 au soir, 50 depuis : décision de l'auteur). Le plafond est écrit dans l'encadré ; la page /liseuse/ d'un magasin garde son compteur.
 compteur_masque: true
 pour_magasin:
   titre: "Vous dirigez un magasin ? Voici la page que verront vos clients."
-  texte: "Votre équipe affiche le code QR de votre magasin au rayon des liseuses, ou le montre à l'écran lors de l'achat ; le client choisit ensuite son livre sur cette page, quand il le souhaite. Vingt livres sont réservés aux clients de chaque magasin jusqu'au 31 mars 2027, financés par l'auteur ; la page de votre magasin affiche le nombre restant. Rien d'autre à gérer : ni stock, ni caisse, ni inscription, ni suivi."
+  texte: "Votre équipe affiche le code QR de votre magasin au rayon des liseuses, ou le montre à l'écran lors de l'achat ; le client choisit ensuite son livre sur cette page, quand il le souhaite. Cinquante livres sont réservés aux clients de chaque magasin jusqu'au 31 mars 2027, financés par l'auteur ; la page de votre magasin affiche le nombre restant. Rien d'autre à gérer : ni stock, ni caisse, ni inscription, ni suivi."
   bouton: "Je souhaite proposer cette offre dans mon magasin"
   sujet: "Un livre offert avec la liseuse : mon magasin est intéressé"
   corps: "Bonjour,\n\nJe souhaite proposer à nos clients l'offre « un livre offert avec votre liseuse Kindle ».\n\nMagasin (ville) : \nNom et fonction : \n"
