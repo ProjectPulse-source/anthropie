@@ -318,4 +318,12 @@ internationales sur l'IA (point 8) sans déplacer les pages qui appartiennent d�
   en productivité sans que l'industrie en tire profit », accord « Leurs erreurs ne remontent pas », trait d'union de
   « well-formed »). `ressource.refonte: 2026-12-05` ; instantanés refaits sur le build de la CI : FR 352 phrases, EN 356 ;
   `check-relecture --strict` 0.
-- Publication : non fait (motif : « pousse » de l'auteur attendu).
+- Publication : fait (05/12/2026) — commit `ca24a905` poussé sur le « pousse » de l'auteur, rejoué sur `d963a9dd`
+  (veille automatique du projet de loi de finances ; seul fichier commun, `data/dates_affichage.json`, fusionné sans
+  recouvrement) ; contrôles refaits sur l'état exact du commit, dans une copie séparée : build, typographie,
+  `check-all --ci`, liens, rendu, dates et relecture en mode CI, tous à 0 (la relecture stricte ne signale que
+  `/en/2027-budget-your-municipality/`, apportée par la veille) ; déploiement 47541124810 réussi, contrôle de fumée de
+  la production compris.
+- Attestation de la version servie : fait (05/12/2026) — texte servi identique au build contrôlé (FR 170 blocs, EN 171 ;
+  témoin : une ligne altérée est vue) ; feuille de style servie avec les composants D+ ; cinq vignettes servies ; date
+  visible, `dateModified` et plans du site FR et EN au 5 décembre 2026.

@@ -21,7 +21,10 @@
   « reports it it ») : séparateurs ajoutés, invisibles à l'écran.
 - Contrôles : build 0, `typo_build` 0, `check-all --ci` 0, liens 0, rendu et dates conformes, recette 320 à 1 600 px FR
   et EN, relecture phrase à phrase, instantanés FR 352 et EN 356 phrases, `check-relecture --strict` 0. Fiche de
-  conception : section « Refonte de forme D+ ». Publication : sur « pousse ».
+  conception : section « Refonte de forme D+ ».
+- Publié : `ca24a905` (rejoué sur `d963a9dd`, veille automatique), poussé sur « pousse » de l'auteur ; contrôles refaits
+  sur l'état exact du commit ; déploiement 47541124810 réussi ; version servie attestée (texte identique au build
+  contrôlé, FR 170 et EN 171 blocs, témoin vu ; dates au 5 décembre partout).
 
 ## 2026-12-04 — Dossier « Intelligence artificielle et société » publié (FR et EN), quatrième territoire de l'auteur
 
