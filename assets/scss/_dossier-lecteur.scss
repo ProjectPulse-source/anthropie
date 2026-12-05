@@ -1,0 +1,105 @@
+// =====================================================================
+// Dossier « le lecteur d'abord » (maquette D+, arbitrée le 05/12/2026)
+// =====================================================================
+// Première page : /intelligence-artificielle-et-societe/ (FR, EN). Arbitrage :
+// D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-05_ia_enrichissement_dplus_arbitrage.md
+// Organes : partials/fil-axes.html (front matter `fil:` et `axes:`), shortcodes comprendre, tableau-report,
+// chaine-etapes, vignettes-pages. HTML et CSS, comme notion-schema : le texte reste lisible, traduit et indexable,
+// une seule version, en colonne sur téléphone. Aucun texte sous 13 px dans une figure (contre-expertise D+, § 10 A).
+// Le texte garde la pleine largeur du site (décision de l'auteur du 02/11/2026) ; les figures s'arrêtent à 1 080 px.
+// Couleurs de la charte : marine pour la structure, orange (#eb6834) pour les marques de coût, orange foncé
+// (#b8420f, 5,49:1) pour tout texte de la série orange.
+
+$dl-orange: #eb6834;
+$dl-orange-texte: #b8420f;
+$dl-orange-fond: #fff6f0;
+$dl-bleu: #184f95;
+$dl-fleche: #5f5f66;  // 6,1:1 sur blanc
+
+// --- Le fil en une phrase, en exergue (front matter `fil:`) ---
+// scroll-margin-top : l'ancre #resultat dégage l'en-tête collant (recette du 05/12/2026 : 0 px sous 58 à 320 et 390 px).
+.fil-exergue { margin: 1.5rem 0 1.2rem; padding: 0.1rem 0 0.15rem 1.1rem; border-left: 4px solid $dl-orange; scroll-margin-top: 5rem; }
+.fil-exergue__phrase { font: 500 clamp(21px, 2.3vw, 28px)/1.34 var(--font-serif) !important; color: var(--color-text); margin: 0 !important; }
+.fil-exergue__legende { font: 14px/1.5 var(--font-sans) !important; color: var(--color-text-muted); margin: 0.5rem 0 0 !important; }
+
+// --- Les axes de la page (front matter `axes:`) : libellés lus dans les titres de la page ---
+.axes-dossier { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.6rem; margin: 1.2rem 0 1.4rem !important; padding: 0 !important; list-style: none !important; max-width: 1216px; }
+@media (min-width: 640px) { .axes-dossier { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; } }
+@media (min-width: 1100px) { .axes-dossier { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+main .axes-dossier > li { margin: 0 !important; padding: 0.7rem 0.9rem 0.75rem !important; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-top: 3px solid var(--color-accent); display: grid; grid-template-columns: 2.3rem minmax(0, 1fr); column-gap: 0.6rem; align-content: start; }
+.axes-dossier__num { font: 600 1.55rem/1.05 var(--font-serif); color: $dl-bleu; grid-row: 1 / span 3; }
+.axes-dossier__nom { font: 600 13px/1.3 var(--font-sans) !important; letter-spacing: 0.09em; text-transform: uppercase; color: var(--color-accent); margin: 0.12rem 0 0.25rem !important; }
+.axes-dossier__q { font: 16px/1.4 var(--font-serif) !important; margin: 0 0 0.2rem !important; }
+.axes-dossier__q a { color: var(--color-text); }
+
+// --- « Comprendre » : la réponse d'abord ---
+.comprendre { margin: 0.8rem 0 1.3rem; padding: 0.05rem 0 0.05rem 1.05rem; border-left: 3px solid $dl-bleu; }
+.comprendre > .surtitre-bloc { margin: 0 0 0.3rem !important; }
+.comprendre > p:not(.surtitre-bloc) { font: 19px/1.6 var(--font-serif) !important; margin: 0 !important; color: var(--color-text); }
+@media (max-width: 520px) { .comprendre > p:not(.surtitre-bloc) { font-size: 18px !important; } }
+
+// --- Cadre commun des schémas ---
+.dl-cadre { margin: 1.2rem 0 1.5rem; max-width: 1080px; padding: 1rem 1.1rem 1.05rem; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); box-sizing: border-box; }
+.dl-cadre__titre { font: 600 1.2rem/1.3 var(--font-serif) !important; color: var(--color-text); margin: 0 0 0.25rem !important; }
+.dl-cadre__chapo { font: 15px/1.5 var(--font-sans) !important; color: var(--color-text-muted); margin: 0 0 0.8rem !important; }
+.dl-cadre__note { font: 14px/1.5 var(--font-sans) !important; color: var(--color-text-muted); margin: 0.8rem 0 0 !important; }
+
+// --- Tableau du report : ce qui se voit, ce qui n'est pas compté, qui le supporte (front matter `report:`) ---
+.tableau-report__tete, .tableau-report__ligne { display: grid; grid-template-columns: minmax(0, 1fr) 1.4rem minmax(0, 1.3fr) 1.4rem minmax(0, 1.15fr); gap: 0 0.55rem; align-items: center; }
+.tableau-report__tete { font: 600 13px/1.3 var(--font-sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-text-subtle); padding: 0.55rem 0 0.45rem; border-bottom: 2px solid var(--color-accent); }
+main .tableau-report__liste { list-style: none !important; margin: 0 !important; padding: 0 !important; }
+main .tableau-report__liste > li { margin: 0 !important; padding: 0 !important; }
+.tableau-report__ligne { padding: 0.75rem 0 0.7rem; border-bottom: 1px solid var(--color-rule-soft); color: inherit !important; text-decoration: none !important; }
+.tableau-report__ligne:hover { background: var(--color-bg-card); }
+.tableau-report__voit { font: 600 17px/1.3 var(--font-serif); color: var(--color-accent); }
+.tableau-report__compte { font: 16px/1.4 var(--font-serif); color: var(--color-text-body); }
+.tableau-report__qui { font: 600 16px/1.4 var(--font-serif); color: $dl-orange-texte; }
+.tableau-report__fl { font: 600 17px/1 var(--font-sans); color: $dl-fleche; text-align: center; }
+// Libellé de colonne : lu par les lecteurs d'écran partout, affiché au-dessus de la valeur sur téléphone seulement.
+.tableau-report__lib { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.tableau-report__texte { grid-column: 1 / -1; font: 13px/1.4 var(--font-sans); color: var(--color-text-muted); margin-top: 0.35rem; }
+.tableau-report__texte::after { content: " →"; color: var(--color-link); }
+@media (max-width: 759px) {
+  .tableau-report__tete, .tableau-report__fl { display: none; }
+  .tableau-report__ligne { grid-template-columns: minmax(0, 1fr); row-gap: 0.2rem; }
+  .tableau-report__lib { position: static !important; width: auto !important; height: auto !important; margin: 0.25rem 0 0 !important; overflow: visible !important; clip: auto !important; white-space: normal !important; display: block; font: 600 13px/1.3 var(--font-sans); letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-text-subtle); }
+}
+
+// --- Chaîne d'étapes : chronologies, boucle, chaîne (front matter `chaines:`) ---
+main .chaine-etapes__liste { list-style: none !important; margin: 0.55rem 0 0 !important; padding: 0 !important; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 0.6rem 1.25rem; }
+main .chaine-etapes__liste > li { margin: 0 !important; padding: 0.55rem 0.7rem 0.6rem !important; position: relative; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); line-height: 1.4 !important; }
+main .chaine-etapes__liste > li:not(:last-child)::after { content: "→"; position: absolute; right: -1.05rem; top: 50%; transform: translateY(-50%); font: 600 16px/1 var(--font-sans); color: $dl-fleche; }
+.chaine-etapes__t { display: block; font: 600 16px/1.35 var(--font-serif); color: var(--color-text); }
+.chaine-etapes__d { display: block; font: 14px/1.4 var(--font-sans); color: var(--color-text-muted); margin-top: 0.2rem; }
+main .chaine-etapes__liste > li.chaine-etapes__cout { border-color: $dl-orange; background: $dl-orange-fond; }
+.chaine-etapes__cout .chaine-etapes__t { color: $dl-orange-texte; }
+.chaine-etapes__rang { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: 0.3rem 1rem; align-items: center; margin: 0.75rem 0 0; }
+.chaine-etapes__rang > .chaine-etapes__liste { margin: 0 !important; }
+.chaine-etapes__lib { font: 600 13px/1.3 var(--font-sans) !important; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-text-subtle); margin: 0 !important; }
+.chaine-etapes__rang--cout .chaine-etapes__lib { color: $dl-orange-texte; }
+main .chaine-etapes__rang--cout .chaine-etapes__liste > li { border-color: $dl-orange; background: $dl-orange-fond; }
+.chaine-etapes__retour { font: 15px/1.45 var(--font-serif) !important; color: var(--color-accent); margin: 0.85rem 0 0 !important; }
+@media (max-width: 759px) {
+  main .chaine-etapes__liste { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  main .chaine-etapes__liste > li:not(:last-child)::after { content: "↓"; right: auto; left: 0.9rem; top: auto; bottom: -1.05rem; transform: none; }
+  .chaine-etapes__rang { grid-template-columns: minmax(0, 1fr); }
+}
+
+// --- Vignettes de pages du site (shortcode vignettes-pages) : titre, vignette et description lus sur la page visée ---
+.vignettes-pages { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.9rem; margin: 1rem 0 1.4rem !important; max-width: 1080px !important; padding: 0 !important; list-style: none !important; }
+@media (min-width: 760px) { .vignettes-pages { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.vignettes-pages--une { max-width: 880px !important; }
+@media (min-width: 760px) { .vignettes-pages--une { grid-template-columns: minmax(0, 1fr); } }
+main .vignettes-pages > li { margin: 0 !important; padding: 0 !important; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-top: 3px solid $dl-bleu; }
+.vignettes-pages a { display: block; color: inherit !important; text-decoration: none !important; }
+.vignettes-pages img { width: 100%; height: auto; display: block; aspect-ratio: 720 / 378; }
+@media (min-width: 760px) { .vignettes-pages--une > li > a { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); align-items: center; } }
+.vignettes-pages__corps { padding: 0.7rem 0.9rem 0.85rem; }
+.vignettes-pages__nature { font: 600 13px/1.3 var(--font-sans) !important; letter-spacing: 0.07em; text-transform: uppercase; color: $dl-bleu; margin: 0 0 0.3rem !important; }
+.vignettes-pages__titre { font: 600 1.08rem/1.35 var(--font-serif) !important; color: var(--color-text); margin: 0 0 0.35rem !important; }
+.vignettes-pages__texte { font: 15px/1.5 var(--font-serif) !important; color: var(--color-text-body); margin: 0 !important; }
+
+@media print {
+  .axes-dossier, .vignettes-pages { display: none !important; }
+  .dl-cadre { break-inside: avoid; background: none !important; }
+}

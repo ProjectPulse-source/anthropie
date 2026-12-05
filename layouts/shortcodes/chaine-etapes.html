@@ -1,0 +1,48 @@
+{{- /* chaine-etapes.html — une ou plusieurs rangées d'étapes reliées par des flèches : chronologies comparées, boucle,
+       chaîne de report (maquette D+, arbitrée le 05/12/2026 ; première page : /intelligence-artificielle-et-societe/).
+
+       {{< chaine-etapes id="boucle" >}}   données : front matter `chaines.<id>` de la page
+         chaines:
+           boucle:
+             titre: "…"
+             rangs:
+               - libelle: "…"          (facultatif : libellé de la rangée, à gauche ; en colonne sur téléphone)
+                 ton: "cout"           (facultatif : rangée en orange, la couleur des coûts)
+                 etapes:
+                   - {t: "…", d: "… (facultatif)", ton: "cout (facultatif)"}
+             retour: "…"               (facultatif : la ligne qui referme une boucle)
+             note: "…"                 (Markdown : source et portée du schéma)
+       Flèches → en ligne à partir de 760 px, ↓ en colonne en dessous. Une étape en orange est toujours nommée dans la
+       note : la couleur ne porte jamais seule l'information. */ -}}
+{{- $id := .Get "id" -}}
+{{- /* Séparateur entre une étape et son détail, invisible à l'écran (deux lignes) mais présent dans le texte du HTML :
+       sans lui, lecteurs d'écran, moteurs et copier-coller lisaient « reports it it learns » (linter de langue, 05/12/2026). */ -}}
+{{- $sep := cond (eq .Page.Lang "en") ": " " : " -}}
+{{- $s := index (.Page.Params.chaines | default dict) $id -}}
+{{- if not $s }}{{ errorf "chaine-etapes : chaines.%s absent (%s)" $id .Page.File.Path }}{{ end -}}
+<figure class="dl-cadre chaine-etapes" role="group" aria-label="{{ $s.titre | plainify }}">
+<p class="dl-cadre__titre">{{ partial "fr-typo.html" $s.titre }}</p>
+{{- range $s.rangs }}
+{{- $liste := "" -}}
+{{- $lis := "" -}}
+{{- range .etapes -}}
+  {{- $d := "" -}}
+  {{- with .d }}{{ $d = printf `<span class="sr-only">%s</span><span class="chaine-etapes__d">%s</span>` $sep (partial "fr-typo.html" .) }}{{ end -}}
+  {{- $cl := "" -}}
+  {{- if eq .ton "cout" }}{{ $cl = ` class="chaine-etapes__cout"` }}{{ end -}}
+  {{- $lis = printf `%s<li%s><span class="chaine-etapes__t">%s</span>%s</li>` $lis $cl (partial "fr-typo.html" .t) $d -}}
+{{- end -}}
+{{- $liste = printf `<ol class="chaine-etapes__liste" style="--n:%d">%s</ol>` (len .etapes) $lis -}}
+{{- if .libelle }}
+<div class="chaine-etapes__rang{{ if eq .ton "cout" }} chaine-etapes__rang--cout{{ end }}"><p class="chaine-etapes__lib">{{ partial "fr-typo.html" .libelle }}</p>{{ $liste | safeHTML }}</div>
+{{- else }}
+{{ $liste | safeHTML }}
+{{- end }}
+{{- end }}
+{{- with $s.retour }}
+<p class="chaine-etapes__retour">{{ partial "fr-typo.html" . }}</p>
+{{- end }}
+{{- with $s.note }}
+<figcaption class="dl-cadre__note">{{ partial "fr-typo.html" (. | markdownify) }}</figcaption>
+{{- end }}
+</figure>

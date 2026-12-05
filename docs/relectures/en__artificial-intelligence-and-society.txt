@@ -1,25 +1,96 @@
-# relu le 2026-12-04 ; texte servi de /en/artificial-intelligence-and-society/ ; empreinte 726f8f302d1cc786 (169 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-05 ; texte servi de /en/artificial-intelligence-and-society/ ; empreinte c73cd0f7203a708e (356 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Artificial Intelligence and Society: Costs, Knowledge and Power
 By Stéphane Lalut, economist and independent researcher.
-A necessity installed before it is proven, costs shifted onto neighbourhoods and workers, an administration that takes silence for approval, a fluent answer that leaves the checking to the user, a line of ancestors reconstructed after the fact: six texts by Stéphane Lalut published in 2026 in three French journals, two of the author’s books and the working paper AWP-06 approach artificial intelligence from these angles.
-This page summarises, in English, what each contributes and what connects them; the texts themselves are in French.
-Page published 4 December 2026
-The connecting thread in one sentence
-Each in its own field, the six texts Stéphane Lalut has published in journals on artificial intelligence show a visible or measurable signal being taken for what it was supposed to establish: dependence for necessity, the seamlessness of the cloud for an absence of costs, a metric for work done, the absence of appeals for a just decision, resemblance for lineage, a reader’s traces for the reader’s judgement.
+Artificial intelligence promises to simplify work, improve decisions and widen access to knowledge.
+But what becomes of the costs it does not show, the work it is said to replace, the errors an administration does not correct when no one contests them?
+And who checks its answers?
+In six texts published in 2026 in three French journals, two books and a working paper, the economist Stéphane Lalut offers an economic, historical and social reading of it.
+This page summarises them in English; the texts themselves are in French.
+Page updated 5 December 2026
+What a system does not see or count does not disappear: it passes to others.
+To the districts of Marseille where data centres are being built, to those whose work escapes the metrics, to those who contest least, to the user who has to check.
+The thread that connects these texts; a reading based on those published from January to 3 November 2026.
+01
+Necessity
+How does a technology become necessary before proving itself?
+02
+Costs
+Where do the costs AI does not show go?
+What becomes of the work AI is said to replace?
+03
+Power
+Can an administration that calculates still know it is wrong?
+04
+Knowledge
+Who checks, when the answer is fluent?
+Where does artificial intelligence come from?
 What connects these texts
 What a system does not see or count does not disappear: it passes to others.
 The heat and electricity of data centres weigh on working-class districts of Marseille; what metrics fail to capture in the work of human connection falls on those who do that work and on those they care for; an error that no appeal reports is reproduced among those who contest least; checking a fluent answer falls to the user and the teacher.
 Necessity, for its part, is manufactured in two steps: a narrative that presents the technology as the infrastructure of the future, then an entrenchment in schools, the military, hospitals and public administration, ahead of actual use.
 Narrative, entrenchment and shift do not form a sequence that every text describes: they are movements that some of the texts document, each in its own field.
-Hence four questions, which the page follows in this order:
-Necessity: how does a technology become necessary before proving itself?
-Costs: where do the costs AI does not show go, and what becomes of the work AI is said to replace?
-Power: can an administration that calculates still know it is wrong?
-Knowledge: who checks, when the answer is fluent, and where does artificial intelligence come from?
+Who bears what is not counted?
+The same movement in four fields: what the system shows, what it leaves out of the count, and on whom that falls.
+What is visible What is not counted Who bears it
+The seamlessness of the cloud → What is not counted: the heat and electricity of data centres → Who bears it: working-class districts of Marseille “Votre cloud, notre fournaise”, Terrestres, 22 January 2026
+Measured work → What is not counted: the work of human connection, which metrics fail to capture → Who bears it: those who do it and those they care for review of The Last Human Job, Sociologie du travail, 2026
+The absence of appeals → What is not counted: the error that no appeal reports → Who bears it: those who contest least “Gouverner sans être contredit”, En attendant Nadeau, 3 November 2026
+A fluent answer → What is not counted: checking it → Who bears it: the user and the teacher ANTHROPIE, 2025, French edition pp.
+589 and 606-607
+This table isolates the shift common to four texts.
+Necessity and history involve other movements: a narrative followed by entrenchment; ancestors instituted after the fact.
+Each row leads to the question that develops it.
 These texts do not say that artificial intelligence is bad.
 They ask where the friction behind its seamlessness ends up, and who keeps the means to see it and to contest it.
+The thread, text by text
+Each in its own field, the six texts Stéphane Lalut has published in journals on artificial intelligence show a visible or measurable signal being taken for what it was supposed to establish: dependence for necessity, the seamlessness of the cloud for an absence of costs, a metric for work done, the absence of appeals for a just decision, resemblance for lineage, a reader’s traces for the reader’s judgement.
+A visible or measurable signal…
+…taken for
+What the text shows
+The text (in French)
+dependence
+necessity
+the industry makes itself necessary before it has even proven its necessity; four locks: schools, the military, hospitals, public administration
+“La nécessité fabriquée”, review, En attendant Nadeau, 05/05/2026
+the seamlessness of the cloud
+an absence of costs
+digital technology promises seamlessness and produces friction elsewhere; the heat and electricity of data centres weigh on working-class districts of Marseille
+“Votre cloud, notre fournaise”, article, Terrestres, 22/01/2026
+a metric
+work done
+what organisations can neither measure nor standardise does not disappear: it is transferred onto those who do the work of human connection and onto those they care for
+review of The Last Human Job, Sociologie du travail, 2026
+the absence of appeals
+a just decision
+the errors of those who contest least go undetected, and the model reproduces them
+“Gouverner sans être contredit”, review, En attendant Nadeau, 03/11/2026
+resemblance
+lineage
+ancestors are not discovered; they are instituted
+“Le passé recalculé”, review, En attendant Nadeau, 02/09/2026
+a reader’s traces
+the reader’s judgement
+the book has value without having to prove it
+“Parler sans savoir à qui”, essay, En attendant Nadeau, 11/08/2026
 How does a technology become necessary before proving itself?
+The short answer
+By being installed before it is used.
+Ordinarily one worries about dependence once it has happened.
+For artificial intelligence, the review describes the reverse order: a narrative presents the technology as the infrastructure of the future, then it is installed in schools, the military, hospitals and public administration, ahead of actual use.
+Once the investments are made, turning back is costly, and necessity seems established without having been proven.
+Two chronologies of dependence
+Ordinarily
+use sets in
+dependence arises
+people start to worry
+Here, according to the review
+a narrative announces the future
+the technology is installed: schools, the military, hospitals, administration
+use follows; the proof is still to come
+After “La nécessité fabriquée” (En attendant Nadeau, 5 May 2026): ordinarily one worries about subjection once it has happened, whereas here the movement precedes use.
+The orange row is the chronology the review describes: a mechanism, not an inevitable path; the open question below says what would test it.
+What the texts say
 In “La nécessité fabriquée” (“Manufactured necessity”, En attendant Nadeau, 5 May 2026), a review of IA.
 Le grand enfumage (“AI: the great smokescreen”) by Lou Welgryn and Théo Alves Da Costa, who respectively run and chair the French association Data For Good, Stéphane Lalut draws out a mechanism the book makes visible without isolating it as such: the AI industry makes itself necessary before it has even proven its necessity.
 The book establishes the economic reason, which the review sums up as follows: unable to be profitable in the classical sense, the industry has to become indispensable.
@@ -27,13 +98,85 @@ Narrative is the main instrument of this manufacturing; when narrative is not en
 Finally, the review points out the scenario the book does not examine: one in which profitability would eventually come from this very manufacturing.
 The working paper AWP-06 describes the other side of the mechanism: how the cost of a digital infrastructure becomes a debt, through commitment, public guarantee and irreversibility (concept summarised on the page What is technological debt?).
 The data page Data centres: do reserved gigawatts foretell consumption? tests the announcement against the series of RTE, the French electricity transmission operator: reserved capacity is neither consumption nor an irreversible commitment yet.
+What research says
+That a technology can impose itself before proving itself is a long-standing object of study: promises attract investment and allies and create irreversibilities (Borup et al., 2006), and an early choice can lock in a path that is “not necessarily efficient” (Arthur, 1989).
+Hence a precaution: the later success of a technology does not show that it was indispensable before the decisions that installed it, nor that the paths set aside would have been less efficient.
+This connection is made by this page: the review does not cite these works.
+Also worth reading, in another journal: Maxime Colleret and Mahdi Khelfaoui, “D’une révolution avortée à une autre ?” (“From one aborted revolution to another?”, Recherches sociographiques, 2020, open access, in French), which compares the promise of AI with the older promise of nanotechnology in Quebec.
+Sources, discussion and precautions
+What research establishes.
+For the sociology of expectations, promises are performative: they attract allies and investment, assign roles and obligations, and create irreversibilities (Borup, Brown, Konrad and van Lente, 2006).
+The economics of innovation shows how early events lock in a path that is “not necessarily efficient”, and how expectations reinforce that lock-in (Arthur, 1989).
+As for the “hype cycle”, a consulting firm’s model (Gartner, 1995) often invoked to describe such booms, a literature review concludes that it lacks repeatability (Dedehayir and Steinert, 2016).
+What the review isolates in the case of AI.
+The book describes the industry’s strategy and its anchoring points; the review reads them as four locks deposited simultaneously (schools, the military, hospitals, public administration), which reverse the usual chronology of dependence.
+It also points out the scenario the book does not examine: profitability that would come from this very manufacturing.
+That is a known mechanism, Merton’s self-fulfilling prophecy (1948), which Pierre-Benoît Joly applies to techno-scientific promises (2010), quoting Bruno Latour: a technology “is not used because it is efficient; it becomes efficient because it is used”.
+Hence a precaution: the later success of a technology does not show that it was indispensable before the decisions that installed it, nor that the paths set aside would have been less efficient (Arthur, 1989; Joly, 2010).
+The prophet, Merton noted, “will cite the actual course of events as proof that he was right”.
+What remains open.
+Two distinct questions: the profitability of the industry, which the review discusses, and the effect of AI on the productivity of the economy, which the estimates measure.
+One can happen without the other: an industry can become profitable by capturing rents without general gains, and the economy can gain productivity without the industry profiting from it.
+The estimates do not all measure the same quantity: at most 0.66% of total factor productivity over ten years, cumulatively (Daron Acemoglu, economist at MIT, 2025); 0.25 to 0.6 percentage points a year over ten years (three OECD economists, 2024); 7% of world GDP over ten years (Goldman Sachs, an investment bank, 2023).
+M.
+Borup, N.
+Brown, K.
+Konrad, H. van Lente, “The sociology of expectations in science and technology”, Technology Analysis & Strategic Management, 18 (3-4), 2006, pp.
+285-298, doi:10.1080/09537320600777002.
+W.
+B.
+Arthur, “Competing Technologies, Increasing Returns, and Lock-In by Historical Events”, The Economic Journal, 99 (394), 1989, pp.
+116-131, doi:10.2307/2234208.
+O.
+Dedehayir, M.
+Steinert, “The hype cycle model: A review and future directions”, Technological Forecasting and Social Change, 108, 2016, pp.
+28-41, doi:10.1016/j.techfore.2016.04.005.
+R.
+K.
+Merton, “The Self-Fulfilling Prophecy”, The Antioch Review, 8 (2), 1948, pp.
+193-210, doi:10.2307/4609267.
+P.-B.
+Joly, “On the economics of techno-scientific promises”, in M.
+Akrich et al. (eds), Débordements, Presses des Mines, 2010, pp.
+203-221, open access, doi:10.4000/books.pressesmines.747.
+D.
+Acemoglu, “The simple macroeconomics of AI”, Economic Policy, 40 (121), 2025, pp.
+13-58, doi:10.1093/epolic/eiae042; F.
+Filippucci, P.
+Gal, M.
+Schief, “Miracle or Myth?
+Assessing the macroeconomic productivity gains from Artificial Intelligence”, OECD Artificial Intelligence Papers, no.
+29, 2024, doi:10.1787/b524a072-en; Goldman Sachs Research, “Generative AI could raise global GDP by 7%”, the bank’s web page, 5 April 2023.
+References read in their text, except Arthur (1989), Acemoglu (2025) and the OECD paper (2024), cited from their authors’ abstracts, and Goldman Sachs, from the bank’s web page.
+State of the question on 5 December 2026.
+The open question
+Does the installation of artificial intelligence in these institutions precede the assessment of its benefits?
+Testing this would mean comparing, institution by institution, deployment decisions, prior assessments and observed results.
 Where do the costs AI does not show go?
+The short answer
+Elsewhere, and onto others.
+Digital technology promises seamlessness and produces friction elsewhere, Stéphane Lalut writes in Terrestres.
+That seamlessness rests on cables and data centres, which consume electricity and give off heat in specific places: in Marseille, they weigh on working-class districts.
+RTE publications read and measured
+Data centres: do reserved gigawatts foretell consumption?
+In November 2025, data centres had reserved 14 GW of grid connection capacity with RTE, 7.6 GW of it for commissioning from 2030; those connected to RTE’s grid consumed nearly 1 TWh in 2025.
+Reserved capacity, timing, abandonments and consumption in France, from RTE’s publications.
+What the texts say
 In an intervention piece published by Terrestres, a French journal of political ecology, “‘Votre cloud, notre fournaise’: résister à la dématérialisation depuis Marseille” (“Your cloud, our furnace: resisting dematerialisation from Marseille”, 22 January 2026), Stéphane Lalut starts from a place, Marseille, where submarine cables land and data centres are being built in working-class districts, to ask who bears their costs and who decides where they go.
 Digital technology promises seamlessness and produces friction elsewhere; even the greening that operators display is, the article argues, a matter of accounting rather than physics.
 Digital technology is a system of transfer: the article proposes to investigate that transfer (who absorbs the disorder, where, and by what techniques it is made invisible) and to make it a matter for local deliberation.
 The milestone “Psittacisme 2.0” (“Parroting 2.0”) of ANTHROPIE (2025, French edition pp.
 605-608; English edition ANTHROPY) starts from the principle of large language models, correlations learned in order to predict the next word, and lists the shifts that accompany their arrival: towards material infrastructure, displaced workers, creators whose works serve as fuel, institutions forced to catch up, and each of us, asked to check, contextualise and bear the consequences.
 What becomes of the work AI is said to replace?
+The short answer
+It wears out before it is even automated.
+According to Allison Pugh’s fieldwork, it is first scripts and metrics that wear down the work of human connection.
+What organisations can neither measure nor standardise does not disappear: it falls on those who do this work and on those they care for, and personalised connection tends to become a luxury good.
+“ne disparaît pas.
+Ce reste est transféré”
+Review of The Last Human Job, Sociologie du travail, 2026.
+In English: it does not disappear; what remains is transferred.
+What the texts say
 In a review of The Last Human Job by the American sociologist Allison Pugh (Sociologie du travail, vol.
 68, no.
 2, 2026, DOI 10.4000/16rju, in French), Stéphane Lalut sets out Pugh’s thesis: connective labor is worn down by scripts and metrics long before automation.
@@ -44,6 +187,20 @@ L’Odyssée des idées (“The Odyssey of Ideas”, 2026; book page in French) 
 656-658, drawing on Antonio Casilli’s survey of click work), and its last chapter carries the question over to robots: who decides which gestures deserve to be automated? (chapter 250, p.
 670).
 Can an administration that calculates still know it is wrong?
+The short answer
+Not if it learns of its errors only through appeals.
+Those who contest least are those with the fewest means to do so: their errors go undetected, and the model reproduces them.
+Hence the condition the review sets: correcting an administrative injustice cannot rest on the people it strikes alone.
+Why the error repeats itself
+The administration calculates and decides: so as to be contested as little as possible
+An error strikes someone
+Only an appeal reports it: it learns of its errors only through appeals
+Those who contest least have the fewest means to do so
+Their errors go undetected: the model reproduces them
+↺ And the loop starts again: for such an administration, the silence of the people it governs counts as approval.
+After Rainer Mühlhoff’s thought experiment, as set out in the review “Gouverner sans être contredit” (En attendant Nadeau, 3 November 2026).
+The fourth link, in orange, is the one targeted by the condition the review sets.
+What the texts say
 “Gouverner sans être contredit” (“Governing without being contradicted”, En attendant Nadeau, 3 November 2026) reviews the French translation of the German philosopher Rainer Mühlhoff’s Künstliche Intelligenz und der neue Faschismus (Intelligence artificielle & nouveau fascisme, Agone).
 At the heart of the book is a thought experiment: an administration that decides so as to be contested as little as possible, and learns of its errors only through appeals.
 Yet those who contest least are those with the fewest means to do so: their errors go undetected and the model reproduces them; for such an administration, the silence of the people it governs counts as approval.
@@ -55,6 +212,29 @@ Its conclusion: the danger begins when a society loses the means of knowing that
 The milestone “Algorithmes: prédire sans voir, gouverner sans nom” (“Algorithms: predicting without seeing, governing without a name”) of ANTHROPIE (French edition pp.
 586-590) follows the same logic in American predictive justice: calculated risk brings order to hearings, while error and stigma fall back on the same populations.
 Who checks, when the answer is fluent?
+The short answer
+Whoever receives it.
+A well-formed answer does not say whether it is right: the flawless order of sentences, ANTHROPIE argues, shifts the disorder of verification onto others.
+The burden passes to the user, the teacher, the publisher, the judge; the book calls it a verification debt.
+Who pays for checking?
+A fluent answer: fast, well-formed, convincing
+Something turns out to be doubtful: a reference, a quotation, a claim
+Someone has to check it: search, read, compare with the sources
+The burden falls: on the user, the teacher, the publisher, the judge
+Diagram of a shift of verification, after ANTHROPIE (French edition pp.
+589 and 606-607); the last step, in orange, says on whom the burden falls.
+It does not claim that this shift always costs more than the tool saves.
+Two pages of this website
+Activité de français — Première, vérifier une citation · page in French
+Enseigner la vérification des citations en français : une activité de Première
+Une activité de français pour la Première, à l’heure de l’IA : une réponse juste est-elle une réponse vérifiée ?
+Cinq citations prêtées à Voltaire, Hugo, La Fontaine et Molière, deux réponses à comparer, une enquête dans les œuvres.
+Fiche élève imprimable, sans écran, et corrigé.
+Perspective — history of ideas
+How did writing transform thought?
+A correct answer obtained with AI is not yet knowledge.
+Plato’s Phaedrus, set by this page beside the six criteria proposed in 2026 for judging dependence on AI, shows what converges and what changes; the history of writing suggests that a technology opens possibilities without deciding what we learn.
+What the texts say
 For the answers of large language models, ANTHROPIE describes how verification is passed on: the flawless order of sentences shifts the disorder of verification onto the user (French edition p.
 589); further on, the book speaks of a verification debt that falls on the user, the publisher and the judge (p.
 607).
@@ -70,6 +250,14 @@ What the book preserves, the essay concludes, is a risk: speaking without feedba
 The chapter of L’Odyssée des idées on algorithms (chapter 244, pp.
 651-653) starts from Dominique Cardon’s typology (popularity, authority, reputation, prediction) and draws a lesson from it: algorithms reproduce our habits while presenting them as choices; a society that dreams of being measurable, predictable and optimisable pays for that dream, because what cannot be measured fades away.
 Where does artificial intelligence come from?
+The short answer
+From a history reconstructed after the fact.
+The very name artificial intelligence, the review observes, does not describe an object: it institutes a field, which then chooses its ancestors.
+Telling lineage, which implies transmission, from analogy, which is mere resemblance, is the rule the review finds missing from the volume it discusses.
+“les ancêtres ne sont pas trouvés, ils sont institués”
+“Le passé recalculé”, En attendant Nadeau, 2 September 2026.
+In English: ancestors are not discovered; they are instituted.
+What the texts say
 “Le passé recalculé” (“The past recalculated”, En attendant Nadeau, 2 September 2026) reviews Histoire culturelle de l’IA (“A cultural history of AI”), edited by Alexandre Gefen (CNRS Éditions).
 Stéphane Lalut praises a volume that undoes the myth of a birth in 1956 at Dartmouth, and notes what it leaves without a common rule: from one chapter to the next, prefiguration, genealogy, anticipation and lineage are not distinguished, leaving the reader to tell lineage from analogy.
 The very name, the review observes, does not describe an object: it institutes a field, which then chooses its ancestors.
@@ -79,16 +267,15 @@ The last chapter of L’Odyssée des idées (chapter 250, pp.
 667-668) reaches the same finding by examining, one by one, the thinkers made into ancestors of the thinking machine: the line from Descartes, Spinoza, Newton and Leibniz is a reconstruction, none of them had our project, and posterity enlisted them in a history they had not written.
 The chapter on Turing (chapter 191, pp.
 526-527) starts from his lecture to the London Mathematical Society on 20 February 1947: denying the intelligent machine the privilege of infallibility, he placed error at the heart of intelligence.
-What these texts are not
-Technical works.
-None is research on how the models work.
-ANTHROPIE sets out their principle in a few lines (French edition p.
-605) in order to read their effects; the author, an economist, treats artificial intelligence as an economic, historical, political, cultural and social fact.
-Field studies.
+What these texts are
+A reading of artificial intelligence as an economic, historical, political, cultural and social fact.
+None of these texts studies how the models work: ANTHROPIE sets out their principle in a few lines (French edition p.
+605) in order to read their effects.
+Critical readings and an intervention piece.
 The four book reviews discuss other authors’ research and theses, from which they draw a mechanism, a precedent or a missing rule; the Terrestres article is an intervention piece.
-The data-centre analysis is the only measurement presented here, on the French electricity network.
-A finished theory.
-The thread described here is a reading of these texts, made after them, and the four questions that organise the page do not make it a theory.
+A single original measurement: that of the data-centre analysis, on the French electricity network.
+A reading made after the fact.
+The thread described here is a reading of these texts, made after their publication; the four questions that organise the page do not make it a theory.
 The texts, one by one
 All texts are in French unless stated otherwise.
 Text

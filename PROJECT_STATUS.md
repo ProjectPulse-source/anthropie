@@ -1,5 +1,28 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-05 — « Intelligence artificielle et société » : refonte de forme D+ (FR et EN), le lecteur d'abord
+
+- Ordre de l'auteur : « applique D+ en français et en anglais », après deux vérifications contradictoires arbitrées
+  (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-05_ia_enrichissement_arbitrage.md` et
+  `…_dplus_arbitrage.md`) et un test du premier écran (maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IA_SOCIETE_2026-12-05\`).
+- Page : chapô qui part des questions du lecteur ; phrase du fil en exergue sous l'en-tête (ancre `#resultat` gardée),
+  avec ceux qui supportent le report ; quatre axes ; « Comprendre » en tête de chaque question ; tableau du report,
+  deux chronologies, boucle, chaîne ; vignettes de trois pages du site ; citations en exergue ; « Ce que sont ces
+  textes » ; tableau du fil au second niveau ; confrontation à la recherche sur la nécessité, statuts de lecture écrits.
+  Sommaire : 11 sections. Corpus inchangé (les cartes viendront du chantier du corpus).
+- Organes nouveaux, réutilisables par tout dossier : `partials/fil-axes.html` (front matter `fil:` et `axes:`, appelé
+  par `_default/list.html` ; libellés des axes lus dans les titres de la page), shortcodes `comprendre`,
+  `tableau-report` (front matter `report:`), `chaine-etapes` (front matter `chaines:`), `vignettes-pages` (titre,
+  vignette, nature et description lus sur la page visée, jetons résolus), feuille `_dossier-lecteur.scss`. Rien n'est
+  rendu sans ces champs : la comparaison au build de référence ne change que les deux pages, les deux index des
+  ressources (date) et les plans du site.
+- Trouvé et corrigé en route : l'ancre `#resultat` passait sous l'en-tête collant au téléphone (recette) ; titre et
+  détail d'une étape, libellé et valeur du tableau, accolés dans le texte du HTML (linter de langue : « décidede »,
+  « reports it it ») : séparateurs ajoutés, invisibles à l'écran.
+- Contrôles : build 0, `typo_build` 0, `check-all --ci` 0, liens 0, rendu et dates conformes, recette 320 à 1 600 px FR
+  et EN, relecture phrase à phrase, instantanés FR 352 et EN 356 phrases, `check-relecture --strict` 0. Fiche de
+  conception : section « Refonte de forme D+ ». Publication : sur « pousse ».
+
 ## 2026-12-04 — Dossier « Intelligence artificielle et société » publié (FR et EN), quatrième territoire de l'auteur
 
 - Pages `/intelligence-artificielle-et-societe/` et `/en/artificial-intelligence-and-society/` (type `corpus`, nouveau

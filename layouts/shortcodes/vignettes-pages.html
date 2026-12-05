@@ -1,0 +1,31 @@
+{{- /* vignettes-pages.html — une ou deux pages du site en vignettes, dans la question qu'elles prolongent (maquette D+,
+       arbitrée le 05/12/2026 ; première page : /intelligence-artificielle-et-societe/).
+
+       {{< vignettes-pages pages="/data-centers-puissance-reservee/" >}}
+       {{< vignettes-pages pages="/enseignants/litterature/,/comment-lecriture-a-transforme-la-pensee/" >}}
+
+       LA PRÉSENCE VIENT DU DÉPÔT : titre, vignette (partials/vignette-ressource.html), nature (`ressource.nature`) et
+       description (jetons résolus par partials/desc-figures.html, comme le chapô) sont lus sur la page visée ; aucune
+       phrase n'est recopiée, et un chiffre qui se met à jour là-bas se met à jour ici. Une page qui n'existe pas dans la
+       langue de la page est cherchée dans le site français, et marquée comme telle. Une destination introuvable arrête
+       le build. Différent de « Pour aller plus loin » (aller-plus-loin.html), qui se pose en fin de page avant le livre. */ -}}
+{{- $isEn := eq .Page.Lang "en" -}}
+{{- $chemins := split (.Get "pages") "," -}}
+{{- if not (.Get "pages") }}{{ errorf "vignettes-pages : parametre pages manquant (%s)" .Page.File.Path }}{{ end -}}
+{{- if gt (len $chemins) 2 }}{{ errorf "vignettes-pages : %d pages sur %s, deux au plus" (len $chemins) .Page.File.Path }}{{ end -}}
+<ul class="vignettes-pages{{ if eq (len $chemins) 1 }} vignettes-pages--une{{ end }}">
+{{- range $chemins }}
+  {{- $c := trim . " " -}}
+  {{- $p := site.GetPage $c -}}
+  {{- $autre := false -}}
+  {{- if not $p }}{{ with (index site.Sites 0).GetPage $c }}{{ $p = . }}{{ $autre = true }}{{ end }}{{ end -}}
+  {{- if not $p }}{{ errorf "vignettes-pages : page %q introuvable (%s)" $c $.Page.File.Path }}{{ end -}}
+  {{- $vig := partial "vignette-ressource.html" $p -}}
+  {{- $nature := "" -}}{{ with $p.Params.ressource }}{{ $nature = .nature }}{{ end -}}
+  {{- if not $nature }}{{ $nature = cond $isEn "Resource" "Ressource" }}{{ end -}}
+  {{- $desc := partial "desc-figures.html" (dict "text" $p.Description "isbn" $p.Params.isbn) }}
+  <li{{ if $autre }} lang="{{ $p.Lang }}"{{ end }}><a href="{{ $p.RelPermalink }}">
+    {{- with $vig }}<img src="{{ . | relURL }}" alt="" width="720" height="378" loading="lazy">{{ end }}
+    <div class="vignettes-pages__corps"><p class="vignettes-pages__nature">{{ $nature }}{{ if and $autre $isEn }}<span lang="en"> · page in French</span>{{ end }}</p><p class="vignettes-pages__titre">{{ partial "fr-typo.html" $p.Title }}</p><p class="vignettes-pages__texte">{{ partial "fr-typo.html" $desc }}</p></div></a></li>
+{{- end }}
+</ul>

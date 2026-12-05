@@ -1,0 +1,12 @@
+{{- /* comprendre.html — « Comprendre » / « The short answer » : la réponse d'abord, en tête d'une question
+       (maquette D+ « le lecteur d'abord », arbitrée le 05/12/2026 ; première page : /intelligence-artificielle-et-societe/).
+
+       {{< comprendre >}}**La réponse en quelques mots.** Deux ou trois phrases qui l'expliquent.{{< /comprendre >}}
+
+       Le texte se tire des phrases de la section qu'il ouvre : il n'ajoute aucun fait, et une citation y reste celle de la
+       page. Typographie de la source (insécables) comme tout le corps : check-typo-fr.py le contrôle. */ -}}
+{{- if not (strings.TrimSpace .Inner) }}{{ errorf "comprendre : texte vide (%s)" .Page.File.Path }}{{ end -}}
+<div class="comprendre">
+<p class="surtitre-bloc">{{ if eq .Page.Lang "en" }}The short answer{{ else }}Comprendre{{ end }}</p>
+{{ .Page.RenderString (dict "display" "block") .Inner }}
+</div>

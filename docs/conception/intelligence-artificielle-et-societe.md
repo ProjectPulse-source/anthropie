@@ -289,3 +289,33 @@ internationales sur l'IA (point 8) sans déplacer les pages qui appartiennent d�
 - Attestation de la version servie : fait (04/12/2026) — texte servi identique au build contrôlé (FR 110 blocs, EN 111 ;
   témoin : une ligne altérée est vue) ; phrase-résultat présente FR et EN ; quatre images servies aux octets près ; bloc
   `#ia` des deux index, `llms.txt`, plans du site FR et EN et lien de langue servis.
+
+### Refonte de forme D+ (05/12/2026)
+
+- Demande de l'auteur (05/12/2026) : enrichir chaque question (littérature, autre revue, données), trois maquettes.
+  Analyse, maquettes A, B et C, deux vérifications contradictoires arbitrées
+  (`.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-05_ia_enrichissement_arbitrage.md`, puis
+  `…_dplus_arbitrage.md`, arbitrage final) ; maquettes D puis D+ dans
+  `D:\PRO\06_PROMOTION\MAQUETTES_IA_SOCIETE_2026-12-05\` ; test du premier écran sur téléphone, lecteurs simulés, trois
+  tours (`_captures\test_premier_ecran_2026-12-05.md`). Ordre de l'auteur : « applique D+ en français et en anglais ».
+- Appliqué FR et EN : chapô qui part des questions du lecteur ; phrase du fil en exergue (ancre `#resultat` gardée),
+  légende qui nomme ceux qui supportent le report et date la lecture ; quatre axes, libellés lus dans les titres
+  (`partials/fil-axes.html`, front matter `fil:` et `axes:`) ; « Comprendre » en tête de chaque question ; tableau du
+  report, deux chronologies, boucle, chaîne (shortcodes `tableau-report`, `chaine-etapes`) ; vignettes de trois pages
+  du site lues sur ces pages (`vignettes-pages`) ; citations en exergue (organe existant) ; « Ce que sont ces textes » ;
+  liste des quatre questions de la synthèse retirée (les axes la remplacent) ; tableau du fil au second niveau ;
+  confrontation à la recherche sur la nécessité, statuts de lecture écrits. Feuille `_dossier-lecteur.scss`.
+- Écarts à la maquette, déclarés avant : corpus en tableau (les cartes viendront du chantier du corpus, générées depuis
+  les fiches) ; Beckert et la phrase sur la raison des écarts entre chiffrages retirés (non lus dans le texte) ; pleine
+  largeur du texte (décision de l'auteur du 02/11) ; citations et intertitres par les organes du site ; sommaire de 11
+  sections.
+- Contrôles : fait (05/12/2026) — build 0, `typo_build` 0, `check-all --ci` 0, liens et ancres 0, rendu conforme, dates
+  concordantes, recette 320 à 1 600 px FR et EN (13 ancres ; un défaut trouvé, `#resultat` sous l'en-tête collant au
+  téléphone, corrigé), comparaison au build de référence : seules les deux pages, les deux index des ressources (date)
+  et les plans du site changent. Linter de langue sur le texte servi : un défaut trouvé et corrigé dans les gabarits
+  (titre et détail d'une étape, libellé et valeur du tableau, accolés dans le texte du HTML ; séparateurs ajoutés).
+- Relecture phrase à phrase du texte nouveau, FR et EN : fait (05/12/2026 ; trois corrections : « l'économie peut gagner
+  en productivité sans que l'industrie en tire profit », accord « Leurs erreurs ne remontent pas », trait d'union de
+  « well-formed »). `ressource.refonte: 2026-12-05` ; instantanés refaits sur le build de la CI : FR 352 phrases, EN 356 ;
+  `check-relecture --strict` 0.
+- Publication : non fait (motif : « pousse » de l'auteur attendu).

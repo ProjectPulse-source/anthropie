@@ -1,0 +1,48 @@
+{{- /* fil-axes.html — sous l'en-tête d'une page de dossier : le fil en une phrase, en exergue, puis les axes de la page
+       (maquette D+ « le lecteur d'abord », arbitrée le 05/12/2026 ; première page : /intelligence-artificielle-et-societe/).
+
+       Front matter, facultatif (rien n'est rendu sans lui) :
+         fil:
+           phrase: "…"        la phrase du fil (porte l'ancre #resultat, qui reste celle du « fil en une phrase »)
+           legende: "…"       ce qu'elle désigne, et la portée datée de la lecture
+         axes:
+           - nom: "Nécessité"
+             ancres: ["necessite"]          identifiants de titres de niveau 2 de la page
+       LA PRÉSENCE VIENT DU TEXTE : le libellé de chaque question est le titre de niveau 2 de la page, lu dans le contenu
+       rendu (même lecture que partials/sommaire-ressource.html) ; seul le regroupement par axe vient du front matter.
+       Une ancre sans titre arrête le build : un lien muet passerait inaperçu. */ -}}
+{{- $isEn := eq .Lang "en" -}}
+{{- with .Params.fil }}
+<div class="fil-exergue" id="resultat">
+  <p class="fil-exergue__phrase">{{ partial "fr-typo.html" .phrase }}</p>
+  {{- with .legende }}
+  <p class="fil-exergue__legende">{{ partial "fr-typo.html" . }}</p>
+  {{- end }}
+</div>
+{{- end }}
+{{- with .Params.axes }}
+{{- $html := string $.Content -}}
+{{- $titres := dict -}}
+{{- range $.Fragments.Headings -}}
+  {{- $liste := slice . -}}
+  {{- if ne .Level 2 }}{{ $liste = .Headings }}{{ end -}}
+  {{- range $liste -}}
+    {{- if eq .Level 2 -}}
+      {{- $lib := .Title -}}
+      {{- with findRESubmatch (printf `<h2 id="?%s"?(?: [^>]*)?>(.*?)</h2>` .ID) $html 1 }}{{ $lib = index (index . 0) 1 }}{{ end -}}
+      {{- $titres = merge $titres (dict .ID $lib) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+<ul class="axes-dossier" aria-label="{{ if $isEn }}The questions on this page{{ else }}Les questions de la page{{ end }}">
+  {{- range $i, $a := . }}
+  <li><span class="axes-dossier__num" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span><p class="axes-dossier__nom">{{ $a.nom }}</p>
+    {{- range $a.ancres }}
+    {{- $lib := index $titres . -}}
+    {{- if not $lib }}{{ errorf "fil-axes : ancre %q sans titre de niveau 2 sur %s" . $.RelPermalink }}{{ end }}
+    <p class="axes-dossier__q"><a {{ printf `href="#%s"` . | safeHTMLAttr }}>{{ $lib | safeHTML }}</a></p>
+    {{- end }}
+  </li>
+  {{- end }}
+</ul>
+{{- end -}}

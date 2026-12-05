@@ -1,0 +1,36 @@
+{{- /* tableau-report.html — « Qui supporte ce qui ne se compte pas ? » : ce qu'un dispositif montre, ce qu'il laisse hors
+       du compte, et sur qui cela retombe (maquette D+, arbitrée le 05/12/2026 ; /intelligence-artificielle-et-societe/).
+
+       {{< tableau-report >}}   données : front matter `report:` de la page
+         report:
+           titre: "…"
+           chapo: "…"
+           colonnes: ["Ce qui se voit", "Ce qui n'est pas compté", "Qui le supporte"]
+           lignes:
+             - {voit: "…", compte: "…", qui: "…", texte: "… (Markdown)", ancre: "identifiant de la section"}
+           note: "…"
+       Chaque ligne mène à la question qui la développe ; chaque cellule reprend une phrase de la page. HTML et CSS :
+       sur téléphone, la ligne passe en colonne et chaque valeur reçoit son libellé, lu partout par les lecteurs d'écran. */ -}}
+{{- $r := .Page.Params.report -}}
+{{- if not $r }}{{ errorf "tableau-report : front matter report absent (%s)" .Page.File.Path }}{{ end -}}
+{{- if ne (len $r.colonnes) 3 }}{{ errorf "tableau-report : trois colonnes attendues (%s)" .Page.File.Path }}{{ end -}}
+{{- $c := $r.colonnes -}}
+{{- $sep := cond (eq .Page.Lang "en") ": " " : " -}}
+<figure class="dl-cadre tableau-report" role="group" aria-label="{{ $r.titre | plainify }}">
+<p class="dl-cadre__titre">{{ partial "fr-typo.html" $r.titre }}</p>
+{{- with $r.chapo }}
+<p class="dl-cadre__chapo">{{ partial "fr-typo.html" . }}</p>
+{{- end }}
+<div class="tableau-report__tete" aria-hidden="true"><span>{{ index $c 0 }}</span> <span></span> <span>{{ index $c 1 }}</span> <span></span> <span>{{ index $c 2 }}</span></div>
+<ol class="tableau-report__liste">
+{{- range $r.lignes }}
+{{- if not .ancre }}{{ errorf "tableau-report : ligne %q sans ancre (%s)" .voit $.Page.File.Path }}{{ end }}
+{{- /* Espaces entre les éléments : sans elles, le texte du HTML (moteurs, assistants, copier-coller) accolait le libellé
+       et la valeur (« comptéla chaleur ») ; la grille les ignore à l'écran (linter de langue, 05/12/2026). */}}
+<li><a class="tableau-report__ligne" {{ printf `href="#%s"` .ancre | safeHTMLAttr }}><span class="tableau-report__voit">{{ partial "fr-typo.html" .voit }}</span> <span class="tableau-report__fl" aria-hidden="true">→</span> <span class="tableau-report__compte"><span class="tableau-report__lib">{{ index $c 1 }}</span><span class="sr-only">{{ $sep }}</span> {{ partial "fr-typo.html" .compte }}</span> <span class="tableau-report__fl" aria-hidden="true">→</span> <span class="tableau-report__qui"><span class="tableau-report__lib">{{ index $c 2 }}</span><span class="sr-only">{{ $sep }}</span> {{ partial "fr-typo.html" .qui }}</span> <span class="tableau-report__texte">{{ partial "fr-typo.html" (.texte | markdownify) }}</span></a></li>
+{{- end }}
+</ol>
+{{- with $r.note }}
+<figcaption class="dl-cadre__note">{{ partial "fr-typo.html" (. | markdownify) }}</figcaption>
+{{- end }}
+</figure>
