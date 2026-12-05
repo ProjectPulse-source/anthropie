@@ -31,6 +31,13 @@
   var claimed = false;
   var partnerEl = document.querySelector("[data-partner]");
   var PARTNER = partnerEl ? partnerEl.getAttribute("data-partner") : null;
+  // Page générique des magasins (05/12/2026) : le code du magasin vient du lien (?m=f222). Code absent ou invalide :
+  // partenaire inconnu du guichet, donc offre close ; jamais le stock public sans compteur.
+  var PARAM = partnerEl ? partnerEl.getAttribute("data-partner-param") : null;
+  function codeDuLien() {
+    try { return (new URLSearchParams(location.search).get(PARAM) || "").toLowerCase(); } catch (e) { return ""; }
+  }
+  if (PARAM) { var codeLien = codeDuLien(); PARTNER += /^[a-z0-9]{2,12}$/.test(codeLien) ? codeLien : "inconnu"; }
   var RESTOCK = "Temporairement indisponible — réassort en cours.";
   var CADRE = document.querySelector(".oc");
   var QUOTA = "Tous les exemplaires offerts par votre " + ((CADRE && CADRE.dataset.structure) || "comité") + " ont été attribués.";
@@ -233,6 +240,24 @@
   books().forEach(function (article) {
     var cta = article.querySelector(".ressources-book__cta");
     if (cta) cta.addEventListener("click", function () { onObtain(article, cta); });
+  });
+
+  // « Garder ou transmettre ce lien » (05/12/2026 ; choisir chez soi, ou offrir la liseuse) : partage natif du téléphone, sinon copie du lien, sinon lien affiché.
+  // Le lien transmis ne garde que le code du magasin (le destinataire tombe sur le même compteur).
+  var shareBtn = document.querySelector('[data-role="partager"]');
+  if (shareBtn) shareBtn.addEventListener("click", function () {
+    var u = location.origin + location.pathname, c = PARAM ? codeDuLien() : "";
+    if (c) u += "?" + PARAM + "=" + encodeURIComponent(c);
+    var etat = document.querySelector('[data-role="partage-etat"]');
+    function dire(t) { if (etat) { etat.textContent = t; etat.hidden = false; } }
+    if (navigator.share) {
+      navigator.share({ title: document.title, text: "Un livre numérique offert avec la liseuse : à choisir parmi six ouvrages.", url: u })
+        .catch(function () {});
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(u).then(function () {
+        dire("Lien copié : collez-le dans un message, à vous-même ou à la personne qui recevra la liseuse.");
+      }, function () { dire("Copiez ce lien : " + u); });
+    } else { dire("Copiez ce lien : " + u); }
   });
 
   // Retour d'un visiteur ayant déjà choisi : on rétablit son état sans appel réseau.

@@ -216,6 +216,12 @@
   span { display: block; height: 100%; width: 100%; background: var(--oc-bleu); transition: width .4s; }
 }
 .oc-sec--choix { margin-top: 18px; }
+// « Transmettre cette offre » (magasins, 05/12/2026) : avant le choix, discret mais visible
+.oc-partage {
+  margin: 14px 0 4px; padding: 12px 16px; background: #fff; border: 1px dashed var(--oc-bleu); border-radius: 12px;
+}
+.oc-partage__txt { margin: 0 0 10px; font-size: var(--oc-t2); line-height: 1.4; color: var(--color-text-body); }
+.oc-partage__etat { margin: 8px 0 0; font-size: var(--oc-t2); color: var(--oc-bleu); word-break: break-all; }
 @media (min-width: 720px) {
   .oc-logo { width: 96px; height: 96px; }
   .oc-part__nom { font-size: 19px; }

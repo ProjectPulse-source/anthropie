@@ -11,6 +11,8 @@ partenaire: "Votre magasin"
 structure: "magasin"
 public: "clients"
 public_singulier: "client"
+# « Transmettre cette offre » (05/12/2026) : les magasins voient la fonction que leurs clients auront sur /liseuse/.
+partage: true
 surtitre: "Un livre offert avec votre liseuse Kindle"
 initiative: "Une initiative culturelle de l'auteur, qui finance les livres ; votre magasin la relaie auprès de ses clients. Ce n'est pas une offre d'Amazon."
 intro: "Votre liseuse est prête : choisissez le premier livre à y lire, il vous est offert."

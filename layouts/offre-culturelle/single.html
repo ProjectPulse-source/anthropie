@@ -16,6 +16,10 @@
 {{- if $p.demo -}}{{- errorf "offre-culturelle : %s déclare demo, mode retiré le 25/10 -- utiliser essai: true et partner" .File.Path -}}{{- end -}}
 {{- if not $p.partner -}}{{- errorf "offre-culturelle : %s sans « partner » en front matter" .File.Path -}}{{- end -}}
 {{- if not (findRE `^[a-z0-9-]{2,40}$` $p.partner) -}}{{- errorf "offre-culturelle : identifiant de comité invalide « %s » (%s)" $p.partner .File.Path -}}{{- end -}}
+{{- /* Page générique des magasins (arbitrage du 05/12/2026, remise dématérialisée) : `partner_param` nomme le paramètre du
+       lien qui porte le code du magasin (?m=f222) ; le partenaire du guichet est alors `partner` + ce code (mag-f222).
+       Un seul gabarit publié pour tous les magasins : un accord n'exige plus de publier le site. */ -}}
+{{- with $p.partner_param -}}{{- if not (findRE `^[a-z]{1,8}$` .) -}}{{- errorf "offre-culturelle : partner_param invalide « %s » (%s)" . $.File.Path -}}{{- end -}}{{- end -}}
 {{- if ne (len $p.ordre) 6 -}}{{- errorf "offre-culturelle : %s doit ordonner les six livres (ordre)" .File.Path -}}{{- end -}}
 {{- $edito := site.Data.offre_culturelle.livres -}}
 {{- $public := $p.public | default "bénéficiaires" -}}
@@ -24,7 +28,7 @@
 {{- /* Pronom accordé au genre de la structure : féminin pour « association » et « académie » (Académie de Lyon, 04/12/2026). */ -}}
 {{- $pronom := cond (in (slice "association" "académie") $structure) "Elle" "Il" -}}
 {{- $fin := time.AsTime ($p.fin | default "2027-03-31") -}}
-<div class="oc" data-partner="{{ $p.partner }}" data-structure="{{ $structure }}">
+<div class="oc" data-partner="{{ $p.partner }}"{{ with $p.partner_param }} data-partner-param="{{ . }}"{{ end }} data-structure="{{ $structure }}">
   <header class="oc-tete">
     <div class="oc-wrap">
       {{- /* Place du logo du comité (auteur, 25/10 : « une place plus importante doit être laissée pour le logo ») :
@@ -59,6 +63,15 @@
       <p class="oc-compteur__txt">exemplaire<span data-role="pluriel">s</span> rest<span data-role="singulier">e</span><span data-role="pluriel">ent</span> à offrir aux {{ $public }} de votre {{ $structure }},<br>sur <span data-role="total"></span></p>
       <div class="oc-compteur__jauge" aria-hidden="true"><span data-role="jauge"></span></div>
     </div>
+    {{- /* « Transmettre cette offre » (arbitrage du 05/12/2026, magasins) : AVANT tout choix, l'acheteur d'une liseuse
+           offerte transmet le lien à la personne qui la recevra, qui choisira elle-même son livre. */ -}}
+    {{- if $p.partage }}
+    <aside class="oc-partage" aria-labelledby="oc-partage-titre">
+      <p class="oc-partage__txt"><b id="oc-partage-titre">Choisir plus tard, ou offrir la liseuse&nbsp;?</b> Envoyez-vous ce lien pour choisir chez vous, ou transmettez-le à la personne qui recevra la liseuse&nbsp;: c'est elle qui choisira son livre.</p>
+      <button type="button" class="ressources-btn oc-partage__btn" data-role="partager">Garder ou transmettre ce lien</button>
+      <p class="oc-partage__etat" data-role="partage-etat" role="status" hidden></p>
+    </aside>
+    {{- end }}
     <section class="oc-etapes" aria-labelledby="oc-etapes-titre">
       <h2 class="oc-sec" id="oc-etapes-titre">Comment recevoir votre livre&nbsp;?</h2>
       <ol>
