@@ -13,8 +13,10 @@ rights](#droits-images).
 
 In connection with my books, articles and *Anthropy Working Papers*, I sometimes
 write individually to professionals — journalists, researchers, teachers, editorial
-managers, elected officials or institutions — when their activity has a direct link
-with the text, the data, the resource or the book I am pointing to.
+managers, elected officials, institutions, or possible partners in an offer of free
+books (associations, works councils, shops) — when their activity has a direct link
+with the text, the data, the resource or the book I am pointing to, or with the offer
+made.
 
 Each message is written for a specific recipient, because of their published work or their position. No address list is bought.
 
@@ -46,7 +48,7 @@ institution, published professional address, work or activities related to the
 message, and a minimal record of exchanges.
 
 This information comes from publicly accessible professional sources: institutional
-websites, media, universities, laboratories, journals, official directories or signed
+websites, public pages of establishments and companies, media, universities, laboratories, journals, official directories or signed
 publications.
 
 No private address is sought or bought. When no named address is published, the professional address may be established from your organisation's addressing convention, as shown by other published addresses; the message says so. No address is established this way for a person who only publishes a contact form or protects their contact details.
@@ -55,7 +57,7 @@ No private address is sought or bought. When no named address is published, the 
 
 This data is used solely to send individualised professional correspondence: an
 editorial proposal, a press copy, the flagging of documented work, a scientific
-exchange or the sharing of a resource.
+exchange, the sharing of a resource or a proposal to offer books to a public.
 
 The processing rests on my legitimate interest in making known work that may be
 useful to the recipient's professional activity, in accordance with Article 6(1)(f)
@@ -90,4 +92,4 @@ review or quotation context, with credit (“© Stéphane Lalut”). For any oth
 commercial, editorial or distribution — permission is requested through the
 [Contact page](/en/contact/); the reply specifies the applicable conditions.
 
-*Last updated: 19 September 2026.*
+*Last updated: 5 December 2026.*

@@ -13,8 +13,10 @@ images](#droits-images).
 
 Dans le cadre de mes livres, articles et *Anthropie Working Papers*, il m'arrive
 d'écrire individuellement à des professionnels — journalistes, chercheurs, enseignants,
-responsables éditoriaux, élus ou institutions — lorsque leur activité présente un lien
-direct avec le texte, la donnée, la ressource ou l'ouvrage signalé.
+responsables éditoriaux, élus, institutions, ou partenaires possibles d'une offre de
+livres (associations, comités d'entreprise, magasins) — lorsque leur activité présente
+un lien direct avec le texte, la donnée, la ressource ou l'ouvrage signalé, ou avec
+l'offre proposée.
 
 Chaque message est rédigé pour un destinataire précis, en raison de son travail publié ou de sa fonction. Aucun fichier d'adresses n'est acheté.
 
@@ -47,8 +49,8 @@ travaux ou activités en rapport avec le message, ainsi qu'un historique minimal
 échanges.
 
 Ces informations proviennent de sources professionnelles accessibles au public&nbsp;:
-sites institutionnels, médias, universités, laboratoires, revues, annuaires officiels
-ou publications signées.
+sites institutionnels, pages publiques des établissements et des entreprises, médias,
+universités, laboratoires, revues, annuaires officiels ou publications signées.
 
 Aucune adresse privée n'est recherchée ni achetée. Lorsqu'aucune adresse nominative n'est publiée, l'adresse professionnelle peut être établie d'après la convention d'adressage de votre organisation, attestée par d'autres adresses publiées&nbsp;; le message le signale. Aucune adresse n'est établie ainsi pour une personne qui ne publie qu'un formulaire de contact ou protège ses coordonnées.
 
@@ -56,7 +58,8 @@ Aucune adresse privée n'est recherchée ni achetée. Lorsqu'aucune adresse nomi
 
 Ces données servent uniquement à adresser une correspondance professionnelle
 individualisée&nbsp;: proposition éditoriale, service de presse, signalement d'un
-travail documenté, échange scientifique ou partage d'une ressource.
+travail documenté, échange scientifique, partage d'une ressource ou proposition d'offrir
+des livres à un public.
 
 Le traitement repose sur mon intérêt légitime à faire connaître des travaux
 susceptibles d'être utiles à l'activité professionnelle du destinataire, conformément
@@ -94,4 +97,4 @@ autorisée dans un cadre de presse, de recension ou de citation, avec crédit
 éditoriale ou de diffusion —, l'autorisation se demande par la
 [page Contact](/contact/)&nbsp;; la réponse précise les conditions applicables.
 
-*Dernière mise à jour&nbsp;: 19 septembre 2026.*
+*Dernière mise à jour&nbsp;: 5 décembre 2026.*

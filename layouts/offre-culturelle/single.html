@@ -29,6 +29,17 @@
 {{- $pronom := cond (in (slice "association" "académie") $structure) "Elle" "Il" -}}
 {{- $fin := time.AsTime ($p.fin | default "2027-03-31") -}}
 <div class="oc" data-partner="{{ $p.partner }}"{{ with $p.partner_param }} data-partner-param="{{ . }}"{{ end }} data-structure="{{ $structure }}">
+  {{- /* Encadré du décideur (avis externe Boulanger-01, 05/12/2026, point 6, accepté) : sur la page de démonstration
+         SEULEMENT (champ pour_magasin), ce que voient les clients, ce que fait l'équipe, ce qui n'est pas à gérer, qui
+         finance, et un bouton qui ouvre un courriel déjà rédigé pour manifester son intérêt sans écrire. */ -}}
+  {{- with $p.pour_magasin }}
+  <aside class="oc-magasin" aria-labelledby="oc-magasin-titre">
+    <div class="oc-wrap">
+      <p class="oc-magasin__txt"><b id="oc-magasin-titre">{{ partial "fr-typo.html" .titre }}</b> {{ partial "fr-typo.html" .texte }}</p>
+      <a class="ressources-btn oc-magasin__btn" href="{{ printf "mailto:stephane@stephane-lalut.com?subject=%s&body=%s" (replace (.sujet | urlquery) "+" "%20") (replace (.corps | urlquery) "+" "%20") | safeURL }}">{{ partial "fr-typo.html" .bouton }}</a>
+    </div>
+  </aside>
+  {{- end }}
   <header class="oc-tete">
     <div class="oc-wrap">
       {{- /* Place du logo du comité (auteur, 25/10 : « une place plus importante doit être laissée pour le logo ») :
@@ -43,7 +54,13 @@
              dans les ouvrages » ; « que le logo identifie les bénéficiaires de l'offre sans suggérer une caution
              éditoriale »). Sans surcharge, le texte commun aux comités. */}}
       <p class="oc-surtitre">{{ with $p.surtitre }}{{ partial "fr-typo.html" . }}{{ else }}Offre culturelle de votre {{ $structure }}{{ end }}</p>
+      {{- /* compteur_masque (05/12/2026) : la démonstration tourne sur le compteur d'essai des comités (100) ; l'afficher
+             faisait lire « 100 livres » à un magasin à qui l'on en propose 20 : ni total ni compteur, l'encadré dit le plafond. */ -}}
+      {{- if $p.compteur_masque }}
+      <h1 class="oc-titre">Des livres numériques offerts</h1>
+      {{- else }}
       <h1 class="oc-titre"><span data-role="compteur" hidden><span data-role="total"></span> livres numériques offerts</span><span data-role="sans-compteur">Des livres numériques offerts</span></h1>
+      {{- end }}
       <p class="oc-initiative">{{ with $p.initiative }}{{ partial "fr-typo.html" . }}{{ else }}Une initiative culturelle proposée par votre {{ $structure }}, avec des livres financés par l'auteur.{{ end }}</p>
       <p class="oc-chapo">{{ partial "fr-typo.html" $p.intro }}</p>
       <p class="oc-mention">Sans paiement · Compte Amazon.fr nécessaire · Application Kindle gratuite</p>
@@ -58,11 +75,13 @@
   <main class="oc-wrap">
     {{- /* Compteur du comité (auteur, 25/10 : « le design du compteur n'est pas assez visible ») : grand chiffre, phrase,
            jauge ; affiché seulement quand le guichet a répondu (data-role compteur). */ -}}
+    {{- if not $p.compteur_masque }}
     <div class="oc-compteur" data-role="compteur" hidden>
       <p class="oc-compteur__n"><span data-role="restant"></span></p>
       <p class="oc-compteur__txt">exemplaire<span data-role="pluriel">s</span> rest<span data-role="singulier">e</span><span data-role="pluriel">ent</span> à offrir aux {{ $public }} de votre {{ $structure }},<br>sur <span data-role="total"></span></p>
       <div class="oc-compteur__jauge" aria-hidden="true"><span data-role="jauge"></span></div>
     </div>
+    {{- end }}
     {{- /* « Transmettre cette offre » (arbitrage du 05/12/2026, magasins) : AVANT tout choix, l'acheteur d'une liseuse
            offerte transmet le lien à la personne qui la recevra, qui choisira elle-même son livre. */ -}}
     {{- if $p.partage }}

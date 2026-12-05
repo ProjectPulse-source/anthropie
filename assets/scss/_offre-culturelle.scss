@@ -222,6 +222,12 @@
 }
 .oc-partage__txt { margin: 0 0 10px; font-size: var(--oc-t2); line-height: 1.4; color: var(--color-text-body); }
 .oc-partage__etat { margin: 8px 0 0; font-size: var(--oc-t2); color: var(--oc-bleu); word-break: break-all; }
+// Encadré du décideur, page de démonstration seulement (05/12/2026) : au-dessus de l'en-tête, le bouton ouvre un courriel.
+.oc-magasin { background: #fff; border-bottom: 3px solid var(--oc-bleu); padding: 14px 0 16px; }
+.oc-magasin__txt { margin: 0 0 12px; font-size: var(--oc-t2); line-height: 1.45; color: var(--color-text-body); max-width: 70ch; }
+.oc-magasin__txt b { display: block; color: var(--oc-nuit); font: 600 calc(var(--fs-body) + 1px) var(--font-serif); margin-bottom: 4px; }
+.oc a.oc-magasin__btn, .oc a.oc-magasin__btn:hover { color: var(--color-bg); }
+@media (max-width: 760px) { .oc-magasin__btn { display: block; text-align: center; } }
 @media (min-width: 720px) {
   .oc-logo { width: 96px; height: 96px; }
   .oc-part__nom { font-size: 19px; }
