@@ -6,6 +6,10 @@ description: "Démonstration de la page qu'une association propose à ses adhér
 # du guichet (python gift.py partner add --id essai-comites ...). Un livre par personne.
 # Variante « association » (auteur, 02/11/2026) : universités du temps libre et amicales, même guichet.
 essai: true
+# Lien des courriels aux sociétés savantes (lots 3 à 7) : page sans attribut de boutique et sans compteur (le compteur
+# d'essai des comités affichait 100 quand le courriel en promet 50) ; arbitrage de l'auteur du 06/12/2026.
+sobre: true
+compteur_masque: true
 partner: "essai-comites"
 partenaire: "Votre association"
 structure: "association"

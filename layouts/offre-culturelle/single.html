@@ -127,12 +127,18 @@
           {{- /* Sur ces pages, la note de CHAQUE livre (auteur, 25/10 : « les notes aussi aux autres livres »), sans le
                  nombre d'évaluations (auteur, 25/10 : « cela permet d'éviter deux poids, deux mesures ») ; sans note
                  relevée : le partial (« Nouveauté » ou rien). */ -}}
+          {{- /* sobre (06/12/2026, arbitrage de l'auteur sur les lots 6 et 7 des sociétés savantes) : sur une page qui
+                 prouve une initiative de transmission, ni note de plateforme marchande ni lien vers une fiche à boutons
+                 d'achat ; le courriel invite le responsable à « recevoir vous-même l'un d'eux » : il ne doit trouver
+                 aucun attribut de boutique (ENTRANTE_2026-12-06_societes_savantes_lots6-7_arbitrage.md, § 3). */ -}}
+          {{- if not $p.sobre }}
           <div class="oc-note">
             {{- with $livre.Params.amazon_rating }}{{ $n := replace (printf "%.1f" .) "." "," -}}
             <p class="ressources-book__rating" aria-label="Note moyenne {{ $n }} sur 5 sur Amazon.fr">
               <span class="ressources-book__stars" aria-hidden="true">★</span><span class="ressources-book__rating-score">{{ $n }}/5</span><span class="ressources-book__rating-count"> sur&nbsp;Amazon.fr</span></p>
             {{- else }}{{ partial "preuve-sociale.html" $livre }}{{ end -}}
           </div>
+          {{- end }}
           <p class="oc-q">{{ partial "fr-typo.html" $e.question }}</p>
           <p class="oc-l">{{ partial "fr-typo.html" ($presentation | default $e.raison) }}</p>
           {{- /* Aperçu avant le choix (auteur, 25/10 : « avant de choisir, le lecteur doit avoir un aperçu plus large du
@@ -145,7 +151,9 @@
           <details class="oc-apercu">
             <summary>Ce que vous y trouverez</summary>
             {{ with $e.apercu }}<p>{{ partial "fr-typo.html" . }}</p>{{ else }}{{ with $livre.Description }}<p>{{ partial "fr-typo.html" (partial "desc-figures.html" (dict "text" . "isbn" $livre.Params.isbn)) }}</p>{{ end }}{{ end }}
+            {{- if not $p.sobre }}
             <p class="oc-apercu__meta"><a href="{{ $livre.RelPermalink }}" target="_blank" rel="noopener">La fiche complète du livre</a></p>
+            {{- end }}
           </details>
           <div class="ressources-book__obtain">
             <p class="ressources-book__state" data-role="state">Vérification des exemplaires…</p>
