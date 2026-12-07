@@ -288,6 +288,20 @@ internationales sur l'IA (point 8) sans déplacer les pages qui appartiennent d�
   (build arrêté si la clé n'a pas exactement un dossier ; témoin vu mordre). Non reliées par ce geste, hors de la
   demande de l'auteur du 07/12 : les pages data centers, dette technologique et écriture et pensée (le dossier y
   renvoie ; le retour se jugerait page par page avec « Pour aller plus loin »).
+- Liens de retour depuis les pages liées : fait (07/12/2026, sur la demande de l'auteur « si c'est pertinent, fais-le »),
+  jugés page par page. `/data-centers-puissance-reservee/` FR et EN : bloc « Pour aller plus loin » avant l'appel au
+  livre (la page mesure ce que les data centers réservent ; le dossier dit sur qui retombent leurs coûts à Marseille,
+  lecture que sa navigation n'offrait pas), nature lue sur la cible (`nature="cible"`, « Dossier — textes publiés »,
+  car « Enquête complémentaire » serait inexact ; garde vue mordre). `/dette-technologique/` FR et EN et
+  `/comment-lecriture-a-transforme-la-pensee/` FR et EN : une ligne dans leur « Pour aller plus loin » existant (la
+  seconde dit « une question voisine » : la page demande si l'élève sait pourquoi la réponse est juste, le dossier qui
+  la vérifie et qui en porte la charge). Phrases nouvelles relues ; instantanés refaits pour les quatre pages refondues.
+- Pilote des fiches enrichies : non fait, jugé non pertinent à ce jour (07/12/2026, même demande). Mécanisme attendu :
+  une page indexable par texte, présentant la contribution de l'auteur. Ce qui le contredit : le dossier présente déjà
+  chaque texte (genre, date, apport, preuve, lien), et l'arbitrage exclut la duplication ; les fiches, hors index et
+  sans lien entrant, ne seraient lues qu'indexées, en concurrence avec la page de la revue, qui attribue déjà le texte
+  à l'auteur. Condition de réouverture : un relevé (J+30, 03/01/2027, ou test mensuel) montrant un de ces textes cité
+  sans attribution ou mal attribué ; on enrichit alors cette fiche-là, et l'indexation se propose à l'auteur.
 - `knowsAbout` (quatrième territoire, `data/author.toml`) : fait (07/12/2026, commit `dd7d7b6d`), libellés de l'auteur
   tels quels. Publication des deux commits sur le « pousse » de l'auteur, après les contrôles refaits sur une copie
   isolée de l'état exact (build, typographie, `check-all --ci`, liens, dates, rendu, provenance : tous à 0) ;

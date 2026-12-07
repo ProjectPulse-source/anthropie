@@ -1,5 +1,20 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-07 — « IA et société » : retours depuis trois pages liées ; fiches enrichies écartées ; règle de l'étude préalable commitée
+
+- Sur la demande de l'auteur (« si c'est pertinent, fais-le ») : lien vers le dossier depuis `/data-centers-puissance-reservee/`
+  (bloc « Pour aller plus loin », nature lue sur la cible : nouveau paramètre `nature="cible"` du shortcode, build
+  arrêté si la cible ne déclare pas `ressource.nature`, témoin vu mordre), `/dette-technologique/` et
+  `/comment-lecriture-a-transforme-la-pensee/` (une ligne dans leur « Pour aller plus loin »), FR et EN. Instantanés
+  de relecture refaits pour les quatre pages refondues ; contrôles à 0.
+- Pilote des fiches enrichies : écarté à ce jour (duplication du dossier, fiches sans lien entrant) ; réouverture sur
+  un relevé montrant un texte cité sans attribution. Motif complet : fiche de conception du dossier, « Étapes ».
+- Commit séparé, sur le mot de l'auteur : les quatre fichiers de la session « stratégie d'ensemble » (règle de l'étude
+  préalable dans `CLAUDE.md`, gabarit de fiche, règle 12 de `check-ressource-modele.py`, commentaires de
+  `data/author.toml`).
+- Dossier temporaire `D:\CONTRE_EXPERTISE6-12-04_DOSSIER_IA_SOCIETE\` supprimé sur ordre de l'auteur ; zip du
+  paquet jugé conservé dans `D:\PRO\.claude\external-audits\ARCHIVE6-12-04_DOSSIER_IA_SOCIETE\`.
+
 ## 2026-12-07 — « Intelligence artificielle et société » : liens de retour et quatrième territoire (`knowsAbout`) ; chantier clos
 
 - Demande de l'auteur : liens vers le dossier depuis « À propos », les pages des livres et les fiches des publications,
