@@ -1,5 +1,23 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-07 — « Intelligence artificielle et société » : liens de retour et quatrième territoire (`knowsAbout`) ; chantier clos
+
+- Demande de l'auteur : liens vers le dossier depuis « À propos », les pages des livres et les fiches des publications,
+  puis `knowsAbout`, puis la clôture (son critère de reconnaissance du quatrième domaine, 04/12).
+- Relevé préalable du site servi : les pages des livres y renvoyaient déjà (`ressource.livres`). Ajoutés (`fb7fc7b0`) :
+  « À propos » FR et EN, les six entrées de `/publications/` FR et EN, la fiche de l'AWP-06 FR et EN, par un seul
+  organe, la clé `domaines` des fiches (`partials/dossier-domaine.html`, shortcode `lien-dossier` ; build arrêté si la
+  clé n'a pas exactement un dossier, témoin vu mordre).
+- `data/author.toml` (`dd7d7b6d`) : quatrième entrée de `knowsAbout`/`knowsAboutEn`, libellés de l'auteur ; commit
+  limité à ces lignes (les commentaires de la session « stratégie d'ensemble » restent hors commit, avec ses trois autres
+  fichiers).
+- Contrôles refaits sur une copie isolée de l'état exact : tous à 0. Déploiement 47827777619 réussi. Vérifié sur les
+  pages servies : JSON-LD de `/a-propos/` FR et EN à quatre territoires ; lien du dossier sur exactement six entrées de
+  chaque page des publications, sur les deux « À propos », les deux fiches de l'AWP-06 et les trois pages de livres.
+- Carte des compétences et fiche de conception à jour ; commande `/dossier-ia-societe` marquée CLOS. Suites, hors de
+  cette commande : relevé J+30 le 03/01/2027 ; pilote des fiches enrichies (mot de l'auteur fiche par fiche) ; retours
+  depuis les pages data centers, dette technologique et écriture et pensée, à juger page par page.
+
 ## 2026-12-05 — « Intelligence artificielle et société » : refonte de forme D+ (FR et EN), le lecteur d'abord
 
 - Ordre de l'auteur : « applique D+ en français et en anglais », après deux vérifications contradictoires arbitrées

@@ -280,9 +280,21 @@ internationales sur l'IA (point 8) sans déplacer les pages qui appartiennent d�
 - Ligne du registre des ressources (sujet `numerique`) et ligne du domaine dans la carte des compétences : fait
   (04/12/2026 ; `D:\PRO\06_PROMOTION\REGISTRE_RESSOURCES.csv` et `FEUILLE_DE_ROUTE_GEO_RESSOURCES.md`, fiche D0
   comprise).
-- `knowsAbout` (quatrième territoire, `data/author.toml`) : non fait (motif : l'auteur reconnaît le territoire quand le
-  dossier est « correctement relié aux autres productions » ; les liens de retour se posent avec le chantier des
-  relations, point 2 de l'arbitrage d'exécution du 04/12).
+- Liens de retour vers le dossier : fait (07/12/2026, commit `fb7fc7b0`). Relevé préalable sur le site servi : les
+  pages des livres y renvoyaient déjà (*ANTHROPIE* FR et EN, *L'Odyssée des idées* FR, par `ressource.livres` ;
+  *L'Odyssée* n'a pas de page anglaise). Ajoutés : « À propos » FR et EN (sous « Toutes les publications »), les six
+  entrées de `/publications/` FR et EN (« Pour aller plus loin », après le livre), la fiche de l'AWP-06 FR et EN
+  (« Dans la presse »). Organe : clé `domaines` des fiches (arbitrage du 05/12, point 8), `partials/dossier-domaine.html`
+  (build arrêté si la clé n'a pas exactement un dossier ; témoin vu mordre). Non reliées par ce geste, hors de la
+  demande de l'auteur du 07/12 : les pages data centers, dette technologique et écriture et pensée (le dossier y
+  renvoie ; le retour se jugerait page par page avec « Pour aller plus loin »).
+- `knowsAbout` (quatrième territoire, `data/author.toml`) : fait (07/12/2026, commit `dd7d7b6d`), libellés de l'auteur
+  tels quels. Publication des deux commits sur le « pousse » de l'auteur, après les contrôles refaits sur une copie
+  isolée de l'état exact (build, typographie, `check-all --ci`, liens, dates, rendu, provenance : tous à 0) ;
+  déploiement 47827777619 réussi (build, deploy, relecture). Vérifié sur les pages servies le 07/12 : JSON-LD de
+  `/a-propos/` et `/en/a-propos/` à quatre territoires ; lien du dossier sur les deux « À propos », sur exactement six
+  entrées de `/publications/` et de `/en/publications/` (les six textes du dossier), sur les deux fiches de l'AWP-06 et
+  sur les trois pages de livres.
 - Publication : fait (04/12/2026) — commit `9d8b4a1d` poussé sur le « pousse » de l'auteur, après les contrôles refaits
   sur l'état exact du commit (copie de travail isolée : `check-all --ci`, build, typographie, liens, rendu, dates,
   relecture, tous à 0) ; déploiement 47404919622 réussi, contrôle de fumée de la production compris.
