@@ -4,7 +4,7 @@
        Le montage du haut de page a ses propres blocs (partials/publications-montage.html, maquette F4.2).
          liste : genre · revue · date, titre vers l'article, première phrase du chapô puis la suite repliée (la ligne
                  « Lire le détail » est posée par replis-action.js), thèmes, « Pour aller plus loin » (livre d'abord, puis
-                 working papers, leur titre au survol), DOI. L'id = slug de la fiche : adresse publiée et visée par le mur
+                 dossier thématique de la clé `domaines`, puis working papers, leur titre au survol), DOI. L'id = slug de la fiche : adresse publiée et visée par le mur
                  presse de /a-propos/ (/publications/#<slug>).
        Genre : champ `genre` de la fiche (recension | article | billet) ; absent, l'entrée s'affiche et le build avertit. */ -}}
 {{- $p := .page -}}
@@ -29,7 +29,7 @@
     {{- end }}
     {{- with $themes }}<p class="pub-entree__themes">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}
   {{- end }}
-  {{- if or $p.Params.related $p.Params.related_book }}
+  {{- if or $p.Params.related $p.Params.related_book $p.Params.domaines }}
   <p class="pub-card__related">
     <span class="pub-card__related-label">{{ i18n "pub_related_label" }}</span>
     {{- with $p.Params.related_book }}
@@ -37,6 +37,7 @@
       {{- if not $book }}{{ range site.Sites }}{{ if eq .Language.Lang "fr" }}{{ $book = .GetPage (printf "/livres/%s" $slug) }}{{ end }}{{ end }}{{ end }}
       {{- with $book }}<a class="pub-card__related-book" href="{{ .RelPermalink }}"{{ if and $isEn (ne .Lang "en") }} hreflang="fr" lang="fr"{{ end }}>{{ .Title }}{{ if and $isEn (ne .Lang "en") }} <span lang="en">(in French)</span>{{ end }}</a>{{ end }}
     {{- end }}
+    {{- range $p.Params.domaines }}{{ with partial "dossier-domaine.html" . }}<a class="pub-card__related-dossier" href="{{ .RelPermalink }}">{{ partial "fr-typo.html" .Params.domaine.libelle }}</a>{{ end }}{{ end }}
     {{- with $p.Params.related }}<span class="pub-card__related-awps">{{ range $slug := . }}{{ with site.GetPage (printf "/awp/%s" $slug) }}<a class="pub-card__related-awp" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ upper $slug }}</a>{{ end }}{{ end }}</span>{{ end }}
   </p>
   {{- end }}

@@ -35,6 +35,7 @@ related:
   - awp-04
   - awp-07
 related_book: "anthropie-ordre-ici-dette-ailleurs"
+domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 ---
 
 {{< canonical-definition >}}

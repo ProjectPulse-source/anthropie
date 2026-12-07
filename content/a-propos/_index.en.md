@@ -78,6 +78,8 @@ This question runs through his work. He has made it a framework of analysis, the
 
 {{< textes-choisis >}}
 
+<p class="apropos-lien">{{< lien-dossier cle="ia" >}}</p>
+
 <div class="apropos-tete"><h2 id="author" class="apropos-tete__titre section-title">Books</h2></div>
 
 {{< mur-livres >}}

@@ -35,6 +35,7 @@ related:
   - awp-04
   - awp-07
 related_book: "anthropie-ordre-ici-dette-ailleurs"
+domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 ---
 
 Existing analyses of digital infrastructures often treat materialist critique, opacity studies, and environmental footprint accounting as separate approaches, thereby missing the broader regime that connects them. This paper applies the framework of anthropy — the hypothesis that social systems displace disorder rather than resolve it — to contemporary digital infrastructures: data centers, generative AI, material supply chains, host territories, and public guarantee mechanisms.

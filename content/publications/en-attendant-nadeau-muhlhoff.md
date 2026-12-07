@@ -10,6 +10,7 @@ chapo: "Une agence pour l'emploi peut examiner chaque dossier, ou parier sur la 
 chapo_en: "An employment agency can examine every file, or bet on the decision least likely to be challenged. In <em>Intelligence artificielle & nouveau fascisme</em> (Agone), Rainer Mühlhoff shows how AI turns truth into a procedural value. Yet appeal rights can coexist for years with massive injustice, as the Dutch childcare benefits scandal showed: the danger begins when a society loses the means to know it is wrong."
 related: [awp-06, awp-08]
 related_book: anthropie-ordre-ici-dette-ailleurs
+domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,
 # decision 1.3a). NB : PAS de _build.list ici (retirerait la carte de /publications/,

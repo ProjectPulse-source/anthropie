@@ -90,6 +90,8 @@ Cette question traverse ses travaux. Il en a fait un cadre d'analyse, le cadre a
 
 {{< textes-choisis >}}
 
+<p class="apropos-lien">{{< lien-dossier cle="ia" >}}</p>
+
 <div class="apropos-tete"><h2 id="auteur" class="apropos-tete__titre section-title">Livres</h2></div>
 
 {{< mur-livres >}}

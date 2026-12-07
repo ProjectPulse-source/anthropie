@@ -1,0 +1,14 @@
+{{- /* dossier-domaine.html — le dossier thématique qui porte un domaine de la carte des compétences.
+       Entrée : la clé d'un domaine (liste fermée : une clé n'existe que si UN dossier la déclare, `domaine.cle` de son
+       front matter, FR et EN). Sortie (return) : la page de ce dossier dans la langue du site en cours.
+       Une production se rattache au dossier par `domaines: ["<clé>"]` dans sa fiche (arbitrage du 05/12/2026, point 8 :
+       `domaines`, listes fermées par dossier, aucun mot-clé libre). Lu par publication-entree.html (/publications/),
+       awp-in-press.html (fiches des working papers) et le shortcode lien-dossier (À propos).
+       Clé sans dossier, ou portée par deux : le build s'arrête (une relation annoncée ne disparaît pas en silence). */ -}}
+{{- $cle := . -}}
+{{- $d := where site.Pages "Params.domaine.cle" $cle -}}
+{{- $res := false -}}
+{{- if eq (len $d) 1 -}}{{- $res = index $d 0 -}}
+{{- else -}}{{- errorf "dossier-domaine : %d dossier(s) déclarent la clé %q dans le site %s (attendu : 1)" (len $d) $cle site.Language.Lang -}}
+{{- end -}}
+{{- return $res -}}

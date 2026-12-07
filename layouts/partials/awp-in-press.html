@@ -27,5 +27,9 @@
     </li>
     {{- end }}
   </ul>
+  {{- /* Dossier thématique qui relie ces textes à d'autres productions (clé `domaines` de la fiche du working paper). */ -}}
+  {{- range $.Params.domaines }}{{ with partial "dossier-domaine.html" . }}
+  <p class="awp-in-press__dossier"><a href="{{ .RelPermalink }}">{{ partial "fr-typo.html" .Params.domaine.libelle }}&nbsp;→</a></p>
+  {{- end }}{{ end }}
 </section>
 {{- end -}}

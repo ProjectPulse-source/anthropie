@@ -10,6 +10,7 @@ chapo: "L'objet connecté se conforme à nos désirs ; le livre s'y refuse — i
 chapo_en: "The connected object bends to our desires; the book refuses to — it speaks without knowing to whom. A defence of the book's reserve against algorithms, for En attendant Nadeau's special issue on the state of the book."
 related: [awp-06]
 related_book: livresque-des-mots
+domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,
 # decision 1.3a). NB : PAS de _build.list ici (retirerait la carte de /publications/,

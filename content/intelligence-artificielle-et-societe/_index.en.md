@@ -106,6 +106,9 @@ faq:
     answer: "No. They are three book reviews in a literary and intellectual journal, a book review in a sociology journal, two articles, a working paper and book passages by an economist and essayist: they treat AI as an economic, historical, political, cultural and social fact. ANTHROPIE sets out the technical principle in a few lines (correlations learned in order to predict the next word) so as to read its effects, without technical research of its own. The data-centre analysis, based on series from the French grid operator RTE, is the only measurement presented here: what data centres reserve and consume on the French electricity network."
   - question: "Where can these texts be read?"
     answer: "The texts in En attendant Nadeau and Terrestres are freely available on the journals' websites; the review in Sociologie du travail is open access on OpenEdition (DOI 10.4000/16rju); the working paper AWP-06 is on Zenodo (DOI 10.5281/zenodo.20025421), with an English translation (DOI 10.5281/zenodo.20077993). All are in French unless stated otherwise; links are on this page."
+domaine:  # domaine de la carte des compétences porté par ce dossier ; les productions s'y rattachent par `domaines: ["ia"]` (partials/dossier-domaine.html)
+  cle: "ia"
+  libelle: "Dossier: Artificial Intelligence and Society"  # libellé des liens de retour (À propos, /publications/, fiches des working papers)
 ressource:
   refonte: 2026-12-05  # new page of 04/12/2026; form revision D+ read sentence by sentence (FR and EN) and checked on 05/12/2026
   type: ["corpus"]

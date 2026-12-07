@@ -105,6 +105,9 @@ faq:
     answer: "Non. Ce sont trois recensions, un compte rendu, deux articles, le working paper AWP-06 et des passages de livres d'un économiste et essayiste : ils traitent l'IA comme fait économique, historique, politique, culturel et social. ANTHROPIE en expose le principe technique en quelques lignes (des corrélations apprises pour prédire le mot suivant) afin d'en lire les effets, sans recherche technique propre. Seule une page du site mesure, à partir des séries de RTE, ce que les data centers réservent et consomment sur le réseau électrique français."
   - question: "Où lire ces textes ?"
     answer: "Les textes d'En attendant Nadeau et de Terrestres sont en accès libre sur les sites des revues ; le compte rendu de Sociologie du travail est en libre accès sur OpenEdition (DOI 10.4000/16rju) ; le working paper AWP-06 est déposé sur Zenodo (DOI 10.5281/zenodo.20025421). Les liens figurent sur cette page."
+domaine:  # domaine de la carte des compétences porté par ce dossier ; les productions s'y rattachent par `domaines: ["ia"]` (partials/dossier-domaine.html)
+  cle: "ia"
+  libelle: "Dossier : Intelligence artificielle et société"  # libellé des liens de retour (À propos, /publications/, fiches des working papers)
 ressource:  # index /ressources/ (layouts/ressources/list.html)
   refonte: 2026-12-05  # page neuve du 04/12/2026 ; refonte de forme D+ relue phrase à phrase (FR et EN) et contrôlée le 05/12/2026
   type: ["corpus"]  # protocole de la page (CLAUDE.md du site, « Production des ressources »)

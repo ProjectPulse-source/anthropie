@@ -1,0 +1,5 @@
+{{- /* lien-dossier — lien vers le dossier thématique d'un domaine : {{< lien-dossier cle="ia" >}}.
+       Libellé lu dans le dossier (`domaine.libelle`), jamais recopié ; page : partials/dossier-domaine.html. */ -}}
+{{- with partial "dossier-domaine.html" (.Get "cle") -}}
+<a href="{{ .RelPermalink }}">{{ partial "fr-typo.html" .Params.domaine.libelle }}&nbsp;→</a>
+{{- end -}}

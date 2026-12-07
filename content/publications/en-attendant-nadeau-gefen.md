@@ -10,6 +10,7 @@ chapo: "L'IA est-elle née en 1956, ou a-t-elle des millénaires d'ancêtres ? L
 chapo_en: "Was AI born in 1956, or does it have millennia of ancestors? <em>Histoire culturelle de l'IA</em> (ed. Alexandre Gefen, CNRS Éditions) undoes the Dartmouth myth, but leaves the reader to tell lineage from analogy, and keeps at the margins the click workers who manufacture its self-evidence today. Ancestors are not found: they are instituted."
 related: [awp-02, awp-06]
 related_book: lodyssee-des-idees
+domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,
 # decision 1.3a). NB : PAS de _build.list ici (retirerait la carte de /publications/,

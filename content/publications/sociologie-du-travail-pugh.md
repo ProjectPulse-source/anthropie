@@ -12,6 +12,7 @@ chapo: "Quinze minutes de réconfort auprès d'un patient intubé, puis trois sy
 chapo_en: "Fifteen minutes of comfort beside an intubated patient, then three separate data systems to log them. Allison Pugh names this work of seeing the other person <em>connective labor</em>, and shows that scripts and metrics wear it down long before automation arrives. What goes unmeasured does not vanish: it is shifted onto the people who do this work and onto those they care for, until human connection becomes a luxury good."
 related: [awp-01, awp-06]
 related_book: anthropie-ordre-ici-dette-ailleurs
+domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 # url_externe = la page de consultation, JAMAIS le PDF (/sdt/pdf/50224) : texte sous
 # CC BY-NC-ND 4.0, et l'editrice demande de renvoyer les lecteurs vers la page OpenEdition
 # plutot que vers le fichier (tire a part CR26023, 09/2026). Le DOI, depose le 11/09,
