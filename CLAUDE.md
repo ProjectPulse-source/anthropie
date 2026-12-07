@@ -406,6 +406,35 @@ fiche D0, étapes) **avant** le texte. Verrou : `check-ressource-modele.py`, rè
 pages antérieures y entrent à leur prochaine refonte. Cas fondateur : `/budget-2027-votre-commune/`, partie le 22/10 sans
 fiche ni rattachement, corrigée le soir même (fiche écrite après coup, étapes sautées déclarées « non fait »).
 
+**Admission d'une page neuve : l'étude préalable (auteur, 04/12/2026).** Avant les champs de conception, et dans la
+même fiche (section « Étude préalable » du gabarit), une page neuve dit pourquoi elle se fait. **Quatre motifs
+d'admission**, un au moins : *diffusion éditoriale* (elle porte un livre, nommé avec la langue dans laquelle il
+s'achète) ; *contribution scientifique* (un résultat que la littérature lue ne contient pas) ; *utilité documentaire ou
+pédagogique* (un usager nommé et ce qu'il fait de la page) ; *consolidation de l'autorité thématique* (un domaine de la
+carte des compétences, dont elle relie ou synthétise les productions). Le motif dit ce que la page sert ; ce qui
+l'admet est l'étude : publics, demande attendue et sa date avec ses preuves, questions de découverte dans les deux
+langues (sans le nom de l'auteur ni le mot du concept), relais nommés d'avance, singularité (champ existant). **Trois
+choses se tiennent séparées** (vérification contradictoire du 04/12) : la *demande* peut être qualitative, un besoin
+explicite et documenté (question d'un lecteur ou d'un enseignant, programme, débat daté) valant preuve ; l'*utilité*
+ne dépend pas des relais ; les *relais* disent seulement si la page sera portée. Une date et un relais ne prouvent pas
+la demande ; l'absence de relais ne prouve pas l'absence d'utilité, mais une page que personne ne porte n'est pas lue
+(`/budget-2027-votre-commune/` : 3 clics de recherche en 39 jours). Chaque qualification de la fiche porte sa preuve
+(lien, relevé, date) ou la mention « non vérifié ». **Exception préservée par l'auteur** : une contribution
+scientifique originale reste possible quand la demande n'est pas encore mesurable ; la fiche documente alors la
+littérature lue, la question restée ouverte, le résultat ou l'hypothèse testable et le public pertinent. Aucune note,
+aucun seuil. Verrou : règle 12, trois intitulés de plus (`### Motif d'admission`, `### Demande, publics et relais`,
+`### Domaine et compétence`) pour toute page neuve datée du 05/12/2026 ou après : la page française, ou la page
+anglaise quand elle n'a pas de page française. « Neuve » se lit à la date de publication : une refonte garde sa date
+et n'y est pas tenue. Le verrou constate la présence des champs ; leur contenu se juge à la lecture. **Carte des
+compétences** (auteur, 04/12 : « toute nouvelle ressource devra automatiquement enrichir cette cartographie ») : ce
+qui est automatique est la ligne du `REGISTRE_RESSOURCES.csv` avec ses sujets (`boucle_promotion.py verifier` signale
+toute page qui n'y figure pas) ; la ligne du domaine dans la section « Carte des compétences » de
+`D:\PRO\06_PROMOTION\FEUILLE_DE_ROUTE_GEO_RESSOURCES.md` se met à jour à l'inscription de la fiche D0, et l'étape
+s'écrit « fait (date) » dans les « Étapes » de la fiche. La carte tient deux choses à part : la maturité du corpus
+(quatre statuts : établie, émergente, sous-reconnue, à développer) et la reconnaissance constatée (mesurée, lacune de
+liaison constatée, non mesurée). **Reconnaissance d'un territoire** (`knowsAbout`) : règle du 04/12 écrite dans
+`data/author.toml`. Décisions : `D:\PRO\06_PROMOTION\STRATEGIE_ENSEMBLE_2026-12-03\ARBITRAGE_AUTEUR.md`, 04/12.
+
 **Type d'une page** (`ressource.type`, liste ; une page peut en déclarer deux) et son protocole de preuve :
 
 - `quantitatif` (dette, école, comparaisons) : définitions, périmètres, millésimes, unités, calculs reproductibles,
@@ -492,8 +521,8 @@ sur le texte servi (hors commentaires `#`) doit être vide.
 
 ## Attribution, prolongements et autonomie des ressources (transposition, auteur, 03/12/2026) — RÈGLE DU SITE
 
-Arbitrages : `D:\CONTRE_EXPERTISE\promotion6-12-03_ACCUEIL_ACCROCHES\ARBITRAGE.md` (partie B, C1-C14) et
-`D:\PRO_PROMOTION\TRANSPOSITION_RESSOURCES_2026-12-03\ARBITRAGE_QUESTIONS_2026-12-03.md` (arbitrage final).
+Arbitrages : `D:\CONTRE_EXPERTISE\promotion\2026-12-03_ACCUEIL_ACCROCHES\ARBITRAGE.md` (partie B, C1-C14) et
+`D:\PRO\06_PROMOTION\TRANSPOSITION_RESSOURCES_2026-12-03\ARBITRAGE_QUESTIONS_2026-12-03.md` (arbitrage final).
 Finalité : que la découverte d'une enquête conduise à son auteur et à son œuvre, sans entamer l'indépendance des enquêtes.
 **Trois opérations, trois rythmes, jamais liées** : généraliser ce qui relève de l'attribution ; sélectionner ce qui
 relève de la recommandation ; corriger ce qui relève de l'exactitude.

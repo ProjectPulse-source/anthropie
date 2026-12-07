@@ -17,9 +17,15 @@ descriptionFr = "Économiste, chercheur indépendant et essayiste. Auteur du cad
 descriptionEn = "Economist, independent researcher and essayist. Author of the framework of anthropy."
 
 # Domaines de compétence — utilisé pour JSON-LD knowsAbout (résolu par langue dans head.html)
-# Trois territoires, chacun avec un livre et des pages (auteur, 05/10/2026 ; arbitrage
+# Trois territoires reconnus le 05/10/2026 (auteur ; arbitrage
 # D:\PRO\06_PROMOTION\ARBITRAGE_CONTRE_EXPERTISE_DOCTRINE_PROMOTION_2026-10-05.md, D1).
-# Un quatrième ne s'ajoute que lorsqu'il a un dossier sur le site.
+# Règle de reconnaissance (auteur, 04/12/2026 ; elle remplace « un livre et un dossier », devenue trop restrictive) :
+# un territoire s'ajoute lorsqu'il repose sur un corpus cohérent de contributions substantielles, publiquement
+# accessibles, correctement attribuées et d'une utilité intellectuelle démontrable. Le livre est une preuve
+# importante, non une condition nécessaire.
+# Quatrième territoire décidé le 04/12/2026 : « Intelligence artificielle et société » / « Artificial Intelligence and
+# Society ». Il s'écrit ici quand son dossier est publié, accessible et relié aux autres productions, pas avant.
+# Carte des compétences (statuts, preuves, manques) : D:\PRO\06_PROMOTION\FEUILLE_DE_ROUTE_GEO_RESSOURCES.md.
 # Quatrième territoire écrit le 07/12/2026 (libellés de l'auteur, tels quels) : dossier publié le 04/12/2026, FR et EN,
 # relié depuis « À propos », les pages des deux livres, /publications/ (six textes) et la fiche de l'AWP-06.
 knowsAbout = ["dette publique", "pouvoirs du président de la République et promesses électorales", "anthropie et coûts déplacés", "Intelligence artificielle et société"]

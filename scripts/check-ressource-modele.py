@@ -40,6 +40,11 @@ cablee jusque-la : /budget-2027-votre-commune/ est partie le 22/10 sans fiche, e
      declare la meme fiche. Les pages anterieures ne sont pas visees : elles le seront a leur prochaine refonte ;
      une fiche qu'elles declarent quand meme est verifiee (26/10/2026).
      Point d'entree qui produit la fiche : skill `ressource-site` (D:/PRO/.claude/skills/).
+     Etude prealable (auteur, 04/12/2026 : motifs d'admission, demande, publics, relais et carte des competences
+     inscrits dans la methode) : toute page NEUVE datee du 2026-12-05 ou apres porte en plus, dans la meme fiche, les
+     trois intitules de CONCEPTION_ETUDE_INTITULES. Une refonte garde sa date et n'y est pas tenue. La regle 12 vaut
+     aussi pour une page anglaise sans page francaise (elle y echappait jusqu'au 04/12/2026). Temoin du 04/12 sur
+     neuf pages simulees : avant et apres le seuil, refonte, page anglaise seule, fiche a remplir, page redatee.
 
 Condition de mort (regles 1 a 10) : aucune -- regles permanentes du modele ; a reexaminer si le modele est abandonne
 ou refondu.
@@ -61,16 +66,21 @@ CONCEPTION_INTITULES = ["## Forme", "### Question centrale", "### Enjeu", "### C
                         "### Découverte principale", "### Mécanisme explicatif", "### Preuve décisive", "### Pouvoir discriminant", "### Limite",
                         "### Valeur finale", "### Singularité", "### Raccords", "## Fiche D0", "## Étapes de la méthode"]
 CONCEPTION_DEPUIS, CONCEPTION_REFONTE_DEPUIS = "2026-10-22", "2026-10-23"
+# Etude prealable d'une page neuve (auteur, 04/12/2026) : intitules exiges en plus, et date a partir de laquelle.
+CONCEPTION_ETUDE_INTITULES = ["### Motif d'admission", "### Demande, publics et relais", "### Domaine et compétence"]
+CONCEPTION_ETUDE_DEPUIS = "2026-12-05"
 
 
-def fiche_conception(chemin: str) -> list[str]:
-    """Ecarts d'une fiche de conception : fichier absent, intitule manquant, section vide ou encore a remplir."""
+def fiche_conception(chemin: str, intitules: list[str] | None = None) -> list[str]:
+    """Ecarts d'une fiche de conception : fichier absent, intitule manquant, section vide ou encore a remplir.
+    `intitules` : liste exigee (par defaut CONCEPTION_INTITULES ; page neuve depuis CONCEPTION_ETUDE_DEPUIS : avec
+    CONCEPTION_ETUDE_INTITULES en plus)."""
     f = ROOT / chemin
     if not f.is_file():
         return ["fiche de conception %s introuvable" % chemin]
     t = f.read_text(encoding="utf-8")
     ecarts = []
-    for k, h in enumerate(CONCEPTION_INTITULES):
+    for k, h in enumerate(CONCEPTION_INTITULES if intitules is None else intitules):
         m = re.search(r"^%s\s*$" % re.escape(h), t, re.M)
         if not m:
             ecarts.append("fiche %s : intitule '%s' absent" % (chemin, h))
@@ -93,7 +103,7 @@ def bloc_ressource(fm: str) -> dict | None:
 
 def classification() -> list[tuple[str, str]]:
     """Regles 8 a 11 sur toute page a `ressource:`. Rend [(page, ecart)]."""
-    fautes, lues, fr = [], {}, {}
+    fautes, lues, fr, seules = [], {}, {}, {}
     for p in sorted(CONTENT.rglob("*.md")):
         texte = p.read_text(encoding="utf-8")
         fm = front_matter(texte)
@@ -112,25 +122,38 @@ def classification() -> list[tuple[str, str]]:
             fautes.append((rel, "ressource.refonte n'est pas une date AAAA-MM-JJ : %r" % ref))
         cle = (p.parent.as_posix(), p.name.replace(".en.md", ".md"))
         val = (t, None if ref is None else str(ref), conc)
-        if not p.name.endswith(".en.md"):
-            import yaml
-            date_p = str((yaml.safe_load(fm) or {}).get("date", ""))[:10]
+        import yaml
+        date_p = str((yaml.safe_load(fm) or {}).get("date", ""))[:10]
+
+        def regle_12(rel=rel, date_p=date_p, ref=ref, conc=conc) -> list[tuple[str, str]]:
+            """Fiche de conception de la page qui fait reference : la page francaise, ou la page anglaise quand elle
+            n'a pas de page francaise (page ecrite d'abord en anglais : elle echappait a la regle jusqu'au 04/12/2026).
+            « Page neuve » se lit a la date de publication (`date`) : une refonte garde sa date, donc l'etude prealable
+            ne lui est pas demandee ; une page redatee au 05/12/2026 ou apres est traitee comme neuve."""
             if date_p >= CONCEPTION_DEPUIS or (ref is not None and str(ref) >= CONCEPTION_REFONTE_DEPUIS):
                 if not conc:
-                    fautes.append((rel, "page neuve ou refondue depuis le %s sans ressource.conception (regle 12 : fiche "
-                                        "de conception ecrite avant la page, skill ressource-site)" % CONCEPTION_DEPUIS))
-                else:
-                    fautes += [(rel, e) for e in fiche_conception(str(conc))]
-            elif conc:
+                    return [(rel, "page neuve ou refondue depuis le %s sans ressource.conception (regle 12 : fiche "
+                                  "de conception ecrite avant la page, skill ressource-site)" % CONCEPTION_DEPUIS)]
+                exiges = CONCEPTION_INTITULES + (CONCEPTION_ETUDE_INTITULES if date_p >= CONCEPTION_ETUDE_DEPUIS else [])
+                return [(rel, e) for e in fiche_conception(str(conc), exiges)]
+            if conc:
                 # Une fiche declaree hors du champ de la regle (page anterieure, non refondue) se verifie aussi :
                 # declaree, elle promet un contenu (26/10/2026, Registre : fiche ecrite apres coup, sans refonte).
-                fautes += [(rel, e) for e in fiche_conception(str(conc))]
+                return [(rel, e) for e in fiche_conception(str(conc))]
+            return []
+        if not p.name.endswith(".en.md"):
+            fautes += regle_12()
+        else:
+            seules[cle] = regle_12
         (lues if p.name.endswith(".en.md") else fr)[cle] = (rel, val)
         if not p.name.endswith(".en.md") and re.search(r"^donnees:", fm, re.M):
             nom = p.parent.relative_to(CONTENT).as_posix()
             if ref is None:
                 fautes.append((rel, "page de donnees sans ressource.refonte : toute page de donnees est refondue "
                                     "(regle 11 ; une page nouvelle nait refondue)"))
+    for cle, regle in seules.items():
+        if cle not in fr:  # page anglaise sans page francaise : c'est elle qui porte la fiche
+            fautes += regle()
     for cle, (rel, val) in lues.items():
         if cle in fr and fr[cle][1] != val:
             fautes.append((rel, "type, refonte ou conception differents de la page francaise %s : %r != %r" % (fr[cle][0], val, fr[cle][1])))

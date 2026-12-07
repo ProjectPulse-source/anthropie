@@ -5,9 +5,39 @@ CLAUDE.md du site, section « Production des ressources »). Copier en docs/conc
 la page, déclarer `ressource.conception: "docs/conception/<slug>.md"` dans le front matter (FR et EN).
 Contrôle bloquant : scripts/check-ressource-modele.py, règle 12 — chaque intitulé ci-dessous présent, chacun suivi d'un
 texte réel (une section vide ou contenant « À REMPLIR » arrête le déploiement). Une étape non faite s'écrit « non fait »
-avec son motif : la fiche dit l'état réel, jamais l'état souhaité. -->
+avec son motif : la fiche dit l'état réel, jamais l'état souhaité.
+Étude préalable (auteur, 04/12/2026) : ses trois intitulés sont exigés de toute page NEUVE datée du 05/12/2026 ou après
+(même règle 12 ; page française, ou page anglaise sans page française) ; une refonte ne les remplit que si elle change la
+question de la page. Dans ces trois champs, chaque affirmation porte sa preuve (lien, relevé, date) ou la mention
+« non vérifié » : le contrôle constate la présence d'un texte, la lecture juge son contenu. -->
 
 Page : `/<slug>/` (FR) · `/en/<slug-en>/` (EN) · ouverte le AAAA-MM-JJ
+
+## Étude préalable
+
+### Motif d'admission
+
+À REMPLIR — un au moins des quatre motifs (auteur, 04/12/2026), chacun avec son fait : diffusion éditoriale (le livre
+porté, et la langue dans laquelle il s'achète) ; contribution scientifique (le résultat, et la littérature lue qui ne le
+contient pas) ; utilité documentaire ou pédagogique (l'usager nommé et ce qu'il fait de la page) ; consolidation de
+l'autorité thématique (le domaine de la carte des compétences dont la page relie ou synthétise les productions).
+
+### Demande, publics et relais
+
+À REMPLIR — publics visés ; demande attendue et sa date, avec ses preuves (requêtes observées, questions de lecteurs ou
+de destinataires, échéance datée) ; questions de découverte dans les deux langues, formulées sans le nom de l'auteur ni
+le mot du concept ; relais nommés d'avance (personnes, sites, revues, lettres), ou « aucun relais identifié » et ce qui
+fera trouver la page. La demande peut être qualitative : un besoin explicite et documenté vaut preuve. Une date et un
+relais ne prouvent pas la demande ; l'absence de relais ne prouve pas l'absence d'utilité. Aucune note, aucun seuil.
+Demande non mesurable : l'écrire ; la page reste admissible comme contribution scientifique originale, en documentant
+la littérature lue, la question restée ouverte, le résultat ou l'hypothèse testable et le public pertinent.
+
+### Domaine et compétence
+
+À REMPLIR — ligne de la carte des compétences que la page enrichit (territoire, domaine ; carte :
+`D:\PRO\06_PROMOTION\FEUILLE_DE_ROUTE_GEO_RESSOURCES.md`), statut du domaine avant la page (établie, émergente,
+sous-reconnue, à développer), et productions de l'auteur déjà parues sur le sujet (livres, articles et recensions chez
+des tiers, working papers, ressources) : chacune reliée par la page, avec son lien, ou écartée avec son motif.
 
 ## Forme
 
@@ -75,4 +105,5 @@ porte) ou écarté (avec son motif).
 À REMPLIR — une ligne par étape, « fait (date, preuve) » ou « non fait (motif) » : plan d'outils
 (`outils_du_produit.py ressource`), protocole du type, scénarios d'architecture, panel avant, contre-expertise de phase A,
 gardes vues mordre, figures téléphone, relecture de langue, recette 320-1280 (`recette.py`), panel après, gate
-éditorial, relecture phrase à phrase FR et EN, instantané de relecture, contre-expertise de la page, accord de l'auteur.
+éditorial, relecture phrase à phrase FR et EN, instantané de relecture, contre-expertise de la page, accord de l'auteur,
+ligne du registre des ressources (sujets) et ligne du domaine dans la carte des compétences.
