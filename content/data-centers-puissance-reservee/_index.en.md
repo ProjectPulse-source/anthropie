@@ -141,6 +141,8 @@ What could commit the public for the long term lies elsewhere: in the grid infra
 
 </aside>
 
+{{< aller-plus-loin pages="/intelligence-artificielle-et-societe" nature="cible" >}}
+
 {{< appel-livre slug="anthropie-ordre-ici-dette-ailleurs" sur="To take the question further" avis="non" >}}
 *ANTHROPY* follows, over the long run, the commitments each constructed order entails, and who bears the burden.
 {{< /appel-livre >}}

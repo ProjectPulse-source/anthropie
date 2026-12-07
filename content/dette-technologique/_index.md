@@ -124,6 +124,7 @@ La dette technologique est l'application de cette hypothèse aux infrastructures
 ## Pour aller plus loin
 
 - [AWP-06 — *Infrastructures numériques et dette technologique*](/awp/awp-06/) — le working paper qui formalise le concept (DOI&nbsp;: 10.5281/zenodo.20025421, PDF en accès libre).
+- [Intelligence artificielle et société&nbsp;: coûts, savoir et pouvoir](/intelligence-artificielle-et-societe/) — six textes de l'auteur parus en revue sur l'intelligence artificielle, dont un article sur les data centers de Marseille&nbsp;: qui supporte ce que le cloud ne montre pas.
 - Le livre [*ANTHROPIE — Ordre ici. Dette ailleurs*](/livres/anthropie-ordre-ici-dette-ailleurs/) (2025, 630 p.) déploie le cadre complet dont la dette technologique est l'une des applications.
 - [Qu'est-ce que l'anthropie&nbsp;?](/quest-ce-que-lanthropie/) — la page du concept général.
 

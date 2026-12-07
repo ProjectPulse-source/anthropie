@@ -26,7 +26,11 @@
   {{- if not $p }}{{ errorf "aller-plus-loin : destination %q introuvable (%s)" $c $.Page.File.Path }}{{ end -}}
   {{- if ne $p.Lang $.Page.Lang }}{{ errorf "aller-plus-loin : destination %q en %s sur une page en %s (%s)" $c $p.Lang $.Page.Lang $.Page.File.Path }}{{ end }}
   <li class="aller-plus-loin__entree">
-    <p class="aller-plus-loin__nature">{{ i18n "aller_plus_loin_enquete" }}</p>
+    {{- /* nature="cible" : la nature déclarée par la page cible (`ressource.nature`, ex. « Dossier — textes publiés »),
+           quand « Enquête complémentaire » serait inexact ; sans ce paramètre, rien ne change. */ -}}
+    {{- $nature := i18n "aller_plus_loin_enquete" -}}
+    {{- if eq ($.Get "nature") "cible" }}{{ with $p.Params.ressource.nature }}{{ $nature = . }}{{ else }}{{ errorf "aller-plus-loin : nature=\"cible\" mais %q ne déclare pas ressource.nature (%s)" $c $.Page.File.Path }}{{ end }}{{ end }}
+    <p class="aller-plus-loin__nature">{{ partial "fr-typo.html" $nature }}</p>
     <p class="aller-plus-loin__lien"><a href="{{ $p.RelPermalink }}">{{ partial "fr-typo.html" $p.Title }}</a></p>
   </li>
 {{- end }}

@@ -125,5 +125,6 @@ Technological debt is the application of this hypothesis to digital infrastructu
 ## Further reading
 
 - [AWP-06 — *Digital Infrastructures and Technological Debt*](/en/awp/awp-06/) — the working paper that formalises the concept (DOI: 10.5281/zenodo.20077993, open-access PDF).
+- [Artificial Intelligence and Society: Costs, Knowledge and Power](/en/artificial-intelligence-and-society/) — six texts by the author on artificial intelligence, published in French journals, including an article on the data centres of Marseille: who bears what the cloud does not show.
 - The book [*ANTHROPY – A Big History of Civilization's Hidden Costs*](/en/livres/anthropie-ordre-ici-dette-ailleurs/) (2026, 644 p.) deploys the complete framework of which technological debt is one of the applications.
 - [What is anthropy?](/en/quest-ce-que-lanthropie/) — the page of the general concept.

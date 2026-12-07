@@ -1,6 +1,7 @@
-# relu le 2026-11-30 ; texte servi de /en/data-centres-reserved-capacity/ ; empreinte 6949b1c43f60fe13 (209 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-07 ; texte servi de /en/data-centres-reserved-capacity/ ; empreinte 9b2739db22921afc (212 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Data centres: do reserved gigawatts foretell consumption?
+By Stéphane Lalut, economist and independent researcher.
 In France, the figure in circulation is the one for reservations: nearly 18 gigawatts on RTE’s electricity transmission grid in May 2026, against about 5 at end-2024.
 But reserved capacity is not consumption.
 In November 2025, more than half of the 14 gigawatts then reserved were for commissioning from 2030; other reservations have already been abandoned, and the dedicated-site data centres connected to the transmission grid consumed nearly 1 terawatt-hour in 2025.
@@ -77,6 +78,9 @@ Neither water, nor land, nor grid costs are measured here.
 A reading by the author, not tested here.
 The economist Stéphane Lalut uses the term technological debt for the cost of digital infrastructure converted into commitments that others will bear (working paper AWP-06).
 The figures on this page show that a reservation remains revocable by its holder; they measure neither what it may already impose on other projects, by delaying their connection, nor the commitments that would turn it into such a debt.
+Further reading
+Dossier — published texts
+Artificial Intelligence and Society: Costs, Knowledge and Power
 To take the question further
 ANTHROPY – A Big History of Civilization’s Hidden Costs
 Seven ages of history for a single hypothesis: disorder is never resolved, only displaced.
@@ -207,4 +211,3 @@ RTE: Bilan prévisionnel 2025-2035 (Dec.
 Reserved capacity is neither power drawn nor consumption: the two panels are not comparable, and no ratio is computed between them.
 Pathways: RTE's assumptions, not measurements.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/data-centres-reserved-capacity/
-By Stéphane Lalut, economist and independent researcher.

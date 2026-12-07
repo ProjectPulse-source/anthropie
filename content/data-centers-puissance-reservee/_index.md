@@ -147,6 +147,8 @@ Ce qui pourrait engager durablement la collectivité se trouve ailleurs&nbsp;: d
 
 </aside>
 
+{{< aller-plus-loin pages="/intelligence-artificielle-et-societe" nature="cible" >}}
+
 {{< appel-livre slug="anthropie-ordre-ici-dette-ailleurs" sur="Pour prolonger la question" avis="non" >}}
 *ANTHROPIE — Ordre ici. Dette ailleurs* suit, sur la longue durée, ce qu'engage chaque ordre construit, et qui en porte la charge.
 {{< /appel-livre >}}

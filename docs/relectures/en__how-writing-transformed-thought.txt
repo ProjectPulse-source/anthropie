@@ -1,6 +1,7 @@
-# relu le 2026-11-28 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte 089a983c399c8fbb (230 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-07 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte a7f61c4fad0ab736 (231 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How did writing transform thought?
+By Stéphane Lalut, economist and independent researcher.
 A pupil gets a correct answer from an artificial intelligence.
 Does that mean the pupil knows why it is correct?
 Twenty-four centuries ago, the Phaedrus, a dialogue by Plato, already laid two charges against writing: a text keeps silent when questioned, and it gives the appearance of wisdom rather than wisdom.
@@ -218,6 +219,7 @@ Where is this journey developed?
 In Stéphane Lalut’s L’Odyssée des idées (new 2026 edition, 682 pages; in French): 250 stopovers from the first signs to artificial intelligence, through which run seven reading threads presented as maps, among them the thread of signs, and which cross-references link to one another.
 Writing, Socrates, “the philosopher without a book”, and Gutenberg each have their own stopover.
 Further reading
+Artificial Intelligence and Society: Costs, Knowledge and Power — what the author has published on AI, including a question close to this page’s: who checks its answers, and who bears that burden.
 Which general-knowledge book to give as a gift? (in French) — if the journey is meant for someone else.
 What is the anthropic loop? — what becomes, according to the author, of a cost displaced onto other places, other times or other groups.
 All resources: data, explainers and reference material →
@@ -228,4 +230,3 @@ LinkedIn
 X
 Email
 Copy link
-By Stéphane Lalut, economist and independent researcher.

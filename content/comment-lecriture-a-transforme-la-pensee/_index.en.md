@@ -225,5 +225,6 @@ The book [*L'Odyssée des idées*](/livres/lodyssee-des-idees/) (in French; new 
 
 ## Further reading {#further-reading}
 
+- [Artificial Intelligence and Society: Costs, Knowledge and Power](/en/artificial-intelligence-and-society/) — what the author has published on AI, including a question close to this page's: who checks its answers, and who bears that burden.
 - [Which general-knowledge book to give as a gift?](/offrir-un-livre-de-culture-generale/) (in French) — if the journey is meant for someone else.
 - [What is the anthropic loop?](/en/anthropic-loop/) — what becomes, according to the author, of a cost displaced onto other places, other times or other groups.

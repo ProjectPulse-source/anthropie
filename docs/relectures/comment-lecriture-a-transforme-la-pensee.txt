@@ -1,6 +1,7 @@
-# relu le 2026-11-28 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 26fc05b4aa54f1d9 (236 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-07 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 4438868d7f882b6a (237 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Un élève obtient d’une intelligence artificielle une réponse juste.
 Sait-il pour autant pourquoi elle est juste ?
 Il y a vingt-quatre siècles, le Phèdre, dialogue de Platon, adressait déjà deux reproches à l’écriture : un texte se tait quand on l’interroge, et il donne l’apparence du savoir plutôt que le savoir.
@@ -218,6 +219,7 @@ Où cette traversée est-elle développée ?
 Dans L’Odyssée des idées de Stéphane Lalut (nouvelle édition 2026, 682 pages) : 250 escales des premiers signes à l’intelligence artificielle ; sept fils de lecture présentés en cartes, dont celui des signes, les traversent, et des renvois les relient entre elles.
 L’écriture, Socrate, « le philosophe sans livre », et Gutenberg y ont chacun leur escale.
 Pour aller plus loin
+Intelligence artificielle et société : coûts, savoir et pouvoir — ce que l’auteur a publié sur l’IA, dont une question voisine de celle de cette page : qui vérifie ses réponses, et qui en porte la charge.
 Quel livre de culture générale offrir ? — si la traversée est pour quelqu’un d’autre.
 Qu’est-ce que la boucle anthropique ? — ce que devient, selon l’auteur, un coût déplacé vers d’autres lieux, d’autres temps ou d’autres groupes.
 Journalistes, enseignants, chercheurs, responsables publics ou associatifs
@@ -233,6 +235,4 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 1 phrase(s)
 Couverture — L'Odyssée des idées
-Par Stéphane Lalut, économiste et chercheur indépendant.

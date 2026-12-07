@@ -224,6 +224,7 @@ Le livre [*L'Odyssée des idées*](/livres/lodyssee-des-idees/) (nouvelle éditi
 
 ## Pour aller plus loin {#pour-aller-plus-loin}
 
+- [Intelligence artificielle et société&nbsp;: coûts, savoir et pouvoir](/intelligence-artificielle-et-societe/) — ce que l'auteur a publié sur l'IA, dont une question voisine de celle de cette page&nbsp;: qui vérifie ses réponses, et qui en porte la charge.
 - [Quel livre de culture générale offrir&nbsp;?](/offrir-un-livre-de-culture-generale/) — si la traversée est pour quelqu'un d'autre.
 - [Qu'est-ce que la boucle anthropique&nbsp;?](/boucle-anthropique/) — ce que devient, selon l'auteur, un coût déplacé vers d'autres lieux, d'autres temps ou d'autres groupes.
 
