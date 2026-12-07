@@ -20,8 +20,10 @@ descriptionEn = "Economist, independent researcher and essayist. Author of the f
 # Trois territoires, chacun avec un livre et des pages (auteur, 05/10/2026 ; arbitrage
 # D:\PRO\06_PROMOTION\ARBITRAGE_CONTRE_EXPERTISE_DOCTRINE_PROMOTION_2026-10-05.md, D1).
 # Un quatrième ne s'ajoute que lorsqu'il a un dossier sur le site.
-knowsAbout = ["dette publique", "pouvoirs du président de la République et promesses électorales", "anthropie et coûts déplacés"]
-knowsAboutEn = ["public debt", "powers of the French President and campaign promises", "anthropy and displaced costs"]
+# Quatrième territoire écrit le 07/12/2026 (libellés de l'auteur, tels quels) : dossier publié le 04/12/2026, FR et EN,
+# relié depuis « À propos », les pages des deux livres, /publications/ (six textes) et la fiche de l'AWP-06.
+knowsAbout = ["dette publique", "pouvoirs du président de la République et promesses électorales", "anthropie et coûts déplacés", "Intelligence artificielle et société"]
+knowsAboutEn = ["public debt", "powers of the French President and campaign promises", "anthropy and displaced costs", "Artificial Intelligence and Society"]
 
 # Identifiants externes — ordre du sameAs JSON-LD actuel préservé
 [[author.sameAs]]
