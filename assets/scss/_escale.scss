@@ -2,7 +2,12 @@
 // livre d'abord, en section continue, sans encadré intercalé ; polices et couleurs du site. Page pilote :
 // /flaubert-le-pourfendeur-des-idees-recues/ ; texte écrit par generer_extrait.py (D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS).
 .page-header__surtitre { margin: 0 0 .5rem; }
-.escale-meta { margin: 0 0 .35rem; }
+.escale-meta {  // casse ordinaire : les capitales restent à l'identification de la collection (arbitrage du 08/12)
+  font-family: var(--font-sans);
+  font-size: .85rem;
+  color: var(--color-text-subtle);
+  margin: 0 0 .35rem;
+}
 .escale-libre {
   font-family: var(--font-sans);
   font-size: .85rem;
@@ -11,6 +16,18 @@
 }
 .escale-texte {
   scroll-margin-top: 5rem;  // arrivée par #texte sous l'en-tête collant
+  // Surface de lecture blanche (décision de l'auteur, 08/12/2026) sur le fond du site (#FAFAF6), sans bordure, ombre ni
+  // angle arrondi ; colonne bornée (mesuré avant : 133 caractères par ligne sur toute la largeur).
+  // Taille du texte inchangée, celle de toutes les ressources (17 et 18 px) : cohérence du site (auteur).
+  background: #fff;
+  max-width: 38rem;  // 608 px, texte de 536 px : environ 75 caractères en Newsreader 18 px (42rem en donnait 84)
+  padding: 2rem 2.25rem 1rem;
+  margin: 0 0 2rem;
+  @media (max-width: 768px) {  // jusqu'aux bords de l'écran, texte à la largeur des autres paragraphes
+    max-width: none;
+    margin-inline: calc(-1 * (var(--marge-main) + var(--marge-colonne)));
+    padding: 1.25rem calc(var(--marge-main) + var(--marge-colonne)) .5rem;
+  }
   > p:first-of-type::first-letter {
     float: left;
     font-size: 3.4em;
@@ -19,6 +36,9 @@
     color: #1B2A4E;
   }
 }
+// Tout ce qui suit le texte (sources, citation, livre, pour aller plus loin) garde la même colonne : un seul document.
+.escale-texte ~ * { max-width: 38rem; }
+.home-section .escale-texte ~ h2:not(.page-header__title):not(.section-title) { max-width: 38rem; }  // filet du titre compris (règle commune 0,3,1)
 .escale-renvois {
   font-style: italic;
   color: var(--color-text-subtle);

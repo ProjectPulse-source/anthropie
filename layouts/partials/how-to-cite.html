@@ -18,12 +18,12 @@
     {{ if $isEn }}How to cite{{ else }}Comment citer ce document{{ end }}
   </h2>
 
-  <div class="how-to-cite__citation" id="citation-text">{{ $citation }}</div>
+  <div class="how-to-cite__citation" data-citation-awp>{{ $citation }}</div>
 
   <div class="how-to-cite__actions">
     <button type="button"
             class="how-to-cite__btn"
-            data-copy-target="#citation-text"
+            data-copy-target="[data-citation-awp]"
             data-copy-feedback="{{ if $isEn }}Copied!{{ else }}Copié !{{ end }}">
       {{ if $isEn }}Copy citation{{ else }}Copier la citation{{ end }}
     </button>

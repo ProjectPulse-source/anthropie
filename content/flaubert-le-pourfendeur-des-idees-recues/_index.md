@@ -41,7 +41,7 @@ extrait:  # escale du livre publié ; lu par generer_extrait.py (PDF public), es
   controle_url: "https://fr.wikisource.org/wiki/Page:Flaubert_-_Bouvard_et_P%C3%A9cuchet,_%C3%A9d._Conard,_1910.djvu/418"
 ---
 
-<p class="ressource-appartenance escale-meta">Texte intégral, tel que publié dans le livre · environ 5 minutes · <a href="/flaubert-le-pourfendeur-des-idees-recues/lalut-odyssee-des-idees-escale-141-flaubert.pdf" data-goatcounter-click="pdf-escale-141">PDF, 2 pages</a> · <a href="#citer">citer ou reproduire</a></p>
+<p class="escale-meta">Texte intégral, tel que publié dans le livre · environ 5 minutes · <a href="/flaubert-le-pourfendeur-des-idees-recues/lalut-odyssee-des-idees-escale-141-flaubert.pdf" data-goatcounter-click="pdf-escale-141">PDF, 2 pages</a> · <a href="#citer">citer ou reproduire</a></p>
 
 <p class="escale-libre">Reproduction et diffusion libres de cet extrait, avec mention de la source.</p>
 

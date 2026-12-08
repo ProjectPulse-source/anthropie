@@ -22,8 +22,10 @@
   color: #1B2A4E;
 }
 .how-to-cite__citation {
-  font-family: var(--font-mono);
-  font-size: 0.88rem;
+  // Police du texte, non plus de code : une référence bibliographique n'est pas une ligne de programme
+  // (arbitrage du 08/12/2026, bloc commun aux AWP et aux escales).
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
   line-height: 1.6;
   padding: 1rem 1.25rem;
   background: #fff;
