@@ -190,6 +190,10 @@ def cartes() -> list:
          "Texte intégral de l’escale 170 de L’Odyssée des idées.", "marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire",
          frise([("1929", "Annales"), ("1940", "L’Étrange Défaite"), ("1944", "Résistance")]),
          ["1929", "Annales", "1940", "L’Étrange Défaite", "1944", "Résistance"], "Stéphane Lalut"),
+        ("gutenberg-la-pensee-rendue-reproductible", False, "og-texte-gutenberg.jpg", ["Gutenberg : la pensée", "rendue reproductible"],
+         "Texte intégral de l’escale 58 de L’Odyssée des idées.", "gutenberg-la-pensee-rendue-reproductible",
+         frise([("", "Bi Sheng"), ("1377", "Jikji"), ("1454", "Mayence")]),
+         ["Bi Sheng", "1377", "Jikji", "1454", "Mayence"], "Stéphane Lalut"),
     ]
 
 

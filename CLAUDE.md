@@ -581,6 +581,18 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    comptés (`data-goatcounter-click`). Français seulement tant que le livre n'a pas d'édition anglaise.
 5. **Choix des escales** : inventaire et critères en clair (`INVENTAIRE\PROPOSITION_LOT_1.md`), lot décidé par l'auteur ;
    chaque page passe par la méthode des ressources (fiche de conception, fiche D0, carte des compétences).
+6. **Construction, toujours la même, dans cet ordre** (auteur, 08/12/2026 : « toujours sur le même modèle de
+   construction », enregistré en attendant la direction artistique ; outils de `D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\`) :
+   paramètres de l'escale dans `D:\PRO\06_PROMOTION\ESCALES_ACCES_LIBRE_2026-12-08\PARAMS\escale_<n>.json` (chapeau,
+   description, carte, relais, sources vérifiées, « Pour aller plus loin » ; modèle : `escale_58.json`) →
+   `creer_escale.py <params>` (page, fiche de conception, carte de partage, ligne du registre, fiche D0, après avoir
+   retrouvé le texte de l'EPUB mot pour mot dans l'intérieur imprimé, dont il donne les pages) → relecture du chapeau,
+   de la description et des sources → `chaine_escale.py <n> <slug> <carte> <dossier de maquette>` (texte et PDF, carte,
+   build de la CI, instantané de relecture, `check-all --ci`, liens, dates, témoin, recette 320-1600 px, recette de la
+   formule C, maquette HTML autonome ; arrêt à la première étape en échec) → maquette montrée à l'auteur → « pousse » →
+   témoin sur la page servie, ligne de `static/llms.txt`. **La forme ne change pas pour une escale seule** (formule C :
+   `_escale.scss`, `escale-reperes.html`, `escale-reference.html`) : elle se décide pour toute la collection, à la
+   direction artistique (`/direction-artistique`, étape 2).
 
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 

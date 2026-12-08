@@ -1,0 +1,98 @@
+# relu le 2026-12-08 ; texte servi de /gutenberg-la-pensee-rendue-reproductible/ ; empreinte 2e7129d92491a6ac (97 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+Gutenberg : la pensée rendue reproductible
+Par Stéphane Lalut, économiste et chercheur indépendant.
+Vers 1454, à Mayence, Gutenberg n’invente pas le caractère mobile, connu en Chine puis en Corée avant lui : il assemble la chaîne qui rend un texte reproductible, là où la copie le faisait dériver.
+Cette escale de L’Odyssée des idées suit ce que ce changement fait au savoir, de la Réforme à la révolution scientifique, et l’autorité nouvelle qu’il donne aussi au faux.
+Page publiée le 8 décembre 2026
+Escales en accès libre
+L’Odyssée des idées
+Escale 58 · v.
+1454
+Nouvelle édition, 2026
+Texte intégral, tel que publié dans le livre · environ 6 minutes
+Dans cette page
+PDF · 3 pages
+Reproduction et diffusion libres de cet extrait, avec mention de la source.
+Texte intégral, tel que publié dans le livre · environ 6 minutes · PDF, 3 pages · citer ou reproduire
+Reproduction et diffusion libres de cet extrait, avec mention de la source.
+Dans un atelier de Mayence, vers 1454, une feuille sort d’une presse, puis une autre, puis une centaine d’autres — et toutes portent le même texte, avec une régularité qu’aucune main de copiste ne pouvait promettre.
+C’est là, dans cette répétition laborieuse, presque ingrate, que tout se joue.
+Pendant des siècles, copier un texte fut un acte de patience et de trahison mêlées : le copiste se fatigue, saute une ligne, corrige ce qu’il croit être une faute et en introduit une vraie, glisse parfois sa propre théologie dans la marge.
+Le savoir voyageait ainsi, déformé de main en main, comme une rumeur lente.
+Ce que Johannes Gutenberg fait sortir de sa presse n’est pas seulement un livre plus rapide à produire.
+C’est un texte qui dérive moins.
+L’objet a un nom austère : la Bible à quarante-deux lignes, ainsi appelée d’après le nombre de lignes par colonne.
+On l’imprime à Mayence au milieu des années 1450, à environ cent quatre-vingts exemplaires, sur papier et sur vélin.
+Le détail tient du miracle ordinaire : les premières pages portent quarante ou quarante et une lignes, avant que l’atelier ne se cale sur quarante-deux.
+On surprend une équipe en train d’apprendre son propre geste.
+La beauté de l’ouvrage est une ruse : il imite si parfaitement le manuscrit qu’un acheteur de l’époque pouvait le recevoir comme l’œuvre d’un scribe prodigieux.
+La rupture la plus radicale de l’histoire européenne du livre se présente d’abord sous le masque de ce qu’elle va dépasser.
+L’idée du caractère mobile, ce petit bloc portant un signe que l’on assemble et désassemble à volonté, n’est pas née en Europe.
+Quatre siècles plus tôt, sous la dynastie Song, Bi Sheng expérimente déjà des caractères mobiles en argile.
+En Corée, sous le Goryeo, on coule des types en métal ; le Jikji, imprimé en 1377, précède la Bible mayençaise de près de quatre-vingts ans et demeure le plus ancien livre conservé imprimé au moyen de caractères métalliques mobiles.
+Prêter à l’Occident l’invention absolue de l’imprimerie est donc une erreur de perspective, l’une de ces flatteries que les civilisations s’accordent à elles-mêmes.
+Ce que Gutenberg invente, ou plutôt ce qu’il assemble avec une efficacité décisive, c’est un dispositif européen complet : un alliage de métal assez stable pour produire des caractères réutilisables, un moule à main capable de fondre des lettres régulières, une encre grasse qui accroche au métal là où les encres ordinaires ne suffisent pas, et une presse qui unit tout cela dans un geste reproductible.
+L’apport n’est pas une étincelle.
+C’est une chaîne.
+Et cette chaîne déplace le statut même du savoir.
+Avant elle, un texte est un bien rare, cher, fragile, gardé dans des bibliothèques monastiques ou princières comme un trésor que l’on consulte avec précaution.
+Après elle, le texte devient une chose qui se multiplie.
+Le changement d’échelle se fait changement de nature.
+Quand un même livre existe en dizaines ou en centaines d’exemplaires dispersés, on ne peut plus le rappeler d’un geste, ni le corriger en silence, ni le faire disparaître en brûlant un seul codex.
+Le savoir cesse d’être un point que l’on contrôle pour devenir un réseau que l’on poursuit.
+La pensée, rendue reproductible, se laisse moins saisir par ceux qui voudraient la retenir.
+On comprend alors pourquoi tant d’événements que l’on raconte comme des commencements furent aussi des effets de support.
+La Réforme : sans l’imprimerie, les textes de Luther seraient restés longtemps des disputes d’école, des lettres, des controverses locales ; avec elle, ils deviennent pamphlets, feuilles, livres, répliques, traductions, et une querelle théologique se transforme en événement public.
+La révolution scientifique : un astronome peut lire plus sûrement le tableau d’un confrère, comparer, corriger, reprendre, contredire, bâtir sur une version stabilisée au lieu de dépendre d’une copie incertaine.
+L’opinion publique enfin, cette instance étrange qui n’est ni le prince ni l’Église et devant laquelle pourtant l’un et l’autre devront un jour répondre.
+Ces forces ne naissent pas de la presse seule.
+Mais la presse leur donne une vitesse, une portée, une mémoire commune.
+Un homme a trouvé comment faire dire presque la même chose, au même moment, à des feuilles dispersées.
+Il faut pourtant se garder de chanter la machine.
+La presse ne sait pas ce qu’elle imprime.
+La même invention qui diffuse la Bible diffuse le libelle ; celle qui répand les traités de science répand aussi la calomnie, le faux décret, le pamphlet anonyme, le bestiaire des superstitions imprimées.
+Reproduire le vrai plus vite, c’est se donner aussi les moyens de reproduire le faux avec une autorité nouvelle.
+L’erreur ne flotte plus seulement dans la rumeur ; elle se fixe, se vend, se cite, se conserve.
+L’encre de Gutenberg ne distingue pas le théorème de la haine.
+C’est sans doute pour cela qu’un autre y verra, des siècles plus tard, un présage funèbre autant qu’une promesse. « Ceci tuera cela » : la formule est de Victor Hugo, dans Notre-Dame de Paris, et l’on aurait tort de la mettre dans la bouche de Gutenberg.
+Hugo songe au livre imprimé qui tuera l’édifice — l’idée mobile et multipliée supplantant la pierre lourde et unique où le Moyen Âge gravait sa pensée.
+La cathédrale était un livre qu’on ne pouvait ni déplacer ni copier ; chaque ville n’avait que la sienne.
+Le livre imprimé, lui, va partout, et c’est en allant partout qu’il dissout l’autorité des choses qui ne tenaient qu’à leur unicité.
+Hugo a saisi, avec près de quatre siècles de recul, ce que l’atelier de Mayence avait commencé : la pensée libérée de son support unique devient plus libre, mais aussi plus dangereuse, car plus personne ne peut en garder seul la clé.
+Reste l’image, têtue, de ces feuilles qui se ressemblent.
+On loue souvent en Gutenberg l’inventeur de la lecture pour tous, et c’est lui faire trop d’honneur trop vite : longtemps encore, l’immense majorité des hommes ne sait pas lire, et le livre demeure cher.
+Ce qu’il change réellement est plus profond et plus lent.
+Il fait du savoir une chose que l’on peut posséder sans la confisquer aux autres, une chose qui gagne à se répandre au lieu de se diluer.
+Avant lui, savoir, c’était souvent détenir.
+Après lui, savoir devient aussi diffuser.
+La presse de Mayence n’a pas appris à l’homme à penser ; elle lui a appris que sa pensée, une fois sortie de lui, ne lui appartiendrait plus tout à fait.
+Et c’est peut-être l’une des plus grandes émancipations que l’humanité se soit infligées : ne plus pouvoir reprendre entièrement ce qu’elle a dit.
+À rapprocher, dans le livre : Fil 64 Réforme et répression · Fil 167 La fabrique du consentement
+Sources et repères
+v.
+1454 est la date repère de l’escale dans le livre, non une date de publication.
+Le texte de l’escale : Stéphane Lalut, L’Odyssée des idées.
+De l’aube de l’humanité à l’ère numérique, nouvelle édition, 2026, escale 58, p.
+164-166, ISBN 978-2-9586347-4-2.
+« Ceci tuera cela » : Victor Hugo, Notre-Dame de Paris, livre V, chapitre II, qui porte ce titre ; dans le roman, la formule est prononcée par l’archidiacre Claude Frollo, et Hugo la commente : « Le livre tuera l’édifice » (texte de l’édition de 1844, Wikisource).
+Citation relue le 8 décembre 2026.
+Citer ou reproduire ce texte
+Cet extrait peut être librement reproduit et diffusé, notamment dans un bulletin, une classe, une bibliothèque ou sur un site, avec mention de la source :
+Stéphane Lalut, « Gutenberg : la pensée rendue reproductible », dans L’Odyssée des idées.
+De l’aube de l’humanité à l’ère numérique, nouvelle édition, 2026, escale 58, p.
+164-166, ISBN 978-2-9586347-4-2.
+En ligne : https://stephane-lalut.com/gutenberg-la-pensee-rendue-reproductible/
+Copier la référence
+PDF, 3 pages
+Cette escale est l’une des 250 de L’Odyssée des idées.
+Pour aller plus loin
+Enquête complémentaire
+Comment l’écriture a-t-elle transformé la pensée ?
+Toutes les ressources : données, dossiers et repères →
+Transmettre
+WhatsApp
+Bluesky
+LinkedIn
+X
+E-mail
+Copier le lien
