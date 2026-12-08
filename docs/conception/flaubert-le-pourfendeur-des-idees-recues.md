@@ -198,3 +198,8 @@ tableau de bord ni registre nouveau.
   suivront pour les réseaux et le référencement) : fait (08/12) — rubrique « Escales de L'Odyssée des idées »
   (`bloc: escales`, rang 141), ligne d'appartenance « Escales en accès libre », carte de partage et vignette ; recette
   320-1600 OK sur la page et sur `/ressources/` ; première phrase à 602 px sur 390 × 844 ; instantané refait.
+- **Forme : fond blanc, colonne de lecture, formule C** (arbitrages ESCALES-04 et -05 ; décisions de l'auteur du 08/12 :
+  fond blanc, tailles cohérentes avec le site, formule C retenue sur maquette HTML) : publiée sur « pousse » (site
+  `c47390fe`) ; version servie attestée le 08/12 : texte identique à l'EPUB ; à 1 440 px, colonne de repères, ensemble
+  centré (240/240 px), 67 caractères par ligne (133 avant) ; 18 et 17 px inchangés ; aucun débordement ; maquette
+  `06_PROMOTION\MAQUETTES_ESCALE_FLAUBERT_2026-12-08\STYLE_BLANC\maquette_C_construite.html`.

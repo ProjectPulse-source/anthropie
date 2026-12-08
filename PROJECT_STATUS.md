@@ -2,6 +2,10 @@
 
 ## 2026-12-08 — Escale 141 en accès libre : « Flaubert : le pourfendeur des idées reçues » (page pilote, PDF public)
 
+- **Forme publiée (formule C)** : feuille blanche avec ombre très douce, colonne de lecture (67 caractères par ligne au
+  lieu de 133), colonne de repères à gauche à partir de 1 200 px (`partials/escale-reperes.html`, `_escale.scss`),
+  référence en police du texte (bloc commun, AWP compris ; ancre de copie des AWP corrigée) ; servie et attestée.
+  Suite : `/direction-artistique` (mesure de tout le site, échelle typographique et colonne communes).
 - **Rangée dans `/ressources/`** (décision de l'auteur : quelques autres escales suivront sur ce modèle, pour les réseaux
   et le référencement) : rubrique « Escales de L'Odyssée des idées » (`bloc: escales`, rang = numéro d'escale), carte de
   partage et vignette (`og_ressources_texte.py og-texte-flaubert.jpg`, une carte à la fois, signée sans licence) ;
