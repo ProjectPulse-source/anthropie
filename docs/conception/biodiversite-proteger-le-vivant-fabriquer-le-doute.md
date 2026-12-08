@@ -97,4 +97,7 @@ J+7, J+14, J+31, J+90 et six mois, comme la page pilote.
   la page n'ajoute qu'un appareil documentaire relu).
 - Lien retour depuis la page du site qui prolonge l'escale (point 7 du modèle) : fait (08/12/2026), depuis
   `/decouplage-energie-croissance/` ; liens entrants automatiques vérifiés sur la page « Offrir un livre de culture générale ».
-- Maquette transmise à l'auteur : fait (08/12/2026) ; « pousse », témoin sur la page servie, carte des compétences : à faire.
+- Maquette transmise à l'auteur : fait (08/12/2026) ; « pousse » : fait (08/12/2026, site `57dcbcdf`) ; témoin sur la page
+  servie : fait (1 073 mots identiques à l'EPUB ; PDF, carte et vignette servis identiques au dépôt ; balisage `Chapter` →
+  `isPartOf` ; liens vérifiés depuis le découplage, la page « offrir », la fiche du livre, une page partenaire, `/ressources/`
+  et `llms.txt`) ; carte des compétences : fait (08/12/2026, ligne « Énergie, climat, matières »).
