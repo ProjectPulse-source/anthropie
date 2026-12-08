@@ -89,5 +89,11 @@ blocs:
   - id: reperes
     titre: "Idées et méthode"
     chapo: "Des éclairages d’histoire des idées et de méthode : l’écriture, le pouvoir, la tabula rasa, les citations, la recherche hors institution."
+  # Escales de L'Odyssée des idées en accès libre (décision de l'auteur du 08/12/2026 : la page rangée dans les ressources,
+  # et quelques autres escales sur ce modèle, pour les réseaux et le référencement). Français seul : aucune page anglaise.
+  - id: escales
+    titre: "Escales de L’Odyssée des idées"
+    titre_barre: "Escales en accès libre"
+    chapo: "Le texte intégral d’escales du livre, tel que publié : à lire, à citer, à reproduire et à diffuser librement, avec mention de la source."
 ---
 

@@ -557,6 +557,31 @@ relève de la recommandation ; corriger ce qui relève de l'exactitude.
    auteur identifié, résultats exacts et autonomes, sources accessibles, passerelles pertinentes, contrôles verts, ajouts
    réversibles, plus de gain substantiel identifiable. Aucun tableau de bord nouveau.
 
+## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection
+
+Décision de l'auteur (08/12) : la page pilote est rangée dans les ressources, et **quelques autres escales suivront sur
+ce modèle, pour les réseaux et le référencement (moteurs et assistants d'IA)**. Arbitrages : `D:\CONTRE_EXPERTISE\2026-12-08_ESCALES\`
+(ESCALES-01 à 03) ; chantier, inventaire et procédure : `D:\PRO\06_PROMOTION\ESCALES_ACCES_LIBRE_2026-12-08\_INDEX.md` ;
+page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
+
+1. **Le texte du livre, jamais réécrit** : écrit entre marqueurs par `generer_extrait.py <n> --public <page>`
+   (`D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\`) depuis l'EPUB en vente ; témoins mot à mot sur le PDF, la page et la
+   page construite puis servie (`--temoin-html`) ; pages de l'édition imprimée vérifiées dans l'intérieur en vente.
+2. **La page** : `ressource.type: corpus`, `bloc: "escales"`, `rang` = numéro de l'escale, `livres`, front matter
+   `extrait:` (livre, escale, date repère, période, renvois, pages, PDF, contrôle des citations) ; `surtitre`
+   « L'Odyssée des idées · escale N · date » ; signature commune ; chapeau choisi escale par escale, aucune forme
+   imposée ; le texte d'un seul tenant, rien d'intercalé ; après la chute : renvois du livre, « Sources et repères »
+   (organe `escale-reference` : date repère, texte d'auteur, édition de contrôle, puis source primaire et références
+   complémentaires propres à la page), « Citer ou reproduire ce texte », lien discret vers le livre ; balisage
+   `Chapter` → `isPartOf` le livre.
+3. **Citations vérifiées à la source avant publication** ; l'édition de contrôle est nommée comme telle, jamais comme
+   celle de la rédaction ; une citation d'un tiers (épigraphe, maxime) n'est jamais attribuée à l'auteur commenté.
+4. **Diffusion** : carte de partage et vignette par `scripts/og_ressources_texte.py <og-texte-X.jpg>`, signées sans
+   licence (le texte n'est pas sous CC BY) ; PDF public sans offre, avec l'adresse de la page ; clics de copie et de PDF
+   comptés (`data-goatcounter-click`). Français seulement tant que le livre n'a pas d'édition anglaise.
+5. **Choix des escales** : inventaire et critères en clair (`INVENTAIRE\PROPOSITION_LOT_1.md`), lot décidé par l'auteur ;
+   chaque page passe par la méthode des ressources (fiche de conception, fiche D0, carte des compétences).
+
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 
 Une page d'**usage** pour les enseignants, qui transforme les ressources en activités sans les recopier ; les pages de

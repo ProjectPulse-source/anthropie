@@ -194,3 +194,7 @@ tableau de bord ni registre nouveau.
   Publiée sur « pousse » (site `9e957a1a`, 08/12) ; version servie attestée le même jour : texte identique à l'EPUB
   (témoin `--temoin-html`), PDF servi identique au dépôt, surtitre, chapeau-question, variante de Bismut, plus aucune
   « citation de Flaubert » attribuée à tort, balisage `Chapter` → `isPartOf`, section titrée, clics comptés.
+- **Rangement dans l'index** (décision de l'auteur, 08/12 : « il faut ranger la page », et quelques autres escales
+  suivront pour les réseaux et le référencement) : fait (08/12) — rubrique « Escales de L'Odyssée des idées »
+  (`bloc: escales`, rang 141), ligne d'appartenance « Escales en accès libre », carte de partage et vignette ; recette
+  320-1600 OK sur la page et sur `/ressources/` ; première phrase à 602 px sur 390 × 844 ; instantané refait.

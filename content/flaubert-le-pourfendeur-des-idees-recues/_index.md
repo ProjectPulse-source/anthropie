@@ -5,12 +5,15 @@ description: "Texte intégral, en accès libre, de l'escale 141 de L'Odyssée de
 chapo: "Comment une opinion collective finit-elle par tenir lieu de pensée ? Une lecture du Dictionnaire des idées reçues de Flaubert."
 date: 2026-12-08T04:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC
 og_title: "Flaubert : le pourfendeur des idées reçues — S. Lalut"
+og_image: "images/og-texte-flaubert.jpg"
+og_image_alt: "Carte de partage : « Flaubert : le pourfendeur des idées reçues », escale 141 de L'Odyssée des idées"
 # Page pilote « escales en accès libre » (commande /escales-acces-libre de D:\PRO, arbitrage ESCALES-01 du 08/12/2026),
 # version D (arbitrages ESCALES-02 et -03 du 08/12, D:\CONTRE_EXPERTISE\2026-12-08_ESCALES\MAQUETTES\) : le texte du
 # livre d'abord, en section continue, rien d'intercalé ; sources, citation et livre après la chute. Le bloc entre les
 # marqueurs est écrit par D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\generer_extrait.py depuis l'EPUB en vente (témoins
-# mot à mot : PDF, page, page construite). Hors index /ressources/ (aucun `bloc`) : un index des escales ne s'ouvre qu'à
-# la deuxième publiée (ESCALES-03, point 8) ; la fiche du livre relie la page (`ressource.livres`). Français seulement :
+# mot à mot : PDF, page, page construite). Rangée dans l'index /ressources/, rubrique « escales » (décision de l'auteur
+# du 08/12 : quelques autres escales suivront sur ce modèle, pour les réseaux et le référencement) ; la fiche du livre
+# relie aussi la page (`ressource.livres`). Français seulement :
 # le livre n'a pas d'édition anglaise, traduire l'escale serait la réécrire. Chapeau-question propre à cette escale,
 # pas une règle de la collection (ESCALES-03, point 1).
 lang_repli: "/en/resources/"
@@ -19,6 +22,8 @@ ressource:
   conception: "docs/conception/flaubert-le-pourfendeur-des-idees-recues.md"
   refonte: "2026-12-08"  # relecture attestée (instantané docs/relectures/) : texte du livre (témoin mot à mot), appareil relu phrase à phrase, LanguageTool sans signalement
   livres: ["lodyssee-des-idees"]
+  bloc: "escales"  # rubrique de l'index (content/ressources/_index.md) ; sans barre d'onglets (rubrique qui n'est pas un dossier)
+  rang: 141  # numéro de l'escale : l'index range la collection dans l'ordre du livre
   nature: "Texte d'auteur — escale du livre"
 extrait:  # escale du livre publié ; lu par generer_extrait.py (PDF public), escale-reference.html et schema-page-ressource.html
   livre: "lodyssee-des-idees"

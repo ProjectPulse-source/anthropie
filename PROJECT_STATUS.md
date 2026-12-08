@@ -2,6 +2,10 @@
 
 ## 2026-12-08 — Escale 141 en accès libre : « Flaubert : le pourfendeur des idées reçues » (page pilote, PDF public)
 
+- **Rangée dans `/ressources/`** (décision de l'auteur : quelques autres escales suivront sur ce modèle, pour les réseaux
+  et le référencement) : rubrique « Escales de L'Odyssée des idées » (`bloc: escales`, rang = numéro d'escale), carte de
+  partage et vignette (`og_ressources_texte.py og-texte-flaubert.jpg`, une carte à la fois, signée sans licence) ;
+  modèle de la collection écrit dans `CLAUDE.md`. Recette 320-1600 OK sur la page et l'index.
 - **Version D** (arbitrages ESCALES-02 et -03) : texte au premier écran (390 px : première phrase à 557 px au lieu de 795),
   surtitre et lettrine (organes communs : `_default/list.html`, `_escale.scss`), sources et citation après le texte,
   « citations du *Dictionnaire* » au lieu de « de Flaubert », variante d'« Absinthe » documentée (Bismut, 1971).

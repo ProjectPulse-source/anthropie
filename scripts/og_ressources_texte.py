@@ -180,13 +180,22 @@ def cartes() -> list:
         ("tabula-rasa-locke", False, "og-texte-tabula.jpg", ["La tabula rasa"],
          "Locke a-t-il vraiment parlé d’une page blanche ?", "tabula-rasa-locke",
          frise([("", "Tablette"), ("", "Locke"), ("", "Leibniz")]), ["tablette", "Locke", "Leibniz"]),
+        # Escales en accès libre (auteur, 08/12/2026 : rubrique « escales », pages destinées aux réseaux et au référencement) :
+        # les mots du Dictionnaire que cite l'escale ; signée sans licence, le texte n'étant pas sous CC BY (9e élément).
+        ("flaubert-le-pourfendeur-des-idees-recues", False, "og-texte-flaubert.jpg", ["Flaubert\u202f: le pourfendeur", "des idées reçues"],
+         "Texte intégral de l’escale 141 de L’Odyssée des idées.", "flaubert-le-pourfendeur-des-idees-recues",
+         rangees([(["Vox populi", "Sagesse des nations"], og.SEC, False), (["Académie française", "Absinthe"], og.C1, True)]),
+         ["Vox populi", "Sagesse des nations", "Académie française", "Absinthe"], "Stéphane Lalut"),
     ]
 
 
 def main() -> int:
-    for page, en, nom, titre, accroche, url, dessin, libelles in cartes():
+    seule = sys.argv[1] if len(sys.argv) > 1 else None  # une seule carte : son nom de fichier (les autres restent intactes)
+    for page, en, nom, titre, accroche, url, dessin, libelles, *signe in cartes():
+        if seule and nom != seule:
+            continue
         n.verifie(page, en, libelles)
-        og.carte(nom, titre, accroche, SIGNE, "stephane-lalut.com/%s/" % url, dessin, [])
+        og.carte(nom, titre, accroche, signe[0] if signe else SIGNE, "stephane-lalut.com/%s/" % url, dessin, [])
     return 0
 
 
