@@ -93,4 +93,6 @@ J+7, J+14, J+31, J+90 et six mois, comme la page pilote.
   sans écart, recette de la formule C sans défaut, maquette HTML écrite.
 - Panel de lecteurs, vérification contradictoire, gate éditorial : non fait (texte du livre publié, jamais réécrit ;
   la page n'ajoute qu'un appareil documentaire relu).
-- Maquette transmise à l'auteur : fait (08/12/2026) ; « pousse », témoin sur la page servie, carte des compétences : à faire.
+- Maquette transmise à l'auteur : fait (08/12/2026) ; « pousse » : fait (08/12/2026, site `b2e8b0e6`) ; témoin sur la page
+  servie : fait (1 092 mots identiques à l'EPUB ; PDF, carte et vignette servis identiques au dépôt ; balisage `Chapter`
+  → `isPartOf` présent ; carte dans `/ressources/`, ligne dans `llms.txt`) ; carte des compétences : fait (08/12/2026).
