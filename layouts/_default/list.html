@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{- $isEn := eq .Lang "en" -}}
-<div class="home-section">
+<div class="home-section{{ if .Params.extrait }} page-escale{{ end }}">
   {{ if not (in (slice "awp" "serie-awp") .Section) }}
   <header class="page-header">
     {{- /* `surtitre` (08/12/2026, escales en accès libre) : appartenance au livre au-dessus du titre (« L'Odyssée des
