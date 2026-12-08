@@ -24,7 +24,7 @@ extrait:  # escale du livre publié ; lu par generer_extrait.py (PDF public), es
   pages: "368-370"  # intérieur imprimé en vente (682 p., 28/09/2026) : texte de l'EPUB retrouvé mot pour mot, p. 368-370
   pdf: "/flaubert-le-pourfendeur-des-idees-recues/lalut-odyssee-des-idees-escale-141-flaubert.pdf"
   pdf_pages: 2
-  controle: "Citations de Flaubert contrôlées dans le *Dictionnaire des idées reçues*, édition Louis Conard, 1910 (*Bouvard et Pécuchet*, *Œuvres complètes de Gustave Flaubert*, t. I, p. 415-416)."
+  controle: "Citations du *Dictionnaire des idées reçues* (épigraphes et entrées) contrôlées dans l'édition Louis Conard, 1910 (*Bouvard et Pécuchet*, *Œuvres complètes de Gustave Flaubert*, t. I, p. 415-416)."
   controle_url: "https://fr.wikisource.org/wiki/Page:Flaubert_-_Bouvard_et_P%C3%A9cuchet,_%C3%A9d._Conard,_1910.djvu/418"
 ---
 
@@ -69,7 +69,7 @@ Il ne nous demande pas de troquer une opinion commune contre une autre, plus rar
 {{< escale-reference >}}
 <details class="repli"><summary>Comment ces citations ont été vérifiées</summary>
 
-Les citations de Flaubert de cette escale ont été relues le 8&nbsp;décembre 2026 dans l'édition Louis Conard de 1910, p.&nbsp;415-416, sur sa transcription validée de Wikisource&nbsp;: les deux épigraphes («&nbsp;*Vox populi, vox Dei*&nbsp;», «&nbsp;Sagesse des nations&nbsp;»&nbsp;; la maxime de Chamfort) et les entrées «&nbsp;Académie française&nbsp;» et «&nbsp;Absinthe&nbsp;». Toutes y figurent dans les termes cités. L'entrée «&nbsp;Absinthe&nbsp;» y est plus courte que dans d'autres éditions&nbsp;: le passage que signale «&nbsp;[…]&nbsp;» n'y figure pas. Cette édition sert ici au contrôle des citations.
+Les citations du *Dictionnaire* que fait cette escale ont été relues le 8&nbsp;décembre 2026 dans l'édition Louis Conard de 1910, p.&nbsp;415-416, sur sa transcription validée de Wikisource&nbsp;: ses deux épigraphes (la locution «&nbsp;*Vox populi, vox Dei*&nbsp;» suivie de «&nbsp;Sagesse des nations&nbsp;», puis une maxime de Chamfort) et les entrées «&nbsp;Académie française&nbsp;» et «&nbsp;Absinthe&nbsp;». Toutes y figurent dans les termes cités. L'entrée «&nbsp;Absinthe&nbsp;» y est plus courte que dans d'autres éditions&nbsp;: le passage que signale «&nbsp;[…]&nbsp;» n'y figure pas. Sa version longue («&nbsp;un verre et vous êtes mort&nbsp;»…) se lit notamment chez Roger Bismut, [«&nbsp;Encore le *Dictionnaire des idées reçues*&nbsp;»](https://www.amis-flaubert-maupassant.fr/article-bulletins/039_023/), *Bulletin des Amis de Flaubert*, n°&nbsp;39, 1971, p.&nbsp;23. L'édition Conard sert ici au contrôle des citations.
 
 </details>
 {{< /escale-reference >}}
