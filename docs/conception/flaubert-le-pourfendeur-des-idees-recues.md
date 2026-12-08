@@ -180,4 +180,4 @@ tableau de bord ni registre nouveau.
 - Registre des ressources : fait (08/12, sujets `histoire-idees|langue-litterature`, reconnue par
   `boucle_promotion.py verifier`). Carte des compétences : fait (08/12, ligne du domaine et journal). Fiche D0 : fait
   (08/12, feuille de route).
-- Accord de l'auteur et publication : en attente (« pousse ») ; attestation de la version servie après déploiement.
+- Accord de l'auteur et publication : fait (« pousse » du 08/12, site `cbef1741`). Attestation de la version servie : fait (08/12) — texte servi identique à l'EPUB (témoin `--temoin-html`, 929 mots), PDF servi identique au fichier du dépôt (SHA-256), balisage `Chapter` → `isPartOf` présent, citation avec l'adresse de production, fiche du livre qui relie la page.

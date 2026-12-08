@@ -17,7 +17,7 @@
   « Comment citer » perdait son style dans une page de ressource (spécificité de la règle commune des h2), second
   sélecteur dans `_how-to-cite.scss`.
 - Contrôles : `check-all --ci` 0, liens 0, rendu 0, dates 0, recette 320-1600 OK, LanguageTool 0 signalement, instantané
-  de relecture (97 phrases). En ligne : sur « pousse » de l'auteur.
+  de relecture (97 phrases). Publié sur « pousse » de l'auteur (08/12, `cbef1741`) ; version servie attestée (texte = EPUB, PDF = dépôt, balisage, lien depuis la fiche du livre).
 
 ## 2026-12-07 — « IA et société » : retours depuis trois pages liées ; fiches enrichies écartées ; règle de l'étude préalable commitée
 
