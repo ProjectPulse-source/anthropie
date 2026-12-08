@@ -186,6 +186,10 @@ def cartes() -> list:
          "Texte intégral de l’escale 141 de L’Odyssée des idées.", "flaubert-le-pourfendeur-des-idees-recues",
          rangees([(["Vox populi", "Sagesse des nations"], og.SEC, False), (["Académie française", "Absinthe"], og.C1, True)]),
          ["Vox populi", "Sagesse des nations", "Académie française", "Absinthe"], "Stéphane Lalut"),
+        ("marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire", False, "og-texte-bloch-febvre.jpg", ["Marc Bloch et", "Lucien Febvre"],
+         "Texte intégral de l’escale 170 de L’Odyssée des idées.", "marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire",
+         frise([("1929", "Annales"), ("1940", "L’Étrange Défaite"), ("1944", "Résistance")]),
+         ["1929", "Annales", "1940", "L’Étrange Défaite", "1944", "Résistance"], "Stéphane Lalut"),
     ]
 
 
