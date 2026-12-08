@@ -191,3 +191,6 @@ tableau de bord ni registre nouveau.
   et à 418 sur 1280 × 900 (607) ; sur 320 × 640, première ligne seule au bas du premier écran (limite) ; impression
   produite ; texte en section titrée pour les lecteurs d'écran ; LanguageTool sans signalement ; instantané refait.
   En attente de l'auteur : reproduction partielle ou non ; phrase de présentation du livre.
+  Publiée sur « pousse » (site `9e957a1a`, 08/12) ; version servie attestée le même jour : texte identique à l'EPUB
+  (témoin `--temoin-html`), PDF servi identique au dépôt, surtitre, chapeau-question, variante de Bismut, plus aucune
+  « citation de Flaubert » attribuée à tort, balisage `Chapter` → `isPartOf`, section titrée, clics comptés.
