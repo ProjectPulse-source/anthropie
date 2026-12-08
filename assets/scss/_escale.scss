@@ -20,11 +20,15 @@
   // angle arrondi ; colonne bornée (mesuré avant : 133 caractères par ligne sur toute la largeur).
   // Taille du texte inchangée, celle de toutes les ressources (17 et 18 px) : cohérence du site (auteur).
   background: #fff;
+  // Le blanc seul (#FFF sur #FAFAF6, 2 % de luminance) ne se voyait pas (auteur, 08/12) : ombre très douce, sans bordure
+  // ni arrondi (arbitrage ESCALES-05, rejet levé sur constat) ; aucune sur téléphone, où la feuille va de bord à bord.
+  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
   max-width: 38rem;  // 608 px, texte de 536 px : environ 75 caractères en Newsreader 18 px (42rem en donnait 84)
   padding: 2rem 2.25rem 1rem;
   margin: 0 0 2rem;
   @media (max-width: 768px) {  // jusqu'aux bords de l'écran, texte à la largeur des autres paragraphes
     max-width: none;
+    box-shadow: none;
     margin-inline: calc(-1 * (var(--marge-main) + var(--marge-colonne)));
     padding: 1.25rem calc(var(--marge-main) + var(--marge-colonne)) .5rem;
   }
