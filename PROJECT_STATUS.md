@@ -1,5 +1,24 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-08 — Escale 141 en accès libre : « Flaubert : le pourfendeur des idées reçues » (page pilote, PDF public)
+
+- Commande `/escales-acces-libre` de `D:\PRO`, arbitrage `ESCALES-01` du 08/12. Page `/flaubert-le-pourfendeur-des-idees-recues/`
+  (FR seul, hors index `/ressources/`, `ressource.type: corpus`) : texte intégral de l'escale tel que publié, écrit
+  entre marqueurs par `D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\generer_extrait.py` (v3) depuis l'EPUB en vente ;
+  témoins mot à mot sur le PDF, la page source et la page construite (vu mordre : un mot changé arrête) ; texte trouvé
+  identique dans l'intérieur imprimé, p. 368-370. PDF public de deux pages dans `static/`, sans offre, avec l'adresse
+  de la page ; clic compté par `data-goatcounter-click="pdf-escale-141"`.
+- Citations de Flaubert relues dans l'édition Conard de 1910 (p. 415-416, Wikisource) : mention d'édition de contrôle
+  en front matter (`extrait.controle`). Organe neuf : `shortcodes/escale-reference.html` (références, « Comment citer
+  ce texte », reproduction libre). Balisage : `WebPage` → `mainEntity` `Chapter` → `isPartOf` le livre (ISBN, Wikidata).
+  Titres ajoutés à `titres_oeuvres.json` : *Dictionnaire des idées reçues*, *Bouvard et Pécuchet*.
+- Défauts corrigés au passage : la fiche d'un livre écartait en silence une page qui le prolonge hors de l'index (ni
+  `bloc` ni `appareil_de`) — elle la liste désormais en dernier (seule page concernée, vérifié) ; le titre de l'encadré
+  « Comment citer » perdait son style dans une page de ressource (spécificité de la règle commune des h2), second
+  sélecteur dans `_how-to-cite.scss`.
+- Contrôles : `check-all --ci` 0, liens 0, rendu 0, dates 0, recette 320-1600 OK, LanguageTool 0 signalement, instantané
+  de relecture (97 phrases). En ligne : sur « pousse » de l'auteur.
+
 ## 2026-12-07 — « IA et société » : retours depuis trois pages liées ; fiches enrichies écartées ; règle de l'étude préalable commitée
 
 - Sur la demande de l'auteur (« si c'est pertinent, fais-le ») : lien vers le dossier depuis `/data-centers-puissance-reservee/`

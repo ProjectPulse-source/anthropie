@@ -47,6 +47,9 @@
       {{- with site.GetPage "/ressources" -}}
         {{- range .Params.blocs }}{{ $ordre = $ordre | append (sort (where $assoc "Params.ressource.bloc" .id) "Params.ressource.rang") }}{{ end -}}
       {{- end -}}
+      {{- /* Puis les pages qui prolongent le livre hors de l'index (ni appareil ni bloc : texte d'une escale en accès libre,
+             08/12/2026). Jusque-là elles étaient écartées en silence, contre la règle de surface du site. */ -}}
+      {{- range sort $assoc "Date" -}}{{- if not (in $ordre .) }}{{ $ordre = $ordre | append . }}{{ end -}}{{- end -}}
       {{- range $ordre -}}
         {{- $url := .RelPermalink -}}{{- $deja := false -}}
         {{- range $items }}{{ if eq .url $url }}{{ $deja = true }}{{ end }}{{ end -}}

@@ -30,6 +30,19 @@
 {{- if not $d.mod.IsZero -}}{{- $node = merge $node (dict "dateModified" ($d.mod.Format "2006-01-02")) -}}{{- end -}}
 {{- with $p.Params.og_image -}}{{- $node = merge $node (dict "image" (absURL .)) -}}{{- end -}}
 {{- with $p.Params.dataset -}}{{- $node = merge $node (dict "isBasedOn" (dict "@id" (printf "%s#dataset" $p.Permalink))) -}}{{- end -}}
+{{- /* Escale du livre publiée en accès libre (front matter `extrait:`, 08/12/2026, arbitrage ESCALES-01) : la page a pour
+       objet principal le texte, un chapitre du livre (`Chapter`, `isPartOf` le livre, `position` = numéro d'escale,
+       `pagination` = pages de l'édition imprimée). Les dates de la page restent celles de la page web ; le livre garde
+       les siennes sur sa fiche. Tout vient de la fiche du livre et du front matter. */ -}}
+{{- with $p.Params.extrait -}}
+  {{- $livre := site.GetPage (printf "/livres/%s" .livre) -}}
+  {{- if not $livre }}{{ errorf "schema-page-ressource : %s, extrait.livre %q introuvable" $p.File.Path .livre }}{{ end -}}
+  {{- $auteur := dict "@type" "Person" "@id" $a.canonicalProfileUrl "name" $a.name -}}
+  {{- $book := dict "@type" "Book" "name" (printf "%s. %s" $livre.Title $livre.Params.subtitle) "isbn" $livre.Params.isbn "url" $livre.Permalink "author" $auteur -}}
+  {{- with $livre.Params.wikidata_qid -}}{{- $book = merge $book (dict "sameAs" (printf "https://www.wikidata.org/wiki/%s" .)) -}}{{- end -}}
+  {{- $ch := dict "@type" "Chapter" "name" $titre "author" $auteur "isPartOf" $book "position" .escale "pagination" .pages "inLanguage" $p.Language.Lang "isAccessibleForFree" true "url" (printf "%s#texte" $p.Permalink) -}}
+  {{- $node = merge $node (dict "mainEntity" $ch) -}}
+{{- end -}}
 <script type="application/ld+json">
 {{ $node | jsonify (dict "indent" "  ") | safeJS }}
 </script>

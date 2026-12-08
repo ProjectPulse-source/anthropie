@@ -8,7 +8,10 @@
 // Deux classes (16/11/2026) : la règle commune `.content-reading h2` (_page-common.scss, importée après) l'emportait
 // sur la classe seule et donnait au titre de l'encadré le corps des titres de section, un filet et 2 rem de retrait
 // (pages AWP, seul emploi de ce partiel).
-.how-to-cite .how-to-cite__title {
+// Sur une page de ressource (escale en accès libre, 08/12/2026), c'est `.home-section h2:not(.page-header__title)
+// :not(.section-title)` (_page-common.scss, 0,3,1) qui l'emportait : second sélecteur, même règle, spécificité 0,5,1.
+.how-to-cite .how-to-cite__title,
+.home-section .how-to-cite h2.how-to-cite__title:not(.page-header__title):not(.section-title) {
   font-size: 1.05rem;
   font-weight: 600;
   margin: 0 0 1rem 0;
@@ -34,6 +37,9 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
+}
+.how-to-cite__actions + p {
+  margin: 1rem 0 0;
 }
 .how-to-cite__btn {
   display: inline-flex;
