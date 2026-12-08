@@ -26,6 +26,8 @@
 
   {{- /* Fil en exergue et axes de la page (front matter « fil: » et « axes: », maquette D+ du 05/12/2026) : juste sous
          l'en-tête, avant les repères, la barre et le sommaire. Rien n'est rendu sans ces champs. */}}
+  {{- /* Escale en accès libre (formule C, 08/12/2026) : colonne de repères, visible à partir de 1 200 px. */}}
+  {{- if .Params.extrait }}{{ partial "escale-reperes.html" . }}{{ end }}
   {{- partial "fil-axes.html" . }}
   {{- /* Repères du haut de page (front matter « reperes: ») : entre le chapô et la barre du dossier, à partir de 600 px. */}}
   {{- partial "reperes-page.html" . }}

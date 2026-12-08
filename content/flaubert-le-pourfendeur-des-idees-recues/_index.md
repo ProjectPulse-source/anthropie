@@ -37,6 +37,7 @@ extrait:  # escale du livre publié ; lu par generer_extrait.py (PDF public), es
   pages: "368-370"  # intérieur imprimé en vente (682 p., 28/09/2026) : texte de l'EPUB retrouvé mot pour mot, p. 368-370
   pdf: "/flaubert-le-pourfendeur-des-idees-recues/lalut-odyssee-des-idees-escale-141-flaubert.pdf"
   pdf_pages: 2
+  lecture_min: 5  # 929 mots, environ 200 mots par minute ; lu par la colonne de repères
   controle: "Citations du *Dictionnaire des idées reçues* (épigraphes et entrées) contrôlées dans l'édition Louis Conard, 1910 (*Bouvard et Pécuchet*, *Œuvres complètes de Gustave Flaubert*, t. I, p. 415-416)."
   controle_url: "https://fr.wikisource.org/wiki/Page:Flaubert_-_Bouvard_et_P%C3%A9cuchet,_%C3%A9d._Conard,_1910.djvu/418"
 ---

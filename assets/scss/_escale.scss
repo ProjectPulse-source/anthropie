@@ -48,6 +48,34 @@
 @media (min-width: 1100px) {
   .home-section.page-escale { max-width: 42.5rem; margin-inline: auto; }
 }
+// Formule C (retenue par l'auteur le 08/12/2026, arbitrage ESCALES-05) : à partir de 1 200 px, colonne de repères à
+// gauche de la feuille, ensemble centré (colonne décalée de la moitié du rail et de l'écart) ; la colonne porte alors
+// les lignes du haut, masquées pour éviter tout doublon. Écran étroit, impression : la feuille centrée seule.
+.escale-reperes { display: none; }
+@media (min-width: 1200px) {
+  .home-section.page-escale { position: relative; left: 140px; }
+  .escale-reperes { display: block; position: absolute; top: 0; bottom: 0; right: calc(100% + 40px); width: 240px; }
+  .escale-reperes__colle {
+    position: sticky; top: 84px;
+    font-family: var(--font-sans); font-size: .85rem; line-height: 1.55;
+    color: var(--color-text-subtle);
+    p { margin: 0 0 1.1rem; }
+    a { text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+  }
+  .escale-reperes__titre {
+    font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: #1B2A4E; margin-bottom: .4rem !important;
+  }
+  .escale-reperes__nav { margin: 0 0 1.1rem; a { display: block; padding: .1rem 0; } }
+  .page-escale > .ressource-appartenance, .page-escale .escale-meta, .page-escale .escale-libre { display: none; }
+}
+@media (min-width: 1200px) and (max-height: 640px) { .escale-reperes__colle { position: static; } }
+@media print {  // à l'impression : la feuille seule, lignes du haut rétablies
+  .escale-reperes { display: none !important; }
+  .home-section.page-escale { left: 0 !important; }
+  .page-escale > .ressource-appartenance, .page-escale .escale-meta, .page-escale .escale-libre { display: block !important; }
+}
 .escale-renvois {
   font-style: italic;
   color: var(--color-text-subtle);

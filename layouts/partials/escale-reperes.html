@@ -1,0 +1,35 @@
+{{- /* escale-reperes.html — colonne de repères d'une escale en accès libre (formule C, retenue par l'auteur le 08/12/2026 ;
+       arbitrage ESCALES-05). À partir de 1 200 px : à gauche de la feuille, persistante au défilement, l'ensemble centré.
+       Elle porte alors ce que la page affiche au-dessus du texte en dessous de cette largeur (ligne d'appartenance,
+       ligne de lecture, PDF, liberté de reproduction), qui y est masqué : aucun doublon (_escale.scss). Sur écran étroit
+       et à l'impression, rien. Tout se dérive : rubrique de l'index (`ressource.bloc`), fiche du livre, front matter
+       `extrait:` ; aucun libellé recopié. Appelé par _default/list.html pour toute page qui déclare `extrait:`. */ -}}
+{{- $p := . -}}
+{{- $x := $p.Params.extrait -}}
+{{- $livre := site.GetPage (printf "/livres/%s" $x.livre) -}}
+{{- if not $livre }}{{ errorf "escale-reperes : %s, livre %q introuvable" $p.File.Path $x.livre }}{{ end -}}
+{{- $index := site.GetPage "/ressources" -}}
+{{- $bloc := dict -}}
+{{- with $p.Params.ressource.bloc -}}{{- $id := . -}}{{- range $index.Params.blocs }}{{ if eq .id $id }}{{ $bloc = . }}{{ end }}{{ end -}}{{- end -}}
+<aside class="escale-reperes" aria-label="Repères de l’escale">
+  <div class="escale-reperes__colle">
+    {{- with $bloc.id }}
+    <p class="escale-reperes__titre"><a href="{{ $index.RelPermalink }}#{{ . }}">{{ partial "fr-typo.html" ($bloc.titre_barre | default $bloc.titre) }}</a></p>
+    {{- end }}
+    <p><em>{{ partial "fr-typo.html" $livre.Title }}</em><br>Escale {{ $x.escale }} · {{ $x.date_repere }}<br>Nouvelle édition, 2026</p>
+    <p>Texte intégral, tel que publié dans le livre{{ with $x.lecture_min }} · environ {{ . }}&nbsp;minutes{{ end }}</p>
+    <p class="escale-reperes__titre">Dans cette page</p>
+    <nav class="escale-reperes__nav" aria-label="Dans cette page">
+      <a href="#texte">Le texte</a>
+      <a href="#sources">Sources et repères</a>
+      <a href="#citer">Citer ou reproduire</a>
+      {{- if strings.Contains $p.RawContent "aller-plus-loin" }}
+      <a href="#aller-plus-loin">Pour aller plus loin</a>
+      {{- end }}
+    </nav>
+    {{- with $x.pdf }}
+    <p><a href="{{ . }}" data-goatcounter-click="pdf-escale-{{ $x.escale }}">PDF{{ with $x.pdf_pages }} · {{ . }}&nbsp;pages{{ end }}</a></p>
+    {{- end }}
+    <p>Reproduction et diffusion libres de cet extrait, avec mention de la source.</p>
+  </div>
+</aside>
