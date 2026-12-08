@@ -210,7 +210,7 @@ Une hypothèse de l'auteur, non testée ici&nbsp;: quand les espaces qui reçoiv
 
 ## La traversée complète {#la-traversée-complète}
 
-Le livre [*L'Odyssée des idées*](/livres/lodyssee-des-idees/) (nouvelle édition 2026, 682&nbsp;pages) raconte en escales ce que cette page examine&nbsp;: l'écriture (l'escale de −3&nbsp;500), Socrate, «&nbsp;le philosophe sans livre&nbsp;», Gutenberg. Sept fils de lecture présentés en cartes, dont celui des signes, traversent ses 250 escales, que des renvois relient entre elles. L'escale de Socrate se clôt ainsi&nbsp;:
+Le livre [*L'Odyssée des idées*](/livres/lodyssee-des-idees/) (nouvelle édition 2026, 682&nbsp;pages) raconte en escales ce que cette page examine&nbsp;: l'écriture (l'escale de −3&nbsp;500), Socrate, «&nbsp;le philosophe sans livre&nbsp;», Gutenberg, dont l'escale [se lit en accès libre](/gutenberg-la-pensee-rendue-reproductible/). Sept fils de lecture présentés en cartes, dont celui des signes, traversent ses 250 escales, que des renvois relient entre elles. L'escale de Socrate se clôt ainsi&nbsp;:
 
 <div class="citation-exergue">
 

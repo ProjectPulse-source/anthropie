@@ -151,6 +151,7 @@
           <details class="oc-apercu">
             <summary>Ce que vous y trouverez</summary>
             {{ with $e.apercu }}<p>{{ partial "fr-typo.html" . }}</p>{{ else }}{{ with $livre.Description }}<p>{{ partial "fr-typo.html" (partial "desc-figures.html" (dict "text" . "isbn" $livre.Params.isbn)) }}</p>{{ end }}{{ end }}
+            {{ partial "escales-du-livre.html" (dict "slug" $slug "onglet" true "classe" "oc-apercu__meta") }}
             {{- if not $p.sobre }}
             <p class="oc-apercu__meta"><a href="{{ $livre.RelPermalink }}" target="_blank" rel="noopener">La fiche complète du livre</a></p>
             {{- end }}

@@ -1,4 +1,4 @@
-# relu le 2026-12-08 ; texte servi de /marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire/ ; empreinte 6f401a032a6d8207 (100 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire/ ; empreinte 22758cb10b413b78 (101 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Marc Bloch et Lucien Febvre : engagement et innovation en histoire
 Par Stéphane Lalut, économiste et chercheur indépendant.
 En 1929, Marc Bloch et Lucien Febvre fondent les Annales et déplacent l’histoire des règnes et des batailles vers la vie des sociétés ; quinze ans plus tard, Bloch est fusillé comme résistant.
@@ -91,6 +91,7 @@ En ligne : https://stephane-lalut.com/marc-bloch-et-lucien-febvre-engagement-et-
 Copier la référence
 PDF, 3 pages
 Cette escale est l’une des 250 de L’Odyssée des idées.
+Journalistes, enseignants, chercheurs, responsables publics ou associatifs : un exemplaire de consultation du livre vous est offert.
 Toutes les ressources : données, dossiers et repères →
 Transmettre
 WhatsApp

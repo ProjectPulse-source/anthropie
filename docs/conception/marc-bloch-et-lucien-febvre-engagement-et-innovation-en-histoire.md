@@ -84,6 +84,7 @@ Le texte intégral d'une escale, avec ses repères et sa manière de le citer, a
 
 Retenu : le livre (référence, rubrique « Escales », `isPartOf`). Écartés : la définition de l'anthropie, les working
 papers (aucun sur l'historiographie), les escales 134, 21 et 147 (sans page : renvoi en texte).
+- **Retenu (08/12/2026) — l'exemplaire de consultation** : « Journalistes, enseignants, chercheurs, responsables publics ou associatifs : un exemplaire de consultation du livre vous est offert. » (ligne de l'organe `escale-reference`, sans couverture ni bouton ; règle du 02/10/2026, toute ressource le propose). **Liens entrants** : la fiche du livre, la page de l'exemplaire offert et les cartes des pages partenaires listent les escales publiées (`partials/escales-du-livre.html`). Aucune page du site ne prolonge cette escale : pas de lien retour thématique.
 
 ## Fiche D0
 

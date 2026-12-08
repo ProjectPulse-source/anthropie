@@ -389,6 +389,8 @@ La vérification des citations de *Livresque des mots* va dans le même sens pou
 
 Elle porte sur vingt citations de cinq auteurs, choisies pour ce qu'elles montrent et non par une mesure de leur fréquence&nbsp;: elle ne mesure pas la part des fausses citations en général. «&nbsp;Non établie&nbsp;» y signifie «&nbsp;non trouvée dans les sources consultées&nbsp;», jamais «&nbsp;fausse&nbsp;» ni «&nbsp;jamais dite&nbsp;»&nbsp;: une phrase prononcée et non écrite échappe à cette méthode. Les éditions lues sont en ligne&nbsp;; aucune édition critique récente n'a été consultée. Les numéros de scène de Molière sont ceux de l'édition Louandre (1910), dont le découpage diffère de celui d'autres éditions. La généalogie de «&nbsp;Soyez vous-même&nbsp;» repose sur une enquête publiée, non refaite ici.
 
+{{< aller-plus-loin pages="/flaubert-le-pourfendeur-des-idees-recues/" nature="cible" >}}
+
 {{< appel-livre slug="livresque-des-mots" sur="Lire les citations dans leur texte" avis="non" >}}
 Cette page relit vingt citations. *Livresque des mots* en réunit {{< stat "citations" "nbsp" >}}, de {{< stat "auteurs" "nbsp" >}} voix, que l'édition 2026 a réexaminées une à une, texte et paternité&nbsp;: quand la formulation d'origine a pu être établie, c'est elle que le livre imprime, et quand la paternité reste discutée, la ligne d'auteur le dit.
 {{< /appel-livre >}}

@@ -593,6 +593,16 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    témoin sur la page servie, ligne de `static/llms.txt`. **La forme ne change pas pour une escale seule** (formule C :
    `_escale.scss`, `escale-reperes.html`, `escale-reference.html`) : elle se décide pour toute la collection, à la
    direction artistique (`/direction-artistique`, étape 2).
+7. **Liens** (arbitrage du 08/12/2026, `D:\PRO\06_PROMOTION\ESCALES_ACCES_LIBRE_2026-12-08\ARBITRAGE_LIENS_2026-12-08.md` ;
+   l'auteur : « ces escales doivent être liées aux pages du site en rapport avec L'Odyssée »). L'escale entière est la
+   meilleure preuve du livre, à l'endroit où on le juge. **Entrants, automatiques** : `partials/escales-du-livre.html`
+   liste les escales publiées d'un livre (toute page à `extrait.livre`), sous la voix du livre sur sa fiche et sur sa
+   page de l'exemplaire offert, et dans « Ce que vous y trouverez » des cartes des pages partenaires (nouvel onglet ;
+   vaut aussi sur les pages `sobre` : un texte en accès libre n'est pas un attribut de boutique). **Sortant** : la ligne
+   de l'exemplaire de consultation dans `escale-reference` (règle du 02/10, sans couverture ni bouton). **Thématiques,
+   choisis escale par escale** : le lien retour depuis la page du site qui prolonge l'escale, s'il y a relation
+   intellectuelle (dans la phrase qui nomme le sujet, ou « Pour aller plus loin » avec `nature="cible"`), écrit dans
+   les raccords des deux fiches ; aucun lien posé pour la densité.
 
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 

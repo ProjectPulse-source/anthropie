@@ -139,6 +139,7 @@ ni sur `/tabula-rasa-locke/` (texte neuf tiré d'une escale, non l'escale).
 - **Écartées — les escales 142, 132 et 167** (renvois du livre) : aucune n'a de page ; renvoi en texte seulement.
 - **Écartée — `/offre-culturelle/amis-flaubert-maupassant/`** : offre temporaire, hors index ; la page permanente ne
   mentionne aucune offre (arbitrage du 08/12 : dissocier la ressource permanente de l'offre temporaire).
+- **Retenu (08/12/2026) — l'exemplaire de consultation** : « Journalistes, enseignants, chercheurs, responsables publics ou associatifs : un exemplaire de consultation du livre vous est offert. » (ligne de l'organe `escale-reference`, sans couverture ni bouton ; règle du 02/10/2026, toute ressource le propose). **Liens entrants** : la fiche du livre, la page de l'exemplaire offert et les cartes des pages partenaires listent les escales publiées (`partials/escales-du-livre.html`). Lien retour de `/citations-celebres-verifiees/` (« Pour aller plus loin », nature de la page cible).
 
 ## Fiche D0
 

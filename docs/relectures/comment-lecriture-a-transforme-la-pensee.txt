@@ -1,4 +1,4 @@
-# relu le 2026-12-07 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 4438868d7f882b6a (237 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 6c6cb86e4c033bb0 (237 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -187,7 +187,7 @@ Un prolongement possible : l’hypothèse anthropique
 Une hypothèse de l’auteur, non testée ici : quand les espaces qui reçoivent le désordre — ce qu’un ordre exporte ailleurs, vers d’autres lieux, d’autres temps ou d’autres groupes — saturent, le désordre peut revenir vers l’attention et le jugement.
 Elle est formulée, comme une forme de retour anthropique, dans « Qu’est-ce que l’anthropie ? » ; la grille ci-dessus ne la suppose pas.
 La traversée complète
-Le livre L’Odyssée des idées (nouvelle édition 2026, 682 pages) raconte en escales ce que cette page examine : l’écriture (l’escale de −3 500), Socrate, « le philosophe sans livre », Gutenberg.
+Le livre L’Odyssée des idées (nouvelle édition 2026, 682 pages) raconte en escales ce que cette page examine : l’écriture (l’escale de −3 500), Socrate, « le philosophe sans livre », Gutenberg, dont l’escale se lit en accès libre.
 Sept fils de lecture présentés en cartes, dont celui des signes, traversent ses 250 escales, que des renvois relient entre elles.
 L’escale de Socrate se clôt ainsi :
 Aucune réponse définitive.

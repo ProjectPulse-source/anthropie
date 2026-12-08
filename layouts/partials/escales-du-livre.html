@@ -1,0 +1,17 @@
+{{- /* escales-du-livre.html — les escales d'un livre publiées en accès libre : toute page dont le front matter déclare
+       `extrait.livre` = ce livre, par numéro d'escale ; rien si aucune. La présence vient du dépôt : une escale publiée
+       entre ici sans autre geste (règle de surface).
+       Arbitrage du 08/12/2026 (demande de l'auteur : « ces escales doivent être liées aux pages du site en rapport avec
+       L'Odyssée, même peut-être les pages offertes ») : l'escale entière est la meilleure preuve du livre, à l'endroit
+       où on le juge. Appelé sous la voix du livre (fiche du livre, page de l'exemplaire offert) et dans « Ce que vous y
+       trouverez » des pages partenaires, en nouvel onglet (la page sert à choisir un livre ; un texte en accès libre
+       n'est pas un attribut de boutique : il vaut aussi sur les pages `sobre`).
+       {{ partial "escales-du-livre.html" (dict "slug" "lodyssee-des-idees" "onglet" true "classe" "oc-apercu__meta") }} */ -}}
+{{- $ctx := . -}}
+{{- with sort (where site.Pages "Params.extrait.livre" $ctx.slug) "Params.extrait.escale" -}}
+{{- $n := len . -}}
+<p class="{{ $ctx.classe | default "escales-du-livre" }}">À lire en entier, en accès libre&nbsp;:
+{{- range $i, $e := . -}}
+{{- if $i }}{{ if eq (add $i 1) $n }} et{{ else }},{{ end }}{{ end }} <a href="{{ $e.RelPermalink }}"{{ if $ctx.onglet }} target="_blank" rel="noopener"{{ end }}>«&nbsp;{{ $e.Title }}&nbsp;»</a> (escale&nbsp;{{ $e.Params.extrait.escale }})
+{{- end -}}.</p>
+{{- end -}}

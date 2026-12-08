@@ -1,4 +1,4 @@
-# relu le 2026-12-08 ; texte servi de /gutenberg-la-pensee-rendue-reproductible/ ; empreinte 2e7129d92491a6ac (97 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /gutenberg-la-pensee-rendue-reproductible/ ; empreinte 2ed88978ac6237e5 (98 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Gutenberg : la pensée rendue reproductible
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Vers 1454, à Mayence, Gutenberg n’invente pas le caractère mobile, connu en Chine puis en Corée avant lui : il assemble la chaîne qui rend un texte reproductible, là où la copie le faisait dériver.
@@ -85,6 +85,7 @@ En ligne : https://stephane-lalut.com/gutenberg-la-pensee-rendue-reproductible/
 Copier la référence
 PDF, 3 pages
 Cette escale est l’une des 250 de L’Odyssée des idées.
+Journalistes, enseignants, chercheurs, responsables publics ou associatifs : un exemplaire de consultation du livre vous est offert.
 Pour aller plus loin
 Enquête complémentaire
 Comment l’écriture a-t-elle transformé la pensée ?

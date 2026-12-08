@@ -26,6 +26,7 @@
       {{- /* La voix du livre : une scène, verbatim, coupée sans chiffre détaché de sa note
              (leçon du module A+ « La voix » ; arbitrage Audit-05). */ -}}
       {{ partial "book-voix.html" (dict "voix" .Params.extrait_voix) }}
+      {{ partial "escales-du-livre.html" (dict "slug" .File.ContentBaseName) }}
 
       {{ .Content }}
 

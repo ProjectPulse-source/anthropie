@@ -105,6 +105,7 @@ circule, en citant une édition qui imprime l'autre. La page Hugo ne contient ni
 - Pages voisines : `/livresque/methode-et-corpus/`, retenue (méthode de la vérification de l'édition 2026). Retenue aussi
   `/tabula-rasa-locke/`, qui traite le même phénomène sur un mot (« un mot n'appartient pas toujours à son auteur »).
   `/comment-lecriture-a-transforme-la-pensee/`, écartée : relation trop lâche.
+- **Retenu (08/12/2026) — l'escale 141 de *L'Odyssée des idées* en accès libre** (« Pour aller plus loin », nature « Texte d'auteur — escale du livre ») : le *Dictionnaire des idées reçues* montre comment une phrase toute faite circule sans examen, la question que cette page pose aux citations célèbres ; lien réciproque (l'escale renvoie ici).
 
 ## Test de contribution marginale (arbitrage PRO-20261101-060949, point 7)
 

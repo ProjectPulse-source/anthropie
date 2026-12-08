@@ -1,4 +1,4 @@
-# relu le 2026-12-08 ; texte servi de /flaubert-le-pourfendeur-des-idees-recues/ ; empreinte d299fb4c9166af33 (117 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /flaubert-le-pourfendeur-des-idees-recues/ ; empreinte 8f6a814143cd411f (118 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Flaubert : le pourfendeur des idées reçues
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Comment une opinion collective finit-elle par tenir lieu de pensée ?
@@ -105,6 +105,7 @@ En ligne : https://stephane-lalut.com/flaubert-le-pourfendeur-des-idees-recues/
 Copier la référence
 PDF, 2 pages
 Cette escale est l’une des 250 de L’Odyssée des idées.
+Journalistes, enseignants, chercheurs, responsables publics ou associatifs : un exemplaire de consultation du livre vous est offert.
 Pour aller plus loin
 Enquête complémentaire
 Citations célèbres : qu’ont vraiment écrit Hugo, Voltaire, Molière, La Fontaine et Wilde ?

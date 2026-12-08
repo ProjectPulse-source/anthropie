@@ -41,3 +41,8 @@
   </div>
 </aside>
 <p class="escale-reference">{{ partial "fr-typo.html" (printf "Cette escale est l’une des 250 de <a href=\"%s\"><em>%s</em></a>." $livre.RelPermalink $livre.Title) }}</p>
+{{- /* Exemplaire de consultation (règle du 02/10/2026 : toute ressource le propose pour les publics du livre), en une
+       ligne, sans couverture ni bouton : le lien vers le livre reste discret (ESCALES-02 et -03). Arbitrage du 08/12. */ -}}
+{{- with site.GetPage (printf "/ressources-offertes/%s" $x.livre) }}
+<p class="escale-reference">{{ partial "fr-typo.html" (printf "%s&nbsp;: <a href=\"%s?src=consultation-%s\">un exemplaire de consultation du livre vous est offert</a>." (partial "consultation-publics.html" $ | strings.TrimSpace) .RelPermalink (path.Base (path.Dir $p.File.Path))) }}</p>
+{{- end }}

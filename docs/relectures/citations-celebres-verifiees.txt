@@ -1,5 +1,6 @@
-# relu le 2026-11-29 ; texte servi de /citations-celebres-verifiees/ ; empreinte 597083c96879cffe (449 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /citations-celebres-verifiees/ ; empreinte 056fb3043eab9472 (452 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Citations célèbres : qu’ont vraiment écrit Hugo, Voltaire, Molière, La Fontaine et Wilde ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Sur vingt citations célèbres qu’on leur prête, quinze se lisent dans leurs œuvres, deux y sont retouchées et trois n’y ont pas été trouvées. « Je me battrai jusqu’à la mort pour que vous ayez le droit de le dire » ne se lit pas chez Voltaire, dans les sources consultées : la phrase est d’une biographe anglaise, qui l’a reconnue pour sienne en 1939.
 Et plusieurs fois, l’auteur citait déjà quelqu’un d’autre.
 Page mise à jour le 27 novembre 2026
@@ -392,6 +393,9 @@ Elle porte sur vingt citations de cinq auteurs, choisies pour ce qu’elles mont
 Les éditions lues sont en ligne ; aucune édition critique récente n’a été consultée.
 Les numéros de scène de Molière sont ceux de l’édition Louandre (1910), dont le découpage diffère de celui d’autres éditions.
 La généalogie de « Soyez vous-même » repose sur une enquête publiée, non refaite ici.
+Pour aller plus loin
+Texte d’auteur — escale du livre
+Flaubert : le pourfendeur des idées reçues
 Lire les citations dans leur texte
 Livresque des mots
 Anthologie inédite & éclectique de citations
@@ -447,4 +451,3 @@ X
 E-mail
 Copier le lien
 Couverture — Livresque des mots
-Par Stéphane Lalut, économiste et chercheur indépendant.

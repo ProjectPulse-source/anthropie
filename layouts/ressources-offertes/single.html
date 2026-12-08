@@ -90,6 +90,7 @@ Un compte Amazon.fr est nécessaire. Les liens sont individuels, à usage unique
   <section class="ro-voix">
     <h2 class="ressources-kicker">{{ $.Params.voix_titre | default "Ouvrir le livre" }}</h2>
     {{ partial "book-voix.html" (dict "voix" . "classe" "ro-voix__carte") }}
+    {{ partial "escales-du-livre.html" (dict "slug" $slug) }}
   </section>
   {{ end }}
 

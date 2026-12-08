@@ -152,6 +152,7 @@ cadre de Du et Yuan ; la page ne le prétend pas et cite les travaux antérieurs
 - **Écartés — les working papers** : aucun ne porte sur l'écriture ou l'IA comme technique intellectuelle (AWP-06 porte
   sur la dette technologique des infrastructures numériques : relation trop lâche).
 - **Retenu — `/offrir-un-livre-de-culture-generale/`** : lien existant de « Pour aller plus loin », gardé (même livre).
+- **Retenu (08/12/2026) — l'escale 58 de *L'Odyssée des idées* en accès libre** : « …Socrate, « le philosophe sans livre », Gutenberg, dont l'escale se lit en accès libre. » La section « L'imprimerie » de cette page en résume les faits ; l'escale en donne le texte entier, que le livre publie.
 
 ## Fiche D0
 
