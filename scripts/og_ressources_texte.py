@@ -194,6 +194,10 @@ def cartes() -> list:
          "Texte intégral de l’escale 58 de L’Odyssée des idées.", "gutenberg-la-pensee-rendue-reproductible",
          frise([("", "Bi Sheng"), ("1377", "Jikji"), ("1454", "Mayence")]),
          ["Bi Sheng", "1377", "Jikji", "1454", "Mayence"], "Stéphane Lalut"),
+        ("biodiversite-proteger-le-vivant-fabriquer-le-doute", False, "og-texte-biodiversite.jpg", ["Biodiversité :", "protéger le vivant,", "fabriquer le doute"],
+         "Texte intégral de l’escale 233 de L’Odyssée des idées.", "biodiversite-proteger-le-vivant-fabriquer-le-doute",
+         frise([("1971", "Commoner"), ("1972", "Club de Rome"), ("1987", "Brundtland"), ("1992", "Rio")]),
+         ["1971", "Commoner", "1972", "Club de Rome", "1987", "Brundtland", "1992", "Rio"], "Stéphane Lalut"),
     ]
 
 

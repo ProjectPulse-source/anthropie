@@ -179,6 +179,8 @@ Le résultat dépend aussi de l'édition des données de PIB. Gregor Semieniuk, 
 
 </aside>
 
+{{< aller-plus-loin pages="/biodiversite-proteger-le-vivant-fabriquer-le-doute/" nature="cible" >}}
+
 {{< appel-livre slug="anthropie-ordre-ici-dette-ailleurs" sur="Pour prolonger la question" avis="non" >}}
 *ANTHROPIE* suit, sur le temps long, ce que chaque ordre laisse derrière lui, et sur qui il en reporte la charge.
 {{< /appel-livre >}}

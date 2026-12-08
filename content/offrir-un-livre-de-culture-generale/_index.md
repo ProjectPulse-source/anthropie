@@ -27,6 +27,8 @@ Ce qui en fait un cadeau plutôt qu'un achat pour soi&nbsp;: les trois usages. O
 
 Pour qui&nbsp;: le lecteur curieux de philosophie, de sciences ou d'histoire&nbsp;; l'étudiant qui veut relier ce que les disciplines séparent&nbsp;; le lecteur de fresques (ceux qui ont aimé les grandes synthèses narratives s'y retrouveront)&nbsp;— [voir la fiche complète, avec extrait](/livres/lodyssee-des-idees/).
 
+{{< escales-du-livre slug="lodyssee-des-idees" >}}
+
 ## Pour l'amoureux des mots&nbsp;: une anthologie qui se lit comme un roman
 
 [*Livresque des mots*](/livres/livresque-des-mots/) est un recueil de citations qui refuse le classement — ni thèmes, ni ordre alphabétique, ni chronologie. {{< stat "citations" "nbsp" >}} citations, {{< stat "auteurs" "nbsp" >}} voix, {{< stat "siecles" >}} siècles, tissés pour que le sens naisse du voisinage&nbsp;: une réplique de cinéma à côté d'un moraliste, une chanson à côté d'un philosophe.

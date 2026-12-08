@@ -1,0 +1,6 @@
+{{- /* escales-du-livre (shortcode) — la ligne commune des escales d'un livre en accès libre, dans le texte d'une page
+       (organe partials/escales-du-livre.html ; arbitrage du 08/12/2026, point 7 du modèle des escales).
+       {{< escales-du-livre slug="lodyssee-des-idees" >}} */ -}}
+{{- $slug := .Get "slug" -}}
+{{- if not $slug }}{{ errorf "escales-du-livre : paramètre slug manquant (%s)" .Page.File.Path }}{{ end -}}
+{{ partial "escales-du-livre.html" (dict "slug" $slug) }}

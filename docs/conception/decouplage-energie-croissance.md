@@ -118,6 +118,7 @@ de ses seuls pays membres ; Brockway et al. donnent les taux annuels de croissan
   d'abord « aucun AWP », erreur corrigée en lisant la notion d'effet rebond.
 - Pages voisines — `/effet-rebond/` (phrase de renvoi ajoutée dans la notion : la page de données montre le découplage
   relatif, elle ne mesure pas le rebond).
+- **Retenu (08/12/2026) — l'escale 233 de *L'Odyssée des idées* en accès libre** (« Pour aller plus loin », nature « Texte d'auteur — escale du livre ») : l'escale raconte le débat ouvert par *Halte à la croissance ?* en 1972, que cette page mesure aujourd'hui sur les données mondiales ; lien réciproque. Placé après l'encadré de l'auteur et avant l'appel au livre : les constats de la page restent sans lecture d'auteur.
 
 ## Fiche D0
 

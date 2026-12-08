@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /decouplage-energie-croissance/ ; empreinte 67cdfe17b51b4ff8 (249 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /decouplage-energie-croissance/ ; empreinte c04fc1e698623ae2 (252 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’économie mondiale se découple-t-elle de l’énergie ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -129,6 +129,9 @@ Une lecture de l’auteur, non testée ici.
 La notion d’effet rebond désigne la reprise de consommation qui rogne un gain d’efficacité.
 Dans le working paper AWP-04, l’économiste Stéphane Lalut la range, depuis la version 2 (décembre 2026), parmi les charges qu’engendre un gain d’efficacité, et non parmi les transferts.
 Les chiffres mondiaux de cette page décrivent un découplage relatif ; ils ne mesurent pas un rebond et ne démontrent pas cette lecture.
+Pour aller plus loin
+Texte d’auteur — escale du livre
+Biodiversité : protéger le vivant, fabriquer le doute
 Pour prolonger la question
 ANTHROPIE – Ordre ici.
 Dette ailleurs
