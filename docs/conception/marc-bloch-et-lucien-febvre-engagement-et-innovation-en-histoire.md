@@ -94,4 +94,7 @@ J+7, J+14, J+31, J+90 et six mois, six dimensions et cinq niveaux, comme la page
 
 - Choix de l'escale : fait (08/12) — la plus porteuse des campagnes (26 relais) ; la 248, citée par la Société
   archéologique du Finistère, attend la vérification de deux formules attribuées à des livres récents.
-- Témoin imprimé, générateur, contrôles, recette, maquette HTML montrée à l'auteur avant « pousse » : voir le commit.
+- Témoin imprimé (p. 459-462), générateur (PDF de 3 pages), contrôles à 0, recette 320-1600 et formule C (1 200-1 920 px)
+  sans écart, maquette HTML montrée à l'auteur : fait (08/12). Publiée sur « pousse » (site `32b0d936`) ; version servie
+  attestée le 08/12 : texte identique à l'EPUB (999 mots), PDF identique au dépôt, balisage `Chapter` → `isPartOf`,
+  carte de partage, rubrique « Escales » de l'index et fiche du livre.
