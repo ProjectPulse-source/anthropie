@@ -1,33 +1,43 @@
-{{- /* escale-reference.html — références et « Comment citer ce texte » d'une escale du livre publiée en accès libre
-       (page pilote /flaubert-le-pourfendeur-des-idees-recues/, commande /escales-acces-libre de D:\PRO, arbitrage
-       ESCALES-01 du 08/12/2026).
+{{- /* escale-reference.html — après le texte d'une escale du livre publiée en accès libre : « Sources et repères »,
+       « Citer ou reproduire ce texte », lien vers le livre (version D, arbitrages ESCALES-02 et -03 du 08/12/2026 ;
+       page pilote /flaubert-le-pourfendeur-des-idees-recues/, commande /escales-acces-libre de D:\PRO).
 
-       {{< escale-reference >}}<details class="repli">…vérification propre à la page…</details>{{< /escale-reference >}}
+       ## Sources et repères {#sources}
+       {{< escale-reference >}}…textes cités (source primaire), variante, vérification : propres à la page…{{< /escale-reference >}}
 
-       Grille uniforme du protocole `corpus` : même ordre pour toute escale publiée. Tout se dérive : titre et ISBN de la
-       fiche du livre, escale et pages du front matter `extrait:`, adresse permanente de la page ; rien n'est recopié.
-       Le lien vers le livre est celui de la référence, discret (arbitrage du 08/12 : ni prix, ni couverture).
-       Copie : static/js/copy-citation.js (data-copy-target, sélecteur d'attribut : un identifiant serait une ancre, et la recette exige qu'une ancre ne passe pas sous l'en-tête collant) ; styles du bloc « Comment citer » des AWP (_how-to-cite.scss).
-       Échoue bruyamment si le livre ou une clé manque : une référence muette passerait inaperçue. */ -}}
+       Grille uniforme du protocole `corpus`, même ordre pour toute escale : date repère ; texte d'auteur (référence du
+       livre) ; édition de contrôle des citations ; contenu propre à la page (source primaire, référence complémentaire,
+       repli de vérification) ; citer ou reproduire ; le livre. Tout se dérive : titre et ISBN de la fiche du livre,
+       escale, pages, date repère, PDF et contrôle du front matter `extrait:`, adresse de la page ; rien n'est recopié.
+       Le lien vers le livre reste discret (ni prix, ni couverture). Copie : static/js/copy-citation.js (sélecteur
+       d'attribut : un identifiant serait une ancre, et la recette exige qu'une ancre ne passe pas sous l'en-tête) ;
+       clics comptés par GoatCounter (data-goatcounter-click), sans script nouveau ; styles du bloc « Comment citer »
+       des AWP (_how-to-cite.scss). Échoue bruyamment si le livre ou une clé manque. */ -}}
 {{- $p := .Page -}}
 {{- $x := $p.Params.extrait -}}
 {{- if not $x }}{{ errorf "escale-reference : %s sans front matter extrait:" $p.File.Path }}{{ end -}}
-{{- range slice "livre" "escale" "pages" -}}{{- if not (index $x .) }}{{ errorf "escale-reference : %s, extrait.%s manquant" $p.File.Path . }}{{ end -}}{{- end -}}
+{{- range slice "livre" "escale" "pages" "date_repere" -}}{{- if not (index $x .) }}{{ errorf "escale-reference : %s, extrait.%s manquant" $p.File.Path . }}{{ end -}}{{- end -}}
 {{- $livre := site.GetPage (printf "/livres/%s" $x.livre) -}}
 {{- if not $livre }}{{ errorf "escale-reference : %s, livre %q introuvable" $p.File.Path $x.livre }}{{ end -}}
 {{- if not $livre.Params.isbn }}{{ errorf "escale-reference : fiche du livre %q sans isbn" $x.livre }}{{ end -}}
 {{- $titreLivre := printf "%s. %s" $livre.Title $livre.Params.subtitle -}}
-{{- $ref := printf "Stéphane Lalut, <a href=\"%s\"><em>%s</em></a>, nouvelle édition, 2026, escale %v, p.&nbsp;%s, ISBN&nbsp;%s." $livre.RelPermalink $titreLivre $x.escale $x.pages $livre.Params.isbn -}}
-<p class="escale-reference">{{ partial "fr-typo.html" $ref }}</p>
+<div class="escale-sources">
+<p class="escale-reference">{{ partial "fr-typo.html" (printf "%v est la date repère de l’escale dans le livre, non une date de publication." $x.date_repere) }}</p>
+<p class="escale-reference">{{ partial "fr-typo.html" (printf "<strong>Le texte de l’escale</strong> : Stéphane Lalut, <a href=\"%s\"><em>%s</em></a>, nouvelle édition, 2026, escale %v, p.&nbsp;%s, ISBN&nbsp;%s." $livre.RelPermalink $titreLivre $x.escale $x.pages $livre.Params.isbn) }}</p>
 {{- with $x.controle }}
 <p class="escale-reference">{{ partial "fr-typo.html" (. | markdownify) }}{{ with $x.controle_url }} <a href="{{ . }}">Texte de cette édition (Wikisource)</a>.{{ end }}</p>
 {{- end }}
 {{ .Inner | $p.RenderString (dict "display" "block") }}
+</div>
 <aside class="how-to-cite" aria-labelledby="citer">
-  <h2 id="citer" class="how-to-cite__title">Comment citer ce texte</h2>
+  <h2 id="citer" class="how-to-cite__title">Citer ou reproduire ce texte</h2>
+  <p class="escale-reference">Cet extrait peut être librement reproduit et diffusé, notamment dans un bulletin, une classe, une bibliothèque ou sur un site, avec mention de la source&nbsp;:</p>
   <div class="how-to-cite__citation" data-citation-escale>{{ partial "fr-typo.html" (printf "Stéphane Lalut, « %s », dans <em>%s</em>, nouvelle édition, 2026, escale %v, p.&nbsp;%s, ISBN&nbsp;%s. En ligne&nbsp;: %s" $p.Title $titreLivre $x.escale $x.pages $livre.Params.isbn $p.Permalink) }}</div>
   <div class="how-to-cite__actions">
-    <button type="button" class="how-to-cite__btn" data-copy-target="[data-citation-escale]" data-copy-feedback="Référence copiée">Copier la référence</button>
+    <button type="button" class="how-to-cite__btn" data-copy-target="[data-citation-escale]" data-copy-feedback="Référence copiée" data-goatcounter-click="copie-escale-{{ $x.escale }}">Copier la référence</button>
+    {{- with $x.pdf }}
+    <a class="how-to-cite__btn how-to-cite__btn--secondary" href="{{ . }}" data-goatcounter-click="pdf-escale-{{ $x.escale }}">PDF{{ with $x.pdf_pages }}, {{ . }} pages{{ end }}</a>
+    {{- end }}
   </div>
-  <p class="escale-reference">Reproduction et diffusion libres de cet extrait, avec mention de la source.</p>
 </aside>
+<p class="escale-reference">{{ partial "fr-typo.html" (printf "Cette escale est l’une des 250 de <a href=\"%s\"><em>%s</em></a>." $livre.RelPermalink $livre.Title) }}</p>

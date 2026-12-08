@@ -64,8 +64,8 @@ usages (arbitrage du 08/12, D2).
 - **fidélité au livre publié** : texte lu dans l'EPUB en vente par le générateur, jamais retapé ; trouvé identique, mot
   pour mot, dans l'intérieur imprimé (p. 368-370) ; témoins mot à mot sur le PDF et sur la page servie ;
 - **ancre stable** : l'adresse de la page, et `#texte` pour le texte ;
-- **périmètre écrit en tête** : ce qui vient du livre (le texte, sous son titre « Le texte de l'escale », annoncé
-  « tel que publié, sans modification ») et ce qui n'en vient pas (chapeau de deux phrases, références, appareil) ;
+- **périmètre écrit en tête** : ce qui vient du livre (le texte, annoncé « Texte intégral, tel que publié dans le livre »,
+  en section continue) et ce qui n'en vient pas (chapeau, sources et repères, citation, appareil) ;
 - **aucune modification sans trace** : le texte ne change qu'avec une édition du livre (générateur relancé, journal).
 
 ## Fiche de conception
@@ -181,3 +181,13 @@ tableau de bord ni registre nouveau.
   `boucle_promotion.py verifier`). Carte des compétences : fait (08/12, ligne du domaine et journal). Fiche D0 : fait
   (08/12, feuille de route).
 - Accord de l'auteur et publication : fait (« pousse » du 08/12, site `cbef1741`). Attestation de la version servie : fait (08/12) — texte servi identique à l'EPUB (témoin `--temoin-html`, 929 mots), PDF servi identique au fichier du dépôt (SHA-256), balisage `Chapter` → `isPartOf` présent, citation avec l'adresse de production, fiche du livre qui relie la page.
+
+- **Version D** (arbitrages ESCALES-02 et -03 du 08/12, `D:\CONTRE_EXPERTISE\2026-12-08_ESCALES\MAQUETTES\`) : fait (08/12) —
+  surtitre (`_default/list.html`), chapeau-question (propre à cette escale), ligne de lecture et liberté de reproduction
+  avant le texte, texte en section continue avec lettrine (`_escale.scss`), « Sources et repères » (texte d'auteur,
+  source primaire, édition de contrôle, variante de Bismut), « Citer ou reproduire ce texte », livre ; métadonnées de
+  navigation (`extrait.periode`, `extrait.renvois`) ; clics comptés sur la copie et le PDF. Recette : contrôles 0,
+  recette 320-1600 OK, témoin du texte construit identique à l'EPUB ; première phrase à 557 px sur 390 × 844 (795 avant)
+  et à 418 sur 1280 × 900 (607) ; sur 320 × 640, première ligne seule au bas du premier écran (limite) ; impression
+  produite ; texte en section titrée pour les lecteurs d'écran ; LanguageTool sans signalement ; instantané refait.
+  En attente de l'auteur : reproduction partielle ou non ; phrase de présentation du livre.

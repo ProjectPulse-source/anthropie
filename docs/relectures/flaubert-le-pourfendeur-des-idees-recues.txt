@@ -1,12 +1,10 @@
-# relu le 2026-12-08 ; texte servi de /flaubert-le-pourfendeur-des-idees-recues/ ; empreinte bbc419bc7fcc4456 (99 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /flaubert-le-pourfendeur-des-idees-recues/ ; empreinte bc5a1c20bdeef923 (108 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Flaubert : le pourfendeur des idées reçues
 Par Stéphane Lalut, économiste et chercheur indépendant.
-Dans le Dictionnaire des idées reçues, resté inachevé et publié après sa mort, Flaubert ne réfute pas les opinions toutes faites : il les recueille et laisse leur aplomb les condamner.
-Cette escale de L’Odyssée des idées en dégage la mécanique, qui vaut au-delà de son siècle : une idée reçue est une opinion qui circule sans auteur et dispense de penser.
+Comment une opinion collective finit-elle par tenir lieu de pensée ?
+Une lecture du Dictionnaire des idées reçues de Flaubert.
 Page publiée le 8 décembre 2026
-Le texte de l’escale
-Le texte intégral de l’escale, tel que publié dans le livre, sans modification.
-Dans le livre, chaque escale porte une date repère ; celle-ci, 1875, n’est pas une date de publication.
+Reproduction et diffusion libres de cet extrait, avec mention de la source.
 Flaubert ne discute pas.
 Il met sous vitrine.
 En tête du Dictionnaire des idées reçues, tel qu’il nous est transmis, il pose une devise qui parle au nom de tous, « Vox populi, vox Dei », la voix du peuple, la voix de Dieu, puis il ajoute, comme un sourire sec, « Sagesse des nations ».
@@ -64,29 +62,40 @@ Il demande davantage, éprouver ce que nous disons avant de le dire, refuser que
 Car une idée reçue n’est pas qu’une idée fausse.
 C’est une pensée morte qui continue de parler avec notre voix.
 À rapprocher, dans le livre : Fil 142 L’art des derniers mots · Écho 132 John Stuart Mill · Écho 167 La fabrique du consentement
-Références
-Stéphane Lalut, L’Odyssée des idées.
+Sources et repères
+1875 est la date repère de l’escale dans le livre, non une date de publication.
+Le texte de l’escale : Stéphane Lalut, L’Odyssée des idées.
 De l’aube de l’humanité à l’ère numérique, nouvelle édition, 2026, escale 141, p.
 368-370, ISBN 978-2-9586347-4-2.
 Citations du Dictionnaire des idées reçues (épigraphes et entrées) contrôlées dans l’édition Louis Conard, 1910 (Bouvard et Pécuchet, Œuvres complètes de Gustave Flaubert, t.
 I, p.
 415-416).
 Texte de cette édition (Wikisource).
+Les textes du Dictionnaire que cite l’escale (source primaire), dans cette édition :
+Vox populi, vox Dei.
+Sagesse des nations.
+« Il y a à parier que toute idée publique, toute convention reçue, est une sottise, car elle a convenu au plus grand nombre. » (Chamfort, Maximes, en seconde épigraphe.)
+Académie française.
+La dénigrer, mais tâcher d’en faire partie si on peut.
+Absinthe.
+Poison extra-violent. — A tué plus de soldats que les Bédouins.
+Une variante (référence complémentaire) : dans d’autres éditions, l’entrée « Absinthe » est plus longue (« un verre et vous êtes mort »…) ; c’est le passage que l’escale signale par « […] ».
+Elle se lit notamment chez Roger Bismut, « Encore le Dictionnaire des idées reçues », Bulletin des Amis de Flaubert, n° 39, 1971, p.
+23.
 Comment ces citations ont été vérifiées
 Les citations du Dictionnaire que fait cette escale ont été relues le 8 décembre 2026 dans l’édition Louis Conard de 1910, p.
 415-416, sur sa transcription validée de Wikisource : ses deux épigraphes (la locution « Vox populi, vox Dei » suivie de « Sagesse des nations », puis une maxime de Chamfort) et les entrées « Académie française » et « Absinthe ».
 Toutes y figurent dans les termes cités.
-L’entrée « Absinthe » y est plus courte que dans d’autres éditions : le passage que signale « […] » n’y figure pas.
-Sa version longue (« un verre et vous êtes mort »…) se lit notamment chez Roger Bismut, « Encore le Dictionnaire des idées reçues », Bulletin des Amis de Flaubert, n° 39, 1971, p.
-23.
 L’édition Conard sert ici au contrôle des citations.
-Comment citer ce texte
+Citer ou reproduire ce texte
+Cet extrait peut être librement reproduit et diffusé, notamment dans un bulletin, une classe, une bibliothèque ou sur un site, avec mention de la source :
 Stéphane Lalut, « Flaubert : le pourfendeur des idées reçues », dans L’Odyssée des idées.
 De l’aube de l’humanité à l’ère numérique, nouvelle édition, 2026, escale 141, p.
 368-370, ISBN 978-2-9586347-4-2.
 En ligne : https://stephane-lalut.com/flaubert-le-pourfendeur-des-idees-recues/
 Copier la référence
-Reproduction et diffusion libres de cet extrait, avec mention de la source.
+PDF, 2 pages
+Cette escale est l’une des 250 de L’Odyssée des idées.
 Pour aller plus loin
 Enquête complémentaire
 Citations célèbres : qu’ont vraiment écrit Hugo, Voltaire, Molière, La Fontaine et Wilde ?

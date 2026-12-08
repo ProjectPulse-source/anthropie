@@ -3,6 +3,9 @@
 <div class="home-section">
   {{ if not (in (slice "awp" "serie-awp") .Section) }}
   <header class="page-header">
+    {{- /* `surtitre` (08/12/2026, escales en accès libre) : appartenance au livre au-dessus du titre (« L'Odyssée des
+           idées · escale 141 · 1875 »). Rien n'est rendu sans ce champ. */ -}}
+    {{ with .Params.surtitre }}<p class="ressource-appartenance page-header__surtitre">{{ partial "fr-typo.html" . }}</p>{{ end }}
     <h1 class="page-header__title">{{ partial "fr-typo.html" .Title }}</h1>
     {{- partial "signature-auteur.html" . }}
     {{- /* `sans_chapo: true` (07/11/2026) : la page ouvre sur un premier paragraphe qui dit déjà ce que dirait la description ;

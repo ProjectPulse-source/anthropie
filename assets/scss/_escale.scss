@@ -1,0 +1,30 @@
+// Escales de L'Odyssée des idées en accès libre (version D, arbitrages ESCALES-02 et -03 du 08/12/2026) : le texte du
+// livre d'abord, en section continue, sans encadré intercalé ; polices et couleurs du site. Page pilote :
+// /flaubert-le-pourfendeur-des-idees-recues/ ; texte écrit par generer_extrait.py (D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS).
+.page-header__surtitre { margin: 0 0 .5rem; }
+.escale-meta { margin: 0 0 .35rem; }
+.escale-libre {
+  font-family: var(--font-sans);
+  font-size: .85rem;
+  color: var(--color-text-subtle);
+  margin: 0 0 1.75rem;
+}
+.escale-texte {
+  scroll-margin-top: 5rem;  // arrivée par #texte sous l'en-tête collant
+  > p:first-of-type::first-letter {
+    float: left;
+    font-size: 3.4em;
+    line-height: .85;
+    padding: .08em .12em 0 0;
+    color: #1B2A4E;
+  }
+}
+.escale-renvois {
+  font-style: italic;
+  color: var(--color-text-subtle);
+  font-size: .92rem;
+}
+.escale-sources blockquote { margin-left: 0; }
+@media print {
+  .escale-libre a, .escale-meta a { text-decoration: none; }
+}
