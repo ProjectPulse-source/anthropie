@@ -28,7 +28,7 @@
     {{- partial "book-cover.html" (dict "slug" $p.File.ContentBaseName "alt" "" "wrapClass" "livre-porte__cover-wrap" "class" "livre-porte__cover" "sizes" "160px" "lang" $p.Lang) -}}
   </a>
   <div class="livre-porte__corps">
-    <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}</a></h3>
+    <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
     {{- $st := "" -}}{{- with $porte }}{{ $st = .pourquoi }}{{ end -}}
     {{- with ($st | default $p.Params.subtitle) }}<p class="livre-porte__st"{{ if and $repli $st }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}
     {{- $en := eq $p.Lang "en" -}}

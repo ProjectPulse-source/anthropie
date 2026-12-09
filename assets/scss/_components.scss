@@ -988,6 +988,10 @@ main .pastilles ul {
 .livre-porte__titre { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 500; line-height: 1.22; margin: 0; }
 .livre-porte__titre a { color: var(--color-text); text-decoration: none; }
 .livre-porte__titre a:hover { color: var(--color-accent); }
+// Livre sans édition anglaise, vu de la page anglaise : la langue se dit au titre, là où l'on clique, quelle que soit la
+// longueur de l'accroche et de la citation qui suivent (09/12/2026 : celle de Promesses repoussait la mention du prix
+// hors de vue du titre). La ligne du prix garde la sienne, qui décrit l'édition.
+.livre-porte__langue { font-family: var(--font-sans); font-size: 12px; font-weight: 400; color: var(--color-text-subtle); margin-left: 0.3rem; white-space: nowrap; }
 .livre-porte__st { font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.45; color: var(--color-text-muted); margin: 0; }
 .livre-porte__voix { font-family: var(--font-serif); font-style: italic; font-size: 1rem; line-height: 1.35; color: var(--color-accent); margin: 0; }
 .livre-porte__voix-auteur { display: block; font-family: var(--font-sans); font-style: normal; font-size: 12.5px; color: var(--color-text-subtle); margin-top: 0.2rem; }
