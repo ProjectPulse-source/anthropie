@@ -99,5 +99,7 @@ J+7, J+14, J+31, J+90 et six mois, comme la page pilote.
   la page n'ajoute qu'un appareil documentaire relu).
 - Lien retour (point 7 du modèle) : fait (09/12/2026), depuis `/citations-celebres-verifiees/` (première destination de
   « Pour aller plus loin ») ; liens entrants automatiques.
-- Maquette écrite (09/12/2026) ; mise en ligne demandée par l'auteur le même jour ; témoin sur la page servie, carte des
-  compétences : à faire.
+- Maquette écrite (09/12/2026) ; mise en ligne demandée par l'auteur le même jour : faite (site `40761ee5`) ; témoin sur la
+  page servie : fait (1 172 mots identiques à l'EPUB ; PDF, carte et vignette identiques au dépôt ; balisage `Chapter` →
+  `isPartOf` ; liens vérifiés depuis les citations, la page « offrir », la fiche du livre, une page partenaire,
+  `/ressources/` et `llms.txt`) ; carte des compétences : fait (09/12/2026).
