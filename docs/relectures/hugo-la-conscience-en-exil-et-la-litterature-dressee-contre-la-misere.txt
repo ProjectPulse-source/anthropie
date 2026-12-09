@@ -1,4 +1,4 @@
-# relu le 2026-12-09 ; texte servi de /hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere/ ; empreinte 8b6f47b01cddb021 (101 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere/ ; empreinte 081e4bd9c975c6e6 (101 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Hugo, la conscience en exil et la littérature dressée contre la misère
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Le 17 juillet 1851, à la tribune, Victor Hugo lance contre le futur auteur du coup d’État le sobriquet de « Napoléon le Petit » ; suivent près de dix-neuf ans d’exil, Les Châtiments et, en 1862, la préface des Misérables.
@@ -25,7 +25,7 @@ Trois ans plus tard, il mesure la faute.
 Celui qu’il croyait contenir plie déjà les institutions pour durer.
 C’est là que Hugo devient Hugo : non parce qu’il aurait toujours vu juste, mais parce qu’il change son erreur en combat.
 Son républicanisme est une conversion, au feu de l’événement.
-Le 2 décembre 1851, la date parle seule : anniversaire du sacre de Napoléon I<sup>er</sup>, anniversaire d’Austerlitz — toute la mémoire impériale convoquée pour couvrir une violation de la loi.
+Le 2 décembre 1851, la date parle seule : anniversaire du sacre de Napoléon Ier, anniversaire d’Austerlitz — toute la mémoire impériale convoquée pour couvrir une violation de la loi.
 Bonaparte dissout l’Assemblée, fait arrêter ses adversaires, appelle l’ordre à témoigner pour lui.
 Hugo résiste, appelle aux armes, se cache.
 Sous un faux nom d’ouvrier typographe, il passe en Belgique.
@@ -45,7 +45,7 @@ Mais l’île ne fait pas que durcir un homme : elle lui donne une scène.
 Loin des assemblées, loin des journaux soumis, loin des prudences parisiennes, Hugo écrit comme on accuse.
 Guernesey n’est pas un retrait, c’est une hauteur.
 L’écrivain proscrit n’a plus de mandat ; il prend alors ce que la littérature donne de plus redoutable : la durée.
-C’est de cette hauteur que tombe, le 1<sup>er</sup> janvier 1862, depuis Hauteville-House, la préface des Misérables — une seule phrase, presque une houle, qui recommence avec « tant que », accumule les enfers sociaux, retarde sa résolution, et nomme au passage « les trois problèmes du siècle, la dégradation de l’homme par le prolétariat, la déchéance de la femme par la faim, l’atrophie de l’enfant par la nuit ».
+C’est de cette hauteur que tombe, le 1er janvier 1862, depuis Hauteville-House, la préface des Misérables — une seule phrase, presque une houle, qui recommence avec « tant que », accumule les enfers sociaux, retarde sa résolution, et nomme au passage « les trois problèmes du siècle, la dégradation de l’homme par le prolétariat, la déchéance de la femme par la faim, l’atrophie de l’enfant par la nuit ».
 Hugo ne décrit pas des malheurs privés.
 Il accuse une civilisation capable de produire ses propres gouffres en pleine lumière.
 La misère n’est pas un accident tombé du ciel ; elle est fabriquée par les lois, les mœurs, l’indifférence, les regards qui passent.
