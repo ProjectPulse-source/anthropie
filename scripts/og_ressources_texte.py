@@ -198,6 +198,10 @@ def cartes() -> list:
          "Texte intégral de l’escale 233 de L’Odyssée des idées.", "biodiversite-proteger-le-vivant-fabriquer-le-doute",
          frise([("1971", "Commoner"), ("1972", "Club de Rome"), ("1987", "Brundtland"), ("1992", "Rio")]),
          ["1971", "Commoner", "1972", "Club de Rome", "1987", "Brundtland", "1992", "Rio"], "Stéphane Lalut"),
+        ("hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere", False, "og-texte-hugo.jpg", ["Hugo, la conscience", "en exil et la littérature", "dressée contre la misère"],
+         "Texte intégral de l’escale 136 de L’Odyssée des idées.", "hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere",
+         frise([("1851", "Napoléon le Petit"), ("1855", "Guernesey"), ("1862", "Les Misérables")]),
+         ["1851", "Napoléon le Petit", "1855", "Guernesey", "1862", "Les Misérables"], "Stéphane Lalut"),
     ]
 
 

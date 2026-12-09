@@ -106,6 +106,7 @@ circule, en citant une édition qui imprime l'autre. La page Hugo ne contient ni
   `/tabula-rasa-locke/`, qui traite le même phénomène sur un mot (« un mot n'appartient pas toujours à son auteur »).
   `/comment-lecriture-a-transforme-la-pensee/`, écartée : relation trop lâche.
 - **Retenu (08/12/2026) — l'escale 141 de *L'Odyssée des idées* en accès libre** (« Pour aller plus loin », nature « Texte d'auteur — escale du livre ») : le *Dictionnaire des idées reçues* montre comment une phrase toute faite circule sans examen, la question que cette page pose aux citations célèbres ; lien réciproque (l'escale renvoie ici).
+- **Retenu (09/12/2026) — l'escale 136 de *L'Odyssée des idées* en accès libre**, première destination de « Pour aller plus loin » (nature « Texte d'auteur — escale du livre ») : Hugo, dont cette page relit des citations, y est cité d'après ses textes (discours de 1851, *Les Châtiments*, préfaces des *Misérables* et d'*Hernani*) ; lien réciproque.
 
 ## Test de contribution marginale (arbitrage PRO-20261101-060949, point 7)
 
