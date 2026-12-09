@@ -607,6 +607,15 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    choisis escale par escale** : le lien retour depuis la page du site qui prolonge l'escale, s'il y a relation
    intellectuelle (dans la phrase qui nomme le sujet, ou « Pour aller plus loin » avec `nature="cible"`), écrit dans
    les raccords des deux fiches ; aucun lien posé pour la densité.
+8. **Portée : tout extrait des livres de l'auteur** (auteur, 09/12/2026 : « Le modèle escale pourra être appliqué à
+   n'importe quel extrait de mes livres »). Les points 1 à 7 valent pour un extrait de n'importe lequel de ses livres, pas
+   seulement pour une escale de *L'Odyssée* : texte du livre publié, jamais réécrit, retrouvé mot pour mot dans l'EPUB et
+   l'intérieur en vente ; page `corpus` qui déclare `extrait:` ; citations vérifiées à la source ; PDF public ; carte de
+   partage ; liens ; méthode des ressources ; maquette, puis « pousse ». Chaque extrait reste une décision de l'auteur.
+   Ce qui est propre à *L'Odyssée* se généralise au premier extrait d'un autre livre, et pas avant : les constantes des
+   outils (EPUB et intérieur en vente, titre et ISBN de `generer_extrait.py`, repérage d'une escale par son bloc `n<N>` de
+   l'EPUB), le vocabulaire « escale » (surtitre, bloc `escales` de `/ressources/`, texte de la carte) ; le partiel
+   `escales-du-livre` sélectionne déjà par `extrait.livre`, donc par livre.
 
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 
