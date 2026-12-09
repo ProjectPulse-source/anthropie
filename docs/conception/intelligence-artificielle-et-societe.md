@@ -198,6 +198,10 @@ chaque texte paraît seul.
 - **Pages voisines** : `/dette-technologique/`, `/data-centers-puissance-reservee/` (question 1-2),
   `/comment-lecriture-a-transforme-la-pensee/` et `/enseignants/litterature/` (question 4) retenues avec leur phrase.
   `/effet-rebond/` écartée (ne traite pas de l'IA).
+- **Escale 250 en accès libre** (09/12/2026) : retenue, lien posé dans la phrase qui la cite déjà (« La dernière escale
+  de *L'Odyssée des idées* (escale 250, p. 667-670), qui se lit en accès libre, arrive au même constat… », FR et EN) :
+  la page cite deux phrases de l'escale, le lien donne le texte entier. L'escale renvoie au dossier par « Pour aller
+  plus loin ».
 - **Retour** : liens vers la page depuis « À propos » (domaines), les fiches des six publications, la fiche de l'AWP-06,
   `/dette-technologique/`, `/data-centers-puissance-reservee/`, `/comment-lecriture-a-transforme-la-pensee/` et les
   pages des deux livres : relève du point 2 de l'arbitrage d'exécution (gabarits de relations, prévisualisation
@@ -353,3 +357,6 @@ internationales sur l'IA (point 8) sans déplacer les pages qui appartiennent d�
 - Attestation de la version servie : fait (05/12/2026) — texte servi identique au build contrôlé (FR 170 blocs, EN 171 ;
   témoin : une ligne altérée est vue) ; feuille de style servie avec les composants D+ ; cinq vignettes servies ; date
   visible, `dateModified` et plans du site FR et EN au 5 décembre 2026.
+- Correction (09/12/2026) : « p. 667-668 » de la page (FR et EN) devient « p. 667-670 », étendue de l'escale 250 dans
+  l'intérieur en vente, que cette fiche donnait déjà ; les deux passages cités sont p. 667. Relevé en construisant
+  l'escale 250 en accès libre ; balayage des citations de pages d'escales du site : 10 vues, aucun autre écart.

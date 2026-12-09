@@ -1,4 +1,4 @@
-# relu le 2026-12-05 ; texte servi de /en/artificial-intelligence-and-society/ ; empreinte c73cd0f7203a708e (356 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /en/artificial-intelligence-and-society/ ; empreinte 43cead7970e08394 (356 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Artificial Intelligence and Society: Costs, Knowledge and Power
 By Stéphane Lalut, economist and independent researcher.
@@ -264,7 +264,7 @@ The very name, the review observes, does not describe an object: it institutes a
 It also notes that the past is investigated while the present is merely observed: the volume examines much less the devices, the workers and the choices that make AI seem self-evident today.
 Its conclusion: ancestors are not discovered; they are instituted.
 The last chapter of L’Odyssée des idées (chapter 250, pp.
-667-668) reaches the same finding by examining, one by one, the thinkers made into ancestors of the thinking machine: the line from Descartes, Spinoza, Newton and Leibniz is a reconstruction, none of them had our project, and posterity enlisted them in a history they had not written.
+667-670), which can be read in full online, in French, reaches the same finding by examining, one by one, the thinkers made into ancestors of the thinking machine: the line from Descartes, Spinoza, Newton and Leibniz is a reconstruction, none of them had our project, and posterity enlisted them in a history they had not written.
 The chapter on Turing (chapter 191, pp.
 526-527) starts from his lecture to the London Mathematical Society on 20 February 1947: denying the intelligent machine the privilege of infallibility, he placed error at the heart of intelligence.
 What these texts are

@@ -1,0 +1,143 @@
+# relu le 2026-12-09 ; texte servi de /lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir/ ; empreinte a0faf78b8921d6de (142 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+L’esprit, puis le corps : le numérique apprend à parler, puis à agir
+Par Stéphane Lalut, économiste et chercheur indépendant.
+Fin 2022, une machine se met à parler comme nous.
+L’escale qui clôt L’Odyssée des idées suit le rêve de la machine pensante jusqu’à Turing et Dartmouth, puis le robot de Čapek jusqu’aux machines qui agissent, demande qui décide des gestes que l’on automatise, et referme le livre sur la question qui l’ouvrait.
+Page publiée le 9 décembre 2026
+Escales en accès libre
+L’Odyssée des idées
+Escale 250 · 2022
+Nouvelle édition, 2026
+Texte intégral, tel que publié dans le livre · environ 8 minutes
+Dans cette page
+PDF · 4 pages
+Reproduction et diffusion libres de cet extrait, avec mention de la source.
+Texte intégral, tel que publié dans le livre · environ 8 minutes · PDF, 4 pages · citer ou reproduire
+Reproduction et diffusion libres de cet extrait, avec mention de la source.
+Une machine, à qui l’on demande de se décrire, répond : « Telle l’ombre de votre esprit, j’optimise ce que vous pensez, je crée ce que vous imaginez. » La phrase n’est pas d’un poète.
+Elle a été produite à la demande par ChatGPT, ce nouvel interlocuteur artificiel mis à la disposition du public à la fin de 2022.
+Tout le vertige tient dans cette réplique : se dire l’ombre, et déjà se dire ce qui optimise et ce qui crée.
+L’écho prétend ne renvoyer que la voix ; à force de la renvoyer, il semble parfois la devancer.
+Quelque chose a basculé.
+Non que la machine calcule mieux que nous : cela, nous l’avions admis depuis longtemps.
+Le trouble est ailleurs.
+Elle s’est mise à parler comme nous — formuler, nuancer, répondre dans notre langue avec une aisance qui, presque du jour au lendemain, a cessé d’émerveiller pour inquiéter.
+Or le langage fut longtemps ce par quoi l’homme croyait se distinguer.
+La blessure est plus profonde que la prouesse.
+Le rêve, pourtant, n’a pas l’âge de la machine.
+On aime en faire remonter le fil à Descartes, Spinoza, Newton, Leibniz ; mais cette lignée est une reconstruction, et aucun d’eux n’avait notre projet.
+Descartes range les bêtes du côté des automates et réserve à l’homme l’âme pensante ; Spinoza pense l’ordre nécessaire de la nature, non une intelligence artificielle ; Newton donne au monde une grammaire mathématique sans rêver de conscience mécanique ; Leibniz imagine un calcul des signes, travaille l’arithmétique binaire, cherche une langue de la raison, sans jamais réduire l’esprit à une machine informatique.
+Le rêve de la machine pensante se réclame donc de penseurs dont aucun ne croyait exactement que penser fût une mécanique.
+La postérité les a enrôlés dans une histoire qu’ils n’avaient pas écrite.
+Le XXᵉ siècle déplace la question vers le dehors.
+L’intelligence n’est plus seulement une substance qu’on posséderait, mais une relation au réel : adaptation chez l’enfant, pluralité des aptitudes, pensée des systèmes, capacité à relier ce que l’analyse sépare.
+C’est dans les années 1950 que le vieux rêve devient science.
+Turing, qui avait conçu dès 1936 sa machine abstraite, publie en 1950 Computing Machinery and Intelligence et remplace la question trop lourde — les machines peuvent-elles penser ? — par une épreuve plus rusée : peuvent-elles soutenir une imitation assez convaincante pour troubler le jugement humain ?
+Il ne mesure pas l’âme.
+Il déplace le problème vers le comportement observable, et il sait ce qu’il fait.
+En 1956, à Dartmouth, McCarthy, Minsky, Shannon, Rochester et quelques autres donnent à ce champ son nom : intelligence artificielle.
+McCarthy développera ensuite Lisp, langue du calcul symbolique et des premiers grands rêves logiques.
+L’un pose la question, l’autre fonde le territoire ; aucun ne referme l’énigme qu’il manipule.
+Méfions-nous pourtant de l’image, qui prête à la machine une intériorité qu’elle n’a pas.
+L’intelligence artificielle ne pense pas davantage que le miroir ne voit.
+Elle calcule des proximités, anticipe des suites, reconnaît des formes, produit des réponses selon des régularités apprises dans nos textes, nos images, nos traces.
+Si elle devait peser sur nos vies, ce ne serait pas par une volonté née d’elle-même, mais par la rationalité que nous y aurons déposée, les intérêts que nous lui aurons assignés, les aveuglements que nous lui aurons transmis.
+Le danger n’est pas tant qu’elle devienne humaine ; c’est que nous devenions lisibles pour elle, à force de nous réduire à ce qu’elle sait optimiser.
+Et voici que la parole cherche un corps.
+Longtemps, le numérique parut sans chair.
+Il flottait dans les écrans, et on le disait immatériel parce qu’on n’en voyait plus les câbles, les mines, les entrepôts, les centrales, les doigts.
+Mais penser coûte des watts, et agir exige des articulations.
+Après avoir pris la parole, la machine descend vers le monde.
+C’est la robotique : le moment où l’abstraction retrouve la gravité, le frottement, le déséquilibre, la fragilité d’un verre, le poids d’un corps, l’imprévisibilité d’un humain qui passe.
+Le mot le portait déjà.
+Robot vient du tchèque robota, la corvée, le travail forcé.
+Karel Čapek l’introduit dans R.U.R., pièce publiée en 1920 et créée en 1921 ; il raconta lui-même que son frère Josef lui en avait soufflé le terme.
+Dès l’origine, le robot n’est pas une simple machine.
+C’est une figure sociale : la promesse de libérer l’homme du labeur, et la peur de le rendre inutile.
+Il naît dans une fable du travail avant de devenir un objet d’ingénieur.
+Son premier corps est une angoisse.
+Longtemps, la robotique a buté sur un paradoxe : les tâches faciles pour l’homme étaient les plus dures pour la machine.
+Calculer, classer, battre un champion aux échecs : la machine y parvenait.
+Saisir un linge mou, éviter un enfant, marcher sur un sol inégal, ouvrir une porte récalcitrante, doser la pression d’une main : tout cela résistait.
+Le corps sait avant le discours.
+Il comprend sans formuler.
+Il anticipe par l’équilibre, la peau, l’habitude, la peur de casser, l’expérience des objets qui glissent.
+Les grands modèles déplacent cette frontière sans l’abolir.
+On ne donne plus seulement un programme ; on donne une intention en langage ordinaire.
+Va chercher cela.
+Pose-le ici.
+Ne touche pas cet objet.
+Fais attention à cette personne.
+La machine doit traduire des mots en trajectoires, des images en décisions, des consignes en gestes.
+La main redevient centrale : elle dose la force, sent la résistance, transforme une phrase en contact.
+Merleau-Ponty l’aurait reconnu : nous ne sommes pas des consciences posées devant le monde, mais des corps engagés en lui.
+Le numérique, en entrant dans le geste, cesse d’être seulement un écran.
+Il devient musculaire.
+Ce contact change tout.
+Un texte se corrige ; une image se recommence ; un calcul se relance.
+Mais un robot qui déplace un objet, administre un soin, ouvre une barrière, bloque un passage ou se trompe de corps fait entrer le calcul dans l’irréversible.
+Le langage pouvait encore donner l’illusion d’un jeu.
+Le geste retire cette innocence.
+Une phrase fausse se rature ; une action fausse laisse parfois une trace dans le monde.
+La promesse n’est pas mensongère.
+Dans les mines, les entrepôts, les zones contaminées, les chantiers dangereux, les hôpitaux saturés, déléguer un geste peut sauver un corps.
+Une machine peut porter ce qui brise le dos, approcher ce qui empoisonne, répéter ce qui use, surveiller ce qui échappe à l’attention humaine.
+Mais soulager le travail peut aussi le rendre invisible.
+Derrière la machine autonome veillent des téléopérateurs, des mainteneurs, des annotateurs, des ouvriers de données, des corps déplacés hors du champ pour que l’autonomie paraisse propre.
+Comme l’intelligence artificielle cachait ses travailleurs du clic, le robot risque de cacher ses travailleurs du geste.
+Cette intelligence-là ne pousse pas dans une chambre.
+Elle exige des données immenses, des capteurs, des puces, des batteries, des métaux, des chaînes logistiques, des capitaux que peu d’acteurs peuvent réunir.
+Ce qui paraît une floraison pourrait devenir une concentration.
+Plus la machine semble générale, plus les conditions de sa production se resserrent.
+On nous montre le robot qui plie, saisit, marche, répond ; on voit moins l’infrastructure qui le rend possible, et moins encore les intérêts qui décideront où il sera rentable de lui donner un corps.
+La vraie question est donc démocratique : qui décide quels gestes méritent d’être automatisés ?
+Le capital tient pour pénible ce qui coûte cher à faire faire ; le travailleur, ce qui détruit le corps ; le patient, ce qui l’abandonne à une machine quand il attendait une présence ; le citoyen, ce qui déplace une décision hors du débat.
+Automatiser un geste n’est jamais seulement supprimer une tâche.
+C’est redistribuer une attention, un pouvoir, une responsabilité.
+C’est décider qui touche encore le monde, et qui le regarde être touché à sa place.
+Tout ce livre aura raconté la même histoire sous mille visages : des hommes inventant des signes, des dieux, des lois, des monnaies, des machines, puis perdant une part de maîtrise sur ce qu’ils avaient mis au monde.
+Cette perte ne fut pas toujours un désastre.
+Elle fut aussi le nom de la transmission : une idée passait à d’autres mains, d’autres bouches, d’autres siècles, et devenait plus vaste que celui qui l’avait formulée.
+Mais avec l’esprit qui parle et le corps qui agit, le motif atteint son seuil le plus étrange.
+Nous transmettons encore ; seulement, pour la première fois, nous ne savons plus tout à fait à qui.
+Reste alors la question que ce livre, depuis sa première page, n’a cessé de tourner.
+Le Guépard prêtait à un jeune prince cette ruse lucide, dont la mémoire commune a resserré la formule : il faut que tout change pour que rien ne change.
+Toute l’histoire des idées en aura peut-être été l’illustration patiente : l’homme déplaçant son désordre plutôt que le résolvant, changeant de signes pour garder ses dépendances, refondant ses médiations pour reconduire autrement l’ordre ancien.
+Devant la machine qui parle et le robot qui touche, la vieille ruse vacille.
+Car cette fois, ce que nous déléguons n’est ni seulement notre force, ni seulement notre mémoire, ni seulement notre calcul.
+C’est le signe, la parole et le geste — ce par quoi l’homme, depuis le commencement, s’était reconnu homme.
+La question se retourne alors, plus nue, et referme le livre comme l’avant-propos l’avait ouvert : faut-il encore que tout change pour que rien ne change — ou avons-nous, sans tout à fait le vouloir, mis au monde ce qui changera tout, jusqu’à nous ?
+À rapprocher, dans le livre : Écho 180 Asimov · Fil 246 Digital Labor · Fil 159 Le travail · Fil 191 Turing
+Sources et repères
+2022 est la date repère de l’escale dans le livre, non une date de publication.
+Le texte de l’escale : Stéphane Lalut, L’Odyssée des idées.
+De l’aube de l’humanité à l’ère numérique, nouvelle édition, 2026, escale 250, p.
+667-670, ISBN 978-2-9586347-4-2.
+La réplique d’ouverture est une réponse produite par ChatGPT, que le livre rapporte.
+Turing : « Computing Machinery and Intelligence », Mind, vol.
+59, n° 236, 1950 (DOI 10.1093/mind/LIX.236.433).
+Dartmouth : l’expression « intelligence artificielle » figure dans le titre de la proposition datée du 31 août 1955, signée de John McCarthy, Marvin Minsky, Nathaniel Rochester et Claude Shannon, pour l’atelier de l’été 1956 (« A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence », rééditée dans AI Magazine, vol.
+27, n° 4, 2006, DOI 10.1609/aimag.v27i4.1904). Čapek : R.U.R.
+(Rossumovi univerzální roboti), publiée en 1920 (texte tchèque, Wikisource).
+Références relues le 9 décembre 2026.
+Citer ou reproduire ce texte
+Cet extrait peut être librement reproduit et diffusé, notamment dans un bulletin, une classe, une bibliothèque ou sur un site, avec mention de la source :
+Stéphane Lalut, « L’esprit, puis le corps : le numérique apprend à parler, puis à agir », dans L’Odyssée des idées.
+De l’aube de l’humanité à l’ère numérique, nouvelle édition, 2026, escale 250, p.
+667-670, ISBN 978-2-9586347-4-2.
+En ligne : https://stephane-lalut.com/lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir/
+Copier la référence
+PDF, 4 pages
+Cette escale est l’une des 250 de L’Odyssée des idées.
+Journalistes, enseignants, chercheurs, responsables publics ou associatifs : un exemplaire de consultation du livre vous est offert.
+Pour aller plus loin
+Dossier — textes publiés
+Intelligence artificielle et société : coûts, savoir et pouvoir
+Toutes les ressources : données, dossiers et repères →
+Transmettre
+WhatsApp
+Bluesky
+LinkedIn
+X
+E-mail
+Copier le lien

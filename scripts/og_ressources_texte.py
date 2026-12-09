@@ -202,11 +202,20 @@ def cartes() -> list:
          "Texte intégral de l’escale 136 de L’Odyssée des idées.", "hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere",
          frise([("1851", "Napoléon le Petit"), ("1855", "Guernesey"), ("1862", "Les Misérables")]),
          ["1851", "Napoléon le Petit", "1855", "Guernesey", "1862", "Les Misérables"], "Stéphane Lalut"),
+        ("lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir", False, "og-texte-esprit-corps.jpg", ["L’esprit, puis le corps :", "le numérique apprend", "à parler, puis à agir"],
+         "Texte intégral de l’escale 250 de L’Odyssée des idées.", "lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir",
+         frise([("1920", "Čapek"), ("1950", "Turing"), ("2022", "ChatGPT")]),
+         ["1920", "Čapek", "1950", "Turing", "2022", "ChatGPT"], "Stéphane Lalut"),
     ]
 
 
 def main() -> int:
     seule = sys.argv[1] if len(sys.argv) > 1 else None  # une seule carte : son nom de fichier (les autres restent intactes)
+    noms = [c[2] for c in cartes()]  # deux entrées pour un même fichier : la seconde efface la carte de la première, sans erreur
+    doublons = sorted({x for x in noms if noms.count(x) > 1})  # (09/12/2026 : l'escale 250 avait écrasé la carte du dossier IA)
+    if doublons:
+        print("ARRET : plusieurs pages ecriraient la meme carte : " + ", ".join(doublons))
+        return 1
     for page, en, nom, titre, accroche, url, dessin, libelles, *signe in cartes():
         if seule and nom != seule:
             continue

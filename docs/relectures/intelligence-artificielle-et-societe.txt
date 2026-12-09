@@ -1,4 +1,4 @@
-# relu le 2026-12-05 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte 951fa95dc64fa0c5 (352 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte f755520100149075 (352 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Intelligence artificielle et société : coûts, savoir et pouvoir
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -261,7 +261,7 @@ Le nom même, note-t-il, « ne décrit pas un objet : il institue un champ, qui 
 Il relève aussi que le passé y est instruit quand le présent n’est que constaté : le livre analyse « beaucoup moins les dispositifs, les travailleurs et les choix qui fabriquent aujourd’hui son évidence ».
 Sa conclusion : « les ancêtres ne sont pas trouvés, ils sont institués ».
 La dernière escale de L’Odyssée des idées (escale 250, p.
-667-668) arrive au même constat en examinant un à un les penseurs dont on fait les ancêtres de la machine pensante : la filiation Descartes, Spinoza, Newton, Leibniz « est une reconstruction, et aucun d’eux n’avait notre projet » ; « la postérité les a enrôlés dans une histoire qu’ils n’avaient pas écrite ».
+667-670), qui se lit en accès libre, arrive au même constat en examinant un à un les penseurs dont on fait les ancêtres de la machine pensante : la filiation Descartes, Spinoza, Newton, Leibniz « est une reconstruction, et aucun d’eux n’avait notre projet » ; « la postérité les a enrôlés dans une histoire qu’ils n’avaient pas écrite ».
 L’escale consacrée à Turing (escale 191, p.
 526-527) part de sa conférence du 20 février 1947 devant la London Mathematical Society : refusant à la machine intelligente le privilège de l’infaillibilité, il y plaçait l’erreur au cœur de l’intelligence.
 Ce que sont ces textes
