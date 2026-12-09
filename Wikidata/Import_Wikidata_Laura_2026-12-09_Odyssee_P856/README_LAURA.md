@@ -1,14 +1,17 @@
 # Wikidata — *L'Odyssée des idées* reliée à sa fiche du site (2026-12-09)
 
-**Pour Laura** : une seule commande. Ouvrir `deeplink.txt` et copier le lien depuis le fichier lui-même (jamais depuis
+**Pour Laura** : un seul lien, **`deeplink_complet.txt`** (les deux lots ci-dessous, l'option *Dette publique* ayant
+reçu l'accord de l'auteur le 09/12/2026 : « oui pour Dette »). Copier le lien depuis le fichier lui-même (jamais depuis
 une copie collée dans une conversation : le 20/11, des adresses ont été coupées par une espace), vérifier d'être
-connectée au compte habituel, puis **« Run »**. *(Repli : coller `lot.txt` en mode Import.)* Prévenir Stéphane ensuite :
-rien à renvoyer, le QID ne change pas. **Ne pas lancer** `deeplink_optionnel_dette_P407.txt` sans l'accord écrit de
-l'auteur.
+connectée au compte habituel, puis **« Run »** (pas « Run in background » : retrait puis recréation sur un même item,
+qui ne doit pas s'écrire en parallèle). *(Repli : coller `lot_complet.txt` en mode Import.)* Prévenir Stéphane
+ensuite : rien à renvoyer, les QID ne changent pas. `deeplink.txt` et `deeplink_optionnel_dette_P407.txt` restent les
+deux lots d'origine : ne pas les lancer en plus.
 
-| Item | Œuvre | Ajout |
+| Item | Œuvre | Changement |
 |---|---|---|
-| **Q138911733** | *L'Odyssée des idées* | site officiel (P856) `https://stephane-lalut.com/livres/lodyssee-des-idees/`, langue (P407) français (Q150) |
+| **Q138911733** | *L'Odyssée des idées* | ajout : site officiel (P856) `https://stephane-lalut.com/livres/lodyssee-des-idees/`, langue (P407) français (Q150) |
+| **Q138910896** | *Dette publique : qui paie vraiment ?* | P856 `https://stephane-lalut.com/livres/dette-publique-qui-paie-vraiment/` : langue français seul (au lieu de français et anglais britannique), référence existante gardée |
 
 ## Pourquoi
 
@@ -30,13 +33,17 @@ Lots lus sans écriture par l'API d'import de QuickStatements le 09/12 : princip
 (déclaration, qualificatif) ; option `status: OK`, 4 commandes. Relecture avant le lot : `python lire_item.py` sort 1
 (P856 absent).
 
-## Option, sur accord de l'auteur seulement
+## Dette publique : option acceptée par l'auteur (09/12/2026, « oui pour Dette »)
 
-`deeplink_optionnel_dette_P407.txt` (`lot_optionnel_dette_P407.txt`) : la déclaration P856 de *Dette publique*
-(Q138910896) est qualifiée « français » **et « anglais britannique »** (Q7979), alors que la fiche n'existe qu'en
-français. C'est le défaut corrigé le 02/12 sur l'item de l'auteur, et la même forme de correction : retrait, puis
-recréation avec la seule langue française et sa référence existante (`https://stephane-lalut.com/a-propos/`).
+`lot_optionnel_dette_P407.txt` : la déclaration P856 de *Dette publique* (Q138910896) est qualifiée « français » **et
+« anglais britannique »** (Q7979), alors que la fiche n'existe qu'en français. C'est le défaut corrigé le 02/12 sur
+l'item de l'auteur, et la même forme de correction : retrait, puis recréation avec la seule langue française et sa
+référence existante (`https://stephane-lalut.com/a-propos/`). Réuni au lot principal dans `lot_complet.txt` (3 lignes),
+lu sans écriture par QuickStatements le 09/12 : `status: OK`, 6 commandes (déclaration et qualificatif de *L'Odyssée* ;
+retrait, déclaration, qualificatif et référence de *Dette publique*). Relecture avant le lot : sortie 1 (*L'Odyssée* :
+0 déclaration ; *Dette publique* : langues Q150 et Q7979).
 
 ## Après exécution
 
-`python lire_item.py` (sortie 0 attendue) ; consigner ici la révision ; `python scripts/check-wikidata-registre.py`.
+`python lire_item.py` (sortie 0 attendue : les deux items) ; consigner ici la révision ;
+`python scripts/check-wikidata-registre.py`.
