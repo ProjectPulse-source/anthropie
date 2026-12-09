@@ -85,3 +85,6 @@
 @media print {
   .escale-libre a, .escale-meta a { text-decoration: none; }
 }
+
+// Exposant sans écarter l'interligne (09/12/2026 : « Napoléon Ier » de l'escale 136 agrandissait sa ligne ; même règle que le livre)
+.escale-texte sup { font-size: .68em; line-height: 0; vertical-align: super; }
