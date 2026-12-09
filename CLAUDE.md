@@ -360,6 +360,10 @@ déclare désormais sa `refonte`**, contrôle bloquant de `check-ressource-model
 | Alerte sans bloquer | phrase servie de forme nouvelle, absente de l'instantané relu → issue « Relecture ciblée : <page> » (tâche `relecture` de `hugo.yml`, une issue par page, mise à jour et non doublée ; décision de l'auteur du 11/10) ; depuis le 30/11/2026, une valeur ou une date seule changée dans une tournure relue n'ouvre rien, et une même tournure nouvelle sur plusieurs pages ouvre une seule issue « Relecture ciblée (commune) », attestée par `--instantane-commune` ; `smoke-production` après déploiement |
 | Discipline de session (tracée) | protocole du type, panel, contre-expertises, relecture phrase à phrase, recette 320-1280, gate éditorial, attestation de la version servie : chacune écrite « fait » ou « non fait (motif) » dans la section « Étapes » de la fiche de conception, que la règle 12 exige |
 
+**Balisage visible du site construit** (09/12/2026, bloquant en CI, témoin d'abord) : `scripts/controle_balisage_visible.py
+public` — balises, entités, Markdown et shortcodes restés en texte dans le texte visible, le titre, les méta-descriptions,
+le JSON-LD et les PDF publics. Protocole complet, toutes publications : `D:\PRO\00_PILOTAGE\PROTOCOLE_QUALITE_PUBLICATION.md`.
+
 Les trois contrôles du build se lancent aussi en local, sur un build : `python scripts/check-rendu-ressources.py <build>
 [--detail]`, `python scripts/check-relecture.py <build> --strict`, chacun avec `--temoin` (témoin positif).
 **Après chaque relecture d'une page refondue**, refaire son instantané : `check-relecture.py <build> --instantane
