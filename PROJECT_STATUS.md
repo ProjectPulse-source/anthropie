@@ -1,5 +1,25 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-09 — Escales : collection close à six, toutes en ligne ; page anglaise des livres ; Wikidata ; indexation
+
+- **Six escales de *L'Odyssée des idées* en accès libre** (58 Gutenberg, 136 Hugo, 141 Flaubert, 170 Bloch et Febvre,
+  233 biodiversité, 250 numérique et IA), toutes construites sur le modèle de la section « Escales » de `CLAUDE.md`,
+  publiées sur « pousse » et attestées sur la version servie ; collection close à six (décision de l'auteur, 09/12).
+  Dernière : escale 250 (`2123ad96`), carte `og-texte-esprit-corps.jpg` ; `og_ressources_texte.py` refuse désormais que
+  deux pages écrivent la même carte. PDF des escales régénérés après correction de `generer_extrait.py` (espace fine
+  insécable, exposants, police de secours).
+- **Portée du modèle** : tout extrait des livres de l'auteur (`CLAUDE.md`, section « Escales », point 8 ; `4f5bfd42`).
+- **`/en/books/`** : « in French » au titre des cinq livres sans édition anglaise, lien en `hreflang="fr"`
+  (`partials/livre-porte.html`, `.livre-porte__langue` ; `f1bfb4af`) ; la citation de *Promesses* repoussait la mention
+  du prix hors de vue du titre. Audit des liens 0, rendus 320, 390 et 1 280 px sans débordement ; publié (`93a833cb`) et
+  attesté sur la version servie, `/livres/` inchangée. `llms.txt` : ligne de l'escale 250.
+- **Wikidata** : *L'Odyssée* était le seul livre sans lien vers sa fiche du site (P856 sur les cinq autres et sur
+  l'édition anglaise d'ANTHROPIE) ; navette `Wikidata/Import_Wikidata_Laura_2026-12-09_Odyssee_P856/`, en attente
+  d'exécution ; option sur accord de l'auteur : la P856 de *Dette publique* est qualifiée aussi « anglais britannique ».
+- **Indexation Google** (relevé du 09/12, `D:\PRO\06_PROMOTION\ESCALES_ACCES_LIBRE_2026-12-08\INDEXATION\`) : les six
+  escales et leurs PDF inconnus de Google, plan du site français lu le 05/12. Demandes d'indexation mandatées par
+  l'auteur, en attente de la reconnexion du compte propriétaire dans Chrome ; relevé suivant au J+7 (15-16/12).
+
 ## 2026-12-08 — Escale 141 en accès libre : « Flaubert : le pourfendeur des idées reçues » (page pilote, PDF public)
 
 - **Forme publiée (formule C)** : feuille blanche avec ombre très douce, colonne de lecture (67 caractères par ligne au
