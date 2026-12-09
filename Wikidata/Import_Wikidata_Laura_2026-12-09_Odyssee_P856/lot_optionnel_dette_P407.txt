@@ -1,0 +1,2 @@
+-Q138910896|P856|"https://stephane-lalut.com/livres/dette-publique-qui-paie-vraiment/"
+Q138910896|P856|"https://stephane-lalut.com/livres/dette-publique-qui-paie-vraiment/"|P407|Q150|S854|"https://stephane-lalut.com/a-propos/"
