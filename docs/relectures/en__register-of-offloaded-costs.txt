@@ -1,6 +1,7 @@
-# relu le 2026-11-29 ; texte servi de /en/register-of-offloaded-costs/ ; empreinte 2161d099d45e62d5 (1612 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /en/register-of-offloaded-costs/ ; empreinte f3cc4f39761a159e (1612 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 The Register of Offloaded Costs
+By Stéphane Lalut, economist and independent researcher.
 Page updated 16 November 2026
 The Register of Offloaded Costs is the documentary apparatus of the book ANTHROPY – A Big History of Civilization’s Hidden Costs: the book tells deep history in 168 milestones, from the first stone tools (≈ 3.3 million years ago) to contemporary algorithms, and the Register asks each of them the same two questions: what order did this innovation create, and what debt did it displace—toward other places, other times, or other social groups?
 The English version, below, is freely browsable; it holds all 168 milestones of the book.
@@ -458,7 +459,7 @@ Social peace through the distribution of food (panem) and entertainment (circens
 Debt displaced.
 Citizenship atrophied into a passive clientele; the colossal logistical and financial cost of maintaining the grain flows and the games.
 The idea in its history.
-Stop “110 · *Panem et circenses*: nourrir, distraire, et faire de la mort un spectacle” in L’Odyssée des idées (in French).
+Stop “110 · Panem et circenses: nourrir, distraire, et faire de la mort un spectacle” in L’Odyssée des idées (in French).
 Political · Social · Cognitive
 Anthropy, pp.
 177–179
@@ -1610,4 +1611,3 @@ X
 Email
 Copy link
 ANTHROPY – A Big History of Civilization's Hidden Costs
-By Stéphane Lalut, economist and independent researcher.

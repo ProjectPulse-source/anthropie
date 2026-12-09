@@ -63,6 +63,14 @@ jobs:
       # ceux du dépôt, que relisent générateurs et scripts, ne changent pas. Bloquant : un CSV sans page source arrête.
       - name: Provenance des CSV servis (bloquant)
         run: python3 -m pip install --quiet pyyaml && python3 scripts/provenance_csv.py --temoin && python3 scripts/provenance_csv.py public
+      # Balisage visible (protocole qualité du 09/12/2026, porte W3) : texte visible, titre, méta-descriptions et JSON-LD
+      # de chaque page, couche texte des PDF publics, lus sur le site CONSTRUIT. Bloquant, témoin d'abord. Cas fondateurs du
+      # 09/12 : « *Panem et circenses* » affiché, « 2026&nbsp;; » en clair, « L&#39;ouvrage » dans le JSON-LD des livres.
+      - name: Balisage visible du site construit (bloquant)
+        run: |
+          python3 -m pip install --quiet pypdfium2 reportlab
+          python3 scripts/controle_balisage_visible.py --temoin
+          python3 scripts/controle_balisage_visible.py public
       # Porte deterministe (2026-09-02) : un depot incoherent ne se deploie pas. Trois controles
       # hors reseau, quelques secondes : compteurs de corpus, parite registre <-> fiches
       # (livres, AWP, articles), encodage console des scripts. Les controles reseau (Wikidata,

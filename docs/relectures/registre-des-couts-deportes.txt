@@ -1,6 +1,7 @@
-# relu le 2026-11-29 ; texte servi de /registre-des-couts-deportes/ ; empreinte 9d1fe9a09a94eabc (1626 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /registre-des-couts-deportes/ ; empreinte 827035888274088c (1626 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Le Registre des coûts déportés
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Page mise à jour le 16 novembre 2026
 Le Registre des coûts déportés est l’appareil documentaire du livre ANTHROPIE – Ordre ici.
 Dette ailleurs (2025) : le livre raconte l’histoire longue en 168 jalons, des premiers outils de pierre (≈ −3,3 millions d’années) aux algorithmes contemporains, et le Registre pose à chacun les deux mêmes questions : quel ordre cette innovation a-t-elle créé, et quelle dette a-t-elle déportée — vers d’autres lieux, d’autres temps ou d’autres groupes sociaux ?
@@ -460,7 +461,7 @@ Paix sociale par la distribution de nourriture (panem) et de divertissement (cir
 Dette déportée.
 Atrophie de la citoyenneté, transformée en clientèle passive ; coût logistique et financier colossal pour maintenir les flux de blé et les jeux.
 L’idée dans son histoire.
-Escale « 110 · *Panem et circenses* : nourrir, distraire, et faire de la mort un spectacle » de L’Odyssée des idées.
+Escale « 110 · Panem et circenses : nourrir, distraire, et faire de la mort un spectacle » de L’Odyssée des idées.
 Politique · Social · Cognitif
 Anthropie, p.
 174‑176
@@ -1624,4 +1625,3 @@ ANTHROPIE – Ordre ici.
 Dette ailleurs
 Couverture — ANTHROPIE – Ordre ici.
 Dette ailleurs
-Par Stéphane Lalut, économiste et chercheur indépendant.

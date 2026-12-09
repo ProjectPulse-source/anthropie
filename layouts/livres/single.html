@@ -151,7 +151,7 @@
   "@type" "Book"
   "name" .Title
   "author" (dict "@type" "Person" "@id" site.Data.author.author.canonicalProfileUrl "name" site.Data.author.author.name "url" site.Data.author.author.url "sameAs" $authorUrls)
-  "description" (partial "desc-figures.html" (dict "text" .Description "isbn" .Params.isbn))
+  "description" (partial "desc-figures.html" (dict "text" .Description "isbn" .Params.isbn) | htmlUnescape)
   "inLanguage" (cond (eq .Lang "en") "en" "fr")
   "publisher" (dict "@type" "Organization" "name" "Stéphane Lalut")
   "url" .Permalink
