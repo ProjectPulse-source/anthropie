@@ -1,4 +1,4 @@
-# relu le 2026-12-10 ; texte servi de /effet-rebond/ ; empreinte a701fb921daa75b9 (247 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-10 ; texte servi de /effet-rebond/ ; empreinte 81d8da301d76b0d9 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qu’est-ce que l’effet rebond, et quand devient-il un paradoxe de Jevons ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -107,9 +107,9 @@ Schütt et al.
 rebond microéconomique total, direct et indirect, des ménages, mesuré en énergie, après un gain d’efficacité dans l’énergie du logement (cas de référence)
 en moyenne environ 41 à 52 % selon les spécifications
 Brockway et al.
-(2021), revue
+(2021), revue de 33 études
 rebond à l’échelle de l’économie
-pourrait absorber plus de la moitié des économies attendues ; méthodes et mécanismes inclus très divers
+pourrait absorber plus de la moitié des économies attendues ; moyennes données comme un « indicateur grossier » : 58 % pour les 21 études fondées sur des modèles d’équilibre général, 71 % pour les 12 autres ; résultats concordants dans l’ensemble, malgré des méthodes et des mécanismes inclus très divers ; confiance restreinte par la dispersion des estimations et les limites des études
 Stern (2020), synthèse
 rebond à l’échelle de l’économie, dans certaines études récentes d’équilibre général
 environ 100 %, à confirmer ou à réfuter
@@ -122,6 +122,7 @@ Sorrell (2009) juge les éléments en faveur du paradoxe de Jevons « loin d’�
 Stern (2020) relève que simulations et travaux économétriques donnent des résultats contrastés.
 Ces chiffres portent sur l’énergie, non sur les émissions, qui dépendent aussi de la source d’énergie employée.
 Ils ne se lisent pas non plus de la même façon selon qu’une étude considère un gain d’efficacité exogène et sans coût ou les effets d’une politique d’efficacité particulière : cette distinction conduit à des conséquences très différentes pour le bien-être et pour l’action publique (Gillingham, Rapson et Wagner, 2016).
+Plus de 70 % des études recensées par Brockway et ses coauteurs simulent le premier cas : une hausse ponctuelle et sans coût de la productivité de l’énergie.
 En somme, la recherche citée documente des mécanismes qui réduisent les économies attendues d’un gain d’efficacité énergétique ; leur ampleur nette reste discutée, surtout à l’échelle d’une économie entière, et dépend du service considéré, des mécanismes pris en compte et de la méthode d’estimation.
 Effet rebond, paradoxe de Jevons, découplage : quelles différences ?
 Notion

@@ -1,4 +1,4 @@
-# relu le 2026-12-10 ; texte servi de /en/rebound-effect/ ; empreinte 762ab3632377afa0 (247 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-10 ; texte servi de /en/rebound-effect/ ; empreinte 2513f1d5eab9cc34 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What is the rebound effect, and when does it become a Jevons paradox?
 By Stéphane Lalut, economist and independent researcher.
@@ -109,9 +109,9 @@ Schütt et al.
 total (direct and indirect) microeconomic rebound, households, measured in energy, after an efficiency improvement in residential energy use (reference case)
 “on average, about 41%–52%” across specifications
 Brockway et al.
-(2021), review
+(2021), review of 33 studies
 economy-wide rebound
-“may erode more than half of the expected energy savings”; very diverse methods and mechanisms
+“may erode more than half of the expected energy savings”; means given as a “crude indicator”: 58% for the 21 studies based on general equilibrium models, 71% for the other 12; results “broadly consistent” despite very diverse methods and mechanisms; confidence restricted by the wide range of estimates and the limitations of the studies
 Stern (2020), synthesis
 economy-wide rebound, in some recent general equilibrium studies
 “around 100%”, to be confirmed or refuted
@@ -124,6 +124,7 @@ Sorrell (2009) finds the evidence for Jevons’ Paradox “far from conclusive�
 Stern (2020) observes that simulations and econometric research have produced mixed results.
 These figures concern energy, not emissions, which also depend on the energy source used.
 Nor do they read the same way depending on whether a study considers a costless exogenous efficiency gain or the effects of a specific efficiency policy: a distinction that leads to very different welfare and policy implications (Gillingham, Rapson and Wagner, 2016).
+More than 70% of the studies reviewed by Brockway and co-authors simulate the first case: “a costless, one-off increase in the productivity of energy inputs”.
 In short, the research cited documents mechanisms that reduce the savings expected from an energy-efficiency gain; their net size remains debated, especially across a whole economy, and depends on the service considered, the mechanisms taken into account and the estimation method.
 Rebound effect, Jevons paradox, decoupling: what are the differences?
 Notion

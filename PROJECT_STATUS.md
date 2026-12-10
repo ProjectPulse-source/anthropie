@@ -135,6 +135,13 @@
   ou à réfuter », revue de 2016 datée, cas de référence de Schütt et al.) ; ce qu'ont obtenu les programmes d'efficacité
   (Saunders et al., 2021) ; lecture anthropique attribuée à l'auteur ; glossaire (« Effet Jevons ») aligné. Contrôles à
   0, relecture et instantanés, recette 320-1 600 px, premier écran retesté.
+- **Lectures intégrales, propositions 1 et 2 appliquées** (l'auteur : « applique 1 et 2 ») : Brockway et al. (2021) lu
+  dans sa version publiée (`D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\effet-rebond-1012\
+  LECTURES_INTEGRALES.md`). Ligne du tableau : revue de 33 études, moyennes de 58 % (21 études d'équilibre général) et
+  71 % (12 autres) données comme un « indicateur grossier », résultats concordants dans l'ensemble, confiance restreinte
+  par la dispersion des estimations et les limites des études ; après la phrase sur le gain exogène et sans coût, plus
+  de 70 % des études recensées simulent ce cas. FR et EN. Contrôles à 0, relecture et instantanés, recette 320-1 600 px.
+  Propositions 3 à 5 : après lecture de la version publiée de Gillingham et al. (2016).
 - **Wikidata** (dossier `Wikidata/Import_Wikidata_Laura_2026-12-09_Odyssee_P856/`) : lot exécuté par Laura le 10/12 ;
   *L'Odyssée des idées* reliée à sa fiche (P856), langue de la P856 de *Dette publique* ramenée au français ; relu par
   l'API (sortie 0), parité registre OK (`8b023ef7`).
