@@ -2,7 +2,7 @@
 title: "Biodiversité : protéger le vivant, fabriquer le doute"
 surtitre: "L'Odyssée des idées · escale 233 · 1992"
 description: "Texte intégral, en accès libre, de l'escale 233 de L'Odyssée des idées (Stéphane Lalut) : la Convention de Rio sur la diversité biologique (1992), Commoner, le Club de Rome et la fabrique du doute."
-chapo: "En juin 1992, à Rio, la Convention sur la diversité biologique fait entrer le vivant dans le droit, vingt ans après les premières alertes de Commoner et du Club de Rome. Cette escale de L'Odyssée des idées suit ce qui sépare la preuve de l'acte : la façon dont on fabrique le doute, des limites de la croissance aux néonicotinoïdes."
+chapo: "En juin 1992, à Rio, la Convention sur la diversité biologique est ouverte à la signature : le vivant entre dans le droit comme une richesse à garder, à employer sans l'épuiser, à partager, vingt ans après les premières alertes de Commoner et du Club de Rome. Cette escale de L'Odyssée des idées suit ce qui sépare la preuve de l'acte : la façon dont on fabrique le doute, des limites de la croissance aux néonicotinoïdes."
 date: 2026-12-08T19:00:00+01:00  # heure de Paris
 og_title: "Biodiversité : protéger le vivant, fabriquer le doute — S. Lalut"
 og_image: "images/og-texte-biodiversite.jpg"
