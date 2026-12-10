@@ -56,6 +56,15 @@
   à 96 ; une reprise consignée pour ce visiteur ; page rouverte à son retour (six boutons, « Le délai de deux heures
   est passé… »). Deux autres attributions réelles du 10/12 sur la page de démonstration, non acceptées, ont été
   reprises de même, deux heures après leur relevé.
+- **Veille extérieure, à constater** (10/12, 15 h) : planifiée chaque heure, elle n'est pas encore partie d'elle-même,
+  huit heures après sa mise en ligne (seuls ses deux lancements à la main ont eu lieu, conformes). GitHub lance les
+  tâches planifiées de ce dépôt en retard : de 1 h 30 à 21 h 30, le plus souvent 9 à 15 h (deux tâches quotidiennes,
+  18 départs du 30/11 au 09/12), sans les perdre. Si ce retard est le seul obstacle, elle partira dans la soirée du
+  10/12, puis à peu près chaque heure, en lisant l'état du moment. Contrôle :
+  `gh run list --workflow guichet-veille.yml --event schedule --limit 5`. Sans départ le 11/12 : lui donner d'autres
+  déclencheurs (`push`, `workflow_run`), ou la faire lancer par la minuterie du Worker (jeton GitHub à poser par
+  l'auteur). D'ici là, un poste éteint ne serait signalé par rien ; une synchronisation en échec, poste allumé,
+  l'est par le courriel du cerveau local.
 - **Deux demandes de l'auteur, le 10/12** : (a) *le lecteur dont le lien a été repris peut rechoisir* — le guichet
   tient désormais la mémoire des lecteurs (table `visitors` de l'étagère : livre accepté, nombre de reprises) ; Worker
   redéployé le 10/12 à 06 h 15 et vérifié en ligne ; la page, au retour, redevient celle d'une première visite quand le
