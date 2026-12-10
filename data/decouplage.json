@@ -1,5 +1,5 @@
 {
- "releve_le": "2026-11-25",
+ "releve_le": "2026-12-10",
  "_licence": "CC BY 4.0 — calcul Stéphane Lalut ; source EIA (domaine public)",
  "meta": {
   "page": "https://stephane-lalut.com/decouplage-energie-croissance/",
@@ -380,7 +380,7 @@
   "ue27_baisse_depuis_2000_pct": {
    "EIA": -17.925168,
    "EI": -17.179476,
-   "Eurostat": -14.513854
+   "Eurostat": -14.969474
   }
  },
  "affichage": {
@@ -427,7 +427,7 @@
   "es_eia_pct": "18",
   "es_ei_pct": "17",
   "es_es_pct": "15",
-  "es_ej": "50",
+  "es_ej": "40",
   "btu_sol": "3 460",
   "ei_publie": "592,18",
   "an_ei_publie": "2024",
@@ -524,7 +524,7 @@
   "es_eia_pct": "18",
   "es_ei_pct": "17",
   "es_es_pct": "15",
-  "es_ej": "50",
+  "es_ej": "40",
   "btu_sol": "3,460",
   "ei_publie": "592.18",
   "an_ei_publie": "2024",
