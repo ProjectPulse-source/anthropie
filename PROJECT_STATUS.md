@@ -51,7 +51,11 @@
   guichet (`RESERVATION_TTL_HOURS`) ; le banc compare la page au guichet (26 situations, huit mutations vues).
 - **Incitation publiée le 10/12** (`ede6580e`, déploiement 48475712468), attestée sur trois pages. **Essai réel**
   autorisé par l'auteur, sur la page de démonstration : attribution réelle, « réservé jusqu'à 7 h 58 » au clic et au
-  retour, même lien rendu, compteur 96 → 95 ; Amazon non chargé, livre non accepté (reprise attendue deux heures après).
+  retour, même lien rendu, compteur 96 → 95 ; Amazon non chargé, livre non accepté. **Reprise constatée** à la passe
+  de 08 h 09, 2 h 11 après le clic : lien de retour en stock, au dernier rang de l'ordre de service ; compteur revenu
+  à 96 ; une reprise consignée pour ce visiteur ; page rouverte à son retour (six boutons, « Le délai de deux heures
+  est passé… »). Deux autres attributions réelles du 10/12 sur la page de démonstration, non acceptées, ont été
+  reprises de même, deux heures après leur relevé.
 - **Deux demandes de l'auteur, le 10/12** : (a) *le lecteur dont le lien a été repris peut rechoisir* — le guichet
   tient désormais la mémoire des lecteurs (table `visitors` de l'étagère : livre accepté, nombre de reprises) ; Worker
   redéployé le 10/12 à 06 h 15 et vérifié en ligne ; la page, au retour, redevient celle d'une première visite quand le
