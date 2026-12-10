@@ -1,5 +1,24 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-10 — Effet rebond : page refondue après audit et vérification contradictoire (titre B de l'auteur)
+
+- **`/effet-rebond/` et `/en/rebound-effect/`** refondues sur décision de l'auteur (« B + applique et pousse ») après
+  l'audit du 10/12 (`D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\effet-rebond-1012\AUDIT.md`) et
+  l'arbitrage de sa vérification contradictoire (`D:\PRO\.claude\external-audits\ARBITRATIONS\
+  ENTRANTE_2026-12-10_ARBITRAGE_85220296_arbitrage.md`). Titre : « Qu'est-ce que l'effet rebond, et quand devient-il un
+  paradoxe de Jevons ? » ; adresses, ancres publiées et `hreflang` inchangés.
+- **Ajouts** : « Comment mesure-t-on le rebond ? » (formule, exemple fictif en tableau) ; « Quelle est l'ampleur du
+  rebond ? » (estimations par périmètre : Sorrell et al. 2009, Schütt et al. 2025, Brockway et al. 2021, Stern 2020,
+  Gillingham et al. 2016, résumés lus, Schütt par la page publique rendue après refus des scripts) ; « Effet rebond,
+  paradoxe de Jevons, découplage : quelles différences ? » (Fressoz y passe) ; « Sources » avec DOI vérifiés (Crossref).
+  **Corrections** : causalité de la machine à vapeur attribuée à Jevons ; « scénarios sérieux » remplacé par la
+  distinction du GIEC (ch. 5) ; « omettent encore souvent » remplacé par Brockway et al. ; exemple du temps de transport
+  retiré (notice de Marchetti 1994 sans l'énoncé) ; *backfire* nommé ; rebond de la sobriété (Schütt et al.).
+- **Contrôles** : `check-all --ci` à 0 ; build et `typo_build` ; balisage visible sain (228 fichiers) ; liens 0 ; dates
+  concordantes ; rendu des ressources ; relecture phrase à phrase FR et EN du texte servi, `ressource.refonte` posé et
+  instantanés (`docs/relectures/`) ; LanguageTool sans défaut bloquant ; recette 320 à 1 600 px FR et EN, tableaux
+  rendus en cartes au téléphone. Jugement externe à l'aveugle de la page : après publication, sur décision de l'auteur.
+
 ## 2026-12-09 — Escales : collection close à six, toutes en ligne ; page anglaise des livres ; Wikidata ; indexation
 
 - **Six escales de *L'Odyssée des idées* en accès libre** (58 Gutenberg, 136 Hugo, 141 Flaubert, 170 Bloch et Febvre,

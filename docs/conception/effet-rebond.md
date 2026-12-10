@@ -105,3 +105,16 @@ moteurs de réponse) ; état initial à relever au relevé J+60 déjà prévu po
 - Audit : fait le 10/12/2026 (`06_PROMOTION/INTELLIGIBILITE_RESSOURCES_2026-11-11/LOTS/effet-rebond-1012/AUDIT.md`) : demande de la Search Console sur trois mois, page confrontée à la littérature (deux sources nouvelles lues par EconPapers), écarts de la relecture du 16/11 encore ouverts. Propositions I1 à I10, à la décision de l'auteur ; rien n'est modifié sur la page.
 - Fiche D0 : non faite (motif : elle s'écrit à l'application ; état initial dans l'audit, § 1).
 
+### Application du 10/12/2026 (décision de l'auteur : « B + applique et pousse »)
+
+- Vérification contradictoire de l'audit : arbitrée (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-10_ARBITRAGE_85220296_arbitrage.md`).
+- Titre B de l'auteur : « Qu'est-ce que l'effet rebond, et quand devient-il un paradoxe de Jevons ? » ; adresse et ancres publiées inchangées ; trois sections neuves à ancre figée et une section « Sources ».
+- Sources lues : résumés de Sorrell et al. 2009, Sorrell 2009, Brockway et al. 2021 (archives du 16/11), Gillingham et al. 2016 et Stern 2020 (EconPapers), Schütt et al. 2025 (page publique rendue, scripts refusés) ; GIEC ch. 5 (texte archivé, l. 256-273 et 1380) ; DOI vérifiés (Crossref). Marchetti 1994 : notice sans l'énoncé, exemple retiré.
+- Protocole du type `notion` : fait (définition, origine, frontières avec le découplage et l'addition des énergies, exemple, limite).
+- Relecture phrase à phrase FR et EN du texte servi : faite le 10/12/2026 (six maladresses corrigées) ; LanguageTool : aucun défaut bloquant ; `ressource.refonte` posé ; instantanés `docs/relectures/effet-rebond.txt` et `en__rebound-effect.txt`.
+- Contrôles : `check-all --ci`, build, `typo_build`, balisage visible, liens, dates, rendu : à 0 ; recette 320 à 1 600 px FR et EN : OK.
+- Gate éditorial (jugement, sans note) : exactitude tenu ; clarté tenu ; accroche partiel (le titre porte la question, le premier écran la définition) ; progression tenu ; originalité partiel (synthèse de la littérature par périmètre, aucun résultat propre) ; valeur finale tenu.
+- Panel avant / après : non fait (motif : refonte décidée par l'auteur sur l'audit et sa vérification contradictoire).
+- Jugement externe à l'aveugle de la page : non fait avant publication (motif : publication sur décision de l'auteur ; paquet à préparer après).
+- Fiche D0 : écrite le 10/12/2026 dans `D:\PRO\06_PROMOTION\FEUILLE_DE_ROUTE_GEO_RESSOURCES.md` ; carte des compétences : ligne de l'environnement mise à jour.
+
