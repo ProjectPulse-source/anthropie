@@ -43,6 +43,24 @@
   var QUOTA = "Tous les exemplaires offerts par votre " + ((CADRE && CADRE.dataset.structure) || "comité") + " ont été attribués.";
   var INACTIVE = "Cette offre n'est pas ou plus active.";
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " "); }
+  // Délai de réserve ANNONCÉ au lecteur (auteur, 10/12/2026 : « une fois le lien déclenché, le lecteur est incité à
+  // l'exercer au plus vite » ; un lien non accepté est remis en circulation pour les autres au bout de ce délai).
+  // MÊME VALEUR que RESERVATION_TTL_HOURS de Plateforme_Promotionnelle/app/promo/config.py, et que les « deux heures »
+  // écrites dans les gabarits (offre-culturelle/single.html, ressources-offertes/list.html) : le banc
+  // tests/banc_page/banc_page.py compare la page au guichet.
+  var RESERVE_HEURES = 2;
+  var RESERVE_DUREE = ({ 1: "une heure", 2: "deux heures", 3: "trois heures", 4: "quatre heures" })[RESERVE_HEURES]
+    || (RESERVE_HEURES + " heures");
+  function echeance(depuis) {
+    var d = new Date(depuis + RESERVE_HEURES * 3600000), m = d.getMinutes();
+    return d.getHours() + " h " + (m < 10 ? "0" : "") + m;
+  }
+  // Heure du clic gardée avec le livre choisi (jamais le lien) : elle redonne l'heure limite au retour du lecteur.
+  function claimAt() {
+    try { var c = JSON.parse(localStorage.getItem("ro-claim") || "null"); return c && typeof c.at === "number" ? c.at : 0; }
+    catch (e) { return 0; }
+  }
+  function reserveEnCours(at) { return !!at && Date.now() < at + RESERVE_HEURES * 3600000; }
   // Compteur du comité : « N exemplaires encore disponibles sur M ».
   function showPartner(p) {
     if (!PARTNER || !p) return;
@@ -158,8 +176,8 @@
     books().forEach(function (article) {
       if (article.getAttribute("data-book") !== book) return;
       var msg = article.querySelector(".ressources-assigned-msg");
-      if (msg) msg.textContent = "Votre exemplaire vous a déjà été attribué. "
-        + "Si vous n'avez pas pu utiliser le lien, écrivez-moi : je le remets en circulation.";
+      if (msg) msg.textContent = "Votre exemplaire vous a été réservé " + RESERVE_DUREE + ". S'il n'a pas été accepté dans "
+        + "ce délai, il a été proposé à un autre lecteur ; écrivez-moi, je vous propose une solution.";
     });
   }
   // « Rouvrir le lien » au retour (10/12/2026). Mesure du journal : 33 attributions sur 55 n'étaient pas acceptées
@@ -189,8 +207,11 @@
         var link = article.querySelector(".ressources-assigned-link");
         var msg = article.querySelector(".ressources-assigned-msg");
         if (link) { link.href = j.url; link.hidden = false; }
-        if (msg) msg.textContent = "Votre exemplaire vous attend : rouvrez le lien, connectez-vous sur Amazon.fr "
-          + "et acceptez le livre, sans paiement.";
+        var at = (got === book) ? claimAt() : 0;
+        if (msg) msg.textContent = (reserveEnCours(at)
+          ? "Votre exemplaire vous attend, réservé jusqu'à " + echeance(at) + " : "
+          : "Votre exemplaire vous attend : ")
+          + "rouvrez le lien, connectez-vous sur Amazon.fr et acceptez le livre maintenant, sans paiement.";
       })
       .catch(function () {});
   }
@@ -262,19 +283,27 @@
           // window.open() tardif serait bloqué lui aussi. On ne promet donc pas un
           // onglet qui n'existe pas : le lecteur touche le bouton affiché dans la page.
           if (win) { win.location = res.j.url; }
-          // On ne persiste QUE le livre choisi, jamais l'URL en clair.
-          try { localStorage.setItem("ro-claim", JSON.stringify({ book: got })); } catch (e) {}
+          // On ne persiste QUE le livre choisi et l'heure du clic, jamais l'URL en clair.
+          var fresh = !res.j.already, at = fresh ? Date.now() : (got === book ? claimAt() : 0);
+          try { localStorage.setItem("ro-claim", JSON.stringify(at ? { book: got, at: at } : { book: got })); } catch (e) {}
           applyClaimed({ book: got, url: res.j.url });
           showPartner(res.j.partner);
-          if (!win) {
-            var m = served.querySelector(".ressources-assigned-msg");
-            if (m) m.textContent = "Touchez le bouton ci-dessous pour l'ouvrir sur Amazon.fr.";
-            var l = served.querySelector(".ressources-assigned-link");
+          // Le lecteur est pressé d'accepter (auteur, 10/12/2026) : l'heure limite de sa réserve est dite dès le clic.
+          var m = served.querySelector(".ressources-assigned-msg"), l = served.querySelector(".ressources-assigned-link");
+          var reserve = reserveEnCours(at)
+            ? "Votre exemplaire vous est réservé jusqu'à " + echeance(at) + ". "
+            : "Votre exemplaire vous est réservé " + RESERVE_DUREE + " à compter de son attribution. ";
+          var suite = " Passé ce délai, il est proposé à un autre lecteur.";
+          if (win) {
+            if (m) m.textContent = reserve + "Amazon.fr s'est ouvert dans un nouvel onglet : connectez-vous et acceptez "
+              + "le livre maintenant, sans paiement." + suite;
+          } else {
+            if (m) m.textContent = reserve + "Touchez le bouton ci-dessous et acceptez le livre maintenant sur Amazon.fr, "
+              + "sans paiement." + suite;
             if (l) l.textContent = "Ouvrir mon exemplaire sur Amazon.fr";
           }
-          if (got !== book) toast("Un exemplaire vous avait déjà été attribué : voici de nouveau votre lien.");
-          else toast(win ? "Votre exemplaire Kindle prépayé a été attribué. Amazon.fr s'est ouvert dans un nouvel onglet."
-                    : "Votre exemplaire Kindle prépayé a été attribué. Touchez le bouton pour l'ouvrir.");
+          toast(!fresh ? "Un exemplaire vous avait déjà été attribué : voici de nouveau votre lien."
+            : "Votre exemplaire vous est réservé jusqu'à " + echeance(at) + " : acceptez-le maintenant sur Amazon.fr.");
         } else {
           if (win) win.close();
           var code = res.j && res.j.code;

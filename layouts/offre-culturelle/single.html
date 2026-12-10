@@ -96,7 +96,10 @@
       <ol>
         <li><span class="oc-etapes__n" aria-hidden="true">1</span><span><b>Choisissez un titre</b> parmi les six.</span></li>
         <li><span class="oc-etapes__n" aria-hidden="true">2</span><span><b>Passez la fenêtre des cookies</b>&nbsp;: Amazon.fr s'ouvre sur «&nbsp;Acceptez votre livre prépayé&nbsp;». Accepter ou refuser les cookies ne change rien pour votre livre.</span></li>
-        <li><span class="oc-etapes__n" aria-hidden="true">3</span><span><b>Acceptez le livre</b>&nbsp;: faites défiler jusqu'au bouton jaune, sous la couverture, et connectez-vous si besoin. Il est déjà payé et s'ajoute à votre bibliothèque Kindle.</span></li>
+        {{- /* « Sans attendre » et la réserve de deux heures (auteur, 10/12/2026 : « une fois le lien déclenché, le lecteur est
+               incité à l'exercer au plus vite » ; un lien non accepté est remis en circulation pour les autres). Même
+               délai que RESERVE_HEURES du script du guichet et que RESERVATION_TTL_HOURS du guichet. */}}
+        <li><span class="oc-etapes__n" aria-hidden="true">3</span><span><b>Acceptez le livre sans attendre</b>&nbsp;: faites défiler jusqu'au bouton jaune, sous la couverture, et connectez-vous si besoin. Il est déjà payé et s'ajoute à votre bibliothèque Kindle. Votre exemplaire vous est réservé deux heures&nbsp;; ensuite, il est proposé à un autre lecteur.</span></li>
       </ol>
     </section>
     <h2 class="oc-sec oc-sec--choix" id="oc-livres">Quel livre vous tente&nbsp;?</h2>
@@ -163,8 +166,8 @@
           </div>
           <div class="ressources-book__assigned" hidden>
             <p class="ressources-book__state ressources-book__state--ok">Vous avez choisi ce livre.</p>
-            <p class="ressources-assigned-msg">Votre exemplaire a été attribué. Amazon.fr s'est ouvert dans un nouvel
-            onglet&nbsp;: connectez-vous et acceptez le livre, sans paiement.</p>
+            <p class="ressources-assigned-msg">Votre exemplaire vous est réservé deux heures. Amazon.fr s'est ouvert dans un
+            nouvel onglet&nbsp;: connectez-vous et acceptez le livre maintenant, sans paiement.</p>
             <a class="ressources-btn ressources-btn--outline ressources-assigned-link" href="#" target="_blank" rel="noopener">Rouvrir le lien Amazon.fr</a>
           </div>
         </div>
@@ -218,7 +221,8 @@
       <h2 class="oc-sec">Bon à savoir</h2>
       <ul>
         <li><b>Pour vous et vos proches.</b> L'offre s'adresse aux {{ $public }} de votre {{ $structure }} et à leur famille. Chaque
-        lien est individuel et ne sert qu'une fois&nbsp;: un livre, un lecteur.</li>
+        lien est individuel et ne sert qu'une fois&nbsp;: un livre, un lecteur. Un exemplaire choisi vous est réservé
+        deux heures&nbsp;: s'il n'est pas accepté sur Amazon.fr dans ce délai, il est proposé à un autre lecteur.</li>
         <li><b>Jusqu'au {{ partial "date-affichee.html" (dict "t" (time $fin) "fmt" ":date_long" "en" false) }}</b>, dans la limite des exemplaires offerts. Un titre momentanément
         indisponible pourra être proposé de nouveau après réassort.</li>
         <li><b>Aucune inscription sur ce site</b>&nbsp;; un compte Amazon.fr est nécessaire pour recevoir le livre. Votre

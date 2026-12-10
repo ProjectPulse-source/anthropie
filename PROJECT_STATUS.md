@@ -36,7 +36,20 @@
 - **À la décision de l'auteur**, rien n'étant modifié dans le cerveau local : délai de reprise d'un lien non accepté,
   remise en rayon immédiate du lien repris, alerte quand la synchronisation échoue, stock (243 liens pour 990
   exemplaires promis). Détail chiffré : `D:\PRO\00_PILOTAGE\HANDOFF.md`, entrée du 10/12.
-- **Non publié** : commit local, en attente de « pousse ».
+- **Publié le 10/12** (`9c381f77`, déploiement 48469472051) et attesté : le script servi sur trois pages a
+  l'empreinte du script validé par le banc ; sur cinq pages réelles, arrivée et retour d'un lecteur vérifiés en ligne
+  sans aucun clic (demande de restauration : `gone`, aucune attribution).
+- **Décisions de l'auteur du 10/12, après la mesure** : (1) un lien repris est servi en dernier, après 14 jours de
+  repos, et seulement en dernier recours avant ; (2) **deux heures dans tous les cas** (« le client déclenche un lien
+  mais ne va pas au bout : le lien est remis en circulation rapidement pour les autres ») ; (3) **le lecteur est
+  incité à accepter au plus vite**. Guichet, en service le 10/12 (`Plateforme_Promotionnelle/app`, `5c54725`,
+  `2d45b9e`) : ordre de service, reprise à 2 h aussi pour le second lecteur d'un lien repris (il attendait jusqu'à
+  24 h), retour au rayon dans la passe même. Page : dès le clic, « Votre exemplaire vous est réservé jusqu'à
+  HH h MM … acceptez le livre maintenant … Passé ce délai, il est proposé à un autre lecteur » ; même heure limite
+  au retour du lecteur ; « sans attendre » et la réserve de deux heures dans les étapes et dans « Bon à savoir »
+  (`offre-culturelle/single.html`, `ressources-offertes/list.html`). Le délai se règle en un seul endroit côté
+  guichet (`RESERVATION_TTL_HOURS`) ; le banc compare la page au guichet (26 situations, huit mutations vues).
+- **Incitation non publiée** : commit local, en attente de « pousse ».
 
 ## 2026-12-10 — Dates des pages : le journal ne casse plus le robot des données (workflow dette en échec depuis le 03/12)
 
