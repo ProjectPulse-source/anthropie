@@ -1,9 +1,9 @@
 {
- "releve_le": "2026-11-25",
+ "releve_le": "2026-12-10",
  "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Eurostat, OCDE, FMI, Banque mondiale ; les valeurs du FMI ne sont pas couvertes par la licence CC BY : ce producteur soumet leur réutilisation commerciale à autorisation",
  "meta": {
   "annee": "2025",
-  "releve_le": "2026-11-25",
+  "releve_le": "2026-12-10",
   "page": "https://stephane-lalut.com/dette-publique-comparaison-internationale/",
   "licence": "CC BY 4.0",
   "definitions": {
@@ -391,9 +391,9 @@
    "stock_fin": 46.3,
    "stock_fin_prec": 46.0,
    "var_ratio": 0.242136873206,
-   "stock": 43.0631689912,
+   "stock": 43.0185179185,
    "prix": 2.80008662003,
-   "recettes": 35.0567628933,
+   "recettes": 35.0204134534,
    "charge": 3.43958179127,
    "inflation": 4.7,
    "inflation_fenetres": {
@@ -589,9 +589,9 @@
    "stock_fin": 35.1,
    "stock_fin_prec": 34.0,
    "var_ratio": 1.07763922186,
-   "stock": 32.9735306712,
+   "stock": 32.9405707895,
    "prix": 1.88566164992,
-   "recettes": 47.7670355902,
+   "recettes": 47.7192883272,
    "charge": 1.30167010535,
    "inflation": 5.33333333333,
    "inflation_fenetres": {
@@ -607,21 +607,21 @@
  "statistiques": {
   "charge_stock": {
    "n": 26,
-   "pente": 0.0419115509904,
-   "ordonnee": 1.08392156272,
-   "r2": 0.398104208759
+   "pente": 0.041909177436,
+   "ordonnee": 1.08419529764,
+   "r2": 0.398113892304
   },
-  "spearman_rho": 0.735384615385,
+  "spearman_rho": 0.730598290598,
   "charge_stock_euro": {
    "n": 20,
-   "pente": 0.0461858553539,
-   "ordonnee": 0.224096412019,
-   "r2": 0.818653960193,
+   "pente": 0.0461812062751,
+   "ordonnee": 0.224516369247,
+   "r2": 0.818569216956,
    "stock_min": 22.3494798781,
    "stock_max": 146.144408102
   },
   "prix_moyen_euro": 2.18943666321,
-  "prix_stock_r2_euro": 0.0680805241804,
+  "prix_stock_r2_euro": 0.0680246907535,
   "prix_inflation_euro": {
    "n": 20,
    "pente": 0.0829993428149,
@@ -630,21 +630,21 @@
   },
   "charge_stock_hors": {
    "n": 6,
-   "pente": 0.172618063319,
-   "ordonnee": -2.79520236806,
-   "r2": 0.809075025085,
+   "pente": 0.172609591007,
+   "ordonnee": -2.79387989173,
+   "r2": 0.809443309697,
    "stock_min": 21.4304774407,
    "stock_max": 68.5696935573
   },
   "prix_moyen_hors": 4.12411034328,
-  "prix_stock_r2_hors": 0.528444349104,
+  "prix_stock_r2_hors": 0.52904109672,
   "prix_inflation_hors": {
    "n": 6,
    "pente": 0.520407037352,
    "ordonnee": -0.530641490819,
    "r2": 0.598953019734
   },
-  "prix_stock_r2": 0.00302871421266,
+  "prix_stock_r2": 0.00302622905868,
   "prix_euro_inflation": {
    "n": 26,
    "effet_euro": -1.40446394061,
@@ -653,7 +653,7 @@
   },
   "pente_hors_loo": {
    "min": 0.154531038716,
-   "max": 0.216286754075
+   "max": 0.216160925233
   },
   "robustesse_inflation": [
    {
@@ -1264,7 +1264,7 @@
   "fr_charge": "4,2 %",
   "fr_prix": "1,99 %",
   "r2_charge_stock": "0,40",
-  "spearman": "0,74",
+  "spearman": "0,73",
   "r2_euro": "0,82",
   "r2_hors": "0,81",
   "r2_prix_stock": "0,00",
@@ -1435,7 +1435,7 @@
   "fr_charge": "4.2%",
   "fr_prix": "1.99%",
   "r2_charge_stock": "0.40",
-  "spearman": "0.74",
+  "spearman": "0.73",
   "r2_euro": "0.82",
   "r2_hors": "0.81",
   "r2_prix_stock": "0.00",

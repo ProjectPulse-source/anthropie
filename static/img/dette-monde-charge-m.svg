@@ -25,7 +25,7 @@
 <text x="292.0" y="373.0" font-size="13.5" fill="#6f6c66" text-anchor="end">160 %</text>
 <line x1="139.0" y1="291.3" x2="148.0" y2="150.9" stroke="#898781" stroke-width="1.5" stroke-dasharray="3 3"/>
 <line x1="75.2" y1="325.1" x2="270.2" y2="193.6" stroke="#184f95" stroke-width="1.2" opacity="0.7"/>
-<line x1="73.8" y1="333.2" x2="148.0" y2="146.1" stroke="#eb6834" stroke-width="1.2" opacity="0.7"/>
+<line x1="73.8" y1="333.2" x2="148.0" y2="146.0" stroke="#eb6834" stroke-width="1.2" opacity="0.7"/>
 <circle cx="198.3" cy="248.2" r="4.2" fill="#184f95" stroke="#fff" stroke-width="1"/>
 <rect x="70.0" y="303.1" width="7.6" height="7.6" fill="#eb6834" stroke="#fff" stroke-width="1"/>
 <rect x="100.3" y="277.5" width="7.6" height="7.6" fill="#eb6834" stroke="#fff" stroke-width="1"/>
@@ -51,7 +51,7 @@
 <circle cx="139.0" cy="291.3" r="4.2" fill="#184f95" stroke="#fff" stroke-width="1"/>
 <circle cx="128.2" cy="271.6" r="4.2" fill="#184f95" stroke="#fff" stroke-width="1"/>
 <circle cx="167.3" cy="284.7" r="4.2" fill="#184f95" stroke="#fff" stroke-width="1"/>
-<rect x="88.2" y="320.3" width="7.6" height="7.6" fill="#eb6834" stroke="#fff" stroke-width="1"/>
+<rect x="88.1" y="320.3" width="7.6" height="7.6" fill="#eb6834" stroke="#fff" stroke-width="1"/>
 <text x="155.0" y="155.9" font-size="13.5" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round" text-anchor="start" aria-hidden="true">Hongrie</text>
 <text x="155.0" y="155.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Hongrie</text>
 <line x1="142.1" y1="295.5" x2="152.1" y2="309.0" stroke="#52514e" stroke-width="1"/>
