@@ -211,6 +211,46 @@ def defauts(html: str):
                 yield lg, nom, s[max(0, m.start() - 40):m.end() + 30].replace("\n", " ")
 
 
+def refus_hors_build(cible: str) -> str | None:
+    """Motif de refus si `cible` n'est pas un site CONSTRUIT, sinon None. Cette passe réécrit les fichiers en place :
+    lancée le 10/12/2026 avec un argument vide (lu « . »), elle a réécrit trente fichiers HTML du dépôt — gabarits
+    (`partial "x"` devenu `partial « x »`), pièces archivées à empreinte, brouillons hors dépôt non récupérables.
+    Un site construit porte index.html et sitemap.xml à sa racine, et ne contient ni dépôt git ni sources Hugo."""
+    if not cible.strip():
+        return "argument vide"
+    build = Path(cible)
+    if not build.is_dir():
+        return f"{cible} n'est pas un dossier"
+    for marque in (".git", "layouts", "content", "hugo.toml", "config"):
+        if (build / marque).exists():
+            return f"{cible} contient « {marque} » : c'est un dépôt de sources, pas un site construit"
+    for requis in ("index.html", "sitemap.xml"):
+        if not (build / requis).is_file():
+            return f"{cible} n'a pas de {requis} à sa racine : ce n'est pas un site construit"
+    # `layouts/` porte lui aussi un index.html et un sitemap.xml : ce sont des GABARITS (essai du 10/12/2026, deux
+    # gabarits réécrits). Une page construite ne contient pas « {{ » et porte la balise du générateur.
+    tete = (build / "index.html").read_text(encoding="utf-8", errors="replace")
+    plan = (build / "sitemap.xml").read_text(encoding="utf-8", errors="replace")
+    if "{{" in tete or "{{" in plan:
+        return f"{cible} porte des gabarits Hugo, pas des pages construites"
+    if not re.search(r'<meta name="?generator"? content="?Hugo', tete):
+        return f"{cible}/index.html n'a pas la balise du générateur Hugo : ce n'est pas un site construit"
+    return None
+
+
+def _temoin_build_accepte() -> bool:
+    """Un site construit minimal (dossier temporaire) est accepté ; le même avec un gabarit à la racine est refusé."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        racine = Path(d)
+        (racine / "index.html").write_text('<html lang=fr><head><meta name=generator content="Hugo 0.147.0"></head></html>',
+                                           encoding="utf-8")
+        (racine / "sitemap.xml").write_text("<sitemapindex></sitemapindex>", encoding="utf-8")
+        accepte = refus_hors_build(d) is None
+        (racine / "sitemap.xml").write_text("{{ range .Pages }}{{ end }}", encoding="utf-8")
+        return accepte and refus_hors_build(d) is not None
+
+
 def temoin(titres: Titres) -> int:
     brut_fr = """<html lang=fr><body><p>Coût : 3 536,1 milliards, soit 5 %, l'an 1 234 ; "oui" ? MaPrimeRénov' Livresque des mots <em>Candide</em></p></body></html>"""
     brut_en = "<html lang=en><body><p>DOI : « yes » 5 % <a>Livresque des mots</a> a rule — look first —, bounded</p></body></html>"
@@ -225,6 +265,11 @@ def temoin(titres: Titres) -> int:
         "zones brutes": transformer(brut_zone, titres) == brut_zone,
         "le controle mord": len(list(defauts(brut_fr))) >= 4 and len(list(defauts(brut_en))) >= 4 and any(n.startswith("virgule") for _, n, _ in defauts(brut_en)),
         "resultat propre": not list(defauts(a)) and not list(defauts(b)),
+        # La passe refuse de réécrire autre chose qu'un site construit (incident du 10/12/2026).
+        "refus hors build": bool(refus_hors_build("")) and bool(refus_hors_build(str(RACINE)))
+        and bool(refus_hors_build(str(RACINE / "layouts"))) and bool(refus_hors_build(str(RACINE / "static")))
+        and bool(refus_hors_build(str(RACINE / "scripts"))) and bool(refus_hors_build(str(RACINE / "docs"))),
+        "build accepte": _temoin_build_accepte(),
     }
     for k, v in essais.items():
         print(f"  {k} : {'ok' if v else 'ECHEC'}")
@@ -240,6 +285,11 @@ def main() -> int:
     if len(cibles) != 1:
         print(__doc__)
         return 2
+    if "--controle" not in a:
+        motif = refus_hors_build(cibles[0])
+        if motif:
+            print(f"typo_build : REFUS, {motif}. Rien n'a été écrit (--controle lit sans écrire).")
+            return 2
     build = Path(cibles[0])
     fichiers = [f for f in build.rglob("*.html") if f.is_file()]
     if not fichiers:

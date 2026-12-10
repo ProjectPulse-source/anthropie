@@ -263,7 +263,26 @@
       .catch(function () {});
   }
 
-  function fetchStock() {
+  // Guichet INJOIGNABLE (10/12/2026) : réseau coupé, réponse illisible, ou domaine du guichet filtré par un réseau
+  // professionnel (administration, entreprise) — situation que rien ne montrait, ni au lecteur ni à l'auteur. Après
+  // un second essai, la page dit quoi faire, et la mesure d'audience compte l'événement (aucune donnée personnelle).
+  var INJOIGNABLE = "Le guichet des exemplaires ne répond pas. Sur un réseau professionnel, il est parfois filtré : "
+    + "réessayez depuis un autre réseau (téléphone, domicile), ou écrivez-moi.";
+  function injoignable() {
+    books().forEach(function (article) {
+      var cta = article.querySelector(".ressources-book__cta");
+      if (cta) cta.disabled = true;
+      setState(article, UNAVAIL);
+    });
+    var etat = document.querySelectorAll('[data-role="offre-etat"]');
+    etat.forEach(function (el) { el.textContent = INJOIGNABLE; el.hidden = false; });
+    if (!etat.length) toast(INJOIGNABLE);
+    try {
+      if (window.goatcounter && window.goatcounter.count)
+        window.goatcounter.count({ path: "guichet-injoignable", title: "Guichet injoignable", event: true });
+    } catch (e) {}
+  }
+  function fetchStock(second) {
     fetch(stockUrl(), { cache: "no-store" })
       .then(function (r) { return r.json(); })
       .then(function (j) {
@@ -284,11 +303,9 @@
         });
       })
       .catch(function () {
-        books().forEach(function (article) {
-          var cta = article.querySelector(".ressources-book__cta");
-          if (cta) cta.disabled = true;
-          setState(article, UNAVAIL);
-        });
+        // Un hoquet n'est pas une panne : second essai avant de conclure.
+        if (!second) { setTimeout(function () { fetchStock(true); }, 2500); return; }
+        injoignable();
       });
   }
 

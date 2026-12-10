@@ -61,7 +61,22 @@
   veille extérieure : `scripts/veille_guichet.py`, lancé chaque heure par `.github/workflows/guichet-veille.yml`, lit
   dans `/stock` l'heure de la dernière synchronisation et ouvre un ticket par anomalie et par jour (témoin : seuil à 0).
   Banc de la page : 32 situations, onze mutations vues. Guichet : `8a72f7b`, 105 tests.
-- **Page « rechoisir » et veille extérieure non publiées** : commit local, en attente de « pousse ».
+- **Page « rechoisir », guichet injoignable et veille extérieure : poussés le 10/12** sur décision de l'auteur (« si tu
+  penses que rechoisir est bon, fais-le »). Ajout du même jour : quand le guichet ne répond pas (réseau coupé, réponse
+  illisible, domaine filtré par un réseau professionnel), la page réessaie une fois, puis dit quoi faire (« réessayez
+  depuis un autre réseau… ou écrivez-moi ») et la mesure d'audience compte l'événement `guichet-injoignable` : la
+  situation n'était visible ni du lecteur ni de l'auteur. Banc : 33 situations, treize mutations. Attestation de la
+  version servie : `D:\PRO\00_PILOTAGE\HANDOFF.md`, entrée du 10/12.
+- **Incident du 10/12, 06 h 34, de la main de l'assistant** : `scripts/typo_build.py`, lancé avec un argument vide (lu
+  « . ») au bout d'une commande dont une étape avait échoué, a réécrit 30 fichiers HTML sous le dépôt, dont deux
+  gabarits (`partial "x"` devenu `partial « x »`) et des pièces archivées à empreinte. Les 20 fichiers suivis (18 ici,
+  2 dans le dépôt du guichet) sont rétablis depuis git, à l'identique. Restent normalisés typographiquement, texte
+  inchangé et sans copie pour les rétablir à l'octet : 6 pages de `public/` (build local périmé, régénérable) et 4
+  fichiers de `reports/` (`awp07/pdf/AWP-07_intermediate.html`, `awp08/pdf/AWP-08_intermediate.html`,
+  `awp08/pdf/V1.1/AWP-08_intermediate.html`, régénérables par leurs scripts de fabrication, et
+  `maquettes-dette-2026-09-20/index.html`). **Garde posée** : `typo_build.py` refuse d'écrire ailleurs que dans un
+  site construit (`refus_hors_build` : ni argument vide, ni dépôt de sources, ni dossier de gabarits ; balise du
+  générateur exigée) ; son témoin est dans `check-all`.
 
 ## 2026-12-10 — Dates des pages : le journal ne casse plus le robot des données (workflow dette en échec depuis le 03/12)
 
