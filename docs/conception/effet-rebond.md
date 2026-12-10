@@ -100,3 +100,8 @@ moteurs de réponse) ; état initial à relever au relevé J+60 déjà prévu po
 - Interventions : spécification rejouable `LOTS/notions-b/specs/effet-rebond.py` ; contrôle de la lettre justifié ligne à ligne.
 - Juge interne à l'aveugle et jugement externe : voir `LOTS/notions-b/LOT.md`. `ressource.refonte` : non posée (relecture phrase à phrase entière et instantané à faire à la publication).
 
+### Audit du 10/12/2026 (demande, littérature, écarts restants ; mode préparer)
+
+- Audit : fait le 10/12/2026 (`06_PROMOTION/INTELLIGIBILITE_RESSOURCES_2026-11-11/LOTS/effet-rebond-1012/AUDIT.md`) : demande de la Search Console sur trois mois, page confrontée à la littérature (deux sources nouvelles lues par EconPapers), écarts de la relecture du 16/11 encore ouverts. Propositions I1 à I10, à la décision de l'auteur ; rien n'est modifié sur la page.
+- Fiche D0 : non faite (motif : elle s'écrit à l'application ; état initial dans l'audit, § 1).
+
