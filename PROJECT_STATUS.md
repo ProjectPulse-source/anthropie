@@ -71,6 +71,14 @@
   concordantes ; rendu des ressources ; relecture phrase à phrase FR et EN du texte servi, `ressource.refonte` posé et
   instantanés (`docs/relectures/`) ; LanguageTool sans défaut bloquant ; recette 320 à 1 600 px FR et EN, tableaux
   rendus en cartes au téléphone. Jugement externe à l'aveugle de la page : après publication, sur décision de l'auteur.
+- **Jugement externe à l'aveugle** : paquet préparé le 10/12 sur les deux versions servies (avant `5330cbe8`, depuis
+  `d6546217`), FR et EN, sous deux lettres tirées au sort (`D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\
+  LOTS\effet-rebond-1012\paquet_externe\`), hors navette ; réponse arbitrée le 10/12 : version en ligne confirmée,
+  corrections FR et EN à appliquer sur décision de l'auteur (`…\LOTS\effet-rebond-1012\CORRECTIONS_APRES_JUGEMENT.md`) ;
+  Schütt et al. (2025) lus en entier : le 41-52 % est un rebond en énergie, pour un cas de référence que la page dira.
+- **Wikidata** (dossier `Wikidata/Import_Wikidata_Laura_2026-12-09_Odyssee_P856/`) : lot exécuté par Laura le 10/12 ;
+  *L'Odyssée des idées* reliée à sa fiche (P856), langue de la P856 de *Dette publique* ramenée au français ; relu par
+  l'API (sortie 0), parité registre OK (`8b023ef7`).
 
 ## 2026-12-09 — Escales : collection close à six, toutes en ligne ; page anglaise des livres ; Wikidata ; indexation
 
