@@ -1,5 +1,14 @@
 # Wikidata — *L'Odyssée des idées* reliée à sa fiche du site (2026-12-09)
 
+> ✅ **EXÉCUTÉ ET RELU le 10/12/2026.** `deeplink_complet.txt` passé par Laura : six modifications, un seul lot
+> QuickStatements (`#temporary_batch_1796871976615`, 10/12/2026 à 03 h 06 UTC), soit les six commandes lues sans
+> écriture le 09/12. *L'Odyssée des idées* (Q138911733) : P856 `…/livres/lodyssee-des-idees/` créée, langue Q150,
+> révision **2580330803**. *Dette publique* (Q138910896) : ancienne P856 retirée puis recréée, langue Q150 seule,
+> référence `https://stephane-lalut.com/a-propos/` gardée, révision **2580330831**. Relecture par l'API
+> (`python lire_item.py`, sortie 0) : une seule P856 par item, langue `['Q150']`. Avant le lot, la même relecture
+> sortait 1. `scripts/check-wikidata-registre.py` : « Parité Wikidata <-> registre. OK » (24 items, 24 QID). Rien à
+> reporter côté site : les QID ne changent pas.
+
 **Pour Laura** : un seul lien, **`deeplink_complet.txt`** (les deux lots ci-dessous, l'option *Dette publique* ayant
 reçu l'accord de l'auteur le 09/12/2026 : « oui pour Dette »). Copier le lien depuis le fichier lui-même (jamais depuis
 une copie collée dans une conversation : le 20/11, des adresses ont été coupées par une espace), vérifier d'être
