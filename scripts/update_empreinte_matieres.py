@@ -15,23 +15,30 @@ Deux comptabilités, même producteur (Eurostat), même unité (milliers de tonn
 Total et minerais métalliques (MF2), la catégorie de la transition (batteries, réseaux).
 
 Fenêtre : de DEPART (2010, première année de la fenêtre de l'étude Insee Analyses n° 126 sur l'empreinte carbone que cite
-la fiche) à la dernière année où les quatre composantes de l'empreinte sont publiées sans imputation (drapeau « i »
-exclu : les années imputées par Eurostat ne fondent aucune phrase).
+la fiche) à la dernière année où les quatre composantes de l'empreinte sont publiées et où l'extraction intérieure et la
+consommation apparente ne sont pas imputées (drapeau « i » : première estimation de l'année la plus récente).
+IMPUTATION (décision de l'auteur, 10/12/2026 : « adopte la nouvelle série ») : depuis sa diffusion du 02/12/2026, qui a
+révisé la série française (empreinte jusqu'à 5,6 %, importations 10,8 %, exportations 14,8 % ; extraction inchangée),
+Eurostat marque « i » TOUTES les valeurs en équivalent matières premières. Elles sont retenues et la fiche le dit ;
+l'ancienne règle (« années imputées exclues ») ne laissait plus aucune année et arrêtait le workflow depuis le 03/12.
 
 TÉMOIN, bloquant : l'identité RMC = extraction intérieure + importations RME - exportations RME, recalculée chaque année
 (total et MF2) depuis les trois composantes publiées, à 0,5 Mt près. Elle ne contrôle que la cohérence du jeu lu, pas le
 modèle d'estimation d'Eurostat (limite écrite dans la fiche).
-GARDES (chaque qualificatif de la fiche) : l'empreinte dépasse la consommation apparente chaque année ; la part couverte
-par les importations nettes reste dans une bande de 6 points au plus jusqu'à l'avant-dernière année (« est restée ») et la
-dernière année est sous la bande (« avant de tomber ») ; aucune hausse de cette part (« rien n'indique un déplacement
-croissant ») ; minerais métalliques : empreinte au moins trois fois la consommation apparente chaque année, extraction
-intérieure sous 1 % (« presque rien n'en est extrait en France »). Test de la fenêtre (30/11/2026) : le rétrécissement de
-l'écart entre les deux comptabilités tenait à la seule année 2023 ; aucune tendance n'est tirée d'une année.
-Vérification contradictoire du 30/11 (D:/CONTRE_EXPERTISE/2026-11-30_AWP04_MATIERES/02_ARBITRAGE_2026-11-30.md) : quatre
-grandes catégories ajoutées au jeu (MF1 à MF4) ; garde « la dernière baisse tient surtout aux combustibles fossiles ». Aucune
-phrase ne dit qu'aucune catégorie ne montre de hausse : le solde net de la biomasse est passé de -30 % à -9 % de son empreinte. Une garde qui tombe arrête tout ; rien n'est écrit.
+GARDES (chaque qualificatif de la fiche) : l'empreinte dépasse la consommation apparente chaque année ; la part de
+l'empreinte couverte par les importations nettes : « son poids a diminué » (dernière année au moins 3 points sous la
+première, ET moyenne des cinq dernières années au moins 2 points sous celle des cinq premières, pour qu'aucune année seule
+ne fasse la baisse), « sans hausse durable » (aucune année plus de 2 points au-dessus de la première) ; « la baisse de ce
+solde tient pour plus de la moitié aux combustibles fossiles » (sur la fenêtre, de même signe) ; minerais métalliques :
+empreinte au moins trois fois la consommation apparente chaque année, extraction intérieure sous 1 % (« presque rien n'en
+est extrait en France ») ; biomasse et minéraux non métalliques : rapport empreinte / consommation apparente à 0,15 de 1
+la dernière année (« proche de 1 ») ; le rapport des combustibles fossiles est lu (jeton), jamais écrit.
+Historique : vérification contradictoire du 30/11 (D:/CONTRE_EXPERTISE/2026-11-30_AWP04_MATIERES/02_ARBITRAGE_2026-11-30.md),
+quatre grandes catégories (MF1 à MF4). Dans la série du 02/12, le solde net de la biomasse reste négatif (-21 % de son
+empreinte en 2010, -19 % en 2024) ; aucune phrase ne dit qu'aucune catégorie ne montre de hausse. Une garde qui tombe
+arrête tout ; rien n'est écrit.
 
-Usage : python scripts/update_empreinte_matieres.py [--check] [--mutation=identite|hausse|bande|ratio|extraction|fossiles]
+Usage : python scripts/update_empreinte_matieres.py [--check] [--mutation=identite|hausse|plafond|ratio|extraction|fossiles|proche1]
 Sorties : data/ et static/empreinte_matieres.json (blocs affichage, affichage_en), static/empreinte_matieres.csv
 """
 from __future__ import annotations
@@ -88,8 +95,13 @@ def calculer() -> dict:
     dmc = {m: lire("env_ac_mfa", "DMC", m) for m in MATIERES}
     if MUTATION == "identite":
         s[("TOTAL", "RMC")][DEPART] = (s[("TOTAL", "RMC")][DEPART][0] + 5000, "")
+    # Imputation (10/12/2026) : depuis la diffusion du 02/12/2026, Eurostat marque « i » (valeur imputée) TOUTE la série
+    # française en équivalent matières premières ; le drapeau dit la nature du modèle, plus une année provisoire. Ces
+    # composantes sont retenues (la fiche le dit) ; l'extraction intérieure et la consommation apparente, comptes
+    # nationaux, restent exclues quand elles sont imputées (première estimation de l'année la plus récente).
     annees = [a for a in range(DEPART, 2100)
-              if all(a in s[k] and s[k][a][1] != "i" for k in s) and all(a in dmc[m] for m in MATIERES)]
+              if all(a in s[k] for k in s) and all(s[(m, "DE")][a][1] != "i" for m in MATIERES)
+              and all(a in dmc[m] and dmc[m][a][1] != "i" for m in MATIERES)]
     if not annees or annees[0] != DEPART or annees != list(range(DEPART, annees[-1] + 1)):
         raise Arret(f"fenêtre incomplète depuis {DEPART} : {annees}")
     fin = annees[-1]
@@ -106,16 +118,19 @@ def calculer() -> dict:
     met_dmc1 = dmc["MF2"][fin][0] / 1000
     met_de1 = mt("MF2", "DE", fin)
     # Part de l'empreinte couverte par les importations nettes (RMC - extraction intérieure), en %, par année.
-    # Test de la fenêtre (30/11/2026) : de 2010 à 2022 elle reste dans une bande étroite ; 2023 seule est plus basse.
-    # La prose ne tire donc aucune tendance de la dernière année : elle donne la bande, puis la dernière valeur à part.
+    # Série du 02/12/2026 : 33,5 % en 2010, entre 32 et 35 % jusqu'en 2018, puis un recul jusqu'à 27,5 % en 2024. La
+    # baisse se juge sur deux critères, pour qu'aucune année seule ne la fasse (l'ancienne série ne baissait qu'en 2023).
     part = {a: (mt("TOTAL", "RMC", a) - mt("TOTAL", "DE", a)) / mt("TOTAL", "RMC", a) * 100 for a in annees}
     if MUTATION == "hausse":
-        part[fin] = max(part.values()) + 3
-    avant = annees[:-1]
-    pmin, pmax = round(min(part[a] for a in avant)), round(max(part[a] for a in avant))
-    pfin, pdep = round(part[fin]), round(part[DEPART])
-    if MUTATION == "bande":
-        pmax = pmin + 9
+        part[fin] = part[DEPART] + 1
+    entre = annees[1:-1]
+    p_max_brut = max(part[a] for a in entre)
+    if MUTATION == "plafond":
+        p_max_brut = part[DEPART] + 4
+    arrondi = lambda x: int(x + 0.5)  # noqa: E731  -- demi vers le haut, valeurs positives
+    pdep, pfin, pmax = arrondi(part[DEPART]), arrondi(part[fin]), arrondi(p_max_brut)
+    moy_debut = sum(part[a] for a in annees[:5]) / 5
+    moy_fin = sum(part[a] for a in annees[-5:]) / 5
     ratios = {a: mt("MF2", "RMC", a) / (dmc["MF2"][a][0] / 1000) for a in annees}
     ratio = ratios[fin]
     rmin, rmax = min(ratios.values()), max(ratios.values())
@@ -128,24 +143,33 @@ def calculer() -> dict:
     for a in annees:
         if not mt("TOTAL", "RMC", a) > dmc["TOTAL"][a][0] / 1000:
             raise Arret(f"garde « l'empreinte dépasse chaque année la consommation apparente » : {a}")
-    if not pmax - pmin <= 6:
-        raise Arret(f"garde « est restée entre {pmin} et {pmax} % » : bande trop large pour « restée »")
-    if not pfin < pmin:
-        raise Arret(f"garde « avant de tomber à » : {fin} {pfin} %, bande {pmin}-{pmax} %")
-    if not (pfin <= pdep and pmax - pdep <= 5):
-        raise Arret(f"garde « rien n'indique un déplacement croissant » : départ {pdep} %, max {pmax} %, fin {pfin} %")
+    if not (part[fin] <= part[DEPART] - 3 and moy_fin <= moy_debut - 2):
+        raise Arret(f"garde « son poids a diminué » : {DEPART} {part[DEPART]:.1f} %, {fin} {part[fin]:.1f} % ; moyennes "
+                    f"des cinq premières et cinq dernières années {moy_debut:.1f} et {moy_fin:.1f} %")
+    if not p_max_brut <= part[DEPART] + 2:
+        raise Arret(f"garde « sans hausse durable » : {p_max_brut:.1f} % entre-temps contre {part[DEPART]:.1f} % en {DEPART}")
     if not rmin >= 3:
         raise Arret(f"garde « plusieurs fois sa consommation apparente » : rapport minimal {rmin:.1f}")
     if not max(dom.values()) < 1:
         raise Arret(f"garde « presque rien n'en est extrait en France » : {max(dom.values()):.2f} %")
-    # « la dernière baisse tient surtout, comptablement, aux combustibles fossiles » : la variation de l'empreinte fossile
-    # entre l'avant-dernière et la dernière année fait plus de la moitié de celle du total, de même signe (baisse).
-    d_tot = mt("TOTAL", "RMC", fin) - mt("TOTAL", "RMC", avant[-1])
-    d_fos = mt("MF4", "RMC", fin) - mt("MF4", "RMC", avant[-1])
+    # « la baisse de ce solde tient pour plus de la moitié, comptablement, aux combustibles fossiles » : sur la fenêtre, la
+    # variation du solde net fossile (importations - exportations, RME) fait plus de la moitié de celle du solde net total,
+    # de même signe (baisse). Série du 02/12/2026 : -53 Mt sur -85 Mt de 2010 à 2024.
+    net = lambda m, a: mt(m, "IMP_RME", a) - mt(m, "EXP_RME", a)  # noqa: E731
+    d_tot = net("TOTAL", fin) - net("TOTAL", DEPART)
+    d_fos = net("MF4", fin) - net("MF4", DEPART)
     if MUTATION == "fossiles":
         d_fos = d_tot * 0.3
     if not (d_tot < 0 and d_fos < 0 and d_fos / d_tot > 0.5):
-        raise Arret(f"garde « la dernière baisse tient surtout aux combustibles fossiles » : total {d_tot:.0f}, fossiles {d_fos:.0f} Mt")
+        raise Arret(f"garde « la baisse de ce solde tient pour plus de la moitié aux combustibles fossiles » : solde net "
+                    f"{d_tot:.0f}, fossiles {d_fos:.0f} Mt")
+    # « proche de 1 pour la biomasse et les minéraux non métalliques » ; le rapport des fossiles est un jeton.
+    proche = {m: mt(m, "RMC", fin) / (dmc[m][fin][0] / 1000) for m in ("MF1", "MF3")}
+    if MUTATION == "proche1":
+        proche["MF1"] = 1.3
+    if not all(abs(r - 1) <= 0.15 for r in proche.values()):
+        raise Arret(f"garde « proche de 1 pour la biomasse et les minéraux non métalliques » : {proche}")
+    fos_ratio = mt("MF4", "RMC", fin) / (dmc["MF4"][fin][0] / 1000)
     serie = []
     for m in MATIERES:
         for a in annees:
@@ -155,20 +179,21 @@ def calculer() -> dict:
     commun = {
         "annee_depart": str(DEPART), "annee": str(fin),
     }
-    commun["annee_avant"] = str(avant[-1])
     aff = dict(commun, rmc_depart=fr(rmc0), rmc=fr(rmc1), dmc_depart=fr(dmc0), dmc=fr(dmc1),
-               part_min=str(pmin), part_max=str(pmax), part=str(pfin),
+               part_depart=str(pdep), part_max=str(pmax), part=str(pfin), fossiles_ratio=fr(fos_ratio, 1),
                metaux_rmc=fr(met_rmc1), metaux_dmc=fr(met_dmc1), metaux_ratio=fr(ratio, 1),
                metaux_ratio_min=fr(rmin, 1), metaux_ratio_max=fr(rmax, 1))
     aff_en = dict(commun, rmc_depart=en(rmc0), rmc=en(rmc1), dmc_depart=en(dmc0), dmc=en(dmc1),
-                  part_min=str(pmin), part_max=str(pmax), part=str(pfin),
+                  part_depart=str(pdep), part_max=str(pmax), part=str(pfin), fossiles_ratio=en(fos_ratio, 1),
                   metaux_rmc=en(met_rmc1), metaux_dmc=en(met_dmc1), metaux_ratio=en(ratio, 1),
                   metaux_ratio_min=en(rmin, 1), metaux_ratio_max=en(rmax, 1))
     return {"meta": {"source": "Eurostat, env_ac_mfa (DMC) et env_ac_rme (RMC et composantes), France, milliers de tonnes",
                      "fenetre": [DEPART, fin], "unite": "kt",
                      "definitions": "DMC : consommation intérieure apparente de matières (échanges au poids des produits). "
                                     "RMC : empreinte matières (échanges en équivalent matières premières, estimation "
-                                    "d'Eurostat). MF2 : minerais métalliques bruts. Années imputées (drapeau i) exclues."},
+                                    "d'Eurostat, imputée par Eurostat sur toute la période depuis sa diffusion du "
+                                    "2 décembre 2026). MF2 : minerais métalliques bruts. Extraction et consommation "
+                                    "apparente imputées (drapeau i, première estimation) exclues."},
             "serie": serie, "affichage": aff, "affichage_en": aff_en}
 
 
@@ -190,7 +215,8 @@ def main() -> int:
         return 1
     a = payload["affichage"]
     print(f"Empreinte {a['annee_depart']}-{a['annee']} : {a['rmc_depart']} -> {a['rmc']} Mt ; DMC {a['dmc_depart']} -> "
-          f"{a['dmc']} Mt ; importations nettes {a['part_min']}-{a['part_max']} % jusqu'en {a['annee_avant']}, "
+          f"{a['dmc']} Mt ; importations nettes {a['part_depart']} % en {a['annee_depart']}, au plus {a['part_max']} % "
+          f"entre-temps, "
           f"{a['part']} % en {a['annee']} ; minerais métalliques : {a['metaux_rmc']} Mt, {a['metaux_ratio']} fois la DMC "
           f"({a['metaux_ratio_min']} à {a['metaux_ratio_max']})")
     if check or MUTATION:

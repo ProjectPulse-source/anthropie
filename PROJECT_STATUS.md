@@ -1,5 +1,21 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-10 — Empreinte matières (AWP-04) : nouvelle série d'Eurostat adoptée (décision de l'auteur)
+
+- **Défaut** : `update_empreinte_matieres.py` s'arrêtait depuis le 03/12 (« fenêtre incomplète ») et le workflow
+  « Données dette (comparaison internationale) » sortait en échec. Eurostat a republié `env_ac_rme` le 02/12/2026 :
+  série France révisée (empreinte 2010-2023 jusqu'à 5,6 %, importations 10,8 %, exportations 14,8 % ; extraction
+  inchangée) et marquée « i » (imputée) sur toutes les valeurs en équivalent matières premières ; la règle « années
+  imputées exclues » ne laissait aucune année.
+- **Décision de l'auteur (10/12)** : adopter la nouvelle série. Règle : composantes RME imputées retenues, la fiche le dit ;
+  extraction et consommation apparente imputées (première estimation) toujours exclues. Fenêtre 2010-2024.
+- **Constats changés** : la part du solde net dans l'empreinte passe de 34 % (2010) à 28 % (2024), au plus 35 %
+  entre-temps (« a diminué », au lieu de « est restée entre… avant de tomber » sur la seule année 2023) ; la baisse du
+  solde net (−85 Mt) tient pour 62 % aux combustibles fossiles sur la fenêtre (la garde sur la dernière année tombait :
+  36 %) ; le rapport empreinte / consommation apparente des fossiles, écrit « 1,5 » sans garde, vaut 1,7 : jeton
+  `fossiles_ratio`. Gardes réécrites, sept mutations vues mordre ; build de la CI et `check-all --ci` à 0 ; phrases
+  servies relues FR et EN ; entrées de journal du 10/12.
+
 ## 2026-12-10 — Offre culturelle : script du guichet corrigé (trois défauts, lien rouvert au retour du lecteur), banc de la page
 
 - **Vérification de robustesse** (demande de l'auteur), sur la page servie, son gabarit, le script, le Worker, le
