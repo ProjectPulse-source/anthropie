@@ -76,6 +76,12 @@
   LOTS\effet-rebond-1012\paquet_externe\`), hors navette ; réponse arbitrée le 10/12 : version en ligne confirmée,
   corrections FR et EN à appliquer sur décision de l'auteur (`…\LOTS\effet-rebond-1012\CORRECTIONS_APRES_JUGEMENT.md`) ;
   Schütt et al. (2025) lus en entier : le 41-52 % est un rebond en énergie, pour un cas de référence que la page dira.
+- **Corrections appliquées** (l'auteur : « oui pour D1 + applique et pousse ») : mécanisme au conditionnel ; paradoxe de
+  Jevons défini par rapport à la consommation qu'il y aurait eu sans le gain ; schéma sans « reprises qui
+  s'additionnent » ; estimations avec les réserves de leurs auteurs (biais de Sorrell et al., « environ », « à confirmer
+  ou à réfuter », revue de 2016 datée, cas de référence de Schütt et al.) ; ce qu'ont obtenu les programmes d'efficacité
+  (Saunders et al., 2021) ; lecture anthropique attribuée à l'auteur ; glossaire (« Effet Jevons ») aligné. Contrôles à
+  0, relecture et instantanés, recette 320-1 600 px, premier écran retesté.
 - **Wikidata** (dossier `Wikidata/Import_Wikidata_Laura_2026-12-09_Odyssee_P856/`) : lot exécuté par Laura le 10/12 ;
   *L'Odyssée des idées* reliée à sa fiche (P856), langue de la P856 de *Dette publique* ramenée au français ; relu par
   l'API (sortie 0), parité registre OK (`8b023ef7`).

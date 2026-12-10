@@ -1,6 +1,6 @@
 ---
 date: 2026-04-02  # premier commit de la page (git log --follow)
-lastmod: 2026-12-02
+lastmod: 2026-12-10
 journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-05, texte: "Correction : l'entrée « Boucle anthropique » donne désormais la définition d'AWP-07 (cinq états, du déplacement à la bifurcation) ; le retour vers la cognition en devient un cas, propre au métaprogramme numérique."}
   - {date: 2026-11-05, texte: "Corrections : effet Jevons (cas extrême de l'effet rebond), effet boomerang (crédit à Ulrich Beck, bilan non affirmé), registres de la dette (un déplacement possible, à établir cas par cas)."}
@@ -8,6 +8,7 @@ journal:  # révisions qui changent la lecture de la page
   - {date: 2026-11-18, texte: "Entrée « Anthropie » alignée sur la définition canonique d'AWP-01 (§ 1.2)."}
   - {date: 2026-11-29, texte: "Entrée « Boucle anthropique » : renvoi à la version 2 d'AWP-07, déposée le 29/11/2026."}
   - {date: 2026-12-02, texte: "Entrée « Transfert anthropique » : les trois dimensions sont créditées à Joan Martinez-Alier (1995, puis avec Martin O'Connor en 1996), l'explicitation des directions de report, reliées aux asymétries de pouvoir, à Wolfgang Sachs (2003) ; entrée « Effet Jevons » alignée sur la version 2 d'AWP-07 (une charge ajoutée, pas forcément un retour)."}
+  - {date: 2026-12-10, texte: "Entrée « Effet Jevons » : le paradoxe défini par rapport à la consommation qu'il y aurait eu sans le gain d'efficacité ; lecture de la version 2 d'AWP-04 (une charge engendrée, non le retour d'un désordre déplacé), celle de mars 2026 datée comme telle ; renvoi au nouveau titre de la page sur l'effet rebond."}
 title: "Glossaire"
 og_title: "Glossaire — les notions, définies et sourcées — S. Lalut"
 description: "Glossaire des termes clés du cadre anthropique."
@@ -127,7 +128,7 @@ L'anthropie repose sur une hypothèse unique — les systèmes sociaux déplacen
 
 <div class="glossaire-entry" id="effet-jevons">
 <dt>Effet Jevons (paradoxe de Jevons)</dt>
-<dd>Cas extrême de l'effet rebond&nbsp;: la hausse de l'usage reprend plus que le gain d'efficacité, et la consommation totale de la ressource augmente au lieu de baisser (Jevons, <em>The Coal Question</em>, 1865). AWP-04 le lisait comme un effet boomerang&nbsp;: les gains d'efficacité de la transition énergétique ouvrent de nouveaux espaces de consommation, donc de nouveaux transferts. La version&nbsp;2 d'<a href="/awp/awp-07/">AWP-07</a> précise qu'une telle reprise peut ajouter une charge nouvelle sans être, à elle seule, le retour d'un désordre antérieurement déplacé. Voir la page <a href="/effet-rebond/">Qu'est-ce que l'effet rebond&nbsp;?</a> et <a href="/awp/awp-04/">AWP-04</a>.</dd>
+<dd>Cas extrême de l'effet rebond&nbsp;: la hausse de l'usage reprend plus que le gain d'efficacité, et la consommation de la ressource finit plus haute qu'elle ne l'aurait été sans ce gain (Jevons, <em>The Coal Question</em>, 1865). Dans sa version de mars 2026, AWP-04 le lisait comme un effet boomerang&nbsp;: les gains d'efficacité de la transition énergétique ouvrent de nouveaux espaces de consommation, donc de nouveaux transferts. Sa version&nbsp;2 (décembre 2026), qui applique la version&nbsp;2 d'<a href="/awp/awp-07/">AWP-07</a>, y voit une charge engendrée par le gain d'efficacité, non le retour d'un désordre antérieurement déplacé. Voir la page <a href="/effet-rebond/">Qu'est-ce que l'effet rebond, et quand devient-il un paradoxe de Jevons&nbsp;?</a> et <a href="/awp/awp-04/">AWP-04</a>.</dd>
 </div>
 
 <div class="glossaire-entry" id="metaprogramme">

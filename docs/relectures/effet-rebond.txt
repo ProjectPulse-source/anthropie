@@ -1,65 +1,67 @@
-# relu le 2026-12-10 ; texte servi de /effet-rebond/ ; empreinte c26f80b51e5adead (237 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-10 ; texte servi de /effet-rebond/ ; empreinte a701fb921daa75b9 (247 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qu’est-ce que l’effet rebond, et quand devient-il un paradoxe de Jevons ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Page mise à jour le 10 décembre 2026
-L’effet rebond est le mécanisme par lequel une partie du gain d’efficacité énergétique est reprise par une hausse de l’usage : ce qui devient plus efficace devient moins cher, donc plus utilisé.
-Quand la reprise dépasse le gain, la consommation totale d’énergie augmente au lieu de baisser : c’est le paradoxe de Jevons.
-Décrit par l’économiste William Stanley Jevons dès 1865, il reste mal intégré aux modèles et aux scénarios énergétiques, dont le groupe d’experts de l’ONU sur le climat (GIEC) demande qu’ils en tiennent davantage compte (rapport du groupe III, chapitre 5, 2022).
+L’effet rebond est la part des économies d’énergie attendues d’un gain d’efficacité qui ne se réalise pas, du fait des ajustements que ce gain provoque : un service devenu plus efficace coûte moins cher, ce qui incite à en consommer davantage.
+Quand la reprise dépasse le gain, la consommation d’énergie finit plus haute qu’elle ne l’aurait été sans lui : c’est le paradoxe de Jevons.
+William Stanley Jevons l’a soutenu dès 1865 à propos du charbon ; selon le groupe d’experts de l’ONU sur le climat (GIEC), intégrer bien davantage les effets rebond aux modèles d’évaluation intégrée et aux modèles énergétiques améliorerait les scénarios d’atténuation de long terme (rapport du groupe III, chapitre 5, 2022).
 La notion en bref
 Définition
-Mécanisme par lequel une partie d’un gain d’efficacité énergétique est reprise par une hausse de l’usage : ce qui devient plus efficace devient moins cher, donc plus utilisé.
-Quand la reprise dépasse le gain, la consommation totale augmente (paradoxe de Jevons).
+Part des économies attendues d’un gain d’efficacité énergétique qui ne se réalise pas, du fait des ajustements qu’il provoque : un service devenu plus efficace coûte moins cher, ce qui incite à en consommer davantage.
+Quand la reprise dépasse le gain, la consommation dépasse ce qu’elle aurait été sans lui (paradoxe de Jevons).
 Origine
 William Stanley Jevons, The Coal Question (1865), à propos des machines à vapeur ; repris par l’économie de l’énergie à partir de 1980 (Khazzoom, Brookes, puis le « postulat de Khazzoom-Brookes », nommé en 1992).
 À ne pas confondre
-Le paradoxe de Jevons est le cas extrême : la reprise de consommation dépasse le gain.
-L’effet rebond désigne toute reprise qui rogne le gain.
+Le paradoxe de Jevons est le cas extrême de l’effet rebond : la reprise dépasse le gain.
+Un rebond partiel rogne le gain sans l’effacer.
 Exemple
-Une voiture plus sobre incite à rouler davantage ; les économies de chauffage paient un billet d’avion.
+Une voiture plus sobre peut inciter à rouler davantage ; des économies de chauffage peuvent payer un billet d’avion.
 Limite
 Son ampleur varie selon les usages, les secteurs et les périodes : il n’annule pas tout gain d’efficacité, mais l’ignorer risque de faire surestimer les économies attendues.
 Lecture anthropique
-Une charge engendrée par le gain d’efficacité, non un désordre qui revient : un gain mesuré par unité ne garantit pas une baisse absolue de la consommation.
-Analyse développée dans AWP-04.
+Dans l’hypothèse de l’auteur : une charge engendrée par le gain d’efficacité, non le retour d’une charge déplacée ; un gain mesuré par unité ne garantit pas une baisse absolue de la consommation.
+Analyse développée dans AWP-04, version 2.
 L’origine : Jevons et la machine à vapeur
 Dans The Coal Question (1865), Jevons défend une thèse contre-intuitive : les machines à vapeur de son époque, bien plus efficaces que celles de Newcomen un siècle plus tôt, n’ont pas réduit la consommation britannique de charbon — elles l’ont, selon lui, fait croître.
-Sa raison est économique : une machine qui tire plus de travail de chaque tonne de charbon abaisse le coût de ce travail, ouvre de nouveaux usages rentables et multiplie les machines. « C’est une pure confusion d’idées que de supposer qu’un usage économe du combustible équivaut à une consommation moindre », écrit-il. « C’est le contraire qui est vrai. »
-Le mécanisme a été redécouvert par l’économie de l’énergie contemporaine : J.
-Daniel Khazzoom l’étudie en 1980 à propos des normes d’efficacité des appareils ménagers ; Len Brookes soutient en 1990 que les gains d’efficacité peuvent accroître la consommation totale d’énergie, thèse que Harry Saunders nomme en 1992 « postulat de Khazzoom-Brookes » et dont la portée, à l’échelle d’une économie entière, reste discutée.
+Sa raison est économique : une machine qui tire plus de travail de chaque tonne de charbon abaisse le coût de ce travail, ouvre de nouveaux usages rentables et multiplie les machines. « C’est une pure confusion d’idées que de supposer qu’un usage économe du combustible équivaut à une consommation moindre », écrit-il. « C’est tout le contraire qui est vrai. »
+L’économie de l’énergie a repris la question : J.
+Daniel Khazzoom l’étudie en 1980 à propos des normes d’efficacité des appareils ménagers ; Len Brookes soutient en 1990 que les gains d’efficacité peuvent accroître la consommation totale d’énergie, thèse que Harry Saunders nomme en 1992 « postulat de Khazzoom-Brookes », sans prétendre la démontrer ; à l’échelle d’une économie entière, les éléments en sa faveur restent « loin d’être concluants » (Sorrell, 2009).
 Les trois formes du rebond
-Comment un gain d’efficacité revient en consommation
+Comment un gain d’efficacité peut revenir en consommation
 Gain d’efficacité
 Moins d’énergie par unité de service
 ↓le service devient moins cher
 Trois canaux de rebond
 Direct
-L’usage devenu sobre est davantage consommé
+Le service devenu moins cher peut être davantage utilisé
 Indirect
-L’argent économisé finance d’autres consommations
+L’argent économisé peut financer d’autres consommations
 Macroéconomique
-Le coût implicite de l’énergie baisse dans toute l’économie : production et demande augmentent
-↓les reprises s’additionnent
-Deux issues
+Le coût implicite de l’énergie baisse dans toute l’économie : production et demande peuvent augmenter
+↓un effet d’ensemble, selon le périmètre
+Deux issues principales
 Rebond partiel
-La reprise rogne le gain : la consommation baisse moins qu’annoncé
+La reprise rogne le gain : la consommation baisse moins qu’attendu
 Paradoxe de Jevons
-La reprise dépasse le gain : la consommation totale augmente
+La reprise dépasse le gain : la consommation dépasse ce qu’elle aurait été sans le gain
 Schéma du mécanisme, sans échelle : l’ampleur de chaque canal varie selon les usages et les secteurs, et fait l’objet d’une littérature discutée.
+Cas limites (aucun rebond, rebond négatif, gain entièrement repris) : voir la mesure du rebond, plus bas.
 La littérature distingue classiquement trois canaux :
-Le rebond direct — l’usage devenu plus sobre est davantage consommé : une voiture qui consomme moins incite à rouler plus, un logement mieux isolé à chauffer plus largement.
-Le rebond indirect — l’argent économisé ne s’évapore pas : il finance d’autres consommations, elles-mêmes porteuses d’énergie et de matière (le billet d’avion payé par les économies de chauffage).
-Le rebond macroéconomique — à l’échelle de l’économie entière, l’efficacité abaisse le coût implicite de l’énergie, ce qui stimule la production, la demande et l’innovation dans des usages nouveaux.
-L’ampleur de chaque canal varie selon les usages et les secteurs ; leur somme fait l’objet d’une littérature abondante et discutée.
-Les mécanismes, eux, sont documentés : ne pas les intégrer aux évaluations risque de surestimer les économies attendues des politiques d’efficacité.
+Le rebond direct — le service devenu moins cher peut être davantage utilisé : une voiture qui consomme moins peut inciter à rouler plus, un logement mieux isolé à chauffer plus largement.
+Le rebond indirect — l’argent économisé ne s’évapore pas : il peut financer d’autres consommations, elles-mêmes porteuses d’énergie et de matière (le billet d’avion payé par les économies de chauffage).
+Le rebond macroéconomique — à l’échelle de l’économie entière, l’efficacité abaisse le coût implicite de l’énergie, ce qui peut stimuler la production, la demande et l’innovation dans des usages nouveaux.
+L’ampleur de chaque canal varie selon les usages et les secteurs ; leur effet d’ensemble fait l’objet d’une littérature abondante et discutée.
 Pourquoi le rebond est structurel
-L’effet rebond n’est pas une anomalie comportementale qu’une meilleure information corrigerait.
-Il découle de la logique même des prix : l’efficacité rend le service énergétique moins cher, et un service moins cher est plus demandé — par les ménages, par les entreprises, par les usages qui n’existaient pas encore.
-C’est pourquoi l’efficacité seule, sans contrainte sur les volumes, ne garantit aucune baisse de la consommation totale.
+L’effet rebond ne se réduit pas à une erreur de comportement qu’une meilleure information corrigerait.
+Il tient à la logique des prix : l’efficacité rend le service énergétique moins cher, et un service moins cher tend à être plus demandé — par les ménages, par les entreprises, par des usages qui n’existaient pas encore.
+À l’échelle d’une économie, les gains d’efficacité peuvent aussi accroître la consommation d’énergie en accélérant la croissance (Saunders, 1992).
+C’est pourquoi un gain d’efficacité ne garantit pas, à lui seul, une baisse de la consommation totale.
 Comment mesure-t-on le rebond ?
-Le rebond se mesure par la part des économies attendues qui ne se réalise pas : rebond (en %) = 100 × (1 − économies réalisées / économies attendues).
-Schütt et ses coauteurs (2025) le définissent ainsi comme l’écart relatif entre les économies potentielles et les économies réalisées, après un gain d’efficacité ou un changement de sobriété.
-À 0 %, tout le gain attendu est économisé ; à 100 %, il est entièrement repris ; au-delà de 100 %, la consommation augmente : c’est le paradoxe de Jevons, que la littérature anglophone nomme backfire.
+Le rebond se mesure par la part des économies attendues qui ne se réalise pas, les unes et les autres comptées par rapport à la consommation qu’il y aurait eu sans le gain d’efficacité : rebond (en %) = 100 × (1 − économies réalisées / économies attendues).
+C’est la définition courante, que rappellent Schütt et ses coauteurs (2025) : l’écart relatif entre les économies potentielles et les économies réalisées dans l’usage d’une ressource, après un gain d’efficacité ou un changement de sobriété.
+À 0 %, tout le gain attendu est économisé ; à 100 %, il est entièrement repris ; au-delà de 100 %, la consommation dépasse ce qu’elle aurait été sans le gain : c’est le paradoxe de Jevons, que la littérature anglophone nomme backfire.
+Un rebond négatif signale des économies plus fortes que prévu.
 Un exemple fictif permet de lire ces seuils : une consommation de référence de 100 unités, et un gain d’efficacité qui devrait en économiser 20.
 Rebond
 Consommation finale
@@ -92,99 +94,101 @@ paradoxe de Jevons (backfire)
 Ces chiffres illustrent la définition ; ils n’estiment rien.
 Mesurer un rebond réel demande de savoir ce qu’aurait été la consommation sans le gain d’efficacité : une comparaison brute avant et après n’y suffit pas.
 Quelle est l’ampleur du rebond ?
-Les estimations ne se comparent qu’à périmètre égal : un rebond direct, un rebond microéconomique total et un rebond à l’échelle d’une économie ne mesurent pas la même chose, et une estimation à l’échelle de l’économie inclut déjà les deux premiers.
+Les estimations ne se comparent qu’à périmètre égal, et dépendent aussi de la ressource mesurée, de la période et des mécanismes retenus : un rebond direct, un rebond microéconomique total et un rebond à l’échelle d’une économie ne mesurent pas la même chose, et une estimation à l’échelle de l’économie englobe en principe les deux premiers, même si toutes les études n’en retiennent pas les mêmes mécanismes.
+Les chiffres du tableau ne s’additionnent pas, ne se moyennent pas et ne forment pas une série.
 Étude
 Périmètre
-Résultat
+Ce que concluent les auteurs
 Sorrell, Dimitropoulos et Sommerville (2009), revue
 rebond direct, services énergétiques des ménages de l’OCDE
-en général moins de 30 %
+devrait en général rester sous 30 % ; des biais peuvent le faire surestimer
 Schütt et al.
 (2025), méta-régression de 43 études
-rebond microéconomique total des ménages
-en moyenne 41 à 52 %
+rebond microéconomique total, direct et indirect, des ménages, mesuré en énergie, après un gain d’efficacité dans l’énergie du logement (cas de référence)
+en moyenne environ 41 à 52 % selon les spécifications
 Brockway et al.
 (2021), revue
 rebond à l’échelle de l’économie
-pourrait effacer plus de la moitié des économies attendues
+pourrait absorber plus de la moitié des économies attendues ; méthodes et mécanismes inclus très divers
 Stern (2020), synthèse
-rebond à l’échelle de l’économie, dans certaines simulations d’équilibre général
-environ 100 %, à confirmer
+rebond à l’échelle de l’économie, dans certaines études récentes d’équilibre général
+environ 100 %, à confirmer ou à réfuter
 Gillingham, Rapson et Wagner (2016), revue
-hypothèse d’un rebond supérieur au gain
-peu d’appui dans la recherche existante
-Le désaccord porte sur la taille, non sur l’existence du mécanisme.
-Pour Brockway et ses coauteurs, de nombreux mécanismes du rebond sont négligés par les modèles d’évaluation intégrée et les modèles énergétiques mondiaux ; les scénarios énergétiques mondiaux risquent donc de sous-estimer la croissance future de la demande d’énergie.
-Pour Gillingham, Rapson et Wagner, la connaissance du rebond macroéconomique reste limitée, surtout pour l’innovation qu’il induit et les gains de productivité.
-Sorrell (2009) juge la preuve du paradoxe de Jevons « loin d’être concluante », tout en y voyant l’indice d’un rebond plus fort, à l’échelle de l’économie, qu’on ne le suppose d’ordinaire.
+toutes échelles
+peu d’appui à un rebond supérieur au gain (backfire) dans la recherche alors disponible ; rebond macroéconomique encore mal connu
+Pour Brockway et ses coauteurs, de nombreux mécanismes du rebond sont négligés par les modèles d’évaluation intégrée et les modèles énergétiques mondiaux ; les scénarios énergétiques mondiaux risquent donc de sous-estimer le rythme futur de croissance de la demande mondiale d’énergie.
+Pour Gillingham, Rapson et Wagner (2016), la connaissance du rebond macroéconomique restait limitée, en particulier pour ce qui touche à l’innovation induite et à la croissance de la productivité.
+Sorrell (2009) juge les éléments en faveur du paradoxe de Jevons « loin d’être concluants », tout en y voyant l’indice d’un rebond plus fort, à l’échelle de l’économie, qu’on ne le suppose d’ordinaire.
 Stern (2020) relève que simulations et travaux économétriques donnent des résultats contrastés.
 Ces chiffres portent sur l’énergie, non sur les émissions, qui dépendent aussi de la source d’énergie employée.
-Ils ne disent pas non plus la même chose selon qu’il s’agit d’un gain d’efficacité sans coût ou d’une politique qui l’impose, avec ses coûts : les effets sur le bien-être et les conséquences pour l’action publique diffèrent (Gillingham, Rapson et Wagner, 2016).
-En somme, l’existence de mécanismes qui réduisent les économies attendues d’un gain d’efficacité énergétique est largement reconnue ; leur ampleur nette demeure discutée, surtout à l’échelle d’une économie entière, et dépend du service considéré, de l’horizon, des mécanismes pris en compte et de la méthode d’estimation.
+Ils ne se lisent pas non plus de la même façon selon qu’une étude considère un gain d’efficacité exogène et sans coût ou les effets d’une politique d’efficacité particulière : cette distinction conduit à des conséquences très différentes pour le bien-être et pour l’action publique (Gillingham, Rapson et Wagner, 2016).
+En somme, la recherche citée documente des mécanismes qui réduisent les économies attendues d’un gain d’efficacité énergétique ; leur ampleur nette reste discutée, surtout à l’échelle d’une économie entière, et dépend du service considéré, des mécanismes pris en compte et de la méthode d’estimation.
 Effet rebond, paradoxe de Jevons, découplage : quelles différences ?
 Notion
 Ce qu’elle désigne
 Efficacité énergétique
 le rapport entre un service rendu et l’énergie qu’il demande
 Effet rebond
-l’écart entre les économies attendues d’un gain d’efficacité et celles qui se réalisent, dû aux ajustements qu’il provoque
+l’écart entre les économies attendues d’un gain d’efficacité, ou d’un changement de sobriété, et celles qui se réalisent, dû aux ajustements qu’il provoque
 Paradoxe de Jevons
-le cas où ce gain aboutit à une hausse nette de la consommation
+le cas où, après un gain d’efficacité, la consommation dépasse ce qu’elle aurait été sans lui (rebond supérieur à 100 %)
 Découplage
-la dissociation, relative ou absolue, entre l’activité économique et la consommation d’énergie ou les pressions sur l’environnement
+relatif : la consommation d’énergie, ou la pression sur l’environnement, croît moins vite que l’activité économique ; absolu : elle baisse pendant que l’activité croît
 Addition des énergies
 la superposition historique des sources d’énergie, plutôt que leur remplacement
-L’historien Jean-Baptiste Fressoz (Sans transition, 2024) observe ainsi, sur deux siècles, qu’à l’échelle mondiale les énergies ont eu tendance à s’additionner plutôt qu’à se substituer — le charbon ne remplace pas le bois, il s’y ajoute ; le pétrole s’ajoute au charbon.
+L’historien Jean-Baptiste Fressoz (Sans transition, 2024) soutient ainsi qu’à l’échelle mondiale, les énergies primaires ont eu tendance à s’additionner plutôt qu’à se substituer : l’humanité n’a jamais brûlé autant de pétrole et de gaz, de charbon, et même de bois.
 C’est un phénomène voisin du rebond, non le rebond lui-même : le rebond tient à l’efficacité d’un usage, l’addition à la superposition des sources.
 De même, la page sur le découplage montre que l’énergie consommée par unité de PIB baisse pendant que la consommation mondiale monte : un découplage relatif, qui ne mesure pas le rebond.
 Une hausse de la consommation, une absence de découplage ou une addition historique ne prouvent pas, à elles seules, un effet rebond.
 Efficacité ou sobriété
 L’amélioration de l’efficacité énergétique constitue un levier de réduction de la consommation, mais elle ne garantit pas, à elle seule, une baisse de la consommation totale.
-Sans dispositif qui contraigne ou oriente les volumes — sobriété, plafonds, tarification —, une part des gains d’efficacité alimente la demande au lieu de réduire la consommation.
+Une revue de quarante ans de recherche constate que les programmes d’efficacité énergétique ont, dans bien des cas, réduit l’énergie consommée par unité de richesse produite et se sont accompagnés de gains nets de bien-être, de baisses d’émissions, ou des deux ; les effets rebond à l’échelle macroéconomique, qui peuvent ne pas être négligeables, appellent encore une attention soigneuse de l’action publique (Saunders et al., 2021).
+Sans dispositif qui contraigne ou oriente les volumes — sobriété, plafonds, tarification —, une part des gains d’efficacité peut alimenter la demande au lieu de réduire la consommation.
 La sobriété n’échappe pas entièrement au mécanisme : l’argent qu’elle fait économiser peut financer d’autres consommations, et la définition courante du rebond la vise aussi (Schütt et al., 2025).
-La question posée par le cadre anthropique va un cran plus loin : quand un dispositif réduit effectivement la consommation ici, il reste à vérifier ce qui se passe hors du périmètre de la mesure.
-Une solution doit aussi être jugée là : sur d’autres territoires, d’autres groupes, d’autres décennies.
 La lecture anthropique : une charge engendrée, non un retour
 Le cadre anthropique de l’économiste Stéphane Lalut distingue ce que peut devenir une charge qu’une politique fait baisser là où on la mesure : elle peut être réduite, déplacée, transformée, ou une charge nouvelle peut naître à côté.
-L’effet rebond relève de la dernière issue : la consommation supplémentaire qu’induit un gain d’efficacité est une charge engendrée, rendue possible par ce gain.
+Dans cette grille, l’effet rebond relève de la dernière issue : la consommation supplémentaire qu’induit un gain d’efficacité est une charge engendrée, rendue possible par ce gain.
 Ce n’est pas le retour d’un désordre antérieurement déplacé, qui supposerait un réceptacle, une latence et une chaîne de médiations.
-Le rebond montre qu’un gain d’efficacité ne garantit pas une baisse absolue ; il ne montre pas un déplacement.
+Le rebond montre qu’un gain d’efficacité ne garantit pas une baisse absolue ; il ne montre pas un déplacement, sans l’exclure : ces issues peuvent coexister.
 Cette lecture est celle de la version 2 d’AWP-04 — Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? (décembre 2026), qui applique le protocole de la version 2 d’AWP-07.
 La version de mars 2026 du même working paper voyait au contraire dans le rebond le désordre qui revient.
-Un gain mesuré par unité peut être absorbé par un rebond, compensé par une charge nouvelle ou déplacé hors du périmètre de la mesure, et ces issues n’appellent pas la même réponse.
+Un gain mesuré par unité peut être absorbé par un rebond, compensé par une charge nouvelle qui ne doit rien à ce gain, ou déplacé hors du périmètre de la mesure, et ces issues n’appellent pas la même réponse.
+La question posée par le cadre anthropique va un cran plus loin : quand un dispositif réduit effectivement la consommation ici, il reste à vérifier ce qui se passe hors du périmètre de la mesure.
+Une solution doit aussi être jugée là : sur d’autres territoires, d’autres groupes, d’autres décennies.
 Questions fréquentes
 Qu’est-ce que l’effet rebond ?
-L’effet rebond est le mécanisme par lequel les gains d’efficacité énergétique sont partiellement ou totalement annulés par une augmentation de la consommation : rendre un usage moins coûteux en énergie le rend aussi moins cher, donc plus utilisé.
-Quand le rebond dépasse le gain — la consommation totale augmente —, on parle de paradoxe de Jevons.
+L’effet rebond est la part des économies d’énergie attendues d’un gain d’efficacité qui ne se réalise pas : rendre un usage moins coûteux en énergie le rend aussi moins cher, ce qui incite à l’utiliser davantage.
+Quand le rebond dépasse le gain, la consommation finit plus haute qu’elle ne l’aurait été sans lui : on parle de paradoxe de Jevons.
 Quelle est la différence entre effet rebond et paradoxe de Jevons ?
 Le paradoxe de Jevons est le cas extrême de l’effet rebond.
-L’effet rebond désigne toute reprise de consommation qui rogne un gain d’efficacité ; il y a paradoxe de Jevons quand cette reprise dépasse 100 % du gain, c’est-à-dire quand l’amélioration d’efficacité aboutit à consommer plus qu’avant (la littérature anglophone parle de « backfire »).
+L’effet rebond désigne toute reprise de consommation qui rogne un gain d’efficacité ; il y a paradoxe de Jevons quand cette reprise dépasse 100 % du gain, c’est-à-dire quand la consommation dépasse ce qu’elle aurait été sans l’amélioration d’efficacité (la littérature anglophone parle de « backfire »).
 William Stanley Jevons l’a soutenu dès 1865 dans The Coal Question, à propos des machines à vapeur : devenues plus efficaces, elles avaient selon lui fait croître la consommation de charbon.
-À l’échelle d’une économie, la preuve d’un tel paradoxe reste discutée (Sorrell, 2009).
+À l’échelle d’une économie, les éléments en faveur d’un tel paradoxe sont « loin d’être concluants » (Sorrell, 2009).
 Quelles sont les formes de l’effet rebond ?
-On distingue classiquement trois formes : le rebond direct (une voiture plus sobre incite à rouler davantage), le rebond indirect (l’argent économisé finance d’autres consommations, elles-mêmes énergivores) et le rebond macroéconomique (l’efficacité abaisse le coût implicite de l’énergie dans toute l’économie, ce qui stimule la production et la demande globales).
+On distingue classiquement trois formes : le rebond direct (une voiture plus sobre peut inciter à rouler davantage), le rebond indirect (l’argent économisé peut financer d’autres consommations, elles-mêmes consommatrices d’énergie) et le rebond macroéconomique (l’efficacité abaisse le coût implicite de l’énergie dans toute l’économie, ce qui peut stimuler la production et la demande globales).
 L’effet rebond annule-t-il tout gain d’efficacité ?
 Non.
-Son ampleur varie selon les usages, les secteurs et les périodes : pour les services énergétiques des ménages de l’OCDE, le rebond direct devrait en général rester sous 30 % (Sorrell et al., 2009), et la recherche apporte peu d’appui à un rebond supérieur au gain (Gillingham et al., 2016).
-Mais il est structurel, pas anecdotique : ne pas l’intégrer aux évaluations risque de surestimer les économies d’énergie attendues des politiques d’efficacité.
-C’est pourquoi le GIEC distingue l’amélioration de l’efficacité des technologies existantes et la sobriété, qui réduit le niveau de service (groupe III, chapitre 5, 2022).
+Son ampleur varie selon les usages, les secteurs et les périodes : pour les services énergétiques des ménages de l’OCDE, le rebond direct devrait en général rester sous 30 %, selon une revue qui signale aussi des biais pouvant le surestimer (Sorrell et al., 2009) ; à l’échelle d’une économie, il pourrait absorber plus de la moitié des économies attendues (Brockway et al., 2021) ; mais une autre revue trouvait, dans la recherche alors disponible, peu d’appui à un rebond supérieur au gain (Gillingham et al., 2016).
+L’ignorer risque de faire surestimer les économies d’énergie attendues des politiques d’efficacité.
+Le GIEC compte d’ailleurs le risque d’effets rebond parmi les points d’attention de toutes les options qu’il distingue, de l’amélioration de l’efficacité des technologies existantes aux options qui réduisent le niveau de service, comme la sobriété (groupe III, chapitre 5, 2022).
 Quel est le lien entre l’effet rebond et l’anthropie ?
-Dans le cadre anthropique (Stéphane Lalut), la consommation qu’induit un gain d’efficacité est une charge engendrée, rendue possible par ce gain, et non le retour d’un désordre antérieurement déplacé.
+Dans le cadre anthropique de Stéphane Lalut, la consommation qu’induit un gain d’efficacité se lit comme une charge engendrée, rendue possible par ce gain, et non le retour d’un désordre antérieurement déplacé.
 Le rebond montre qu’un gain mesuré par unité ne garantit pas une baisse absolue de la consommation ; il ne montre pas un déplacement.
 L’analyse est développée dans la version 2 d’AWP-04, « Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? » (2026, DOI 10.5281/zenodo.24768004).
 Effet rebond, effet Jevons, paradoxe de Jevons : est-ce la même chose ?
-Non.
+Pas tout à fait.
 L’effet rebond est le phénomène général : toute reprise de consommation qui rogne un gain d’efficacité.
-Le paradoxe de Jevons, ou effet Jevons, en est le cas extrême : la reprise dépasse le gain, et la consommation totale augmente.
+Le paradoxe de Jevons, aussi appelé effet Jevons, en est le cas extrême : la reprise dépasse le gain, et la consommation finit plus haute qu’elle ne l’aurait été sans lui.
 La définition courte est au glossaire.
 L’effet rebond vaut-il en dehors de l’énergie ?
 En principe, oui : la définition courante parle des économies dans l’usage d’une ressource, après un gain d’efficacité ou un changement de sobriété (Schütt et al., 2025).
-Le GIEC note ainsi que les effets rebond et la consommation suscitée par le numérique risquent d’aboutir à une hausse nette des émissions de gaz à effet de serre (groupe III, chapitre 5, 2022).
-L’ampleur et le mécanisme y sont moins établis que pour l’énergie.
+Des études mesurent aussi le rebond en émissions de gaz à effet de serre ou en matières, et pour des actions hors du logement, dans l’alimentation ou les transports (Schütt et al., 2025).
+Pour le numérique, le GIEC signale un risque : que les effets rebond et la consommation qu’il suscite aboutissent à une hausse nette des émissions (groupe III, chapitre 5, 2022).
+Les ordres de grandeur ne se transposent pas d’une ressource à l’autre sans étude propre.
 Peut-on « corriger » l’effet rebond ?
-On peut le contenir — en couplant l’efficacité à des contraintes de volume — mais pas l’abolir par la seule technique : il découle des prix, pas d’une erreur des consommateurs.
-Ni toujours le vouloir : dans de nombreux pays en développement, note le GIEC, le rebond peut accélérer l’accès à une énergie moderne abordable et à un minimum de consommation par habitant (rapport du groupe III, chapitre 5, 2022).
-Le premier pas est de le compter : bien des mécanismes du rebond restent négligés par les modèles d’évaluation intégrée et les modèles énergétiques mondiaux (Brockway et al., 2021).
+Des mesures réglementaires ou comportementales peuvent le contenir, mais l’efficacité seule ne garantit pas son absence : il tient à des réactions économiques, non à une erreur des consommateurs.
+Le réduire n’est d’ailleurs pas toujours souhaitable : dans bien des contextes de pays en développement, note le GIEC, le rebond peut accélérer l’accès à une énergie moderne abordable et à un minimum de consommation par habitant (rapport du groupe III, chapitre 5, 2022).
+Le premier pas est de le compter : selon une revue de 2021, de nombreux mécanismes du rebond sont négligés par les modèles d’évaluation intégrée et les modèles énergétiques mondiaux (Brockway et al., 2021).
 Pour aller plus loin
 AWP-04 — Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? — le working paper qui distingue, pour la transition énergétique, l’effet de périmètre du transfert, et range le rebond parmi les charges engendrées (version 2, DOI : 10.5281/zenodo.24768004, PDF en accès libre).
 L’économie mondiale se découple-t-elle de l’énergie ? — la page de données : l’énergie consommée par unité de PIB baisse, la consommation mondiale monte.
@@ -199,7 +203,7 @@ Dette ailleurs vous est offert, sans contrepartie, dans la limite du stock ; com
 Aucune recension ni aucune citation n’est demandée.
 Votre exemplaire, disponible immédiatement →
 Sources
-William Stanley Jevons, The Coal Question, Londres, Macmillan, 1865, chapitre VII (texte de la 3e édition, 1906, Econlib).
+William Stanley Jevons, The Coal Question, Londres, Macmillan, 1865, chapitre VII (texte de la 3e édition, 1906, Econlib) ; citations traduites pour cette page.
 J.
 Daniel Khazzoom, « Economic Implications of Mandated Efficiency in Standards for Household Appliances », The Energy Journal, vol.
 1, n° 4, 1980 (doi:10.5547/ISSN0195-6574-EJ-Vol1-No4-2).
@@ -216,16 +220,22 @@ Steve Sorrell, John Dimitropoulos et Matt Sommerville, « Empirical estimates of
 Kenneth Gillingham, David Rapson et Gernot Wagner, « The Rebound Effect and Energy Efficiency Policy », Review of Environmental Economics and Policy, vol.
 10, n° 1, 2016, p.
 68-88 (doi:10.1093/reep/rev017).
+Ted Nordhaus, « The Energy Rebound Battle », Issues in Science and Technology, vol.
+33, n° 4, 2017 (issues.org), sur la dénomination du postulat de Khazzoom-Brookes.
 David I.
 Stern, « How large is the economy-wide rebound effect? », Energy Policy, vol.
 147, 2020, 111870 (doi:10.1016/j.enpol.2020.111870).
 Paul E.
 Brockway, Steve Sorrell, Gregor Semieniuk, Matthew Kuperus Heun et Victor Court, « Energy efficiency and economy-wide rebound effects: A review of the evidence and its implications », Renewable and Sustainable Energy Reviews, vol.
 141, 2021, 110781 (doi:10.1016/j.rser.2021.110781).
+Harry D.
+Saunders, Joyashree Roy, Inês M.
+L.
+Azevedo et al., « Energy Efficiency: What Has Research Delivered in the Last 40 Years? », Annual Review of Environment and Resources, 2021 (doi:10.1146/annurev-environ-012320-084937).
 Marvin Schütt, Anke Jacksohn, Tobias Möllney et Katrin Rehdanz, « How to Explain the Huge Differences in Rebound Estimates: A Meta-Regression Analysis of the Literature », The Energy Journal, 2025, en ligne en 2024, en accès libre (doi:10.1177/01956574241289004).
 GIEC, Climate Change 2022: Mitigation of Climate Change, contribution du groupe III, chapitre 5, « Demand, Services and Social Aspects of Mitigation », 2022 (doi:10.1017/9781009157926.007).
-Jean-Baptiste Fressoz, Sans transition, Paris, Seuil, 2024 (ISBN 9782021538557).
-Travail de l’auteur : Stéphane Lalut, AWP-04, « Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? », version 2, 2026 (doi:10.5281/zenodo.24768004).
+Jean-Baptiste Fressoz, Sans transition, Paris, Seuil, 2024 (ISBN 9782021538557), cité d’après la recension de Marius Bickhardt, « Le cumul des énergies », La Vie des idées, 22 avril 2024 (laviedesidees.fr).
+Travail de l’auteur : Stéphane Lalut, AWP-04, « Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? », version 2, 2026 (doi:10.5281/zenodo.24768004) ; version 1, mars 2026 (doi:10.5281/zenodo.19269244).
 Toutes les ressources : données, dossiers et repères →
 Transmettre
 WhatsApp
