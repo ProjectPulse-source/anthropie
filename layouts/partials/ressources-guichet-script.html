@@ -66,15 +66,28 @@
     document.querySelectorAll('[data-role="offre-etat"]').forEach(function (el) { el.textContent = msg; el.hidden = false; });
   }
 
+  // Identifiant technique du navigateur. Stockage refusé (cookies bloqués, navigation privée stricte) : localStorage
+  // lève une exception ; l'identifiant vit alors en mémoire le temps de la page et le lecteur reçoit son livre.
+  // Sans cette garde (banc du 10/12/2026) : onglet vide ouvert, bouton éteint, aucun message.
+  var memVisitor = null;
   function visitorId() {
-    var v = localStorage.getItem("ro-visitor");
+    var v = null;
+    try { v = localStorage.getItem("ro-visitor"); } catch (e) {}
     if (!v) {
-      v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
-        : (Date.now() + "-" + Math.random().toString(36).slice(2));
-      v = v.replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
-      localStorage.setItem("ro-visitor", v);
+      if (!memVisitor) {
+        memVisitor = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+          : (Date.now() + "-" + Math.random().toString(36).slice(2));
+        memVisitor = memVisitor.replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
+      }
+      v = memVisitor;
+      try { localStorage.setItem("ro-visitor", v); } catch (e) {}
     }
     return v;
+  }
+  function articleOf(book) {
+    var found = null;
+    books().forEach(function (article) { if (article.getAttribute("data-book") === book) found = article; });
+    return found;
   }
   function setState(article, msg) {
     var el = article.querySelector('[data-role="state"]');
@@ -112,6 +125,9 @@
           assigned.hidden = false;
         }
       } else {
+        // Un autre titre avait pu être marqué « choisi » (état local démenti par le guichet) : il redevient ordinaire.
+        if (obtain) obtain.hidden = false;
+        if (assigned) assigned.hidden = true;
         var cta = article.querySelector(".ressources-book__cta");
         if (cta) { cta.disabled = true; cta.textContent = "Vous avez déjà reçu un exemplaire offert."; }
         var note = article.querySelector('[data-role="note"]');
@@ -120,9 +136,9 @@
       }
     });
   }
-  // Retour d'un visiteur : on rétablit son état SANS AUCUN APPEL RÉSEAU.
+  // Retour d'un visiteur : on rétablit son état SANS AUCUN APPEL D'ATTRIBUTION.
   //
-  // Cet appel était un POST /claim présenté comme idempotent « par
+  // L'appel de retour était un POST /claim ordinaire, présenté comme idempotent « par
   // invite_code ». Il ne l'est que tant que la ligne D1 porte cet invite_code :
   // dès que l'autopilot recycle le lien non utilisé (prune() supprime la ligne,
   // push la repousse avec invite_code NULL), le même appel tombe dans le chemin
@@ -130,9 +146,10 @@
   // lecteur. Mesuré le 2026-08-24 sur le journal : 33 attributions pour un seul
   // visiteur, 41 recyclages pour 6 usages réels.
   //
-  // Le lien n'étant jamais persisté en clair côté client (choix délibéré),
-  // « Rouvrir » ne peut pas être proposé au retour. Le lecteur qui a perdu son
-  // onglet passe par la voie humaine, déjà prévue sur la page.
+  // Le lien n'est jamais persisté en clair côté client (choix délibéré) : au
+  // retour, l'état se rétablit donc d'abord sans lien, puis restore() le
+  // redemande au guichet, qui ne le rend que s'il le tient encore pour ce
+  // navigateur. Lien repris ou déjà accepté : la voie humaine, prévue sur la page.
   //
   // Si le livre déjà choisi n'est pas présent dans la page (page individualisée
   // d'un AUTRE titre), applyClaimed désactive proprement les CTA visibles.
@@ -142,8 +159,40 @@
       if (article.getAttribute("data-book") !== book) return;
       var msg = article.querySelector(".ressources-assigned-msg");
       if (msg) msg.textContent = "Votre exemplaire vous a déjà été attribué. "
-        + "Si vous n'avez pas pu utiliser le lien, écrivez-moi : je le remets en circulation.";
+        + "Si vous n'avez pas pu utiliser le lien, écrivez-moi : je le remets en circulation.";
     });
+  }
+  // « Rouvrir le lien » au retour (10/12/2026). Mesure du journal : 33 attributions sur 55 n'étaient pas acceptées
+  // sur Amazon.fr deux heures après le clic ; le lecteur qui avait fermé l'onglet ne pouvait plus retrouver son lien,
+  // que le guichet tenait pourtant encore pour lui.
+  // Cette demande NE PEUT PAS attribuer, par deux gardes indépendantes : `restore: true` (le Worker répond avant
+  // toute écriture : banc tests/test_worker.py, et sonde en ligne du 10/12/2026) ; et le livre demandé n'existe pas
+  // (« aucun-livre »), si bien qu'un Worker qui perdrait la première garde ne trouverait aucun lien à donner.
+  // C'est l'appel de restauration d'avant le 24/08/2026, sans le chemin qui avait fait 33 attributions.
+  function restore(book) {
+    var vid = visitorId();
+    fetch(WORKER + "/claim", {
+      method: "POST", cache: "no-store",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ book: "aucun-livre", visitor: vid, restore: true }),
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (!(j && j.ok && j.already && j.url)) return;
+        var got = (j.book && articleOf(j.book)) ? j.book : book;
+        if (got !== book) {
+          try { localStorage.setItem("ro-claim", JSON.stringify({ book: got })); } catch (e) {}
+          reclaim(got);
+        }
+        var article = articleOf(got);
+        if (!article) return;
+        var link = article.querySelector(".ressources-assigned-link");
+        var msg = article.querySelector(".ressources-assigned-msg");
+        if (link) { link.href = j.url; link.hidden = false; }
+        if (msg) msg.textContent = "Votre exemplaire vous attend : rouvrez le lien, connectez-vous sur Amazon.fr "
+          + "et acceptez le livre, sans paiement.";
+      })
+      .catch(function () {});
   }
 
   function stockUrl() { return WORKER + "/stock" + (PARTNER ? "?p=" + encodeURIComponent(PARTNER) : ""); }
@@ -190,6 +239,8 @@
     if (claimed) return;
     var book = article.getAttribute("data-book");
     cta.disabled = true;
+    // Corps de la demande AVANT l'onglet : rien ne doit pouvoir échouer entre l'ouverture de l'onglet et l'appel.
+    var vid = visitorId();
     // Ouvre l'onglet SYNCHRONEMENT (geste utilisateur) pour éviter le blocage
     // de pop-up ; on lui donnera l'URL une fois le Worker répondu.
     var win = window.open("about:blank", "_blank");
@@ -197,27 +248,32 @@
     fetch(WORKER + "/claim", {
       method: "POST", cache: "no-store",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify(PARTNER ? { book: book, visitor: visitorId(), partner: PARTNER }
-                                   : { book: book, visitor: visitorId() }),
+      body: JSON.stringify(PARTNER ? { book: book, visitor: vid, partner: PARTNER }
+                                   : { book: book, visitor: vid }),
     })
       .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
       .then(function (res) {
         if (res.j && res.j.ok && res.j.url) {
+          // Le guichet peut rendre le lien DÉJÀ attribué à ce navigateur (réponse perdue, puis clic sur un autre
+          // titre) : l'état affiché suit le livre réellement servi, pas le bouton touché.
+          var got = (res.j.already && res.j.book && articleOf(res.j.book)) ? res.j.book : book;
+          var served = articleOf(got) || article;
           // Onglet refusé (navigateurs intégrés à certaines applis, bloqueurs) : un
           // window.open() tardif serait bloqué lui aussi. On ne promet donc pas un
           // onglet qui n'existe pas : le lecteur touche le bouton affiché dans la page.
           if (win) { win.location = res.j.url; }
           // On ne persiste QUE le livre choisi, jamais l'URL en clair.
-          try { localStorage.setItem("ro-claim", JSON.stringify({ book: book })); } catch (e) {}
-          applyClaimed({ book: book, url: res.j.url });
+          try { localStorage.setItem("ro-claim", JSON.stringify({ book: got })); } catch (e) {}
+          applyClaimed({ book: got, url: res.j.url });
           showPartner(res.j.partner);
           if (!win) {
-            var m = article.querySelector(".ressources-assigned-msg");
+            var m = served.querySelector(".ressources-assigned-msg");
             if (m) m.textContent = "Touchez le bouton ci-dessous pour l'ouvrir sur Amazon.fr.";
-            var l = article.querySelector(".ressources-assigned-link");
+            var l = served.querySelector(".ressources-assigned-link");
             if (l) l.textContent = "Ouvrir mon exemplaire sur Amazon.fr";
           }
-          toast(win ? "Votre exemplaire Kindle prépayé a été attribué. Amazon.fr s'est ouvert dans un nouvel onglet."
+          if (got !== book) toast("Un exemplaire vous avait déjà été attribué : voici de nouveau votre lien.");
+          else toast(win ? "Votre exemplaire Kindle prépayé a été attribué. Amazon.fr s'est ouvert dans un nouvel onglet."
                     : "Votre exemplaire Kindle prépayé a été attribué. Touchez le bouton pour l'ouvrir.");
         } else {
           if (win) win.close();
@@ -227,7 +283,8 @@
           else if (PARTNER && code === "partner") { closeOffer(INACTIVE); toast(INACTIVE); }
           else if (PARTNER && code === "restock") { setState(article, RESTOCK); toast(RESTOCK); }
           else if (res.status === 409) { setSoldOut(article); toast(SOLDOUT + "."); }
-          else { setState(article, GENERR); toast(GENERR); }
+          // Erreur passagère : le bouton se rallume, « Réessayez plus tard » doit pouvoir se faire sans recharger.
+          else { cta.disabled = false; setState(article, GENERR); toast(GENERR); }
         }
       })
       .catch(function () {
@@ -260,10 +317,11 @@
     } else { dire("Copiez ce lien : " + u); }
   });
 
-  // Retour d'un visiteur ayant déjà choisi : on rétablit son état sans appel réseau.
+  // Retour d'un visiteur ayant déjà choisi : son état se rétablit sans attendre le réseau ; restore() rend ensuite
+  // le lien si le guichet le tient encore (demande incapable d'attribuer, voir restore).
   var stored = null;
   try { stored = JSON.parse(localStorage.getItem("ro-claim") || "null"); } catch (e) {}
-  if (stored && stored.book) { reclaim(stored.book); fetchCounter(); }
+  if (stored && stored.book) { reclaim(stored.book); fetchCounter(); restore(stored.book); }
   else { fetchStock(); }
 })();
 </script>
