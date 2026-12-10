@@ -763,6 +763,10 @@ Dossier : `D:\PRO\06_PROMOTION\GEO_FRAICHEUR_2026-10-16\` (état des lieux, deux
   (correction d'une valeur publiée, conclusion modifiée) ; jamais tiré des commits. **Registre interne, JAMAIS affiché**
   (auteur, 07/11/2026 : « cela n'intéresse pas le lecteur, c'est une information pour nous ») : ni section « Révisions »,
   ni lien depuis la date, ni phrase qui y renvoie. `page-date.html` continue d'exiger qu'une entrée tombe un jour de fond.
+  **Une entrée que seule une date volatile valide** (relevé d'un jeu, `lastmod`, date du registre) est recopiée dans
+  « historique » de `data/dates_affichage.json` par `dates-affichage.py`, à chaque passage de `check-all` en local : sans
+  cela, l'avancée suivante de cette date arrête le build chez le robot des données (workflow dette en échec les 03 et
+  09/12/2026 ; 72 pages exposées, épinglées le 10/12). Le registre modifié se committe avec la page.
 - **Période près du chiffre** : tout bloc citable chiffré (chapô, résultat en une phrase, réponse de FAQ) porte une
   période ; le bandeau des données dit « Données mises à jour le » (`releve_le` ne bouge que si une donnée change),
   jamais « Relevé du » ni « Mise à jour ».

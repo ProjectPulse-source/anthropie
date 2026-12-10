@@ -34,8 +34,19 @@ RELEVÉ AVANCÉ SANS DONNÉE (17/10/2026, arbitrage anthropie-site-20261017-0304
 par rapport à la référence alors que ses DONNÉES (scripts/releve_jeu.py : hors dates, licence, blocs de texte, textes de
 méthode) sont identiques est refusé. Le bandeau « Données mises à jour le » mentirait. Sept générateurs le faisaient ; ils
 passent désormais par l'organe commun, et ce contrôle couvre aussi tout générateur futur. Témoin 3 dans --temoin.
+JOURNAL ÉPINGLÉ (10/12/2026) : une entrée de `journal:` doit tomber un jour de fond (layouts/partials/page-date.html). Si
+seule une date VOLATILE la valide (relevé d'un jeu déclaré dans `donnees:` ou `date_suit:`, `lastmod`, date du registre
+« pages »), la prochaine avancée de cette date la rend fausse et le build s'arrête, chez le robot qui met les données à
+jour. Cas fondateur : le workflow « Données dette (comparaison internationale) » en échec les 03 et 09/12/2026, deux
+semaines sans mise à jour, sur l'entrée du 05/11 de /dette-publique-generations-futures/, que validait le relevé du
+05/11 de dette_generations, remplacé par celui du jour. Même défaut que celui corrigé le 18/10 pour les dates du texte
+(947b8750), non propagé aux relevés. Chaque passage, dans tous les modes, recopie donc ces dates dans « historique »,
+que le gabarit admet pour le journal sans dater la page. En CI (GITHUB_ACTIONS), rien n'est écrit : avertissement
+seulement. Hors champ, déclaré : les pages qui agrègent (`aggregates:`, index des ressources), datées par d'autres
+pages. Témoin 4 dans --temoin.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -136,6 +147,76 @@ def lire_registre() -> dict:
     return {"_doc": "", "pages": {}}
 
 
+MOIS = {"janvier": "01", "février": "02", "mars": "03", "avril": "04", "mai": "05", "juin": "06", "juillet": "07",
+        "août": "08", "septembre": "09", "octobre": "10", "novembre": "11", "décembre": "12"}
+
+
+def date_jeu(nom: str):
+    """Date de relevé d'un jeu, même lecture que layouts/partials/jeu-date.html : `releve_le` à la racine, puis dans
+    `affichage`, à défaut `_genere_le` ; une date française (« 21 septembre 2026 ») est convertie. None si illisible."""
+    try:
+        j = json.loads((RACINE / "data" / f"{nom}.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return None
+    d = str(j.get("releve_le") or (j.get("affichage") or {}).get("releve_le") or j.get("_genere_le") or "")
+    if re.match(r"\d{4}-\d{2}-\d{2}", d):
+        return d[:10]
+    x = d.replace(" ", " ").split(" ")
+    if len(x) == 3 and x[1] in MOIS and x[0].isdigit():
+        return f"{x[2]}-{MOIS[x[1]]}-{int(x[0]):02d}"
+    return None
+
+
+def pages_a_journal():
+    """(chemin relatif à content/, front matter) de chaque page qui porte un `journal:`."""
+    import yaml
+    for f in sorted((RACINE / "content").rglob("*.md")):
+        t = f.read_text(encoding="utf-8-sig")
+        if not t.startswith("---"):
+            continue
+        fin = t.find("\n---", 3)
+        try:
+            fm = yaml.safe_load(t[3:fin]) or {}
+        except yaml.YAMLError:
+            continue
+        if isinstance(fm, dict) and fm.get("journal"):
+            yield f.relative_to(RACINE / "content").as_posix(), fm
+
+
+def journaux_a_epingler(reg: dict, pages=None, lire_jeu=date_jeu) -> dict:
+    """{page : [dates]} : entrées de journal que seule une date VOLATILE valide (voir l'en-tête, JOURNAL ÉPINGLÉ)."""
+    hist = reg.get("historique", {})
+    out = {}
+    for pg, fm in (pages if pages is not None else pages_a_journal()):
+        volatiles = {str(fm.get("lastmod") or fm.get("date") or "")[:10], str(reg.get("pages", {}).get(pg, ""))[:10]}
+        for nom in {*(fm.get("donnees") or []), *(fm.get("date_suit") or [])}:
+            volatiles.add(lire_jeu(nom) or "")
+        entrees = {str(e.get("date"))[:10] for e in fm["journal"] if isinstance(e, dict) and e.get("date")}
+        manque = sorted((entrees & (volatiles - {""})) - set(hist.get(pg, [])))
+        if manque:
+            out[pg] = manque
+    return out
+
+
+def epingler(reg: dict) -> None:
+    """Recopie dans « historique » les entrées de journal à épingler ; en CI, avertit sans écrire."""
+    a_faire = journaux_a_epingler(reg)
+    if not a_faire:
+        return
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        for pg, ds in a_faire.items():
+            print(f"::warning::journal de {pg} : {', '.join(ds)} valide(s) par une date volatile seulement ; lancer "
+                  "scripts/dates-affichage.py en local et committer data/dates_affichage.json")
+        return
+    h = reg.setdefault("historique", {})
+    for pg, ds in a_faire.items():
+        h[pg] = sorted({*h.get(pg, []), *ds})
+    reg["historique"] = dict(sorted(h.items()))
+    REGISTRE.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"Journal épinglé dans data/dates_affichage.json (à committer) : "
+          + " ; ".join(f"{pg} {', '.join(ds)}" for pg, ds in a_faire.items()))
+
+
 def pages_touchees(mod: dict) -> dict:
     """{chemin de page relatif a content/ : [cles]} pour les cles modifiees que la page affiche."""
     cles = sorted({c.split(".", 1)[1] for cs in mod.values() for c in cs})
@@ -192,7 +273,18 @@ def main() -> int:
         ok3 = [x[0] for x in av] == ["dette_baisse"]
         print("TÉMOIN 3 " + ("OK : un relevé avancé sur un changement de texte seul est refusé." if ok3
                              else f"EN ÉCHEC : jeux signalés {av}"))
-        return 0 if (ok1 and ok2 and ok3) else 1
+
+        page = ("temoin/_index.md", {"lastmod": "2026-01-01", "donnees": ["jeu_temoin"],
+                                     "journal": [{"date": "2026-11-05", "texte": "témoin"}]})
+        lire = lambda nom: "2026-11-05" if nom == "jeu_temoin" else None  # noqa: E731
+        a = journaux_a_epingler({"pages": {}, "historique": {}}, [page], lire)
+        b = journaux_a_epingler({"pages": {}, "historique": {"temoin/_index.md": ["2026-11-05"]}}, [page], lire)
+        ok4 = a == {"temoin/_index.md": ["2026-11-05"]} and b == {}
+        print("TÉMOIN 4 " + ("OK : une entrée de journal tenue par le seul relevé d'un jeu est à épingler, et ne l'est "
+                             "plus une fois dans l'historique." if ok4 else f"EN ÉCHEC : {a} / {b}"))
+        return 0 if (ok1 and ok2 and ok3 and ok4) else 1
+
+    epingler(lire_registre())
 
     avances = releves_avances(rev)
     if avances:

@@ -1,5 +1,20 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-10 — Dates des pages : le journal ne casse plus le robot des données (workflow dette en échec depuis le 03/12)
+
+- **Défaut** : le workflow « Données dette (comparaison internationale) » échouait les 03 et 09/12 (dernier succès le
+  25/11) : `page-date` refusait l'entrée de journal du 05/11 de `/dette-publique-generations-futures/` (FR, EN), que
+  validait seul le relevé du 05/11 de `dette_generations`, remplacé par celui du jour. Rien n'était publié. Même
+  défaut que celui corrigé le 18/10 pour les dates du texte (`947b8750`), non propagé aux relevés des jeux.
+- **Correctif** (`scripts/dates-affichage.py`, section JOURNAL ÉPINGLÉ) : à chaque passage local, toute entrée de journal
+  que seule une date volatile valide (relevé d'un jeu déclaré, `lastmod`, date du registre « pages ») est recopiée dans
+  « historique » de `data/dates_affichage.json`, que `page-date.html` admet déjà pour le journal sans dater la page ; en
+  CI, avertissement sans écriture. Amorce : 77 dates sur 72 pages (36 paires FR/EN), toutes exposées au même arrêt.
+  Hors champ déclaré : pages qui agrègent. Témoin 4 (`--temoin`) vu mordre.
+- **Preuve** : relevé de `dette_generations` porté au 09/12 en local → build en sortie 1, les deux erreurs de la CI ;
+  après correctif, même mutation → sortie 0 ; état réel → sortie 0 ; `check-all --ci` à 0 (19 contrôles). Le workflow
+  se relance après publication (`gh workflow run dette-monde.yml`).
+
 ## 2026-12-10 — Effet rebond : page refondue après audit et vérification contradictoire (titre B de l'auteur)
 
 - **`/effet-rebond/` et `/en/rebound-effect/`** refondues sur décision de l'auteur (« B + applique et pousse ») après
