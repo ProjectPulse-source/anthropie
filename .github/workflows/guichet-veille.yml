@@ -1,0 +1,67 @@
+name: Veille du guichet (livres offerts)
+
+# Veille EXTERIEURE du guichet (auteur, 10/12/2026). Le poste qui reapprovisionne le rayon et reprend les liens non
+# acceptes ne peut pas signaler lui-meme qu'il est eteint, sans reseau ou que son jeton a expire : une synchronisation
+# en echec ne laissait qu'une ligne de journal. Ce robot lit /stock chaque heure depuis GitHub (lecture seule, aucune
+# attribution possible) et ouvre UN ticket par anomalie et par jour : guichet injoignable ou ferme, battement de la
+# derniere synchronisation absent ou plus vieux que le seuil, page de demonstration inactive.
+# Le courriel du cerveau local (deux passes en echec d'affilee) couvre le cas ou le poste tourne encore.
+#
+# Essai sans ticket : lancer a la main avec seuil_heures = 0 et ticket = false ; le journal doit montrer une PANNE.
+#
+# Condition de mort : avec l'offre (dotations en cours jusqu'au 31/03/2027). A cette date, supprimer ce fichier et
+# scripts/veille_guichet.py.
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # chaque heure, minute 17
+  workflow_dispatch:
+    inputs:
+      seuil_heures:
+        description: "Age du battement au-dela duquel le cerveau local est dit muet"
+        default: "3"
+      ticket:
+        description: "Ouvrir un ticket (false : essai, le journal seul)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: guichet-veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-24.04   # epingle -- voir docs/MIGRATION_RUNNER_UBUNTU26.md
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: scripts/veille_guichet.py
+          sparse-checkout-cone-mode: false
+
+      - name: Lire le guichet
+        run: python3 scripts/veille_guichet.py --seuil-heures "${{ inputs.seuil_heures || '3' }}" | tee "${{ runner.temp }}/veille.txt"
+
+      - name: Un ticket par anomalie et par jour
+        if: github.event_name == 'schedule' || inputs.ticket
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const fs = require('fs');
+            const lignes = fs.readFileSync('${{ runner.temp }}/veille.txt', 'utf8').split('\n').filter(l => l.startsWith('PANNE\t'));
+            if (!lignes.length) { core.info('Guichet : rien a signaler.'); return; }
+            const tous = await github.paginate(github.rest.issues.listForRepo, { owner: context.repo.owner, repo: context.repo.repo, state: 'all', per_page: 100 });
+            const vus = new Set(tous.map(i => i.title));
+            for (const l of lignes) {
+              const [, titre, detail] = l.split('\t');
+              if (vus.has(titre)) { core.info('Deja signale : ' + titre); continue; }
+              await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title: titre,
+                body: detail + '\n\nSignal de la veille exterieure du guichet (.github/workflows/guichet-veille.yml), ' +
+                  'lue depuis GitHub : le poste ne peut pas signaler lui-meme cette situation. ' +
+                  'Procedure de controle : Plateforme_Promotionnelle/CONTROLE_PARCOURS.md.' });
+              core.info('Ticket ouvert : ' + titre);
+            }

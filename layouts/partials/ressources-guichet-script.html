@@ -180,6 +180,31 @@
         + "ce délai, il a été proposé à un autre lecteur ; écrivez-moi, je vous propose une solution.";
     });
   }
+  // Lecteur dont le lien a été REPRIS (auteur, 10/12/2026) : il peut choisir de nouveau. La page redevient celle
+  // d'une première visite, avec un mot d'explication ; rien n'est attribué ici, le lecteur clique s'il le souhaite.
+  // Décidé par le guichet seul (réponse `again` de la restauration) : il sait si le livre a été accepté, et combien
+  // de liens ce lecteur a déjà laissé reprendre.
+  var REPRIS = "Le délai de " + RESERVE_DUREE + " est passé : votre exemplaire a été proposé à un autre lecteur. "
+    + "Vous pouvez choisir de nouveau ; acceptez alors le livre sans attendre.";
+  var DEJA = "Vous avez déjà reçu un exemplaire offert.";
+  var LIMITE = "Plusieurs exemplaires vous ont été réservés sans être acceptés ; écrivez-moi, je vous propose une solution.";
+  function rechoisir() {
+    try { localStorage.removeItem("ro-claim"); } catch (e) {}
+    claimed = false;
+    books().forEach(function (article) {
+      var obtain = article.querySelector(".ressources-book__obtain");
+      var assigned = article.querySelector(".ressources-book__assigned");
+      var cta = article.querySelector(".ressources-book__cta");
+      if (obtain) obtain.hidden = false;
+      if (assigned) assigned.hidden = true;
+      if (cta) { cta.disabled = true; if (cta.dataset.label) cta.textContent = cta.dataset.label; }
+      setState(article, "");
+    });
+    var etat = document.querySelectorAll('[data-role="offre-etat"]');
+    etat.forEach(function (el) { el.textContent = REPRIS; el.hidden = false; });
+    if (!etat.length) toast(REPRIS);
+    fetchStock();
+  }
   // « Rouvrir le lien » au retour (10/12/2026). Mesure du journal : 33 attributions sur 55 n'étaient pas acceptées
   // sur Amazon.fr deux heures après le clic ; le lecteur qui avait fermé l'onglet ne pouvait plus retrouver son lien,
   // que le guichet tenait pourtant encore pour lui.
@@ -196,6 +221,17 @@
     })
       .then(function (r) { return r.json(); })
       .then(function (j) {
+        // Le guichet ne tient plus le lien. `again` : repris faute d'acceptation dans le délai, le lecteur peut
+        // choisir de nouveau. `done` : livre accepté. Ni l'un ni l'autre (limite de reprises, ou guichet d'avant
+        // le 10/12/2026) : la voie humaine, message déjà posé par reclaim().
+        if (j && j.ok && j.gone) {
+          if (j.again === true) { rechoisir(); return; }
+          if (j.done === true) {
+            var servi = articleOf(book), dit = servi && servi.querySelector(".ressources-assigned-msg");
+            if (dit) dit.textContent = "Votre exemplaire a été accepté : il se trouve dans votre bibliothèque Kindle.";
+          }
+          return;
+        }
         if (!(j && j.ok && j.already && j.url)) return;
         var got = (j.book && articleOf(j.book)) ? j.book : book;
         if (got !== book) {
@@ -311,6 +347,9 @@
           if (PARTNER && code === "quota") { closeOffer(QUOTA); toast(QUOTA); }
           else if (PARTNER && code === "partner") { closeOffer(INACTIVE); toast(INACTIVE); }
           else if (PARTNER && code === "restock") { setState(article, RESTOCK); toast(RESTOCK); }
+          // Un livre par lecteur, tenu par le guichet (10/12/2026) : livre déjà accepté, ou trop de liens laissés.
+          else if (code === "done") { closeOffer(DEJA); toast(DEJA); }
+          else if (code === "limit") { closeOffer(LIMITE); toast(LIMITE); }
           else if (res.status === 409) { setSoldOut(article); toast(SOLDOUT + "."); }
           // Erreur passagère : le bouton se rallume, « Réessayez plus tard » doit pouvoir se faire sans recharger.
           else { cta.disabled = false; setState(article, GENERR); toast(GENERR); }
@@ -325,7 +364,7 @@
 
   books().forEach(function (article) {
     var cta = article.querySelector(".ressources-book__cta");
-    if (cta) cta.addEventListener("click", function () { onObtain(article, cta); });
+    if (cta) { cta.dataset.label = cta.textContent; cta.addEventListener("click", function () { onObtain(article, cta); }); }
   });
 
   // « Garder ou transmettre ce lien » (05/12/2026 ; choisir chez soi, ou offrir la liseuse) : partage natif du téléphone, sinon copie du lien, sinon lien affiché.
