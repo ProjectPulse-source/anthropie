@@ -726,6 +726,14 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-11 (nuit, suite) — Figures publiées et attestées ; renvois vers le glossaire
+
+- `7a3f3395` poussé, déploiement 48809426559 conforme (contrôle de fumée compris) ; version servie : 66 images sur 66
+  identiques au commit, 22 textes alternatifs conformes, vignettes téléphone servies (12 FR, 10 EN).
+- Renvois vers le glossaire autorisés par l'auteur : 29 renvois sur 15 fichiers (FR 16, EN 13), au premier emploi
+  conceptuel, contexte relu un par un ; exclusions écrites dans CLAUDE.md (« Figures des pages de texte », point 5).
+  Contrôles : check-all --ci, balisage visible, liens et ancres (0 cassé), dates, relecture.
+
 ### 2026-12-11 (nuit) — Figures des pages de texte : une logique par ce que la page établit (arbitrage définitif)
 
 - Douze pages de texte de /ressources/ (FR) et leurs dix versions anglaises : vignette, vignette téléphone (nouvelle,

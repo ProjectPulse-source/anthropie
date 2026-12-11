@@ -116,7 +116,7 @@ ressource:  # index /ressources/ : en tête du cadre d'analyse (arbitrage PRO-20
 
 ## Définition
 
-Selon sa définition canonique ([AWP-01](/awp/awp-01/), § 1.2), tout ordre local — qu'il s'agisse d'une institution, d'un territoire, d'une organisation ou d'une économie — se construit en exportant son désordre ailleurs&nbsp;: dans l'espace, dans le temps ou vers d'autres groupes sociaux. Ce n'est pas un fatalisme, mais une grille d'analyse destinée à révéler les transferts invisibles de coûts qui sous-tendent chaque stabilité.
+Selon sa définition canonique ([AWP-01](/awp/awp-01/), § 1.2), tout [ordre local](/glossaire/#ordre-local) — qu'il s'agisse d'une institution, d'un territoire, d'une organisation ou d'une économie — se construit en exportant son désordre ailleurs&nbsp;: dans l'espace, dans le temps ou vers d'autres groupes sociaux. Ce n'est pas un fatalisme, mais une grille d'analyse destinée à révéler les transferts invisibles de coûts qui sous-tendent chaque stabilité.
 
 L'anthropie ne prétend pas constituer une théorie achevée. Il s'agit d'une hypothèse de travail à valeur heuristique&nbsp;: elle permet de poser des questions que d'autres cadres analytiques ne formulent pas, ou qu'ils tendent à neutraliser. Elle ne postule pas que tout est transfert&nbsp;: elle en tire une règle d'enquête — devant un ordre stable, chercher où va le désordre avant de conclure qu'il est résolu —, bornée par une règle d'arrêt qui dit quand conclure qu'un désordre a été résorbé sur place, aucun ailleurs n'en recevant plus qu'un seuil fixé d'avance ([AWP-07](/awp/awp-07/), proposition P1).
 
@@ -160,7 +160,7 @@ Les trois axes disent où la charge est déplacée&nbsp;; la boucle anthropique 
 
 La page [Qu'est-ce que la boucle anthropique&nbsp;?](/boucle-anthropique/) la présente en détail, et [AWP-07 — *La boucle anthropique*](/awp/awp-07/) la formalise&nbsp;: définitions, états et conditions de réfutation.
 
-Dans le métaprogramme numérique contemporain, les trois axes atteignent un réceptacle que le corpus traite comme un cas limite&nbsp;: l'attention. L'extériorisation cognitive est aussi ancienne que l'outil, la main et le langage&nbsp;; la cognition outillée a permis d'étendre les déplacements du désordre dans l'espace, le temps et le social. Mais, quand les espaces qui reçoivent le désordre — lieux, temps, groupes — saturent, le désordre peut revenir vers les prises concrètes de la cognition — attention captée, jugement délégué, dispositifs qui les prolongent. Il ne s'agit pas d'un quatrième axe, mais d'une forme de retour anthropique, dirigée vers la capacité même qui avait rendu le déplacement possible.
+Dans le [métaprogramme](/glossaire/#metaprogramme) numérique contemporain, les trois axes atteignent un réceptacle que le corpus traite comme un cas limite&nbsp;: l'attention. L'extériorisation cognitive est aussi ancienne que l'outil, la main et le langage&nbsp;; la cognition outillée a permis d'étendre les déplacements du désordre dans l'espace, le temps et le social. Mais, quand les espaces qui reçoivent le désordre — lieux, temps, groupes — saturent, le désordre peut revenir vers les prises concrètes de la cognition — attention captée, jugement délégué, dispositifs qui les prolongent. Il ne s'agit pas d'un quatrième axe, mais d'une forme de retour anthropique, dirigée vers la capacité même qui avait rendu le déplacement possible.
 
 <!--dz:duo-->
 
@@ -201,7 +201,7 @@ Une hypothèse se juge aussi à ce qu'elle concède. Trois objections reviennent
 
 <!--dz:objection-->
 
-**«&nbsp;L'hypothèse est trop générale pour être réfutable.&nbsp;»** Concession&nbsp;: une grille qui peut tout relire risque de ne rien expliquer. C'est pourquoi le cadre se donne des conditions observables de saturation — capacité du réceptacle atteinte, ou contestation qui ne permet plus de rendre le transfert invisible — et un protocole qui dit ce qui le réfuterait ([AWP-07](/awp/awp-07/))&nbsp;; [AWP-02](/awp/awp-02/) en avait donné une première esquisse, le coût marginal croissant de la déportation et l'effet boomerang (le mot est d'Ulrich Beck). Il se présente comme hypothèse de travail à valeur heuristique, non comme théorie achevée (voir [AWP-01](/awp/awp-01/)).
+**«&nbsp;L'hypothèse est trop générale pour être réfutable.&nbsp;»** Concession&nbsp;: une grille qui peut tout relire risque de ne rien expliquer. C'est pourquoi le cadre se donne des conditions observables de [saturation](/glossaire/#saturation) — capacité du réceptacle atteinte, ou contestation qui ne permet plus de rendre le transfert invisible — et un protocole qui dit ce qui le réfuterait ([AWP-07](/awp/awp-07/))&nbsp;; [AWP-02](/awp/awp-02/) en avait donné une première esquisse, le [coût marginal croissant](/glossaire/#cout-marginal-croissant) de la déportation et l'[effet boomerang](/glossaire/#effet-boomerang) (le mot est d'Ulrich Beck). Il se présente comme hypothèse de travail à valeur heuristique, non comme théorie achevée (voir [AWP-01](/awp/awp-01/)).
 
 <!--dz:objection-->
 
@@ -249,7 +249,7 @@ L'anthropie, elle, ne dit rien de l'univers ni de ses constantes. Elle désigne 
 
 Selon le Wiktionnaire, «&nbsp;anthropique&nbsp;» signifie «&nbsp;qui est en rapport avec l'espèce humaine&nbsp;» et, en particulier, «&nbsp;qui a une origine humaine&nbsp;». Le Larousse le définit notamment comme «&nbsp;dû à l'activité humaine&nbsp;»&nbsp;: on parle ainsi d'un réchauffement d'origine anthropique, d'une pollution anthropique ou de pressions anthropiques sur un milieu.
 
-Sur ce site, l'adjectif est aussi employé en référence à l'anthropie&nbsp;: le *cadre anthropique*, le *transfert anthropique* et la *boucle anthropique* renvoient à l'hypothèse selon laquelle les systèmes sociaux produisent de l'ordre local en déplaçant leur désordre vers d'autres lieux, d'autres temps ou d'autres groupes. Les deux emplois ne se confondent pas. Une pollution d'origine anthropique peut être étudiée dans ce cadre&nbsp;; sa seule origine humaine ne suffit pas à établir qu'un tel déplacement a eu lieu.
+Sur ce site, l'adjectif est aussi employé en référence à l'anthropie&nbsp;: le *cadre anthropique*, le *[transfert anthropique](/glossaire/#transfert-anthropique)* et la *boucle anthropique* renvoient à l'hypothèse selon laquelle les systèmes sociaux produisent de l'ordre local en déplaçant leur désordre vers d'autres lieux, d'autres temps ou d'autres groupes. Les deux emplois ne se confondent pas. Une pollution d'origine anthropique peut être étudiée dans ce cadre&nbsp;; sa seule origine humaine ne suffit pas à établir qu'un tel déplacement a eu lieu.
 
 Le *principe anthropique* de la cosmologie est une autre notion (voir le bloc précédent).
 

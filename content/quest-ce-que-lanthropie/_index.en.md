@@ -130,7 +130,7 @@ ressource:  # /en/resources/ index: head of the analytical framework (PRO-202610
 
 ## Definition
 
-In its canonical definition ([AWP-01](/en/awp/awp-01/), § 1.2), every local order — whether an institution, a territory, an organisation, or an economy — is built by exporting its disorder elsewhere: across space, across time, or towards other social groups. This is not fatalism but an analytical grid meant to reveal the invisible transfers of cost that underpin every stability.
+In its canonical definition ([AWP-01](/en/awp/awp-01/), § 1.2), every [local order](/en/glossaire/#local-order) — whether an institution, a territory, an organisation, or an economy — is built by exporting its disorder elsewhere: across space, across time, or towards other social groups. This is not fatalism but an analytical grid meant to reveal the invisible transfers of cost that underpin every stability.
 
 Anthropy does not claim to constitute a fully developed theory. It is a working hypothesis with heuristic value: it makes it possible to ask questions that other analytical frameworks do not formulate, or tend to neutralise. It does not postulate that everything is transfer: it derives from it a rule of inquiry — faced with a stable order, look for where the disorder goes before concluding that it has been resolved — bounded by a stopping rule that says when to conclude that a disorder has been absorbed locally, no elsewhere receiving more of it than a threshold set in advance ([AWP-07](/en/awp/awp-07/), proposition P1).
 
@@ -215,7 +215,7 @@ A hypothesis is also judged by what it concedes. Three objections recur — here
 
 <!--dz:objection-->
 
-**"The hypothesis is too general to be falsifiable."** Concession: a grid that can reread everything risks explaining nothing. This is why the framework gives itself observable conditions of saturation — the receptacle's capacity reached, or contestation that no longer allows the transfer to be kept invisible — and a protocol stating what would refute it ([AWP-07](/en/awp/awp-07/)); [AWP-02](/en/awp/awp-02/) had given a first sketch of them, the rising marginal cost of displacement and the boomerang effect (the term is Ulrich Beck's). It presents itself as a working hypothesis with heuristic value, not a finished theory (see [AWP-01](/en/awp/awp-01/)).
+**"The hypothesis is too general to be falsifiable."** Concession: a grid that can reread everything risks explaining nothing. This is why the framework gives itself observable conditions of [saturation](/en/glossaire/#saturation) — the receptacle's capacity reached, or contestation that no longer allows the transfer to be kept invisible — and a protocol stating what would refute it ([AWP-07](/en/awp/awp-07/)); [AWP-02](/en/awp/awp-02/) had given a first sketch of them, the [rising marginal cost](/en/glossaire/#rising-marginal-cost) of displacement and the [boomerang effect](/en/glossaire/#boomerang-effect) (the term is Ulrich Beck's). It presents itself as a working hypothesis with heuristic value, not a finished theory (see [AWP-01](/en/awp/awp-01/)).
 
 <!--dz:objection-->
 

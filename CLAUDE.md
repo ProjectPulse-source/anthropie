@@ -689,9 +689,14 @@ SHA-256 `e1182dd0…a64c`), après deux contre-expertises arbitrées point par p
    (un `og_image_alt` déclaré garde la priorité ; il n'y en a plus sur ces pages).
 4. **Ajouter une page** : une entrée au manifeste (sa logique existante, ou une nouvelle fonction de dessin si la page
    établit autre chose) ; le script la refuse si la page anglaise existe sans être déclarée.
-5. **Renvois vers le glossaire** (3 pages sur 163 au 11/12/2026) : au premier emploi conceptuel significatif, page par
-   page, sans réécriture ni lien automatique sur chaque occurrence ; décision de l'auteur demandée, ne bloque pas les
-   images.
+5. **Renvois vers le glossaire** (autorisés par l'auteur le 11/12/2026 ; il y en avait sur 3 pages sur 163) : 29 posés
+   le jour même sur 15 fichiers, FR et EN, chacun jugé dans son contexte. Règle pour toute page neuve ou reprise : un
+   terme du cadre employé **comme concept** se relie à sa première occurrence significative (`/glossaire/#id`,
+   `/en/glossaire/#id`), sans réécrire la phrase, un renvoi par terme et par page. Pas de renvoi : dans un titre ; sur
+   la page qui définit le terme ; quand la page lie déjà la page propre de la notion ; pour un emploi au sens courant
+   (« configuration » d'un parcours, « saturation » d'un budget) ; sur les pages des working papers, qui introduisent
+   ces concepts ; sur les fiches des livres et du guichet, pages d'achat. Aucun contrôle ne juge le sens : discipline
+   de session ; `audit-liens-build.py` vérifie les ancres.
 
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 

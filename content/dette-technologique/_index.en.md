@@ -100,10 +100,10 @@ Technological debt in the anthropic sense designates something else: an **econom
 Three operations turn an infrastructure cost into a debt:
 
 1. **Commitment** — long-term energy purchase contracts, land leases of several decades, equipment orders that straddle political cycles: the future cost is locked in at the present.
-2. **Guarantee** — public schemes that alter the risk profile of private investment to make it attractive to institutional capital (pension funds, insurers, asset managers) (the *derisking* that Daniela Gabor describes for development investment and that AWP-06 transposes to digital infrastructures): where this arrangement applies, if the bet fails, the public bears the cost.
+2. **Guarantee** — public schemes that alter the risk profile of private investment to make it attractive to institutional capital (pension funds, insurers, asset managers) (the *[derisking](/en/glossaire/#derisking)* that Daniela Gabor describes for development investment and that AWP-06 transposes to digital infrastructures): where this arrangement applies, if the bet fails, the public bears the cost.
 3. **Irreversibilisation** — once the network is built, the territory equipped, the uses installed, going back costs more than continuing: yesterday's choice becomes tomorrow's constraint.
 
-[AWP-06](/en/awp/awp-06/) proposes a testable grid of **four coupled cost registers** — energy, matter, territory, attention: for a given case, one documents what each register commits, and what easing one shifts onto the others. AWP-06 proposes it; it does not yet report a test. These registers do not add up: they couple. Reducing one can shift the burden to the others: establishing this, case by case, is what the grid is for.
+[AWP-06](/en/awp/awp-06/) proposes a testable grid of **four [coupled cost registers](/en/glossaire/#coupled-cost-registers)** — energy, matter, territory, attention: for a given case, one documents what each register commits, and what easing one shifts onto the others. AWP-06 proposes it; it does not yet report a test. These registers do not add up: they couple. Reducing one can shift the burden to the others: establishing this, case by case, is what the grid is for.
 
 ## The case of data centers
 

@@ -99,10 +99,10 @@ La dette technologique au sens anthropique désigne autre chose&nbsp;: un mécan
 Trois opérations transforment un coût d'infrastructure en dette&nbsp;:
 
 1. **L'engagement** — contrats d'achat d'énergie de long terme, baux fonciers de plusieurs décennies, commandes d'équipements qui enjambent les cycles politiques&nbsp;: le coût futur est verrouillé au présent.
-2. **La garantie** — dispositifs publics qui altèrent le profil de risque de l'investissement privé pour le rendre attractif aux capitaux institutionnels (fonds de pension, assureurs, gestionnaires d'actifs) (le *derisking*, que Daniela Gabor décrit pour les investissements du développement et qu'AWP-06 transpose aux infrastructures numériques)&nbsp;: là où ce dispositif joue, si le pari échoue, la collectivité paie.
+2. **La garantie** — dispositifs publics qui altèrent le profil de risque de l'investissement privé pour le rendre attractif aux capitaux institutionnels (fonds de pension, assureurs, gestionnaires d'actifs) (le *[derisking](/glossaire/#derisking)*, que Daniela Gabor décrit pour les investissements du développement et qu'AWP-06 transpose aux infrastructures numériques)&nbsp;: là où ce dispositif joue, si le pari échoue, la collectivité paie.
 3. **L'irréversibilisation** — une fois le réseau construit, le territoire équipé, les usages installés, revenir en arrière coûte plus cher que continuer&nbsp;: le choix d'hier devient la contrainte de demain.
 
-[AWP-06](/awp/awp-06/) propose une grille testable de **quatre registres de coûts couplés** — énergie, matière, territoire, attention&nbsp;: pour un cas donné, on documente ce que chaque registre engage, et ce qu'un allègement de l'un reporte sur les autres. AWP-06 la propose&nbsp;; il ne rapporte pas encore de test. Ces registres ne s'additionnent pas&nbsp;: ils se couplent. Réduire l'un peut déplacer la charge vers les autres&nbsp;: c'est ce que la grille demande d'établir, cas par cas.
+[AWP-06](/awp/awp-06/) propose une grille testable de **quatre [registres de coûts couplés](/glossaire/#registres-de-couts-couples)** — énergie, matière, territoire, attention&nbsp;: pour un cas donné, on documente ce que chaque registre engage, et ce qu'un allègement de l'un reporte sur les autres. AWP-06 la propose&nbsp;; il ne rapporte pas encore de test. Ces registres ne s'additionnent pas&nbsp;: ils se couplent. Réduire l'un peut déplacer la charge vers les autres&nbsp;: c'est ce que la grille demande d'établir, cas par cas.
 
 ## Le cas des data centers
 
