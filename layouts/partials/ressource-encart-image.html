@@ -1,0 +1,7 @@
+{{- /* ressource-encart-image.html : l'image d'un encart de /ressources/ (encart d'une page, carte d'une discipline).
+       Entrée : dict { vig (chemin de la vignette, partials/vignette-ressource.html), href }. L'encart la montre à 277 px de
+       large au plus : la version téléphone (`vig-X-m.jpg`, textes à 32 px, soit 12 px à cette taille) sert à toutes les
+       largeurs quand elle existe (scripts/og_ressources_figures.py, scripts/og_escales.py ; 11/12/2026). */ -}}
+{{- with .vig }}{{ $m := replace . ".jpg" "-m.jpg" }}{{ $src := cond (fileExists (printf "static/%s" $m)) $m . -}}
+<a class="ressources-index__encart-image" href="{{ $.href }}" tabindex="-1" aria-hidden="true"><img src="/{{ $src }}" alt="" width="720" height="378" loading="lazy"></a>
+{{- end -}}

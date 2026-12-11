@@ -155,8 +155,8 @@ déploiement ; toute page dont le front matter déclare `donnees:`) : carte de p
 (bloc `dataset:` du front matter, gabarit `schema-dataset-page.html`) ; JSON **et** CSV du jeu dans `static/` ;
 appel au livre sans note Amazon (`avis="non"`) ; **vignette d'index** `static/images/vig-X.jpg` pour `og_image: images/og-X.jpg`.
 
-**Toute ressource porte une vignette d'index** (auteur, 02/11/2026) : pas forcément un graphe (nuage de mots, frise, tuiles,
-`scripts/og_notions.py`, `scripts/og_ressources_texte.py`), mais rien que la page ne dise. Organe unique
+**Toute ressource porte une vignette d'index** (auteur, 02/11/2026) : pas forcément un graphe, mais rien que la page ne dise ;
+pour les pages de texte, la forme suit ce que la page établit (section « Figures des pages de texte » ci-dessous). Organe unique
 `partials/vignette-ressource.html` ; verrou `vignettes_index()` de `check-ressource-modele.py` pour toute page à `ressource.bloc`.
 Cette règle prime sur la phrase « cartes crème » ci-dessous. Garanties communes, jamais un plan unique : vignette, titre, chapô,
 date, appartenance, sommaire dès 5 sections, sources nommées, retour à l'index. FAQ, livre, révisions restent conditionnels.
@@ -657,10 +657,41 @@ maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`.
    la carte dérivé des repères (`partials/head.html`).
 4. **Les relations du corpus (livre, ressources voisines) ne vont pas dans l'image** : elles restent des liens choisis
    page par page (« Pour aller plus loin », règle « Attribution, prolongements »).
-5. **Hors champ, déclaré** : les versions anglaises gardent leur carte (`og_ressources_texte.py`) ; les autres pages de
-   texte (notions, guides sans données, IA, enseignants, « neuf promesses ») restent à l'ancien générateur jusqu'à leur
-   passage, page par page, après mesure des cinq pilotes (clics internes, accès aux ouvrages, partages) et si
-   l'entretien reste maîtrisé.
+5. **Hors champ, déclaré** : deux de ces cinq pages ont une version anglaise (chercheur indépendant, écriture) ; elles
+   gardent leur ancienne carte (`og_ressources_texte.py`, qui ne produit plus qu'elles) jusqu'à ce que la constellation
+   passe en anglais. Les autres pages de texte ont leur propre logique depuis le 11/12/2026 : section suivante.
+
+## Figures des pages de texte — une logique par ce que la page établit (auteur, 11/12/2026)
+
+Arbitrage définitif de l'auteur (pièce `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\_PIECES_RECUES\ARBITRAGE_FINAL_LOGIQUES_RESSOURCES_2026-12-11.pdf`,
+SHA-256 `e1182dd0…a64c`), après deux contre-expertises arbitrées point par point
+(`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-11_LOGIQUES_RESSOURCES_arbitrage.md`) ; maquettes :
+`D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\logiques_ressources\`. **« Élégance = sobriété »** (auteur).
+
+1. **La forme découle du contenu, l'unité vient de la grammaire.** Constellation pour des relations datées autour d'un
+   sujet (escales, « Idées et méthode ») ; schéma conceptuel (anthropie : ici, ailleurs) ; carte raisonnée (glossaire :
+   cinq familles, un point par terme, jamais de taille fondée sur une fréquence) ; questions et textes d'appui (IA) ;
+   points (Registre) ; diagramme d'un mécanisme : cycle, chaîne, éventail, convergence ; échelle de seuils (rebond) ;
+   regroupement (neuf promesses, obstacles principaux non exclusifs) ; frise (durées) ; grille à remplir, sans corrigé
+   (activité de Première). Les 31 pages de données gardent leur graphique (29 images, deux réemplois). Un seul point
+   focal ; une vignette n'est pas une figure exhaustive ; aucun cadre, aucune ombre ; l'or seulement pour le sujet de
+   la figure ou un seuil nommé.
+2. **Une chaîne** : `scripts/og_ressources_figures.py`, manifeste `data/ressources_figures.yaml` (logique, bloc, et par
+   langue les libellés affichés ; `joints` pour un libellé qui joint ou abrège des mots de la page, `preuves` pour une
+   nuance dessinée : « peut-être », « conditionnels », « surtout »). Les données ne sont jamais dans le manifeste : axes
+   et familles dans le front matter, textes d'appui par les liens des sections, jalons dans les données du Registre,
+   délais dans `generer_frise_durees.py`. Chaque libellé est relu dans la page de sa langue ; un libellé absent, une
+   collision ou un texte de carte sous 29 px arrêtent tout (`--check`, `--temoin`).
+3. **Trois images par page et par langue**, sous le nom de son `og_image` : vignette (392 px au plus étroit), vignette
+   téléphone dessinée pour 32 px (jamais une réduction ; bande des blocs sans intitulé), carte 1 200 × 630 (titre et
+   accroche à gauche dans 410 px, dessin du téléphone à droite, textes du dessin à 29 px au moins, signature et domaine,
+   sans licence). Texte alternatif de la carte écrit dans `data/ressources_figures.json`, lu par `partials/head.html`
+   (un `og_image_alt` déclaré garde la priorité ; il n'y en a plus sur ces pages).
+4. **Ajouter une page** : une entrée au manifeste (sa logique existante, ou une nouvelle fonction de dessin si la page
+   établit autre chose) ; le script la refuse si la page anglaise existe sans être déclarée.
+5. **Renvois vers le glossaire** (3 pages sur 163 au 11/12/2026) : au premier emploi conceptuel significatif, page par
+   page, sans réécriture ni lien automatique sur chaque occurrence ; décision de l'auteur demandée, ne bloque pas les
+   images.
 
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 

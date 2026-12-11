@@ -1,7 +1,6 @@
 ---
 title: "Qu'est-ce que l'anthropie ?"
 og_image: "images/og-notion-anthropie.jpg"
-og_image_alt: "Carte de partage : « Qu’est-ce que l’anthropie ? » et son schéma"
 date: 2026-04-03  # premiere mise en ligne possible sur stephane-lalut.com (CNAME acf728c, 03/04/2026) ; premiere capture publique Wayback le 16/04/2026 (audit du 05/11/2026)
 lastmod: 2026-12-02  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 description: "L'anthropie, au sens développé par l'économiste Stéphane Lalut dans ANTHROPIE (2025), est l'hypothèse selon laquelle les systèmes sociaux déplacent le désordre plutôt qu'ils ne le résolvent."

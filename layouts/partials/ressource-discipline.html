@@ -13,7 +13,7 @@
 {{- $mot := cond (eq $n 1) "un" (cond (lt $n (len .mots)) (index .mots $n) (string $n)) -}}
 {{- $vig := partial "vignette-ressource.html" $p -}}
 <aside class="ressources-index__encart{{ if not $vig }} ressources-index__encart--sans-image{{ end }}">
-  {{- with $vig }}<a class="ressources-index__encart-image" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="/{{ . }}" alt="" width="720" height="378" loading="lazy"></a>{{ end }}
+  {{- partial "ressource-encart-image.html" (dict "vig" $vig "href" $p.RelPermalink) }}
   <div class="ressources-index__encart-corps">
     {{ with $d.nature }}<p class="ressources-index__nature">{{ partial "fr-typo.html" . }}</p>{{ end }}
     <h3><a href="{{ $p.RelPermalink }}">{{ partial "fr-typo.html" $d.titre }}</a></h3>

@@ -1,7 +1,6 @@
 ---
 title: "Intelligence artificielle et société : coûts, savoir et pouvoir"
 og_image: "images/og-texte-ia.jpg"
-og_image_alt: "Carte de partage : « Intelligence artificielle et société »"
 description: "Chacun sur son terrain, six textes de Stéphane Lalut parus en 2026 dans En attendant Nadeau, Terrestres et Sociologie du travail montrent un signal pris pour ce qu'il devait établir : une dépendance pour une nécessité, une métrique pour le travail accompli, l'absence de recours pour une décision juste. Avec deux de ses livres et le working paper AWP-06, ils traitent l'intelligence artificielle comme fait économique, historique, politique, culturel et social."
 chapo: "L'intelligence artificielle promet de simplifier le travail, d'améliorer les décisions et de faciliter l'accès au savoir. Mais que deviennent les coûts qu'elle ne montre pas, le travail qu'elle prétend remplacer, les erreurs qu'une administration ne corrige pas quand personne ne les conteste ? Et qui vérifie ses réponses ? À partir de six textes parus en 2026 dans trois revues, de deux de ses livres et d'un document de travail, l'économiste Stéphane Lalut en propose une lecture économique, historique et sociale."
 date: 2026-12-04

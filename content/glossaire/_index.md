@@ -13,7 +13,6 @@ title: "Glossaire"
 og_title: "Glossaire — les notions, définies et sourcées — S. Lalut"
 description: "Glossaire des termes clés du cadre anthropique."
 og_image: "images/og-glossaire.jpg"
-og_image_alt: "Glossaire — Anthropie. On ne crée pas l'ordre, on déplace le désordre."
 carte:  # carte du vocabulaire (shortcode glossaire-carte) : ensembles nommés par l'introduction ; chaque ancre doit exister (errorf au build)
   titre: "Carte du vocabulaire"
   coeur: {id: "anthropie", t: "Anthropie", d: "Les systèmes sociaux déplacent le désordre plutôt qu'ils ne le résolvent."}

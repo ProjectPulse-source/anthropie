@@ -1,7 +1,6 @@
 ---
 title: "Qu'est-ce que l'effet rebond, et quand devient-il un paradoxe de Jevons ?"
 og_image: "images/og-notion-rebond.jpg"
-og_image_alt: "Carte de partage : « L’effet rebond » et son schéma"
 description: "L'effet rebond désigne la part des économies d'énergie attendues d'un gain d'efficacité qui ne se réalise pas, parce que ce gain incite à consommer davantage ; quand la reprise dépasse le gain, la consommation finit plus haute qu'elle ne l'aurait été sans lui : c'est le paradoxe de Jevons. Comment on le mesure, ce que la recherche dit de son ampleur, ce qui le distingue du découplage."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)
 date: 2026-07-24

@@ -726,6 +726,23 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-11 (nuit) — Figures des pages de texte : une logique par ce que la page établit (arbitrage définitif)
+
+- Douze pages de texte de /ressources/ (FR) et leurs dix versions anglaises : vignette, vignette téléphone (nouvelle,
+  `vig-X-m.jpg`) et carte de partage refaites par `scripts/og_ressources_figures.py`, manifeste `data/ressources_figures.yaml`
+  (logiques : schéma ici/ailleurs, carte des cinq familles du glossaire, questions et textes d'appui, points du Registre,
+  cycle, chaîne, chaîne et registres, échelle de seuils, convergence, regroupement, frise, grille sans corrigé). Maquettes
+  v1 et v2, deux contre-expertises arbitrées, arbitrage définitif de l'auteur (« élégance = sobriété », pas de cadre doré) :
+  `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-11_LOGIQUES_RESSOURCES_arbitrage.md`.
+- Contrôles : libellés relus dans la page de leur langue (`joints`, `preuves`), témoin vu mordre ; 0 collision sur 66
+  images ; textes des dessins de carte à 31,9 px au moins sur 1 200 (cible 29). Texte alternatif des cartes dérivé
+  (`data/ressources_figures.json`, branche de `partials/head.html`) : 22 `og_image_alt` retirés.
+- Encarts de l'index (définition de l'anthropie, cartes de discipline) : image à 277 px, version téléphone servie quand
+  elle existe (`partials/ressource-encart-image.html`, un seul organe pour les deux) ; la vignette y tombait à 220 px.
+- `og_notions.py` ne produit plus rien (outils de dessin gardés pour l'autre script) ; `og_ressources_texte.py` ne garde
+  que les cartes anglaises de « chercheur » et « écriture ». CLAUDE.md : section « Figures des pages de texte ».
+- Reste : renvois contextuels vers le glossaire (3 pages sur 163), décision de l'auteur demandée.
+
 ### 2026-12-11 (soir) — Constellations des idées : « Idées et méthode » en production ; nœuds plats
 
 - Cinq pages (Pouvoir, Citations, Écriture, Tabula rasa, Chercheur) : bloc `constellation:` (repères déclarés avec ancre

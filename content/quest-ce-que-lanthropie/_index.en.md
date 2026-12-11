@@ -1,7 +1,6 @@
 ---
 title: "What is anthropy?"
 og_image: "images/og-notion-anthropie-en.jpg"
-og_image_alt: "Share card: “What is anthropy?” and its diagram"
 date: 2026-04-03  # first possible publication on stephane-lalut.com (CNAME acf728c, 03/04/2026); first public Wayback capture 16/04/2026 (audit of 05/11/2026)
 lastmod: 2026-12-02  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 # slug: est ignoré par Hugo sur les _index.md de section — l'URL réelle reste

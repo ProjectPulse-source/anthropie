@@ -1,13 +1,10 @@
 #!/usr/bin/env python3
-"""Cartes de partage et vignettes d'index des six notions à schéma (02/11/2026, demande de l'auteur).
-
-Même fabrique que les cartes du dossier Dette (og_dossier_dette.carte). Le schéma de la page est redessiné à l'échelle de
-la carte, jamais recadré. Chaque libellé est relu dans la page source : s'il n'y figure plus, la carte n'est pas dessinée.
-Écrit : static/images/{og,vig}-notion-<nom>{,-en}.jpg.
+"""Outils de dessin des anciennes cartes de texte (schéma en boîtes, vérification des libellés dans la page), employés
+par scripts/og_ressources_texte.py pour ses deux dernières cartes. Les six cartes de notions qu'il produisait depuis le
+02/11/2026 viennent depuis le 11/12/2026 de scripts/og_ressources_figures.py ; plus rien ne s'écrit d'ici.
 """
 from __future__ import annotations
 
-import math
 import sys
 from pathlib import Path
 
@@ -74,78 +71,8 @@ def schema(etages):
     return dessin
 
 
-def spirale(noms):
-    """Cinq états sur une spirale montante, comme la figure de la page (dessin réduit, sans échelle)."""
-    def dessin(d) -> None:
-        cx, cy = (X0 + X1) / 2 - 70, (HAUT + BAS) / 2 + 6
-        pts = []
-        for k in range(0, 361):
-            a = math.radians(k * 2.0 - 90)
-            r = 42 + k * 0.32
-            pts.append((cx + r * math.cos(a) * 1.05, cy + r * math.sin(a) * 0.92))
-        d.line(pts, fill=og.C1, width=4, joint="curve")
-        f = og.font("inter", 19, 600)
-        for i, t in enumerate(noms):
-            k = 72 + i * 72
-            x, y = pts[k]
-            col = og.C2 if i >= 3 else og.C1
-            d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=col)
-            d.text((X1 - 150, HAUT + 34 + i * 54), t, font=f, fill=og.INK)
-            d.ellipse([X1 - 174, HAUT + 40 + i * 54, X1 - 160, HAUT + 54 + i * 54], fill=col)
-    return dessin
 
 
-C1, C2, SEC = og.C1, og.C2, og.SEC
-CARTES = [
-    ("anthropie", "quest-ce-que-lanthropie", "quest-ce-que-lanthropie", "en/quest-ce-que-lanthropie",
-     ["Qu’est-ce que", "l’anthropie ?"], ["What is", "anthropy?"],
-     "Une hypothèse : le désordre est déplacé, pas résolu.", "A hypothesis: disorder is displaced, not resolved.",
-     lambda m: schema([(m[0], C1, True), (m[1], SEC, False)]),
-     ([["Ordre local"], ["Spatial", "Temporel", "Social"]], [["Local order"], ["Spatial", "Temporal", "Social"]]), False),
-    ("boucle", "boucle-anthropique", "boucle-anthropique", "en/anthropic-loop",
-     ["La boucle", "anthropique"], ["The anthropic", "loop"],
-     "Un modèle conditionnel, de l’ordre à son retour.", "A conditional model, from order to its return.",
-     lambda m: spirale(m), (["Déplacement", "Accumulation", "Saturation", "Retour", "Bifurcation"],
-                            ["Displacement", "Accumulation", "Saturation", "Return", "Bifurcation"]), True),
-    ("rebond", "effet-rebond", "effet-rebond", "en/rebound-effect",
-     ["L’effet rebond"], ["The rebound", "effect"],
-     "Comment un gain d’efficacité revient en consommation.", "How an efficiency gain comes back as consumption.",
-     lambda m: schema([(m[0], C1, True), (m[1], SEC, False), (m[2], C2, True)]),
-     ([["Gain d’efficacité"], ["Direct", "Indirect", "Macroéconomique"], ["Rebond partiel", "Paradoxe de Jevons"]],
-      [["Efficiency gain"], ["Direct", "Indirect", "Macroeconomic"], ["Partial rebound", "Jevons paradox"]]), False),
-    ("communs", "communs-negatifs", "communs-negatifs", "en/negative-commons",
-     ["Les communs", "négatifs"], ["Negative", "commons"],
-     "Du transfert à l’héritage.", "From transfer to legacy.",
-     lambda m: schema([(m[0], C1, True), (m[1], SEC, False), (m[2], C2, True)]),
-     ([["Un ordre produit"], ["Déplacement", "Accumulation", "Saturation"], ["Un commun négatif"]],
-      [["An order produced"], ["Displacement", "Accumulation", "Saturation"], ["A negative commons"]]), False),
-    ("dette-techno", "dette-technologique", "dette-technologique", "en/technological-debt",
-     ["La dette", "technologique"], ["Technological", "debt"],
-     "Comment un coût d’infrastructure devient une dette.", "How an infrastructure cost becomes a debt.",
-     lambda m: schema([(m[0], C1, True), (m[1], SEC, False), (m[2], C2, True)]),
-     ([["Infrastructure numérique"], ["Engagement", "Garantie", "Irréversibilisation"],
-       ["Énergie", "Matière", "Territoire", "Attention"]],
-      [["Digital infrastructure"], ["Commitment", "Guarantee", "Irreversibility"],
-       ["Energy", "Matter", "Territory", "Attention"]]), False),
-    ("reversibilite", "reversibilite-sociale", "reversibilite-sociale", "en/social-reversibility",
-     ["La réversibilité", "sociale"], ["Social", "reversibility"],
-     "Ce qui permet de rebondir : V = f(C, T, A).", "What makes bouncing back possible: V = f(C, T, A).",
-     lambda m: schema([(m[0], SEC, False), (m[1], C1, True)]),
-     ([["Capacité de repli", "Tarif d’échec", "Réadmission"], ["Réversibilité sociale"]],
-      [["Fallback capacity", "Price of failure", "Readmission"], ["Social reversibility"]]), False),
-]
-
-
-def main() -> int:
-    for nom, page, url_fr, url_en, t_fr, t_en, a_fr, a_en, fab, (m_fr, m_en), plat_liste in CARTES:
-        for en, m in ((False, m_fr), (True, m_en)):
-            verifie(page, en, m if plat_liste else [x for r in m for x in r])
-        og.carte("og-notion-%s-en.jpg" % nom, t_en, a_en, "Stéphane Lalut · CC BY 4.0",
-                 "stephane-lalut.com/%s/" % url_en, fab(m_en), [])
-        og.carte("og-notion-%s.jpg" % nom, t_fr, a_fr, "Stéphane Lalut · CC BY 4.0",
-                 "stephane-lalut.com/%s/" % url_fr, fab(m_fr), [])
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+# Les six cartes de notions sont produites depuis le 11/12/2026 par scripts/og_ressources_figures.py (arbitrage définitif
+# de l'auteur, « une logique de présentation par type de contenu ») ; ce fichier ne garde que les outils de dessin
+# (verifie, schema) qu'emploie encore scripts/og_ressources_texte.py.

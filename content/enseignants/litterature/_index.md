@@ -2,8 +2,7 @@
 title: "Enseigner la vérification des citations en français : une activité de Première"
 description: "Une activité de français pour la Première, à l'heure de l'IA : une réponse juste est-elle une réponse vérifiée ? Cinq citations prêtées à Voltaire, Hugo, La Fontaine et Molière, deux réponses à comparer, une enquête dans les œuvres. Fiche élève imprimable, sans écran, et corrigé."
 og_title: "Authentique, retouchée ou introuvable ? — une activité de français, Première"
-og_image: "images/og-texte-litterature.jpg"   # carte propre (scripts/og_ressources_texte.py) ; vignette vig-texte-litterature.jpg lue par /ressources/
-og_image_alt: "Carte de partage : « Authentique, retouchée ou introuvable ? », activité de Première"
+og_image: "images/og-texte-litterature.jpg"   # carte, vignette et vignette téléphone : scripts/og_ressources_figures.py (manifeste data/ressources_figures.yaml)
 date: 2026-11-04
 lastmod: 2026-11-10
 # Première page de la discipline Littérature (bloc `enseigner`, `disciplines` dans content/ressources/_index.md), demandée par

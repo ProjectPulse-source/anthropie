@@ -1,0 +1,90 @@
+{
+ "boucle-anthropique|en": {
+  "alt": "Share card: “What is the anthropic loop?”; five conditional states : Displacement, Accumulation, Saturation, Return, Bifurcation ; transfer arrest ; re-displaces",
+  "mini_carte": 32.0
+ },
+ "boucle-anthropique|fr": {
+  "alt": "Carte de partage : « Qu'est-ce que la boucle anthropique ? » ; cinq états conditionnels : Déplacement, Accumulation, Saturation, Retour, Bifurcation ; arrêt du transfert ; re-déplace",
+  "mini_carte": 32.0
+ },
+ "combien-de-temps-une-erreur-reste-inscrite|fr": {
+  "alt": "Carte de partage : « Combien de temps une erreur reste-t-elle inscrite ? Fichier bancaire, casier, permis, assurance » ; Délais de six mois à quarante ans, échelle logarithmique : Permis à points (6 mois, 2 ans, 3 ans) ; Assurance (2 ans, 5 ans) ; FICP (5 ans, 7 ans) ; Chèques (5 ans) ; Casier judiciaire (3 ans, 4 ans, 5 ans, 6 ans, 10 ans, 20 ans, 40 ans)",
+  "mini_carte": 31.9
+ },
+ "communs-negatifs|en": {
+  "alt": "Share card: “What are negative commons?”; An order produced → Displacement → Accumulation → Saturation → A negative commons (three states of the anthropic loop : Displacement, Accumulation, Saturation)",
+  "mini_carte": 34.7
+ },
+ "communs-negatifs|fr": {
+  "alt": "Carte de partage : « Qu'est-ce que les communs négatifs ? » ; Un ordre produit → Déplacement → Accumulation → Saturation → Un commun négatif (trois états de la boucle anthropique : Déplacement, Accumulation, Saturation)",
+  "mini_carte": 36.6
+ },
+ "dette-technologique|en": {
+  "alt": "Share card: “What is technological debt?”; Digital infrastructure → Commitment → Guarantee → Irreversibilisation → Debt : Energy, Matter, Territory, Attention (coupled ; Attention : dotted: the page writes “possibly”)",
+  "mini_carte": 33.6
+ },
+ "dette-technologique|fr": {
+  "alt": "Carte de partage : « Qu'est-ce que la dette technologique ? » ; Infrastructure numérique → Engagement → Garantie → Irréversibilisation → Dette : Énergie, Matière, Territoire, Attention (couplés ; Attention : pointillé : la page écrit « peut-être »)",
+  "mini_carte": 33.6
+ },
+ "effet-rebond|en": {
+  "alt": "Share card: “What is the rebound effect, and when does it become a Jevons paradox?”; rebound (in %) : 0 %, the whole expected gain is saved ; Partial rebound ; 100 %, it is entirely taken back ; Jevons paradox : the take-back exceeds the gain",
+  "mini_carte": 32.1
+ },
+ "effet-rebond|fr": {
+  "alt": "Carte de partage : « Qu'est-ce que l'effet rebond, et quand devient-il un paradoxe de Jevons ? » ; rebond (en %) : 0 %, tout le gain attendu est économisé ; Rebond partiel ; 100 %, il est entièrement repris ; Paradoxe de Jevons : la reprise dépasse le gain",
+  "mini_carte": 32.1
+ },
+ "glossaire|en": {
+  "alt": "Share card: “Glossary”; Anthropy : Social systems displace disorder rather than resolve it. The mechanism (6) ; Thresholds and return (5) ; Configurations (3) ; The posture (1) ; Applications (6)",
+  "mini_carte": 37.9
+ },
+ "glossaire|fr": {
+  "alt": "Carte de partage : « Glossaire » ; Anthropie : Les systèmes sociaux déplacent le désordre plutôt qu’ils ne le résolvent. Le mécanisme (6) ; Les seuils et le retour (5) ; Les configurations (3) ; La posture (1) ; Les applications (6)",
+  "mini_carte": 37.9
+ },
+ "intelligence-artificielle-et-societe|en": {
+  "alt": "Share card: “Artificial Intelligence and Society: Costs, Knowledge and Power”; What a system does not see or count does not disappear: it passes to others. Necessity (En attendant Nadeau, AWP-06) ; Costs (Terrestres, ANTHROPIE) ; Work (Sociologie du travail, L’Odyssée des idées) ; Administration (En attendant Nadeau) ; Verification (En attendant Nadeau) ; History (En attendant Nadeau)",
+  "mini_carte": 38.3
+ },
+ "intelligence-artificielle-et-societe|fr": {
+  "alt": "Carte de partage : « Intelligence artificielle et société : coûts, savoir et pouvoir » ; Ce qu’un dispositif ne voit pas ou ne compte pas ne disparaît pas pour autant : il passe à d’autres. Nécessité (En attendant Nadeau, AWP-06) ; Coûts (Terrestres, ANTHROPIE) ; Travail (Sociologie du travail, L’Odyssée des idées) ; Administration (En attendant Nadeau) ; Vérification (En attendant Nadeau) ; Histoire (En attendant Nadeau)",
+  "mini_carte": 38.3
+ },
+ "litterature|fr": {
+  "alt": "Carte de partage : « Enseigner la vérification des citations en français : une activité de Première » ; Authentique, Retouchée, Introuvable ? Cinq citations prêtées à Voltaire, Hugo, La Fontaine, Voltaire, Molière",
+  "mini_carte": 36.2
+ },
+ "que-peut-faire-un-president-promesse-par-promesse|en": {
+  "alt": "Share card: “Nine campaign promises: what can a president really do?”; Nine promises depend mainly on : Decentralised economic decisions (Wages, Prices, Jobs) ; Training and observation lead times (Health, Schools) ; Judges’ decisions, enforcement capacity (Security, Immigration) ; Long trajectories, shared commitments (Debt, Climate)",
+  "mini_carte": 33.3
+ },
+ "que-peut-faire-un-president-promesse-par-promesse|fr": {
+  "alt": "Carte de partage : « Neuf promesses de campagne : que peut vraiment faire un président ? » ; Neuf promesses dépendent surtout de : Décisions économiques décentralisées (Salaires, Prix, Emploi) ; Délais de formation et d’observation (Santé, École) ; Décisions de juges, capacités d’exécution (Sécurité, Immigration) ; Trajectoires longues, engagements partagés (Dette, Climat)",
+  "mini_carte": 33.3
+ },
+ "quest-ce-que-lanthropie|en": {
+  "alt": "Share card: “What is anthropy?”; Here, a local order ; elsewhere : Spatial (another place), Temporal (another time), Social (another group). These three axes are not mutually exclusive.",
+  "mini_carte": 38.2
+ },
+ "quest-ce-que-lanthropie|fr": {
+  "alt": "Carte de partage : « Qu'est-ce que l'anthropie ? » ; Ici, un ordre local ; ailleurs : Spatial (autre lieu), Temporel (autre temps), Social (autre groupe). Ces trois axes ne s’excluent pas.",
+  "mini_carte": 38.4
+ },
+ "registre-des-couts-deportes|en": {
+  "alt": "Share card: “The Register of Offloaded Costs”; 168 milestones ; Age 1 : 8, Age 2 : 7, Age 3 : 34, Age 4 : 20, Age 5 : 24, Age 6 : 29, Age 7 : 46 ; 68 with a stop in L’Odyssée des idées",
+  "mini_carte": 33.2
+ },
+ "registre-des-couts-deportes|fr": {
+  "alt": "Carte de partage : « Le Registre des coûts déportés » ; 168 jalons ; Âge 1 : 8, Âge 2 : 7, Âge 3 : 34, Âge 4 : 20, Âge 5 : 24, Âge 6 : 29, Âge 7 : 46 ; 68 avec une escale de L’Odyssée des idées",
+  "mini_carte": 33.2
+ },
+ "reversibilite-sociale|en": {
+  "alt": "Share card: “What is social reversibility?”; Fallback capacity, Price of failure, Readmission → Social reversibility, V = f(C, T, A)",
+  "mini_carte": 33.7
+ },
+ "reversibilite-sociale|fr": {
+  "alt": "Carte de partage : « Qu'est-ce que la réversibilité sociale ? » ; Capacité de repli, Tarif d’échec, Réadmission → Réversibilité sociale, V = f(C, T, A)",
+  "mini_carte": 33.6
+ }
+}

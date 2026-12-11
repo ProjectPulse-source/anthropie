@@ -2,7 +2,6 @@
 title: "Artificial Intelligence and Society: Costs, Knowledge and Power"
 url: /en/artificial-intelligence-and-society/
 og_image: "images/og-texte-ia-en.jpg"
-og_image_alt: "Share card: “Artificial Intelligence and Society”"
 description: "Each in its own field, six texts by Stéphane Lalut published in 2026 in three French journals (En attendant Nadeau, Terrestres, Sociologie du travail) show a signal being taken for what it was supposed to establish: dependence for necessity, a metric for work done, the absence of appeals for a just decision. Together with two books and a working paper by the same author, they treat artificial intelligence as an economic, historical, political, cultural and social fact."
 chapo: "Artificial intelligence promises to simplify work, improve decisions and widen access to knowledge. But what becomes of the costs it does not show, the work it is said to replace, the errors an administration does not correct when no one contests them? And who checks its answers? In six texts published in 2026 in three French journals, two books and a working paper, the economist Stéphane Lalut offers an economic, historical and social reading of it. This page summarises them in English; the texts themselves are in French."
 date: 2026-12-04

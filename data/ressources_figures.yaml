@@ -1,0 +1,227 @@
+# Figures des pages de texte de /ressources/ : manifeste (arbitrage définitif de l'auteur, 11/12/2026, pièce archivée
+# D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\_PIECES_RECUES\ARBITRAGE_FINAL_LOGIQUES_RESSOURCES_2026-12-11.pdf).
+# Lu par scripts/og_ressources_figures.py, qui produit pour chaque page et chaque langue la vignette d'index, la vignette
+# téléphone et la carte de partage, sous le nom de son `og_image`.
+#
+# Une entrée par page : sa LOGIQUE (la forme découle de ce que la page établit), son bloc, et par langue les libellés
+# affichés. Chaque libellé se relit mot pour mot dans la page de sa langue (casse et point final ignorés) ; `joints:`
+# donne, pour un libellé qui joint ou abrège des mots de la page, les fragments à y relire ; `preuves:` les mots de la
+# page qui fondent une nuance dessinée (« peut-être », « conditionnels »). Les légendes, qui décrivent les marques du
+# dessin, ne sont pas relues. Les DONNÉES ne sont jamais ici : axes, familles,
+# jalons, délais et renvois se lisent dans la page ou ses fichiers de données (voir le générateur). Une page sans `en:`
+# n'a pas de version anglaise.
+# Grammaire : fond blanc, bleu profond, nœuds plats, Inter et Newsreader ; or seulement pour le sujet de la figure ou un
+# seuil nommé ; aucun cadre, aucune ombre (« élégance = sobriété », auteur, 11/12/2026).
+
+quest-ce-que-lanthropie:
+  logique: axes            # schéma « Ici / Ailleurs » : front matter `trois_axes` de la page
+  bloc: notions
+  fr:
+    note: "Ces trois axes ne s’excluent pas."
+    accroche: "Les systèmes sociaux déplacent le désordre plutôt qu’ils ne le résolvent."
+  en:
+    note: "These three axes are not mutually exclusive."
+    accroche: "Social systems displace disorder rather than resolve it."
+
+glossaire:
+  logique: familles        # cœur, définition et cinq ensembles : front matter `carte` ; un point par terme
+  bloc: notions
+  fr:
+    legende: "un point par terme"
+    accroche: "Les termes clés du cadre anthropique."
+    joints: {"Les termes clés du cadre anthropique.": ["termes clés du cadre anthropique"]}
+  en:
+    legende: "one dot per term"
+    accroche: "Key terms of the anthropic framework."
+
+intelligence-artificielle-et-societe:
+  logique: questions       # six questions ; sous chacune, les textes du tableau auxquels sa section renvoie
+  bloc: ia
+  textes:                  # nom affiché : fragment d'adresse qui reconnaît le lien dans la section
+    - {nom: "En attendant Nadeau", lien: "en-attendant-nadeau.fr"}
+    - {nom: "AWP-06", lien: "/awp/awp-06/"}
+    - {nom: "Terrestres", lien: "terrestres.org"}
+    - {nom: "ANTHROPIE", lien: "/livres/anthropie-ordre-ici-dette-ailleurs/"}
+    - {nom: "Sociologie du travail", lien: "journals.openedition.org/sdt"}
+    - {nom: "L’Odyssée des idées", lien: "/livres/lodyssee-des-idees/"}
+  questions: [necessite, couts, travail, administration, verification, histoire]   # ancres des sections
+  fr:
+    questions: ["Nécessité", "Coûts", "Travail", "Administration", "Vérification", "Histoire"]
+    exergue: "Ce qu’un dispositif ne voit pas ou ne compte pas ne disparaît pas pour autant : il passe à d’autres."
+    accroche: "Ce qu’un dispositif ne voit pas ou ne compte pas ne disparaît pas pour autant : il passe à d’autres."
+  en:
+    questions: ["Necessity", "Costs", "Work", "Administration", "Verification", "History"]
+    exergue: "What a system does not see or count does not disappear: it passes to others."
+    accroche: "What a system does not see or count does not disappear: it passes to others."
+
+registre-des-couts-deportes:
+  logique: points          # un point par jalon, par âge ; données data/registre_couts_deportes{,_en}.json
+  bloc: notions
+  fr:
+    age: "Âge"
+    jalons: "jalons"
+    legende: "avec une escale de L’Odyssée des idées"
+    accroche: "Des premiers outils aux algorithmes contemporains."
+    joints: {"Des premiers outils aux algorithmes contemporains.": ["des premiers outils", "aux algorithmes contemporains"]}
+  en:
+    age: "Age"
+    jalons: "milestones"
+    legende: "with a stop in L’Odyssée des idées"
+    accroche: "From the first stone tools to contemporary algorithms."
+    joints: {"From the first stone tools to contemporary algorithms.": ["the first stone tools", "to contemporary algorithms"]}
+
+boucle-anthropique:
+  logique: cycle
+  bloc: notions
+  fr:
+    etats: ["Déplacement", "Accumulation", "Saturation", "Retour", "Bifurcation"]
+    arret: "arrêt du transfert"
+    redeplace: "re-déplace"
+    conditionnels: "cinq états conditionnels"
+    accroche: "Ce que devient un coût déplacé."
+    preuves: ["aucun des états suivants n'est obligé"]
+  en:
+    etats: ["Displacement", "Accumulation", "Saturation", "Return", "Bifurcation"]
+    arret: "transfer arrest"
+    redeplace: "re-displaces"
+    conditionnels: "five conditional states"
+    accroche: "What becomes of a displaced cost."
+    preuves: ["none of the later states is compulsory"]
+
+communs-negatifs:
+  logique: chaine
+  bloc: notions
+  fr:
+    etapes: ["Un ordre produit", "Déplacement", "Accumulation", "Saturation", "Un commun négatif"]
+    note: "trois états de la boucle anthropique"
+    accroche: "Ce dont nous héritons collectivement sans l’avoir choisi."
+    joints: {"trois états de la boucle anthropique": ["boucle anthropique"]}
+  en:
+    etapes: ["An order produced", "Displacement", "Accumulation", "Saturation", "A negative commons"]
+    note: "three states of the anthropic loop"
+    accroche: "What we inherit collectively without having chosen it."
+    joints: {"three states of the anthropic loop": ["anthropic loop"]}
+
+dette-technologique:
+  logique: chaine_registres
+  bloc: notions
+  fr:
+    chaine: ["Infrastructure numérique", "Engagement", "Garantie", "Irréversibilisation"]
+    dette: "Dette"
+    registres: ["Énergie", "Matière", "Territoire", "Attention"]
+    doute: "Attention"           # le registre que la page écrit au conditionnel
+    couples: "couplés"
+    legende: "pointillé : la page écrit « peut-être »"
+    accroche: "Le coût des infrastructures numériques, devenu dette."
+    joints: {"Le coût des infrastructures numériques, devenu dette.": ["le coût des infrastructures numériques", "devenu dette"]}
+    preuves: ["peut-être une attention", "quatre registres couplés"]
+  en:
+    chaine: ["Digital infrastructure", "Commitment", "Guarantee", "Irreversibilisation"]
+    dette: "Debt"
+    registres: ["Energy", "Matter", "Territory", "Attention"]
+    doute: "Attention"
+    couples: "coupled"
+    legende: "dotted: the page writes “possibly”"
+    accroche: "The cost of digital infrastructures, turned into debt."
+    joints: {"The cost of digital infrastructures, turned into debt.": ["the cost of digital infrastructures", "turned into debt"]}
+    preuves: ["possibly attention", "four coupled cost registers"]
+
+effet-rebond:
+  logique: seuils          # seuils que définit la section « Comment mesure-t-on le rebond ? »
+  bloc: notions
+  fr:
+    axe: "rebond (en %)"
+    partiel: "Rebond partiel"
+    jevons: "Paradoxe de Jevons"
+    zero: "tout le gain attendu est économisé"
+    cent: "il est entièrement repris"
+    au_dela: "la reprise dépasse le gain"
+    accroche: "Un gain d’efficacité ne garantit pas, à lui seul, une baisse de la consommation totale."
+  en:
+    axe: "rebound (in %)"
+    partiel: "Partial rebound"
+    jevons: "Jevons paradox"
+    zero: "the whole expected gain is saved"
+    cent: "it is entirely taken back"
+    au_dela: "the take-back exceeds the gain"
+    accroche: "An efficiency gain does not, on its own, guarantee a fall in total consumption."
+
+reversibilite-sociale:
+  logique: convergence
+  bloc: notions
+  fr:
+    composantes: ["Capacité de repli", "Tarif d’échec", "Réadmission"]
+    notion: "Réversibilité sociale"
+    formule: "V = f(C, T, A)"
+    accroche: "Ni un stock ni un flux : une troisième dimension de l’inégalité."
+  en:
+    composantes: ["Fallback capacity", "Price of failure", "Readmission"]
+    notion: "Social reversibility"
+    formule: "V = f(C, T, A)"
+    accroche: "Neither a stock nor a flow: a third dimension of inequality."
+
+que-peut-faire-un-president-promesse-par-promesse:
+  logique: regroupement    # conclusion du tableau de la page : neuf promesses, quatre obstacles principaux
+  bloc: promesses
+  fr:
+    gauche: "Neuf promesses"
+    droite: "dépendent surtout de"
+    groupes:
+      - {themes: ["Salaires", "Prix", "Emploi"], obstacle: "Décisions économiques décentralisées"}
+      - {themes: ["Santé", "École"], obstacle: "Délais de formation et d’observation"}
+      - {themes: ["Sécurité", "Immigration"], obstacle: "Décisions de juges, capacités d’exécution"}
+      - {themes: ["Dette", "Climat"], obstacle: "Trajectoires longues, engagements partagés"}
+    accroche: "Ce que l’exécutif peut décider, et ce qui ne dépend pas de lui."
+    joints:
+      "Décisions de juges, capacités d’exécution": ["décisions de juges", "capacités d'exécution"]
+      "Trajectoires longues, engagements partagés": ["trajectoires longues", "engagements partagés"]
+      "Ce que l’exécutif peut décider, et ce qui ne dépend pas de lui.": ["ce que l'exécutif peut décider", "ce qui ne dépend pas de lui"]
+  en:
+    gauche: "Nine promises"
+    droite: "depend mainly on"
+    groupes:
+      - {themes: ["Wages", "Prices", "Jobs"], obstacle: "Decentralised economic decisions"}
+      - {themes: ["Health", "Schools"], obstacle: "Training and observation lead times"}
+      - {themes: ["Security", "Immigration"], obstacle: "Judges’ decisions, enforcement capacity"}
+      - {themes: ["Debt", "Climate"], obstacle: "Long trajectories, shared commitments"}
+    accroche: "What the executive can decide, and what does not depend on it."
+    joints:
+      "Judges’ decisions, enforcement capacity": ["judges' decisions", "enforcement capacity"]
+      "Long trajectories, shared commitments": ["long trajectories", "shared commitments"]
+      "What the executive can decide, and what does not depend on it.": ["executive can decide", "what does not depend on it"]
+
+combien-de-temps-une-erreur-reste-inscrite:
+  logique: frise           # délais de scripts/generer_frise_durees.py (vérifiés contre le tableau de la page)
+  bloc: guides
+  fr:
+    familles:              # libellé affiché : registres du tableau qu'il regroupe
+      - {nom: "Permis à points", registres: ["Permis à points"]}
+      - {nom: "Assurance", registres: ["Assurance auto, malus", "Assurance d'un prêt, cancer ou hépatite C"]}
+      - {nom: "FICP", registres: ["Fichier des incidents de crédit (FICP)", "FICP, surendettement"]}
+      - {nom: "Chèques", registres: ["Interdiction d'émettre des chèques"]}
+      - {nom: "Casier judiciaire", registres: ["Casier, bulletin n° 2", "Casier, bulletin n° 1"]}
+    plein: "délai que fixe chaque texte"
+    creux: "doublé en récidive"
+    deux: "les deux · échelle logarithmique"
+    accroche: "Un choix, et pas le même pour tout le monde."
+    joints: {"doublé en récidive": ["doublés en récidive"]}
+
+
+enseignants/litterature:
+  logique: grille          # la question de l'activité, sans le corrigé
+  bloc: enseigner
+  fr:
+    colonnes: ["Authentique", "Retouchée", "Introuvable"]
+    rangs:
+      - {auteur: "Voltaire", incipit: "« Je ne suis pas d’accord… »"}
+      - {auteur: "Hugo", incipit: "« Ouvrez une école… »"}
+      - {auteur: "La Fontaine", incipit: "« La raison du plus fort… »"}
+      - {auteur: "Voltaire", incipit: "« Les femmes sont comme… »"}
+      - {auteur: "Molière", incipit: "« Que diable allait-il faire… »"}
+    accroche: "Une réponse juste est-elle une réponse vérifiée ?"
+    joints:                # l'incipit cité, sans ses guillemets ni ses points de suspension
+      "« Je ne suis pas d’accord… »": ["Je ne suis pas d'accord"]
+      "« Ouvrez une école… »": ["Ouvrez une école"]
+      "« La raison du plus fort… »": ["La raison du plus fort"]
+      "« Les femmes sont comme… »": ["Les femmes sont comme"]
+      "« Que diable allait-il faire… »": ["Que diable allait-il faire"]

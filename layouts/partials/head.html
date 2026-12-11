@@ -65,6 +65,12 @@
   {{- $r := slice -}}{{- range .reperes }}{{ $r = $r | append (cond (ne .second "") (printf "%s (%s)" .principal .second) .principal) }}{{ end -}}
   {{- $ogAlt = printf "Carte de partage : « %s » ; %s ; repères : %s" $.Title .centre (delimit $r ", ") -}}
 {{- end -}}{{- end -}}{{- end -}}
+{{- /* Figures des pages de texte (11/12/2026, arbitrage définitif de l'auteur) : texte alternatif de la carte écrit par
+       scripts/og_ressources_figures.py dans data/ressources_figures.json (clé « nom|langue »), comme la carte elle-même :
+       aucune ligne à tenir ; un `og_image_alt` déclaré garde la priorité. */ -}}
+{{- if not .Params.og_image_alt -}}{{- with .File -}}{{- with index site.Data.ressources_figures (printf "%s|%s" .ContentBaseName $.Lang) -}}
+  {{- $ogAlt = .alt -}}
+{{- end -}}{{- end -}}{{- end -}}
 {{- $ogURL := $ogImg | absURL -}}
 {{- $ogW := 1200 -}}{{- $ogH := 630 -}}
 {{- /* Fiches livres sans og_image explicite : l'aperçu devient la couverture

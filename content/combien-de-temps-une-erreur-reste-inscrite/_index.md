@@ -1,7 +1,6 @@
 ---
 title: "Combien de temps une erreur reste-t-elle inscrite ? Fichier bancaire, casier, permis, assurance"
 og_image: "images/og-texte-erreur.jpg"
-og_image_alt: "Carte de partage : « Une erreur inscrite, pour combien de temps ? »"
 description: "Crédit impayé, chèque sans provision, condamnation, points de permis, malus, maladie : pour chaque registre, le délai que fixe le texte, ce qui l'abrège et s'il faut agir soi-même, texte par texte, dans le droit en vigueur au 20 novembre 2026."
 chapo: "Six mois pour récupérer un point de permis quand l'infraction n'en a retiré qu'un, deux années consécutives sans sinistre pour effacer un malus, cinq ans au plus pour une interdiction d'émettre des chèques, quarante ans pour la fiche d'une condamnation pour crime ou délit — parfois davantage. Le droit français ne conserve pas toutes les traces du passé selon les mêmes règles. Certaines disparaissent avec le temps, d'autres après un remboursement déclaré, une réhabilitation ou une décision judiciaire. Et supprimer une inscription ne signifie pas toujours effacer l'information. Pour savoir quand une trace cesse de produire ses effets, trois questions comptent : quel registre la conserve, quelle condition permet d'en sortir et qui doit agir ?"
 date: 2026-11-01T09:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC

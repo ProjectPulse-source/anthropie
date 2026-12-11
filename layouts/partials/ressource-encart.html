@@ -5,7 +5,7 @@
 {{- $r := .r -}}
 {{- $vig := partial "vignette-ressource.html" $p -}}
 <aside class="ressources-index__encart{{ if not $vig }} ressources-index__encart--sans-image{{ end }}">
-  {{- with $vig }}<a class="ressources-index__encart-image" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="/{{ . }}" alt="" width="720" height="378" loading="lazy"></a>{{ end }}
+  {{- partial "ressource-encart-image.html" (dict "vig" $vig "href" $p.RelPermalink) }}
   <div class="ressources-index__encart-corps">
     {{ partial "ressource-format.html" (dict "r" $r "nature" $r.nature "isEn" .isEn) }}
     <h3><a href="{{ $p.RelPermalink }}">{{ partial "fr-typo.html" (or $r.intitule $p.Title) }}</a></h3>

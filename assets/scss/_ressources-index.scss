@@ -153,7 +153,7 @@ main .ressources-index__liste--dossier {
 
 // Encart : même allure que « Exemplaire de consultation » (_enseignants.scss).
 .ressources-index__encart {
-  display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 22px; align-items: start;
+  display: grid; grid-template-columns: 277px minmax(0, 1fr); gap: 22px; align-items: start;  // 277 px : vignette téléphone à 12 px
   margin: 1rem 0 0; padding: 22px;
   background: var(--color-bg-elevated);
   border: 1px solid var(--color-accent-soft);
@@ -173,7 +173,7 @@ main .ressources-index__liste--dossier {
 .ressources-index__encart-corps { min-width: 0; }
 @media (max-width: 600px) {
   .ressources-index__encart { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 18px 16px; }
-  .ressources-index__encart-image { max-width: 260px; }
+  .ressources-index__encart-image { max-width: 277px; }
   .ressources-index__encart .btn { padding: 12px 16px; }
 }
 

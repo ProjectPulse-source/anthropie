@@ -13,7 +13,6 @@ title: "Glossary"
 og_title: "Glossary — the concepts, defined and sourced — S. Lalut"
 description: "Key terms of the anthropic framework."
 og_image: "images/og-glossaire.en.jpg"
-og_image_alt: "Glossary — Anthropy. Order here. Debt elsewhere."
 carte:  # vocabulary map (glossaire-carte shortcode): sets named by the introduction; every anchor must exist (errorf at build)
   titre: "Map of the vocabulary"
   coeur: {id: "anthropy", t: "Anthropy", d: "Social systems displace disorder rather than resolve it."}

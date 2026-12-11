@@ -1,7 +1,6 @@
 ---
 title: "What is technological debt?"
 og_image: "images/og-notion-dette-techno-en.jpg"
-og_image_alt: "Share card: “Technological debt” and its diagram"
 url: /en/technological-debt/
 description: "Technological debt is the cost of digital infrastructures — energy, matter, territory, and possibly attention — turned into debt by commitment, guarantee and irreversibilisation. Not to be confused with the “technical debt” of software engineering."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)

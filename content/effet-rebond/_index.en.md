@@ -1,7 +1,6 @@
 ---
 title: "What is the rebound effect, and when does it become a Jevons paradox?"
 og_image: "images/og-notion-rebond-en.jpg"
-og_image_alt: "Share card: “The rebound effect” and its diagram"
 url: /en/rebound-effect/
 description: "The rebound effect is the share of the energy savings expected from an efficiency gain that is not realised, because the gain encourages greater use; when the take-back exceeds the gain, consumption ends up higher than it would have been without it: this is the Jevons paradox. How it is measured, what research says about its size, how it differs from decoupling."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)
