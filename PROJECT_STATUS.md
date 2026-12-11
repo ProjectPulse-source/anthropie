@@ -62,8 +62,9 @@
   deux tâches quotidiennes, 18 départs du 30/11 au 09/12) vaut donc aussi pour elle, et l'hypothèse « à peu près
   chaque heure ensuite » est démentie. **Correction du 11/12** : la veille part aussi à la fin de la mise en ligne du
   site, de la veille du projet de loi de finances (trois fois par jour) et de la mise à jour quotidienne des sources
-  (`workflow_run`) ; le ticket s'ouvre sur ces départs comme sur le départ planifié. À constater après publication :
-  une ligne `workflow_run` dans `gh run list --workflow guichet-veille.yml --limit 20`. Un jour sans publication, le
+  (`workflow_run`) ; le ticket s'ouvre sur ces départs comme sur le départ planifié. Publié (`6cf88e89`) et constaté
+  le 11/12 à 11 h 32 : départ par `workflow_run` à la fin de la mise en ligne, verdict conforme, étape du ticket
+  exécutée (`gh run list --workflow guichet-veille.yml --limit 20`). Un jour sans publication, le
   délai de détection d'un poste éteint reste de plusieurs heures (quatre départs attendus au moins) ; une veille
   réellement horaire demanderait la minuterie du Worker et un jeton GitHub posé par l'auteur. Une synchronisation en
   échec, poste allumé, reste signalée par le courriel du cerveau local.
