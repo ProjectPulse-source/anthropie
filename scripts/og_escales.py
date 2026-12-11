@@ -16,6 +16,9 @@ Une grammaire, une chaîne, aucune intervention escale par escale : toute page f
 Et la constellation de la page de l'escale (troisième déclinaison, auteur 11/12/2026) : deux SVG en ligne, bureau et
 téléphone, écrits dans data/escales_constellations.json à chaque passage ; layouts/shortcodes/escale-renvois.html les
 pose sous la ligne « À rapprocher, dans le livre » et fait un lien de tout renvoi dont l'escale a sa page.
+Seconde famille (auteur, 11/12/2026) : les pages qui déclarent `constellation:` (« Idées et méthode ») reçoivent
+carte, vignette, vignette téléphone et figure de tête (data/idees_constellations.json, partials/constellation-idees.html),
+même grammaire ; voir « Constellations des idées » plus bas.
 Données lues, rien de saisi : `title`, `extrait.escale`, `date_repere`, `periode`, `renvois` (les mots que la page
 affiche sous « À rapprocher, dans le livre ») ; bornes des âges dans data/odyssee_ages.json (lu dans l'EPUB en vente),
 recoupées avec `periode` (arrêt si elles divergent).
@@ -30,7 +33,8 @@ parmi quelques réglages fixes et s'arrête, nommée, si aucun ne passe.
 
     python scripts/og_escales.py                    toutes les pages à `extrait:`
     python scripts/og_escales.py og-texte-X.jpg     la seule page dont l'og_image est ce fichier
-    python scripts/og_escales.py --constellations   seulement data/escales_constellations.json (page de l'escale)
+    python scripts/og_escales.py --constellations   seulement les figures de page (data/escales_constellations.json,
+                                                    data/idees_constellations.json)
     python scripts/og_escales.py --temoin           collision injectée : le contrôle doit mordre
     python scripts/og_escales.py --essai-livre CSV  géométrie des 250 escales du livre (inventaire), rien d'écrit
 """
@@ -56,9 +60,8 @@ AGES_JSON = ROOT / "data" / "odyssee_ages.json"
 
 BLEU, OR, GENRE, LIBELLE = "#1B2A4E", "#C9A24A", "#5A5A60", "#1A1A1F"
 SEG, BORDURE, SURTITRE, ACCROCHE, DOMAINE = "#D3D8E0", "#C5CEDB", "#3A5C8F", "#55524F", "#5A5A60"
-DEFS = ('<defs><radialGradient id="gradNoeud" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1a3a5c" '
-        'stop-opacity="0.8"/><stop offset="70%" stop-color="#1a3a5c" stop-opacity="0.36"/><stop offset="100%" '
-        'stop-color="#1a3a5c" stop-opacity="0.06"/></radialGradient></defs>')
+DEFS = ""  # nœuds plats depuis le 11/12/2026 (décision de l'auteur après contre-expertise) : plus de dégradé à définir
+NOEUD = 'fill="#E6EBF2" stroke="#1B2A4E" stroke-opacity="0.85" stroke-width="2"'  # nœud plat, toute la famille
 
 NOMS = {"fil": "Fil", "écho": "Écho", "contraste": "Contraste"}  # libellés de la page (« À rapprocher, dans le livre »)
 TRAITS = {"fil": "", "écho": ' stroke-dasharray="2 7" stroke-linecap="round"', "contraste": ' stroke-dasharray="11 7"'}
@@ -216,8 +219,7 @@ def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, ma
                             (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny) for t in (s / 40 for s in range(4, 37))])
             # groupe du renvoi : layouts/shortcodes/escale-renvois.html en fait un lien si l'escale visée a sa page
             d.el.append(f'<g class="renvoi" data-escale="{r["escale"]}">')
-            d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" fill="url(#gradNoeud)" stroke="#1a3a5c" '
-                        f'stroke-opacity="0.9" stroke-width="1.4"/>')
+            d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" {NOEUD}/>')
             d.boites.append((f"noeud {r['escale']}", nx - rn, ny - rn, nx + rn, ny + rn))
             y = ny - h / 2 + t_genre * 0.9
             d.texte(xa, y, f"{NOMS[r['type']]} {r['escale']}", "inter", t_genre, 650, GENRE, ancre)
@@ -269,11 +271,10 @@ def chercher(dessiner, W, H) -> tuple[Dessin, list[str]]:
     return d, err
 
 
-def svg_page(d: Dessin, W, H, version: str) -> str:
-    """SVG en ligne de la page de l'escale : fond de la feuille, largeur de la colonne, polices de la page ; dégradé à
-    identifiant propre (deux versions dans le même document)."""
-    corps = (DEFS + "".join(d.el)).replace("gradNoeud", f"gradNoeud-{version}")
-    return (f'<svg class="escale-constellation__{version}" viewBox="0 0 {W} {H}" focusable="false">' + corps + "</svg>")
+def svg_page(d: Dessin, W, H, version: str, famille: str = "escale-constellation") -> str:
+    """SVG en ligne de la page : fond de la feuille, largeur de la colonne, polices de la page ; deux versions (bureau,
+    téléphone) dans le même document."""
+    return (f'<svg class="{famille}__{version}" viewBox="0 0 {W} {H}" focusable="false">' + DEFS + "".join(d.el) + "</svg>")
 
 
 def svg(d: Dessin, W, H, cadre=False) -> str:
@@ -478,16 +479,332 @@ def ecrire_constellations(ages: list[dict]) -> list[str]:
     return []
 
 
+# ---------- Constellations des idées : pages à `constellation:` (« Idées et méthode », auteur 11/12/2026) ----------
+# Arbitrage : D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE_arbitrage.md. Même
+# grammaire que les escales ; chaque repère : un libellé principal (auteur, notion, fonction), un second niveau (ressort,
+# date), un trait (fil = filiation, écho = écho ou réappropriation, contraste = opposition) et l'ancre de sa section.
+# Repères déclarés dans le front matter (chaque fragment vérifié dans la section de son ancre) ou dérivés du contenu
+# (`derive: ressorts` : tableau des ressorts et titres datés ; `derive: verdicts` : verdicts des entrées de citations).
+IDEES = ROOT / "data" / "idees_constellations.json"
+LEGENDE = {"fil": "filiation", "écho": "écho, réappropriation", "contraste": "opposition"}
+
+
+def pages_idees() -> list[tuple[Path, dict, str]]:
+    out = []
+    for f in sorted(CONTENT.rglob("*.md")):
+        if f.name.endswith(".en.md"):
+            continue
+        t = f.read_text(encoding="utf-8")
+        if t.startswith("---") and "\nconstellation:" in t:
+            fm = yaml.safe_load(t.split("---", 2)[1])
+            if isinstance(fm, dict) and fm.get("constellation"):
+                out.append((f, fm, t.split("---", 2)[2]))
+    return out
+
+
+def plat(s: str) -> str:
+    s = html.unescape(re.sub(r"<[^>]+>|\{\{[^}]*\}\}", "", str(s))).replace("’", "'").replace("*", "").replace("ᵉ", "e")
+    return re.sub(r"[\s\u00a0\u202f]+", " ", s).lower()
+
+
+def ancre_auto(titre: str) -> str:
+    """Ancre que Hugo donne à un titre sans {#…} (« L'infrastructure : publier… » → « linfrastructure-publier-… »)."""
+    t = html.unescape(titre).replace("\u00a0", " ").replace("\u202f", " ").lower()
+    return re.sub(r"\s+", "-", re.sub(r"[^\w\s-]", "", t).strip())
+
+
+def sections(corps: str) -> dict[str, str]:
+    out, cle, buf = {}, None, []
+    for ligne in corps.split("\n"):
+        m = re.match(r"^##\s+(.*?)\s*(?:\{#([^}]+)\})?\s*$", ligne)
+        if m:
+            if cle:
+                out[cle] = "\n".join(buf)
+            cle, buf = m.group(2) or ancre_auto(m.group(1)), [ligne]
+        elif cle:
+            buf.append(ligne)
+    if cle:
+        out[cle] = "\n".join(buf)
+    return out
+
+
+def derive_ressorts(corps: str) -> list[dict]:
+    titres = {m.group(1): ((m.group(2) or "").strip(), m.group(3))
+              for m in re.finditer(r"^## (\d{4}(?:-\d{4})?)(?: · ([^&{]+?))?&nbsp;:.*?\{#([^}]+)\}", corps, re.M)}
+    lignes = re.findall(r'<td data-label="Ressort">([^<(]*)\(([^)]*)\)</td>', corps)
+    if len(lignes) < 3:
+        raise ValueError("tableau des ressorts introuvable ou trop court")
+    out = []
+    for ressort, dates in lignes:
+        ressort = ressort.strip().replace("'", "’")
+        date = dates.split(",")[-1].strip()  # « −1200, 1513 » : −1200, horizon mythique de la devise, n'est pas un auteur
+        if date not in titres:
+            raise ValueError(f"aucune section datée {date} pour le ressort « {ressort} »")
+        nom, ancre = titres[date]
+        second = f"{ressort[0].lower()}{ressort[1:]}, {date}" if nom else date
+        out.append({"principal": nom or ressort, "second": second, "trait": "fil", "ancre": ancre, "carte": bool(nom)})
+    return out
+
+
+def derive_verdicts(corps: str) -> tuple[list[dict], str]:
+    out, total, etab = [], 0, 0
+    for s in re.split(r"^(?=## )", corps, flags=re.M):
+        st = re.findall(r'statut="?([a-z]+)', s)
+        m = re.match(r"## (.*?)\s*\{#([^}]+)\}", s)
+        if not st or not m:
+            continue
+        auteur = html.unescape(m.group(1)).split("\u00a0")[0].split(" :")[0].strip()
+        e = st.count("etablie")
+        out.append({"principal": auteur, "second": f"{e} sur {len(st)} établie{'s' if e > 1 else ''}", "trait": "fil",
+                    "ancre": m.group(2), "carte": True})
+        total, etab = total + len(st), etab + e
+    if not total:
+        raise ValueError("aucun verdict lu")
+    return out, f"{etab} établies sur {total}"
+
+
+def lire_idees(f: Path, fm: dict, corps: str) -> dict:
+    c, secs = fm["constellation"], sections(corps)
+    texte = plat(" ".join([corps, str(fm.get("description", "")), str(fm.get("chapo", "")), fm["title"]]))
+
+    def present(x: str, dans: str, ou: str) -> None:
+        for frag in re.split(r" : |, ", x):
+            frag = plat(frag.strip().strip(".").strip("«» "))
+            if frag and frag not in dans:
+                raise ValueError(f"« {frag} » absent {ou}")
+
+    derive = c.get("derive")
+    if derive == "ressorts":
+        rep, centre = derive_ressorts(corps), c["centre"]
+    elif derive == "verdicts":
+        rep, centre = derive_verdicts(corps)
+    elif derive:
+        raise ValueError(f"dérivation inconnue {derive!r}")
+    else:
+        centre = c["centre"]
+        rep = [{"principal": r["principal"], "second": r.get("second", ""), "trait": r.get("trait", "fil"),
+                "ancre": r["ancre"], "carte": r.get("carte", True)} for r in c["reperes"]]
+        for r in rep:  # chaque fragment se lit dans la section de son ancre
+            if r["ancre"] not in secs:
+                raise ValueError(f"ancre #{r['ancre']} absente de la page")
+            present(r["principal"], plat(secs[r["ancre"]]), f"de la section #{r['ancre']}")
+            present(r["second"], plat(secs[r["ancre"]]), f"de la section #{r['ancre']}")
+    for r in rep:
+        if r["ancre"] not in secs or r["trait"] not in TRAITS:
+            raise ValueError(f"repère « {r['principal']} » : ancre ou trait inconnus")
+    present(c["accroche"], texte, "du texte de la page (accroche)")
+    if derive != "verdicts":
+        present(centre, texte, "du texte de la page (centre)")
+    if len(rep) < 3:
+        raise ValueError("moins de trois repères : pas de constellation, un visuel simple (arbitrage du 11/12/2026)")
+    cle = f"derive:{derive}" if derive else "".join(f"{r['principal']}|{r.get('second', '')}|{r['ancre']};" for r in c["reperes"])
+    return {"centre": centre, "accroche": c["accroche"], "reperes": rep, "mobile": c.get("mobile", "principal"), "cle": cle}
+
+
+def blocs_corpus() -> list[tuple[str, str, int]]:
+    idx = yaml.safe_load((CONTENT / "ressources" / "_index.md").read_text(encoding="utf-8").split("---", 2)[1])
+    compte = {b["id"]: 0 for b in idx["blocs"]}
+    for f in CONTENT.rglob("*.md"):
+        if f.name.endswith(".en.md"):
+            continue
+        t = f.read_text(encoding="utf-8")
+        m = re.search(r'^\s+bloc:\s*"?([\w-]+)', t, re.M)
+        if t.startswith("---") and m and m.group(1) in compte:
+            compte[m.group(1)] += 1
+    return [(b["id"], (b.get("titre_barre") or b["titre"]).upper(), compte[b["id"]]) for b in idx["blocs"]]
+
+
+def constellation_idees(d, centre, noeuds, ox, oy, W, H, t_sec, t_pri, t_centre, marge, ecart, air, complet=True):
+    """noeuds : (principal, second, trait, ancre). Chaque repère est un lien vers sa section (figure de la page)."""
+    k = len(noeuds)
+    gauche, droite = noeuds[:(k + 1) // 2], noeuds[(k + 1) // 2:]
+    cotes = [(gauche, 0.5 - ecart, True), (droite, 0.5 + ecart, False)] if droite else [(gauche, 0.74 - 1.4 * ecart, True)]
+    cx, cy, rn = ox + W * (0.5 if droite else 0.74), oy + H * 0.40, 14
+    d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn + 9}" fill="none" stroke="{OR}" stroke-width="3"/>')
+    d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn - 2}" fill="{BLEU}"/>')
+    d.boites.append(("noeud centre", cx - rn - 10, cy - rn - 10, cx + rn + 10, cy + rn + 10))
+    n0 = len(d.boites)
+    for j, l in enumerate(couper(typo(centre), "inter", t_centre, 650, 165)):
+        d.texte(cx, cy + rn + 16 + air + t_centre + j * t_centre * 1.2, l, "inter", t_centre, 650, BLEU, "middle",
+                etiquette=f"centre {j}")
+    bl = d.boites[n0:]  # un bloc à marge : le centre ne frôle pas les nœuds
+    d.boites[n0:] = [("centre", min(b[1] for b in bl) - 8, min(b[2] for b in bl) - 8, max(b[3] for b in bl) + 8,
+                      max(b[4] for b in bl) + 8)]
+    for liste, fxs, a_gauche in cotes:
+        kk, blocs = len(liste), []
+        for i, (pri, sec, typ, ancre_s) in enumerate(liste):
+            nx = ox + W * fxs + (W * 0.045 if (i % 2 and kk > 2) else 0) * (1 if a_gauche else -1)
+            if a_gauche:
+                xa, ancre, dispo = nx - rn - 10, "end", nx - rn - 10 - (ox + marge)
+            else:
+                xa, ancre, dispo = nx + rn + 10, "start", ox + W - marge - (nx + rn + 10)
+            lp = couper(typo(pri), "inter", t_pri, 600, dispo)
+            ls = couper(typo(sec), "inter", t_sec, 500, dispo) if (complet and sec) else []
+            blocs.append((lp, ls, typ, ancre_s, nx, xa, ancre, t_pri * 1.18 * len(lp) + t_sec * 1.2 * len(ls)))
+        if kk == 1:
+            ys = [oy + max(H * 0.22, blocs[0][7] / 2 + 2)]
+        else:
+            ev, ys = (H - sum(b[7] for b in blocs)) / kk, []
+            y0 = oy + ev / 2
+            for b in blocs:
+                ys.append(y0 + b[7] / 2)
+                y0 += b[7] + ev
+        for (lp, ls, typ, ancre_s, nx, xa, ancre, h), ny in zip(blocs, ys):
+            qx, qy = cx + (nx - cx) * 0.7, cy
+            tiret = TRAITS[typ]
+            d.el.append(f'<path d="M {cx:.1f},{cy:.1f} Q {qx:.1f},{qy:.1f} {nx:.1f},{ny:.1f}" fill="none" stroke="{BLEU}" '
+                        f'stroke-opacity="0.6" stroke-width="{2.6 if tiret else 2}"{tiret}/>')
+            d.arcs.append([((1 - t) ** 2 * cx + 2 * (1 - t) * t * qx + t * t * nx,
+                            (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny) for t in (s / 40 for s in range(4, 37))])
+            d.el.append(f'<a href="#{esc(ancre_s)}" tabindex="-1"><g class="repere">')
+            d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" {NOEUD}/>')
+            d.boites.append((f"noeud {lp[0]}", nx - rn, ny - rn, nx + rn, ny + rn))
+            y = ny - h / 2 + t_pri * 0.85
+            for j, l in enumerate(lp):
+                d.texte(xa, y + t_pri * 1.18 * j, l, "inter", t_pri, 600, LIBELLE, ancre)
+            y += t_pri * 1.18 * (len(lp) - 1) + t_sec * 1.2
+            for j, l in enumerate(ls):
+                d.texte(xa, y + t_sec * 1.2 * j, l, "inter", t_sec, 500, GENRE, ancre)
+            d.el.append("</g></a>")
+
+
+def bande_corpus(d, blocs, courant, x0, x1, y, t_lab) -> None:
+    """La place de la page dans le corpus : les blocs de /ressources/, longueurs au nombre de pages (signature discrète,
+    pas une mesure d'importance)."""
+    total, x, n = x1 - x0 - 6 * (len(blocs) - 1), float(x0), sum(c for _, _, c in blocs)
+    for bid, nom, c in blocs:
+        w, dedans = total * c / n, bid == courant
+        d.el.append(f'<line x1="{x:.1f}" y1="{y}" x2="{x + w:.1f}" y2="{y}" stroke="{BLEU if dedans else SEG}" '
+                    f'stroke-width="{5 if dedans else 2.5}" stroke-linecap="round"/>')
+        if dedans:
+            la = largeur(nom, "inter", t_lab, 650) + 0.12 * t_lab * (len(nom) - 1)
+            d.texte(min(max(x + w / 2, x0 + la / 2), x1 - la / 2), y + 12 + t_lab, nom, "inter", t_lab, 650, BLEU,
+                    "middle", espace=0.12, etiquette="bloc")
+        x += w + 6
+
+
+def legende_traits(d, types, x1, y, t) -> None:
+    """Sens des traits, seulement quand ils ne sont pas tous des filiations."""
+    if set(types) <= {"fil"}:
+        return
+    x = x1
+    for typ in reversed([k for k in ("fil", "écho", "contraste") if k in types]):
+        x -= d.texte(x, y, LEGENDE[typ], "inter", t, 500, GENRE, "end", etiquette=f"legende {typ}") + 10
+        d.el.append(f'<line x1="{x - 34:.1f}" y1="{y - t * 0.32:.1f}" x2="{x:.1f}" y2="{y - t * 0.32:.1f}" stroke="{BLEU}" '
+                    f'stroke-opacity="0.6" stroke-width="{2.6 if TRAITS[typ] else 2}"{TRAITS[typ]}/>')
+        d.boites.append((f"legende trait {typ}", x - 34, y - t * 0.6, x, y))
+        x -= 60
+
+
+def noeuds_de(idee: dict, telephone=False) -> list[tuple]:
+    rep = idee["reperes"]
+    if telephone and idee["mobile"] == "second":  # au téléphone, le second niveau (chercheur : ORCID, Zenodo…)
+        return [(r["second"], r["principal"], r["trait"], r["ancre"]) for r in rep]
+    if telephone:  # au téléphone, ce qui nomme (« Leibniz », pas « Leibniz : un marbre veiné ») ; la ligne des repères garde tout
+        return [(r["principal"].split(" : ")[0], r["second"], r["trait"], r["ancre"]) for r in rep]
+    return [(r["principal"], r["second"], r["trait"], r["ancre"]) for r in rep]
+
+
+def dessin_idees(idee: dict, blocs, courant, telephone=False, page=False) -> tuple[Dessin, list[str]]:
+    """page : figure de tête, sans la bande des blocs (la ligne d'appartenance la dit juste au-dessus), 720 x 300."""
+    noeuds = noeuds_de(idee, telephone)
+    if page:
+        def dessiner_page(d, ecart, air, reduc):
+            if telephone:
+                constellation_idees(d, idee["centre"], noeuds, 24, 8, 672, 284, 26, 32, 32, 6, ecart, air, complet=False)
+            else:
+                constellation_idees(d, idee["centre"], noeuds, 24, 8, 672, 286, 22 - reduc, 25 - reduc, 25, 6, ecart, air)
+        return chercher(dessiner_page, 720, 300)
+
+    def dessiner(d, ecart, air, reduc):
+        if telephone:  # le libellé principal seul, 32 px sans réduction : 12,3 px à 277 px (vignette d’index), recette du 11/12
+            constellation_idees(d, idee["centre"], noeuds, 24, 10, 672, 270, 26, 32, 32, 6, ecart, air, complet=False)
+            bande_corpus(d, blocs, courant, 44, 676, 326, 32)
+        else:
+            constellation_idees(d, idee["centre"], noeuds, 24, 12, 672, 286, 22 - reduc, 25 - reduc, 25, 6, ecart, air)
+            bande_corpus(d, blocs, courant, 44, 676, 330, 22)
+    return chercher(dessiner, 720, 378)
+
+
+def carte_idees(titre: str, idee: dict, blocs, courant, surtitre: str) -> tuple[str, list[str]]:
+    taille, lignes = lignes_titre(titre)
+    tw = max([largeur(x, "newsreader", taille, 620) for x in lignes] + [largeur(idee["accroche"], "newsreader", 26, 400, True)])
+    ox = max(500, min(630, round(70 + tw + 60)))
+    oy = 40 if ox >= 620 else 112
+    noeuds = [n for n, r in zip(noeuds_de(idee), idee["reperes"]) if r["carte"]][:6]  # carte : six repères au plus
+    types = [n[2] for n in noeuds]
+
+    def dessiner(d, ecart, air, reduc):
+        d.texte(70, 92, surtitre, "inter", 20, 650, SURTITRE, espace=0.1, etiquette="surtitre")
+        y = 128 + taille
+        for li in lignes:
+            d.texte(70, y, li, "newsreader", taille, 620, BLEU, etiquette="titre")
+            y += taille * 1.16
+        for j, la in enumerate(couper(typo(idee["accroche"]), "newsreader", 26, 400, 540)):
+            d.texte(70, y - taille * 1.16 + 52 + j * 32, la, "newsreader", 26, 400, ACCROCHE, italique=True,
+                    etiquette=f"accroche {j}")
+        constellation_idees(d, idee["centre"], noeuds, ox, oy, 1180 - ox, 402 - oy, 22 - reduc, 25 - reduc, 23, 0, ecart, air)
+        legende_traits(d, types, 1180, 440, 19)
+        bande_corpus(d, blocs, courant, 70, 1130, 478, 21)
+        d.el.append('<line x1="70" y1="540" x2="1130" y2="540" stroke="#9AA8BD" stroke-width="1.5"/>')
+        d.texte(70, 588, "Stéphane Lalut", "inter", 27, 600, BLEU, etiquette="signature")  # sans licence (auteur, 11/12)
+        d.texte(1130, 588, "stephane-lalut.com", "inter", 22, 500, DOMAINE, "end", etiquette="domaine")
+    d, err = chercher(dessiner, 1200, 630)
+    return svg(d, 1200, 630, cadre=True), err
+
+
+def ecrire_idees(blocs) -> tuple[list[str], list]:
+    """data/idees_constellations.json (figure de tête des pages) ; rend aussi les idées lues, pour les images."""
+    out, erreurs, lues = {}, [], []
+    for f, fm, corps in pages_idees():
+        try:
+            idee = lire_idees(f, fm, corps)
+        except ValueError as x:
+            erreurs.append(f"{f.parent.name} : {x}")
+            continue
+        courant = (fm.get("ressource") or {}).get("bloc")
+        (db, eb), (dt, et) = dessin_idees(idee, blocs, courant, page=True), dessin_idees(idee, blocs, courant, True, page=True)
+        erreurs += [f"{f.parent.name} (figure) : {m}" for m in eb + et]
+        out[f.parent.name] = {"cle": idee["cle"], "centre": idee["centre"],
+                              "reperes": [{k: r[k] for k in ("principal", "second", "ancre")} for r in idee["reperes"]],
+                              "bureau": svg_page(db, 720, 300, "bureau", "constellation-idees"),
+                              "telephone": svg_page(dt, 720, 300, "telephone", "constellation-idees")}
+        lues.append((f, fm, idee, courant))
+    if erreurs:
+        return erreurs, lues
+    texte = json.dumps({"_source": "écrit par scripts/og_escales.py ; ne pas modifier à la main", **dict(sorted(out.items()))},
+                       ensure_ascii=False, indent=1) + "\n"
+    if not IDEES.exists() or IDEES.read_text(encoding="utf-8") != texte:
+        IDEES.write_text(texte, encoding="utf-8", newline="\n")
+        print(f"  data/{IDEES.name} : {len(out)} page(s)")
+    return [], lues
+
+
 def main() -> int:
     ages = charger_ages()
     if "--temoin" in sys.argv:
         e = verifier(*pages()[0], ages)
         _, err = vignette(e, ages, temoin=True)
-        print("TEMOIN : " + (f"le contrôle MORD ({err[0]})" if err else "le contrôle NE MORD PAS"))
-        return 0 if err else 1
+        print("TEMOIN collision : " + (f"le contrôle MORD ({err[0]})" if err else "le contrôle NE MORD PAS"))
+        mord = bool(err)
+        for f, fm, corps in pages_idees():  # repère déclaré dont un fragment n'est pas dans sa section
+            if fm["constellation"].get("reperes"):
+                faux = {**fm, "constellation": {**fm["constellation"], "reperes": fm["constellation"]["reperes"] + [
+                    {"principal": "Repère inventé", "ancre": fm["constellation"]["reperes"][0]["ancre"]}]}}
+                try:
+                    lire_idees(f, faux, corps)
+                    print("TEMOIN repères : la vérification NE MORD PAS")
+                    mord = False
+                except ValueError as x:
+                    print(f"TEMOIN repères : la vérification MORD ({x})")
+                break
+        return 0 if mord else 1
     if "--essai-livre" in sys.argv:
         return essai_livre(sys.argv[sys.argv.index("--essai-livre") + 1], ages)  # brut-ok: argument de ligne de commande, pas un rang
     erreurs = ecrire_constellations(ages)  # toutes les escales, à chaque passage : une page neuve relie les autres
+    blocs = blocs_corpus()
+    err_idees, idees = ecrire_idees(blocs)
+    erreurs += err_idees
     if erreurs:
         print("ARRET :\n  " + "\n  ".join(erreurs))
         return 1
@@ -506,8 +823,23 @@ def main() -> int:
                                         (f"vig-{x}-m.jpg", vignette(e, ages, telephone=True), 720, 378)):
             erreurs += [f"{sortie} : {m}" for m in err]
             travaux.append((OUT / sortie, s, W, H))
+    for f, fm, idee, courant in idees:
+        nom = Path(fm.get("og_image", "")).name
+        if seule and nom != seule:
+            continue
+        if not re.fullmatch(r"og-[\w-]+\.jpg", nom):
+            erreurs.append(f"{f.parent.name} : og_image {fm.get('og_image')!r} hors de la forme images/og-X.jpg")
+            continue
+        x = nom[3:-4]
+        sur = "RESSOURCES · " + next(t for b, t, _ in blocs if b == courant)
+        (dv, ev), (dm, em) = dessin_idees(idee, blocs, courant), dessin_idees(idee, blocs, courant, True)
+        for sortie, (s, err), W, H in ((f"og-{x}.jpg", carte_idees(fm["title"], idee, blocs, courant, sur), 1200, 630),
+                                        (f"vig-{x}.jpg", (svg(dv, 720, 378), ev), 720, 378),
+                                        (f"vig-{x}-m.jpg", (svg(dm, 720, 378), em), 720, 378)):
+            erreurs += [f"{sortie} : {m}" for m in err]
+            travaux.append((OUT / sortie, s, W, H))
     if seule and not travaux:
-        print(f"ARRET : aucune page à `extrait:` ne déclare og_image images/{seule}")
+        print(f"ARRET : aucune page à `extrait:` ou `constellation:` ne déclare og_image images/{seule}")
         return 1
     if erreurs:
         print("ARRET, aucune image écrite :\n  " + "\n  ".join(erreurs))

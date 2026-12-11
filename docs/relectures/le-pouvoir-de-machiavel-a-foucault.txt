@@ -1,10 +1,11 @@
-# relu le 2026-12-11 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 7569d4301f53ecc8 (246 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 16375688ed9428e2 (271 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 À quoi tient l’obéissance ?
 Le pouvoir, de Machiavel à Foucault
 Par Stéphane Lalut, économiste et chercheur indépendant.
 La crainte, le pacte, le corps du roi, le peuple souverain, le provisoire, la norme, la nécessité, l’attraction : de −1200 à 2012, le parcours « Pouvoir » de L’Odyssée des idées répond en neuf étapes à la question « pourquoi obéit-on ? ».
 Et trois formules célèbres du parcours ne sont pas ce qu’on croit, à commencer par « la fin justifie les moyens ».
 Page mise à jour le 11 décembre 2026
+Dans cette page : Machiavel (la crainte, 1513) · Hobbes (le pacte, 1651) · Louis XIV (le corps du roi, 1655) · Le peuple souverain (1789-1793) · Au nom du peuple (le provisoire, 1850) · Foucault (la norme, 1975) · Thatcher (la nécessité, 1979) · L’attraction et les conditions (2003-2012)
 « Qu’est-ce qui fait qu’un homme obéit à un autre ? » La question ouvre, dans L’Odyssée des idées, le parcours que le livre consacre au pouvoir : onze escales datées, de −1200, horizon mythique d’Atrée, à 2012, et trois échos vers d’autres routes du livre.
 Cette page suit ce parcours en neuf étapes, deux d’entre elles réunissant chacune deux escales (1789 et 1793, 2003 et 2012) ; la crainte y revient deux fois, d’Atrée à Machiavel, si bien que les neuf étapes font apparaître huit ressorts.
 Chaque étape reçoit la même grille : l’idée, telle que le livre la résume ; le texte, cité dans sa langue d’origine avec son édition quand il a pu être lu ; la limite, le point où ce ressort de l’obéissance cède ; et l’escale du livre.
@@ -245,3 +246,27 @@ X
 E-mail
 Copier le lien
 Couverture — L'Odyssée des idées
+Pourquoi obéit-on ?
+Machiavel
+la crainte, 1513
+Hobbes
+le pacte, 1651
+Louis XIV
+le corps du roi, 1655
+Le peuple souverain
+Au nom du peuple
+le provisoire, 1850
+Foucault
+la norme, 1975
+Thatcher
+la nécessité, 1979
+L’attraction et les conditions
+Pourquoi obéit-on ?
+Machiavel
+Hobbes
+Louis XIV
+Le peuple souverain
+Au nom du peuple
+Foucault
+Thatcher
+L’attraction et les conditions

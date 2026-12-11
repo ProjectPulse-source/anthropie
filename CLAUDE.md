@@ -586,7 +586,7 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    tenir : toute page à `extrait:` reçoit ses trois images, lues dans son front matter (titre complet, jamais amputé ;
    escale, date repère, âge recoupé avec `data/odyssee_ages.json`, renvois). Fond blanc pur ; nœud de l'escale bleu
    profond cerclé d'or ; renvois en nœuds du fond du site, antérieurs à gauche, postérieurs à droite ; fil en trait plein,
-   écho en pointillé, contraste en tirets ; route des 250 escales en huit âges, longueurs proportionnelles au nombre
+   écho en pointillé, contraste en tirets ; nœuds plats (auteur, 11/12/2026) ; route des 250 escales en huit âges, longueurs proportionnelles au nombre
    d'escales ; Inter et Newsreader, aucune couleur de données. La carte (1 200 × 630, filet gris bleuté) porte titre,
    constellation, route, signature et nom de domaine ; la vignette (servie à partir de 600 px d'écran) ne répète ni titre
    ni adresse, que la fiche donne dessous ; la vignette téléphone (`vig-X-m.jpg`, sous 600 px, `partials/ressource-entree.html`)
@@ -635,6 +635,32 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    outils (EPUB et intérieur en vente, titre et ISBN de `generer_extrait.py`, repérage d'une escale par son bloc `n<N>` de
    l'EPUB), le vocabulaire « escale » (surtitre, bloc `escales` de `/ressources/`, texte de la carte) ; le partiel
    `escales-du-livre` sélectionne déjà par `extrait.livre`, donc par livre.
+
+## Constellations des idées — pages de texte (auteur, 11/12/2026)
+
+Même direction « Constellation » que les escales, pour les pages de texte qui la déclarent ; pilote : les cinq pages
+d'« Idées et méthode ». Arbitrage : `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE_arbitrage.md`
+(contre-expertise archivée, décisions de l'auteur : B pour l'image, nœuds plats, cartes sans licence, mise en production) ;
+maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`.
+
+1. **Une seule source par page, le front matter `constellation:`** : `centre`, `accroche` (une phrase de la page, jamais
+   le titre redit), `mobile` (`second` pour montrer le second niveau au téléphone), et les repères — soit **déclarés**
+   (`reperes:` : `principal`, `second`, `trait` fil / écho / contraste, `ancre` de la section), chaque fragment vérifié
+   **dans la section de son ancre**, soit **dérivés du contenu** (`derive: ressorts`, tableau des ressorts et titres
+   datés ; `derive: verdicts`, verdicts des entrées de citations). Moins de trois repères : pas de constellation.
+2. **Une chaîne** : `scripts/og_escales.py` produit carte (au plus six repères, légende des traits quand ils ne sont pas
+   tous des filiations, signature et domaine, **sans licence**), vignette, vignette téléphone (32 px) et la figure de
+   tête (`data/idees_constellations.json`) ; contrôle de collision et témoin de vérification des repères.
+3. **Dans la page** (`partials/constellation-idees.html`, sous l'en-tête et la ligne d'appartenance) : la figure
+   (masquée aux lecteurs d'écran, liens hors tabulation), puis la ligne visible « Dans cette page », chaque repère lié
+   à sa section. Build arrêté si la figure manque ou si les repères déclarés ne sont plus les siens. Texte alternatif de
+   la carte dérivé des repères (`partials/head.html`).
+4. **Les relations du corpus (livre, ressources voisines) ne vont pas dans l'image** : elles restent des liens choisis
+   page par page (« Pour aller plus loin », règle « Attribution, prolongements »).
+5. **Hors champ, déclaré** : les versions anglaises gardent leur carte (`og_ressources_texte.py`) ; les autres pages de
+   texte (notions, guides sans données, IA, enseignants, « neuf promesses ») restent à l'ancien générateur jusqu'à leur
+   passage, page par page, après mesure des cinq pilotes (clics internes, accès aux ouvrages, partages) et si
+   l'entretien reste maîtrisé.
 
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 

@@ -1,7 +1,18 @@
 ---
 title: "Comment l'écriture a-t-elle transformé la pensée ?"
 og_image: "images/og-texte-ecriture.jpg"
-og_image_alt: "Carte de partage : « Comment l’écriture a transformé la pensée »"
+# Constellation des idées (auteur, 11/12/2026, direction « Constellation » ; arbitrage ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE) :
+# carte, vignettes et figure de tête par scripts/og_escales.py ; partials/constellation-idees.html.
+constellation:  # chaque fragment vérifié dans la section de son ancre
+  centre: "L’écriture"
+  accroche: "Une réponse juste obtenue avec une IA n’est pas encore un savoir."
+  reperes:
+    - { principal: "Premières tablettes", second: "proto-cunéiformes, fin du IVᵉ millénaire", ancre: "la-bascule-quand-la-mémoire-sort-du-corps" }
+    - { principal: "Platon, le Phèdre", ancre: "proces-du-phedre" }
+    - { principal: "Sūtra du Diamant", second: "868", ancre: "limprimerie-la-pensée-change-déchelle" }
+    - { principal: "Gutenberg", second: "milieu des années 1450", ancre: "limprimerie-la-pensée-change-déchelle" }
+    - { principal: "Goody, La Raison graphique", second: "1979, traduction française", ancre: "la-bascule-quand-la-mémoire-sort-du-corps" }
+    - { principal: "Six critères", second: "2026, la dépendance épistémique à l’IA", ancre: "le-numérique-et-lia-la-troisième-bascule" }
 description: "Une réponse juste obtenue avec une IA n'est pas encore un savoir. Le Phèdre de Platon, rapproché par cette page des six critères proposés en 2026 pour juger la dépendance à l'IA, fait voir ce qui converge et ce qui change ; l'histoire de l'écrit suggère qu'une technique ouvre des possibilités sans décider de ce qu'on apprend."
 chapo: "Un élève obtient d'une intelligence artificielle une réponse juste. Sait-il pour autant pourquoi elle est juste ? Il y a vingt-quatre siècles, le Phèdre, dialogue de Platon, adressait déjà deux reproches à l'écriture : un texte se tait quand on l'interroge, et il donne l'apparence du savoir plutôt que le savoir. L'IA, elle, répond et s'ajuste même à qui l'interroge : elle possède ainsi certaines propriétés du dialogue qui manquaient à l'écrit, sans garantir pour autant ce que Socrate exigeait de celui qui parle, connaître le vrai et pouvoir justifier ce qu'il dit. Cette page confronte le Phèdre aux six critères qu'une synthèse de la recherche propose en 2026 pour juger la dépendance à l'IA : deux rejoignent directement ses objections, les autres en déplacent la question ou n'y trouvent pas d'équivalent. Et l'histoire de l'écrit suggère qu'une technique ouvre des possibilités sans décider de ce que l'on apprend."
 date: 2026-07-25

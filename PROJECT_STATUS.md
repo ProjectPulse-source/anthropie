@@ -715,6 +715,16 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-11 (soir) — Constellations des idées : « Idées et méthode » en production ; nœuds plats
+
+- Cinq pages (Pouvoir, Citations, Écriture, Tabula rasa, Chercheur) : bloc `constellation:` (repères déclarés avec ancre
+  et vérifiés dans leur section, ou dérivés : ressorts, verdicts) ; `scripts/og_escales.py` (seconde famille) écrit carte,
+  vignettes et `data/idees_constellations.json` ; `partials/constellation-idees.html` pose la figure de tête et la ligne
+  « Dans cette page » liée aux sections ; texte alternatif dérivé ; cinq entrées FR retirées de `og_ressources_texte.py`.
+- Nœuds plats pour toute la famille (escales régénérées) ; cartes sans licence (décisions de l'auteur).
+- Recette 320 à 1 920 px et impression : 12,4 px au moins au téléphone, 14,8 px au bureau ; ancres toutes valides ;
+  témoins (collision, repère inventé) vus mordre ; instantanés de relecture des cinq pages refaits.
+
 ### 2026-12-11 (suite) — Constellation dans la page des escales (troisième déclinaison)
 
 - `layouts/shortcodes/escale-renvois.html` remplace la ligne « À rapprocher » écrite en dur (six pages : ligne servie

@@ -1,7 +1,18 @@
 ---
 title: "La tabula rasa : Locke a-t-il vraiment parlé d'une page blanche ?"
 og_image: "images/og-texte-tabula.jpg"
-og_image_alt: "Carte de partage : « La tabula rasa »"
+# Constellation des idées (auteur, 11/12/2026, direction « Constellation » ; arbitrage ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE) :
+# carte, vignettes et figure de tête par scripts/og_escales.py ; partials/constellation-idees.html.
+constellation:  # chaque fragment vérifié dans la section de son ancre ; Leibniz s'oppose, Pottier se réapproprie
+  centre: "Tabula rasa"
+  accroche: "L’Essai de 1690 dit « white paper »."
+  reperes:
+    - { principal: "Platon, Aristote", second: "la tablette de cire", ancre: "que-veut-dire-tabula-rasa" }
+    - { principal: "Thomas d’Aquin", second: "XIIIᵉ siècle", ancre: "que-veut-dire-tabula-rasa" }
+    - { principal: "Locke, la formule", second: "années 1660", ancre: "locke-a-t-il-ecrit-tabula-rasa" }
+    - { principal: "Locke : « white paper »", second: "1690", ancre: "locke-a-t-il-ecrit-tabula-rasa" }
+    - { principal: "Leibniz : un marbre veiné", second: "vers 1704", trait: "contraste", ancre: "que-repond-leibniz" }
+    - { principal: "Pottier : « table rase »", second: "1871", trait: "écho", ancre: "faire-table-rase-et-tabula-rasa" }
 description: "Dans l'Essai de 1690, Locke n'écrit pas « tabula rasa », mais « white paper » (papier blanc), alors qu'il emploie la formule latine ailleurs, dès les années 1660. D'où vient la formule, comment elle est entrée dans son texte français, et ce que Leibniz lui répond."
 chapo: "D'un « papier blanc », oui : l'Essai de 1690 dit « white paper ». La formule tabula rasa, elle, n'est pas dans son livre, mais Locke la connaît : il l'emploie dès les années 1660, dans des écrits restés manuscrits, puis dans le résumé de son livre, publié en 1688, avant le livre lui-même. L'image de la tablette vierge vient d'Aristote, la formule latine de ses commentateurs médiévaux, et en français elle est entrée dans le texte de l'Essai par sa traduction. Leibniz lui oppose un marbre veiné, dont les veines disposent la pierre à une figure plutôt qu'à une autre. Ce que la formule fait dire de trop tient en une phrase : l'esprit naît vide d'idées, il ne naît pas inerte."
 date: 2026-10-17T00:45:00+02:00  # heure de Paris : une date nue se lit minuit UTC et passait dans le futur (page absente du build)

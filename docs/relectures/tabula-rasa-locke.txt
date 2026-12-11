@@ -1,11 +1,13 @@
-# relu le 2026-11-16 ; texte servi de /tabula-rasa-locke/ ; empreinte f91748158eb697c1 (158 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /tabula-rasa-locke/ ; empreinte 66068dfa8e033e6d (178 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 La tabula rasa : Locke a-t-il vraiment parlé d’une page blanche ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 D’un « papier blanc », oui : l’Essai de 1690 dit « white paper ».
 La formule tabula rasa, elle, n’est pas dans son livre, mais Locke la connaît : il l’emploie dès les années 1660, dans des écrits restés manuscrits, puis dans le résumé de son livre, publié en 1688, avant le livre lui-même.
 L’image de la tablette vierge vient d’Aristote, la formule latine de ses commentateurs médiévaux, et en français elle est entrée dans le texte de l’Essai par sa traduction.
 Leibniz lui oppose un marbre veiné, dont les veines disposent la pierre à une figure plutôt qu’à une autre.
 Ce que la formule fait dire de trop tient en une phrase : l’esprit naît vide d’idées, il ne naît pas inerte.
 Page mise à jour le 16 novembre 2026
+Dans cette page : Platon, Aristote (la tablette de cire) · Thomas d’Aquin (XIIIᵉ siècle) · Locke, la formule (années 1660) · Locke : « white paper » (1690) · Leibniz : un marbre veiné (vers 1704) · Pottier : « table rase » (1871)
 On prête à John Locke l’idée que l’esprit naît comme une tabula rasa, une page blanche.
 Locke a donné à cette idée sa forme moderne ; la formule, elle, ne vient pas de lui, et elle n’est pas dans son livre.
 Suivre ce déplacement d’un mot, c’est voir comment une idée se fixe sous un nom absent du livre de son auteur, puis comment elle est contestée.
@@ -155,6 +157,23 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 1 phrase(s)
 Couverture — L'Odyssée des idées
-Par Stéphane Lalut, économiste et chercheur indépendant.
+Tabula rasa
+Platon, Aristote
+la tablette de cire
+Thomas d’Aquin
+XIIIᵉ siècle
+Locke, la formule
+années 1660
+Locke : « white paper »
+Leibniz : un marbre veiné
+vers 1704
+Pottier : « table rase »
+Tabula rasa
+Platon,
+Aristote
+Thomas d’Aquin
+Locke, la formule
+Locke
+Leibniz
+Pottier

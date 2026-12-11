@@ -32,6 +32,8 @@
   {{- /* Repères du haut de page (front matter « reperes: ») : entre le chapô et la barre du dossier, à partir de 600 px. */}}
   {{- partial "reperes-page.html" . }}
   {{- partial "barre-auto.html" . }}
+  {{- /* Constellation des idées (front matter « constellation: », auteur 11/12/2026) : figure de tête et ligne des repères. */}}
+  {{- partial "constellation-idees.html" . }}
   {{- partial "sommaire-ressource.html" . }}
 
   {{ .Content }}

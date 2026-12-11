@@ -1,9 +1,11 @@
-# relu le 2026-11-16 ; texte servi de /chercheur-independant/ ; empreinte 4de2e29cdf6a88d3 (88 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /chercheur-independant/ ; empreinte 7e6837cc2b6305b2 (107 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Chercheur indépendant : travailler et publier hors institution
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Comment un chercheur indépendant publie-t-il des travaux citables sans affiliation universitaire ?
 DOI, préprints, identifiants académiques, exigences de méthode — l’infrastructure concrète, et l’analyse de cette position dans le champ académique.
 Page mise à jour le 16 novembre 2026
+Dans cette page : Une identité de chercheur (ORCID) · Un DOI par texte (Zenodo) · La diffusion par préprints (SSRN) · L’indexation académique (Google Scholar) · L’évaluation par les pairs (Les revues)
 Un chercheur indépendant est un chercheur qui conduit et publie des travaux sans affiliation institutionnelle — ni poste, ni laboratoire.
 La question intéressante n’est pas le statut : c’est comment ce travail devient citable, vérifiable et discutable sans le crédit a priori que confère une institution.
 Cette page répond en deux temps : l’infrastructure concrète, puis l’analyse de la position elle-même.
@@ -86,4 +88,21 @@ LinkedIn
 X
 E-mail
 Copier le lien
-Par Stéphane Lalut, économiste et chercheur indépendant.
+Travaux citables
+Une identité de chercheur
+ORCID
+Un DOI par texte
+Zenodo
+La diffusion par préprints
+SSRN
+L’indexation académique
+Google Scholar
+L’évaluation par les pairs
+Les revues
+Travaux citables
+ORCID
+Zenodo
+SSRN
+Google
+Scholar
+Les revues

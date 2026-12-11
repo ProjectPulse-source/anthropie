@@ -95,6 +95,19 @@
 .escale-constellation .renvoi--lie text { fill: var(--color-link); }
 .escale-constellation a:hover .renvoi--lie text { text-decoration: underline; }
 @media print { .escale-constellation { break-inside: avoid; } }
+// Constellation des idées en tête de page (« Idées et méthode », auteur 11/12/2026 ; partials/constellation-idees.html) :
+// même grammaire que les escales ; version téléphone sous 600 px d'écran (textes de 32 sur 720).
+.constellation-idees { margin: 1.1rem 0 0; max-width: 620px; }  // à 620 px, libellés de 16 à 21 px : sous le corps du texte
+.constellation-idees svg { display: block; width: 100%; height: auto; }
+.constellation-idees .constellation-idees__telephone { display: none; }
+@media screen and (max-width: 599px) {
+  .constellation-idees .constellation-idees__bureau { display: none; }
+  .constellation-idees .constellation-idees__telephone { display: block; }
+}
+.constellation-idees a, .constellation-idees a text { text-decoration: none; }  // le style des liens du site soulignait la figure
+.constellation-idees a:hover text { text-decoration: underline; }
+.constellation-idees__reperes { font-size: .92rem; color: var(--color-text-subtle); margin: .3rem 0 1.4rem; max-width: 720px; }
+@media print { .constellation-idees { break-inside: avoid; } }
 .escale-sources blockquote { margin-left: 0; }
 @media print {
   .escale-libre a, .escale-meta a { text-decoration: none; }

@@ -1,7 +1,18 @@
 ---
 title: "Chercheur indépendant : travailler et publier hors institution"
 og_image: "images/og-texte-chercheur.jpg"
-og_image_alt: "Carte de partage : « Chercheur indépendant »"
+# Constellation des idées (auteur, 11/12/2026, direction « Constellation » ; arbitrage ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE) :
+# carte, vignettes et figure de tête par scripts/og_escales.py ; partials/constellation-idees.html.
+constellation:  # par fonctions (dans les mots de la page) ; au téléphone, les dispositifs ; HAL écarté : « demande une affiliation »
+  centre: "Travaux citables"
+  accroche: "Publier hors les murs : ce que l’absence d’institution exige en retour."
+  mobile: "second"
+  reperes:
+    - { principal: "Une identité de chercheur", second: "ORCID", ancre: "linfrastructure-publier-hors-les-murs-mode-demploi" }
+    - { principal: "Un DOI par texte", second: "Zenodo", ancre: "linfrastructure-publier-hors-les-murs-mode-demploi" }
+    - { principal: "La diffusion par préprints", second: "SSRN", ancre: "linfrastructure-publier-hors-les-murs-mode-demploi" }
+    - { principal: "L’indexation académique", second: "Google Scholar", ancre: "linfrastructure-publier-hors-les-murs-mode-demploi" }
+    - { principal: "L’évaluation par les pairs", second: "Les revues", ancre: "linfrastructure-publier-hors-les-murs-mode-demploi" }
 description: "Comment un chercheur indépendant publie-t-il des travaux citables sans affiliation universitaire ? DOI, préprints, identifiants académiques, exigences de méthode — l'infrastructure concrète, et l'analyse de cette position dans le champ académique."
 date: 2026-07-26
 lastmod: 2026-11-16

@@ -1,7 +1,12 @@
 ---
 title: "À quoi tient l'obéissance ? Le pouvoir, de Machiavel à Foucault"
 og_image: "images/og-texte-pouvoir.jpg"
-og_image_alt: "Carte de partage : « À quoi tient l’obéissance ? »"
+# Constellation des idées (auteur, 11/12/2026, direction « Constellation » ; arbitrage ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE) :
+# carte, vignettes et figure de tête par scripts/og_escales.py ; partials/constellation-idees.html.
+constellation:  # repères lus dans le tableau des ressorts et les titres datés de la page
+  centre: "Pourquoi obéit-on ?"
+  accroche: "Le parcours « Pouvoir » de L’Odyssée des idées, en neuf étapes."
+  derive: "ressorts"
 description: "Pourquoi obéit-on ? Le parcours « Pouvoir » de L'Odyssée des idées, de la tyrannie antique au pouvoir sans visage : Machiavel, Hobbes, Louis XIV, 1789, Marx, Foucault, Thatcher. Chaque étape avec son texte d'origine, quand il a pu être lu, et la limite que le livre lui trouve."
 chapo: "La crainte, le pacte, le corps du roi, le peuple souverain, le provisoire, la norme, la nécessité, l'attraction : de −1200 à 2012, le parcours « Pouvoir » de L'Odyssée des idées répond en neuf étapes à la question « pourquoi obéit-on ? ». Et trois formules célèbres du parcours ne sont pas ce qu'on croit, à commencer par « la fin justifie les moyens »."
 date: 2026-11-01T07:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC

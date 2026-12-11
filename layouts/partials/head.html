@@ -60,6 +60,11 @@
   {{- $livre := "" -}}{{- with site.GetPage (printf "/livres/%s" .livre) }}{{ $livre = .Title }}{{ end -}}
   {{- $ogAlt = printf "Carte de partage : « %s », escale %v de %s (%v ; âge du livre : %s) ; renvois du livre : %s" $.Title .escale $livre .date_repere .periode (delimit $r ", ") -}}
 {{- end -}}{{- end -}}
+{{- /* Constellation des idées (11/12/2026) : texte alternatif lu dans ses repères, comme la carte (scripts/og_escales.py). */ -}}
+{{- with .Params.constellation -}}{{- if not $.Params.og_image_alt -}}{{- with index site.Data.idees_constellations $.File.ContentBaseName -}}
+  {{- $r := slice -}}{{- range .reperes }}{{ $r = $r | append (cond (ne .second "") (printf "%s (%s)" .principal .second) .principal) }}{{ end -}}
+  {{- $ogAlt = printf "Carte de partage : « %s » ; %s ; repères : %s" $.Title .centre (delimit $r ", ") -}}
+{{- end -}}{{- end -}}{{- end -}}
 {{- $ogURL := $ogImg | absURL -}}
 {{- $ogW := 1200 -}}{{- $ogH := 630 -}}
 {{- /* Fiches livres sans og_image explicite : l'aperçu devient la couverture

@@ -1,7 +1,11 @@
 ---
 title: "Citations célèbres : qu'ont vraiment écrit Hugo, Voltaire, Molière, La Fontaine et Wilde ?"
 og_image: "images/og-texte-citations.jpg"
-og_image_alt: "Carte de partage : « Citations célèbres vérifiées »"
+# Constellation des idées (auteur, 11/12/2026, direction « Constellation » ; arbitrage ENTRANTE_2026-12-11_IDEES_METHODE_PILOTE) :
+# carte, vignettes et figure de tête par scripts/og_escales.py ; partials/constellation-idees.html.
+constellation:  # repères lus dans les verdicts des vingt entrées ; centre calculé (établies sur total)
+  accroche: "Sur vingt, quinze se lisent dans leurs œuvres."
+  derive: "verdicts"
 description: "Vingt citations célèbres prêtées à Victor Hugo, Voltaire, Molière, La Fontaine et Oscar Wilde, relues dans leurs œuvres : le texte exact, l'édition, le passage. Quinze sont établies, deux circulent retouchées, trois n'ont pas été trouvées chez l'auteur qu'on leur prête."
 chapo: "Sur vingt citations célèbres qu'on leur prête, quinze se lisent dans leurs œuvres, deux y sont retouchées et trois n'y ont pas été trouvées. « Je me battrai jusqu'à la mort pour que vous ayez le droit de le dire » ne se lit pas chez Voltaire, dans les sources consultées : la phrase est d'une biographe anglaise, qui l'a reconnue pour sienne en 1939. Et plusieurs fois, l'auteur citait déjà quelqu'un d'autre."
 date: 2026-11-01T06:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC

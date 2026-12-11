@@ -135,17 +135,10 @@ def cartes() -> list:
          tuiles(th_f, 3), th_f),
         ("que-peut-faire-un-president-promesse-par-promesse", True, "og-texte-promesses-en.jpg", ["Nine campaign", "promises"],
          "What a president can really do.", "en/what-can-a-president-do-promise-by-promise", tuiles(th_e, 3), th_e),
-        ("chercheur-independant", False, "og-texte-chercheur.jpg", ["Chercheur", "indépendant"],
-         "Publier des travaux citables hors institution.", "chercheur-independant",
-         n.schema([(["ORCID", "Zenodo", "SSRN", "HAL"], og.SEC, False), (["Travaux citables"], og.C1, True)]),
-         ["ORCID", "Zenodo", "SSRN", "HAL", "citables"]),
         ("chercheur-independant", True, "og-texte-chercheur-en.jpg", ["Independent", "researcher"],
          "Publishing citable work outside an institution.", "en/independent-researcher",
          n.schema([(["ORCID", "Zenodo", "SSRN", "HAL"], og.SEC, False), (["Citable work"], og.C1, True)]),
          ["ORCID", "Zenodo", "SSRN", "HAL", "citable"]),
-        ("citations-celebres-verifiees", False, "og-texte-citations.jpg", ["Citations célèbres", "vérifiées"],
-         "Ce qu’ils ont vraiment écrit, relu au texte.", "citations-celebres-verifiees",
-         tuiles(["Hugo", "Voltaire", "Molière", "La Fontaine", "Wilde"], 3), ["Hugo", "Voltaire", "Molière", "La Fontaine", "Wilde"]),
         # Page Littérature (auteur, 10/11/2026) : sa propre carte, sans Wilde, absent de l'activité.
         ("enseignants/litterature", False, "og-texte-litterature.jpg", ["Authentique, retouchée", "ou introuvable ?"],
          "Vérifier une citation : une activité de Première.", "enseignants/litterature",
@@ -155,18 +148,10 @@ def cartes() -> list:
         ("combien-de-temps-une-erreur-reste-inscrite", False, "og-texte-erreur.jpg", ["Une erreur inscrite,", "pour combien de temps ?"],
          "Ce qu\u2019il faut vérifier, durée par durée.", "combien-de-temps-une-erreur-reste-inscrite",
          tuiles(["Banque de France", "Casier", "Points", "Malus", "Maladie"], 3), ["Banque de France", "casier", "points", "malus", "maladie"]),
-        ("comment-lecriture-a-transforme-la-pensee", False, "og-texte-ecriture.jpg", ["Comment l’écriture", "a transformé la pensée"],
-         "De la voix à l’intelligence artificielle.", "comment-lecriture-a-transforme-la-pensee",
-         frise([("", "Voix"), ("", "Écriture"), ("", "Imprimerie"), ("", "Intelligence artificielle")]),
-         ["voix", "écriture", "imprimerie", "intelligence artificielle"]),
         ("comment-lecriture-a-transforme-la-pensee", True, "og-texte-ecriture-en.jpg", ["How writing", "transformed thought"],
          "From the voice to artificial intelligence.", "en/how-writing-transformed-thought",
          frise([("", "Voice"), ("", "Writing"), ("", "Printing press"), ("", "Artificial intelligence")]),
          ["voice", "writing", "printing press", "artificial intelligence"]),
-        ("le-pouvoir-de-machiavel-a-foucault", False, "og-texte-pouvoir.jpg", ["À quoi tient", "l’obéissance ?"],
-         "Le pouvoir, de Machiavel à Foucault et au-delà.", "le-pouvoir-de-machiavel-a-foucault",
-         frise([("1513", "Machiavel"), ("1651", "Hobbes"), ("1789", "Légitimité"), ("1975", "Foucault"), ("1979", "Thatcher")]),
-         ["1513", "Machiavel", "1651", "Hobbes", "1789", "légitimité", "1975", "Foucault", "1979", "Thatcher"]),
         # Dossier « Intelligence artificielle et société » (04/12/2026) : les quatre questions de la grille, dans l'ordre
         # de la page (arbitrage de la vérification contradictoire du 04/12 : la grille remplace la triade de la synthèse).
         ("intelligence-artificielle-et-societe", False, "og-texte-ia.jpg", ["Intelligence artificielle", "et société"],
@@ -177,9 +162,8 @@ def cartes() -> list:
          "Costs, Knowledge and Power", "en/artificial-intelligence-and-society",
          rangees([(["Necessity", "Costs"], og.SEC, False), (["Power", "Knowledge"], og.C1, True)]),
          ["necessity", "costs", "power", "knowledge"]),
-        ("tabula-rasa-locke", False, "og-texte-tabula.jpg", ["La tabula rasa"],
-         "Locke a-t-il vraiment parlé d’une page blanche ?", "tabula-rasa-locke",
-         frise([("", "Tablette"), ("", "Locke"), ("", "Leibniz")]), ["tablette", "Locke", "Leibniz"]),
+        # Pages à `constellation:` (« Idées et méthode », FR) : plus ici depuis le 11/12/2026 (scripts/og_escales.py) ;
+        # leurs versions anglaises gardent leur carte ci-dessus.
         # Escales et autres extraits de livres en accès libre : plus ici depuis le 11/12/2026 (direction « Constellation »,
         # arbitrage de l'auteur) ; toute page à `extrait:` reçoit carte, vignette et vignette téléphone de
         # scripts/og_escales.py, sans entrée à tenir.

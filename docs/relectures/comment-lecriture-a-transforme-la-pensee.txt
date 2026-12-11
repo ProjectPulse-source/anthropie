@@ -1,4 +1,4 @@
-# relu le 2026-12-08 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte 6c6cb86e4c033bb0 (237 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte b7cbdf2d565fde75 (257 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -9,6 +9,7 @@ L’IA, elle, répond et s’ajuste même à qui l’interroge : elle possède a
 Cette page confronte le Phèdre aux six critères qu’une synthèse de la recherche propose en 2026 pour juger la dépendance à l’IA : deux rejoignent directement ses objections, les autres en déplacent la question ou n’y trouvent pas d’équivalent.
 Et l’histoire de l’écrit suggère qu’une technique ouvre des possibilités sans décider de ce que l’on apprend.
 Page mise à jour le 28 novembre 2026
+Dans cette page : Premières tablettes (proto-cunéiformes, fin du IVᵉ millénaire) · Platon, le Phèdre · Sūtra du Diamant (868) · Gutenberg (milieu des années 1450) · Goody, La Raison graphique (1979, traduction française) · Six critères (2026, la dépendance épistémique à l’IA)
 Le résultat en une phrase.
 L’écriture a transformé les conditions de la pensée — conserver hors de la mémoire, classer et comparer sous les yeux, transmettre —, l’imprimerie a amplifié ces possibilités et l’IA permet d’en déléguer une partie du traitement ; mais disposer de ces moyens ne garantit pas de savoir les utiliser, les comprendre ou les critiquer.
 De l’écrit à l’intelligence artificielle
@@ -236,3 +237,22 @@ X
 E-mail
 Copier le lien
 Couverture — L'Odyssée des idées
+L’écriture
+Premières tablettes
+proto-cunéiformes, fin du IVᵉ millénaire
+Platon, le Phèdre
+Sūtra du Diamant
+Gutenberg
+milieu des années 1450
+Goody, La Raison graphique
+1979, traduction française
+Six critères
+2026, la dépendance épistémique à l’IA
+L’écriture
+Premières tablettes
+Platon, le Phèdre
+Sūtra du Diamant
+Gutenberg
+Goody,
+La Raison graphique
+Six critères
