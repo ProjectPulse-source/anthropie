@@ -2,10 +2,15 @@ name: Veille du guichet (livres offerts)
 
 # Veille EXTERIEURE du guichet (auteur, 10/12/2026). Le poste qui reapprovisionne le rayon et reprend les liens non
 # acceptes ne peut pas signaler lui-meme qu'il est eteint, sans reseau ou que son jeton a expire : une synchronisation
-# en echec ne laissait qu'une ligne de journal. Ce robot lit /stock chaque heure depuis GitHub (lecture seule, aucune
+# en echec ne laissait qu'une ligne de journal. Ce robot lit /stock depuis GitHub (lecture seule, aucune
 # attribution possible) et ouvre UN ticket par anomalie et par jour : guichet injoignable ou ferme, battement de la
 # derniere synchronisation absent ou plus vieux que le seuil, page de demonstration inactive.
 # Le courriel du cerveau local (deux passes en echec d'affilee) couvre le cas ou le poste tourne encore.
+#
+# Cadence reelle (mesure du 11/12/2026) : planifiee chaque heure, GitHub ne l'a lancee qu'UNE fois en 28 heures
+# (10/12 a 22:35 UTC). Elle part donc aussi a la fin de trois taches qui tournent plusieurs fois par jour : la mise en
+# ligne du site (chaque publication), la veille du projet de loi de finances (trois fois par jour) et la mise a jour
+# quotidienne des sources. Controle : gh run list --workflow guichet-veille.yml --limit 20 (colonne de l'evenement).
 #
 # Essai sans ticket : lancer a la main avec seuil_heures = 0 et ticket = false ; le journal doit montrer une PANNE.
 #
@@ -14,7 +19,11 @@ name: Veille du guichet (livres offerts)
 
 on:
   schedule:
-    - cron: '17 * * * *'   # chaque heure, minute 17
+    - cron: '17 * * * *'   # chaque heure, minute 17 (GitHub la lance bien plus rarement : voir plus haut)
+  workflow_run:
+    # Motifs sans parentheses (les noms complets en portent) : l'etoile couvre la fin du nom.
+    workflows: ["Deploy Hugo site to GitHub Pages", "Veille du projet de loi de finances*", "Mise a jour des sources*"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       seuil_heures:
@@ -47,7 +56,7 @@ jobs:
         run: python3 scripts/veille_guichet.py --seuil-heures "${{ inputs.seuil_heures || '3' }}" | tee "${{ runner.temp }}/veille.txt"
 
       - name: Un ticket par anomalie et par jour
-        if: github.event_name == 'schedule' || inputs.ticket
+        if: github.event_name != 'workflow_dispatch' || inputs.ticket
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |

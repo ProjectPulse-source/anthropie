@@ -56,15 +56,25 @@
   à 96 ; une reprise consignée pour ce visiteur ; page rouverte à son retour (six boutons, « Le délai de deux heures
   est passé… »). Deux autres attributions réelles du 10/12 sur la page de démonstration, non acceptées, ont été
   reprises de même, deux heures après leur relevé.
-- **Veille extérieure, à constater** (10/12, 15 h) : planifiée chaque heure, elle n'est pas encore partie d'elle-même,
-  huit heures après sa mise en ligne (seuls ses deux lancements à la main ont eu lieu, conformes). GitHub lance les
-  tâches planifiées de ce dépôt en retard : de 1 h 30 à 21 h 30, le plus souvent 9 à 15 h (deux tâches quotidiennes,
-  18 départs du 30/11 au 09/12), sans les perdre. Si ce retard est le seul obstacle, elle partira dans la soirée du
-  10/12, puis à peu près chaque heure, en lisant l'état du moment. Contrôle :
-  `gh run list --workflow guichet-veille.yml --event schedule --limit 5`. Sans départ le 11/12 : lui donner d'autres
-  déclencheurs (`push`, `workflow_run`), ou la faire lancer par la minuterie du Worker (jeton GitHub à poser par
-  l'auteur). D'ici là, un poste éteint ne serait signalé par rien ; une synchronisation en échec, poste allumé,
-  l'est par le courriel du cerveau local.
+- **Veille extérieure : partie d'elle-même une seule fois en 28 heures** (constat du 11/12, 10 h 50). Planifiée chaque
+  heure, GitHub l'a lancée le 10/12 à 23 h 35 (verdict : guichet ouvert, synchronisation de 23 h 09, six titres sur
+  six), puis plus rien jusqu'au 11/12 à 10 h 50. Le retard des tâches planifiées de ce dépôt (1 h 30 à 21 h 30 sur
+  deux tâches quotidiennes, 18 départs du 30/11 au 09/12) vaut donc aussi pour elle, et l'hypothèse « à peu près
+  chaque heure ensuite » est démentie. **Correction du 11/12** : la veille part aussi à la fin de la mise en ligne du
+  site, de la veille du projet de loi de finances (trois fois par jour) et de la mise à jour quotidienne des sources
+  (`workflow_run`) ; le ticket s'ouvre sur ces départs comme sur le départ planifié. À constater après publication :
+  une ligne `workflow_run` dans `gh run list --workflow guichet-veille.yml --limit 20`. Un jour sans publication, le
+  délai de détection d'un poste éteint reste de plusieurs heures (quatre départs attendus au moins) ; une veille
+  réellement horaire demanderait la minuterie du Worker et un jeton GitHub posé par l'auteur. Une synchronisation en
+  échec, poste allumé, reste signalée par le courriel du cerveau local.
+- **Contrôle des partenaires, le 11/12** (demande de l'auteur) : les 18 comités inscrits ont chacun reçu la réponse
+  de l'auteur portant leur adresse propre (éléments envoyés relus, corps compris ; aucun non-remis, sauf le premier
+  envoi à l'ADAS-INRAE Cestas le 01/12, refusé pour une pièce jointe de 34 Mo et renvoyé allégé vingt minutes plus
+  tard) ; les 18 pages et les 10 pages de démonstration répondent, demandent le bon comité au guichet et allument
+  leurs six boutons. Trois réponses du 07/12 (Afas, Mémoires & Partages, Sillons de Culture) portent l'adresse écrite
+  en toutes lettres, sans lien cliquable dans le message. Usage au 11/12 : deux livres pris en tout (Soierie Vivante,
+  UP de Bonneville) ; seize comités sans aucun clic de lecteur, et le compteur de visites ne montre que Soierie
+  Vivante (8 visites) et l'Académie de Caen (1) parmi les pages partenaires.
 - **Deux demandes de l'auteur, le 10/12** : (a) *le lecteur dont le lien a été repris peut rechoisir* — le guichet
   tient désormais la mémoire des lecteurs (table `visitors` de l'étagère : livre accepté, nombre de reprises) ; Worker
   redéployé le 10/12 à 06 h 15 et vérifié en ligne ; la page, au retour, redevient celle d'une première visite quand le
