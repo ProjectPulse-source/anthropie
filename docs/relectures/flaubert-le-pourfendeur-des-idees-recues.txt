@@ -1,4 +1,4 @@
-# relu le 2026-12-08 ; texte servi de /flaubert-le-pourfendeur-des-idees-recues/ ; empreinte 8f6a814143cd411f (118 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /flaubert-le-pourfendeur-des-idees-recues/ ; empreinte 6ccf5d9b9df2e879 (131 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Flaubert : le pourfendeur des idées reçues
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Comment une opinion collective finit-elle par tenir lieu de pensée ?
@@ -117,3 +117,16 @@ LinkedIn
 X
 E-mail
 Copier le lien
+Escale 141
+Écho 132
+John Stuart Mill
+Fil 142
+L’art des derniers mots
+Écho 167
+La fabrique du consentement
+INDUSTRIE
+Escale 141
+Écho 132
+Fil 142
+Écho 167
+INDUSTRIE

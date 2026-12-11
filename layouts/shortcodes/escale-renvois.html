@@ -1,0 +1,36 @@
+{{- /* escale-renvois — la ligne « À rapprocher, dans le livre » et la constellation de l'escale (direction « Constellation »,
+       troisième déclinaison, auteur 11/12/2026). Écrit par generer_extrait.py à la fin du texte de l'escale, qui vérifie
+       d'abord que `extrait.renvois` est identique aux renvois de l'EPUB.
+       LIENS : un renvoi devient lien, dans la ligne et dans la figure, dès que l'escale visée a sa page (toute page à
+       `extrait.escale`) ; aucune liste à tenir, aucun lien mort.
+       FIGURE : data/escales_constellations.json (scripts/og_escales.py), deux SVG, bureau et téléphone ; le build s'arrête
+       si la figure manque ou si ses renvois ne sont plus ceux de la page.
+       ACCESSIBILITÉ : la ligne porte les relations (lecture, recherche, clavier) ; la figure les montre, masquée aux
+       lecteurs d'écran, ses liens hors de la tabulation (ceux de la ligne suffisent). */ -}}
+{{- $p := .Page -}}
+{{- $e := $p.Params.extrait -}}
+{{- if not $e }}{{ errorf "escale-renvois : %s ne déclare pas extrait:" $p.File.Path }}{{ end -}}
+{{- $c := index site.Data.escales_constellations (string $e.escale) -}}
+{{- if not $c }}{{ errorf "escale-renvois : escale %v absente de data/escales_constellations.json (python scripts/og_escales.py --constellations)" $e.escale }}{{ end -}}
+{{- $nums := slice -}}{{- range $e.renvois }}{{ $nums = $nums | append (string (int .escale)) }}{{ end -}}
+{{- $fig := slice -}}{{- range $c.renvois }}{{ $fig = $fig | append (string (int .)) }}{{ end -}}
+{{- if ne (delimit $nums ",") (delimit $fig ",") }}{{ errorf "escale-renvois : escale %v, renvois de la page (%s) différents de sa constellation (%s) : python scripts/og_escales.py --constellations" $e.escale (delimit $nums ",") (delimit $fig ",") }}{{ end -}}
+{{- $bureau := $c.bureau -}}{{- $tel := $c.telephone -}}
+{{- $items := slice -}}
+{{- range $e.renvois -}}
+  {{- $n := int .escale -}}
+  {{- $lib := printf "%s %d %s" (cond (eq .type "fil") "Fil" (cond (eq .type "écho") "Écho" "Contraste")) $n (.titre | htmlEscape) -}}
+  {{- with where site.Pages "Params.extrait.escale" $n -}}
+    {{- $u := (index . 0).RelPermalink -}}
+    {{- $items = $items | append (printf `<a href="%s">%s</a>` $u $lib) -}}
+    {{- $ouvre := printf `<g class="renvoi" data-escale="%d">` $n -}}
+    {{- $lien := printf `<a href="%s" tabindex="-1"><g class="renvoi renvoi--lie" data-escale="%d">` $u $n -}}
+    {{- $ferme := printf `</g><!--/renvoi-%d-->` $n -}}
+    {{- $bureau = replace (replace $bureau $ouvre $lien) $ferme "</g></a>" -}}
+    {{- $tel = replace (replace $tel $ouvre $lien) $ferme "</g></a>" -}}
+  {{- else -}}
+    {{- $items = $items | append $lib -}}
+  {{- end -}}
+{{- end -}}
+<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: {{ delimit $items " · " | safeHTML }}</p>
+<figure class="escale-constellation" aria-hidden="true">{{ $bureau | safeHTML }}{{ $tel | safeHTML }}</figure>

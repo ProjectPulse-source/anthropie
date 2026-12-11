@@ -72,7 +72,7 @@ Reste alors la question que ce livre, depuis sa première page, n’a cessé de 
 
 Car cette fois, ce que nous déléguons n’est ni seulement notre force, ni seulement notre mémoire, ni seulement notre calcul. C’est le signe, la parole et le geste — ce par quoi l’homme, depuis le commencement, s’était reconnu homme. La question se retourne alors, plus nue, et referme le livre comme l’avant-propos l’avait ouvert&nbsp;: faut-il encore que tout change pour que rien ne change — ou avons-nous, sans tout à fait le vouloir, mis au monde ce qui changera tout, jusqu’à nous&nbsp;?
 
-<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: Écho 180 Asimov · Fil 246 Digital Labor · Fil 159 Le travail · Fil 191 Turing</p>
+{{< escale-renvois >}}
 
 </section>
 <!-- FIN DU TEXTE DE L'ESCALE -->

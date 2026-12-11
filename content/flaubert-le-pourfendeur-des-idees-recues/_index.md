@@ -70,7 +70,7 @@ Le <em>Dictionnaire</em> ne vieillit pas. Non que les clichés durent, car ils c
 
 Il ne nous demande pas de troquer une opinion commune contre une autre, plus rare ou plus brillante. Il demande davantage, éprouver ce que nous disons avant de le dire, refuser que le nombre tienne lieu de preuve, ne pas prendre l’habitude pour une pensée. Car une idée reçue n’est pas qu’une idée fausse. C’est une pensée morte qui continue de parler avec notre voix.
 
-<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: Fil 142 L’art des derniers mots · Écho 132 John Stuart Mill · Écho 167 La fabrique du consentement</p>
+{{< escale-renvois >}}
 
 </section>
 <!-- FIN DU TEXTE DE L'ESCALE -->

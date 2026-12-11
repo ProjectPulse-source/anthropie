@@ -594,9 +594,14 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    (étiquettes, nœuds, arcs, bords ; `--temoin`) ; `--essai-livre <inventaire>` passe les 250 escales du livre (0 défaut
    le 11/12). Signées sans licence (le texte n'est pas sous CC BY) ; PDF public sans offre, avec l'adresse de la page ;
    clics de copie et de PDF comptés (`data-goatcounter-click`). Français seulement tant que le livre n'a pas d'édition
-   anglaise. **Reste** : la troisième déclinaison retenue par l'auteur, la constellation dans la page de l'escale, avec
-   les renvois en liens vers les escales publiées (aucun des 18 renvois des six escales ne vise une escale publiée au
-   11/12/2026) ; point de reprise : `_INDEX.md` du dossier de la pièce.
+   anglaise. **Constellation dans la page** (troisième déclinaison, auteur 11/12/2026) : `{{< escale-renvois >}}`, écrit
+   par `generer_extrait.py` à la fin du texte (il vérifie d'abord que `extrait.renvois` est mot pour mot celui de
+   l'EPUB), rend la ligne « À rapprocher, dans le livre » et, dessous, la figure (deux SVG en ligne de
+   `data/escales_constellations.json`, bureau à partir de 600 px, téléphone en dessous ; 17 px et 12,4 px au moins).
+   Un renvoi devient lien, dans la ligne et dans la figure, dès que l'escale visée a sa page (aucun au 11/12 : aucun
+   des 18 renvois des six escales ne vise une escale publiée) ; le build s'arrête si la figure manque ou si ses renvois
+   ne sont plus ceux de la page. La ligne porte les relations (lecture, recherche, clavier) ; la figure est masquée aux
+   lecteurs d'écran, ses liens hors tabulation.
 5. **Choix des escales** : inventaire et critères en clair (`INVENTAIRE\PROPOSITION_LOT_1.md`), lot décidé par l'auteur ;
    chaque page passe par la méthode des ressources (fiche de conception, fiche D0, carte des compétences).
 6. **Construction, toujours la même, dans cet ordre** (auteur, 08/12/2026 : « toujours sur le même modèle de

@@ -59,7 +59,7 @@ Reste la liberté, que Hugo prend d’abord pour l’art puis retourne vers la s
 
 Le coup d’État avait fait de Hugo un exilé&nbsp;; l’exil en fit une conscience, et la conscience une lampe. On peut chasser un homme de son pays. On ne l’empêche pas de tenir cette lampe au-dessus des caves où la bonne société refuse de descendre — pour que nul, désormais, ne puisse plus dire qu’il ne savait pas.
 
-<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: Fil 130 Napoléon III · Écho 144 Germinal · Écho 139 Marx</p>
+{{< escale-renvois >}}
 
 </section>
 <!-- FIN DU TEXTE DE L'ESCALE -->

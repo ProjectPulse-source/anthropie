@@ -1,4 +1,4 @@
-# relu le 2026-12-09 ; texte servi de /lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir/ ; empreinte a0faf78b8921d6de (142 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir/ ; empreinte 9329e453e277d3ae (158 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 L’esprit, puis le corps : le numérique apprend à parler, puis à agir
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Fin 2022, une machine se met à parler comme nous.
@@ -141,3 +141,19 @@ LinkedIn
 X
 E-mail
 Copier le lien
+Escale 250
+Fil 159
+Le travail
+Écho 180
+Asimov
+Fil 191
+Turing
+Fil 246
+Digital Labor
+NUMÉRIQUE
+Escale 250
+Fil 159
+Écho 180
+Fil 191
+Fil 246
+NUMÉRIQUE

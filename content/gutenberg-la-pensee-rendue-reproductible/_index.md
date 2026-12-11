@@ -54,7 +54,7 @@ C’est sans doute pour cela qu’un autre y verra, des siècles plus tard, un p
 
 Reste l’image, têtue, de ces feuilles qui se ressemblent. On loue souvent en Gutenberg l’inventeur de la lecture pour tous, et c’est lui faire trop d’honneur trop vite&nbsp;: longtemps encore, l’immense majorité des hommes ne sait pas lire, et le livre demeure cher. Ce qu’il change réellement est plus profond et plus lent. Il fait du savoir une chose que l’on peut posséder sans la confisquer aux autres, une chose qui gagne à se répandre au lieu de se diluer. Avant lui, savoir, c’était souvent détenir. Après lui, savoir devient aussi diffuser. La presse de Mayence n’a pas appris à l’homme à penser&nbsp;; elle lui a appris que sa pensée, une fois sortie de lui, ne lui appartiendrait plus tout à fait. Et c’est peut-être l’une des plus grandes émancipations que l’humanité se soit infligées&nbsp;: ne plus pouvoir reprendre entièrement ce qu’elle a dit.
 
-<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: Fil 64 Réforme et répression · Fil 167 La fabrique du consentement</p>
+{{< escale-renvois >}}
 
 </section>
 <!-- FIN DU TEXTE DE L'ESCALE -->

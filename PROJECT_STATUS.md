@@ -715,6 +715,18 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-11 (suite) — Constellation dans la page des escales (troisième déclinaison)
+
+- `layouts/shortcodes/escale-renvois.html` remplace la ligne « À rapprocher » écrite en dur (six pages : ligne servie
+  identique, témoin mot à mot de l'EPUB vert sur les six) ; figure sous la ligne, depuis `data/escales_constellations.json`
+  (`scripts/og_escales.py`, écrit à chaque passage). Liens posés au build vers toute escale publiée ; garde de fraîcheur
+  vue mordre (mutation : renvoi ajouté sans régénérer, build arrêté ; régénéré, lien dans la ligne et les deux figures ;
+  état restauré à l'octet).
+- Mise en page des images : la moins coupée des mises en page sans collision ; pas de ligne finie sur un article
+  (pénalité) ; repère de route dans le contrôle ; carte : constellation à la largeur que laisse le titre. Essai sur le
+  livre : 0 défaut. Images des six escales régénérées en conséquence.
+- Recette 320 à 1 920 px et impression ; instantanés de relecture des six pages refaits.
+
 ### 2026-12-11 — Images des escales : direction « Constellation » (arbitrage de l'auteur)
 
 - **Générateur unique** `scripts/og_escales.py` : toute page à `extrait:` reçoit carte de partage (1 200 × 630), vignette

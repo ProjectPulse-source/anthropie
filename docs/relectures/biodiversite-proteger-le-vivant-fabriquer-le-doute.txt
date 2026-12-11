@@ -1,4 +1,4 @@
-# relu le 2026-12-10 ; texte servi de /biodiversite-proteger-le-vivant-fabriquer-le-doute/ ; empreinte 9a28d13e3284d94c (120 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /biodiversite-proteger-le-vivant-fabriquer-le-doute/ ; empreinte 95339437ac421d52 (133 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Biodiversité : protéger le vivant, fabriquer le doute
 Par Stéphane Lalut, économiste et chercheur indépendant.
 En juin 1992, à Rio, la Convention sur la diversité biologique est ouverte à la signature : le vivant entre dans le droit comme une richesse à garder, à employer sans l’épuiser, à partager, vingt ans après les premières alertes de Commoner et du Club de Rome.
@@ -119,3 +119,16 @@ LinkedIn
 X
 E-mail
 Copier le lien
+Escale 233
+Fil 167
+La fabrique du consentement
+Fil 208
+La science et ses révolutions
+Écho 222
+Les limites de la croissance
+NUMÉRIQUE
+Escale 233
+Fil 167
+Fil 208
+Écho 222
+NUMÉRIQUE

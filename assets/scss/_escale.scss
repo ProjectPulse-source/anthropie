@@ -81,6 +81,20 @@
   color: var(--color-text-subtle);
   font-size: .92rem;
 }
+// Constellation de l'escale (direction « Constellation », troisième déclinaison, auteur 11/12/2026 ;
+// layouts/shortcodes/escale-renvois.html) : sous la ligne des renvois, à la largeur de la colonne (536 à 664 px à partir
+// de 600 px d'écran, textes de 23 sur 720 au moins, soit 17 px) ; version téléphone en dessous (colonne de 280 à 559 px,
+// textes de 32 sur 720, soit 12,4 px au moins). Un renvoi relié prend la couleur des liens.
+.escale-constellation { margin: .4rem 0 0; }
+.escale-constellation svg { display: block; width: 100%; height: auto; }
+.escale-constellation .escale-constellation__telephone { display: none; }
+@media screen and (max-width: 599px) {
+  .escale-constellation .escale-constellation__bureau { display: none; }
+  .escale-constellation .escale-constellation__telephone { display: block; }
+}
+.escale-constellation .renvoi--lie text { fill: var(--color-link); }
+.escale-constellation a:hover .renvoi--lie text { text-decoration: underline; }
+@media print { .escale-constellation { break-inside: avoid; } }
 .escale-sources blockquote { margin-left: 0; }
 @media print {
   .escale-libre a, .escale-meta a { text-decoration: none; }

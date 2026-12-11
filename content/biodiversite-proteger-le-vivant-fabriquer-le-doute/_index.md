@@ -63,7 +63,7 @@ Voilà ce que dit Rio, en 1992. Non pas seulement le vivant reconnu comme un enj
 
 Reste le mot qui referme le cercle de Commoner. Tant que le vivant sera une réserve à vider plutôt qu’un bien à transmettre, il ne suffira pas d’exiger une science plus libre&nbsp;; il faudra changer ce qui la tient, ce qui la paie, ce qui l’écoute trop tard. On ne sauvera pas la biodiversité en accumulant les preuves de sa disparition. La sauvera-t-on le jour où savoir obligera de nouveau à agir&nbsp;?
 
-<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: Écho 222 Les limites de la croissance · Fil 208 La science et ses révolutions · Fil 167 La fabrique du consentement</p>
+{{< escale-renvois >}}
 
 </section>
 <!-- FIN DU TEXTE DE L'ESCALE -->

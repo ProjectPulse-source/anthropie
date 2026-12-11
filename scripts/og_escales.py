@@ -13,6 +13,9 @@ Une grammaire, une chaîne, aucune intervention escale par escale : toute page f
   - vig-X-m.jpg  vignette téléphone, servie sous 600 px d'écran (277 px de large au plus étroit, écran de 320 px) :
                  nature et numéro des renvois seulement, textes à 32 px, soit 12 px affichés à 277 px
                  (partials/ressource-entree.html).
+Et la constellation de la page de l'escale (troisième déclinaison, auteur 11/12/2026) : deux SVG en ligne, bureau et
+téléphone, écrits dans data/escales_constellations.json à chaque passage ; layouts/shortcodes/escale-renvois.html les
+pose sous la ligne « À rapprocher, dans le livre » et fait un lien de tout renvoi dont l'escale a sa page.
 Données lues, rien de saisi : `title`, `extrait.escale`, `date_repere`, `periode`, `renvois` (les mots que la page
 affiche sous « À rapprocher, dans le livre ») ; bornes des âges dans data/odyssee_ages.json (lu dans l'EPUB en vente),
 recoupées avec `periode` (arrêt si elles divergent).
@@ -27,6 +30,7 @@ parmi quelques réglages fixes et s'arrête, nommée, si aucun ne passe.
 
     python scripts/og_escales.py                    toutes les pages à `extrait:`
     python scripts/og_escales.py og-texte-X.jpg     la seule page dont l'og_image est ce fichier
+    python scripts/og_escales.py --constellations   seulement data/escales_constellations.json (page de l'escale)
     python scripts/og_escales.py --temoin           collision injectée : le contrôle doit mordre
     python scripts/og_escales.py --essai-livre CSV  géométrie des 250 escales du livre (inventaire), rien d'écrit
 """
@@ -69,12 +73,15 @@ def largeur(texte: str, nom: str, taille: int, graisse: int, italique: bool = Fa
     return _polices[cle].getlength(texte.replace("\u202f", " ").replace("\xa0", " "))  # espace large : mesure prudente
 
 
+COURTS = {"à", "a", "y", "de", "du", "des", "d’", "la", "le", "les", "l’", "un", "une", "au", "aux", "en", "sa", "son", "ses"}
+
+
 def mots(texte: str) -> list[str]:
     """Mots insécables pour la coupe : un mot d'une lettre reste avec le suivant (« à agir »), un dernier mot de trois
-    lettres au plus avec le précédent (« Napoléon III »)."""
-    m = texte.split()
+    lettres au plus avec le précédent (« Napoléon III ») ; finir une ligne sur un article ou une préposition courte
+    (COURTS) n'est pas interdit mais coûte (couper) : « du » restait seul, et l'interdire laissait « mots » orphelin."""
     out: list[str] = []
-    for w in m:
+    for w in texte.split():
         if out and len(out[-1].split("\xa0")[-1]) == 1 and out[-1][-1].isalpha():
             out[-1] += "\xa0" + w
         else:
@@ -88,7 +95,9 @@ def couper(texte: str, nom: str, taille: int, graisse: int, max_l: float) -> lis
     """Coupe équilibrée : le moins de lignes possible, puis l'écart le plus faible entre la plus longue et la plus
     courte (une coupe au plus long laissait « misère » seul sur sa ligne). Un mot plus large que max_l reste entier :
     le contrôle de cadre le voit."""
-    w = mots(texte)
+    w = []
+    for m in mots(texte):  # un groupe soudé plus large que la colonne se recoupe en mots
+        w += m.split("\xa0") if largeur(m, nom, taille, graisse) > max_l else [m]
     L = lambda i, j: largeur(" ".join(w[i:j]), nom, taille, graisse)
     n = len(w)
     best: dict = {n: (0, 0.0, [])}  # i -> (lignes, coût, coupes)
@@ -99,7 +108,8 @@ def couper(texte: str, nom: str, taille: int, graisse: int, max_l: float) -> lis
             if lj > max_l and j > i + 1:
                 break
             k, c, cut = best[j]
-            v = (k + 1, c + (max_l - lj) ** 2, [j] + cut)
+            fin_courte = j < n and w[j - 1].split("\xa0")[-1].lower() in COURTS  # ligne finie sur « du », « des »…
+            v = (k + 1, c + (max_l - lj) ** 2 + ((0.4 * max_l) ** 2 if fin_courte else 0), [j] + cut)
             if cand is None or (v[0], v[1]) < (cand[0], cand[1]):
                 cand = v
         best[i] = cand
@@ -198,6 +208,8 @@ def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, ma
                         f'stroke-opacity="0.6" stroke-width="{2.6 if tiret else 2}"{tiret}/>')
             d.arcs.append([((1 - t) ** 2 * cx + 2 * (1 - t) * t * qx + t * t * nx,
                             (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny) for t in (s / 40 for s in range(4, 37))])
+            # groupe du renvoi : layouts/shortcodes/escale-renvois.html en fait un lien si l'escale visée a sa page
+            d.el.append(f'<g class="renvoi" data-escale="{r["escale"]}">')
             d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" fill="url(#gradNoeud)" stroke="#1a3a5c" '
                         f'stroke-opacity="0.9" stroke-width="1.4"/>')
             d.boites.append((f"noeud {r['escale']}", nx - rn, ny - rn, nx + rn, ny + rn))
@@ -205,6 +217,7 @@ def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, ma
             d.texte(xa, y, f"{NOMS[r['type']]} {r['escale']}", "inter", t_genre, 650, GENRE, ancre)
             for j, l in enumerate(lignes):
                 d.texte(xa, y + t_genre * 1.2 + t_lib * 1.18 * j + 2, l, "inter", t_lib, 500, LIBELLE, ancre)
+            d.el.append(f'</g><!--/renvoi-{r["escale"]}-->')
 
 
 def route(d: Dessin, e: dict, ages: list[dict], x0, x1, y, t_age, t_bouts) -> None:
@@ -220,13 +233,14 @@ def route(d: Dessin, e: dict, ages: list[dict], x0, x1, y, t_age, t_bouts) -> No
             xm = x + w * (n - a["de"] + 0.5) / (a["a"] - a["de"] + 1)
             d.el.append(f'<circle cx="{xm:.1f}" cy="{y}" r="12" fill="#FFFFFF" stroke="{OR}" stroke-width="2.5"/>')
             d.el.append(f'<circle cx="{xm:.1f}" cy="{y}" r="6.5" fill="{BLEU}"/>')
+            d.boites.append(("noeud repere de route", xm - 14, y - 14, xm + 14, y + 14))  # « 250 » touchait l'or (escale 233)
             la = largeur(a["nom"], "inter", t_age, 650) + 0.12 * t_age * (len(a["nom"]) - 1)
             xc = min(max(x + w / 2, x0 + la / 2), x1 - la / 2)
             d.texte(xc, y + 14 + t_age, a["nom"], "inter", t_age, 650, BLEU, "middle", espace=0.12, etiquette="age")
         x += w + gap
     if t_bouts:
-        d.texte(x0, y - 14, "1", "inter", t_bouts, 600, GENRE, "start", etiquette="bout 1")
-        d.texte(x1, y - 14, str(nb), "inter", t_bouts, 600, GENRE, "end", etiquette="bout fin")
+        d.texte(x0, y - 24, "1", "inter", t_bouts, 600, GENRE, "start", etiquette="bout 1")
+        d.texte(x1, y - 24, str(nb), "inter", t_bouts, 600, GENRE, "end", etiquette="bout fin")
 
 
 REGLAGES = [(0.20, 0), (0.17, 0), (0.23, 0), (0.20, 14), (0.16, 16), (0.23, 16), (0.14, 28), (0.26, 28)]
@@ -236,14 +250,24 @@ def chercher(dessiner, W, H) -> tuple[Dessin, list[str]]:
     """Premier réglage sans collision, libellés à leur taille puis réduits de 3 px (un mot long ne se coupe pas :
     « Décolonisation », essai sur le livre du 11/12/2026) ; sinon le dernier essai et ses défauts."""
     err: list[str] = []
+    bons = []
     for reduc in (0, 3):
-        for ecart, air in REGLAGES:
+        for i, (ecart, air) in enumerate(REGLAGES):
             d = Dessin()
             dessiner(d, ecart, air, reduc)
             err = d.controle(W, H)
-            if not err:
-                return d, []
+            if not err:  # le moins de lignes d'étiquettes (« John Stuart Mill » d'un tenant), une réduction de 3 px
+                bons.append((len(d.boites) + (1 if reduc else 0), reduc, i, d))  # valant une coupure ; puis l'ordre
+    if bons:
+        return min(bons, key=lambda b: b[:3])[3], []  # brut-ok: choix d'une mise en page, aucune donnée publiée
     return d, err
+
+
+def svg_page(d: Dessin, W, H, version: str) -> str:
+    """SVG en ligne de la page de l'escale : fond de la feuille, largeur de la colonne, polices de la page ; dégradé à
+    identifiant propre (deux versions dans le même document)."""
+    corps = (DEFS + "".join(d.el)).replace("gradNoeud", f"gradNoeud-{version}")
+    return (f'<svg class="escale-constellation__{version}" viewBox="0 0 {W} {H}" focusable="false">' + corps + "</svg>")
 
 
 def svg(d: Dessin, W, H, cadre=False) -> str:
@@ -283,6 +307,11 @@ def carte(titre: str, e: dict, ages: list[dict]) -> tuple[str, list[str]]:
     except ValueError as x:
         return "", [str(x)]
 
+    # La constellation prend la place que le titre laisse (titre court : plus de place aux renvois, « John Stuart Mill »
+    # d'un tenant) ; quand elle empiète sur la colonne du surtitre, elle passe dessous.
+    tw = max([largeur(x, "newsreader", taille, 620) for x in lignes] + [largeur("Texte intégral, en accès libre.", "newsreader", 26, 400, True)])
+    ox = max(500, min(630, round(70 + tw + 60)))
+    oy = 40 if ox >= 620 else 112
     sur = f"L’ODYSSÉE DES IDÉES · ESCALE {e['escale']} · {str(e['date_repere']).upper()}"
     t_sur = next((t for t in (22, 21, 20, 19, 18) if largeur(sur, "inter", t, 650) + 0.1 * t * (len(sur) - 1) <= 540), 18)
 
@@ -294,7 +323,7 @@ def carte(titre: str, e: dict, ages: list[dict]) -> tuple[str, list[str]]:
             y += taille * 1.16
         d.texte(70, y - taille * 1.16 + 52, "Texte intégral, en accès libre.", "newsreader", 26, 400, ACCROCHE,
                 italique=True, etiquette="accroche")
-        constellation(d, e, 630, 40, 540, 384, 23 - reduc, 26 - reduc, 23, 0, ecart, air)
+        constellation(d, e, ox, oy, 1180 - ox, 424 - oy, 23 - reduc, 26 - reduc, 23, 0, ecart, air)
         route(d, e, ages, 70, 1130, 474, 23, 23)
         d.el.append(f'<line x1="70" y1="540" x2="1130" y2="540" stroke="#9AA8BD" stroke-width="1.5"/>')
         d.texte(70, 588, "Stéphane Lalut", "inter", 27, 600, BLEU, etiquette="signature")
@@ -305,6 +334,13 @@ def carte(titre: str, e: dict, ages: list[dict]) -> tuple[str, list[str]]:
 
 
 def vignette(e: dict, ages: list[dict], telephone=False, temoin=False) -> tuple[str, list[str]]:
+    d, err = dessin_vignette(e, ages, telephone, temoin)
+    return svg(d, 720, 378), err
+
+
+def dessin_vignette(e: dict, ages: list[dict], telephone=False, temoin=False) -> tuple[Dessin, list[str]]:
+    """Dessin commun à la vignette d'index et à la constellation de la page de l'escale (même grammaire, mêmes tailles :
+    la colonne du texte fait 536 à 664 px à partir de 600 px d'écran, 280 à 559 px en dessous)."""
     W, H = 720, 378
 
     def dessiner(d: Dessin, ecart, air, reduc):
@@ -317,8 +353,7 @@ def vignette(e: dict, ages: list[dict], telephone=False, temoin=False) -> tuple[
         if temoin:  # copie exacte de la boîte du libellé de l'escale : chevauchement certain, quel que soit le réglage
             d.boites.append(("temoin", *next(x for x in d.boites if x[0] == "libelle escale")[1:]))
 
-    d, err = chercher(dessiner, W, H)
-    return svg(d, W, H), err
+    return chercher(dessiner, W, H)
 
 
 def charger_ages() -> list[dict]:
@@ -414,6 +449,29 @@ def essai_livre(csv_path: str, ages: list[dict]) -> int:
     return 1 if nb_err else 0
 
 
+CONSTELLATIONS = ROOT / "data" / "escales_constellations.json"
+
+
+def ecrire_constellations(ages: list[dict]) -> list[str]:
+    """data/escales_constellations.json : pour chaque escale publiée, ses numéros de renvois (garde de fraîcheur du
+    gabarit) et deux SVG, bureau et téléphone. Réécrit seulement s'il change."""
+    out, erreurs = {}, []
+    for f, fm in pages():
+        e = verifier(f, fm, ages)
+        (db, eb), (dt, et) = dessin_vignette(e, ages), dessin_vignette(e, ages, telephone=True)
+        erreurs += [f"constellation {e['escale']} : {m}" for m in eb + et]
+        out[str(e["escale"])] = {"renvois": [int(r["escale"]) for r in e["renvois"]],
+                                 "bureau": svg_page(db, 720, 378, "bureau"), "telephone": svg_page(dt, 720, 378, "telephone")}
+    if erreurs:
+        return erreurs
+    texte = json.dumps({"_source": "écrit par scripts/og_escales.py ; ne pas modifier à la main", **dict(sorted(out.items()))},
+                       ensure_ascii=False, indent=1) + "\n"
+    if not CONSTELLATIONS.exists() or CONSTELLATIONS.read_text(encoding="utf-8") != texte:
+        CONSTELLATIONS.write_text(texte, encoding="utf-8", newline="\n")
+        print(f"  data/{CONSTELLATIONS.name} : {len(out)} escale(s)")
+    return []
+
+
 def main() -> int:
     ages = charger_ages()
     if "--temoin" in sys.argv:
@@ -423,8 +481,14 @@ def main() -> int:
         return 0 if err else 1
     if "--essai-livre" in sys.argv:
         return essai_livre(sys.argv[sys.argv.index("--essai-livre") + 1], ages)  # brut-ok: argument de ligne de commande, pas un rang
+    erreurs = ecrire_constellations(ages)  # toutes les escales, à chaque passage : une page neuve relie les autres
+    if erreurs:
+        print("ARRET :\n  " + "\n  ".join(erreurs))
+        return 1
+    if "--constellations" in sys.argv:
+        return 0
     seule = next((a for a in sys.argv[1:] if a.endswith(".jpg")), None)
-    travaux, erreurs = [], []
+    travaux = []
     for f, fm in pages():
         nom = Path(fm.get("og_image", "")).name
         if seule and nom != seule:

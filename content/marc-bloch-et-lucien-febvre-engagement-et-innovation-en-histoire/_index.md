@@ -60,7 +60,7 @@ Il serait trop simple de faire de Bloch un saint laïque et des Annales une lég
 
 C’est là que demeure la force de 1929. Une revue naît, et avec elle une autre manière de demander des comptes au temps. Bloch et Febvre n’ont pas seulement élargi le domaine de l’histoire&nbsp;; ils en ont changé la respiration. Le passé n’est pas une galerie fermée, mais une profondeur active, un sol sous nos pas, parfois une alerte. Une civilisation se comprend à ce qu’elle choisit de raconter&nbsp;; elle se sauve, peut-être, à ce qu’elle accepte enfin d’interroger.
 
-<p class="escale-renvois">À rapprocher, dans le livre&nbsp;: Fil 134 L’Histoire · Écho 21 Thucydide · Écho 147 Durkheim</p>
+{{< escale-renvois >}}
 
 </section>
 <!-- FIN DU TEXTE DE L'ESCALE -->
