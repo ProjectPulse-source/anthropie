@@ -1,0 +1,46 @@
+{
+  "_source": "Âges de L'Odyssée des idées (édition en vente) : ligne d'âge de chaque escale lue dans l'EPUB par 06_PROMOTION/ESCALES_ACCES_LIBRE_2026-12-08/INVENTAIRE/inventaire_escales.py (D:/PRO), inventaire SHA-256 502940f5c977… ; recopié le 11/12/2026. Lu par scripts/og_escales.py (route des cartes d'escales), qui le recoupe avec extrait.periode de chaque page.",
+  "livre": "lodyssee-des-idees",
+  "ages": [
+    {
+      "nom": "AUX ORIGINES",
+      "de": 1,
+      "a": 6
+    },
+    {
+      "nom": "ANTIQUITÉ",
+      "de": 7,
+      "a": 39
+    },
+    {
+      "nom": "MOYEN ÂGE",
+      "de": 40,
+      "a": 57
+    },
+    {
+      "nom": "RENAISSANCE",
+      "de": 58,
+      "a": 82
+    },
+    {
+      "nom": "LUMIÈRES",
+      "de": 83,
+      "a": 117
+    },
+    {
+      "nom": "INDUSTRIE",
+      "de": 118,
+      "a": 150
+    },
+    {
+      "nom": "SCIENCES",
+      "de": 151,
+      "a": 189
+    },
+    {
+      "nom": "NUMÉRIQUE",
+      "de": 190,
+      "a": 250
+    }
+  ]
+}

@@ -126,6 +126,7 @@ main .ressources-index__liste--dossier {
   &:focus-within { outline: 0; box-shadow: 0 0 0 2px var(--color-pivot); }
   .ressources-index__texte { padding: 1rem 1.15rem; }
 }
+.ressources-index__vignette-cadre { display: block; }  // <picture> de la vignette téléphone (escales, 11/12/2026)
 .ressources-index__vignette {
   display: block; width: 100%; height: auto; aspect-ratio: 720 / 378;
   border-bottom: 1px solid var(--color-rule-ghost);

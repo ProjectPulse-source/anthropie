@@ -180,32 +180,9 @@ def cartes() -> list:
         ("tabula-rasa-locke", False, "og-texte-tabula.jpg", ["La tabula rasa"],
          "Locke a-t-il vraiment parlé d’une page blanche ?", "tabula-rasa-locke",
          frise([("", "Tablette"), ("", "Locke"), ("", "Leibniz")]), ["tablette", "Locke", "Leibniz"]),
-        # Escales en accès libre (auteur, 08/12/2026 : rubrique « escales », pages destinées aux réseaux et au référencement) :
-        # les mots du Dictionnaire que cite l'escale ; signée sans licence, le texte n'étant pas sous CC BY (9e élément).
-        ("flaubert-le-pourfendeur-des-idees-recues", False, "og-texte-flaubert.jpg", ["Flaubert\u202f: le pourfendeur", "des idées reçues"],
-         "Texte intégral de l’escale 141 de L’Odyssée des idées.", "flaubert-le-pourfendeur-des-idees-recues",
-         rangees([(["Vox populi", "Sagesse des nations"], og.SEC, False), (["Académie française", "Absinthe"], og.C1, True)]),
-         ["Vox populi", "Sagesse des nations", "Académie française", "Absinthe"], "Stéphane Lalut"),
-        ("marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire", False, "og-texte-bloch-febvre.jpg", ["Marc Bloch et", "Lucien Febvre"],
-         "Texte intégral de l’escale 170 de L’Odyssée des idées.", "marc-bloch-et-lucien-febvre-engagement-et-innovation-en-histoire",
-         frise([("1929", "Annales"), ("1940", "L’Étrange Défaite"), ("1944", "Résistance")]),
-         ["1929", "Annales", "1940", "L’Étrange Défaite", "1944", "Résistance"], "Stéphane Lalut"),
-        ("gutenberg-la-pensee-rendue-reproductible", False, "og-texte-gutenberg.jpg", ["Gutenberg :", "la pensée rendue", "reproductible"],
-         "Texte intégral de l’escale 58 de L’Odyssée des idées.", "gutenberg-la-pensee-rendue-reproductible",
-         frise([("", "Bi Sheng"), ("1377", "Jikji"), ("1454", "Mayence")]),
-         ["Bi Sheng", "1377", "Jikji", "1454", "Mayence"], "Stéphane Lalut"),
-        ("biodiversite-proteger-le-vivant-fabriquer-le-doute", False, "og-texte-biodiversite.jpg", ["Biodiversité :", "protéger le vivant,", "fabriquer le doute"],
-         "Texte intégral de l’escale 233 de L’Odyssée des idées.", "biodiversite-proteger-le-vivant-fabriquer-le-doute",
-         frise([("1971", "Commoner"), ("1972", "Club de Rome"), ("1987", "Brundtland"), ("1992", "Rio")]),
-         ["1971", "Commoner", "1972", "Club de Rome", "1987", "Brundtland", "1992", "Rio"], "Stéphane Lalut"),
-        ("hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere", False, "og-texte-hugo.jpg", ["Hugo, la conscience", "en exil et la littérature", "dressée contre la misère"],
-         "Texte intégral de l’escale 136 de L’Odyssée des idées.", "hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere",
-         frise([("1851", "Napoléon le Petit"), ("1855", "Guernesey"), ("1862", "Les Misérables")]),
-         ["1851", "Napoléon le Petit", "1855", "Guernesey", "1862", "Les Misérables"], "Stéphane Lalut"),
-        ("lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir", False, "og-texte-esprit-corps.jpg", ["L’esprit, puis le corps :", "le numérique apprend", "à parler, puis à agir"],
-         "Texte intégral de l’escale 250 de L’Odyssée des idées.", "lesprit-puis-le-corps-le-numerique-apprend-a-parler-puis-a-agir",
-         frise([("1920", "Čapek"), ("1950", "Turing"), ("2022", "ChatGPT")]),
-         ["1920", "Čapek", "1950", "Turing", "2022", "ChatGPT"], "Stéphane Lalut"),
+        # Escales et autres extraits de livres en accès libre : plus ici depuis le 11/12/2026 (direction « Constellation »,
+        # arbitrage de l'auteur) ; toute page à `extrait:` reçoit carte, vignette et vignette téléphone de
+        # scripts/og_escales.py, sans entrée à tenir.
     ]
 
 

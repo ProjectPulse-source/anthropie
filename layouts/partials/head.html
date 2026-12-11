@@ -52,6 +52,14 @@
 <meta property="og:url" content="{{ .Permalink }}">
 {{- $ogImg := .Params.og_image | default (cond $estComite "images/og-offre-culturelle.jpg" "images/og-image.jpg") -}}
 {{- $ogAlt := .Params.og_image_alt | default (cond $estComite "Six livres de Stéphane Lalut, dont L'Odyssée des idées : un livre numérique offert, à garder." "Stéphane Lalut — Anthropie : on ne crée pas l'ordre, on déplace le désordre.") -}}
+{{- /* Extrait de livre en accès libre (escales, direction « Constellation », 11/12/2026) : le texte alternatif de la carte
+       se lit dans le front matter, comme la carte elle-même (scripts/og_escales.py) : titre complet, escale, date, âge,
+       renvois. Aucune ligne à tenir ; un `og_image_alt` déclaré garde la priorité. */ -}}
+{{- with .Params.extrait -}}{{- if not $.Params.og_image_alt -}}
+  {{- $r := slice -}}{{- range .renvois }}{{ $r = $r | append (printf "%s %v %s" (cond (eq .type "fil") "Fil" (cond (eq .type "écho") "Écho" "Contraste")) .escale .titre) }}{{ end -}}
+  {{- $livre := "" -}}{{- with site.GetPage (printf "/livres/%s" .livre) }}{{ $livre = .Title }}{{ end -}}
+  {{- $ogAlt = printf "Carte de partage : « %s », escale %v de %s (%v ; âge du livre : %s) ; renvois du livre : %s" $.Title .escale $livre .date_repere .periode (delimit $r ", ") -}}
+{{- end -}}{{- end -}}
 {{- $ogURL := $ogImg | absURL -}}
 {{- $ogW := 1200 -}}{{- $ogH := 630 -}}
 {{- /* Fiches livres sans og_image explicite : l'aperçu devient la couverture

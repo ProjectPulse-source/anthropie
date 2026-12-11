@@ -715,6 +715,20 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-11 — Images des escales : direction « Constellation » (arbitrage de l'auteur)
+
+- **Générateur unique** `scripts/og_escales.py` : toute page à `extrait:` reçoit carte de partage (1 200 × 630), vignette
+  d'index et vignette téléphone (`vig-X-m.jpg`), lues dans le front matter (titre complet, escale, date, âge recoupé avec
+  `data/odyssee_ages.json`, renvois fil, écho et contraste) ; rendu par navigateur sans tête, polices du site vérifiées
+  chargées. Contrôle de collision, témoin vu mordre ; essai sur les 250 escales du livre : 0 défaut. Les six escales
+  sortent de `og_ressources_texte.py`.
+- **Index** (`partials/ressource-entree.html`) : la vignette téléphone est servie sous 600 px si elle existe (recette
+  320 à 1 920 px : 277 à 556 px de large sous 600, 392 à 661 au-delà ; aucune autre ressource touchée).
+- **Texte alternatif** des cartes d'escale dérivé du front matter (`partials/head.html`) ; les six `og_image_alt` retirés
+  (celui de l'escale 170 amputait le sous-titre).
+- Pièce, maquettes et point de reprise : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`. Reste : la constellation
+  dans la page de l'escale (troisième déclinaison).
+
 ### 2026-11-27 (nuit) — Relecture étendue aux alt, title et textes des figures (décision de l'auteur)
 
 - **Organe** (`scripts/ressources_build.py`) : `texte(html, racine)` lit, après la prose, les `alt`, les `title` (hors

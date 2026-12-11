@@ -6,7 +6,6 @@ chapo: "Vers 1454, à Mayence, Gutenberg n'invente pas le caractère mobile, con
 date: 2026-12-08T17:00:00+01:00  # heure de Paris
 og_title: "Gutenberg : la pensée rendue reproductible — S. Lalut"
 og_image: "images/og-texte-gutenberg.jpg"
-og_image_alt: "Carte de partage : « Gutenberg : la pensée rendue reproductible », escale 58 de L'Odyssée des idées"
 # Escale en accès libre (modèle : CLAUDE.md du site, « Escales de L'Odyssée des idées en accès libre » ; page créée par
 # D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\creer_escale.py). Choisie le 08/12/2026 comme la plus pertinente pour les sociétés savantes et clubs : 6 relais ciblés, une seule citation (Hugo), vérifiée ; prolonge la page « Comment l'écriture a-t-elle transformé la pensée ? ».
 lang_repli: "/en/resources/"

@@ -6,7 +6,6 @@ chapo: "Fin 2022, une machine se met à parler comme nous. L'escale qui clôt L'
 date: 2026-12-09T17:00:00+01:00  # heure de Paris
 og_title: "L’esprit, puis le corps : le numérique apprend à parler, puis à agir — S. Lalut"
 og_image: "images/og-texte-esprit-corps.jpg"
-og_image_alt: "Carte de partage : « L’esprit, puis le corps : le numérique apprend à parler, puis à agir », escale 250 de L'Odyssée des idées"
 # Escale en accès libre (modèle : CLAUDE.md du site, « Escales de L'Odyssée des idées en accès libre » ; page créée par
 # D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\creer_escale.py). Choisie le 09/12/2026 comme sixième et dernière escale de la collection : dernière escale du livre, territoire de l'intelligence artificielle absent de la collection, écho à Gutenberg (la machine qui reproduisait le texte, puis celle qui le produit), déjà citée par le dossier « Intelligence artificielle et société ».
 lang_repli: "/en/resources/"

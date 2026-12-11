@@ -11,7 +11,9 @@
 {{- $vig := "" -}}
 {{- if .vignette }}{{ $vig = partial "vignette-ressource.html" $p }}{{ end -}}
 <li class="ressources-index__entree{{ with $vig }} ressources-index__entree--vignette{{ end }}">
-  {{- with $vig }}<img class="ressources-index__vignette" src="/{{ . }}" alt="" width="720" height="378" loading="lazy">{{ end }}
+  {{- /* Vignette téléphone (escales, direction « Constellation », auteur 11/12/2026) : si `vig-X-m.jpg` existe, elle est
+         servie sous 600 px d'écran, où la vignette tombe à 277-557 px de large ; scripts/og_escales.py la produit. */ -}}
+  {{- with $vig }}{{ $m := replace . ".jpg" "-m.jpg" }}{{ if fileExists (printf "static/%s" $m) }}<picture class="ressources-index__vignette-cadre"><source media="screen and (max-width: 599px)" srcset="/{{ $m }}" width="720" height="378"><img class="ressources-index__vignette" src="/{{ . }}" alt="" width="720" height="378" loading="lazy"></picture>{{ else }}<img class="ressources-index__vignette" src="/{{ . }}" alt="" width="720" height="378" loading="lazy">{{ end }}{{ end }}
   <div class="ressources-index__texte">
   {{- if .fr }}
     <p class="ressources-index__nature">{{ with partial "ressource-format-seul.html" (dict "r" $r "isEn" true) }}<span class="ressources-index__format">{{ . }}</span> {{ end }}{{ with $r.nature_en }}{{ . }}{{ else }}{{ $r.nature }}{{ end }} · <span class="ressources-index__langue" lang="en">in French</span></p>

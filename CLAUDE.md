@@ -580,9 +580,23 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    `Chapter` → `isPartOf` le livre.
 3. **Citations vérifiées à la source avant publication** ; l'édition de contrôle est nommée comme telle, jamais comme
    celle de la rédaction ; une citation d'un tiers (épigraphe, maxime) n'est jamais attribuée à l'auteur commenté.
-4. **Diffusion** : carte de partage et vignette par `scripts/og_ressources_texte.py <og-texte-X.jpg>`, signées sans
-   licence (le texte n'est pas sous CC BY) ; PDF public sans offre, avec l'adresse de la page ; clics de copie et de PDF
-   comptés (`data-goatcounter-click`). Français seulement tant que le livre n'a pas d'édition anglaise.
+4. **Diffusion** : carte de partage, vignette d'index et vignette téléphone par `scripts/og_escales.py`, **direction
+   « Constellation »** (arbitrage de l'auteur du 11/12/2026, pièce archivée dans
+   `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\_PIECES_RECUES\`). Une grammaire, une chaîne, aucune entrée à
+   tenir : toute page à `extrait:` reçoit ses trois images, lues dans son front matter (titre complet, jamais amputé ;
+   escale, date repère, âge recoupé avec `data/odyssee_ages.json`, renvois). Fond blanc pur ; nœud de l'escale bleu
+   profond cerclé d'or ; renvois en nœuds du fond du site, antérieurs à gauche, postérieurs à droite ; fil en trait plein,
+   écho en pointillé, contraste en tirets ; route des 250 escales en huit âges, longueurs proportionnelles au nombre
+   d'escales ; Inter et Newsreader, aucune couleur de données. La carte (1 200 × 630, filet gris bleuté) porte titre,
+   constellation, route, signature et nom de domaine ; la vignette (servie à partir de 600 px d'écran) ne répète ni titre
+   ni adresse, que la fiche donne dessous ; la vignette téléphone (`vig-X-m.jpg`, sous 600 px, `partials/ressource-entree.html`)
+   garde la nature et le numéro des renvois à 32 px, soit 12 px à 277 px de large. Le script s'arrête sur toute collision
+   (étiquettes, nœuds, arcs, bords ; `--temoin`) ; `--essai-livre <inventaire>` passe les 250 escales du livre (0 défaut
+   le 11/12). Signées sans licence (le texte n'est pas sous CC BY) ; PDF public sans offre, avec l'adresse de la page ;
+   clics de copie et de PDF comptés (`data-goatcounter-click`). Français seulement tant que le livre n'a pas d'édition
+   anglaise. **Reste** : la troisième déclinaison retenue par l'auteur, la constellation dans la page de l'escale, avec
+   les renvois en liens vers les escales publiées (aucun des 18 renvois des six escales ne vise une escale publiée au
+   11/12/2026) ; point de reprise : `_INDEX.md` du dossier de la pièce.
 5. **Choix des escales** : inventaire et critères en clair (`INVENTAIRE\PROPOSITION_LOT_1.md`), lot décidé par l'auteur ;
    chaque page passe par la méthode des ressources (fiche de conception, fiche D0, carte des compétences).
 6. **Construction, toujours la même, dans cet ordre** (auteur, 08/12/2026 : « toujours sur le même modèle de

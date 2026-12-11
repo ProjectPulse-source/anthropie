@@ -6,7 +6,6 @@ chapo: "Comment une opinion collective finit-elle par tenir lieu de pensée ? Un
 date: 2026-12-08T04:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC
 og_title: "Flaubert : le pourfendeur des idées reçues — S. Lalut"
 og_image: "images/og-texte-flaubert.jpg"
-og_image_alt: "Carte de partage : « Flaubert : le pourfendeur des idées reçues », escale 141 de L'Odyssée des idées"
 # Page pilote « escales en accès libre » (commande /escales-acces-libre de D:\PRO, arbitrage ESCALES-01 du 08/12/2026),
 # version D (arbitrages ESCALES-02 et -03 du 08/12, D:\CONTRE_EXPERTISE\2026-12-08_ESCALES\MAQUETTES\) : le texte du
 # livre d'abord, en section continue, rien d'intercalé ; sources, citation et livre après la chute. Le bloc entre les

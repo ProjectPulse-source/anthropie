@@ -1,0 +1,451 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Cartes de partage et vignettes des extraits de livres en accès libre (escales) : direction « Constellation »
+(arbitrage de l'auteur du 11/12/2026, pièce archivée verbatim dans
+D:\\PRO\\06_PROMOTION\\MAQUETTES_IMAGES_ESCALES_2026-12-11\\_PIECES_RECUES\\, SHA-256 c56ceeac…1865).
+
+Une grammaire, une chaîne, aucune intervention escale par escale : toute page française dont le front matter déclare
+`extrait:` reçoit, sous le nom de son `og_image` (images/og-X.jpg) :
+  - og-X.jpg     carte de partage 1 200 x 630 sur fond blanc pur : titre complet de la page, constellation des renvois,
+                 route des huit âges, signature et nom de domaine (l'adresse complète reste dans les métadonnées) ;
+  - vig-X.jpg    vignette d'index 720 x 378 : constellation et route seules, le titre et la description étant dans la
+                 fiche HTML juste dessous ; servie à partir de 600 px d'écran (392 à 661 px de large) ;
+  - vig-X-m.jpg  vignette téléphone, servie sous 600 px d'écran (277 px de large au plus étroit, écran de 320 px) :
+                 nature et numéro des renvois seulement, textes à 32 px, soit 12 px affichés à 277 px
+                 (partials/ressource-entree.html).
+Données lues, rien de saisi : `title`, `extrait.escale`, `date_repere`, `periode`, `renvois` (les mots que la page
+affiche sous « À rapprocher, dans le livre ») ; bornes des âges dans data/odyssee_ages.json (lu dans l'EPUB en vente),
+recoupées avec `periode` (arrêt si elles divergent).
+Grammaire : nœud de l'escale bleu profond cerclé d'or ; renvois en nœuds du fond du site, antérieurs à gauche,
+postérieurs à droite ; fil en trait plein, écho en pointillé, contraste en tirets (les trois types du livre : 391 fils,
+216 échos, 112 contrastes) ; route des 250 escales en huit âges, longueurs
+proportionnelles au nombre d'escales de chaque âge ; Inter et Newsreader ; aucune couleur de données.
+Rendu : SVG passé au navigateur sans tête (Playwright), polices du site intégrées et vérifiées chargées (cairosvg ne
+connaît pas Newsreader : le titre tombait en Inter, essai du 11/12/2026).
+Contrôle : aucune étiquette ne chevauche une autre étiquette, un nœud, un arc ou un bord ; la mise en page se cherche
+parmi quelques réglages fixes et s'arrête, nommée, si aucun ne passe.
+
+    python scripts/og_escales.py                    toutes les pages à `extrait:`
+    python scripts/og_escales.py og-texte-X.jpg     la seule page dont l'og_image est ce fichier
+    python scripts/og_escales.py --temoin           collision injectée : le contrôle doit mordre
+    python scripts/og_escales.py --essai-livre CSV  géométrie des 250 escales du livre (inventaire), rien d'écrit
+"""
+from __future__ import annotations
+
+import base64
+import csv
+import html
+import io
+import json
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import og_dossier_dette as og  # noqa: E402  (sélecteur d'axes des polices variables, pour mesurer les textes)
+
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT, OUT, FONTS = ROOT / "content", ROOT / "static" / "images", ROOT / "static" / "fonts"
+AGES_JSON = ROOT / "data" / "odyssee_ages.json"
+
+BLEU, OR, GENRE, LIBELLE = "#1B2A4E", "#C9A24A", "#5A5A60", "#1A1A1F"
+SEG, BORDURE, SURTITRE, ACCROCHE, DOMAINE = "#D3D8E0", "#C5CEDB", "#3A5C8F", "#55524F", "#5A5A60"
+DEFS = ('<defs><radialGradient id="gradNoeud" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#1a3a5c" '
+        'stop-opacity="0.8"/><stop offset="70%" stop-color="#1a3a5c" stop-opacity="0.36"/><stop offset="100%" '
+        'stop-color="#1a3a5c" stop-opacity="0.06"/></radialGradient></defs>')
+
+NOMS = {"fil": "Fil", "écho": "Écho", "contraste": "Contraste"}  # libellés de la page (« À rapprocher, dans le livre »)
+TRAITS = {"fil": "", "écho": ' stroke-dasharray="2 7" stroke-linecap="round"', "contraste": ' stroke-dasharray="11 7"'}
+
+_polices: dict = {}
+
+
+def largeur(texte: str, nom: str, taille: int, graisse: int, italique: bool = False) -> float:
+    cle = (nom, taille, graisse, italique)
+    if cle not in _polices:
+        _polices[cle] = og.font(nom, taille, graisse, italique)
+    return _polices[cle].getlength(texte.replace("\u202f", " ").replace("\xa0", " "))  # espace large : mesure prudente
+
+
+def mots(texte: str) -> list[str]:
+    """Mots insécables pour la coupe : un mot d'une lettre reste avec le suivant (« à agir »), un dernier mot de trois
+    lettres au plus avec le précédent (« Napoléon III »)."""
+    m = texte.split()
+    out: list[str] = []
+    for w in m:
+        if out and len(out[-1].split("\xa0")[-1]) == 1 and out[-1][-1].isalpha():
+            out[-1] += "\xa0" + w
+        else:
+            out.append(w)
+    if len(out) > 1 and len(out[-1]) <= 3:
+        out[-2:] = [out[-2] + "\xa0" + out[-1]]
+    return out
+
+
+def couper(texte: str, nom: str, taille: int, graisse: int, max_l: float) -> list[str]:
+    """Coupe équilibrée : le moins de lignes possible, puis l'écart le plus faible entre la plus longue et la plus
+    courte (une coupe au plus long laissait « misère » seul sur sa ligne). Un mot plus large que max_l reste entier :
+    le contrôle de cadre le voit."""
+    w = mots(texte)
+    L = lambda i, j: largeur(" ".join(w[i:j]), nom, taille, graisse)
+    n = len(w)
+    best: dict = {n: (0, 0.0, [])}  # i -> (lignes, coût, coupes)
+    for i in range(n - 1, -1, -1):
+        cand = None
+        for j in range(i + 1, n + 1):
+            lj = L(i, j)
+            if lj > max_l and j > i + 1:
+                break
+            k, c, cut = best[j]
+            v = (k + 1, c + (max_l - lj) ** 2, [j] + cut)
+            if cand is None or (v[0], v[1]) < (cand[0], cand[1]):
+                cand = v
+        best[i] = cand
+    coupes, out, i = best[0][2], [], 0
+    for j in coupes:
+        out.append(" ".join(w[i:j]).replace("\xa0", " "))
+        i = j
+    return out
+
+
+def typo(s: str) -> str:
+    s = re.sub(r"(\w)'(\w)", "\\1’\\2", str(s))  # apostrophe typographique (« L'Histoire » dans le front matter)
+    return re.sub(r" ([:;?!»])", "\u202f\\1", re.sub(r"« ", "«\u202f", s))
+
+
+def esc(s) -> str:
+    return html.escape(str(s), quote=True)
+
+
+class Dessin:
+    def __init__(self) -> None:
+        self.el: list[str] = []
+        self.boites: list[tuple[str, float, float, float, float]] = []
+        self.arcs: list[list[tuple[float, float]]] = []
+
+    def texte(self, x, y, s, nom, taille, graisse, couleur, ancre="start", italique=False, espace=0.0, etiquette=""):
+        w = largeur(s, nom, taille, graisse, italique) + espace * taille * max(len(s) - 1, 0)
+        x0 = {"start": x, "middle": x - w / 2, "end": x - w}[ancre]
+        fam = "Inter" if nom == "inter" else "Newsreader"
+        st = ' font-style="italic"' if italique else ""
+        ls = f' letter-spacing="{espace}em"' if espace else ""
+        self.el.append(f'<text x="{x:.1f}" y="{y:.1f}" font-family="{fam}" font-size="{taille}" font-weight="{graisse}"'
+                       f'{st}{ls} fill="{couleur}" text-anchor="{ancre}">{esc(s)}</text>')
+        self.boites.append((etiquette or s, x0, y - taille * 0.78, x0 + w, y + taille * 0.24))
+        return w
+
+    def controle(self, W, H) -> list[str]:
+        err, B = [], self.boites
+        for i, a in enumerate(B):
+            if a[1] < 0 or a[2] < 0 or a[3] > W or a[4] > H:
+                err.append(f"hors cadre : {a[0]!r}")
+            for b in B[i + 1:]:
+                if a[1] < b[3] and b[1] < a[3] and a[2] < b[4] and b[2] < a[4]:
+                    err.append(f"chevauchement : {a[0]!r} / {b[0]!r}")
+        for k, pts in enumerate(self.arcs):
+            touche = next((b[0] for (px, py) in pts for b in B if not b[0].startswith("noeud")
+                           and b[1] - 3 < px < b[3] + 3 and b[2] - 3 < py < b[4] + 3), None)
+            if touche:
+                err.append(f"arc {k} traverse {touche!r}")
+        return err
+
+
+def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, marge, ecart, air, titres=True) -> None:
+    n, date = int(e["escale"]), str(e["date_repere"])
+    avant = sorted([r for r in e["renvois"] if int(r["escale"]) < n], key=lambda r: int(r["escale"]))
+    apres = sorted([r for r in e["renvois"] if int(r["escale"]) > n], key=lambda r: int(r["escale"]))
+    if not avant and not apres:
+        fx, cotes = 0.5, []
+    elif avant and apres:
+        fx, cotes = 0.5, [(avant, 0.5 - ecart), (apres, 0.5 + ecart)]
+    elif avant:
+        fx, cotes = 0.74, [(avant, 0.74 - 1.4 * ecart)]
+    else:
+        fx, cotes = 0.26, [(apres, 0.26 + 1.4 * ecart)]
+    cx, cy, rn = ox + W * fx, oy + H * 0.40, 15
+    d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn + 9}" fill="none" stroke="{OR}" stroke-width="3"/>')
+    d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn - 3}" fill="{BLEU}"/>')
+    d.boites.append(("noeud escale", cx - rn - 10, cy - rn - 10, cx + rn + 10, cy + rn + 10))
+    yl = cy + rn + 14 + air + t_centre  # sous le départ horizontal des arcs
+    d.texte(cx, yl, f"Escale {n}", "inter", t_centre, 650, BLEU, "middle", etiquette="libelle escale")
+    d.texte(cx, yl + t_centre * 1.25, date, "newsreader", round(t_centre * 1.15), 600, BLEU, "middle",
+            etiquette="date escale")
+    for liste, fxs in cotes:
+        k, gauche = len(liste), int(liste[0]["escale"]) < n
+        blocs = []
+        for i, r in enumerate(liste):
+            nx = ox + W * fxs + (W * 0.045 if (i % 2 and k > 2) else 0) * (1 if gauche else -1)
+            if gauche:
+                xa, ancre, dispo = nx - rn - 10, "end", nx - rn - 10 - (ox + marge)
+            else:
+                xa, ancre, dispo = nx + rn + 10, "start", ox + W - marge - (nx + rn + 10)
+            lignes = couper(typo(r["titre"]), "inter", t_lib, 500, dispo) if titres else []
+            blocs.append((r, nx, xa, ancre, lignes, t_genre * 1.2 + t_lib * 1.18 * len(lignes)))
+        if k == 1:
+            ys = [oy + max(H * 0.22, blocs[0][5] / 2 + 2)]
+        else:  # hauteurs réelles des étiquettes : blocs empilés à écarts égaux, le nœud au milieu du sien
+            ecart_v, y0, ys = (H - sum(b[5] for b in blocs)) / k, 0.0, []
+            y0 = oy + ecart_v / 2
+            for b in blocs:
+                ys.append(y0 + b[5] / 2)
+                y0 += b[5] + ecart_v
+        for (r, nx, xa, ancre, lignes, h), ny in zip(blocs, ys):
+            qx, qy = cx + (nx - cx) * 0.7, cy  # courbe du fond du site, qui quitte l'escale à l'horizontale
+            tiret = TRAITS[r["type"]]
+            d.el.append(f'<path d="M {cx:.1f},{cy:.1f} Q {qx:.1f},{qy:.1f} {nx:.1f},{ny:.1f}" fill="none" stroke="{BLEU}" '
+                        f'stroke-opacity="0.6" stroke-width="{2.6 if tiret else 2}"{tiret}/>')
+            d.arcs.append([((1 - t) ** 2 * cx + 2 * (1 - t) * t * qx + t * t * nx,
+                            (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny) for t in (s / 40 for s in range(4, 37))])
+            d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" fill="url(#gradNoeud)" stroke="#1a3a5c" '
+                        f'stroke-opacity="0.9" stroke-width="1.4"/>')
+            d.boites.append((f"noeud {r['escale']}", nx - rn, ny - rn, nx + rn, ny + rn))
+            y = ny - h / 2 + t_genre * 0.9
+            d.texte(xa, y, f"{NOMS[r['type']]} {r['escale']}", "inter", t_genre, 650, GENRE, ancre)
+            for j, l in enumerate(lignes):
+                d.texte(xa, y + t_genre * 1.2 + t_lib * 1.18 * j + 2, l, "inter", t_lib, 500, LIBELLE, ancre)
+
+
+def route(d: Dessin, e: dict, ages: list[dict], x0, x1, y, t_age, t_bouts) -> None:
+    n, gap = int(e["escale"]), 6
+    total, x = x1 - x0 - gap * (len(ages) - 1), float(x0)
+    nb = ages[-1]["a"]
+    for a in ages:
+        w = total * (a["a"] - a["de"] + 1) / nb
+        dedans = a["de"] <= n <= a["a"]
+        d.el.append(f'<line x1="{x:.1f}" y1="{y}" x2="{x + w:.1f}" y2="{y}" stroke="{BLEU if dedans else SEG}" '
+                    f'stroke-width="{6 if dedans else 3}" stroke-linecap="round"/>')
+        if dedans:
+            xm = x + w * (n - a["de"] + 0.5) / (a["a"] - a["de"] + 1)
+            d.el.append(f'<circle cx="{xm:.1f}" cy="{y}" r="12" fill="#FFFFFF" stroke="{OR}" stroke-width="2.5"/>')
+            d.el.append(f'<circle cx="{xm:.1f}" cy="{y}" r="6.5" fill="{BLEU}"/>')
+            la = largeur(a["nom"], "inter", t_age, 650) + 0.12 * t_age * (len(a["nom"]) - 1)
+            xc = min(max(x + w / 2, x0 + la / 2), x1 - la / 2)
+            d.texte(xc, y + 14 + t_age, a["nom"], "inter", t_age, 650, BLEU, "middle", espace=0.12, etiquette="age")
+        x += w + gap
+    if t_bouts:
+        d.texte(x0, y - 14, "1", "inter", t_bouts, 600, GENRE, "start", etiquette="bout 1")
+        d.texte(x1, y - 14, str(nb), "inter", t_bouts, 600, GENRE, "end", etiquette="bout fin")
+
+
+REGLAGES = [(0.20, 0), (0.17, 0), (0.23, 0), (0.20, 14), (0.16, 16), (0.23, 16), (0.14, 28), (0.26, 28)]
+
+
+def chercher(dessiner, W, H) -> tuple[Dessin, list[str]]:
+    """Premier réglage sans collision, libellés à leur taille puis réduits de 3 px (un mot long ne se coupe pas :
+    « Décolonisation », essai sur le livre du 11/12/2026) ; sinon le dernier essai et ses défauts."""
+    err: list[str] = []
+    for reduc in (0, 3):
+        for ecart, air in REGLAGES:
+            d = Dessin()
+            dessiner(d, ecart, air, reduc)
+            err = d.controle(W, H)
+            if not err:
+                return d, []
+    return d, err
+
+
+def svg(d: Dessin, W, H, cadre=False) -> str:
+    bord = (f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" fill="none" stroke="{BORDURE}" stroke-width="2"/>'
+            if cadre else "")
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">{DEFS}'
+            f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>{bord}' + "".join(d.el) + "</svg>")
+
+
+def lignes_titre(titre: str) -> tuple[int, list[str]]:
+    """Titre entier, jamais amputé (le sous-titre porte le propos : « engagement et innovation en histoire »).
+    Le retour après le deux-points d'abord (titre, puis sous-titre), coupe équilibrée ; puis la plus grande taille, une
+    quatrième ligne comptant pour 4 px de moins (« Hugo… » : 48 px en trois lignes plutôt que 52 px en quatre) ; arrêt
+    nommé si rien ne tient à 36 px."""
+    t, cands = typo(titre), []
+    for taille in (52, 48, 44, 40, 36):
+        variantes = []
+        if "\u202f: " in t:
+            a, b = t.split("\u202f: ", 1)
+            variantes.append((0, couper(a + "\u202f:", "newsreader", taille, 620, 540)
+                              + couper(b, "newsreader", taille, 620, 540)))
+        variantes.append((1, couper(t, "newsreader", taille, 620, 540)))
+        for prio, li in variantes:
+            if len(li) <= 4 and all(largeur(x, "newsreader", taille, 620) <= 540 for x in li) \
+                    and 128 + taille + taille * 1.16 * (len(li) - 1) + 52 <= 424:
+                cands.append((prio, -(taille - (4 if len(li) == 4 else 0)), len(li), taille, li))
+    if not cands:
+        raise ValueError(f"titre trop long pour la carte, même à 36 px : {titre!r}")
+    c = min(cands, key=lambda c: c[:3])  # brut-ok: choix d'une coupe de titre (priorité, taille, lignes), aucune donnée publiée
+    return c[3], c[4]
+
+
+def carte(titre: str, e: dict, ages: list[dict]) -> tuple[str, list[str]]:
+    W, H = 1200, 630
+    try:
+        taille, lignes = lignes_titre(titre)
+    except ValueError as x:
+        return "", [str(x)]
+
+    sur = f"L’ODYSSÉE DES IDÉES · ESCALE {e['escale']} · {str(e['date_repere']).upper()}"
+    t_sur = next((t for t in (22, 21, 20, 19, 18) if largeur(sur, "inter", t, 650) + 0.1 * t * (len(sur) - 1) <= 540), 18)
+
+    def dessiner(d: Dessin, ecart, air, reduc):  # surtitre dans la colonne du titre (escale 27, « v. −336/−335 »)
+        d.texte(70, 92, sur, "inter", t_sur, 650, SURTITRE, espace=0.1, etiquette="surtitre")
+        y = 128 + taille
+        for li in lignes:
+            d.texte(70, y, li, "newsreader", taille, 620, BLEU, etiquette="titre")
+            y += taille * 1.16
+        d.texte(70, y - taille * 1.16 + 52, "Texte intégral, en accès libre.", "newsreader", 26, 400, ACCROCHE,
+                italique=True, etiquette="accroche")
+        constellation(d, e, 630, 40, 540, 384, 23 - reduc, 26 - reduc, 23, 0, ecart, air)
+        route(d, e, ages, 70, 1130, 474, 23, 23)
+        d.el.append(f'<line x1="70" y1="540" x2="1130" y2="540" stroke="#9AA8BD" stroke-width="1.5"/>')
+        d.texte(70, 588, "Stéphane Lalut", "inter", 27, 600, BLEU, etiquette="signature")
+        d.texte(1130, 588, "stephane-lalut.com", "inter", 22, 500, DOMAINE, "end", etiquette="domaine")
+
+    d, err = chercher(dessiner, W, H)
+    return svg(d, W, H, cadre=True), err
+
+
+def vignette(e: dict, ages: list[dict], telephone=False, temoin=False) -> tuple[str, list[str]]:
+    W, H = 720, 378
+
+    def dessiner(d: Dessin, ecart, air, reduc):
+        if telephone:  # 32 px, soit 12 px à 277 px de large ; la nature et le numéro des renvois, sans leur titre
+            constellation(d, e, 24, 10, 672, 262, 32, 32, 32, 6, ecart, air, titres=False)
+            route(d, e, ages, 44, 676, 318, 32, 0)
+        else:
+            constellation(d, e, 24, 12, 672, 278, 24 - reduc, 25 - reduc, 25, 6, ecart, air)
+            route(d, e, ages, 44, 676, 326, 23, 23)
+        if temoin:  # copie exacte de la boîte du libellé de l'escale : chevauchement certain, quel que soit le réglage
+            d.boites.append(("temoin", *next(x for x in d.boites if x[0] == "libelle escale")[1:]))
+
+    d, err = chercher(dessiner, W, H)
+    return svg(d, W, H), err
+
+
+def charger_ages() -> list[dict]:
+    a = json.loads(AGES_JSON.read_text(encoding="utf-8"))["ages"]
+    if a[0]["de"] != 1 or any(a[i]["a"] + 1 != a[i + 1]["de"] for i in range(len(a) - 1)):
+        sys.exit(f"ARRET : {AGES_JSON.name} : âges non contigus depuis l'escale 1")
+    return a
+
+
+def pages() -> list[tuple[Path, dict]]:
+    out = []
+    for f in sorted(CONTENT.rglob("*.md")):
+        if f.name.endswith(".en.md"):
+            continue
+        t = f.read_text(encoding="utf-8")
+        if not t.startswith("---") or "\nextrait:" not in t:
+            continue
+        fm = yaml.safe_load(t.split("---", 2)[1])
+        if isinstance(fm, dict) and fm.get("extrait"):
+            out.append((f, fm))
+    return out
+
+
+def verifier(f: Path, fm: dict, ages: list[dict]) -> dict:
+    e = fm["extrait"]
+    if e.get("livre") != "lodyssee-des-idees":
+        sys.exit(f"ARRET : {f} : livre {e.get('livre')!r} sans route des âges (data/odyssee_ages.json ne vaut que pour "
+                 "L'Odyssée) ; généraliser au premier extrait d'un autre livre (point 8 du modèle)")
+    n = int(e["escale"])
+    age = next(a["nom"] for a in ages if a["de"] <= n <= a["a"])
+    if str(e.get("periode", "")).upper() != age:
+        sys.exit(f"ARRET : {f} : periode {e.get('periode')!r} != âge du livre {age!r} pour l'escale {n}")
+    for r in e["renvois"]:
+        if r["type"] not in NOMS:
+            sys.exit(f"ARRET : {f} : renvoi de type {r['type']!r}")
+    if not re.fullmatch(r"images/og-[\w-]+\.jpg", str(fm.get("og_image", ""))):
+        sys.exit(f"ARRET : {f} : og_image {fm.get('og_image')!r} hors de la forme images/og-X.jpg")
+    return e
+
+
+def rendre(travaux: list[tuple[Path, str, int, int]]) -> None:
+    from PIL import Image
+    from playwright.sync_api import sync_playwright
+    css = "".join(
+        f"@font-face{{font-family:'{fam}';src:url(data:font/woff2;base64,"
+        f"{base64.b64encode((FONTS / d / fic).read_bytes()).decode('ascii')}) format('woff2');font-weight:100 900;"
+        f"font-style:{st};}}"
+        for fam, d, fic, st in [("Inter", "inter", "Inter-Variable.woff2", "normal"),
+                                ("Newsreader", "newsreader", "Newsreader-Variable.woff2", "normal"),
+                                ("Newsreader", "newsreader", "Newsreader-Italic-Variable.woff2", "italic")])
+    with sync_playwright() as p:
+        nav = p.chromium.launch()
+        pg = nav.new_page(viewport={"width": 1200, "height": 630}, device_scale_factor=1)
+        pg.set_content(f"<!DOCTYPE html><html><head><style>{css}html,body{{margin:0;background:#fff}}svg{{display:block}}"
+                       "</style></head><body><span style='font:600 20px Newsreader'>a</span><span style='font:italic 20px "
+                       "Newsreader'>a</span><span style='font:600 20px Inter'>a</span></body></html>")
+        pg.evaluate("async () => { await document.fonts.ready; }")
+        manque = pg.evaluate("() => ['600 48px Newsreader','italic 26px Newsreader','650 24px Inter','500 25px Inter']"
+                             ".filter(f => !document.fonts.check(f))")
+        if manque:
+            sys.exit(f"ARRET : polices non chargées dans le navigateur : {manque}")
+        for out, s, W, H in travaux:
+            pg.set_viewport_size({"width": W, "height": H})
+            pg.evaluate("s => { document.body.innerHTML = s; }", s)
+            pg.evaluate("async () => { await document.fonts.ready; }")
+            png = pg.screenshot(clip={"x": 0, "y": 0, "width": W, "height": H})
+            Image.open(io.BytesIO(png)).convert("RGB").save(out, "JPEG", quality=90, optimize=True, progressive=True)
+            print(f"  {out.relative_to(ROOT) if out.is_relative_to(ROOT) else out}")
+        nav.close()
+
+
+def essai_livre(csv_path: str, ages: list[dict]) -> int:
+    """Géométrie des trois images pour chaque escale du livre : titres et renvois de l'inventaire (lus dans l'EPUB)."""
+    nb_err, vus = 0, 0
+    with open(csv_path, encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f, delimiter=";"):
+            renvois = []
+            for x in [x.strip() for x in row["renvois"].split(" · ") if x.strip()]:
+                m = re.match(r"(Fil|Écho|Contraste) (\d+) (.+)$", x)
+                if not m:
+                    print(f"  escale {row['escale']} : renvoi illisible {x!r}")
+                    nb_err += 1
+                    continue
+                renvois.append({"type": m.group(1).lower(), "escale": int(m.group(2)), "titre": m.group(3)})
+            e = {"escale": int(row["escale"]), "date_repere": row["date_repere"], "renvois": renvois}
+            vus += 1
+            for nom, (_, err) in (("carte", carte(row["titre"], e, ages)), ("vignette", vignette(e, ages)),
+                                  ("téléphone", vignette(e, ages, telephone=True))):
+                if err:
+                    nb_err += 1
+                    print(f"  escale {row['escale']} ({nom}) : {err[0]}" + (f" (+{len(err) - 1})" if len(err) > 1 else ""))
+    print(f"essai sur le livre : {vus} escales, {nb_err} image(s) en défaut")
+    return 1 if nb_err else 0
+
+
+def main() -> int:
+    ages = charger_ages()
+    if "--temoin" in sys.argv:
+        e = verifier(*pages()[0], ages)
+        _, err = vignette(e, ages, temoin=True)
+        print("TEMOIN : " + (f"le contrôle MORD ({err[0]})" if err else "le contrôle NE MORD PAS"))
+        return 0 if err else 1
+    if "--essai-livre" in sys.argv:
+        return essai_livre(sys.argv[sys.argv.index("--essai-livre") + 1], ages)  # brut-ok: argument de ligne de commande, pas un rang
+    seule = next((a for a in sys.argv[1:] if a.endswith(".jpg")), None)
+    travaux, erreurs = [], []
+    for f, fm in pages():
+        nom = Path(fm.get("og_image", "")).name
+        if seule and nom != seule:
+            continue
+        e = verifier(f, fm, ages)
+        x = nom[3:-4]
+        for sortie, (s, err), W, H in ((f"og-{x}.jpg", carte(fm["title"], e, ages), 1200, 630),
+                                        (f"vig-{x}.jpg", vignette(e, ages), 720, 378),
+                                        (f"vig-{x}-m.jpg", vignette(e, ages, telephone=True), 720, 378)):
+            erreurs += [f"{sortie} : {m}" for m in err]
+            travaux.append((OUT / sortie, s, W, H))
+    if seule and not travaux:
+        print(f"ARRET : aucune page à `extrait:` ne déclare og_image images/{seule}")
+        return 1
+    if erreurs:
+        print("ARRET, aucune image écrite :\n  " + "\n  ".join(erreurs))
+        return 1
+    rendre(travaux)
+    print(f"{len(travaux)} images écrites")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

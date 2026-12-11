@@ -6,7 +6,6 @@ chapo: "En juin 1992, à Rio, la Convention sur la diversité biologique est ouv
 date: 2026-12-08T19:00:00+01:00  # heure de Paris
 og_title: "Biodiversité : protéger le vivant, fabriquer le doute — S. Lalut"
 og_image: "images/og-texte-biodiversite.jpg"
-og_image_alt: "Carte de partage : « Biodiversité : protéger le vivant, fabriquer le doute », escale 233 de L'Odyssée des idées"
 # Escale en accès libre (modèle : CLAUDE.md du site, « Escales de L'Odyssée des idées en accès libre » ; page créée par
 # D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\creer_escale.py). Choisie le 08/12/2026 : la 248 (archéologie, dont le partenaire a accepté) attend la vérification de deux formules attribuées à James C. Scott et à Jean-Paul Demoule (recherche plein texte de Google Books hors quota ce jour) ; 7 relais (associations de protection de la nature), aucune citation dans le texte, domaine « Énergie, climat, matières » ; prolonge la page « L'économie mondiale se découple-t-elle de l'énergie ? ».
 lang_repli: "/en/resources/"

@@ -6,7 +6,6 @@ chapo: "Le 17 juillet 1851, à la tribune, Victor Hugo lance contre le futur aut
 date: 2026-12-09T06:00:00+01:00  # heure de Paris
 og_title: "Hugo, la conscience en exil et la littérature dressée contre la misère — S. Lalut"
 og_image: "images/og-texte-hugo.jpg"
-og_image_alt: "Carte de partage : « Hugo, la conscience en exil et la littérature dressée contre la misère », escale 136 de L'Odyssée des idées"
 # Escale en accès libre (modèle : CLAUDE.md du site, « Escales de L'Odyssée des idées en accès libre » ; page créée par
 # D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\creer_escale.py). Choisie le 09/12/2026 : ses huit citations, confirmées par une vérification externe, ont été relues à la source (Wikisource) ; elle prolonge la page « Citations célèbres : qu'ont vraiment écrit Hugo, Voltaire, Molière, La Fontaine et Wilde ? » ; la 248 attend encore la source d'une formule attribuée à Jean-Paul Demoule.
 lang_repli: "/en/resources/"

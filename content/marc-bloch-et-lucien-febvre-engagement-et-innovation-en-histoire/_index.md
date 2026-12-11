@@ -6,7 +6,6 @@ chapo: "En 1929, Marc Bloch et Lucien Febvre fondent les Annales et déplacent l
 date: 2026-12-08T16:00:00+01:00  # heure de Paris
 og_title: "Marc Bloch et Lucien Febvre : engagement et innovation en histoire — S. Lalut"
 og_image: "images/og-texte-bloch-febvre.jpg"
-og_image_alt: "Carte de partage : « Marc Bloch et Lucien Febvre », escale 170 de L'Odyssée des idées"
 # Deuxième escale en accès libre (modèle : CLAUDE.md du site, « Escales de L'Odyssée des idées en accès libre »), choisie le
 # 08/12/2026 comme la plus porteuse : 26 organismes des campagnes (sociétés d'histoire) la citent dans leur raccord
 # (D:\PRO\06_PROMOTION\ESCALES_ACCES_LIBRE_2026-12-08\INVENTAIRE\). Texte écrit par generer_extrait.py depuis l'EPUB en vente.
