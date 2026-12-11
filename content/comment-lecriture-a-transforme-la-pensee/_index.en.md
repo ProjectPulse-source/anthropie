@@ -1,7 +1,16 @@
 ---
 title: "How did writing transform thought?"
 og_image: "images/og-texte-ecriture-en.jpg"
-og_image_alt: "Share card: “How writing transformed thought”"
+constellation:  # each fragment checked in the section of its anchor, in the words of the English page
+  centre: "Writing"
+  accroche: "A correct answer obtained with AI is not yet knowledge."
+  reperes:
+    - { principal: "Proto-cuneiform tablets", second: "end of the fourth millennium BCE", ancre: "the-shift-when-memory-leaves-the-body" }
+    - { principal: "Plato, the Phaedrus", ancre: "phaedrus-trial" }
+    - { principal: "Diamond Sutra", second: "868", ancre: "the-printing-press-thought-changes-scale" }
+    - { principal: "Gutenberg", second: "mid-1450s", ancre: "the-printing-press-thought-changes-scale" }
+    - { principal: "Goody, The Domestication of the Savage Mind", second: "1977", ancre: "the-shift-when-memory-leaves-the-body" }
+    - { principal: "Six criteria", second: "2026, epistemic dependence on AI", ancre: "digital-media-and-ai-the-third-shift" }
 url: /en/how-writing-transformed-thought/
 description: "A correct answer obtained with AI is not yet knowledge. Plato's Phaedrus, set by this page beside the six criteria proposed in 2026 for judging dependence on AI, shows what converges and what changes; the history of writing suggests that a technology opens possibilities without deciding what we learn."
 chapo: "A pupil gets a correct answer from an artificial intelligence. Does that mean the pupil knows why it is correct? Twenty-four centuries ago, the Phaedrus, a dialogue by Plato, already laid two charges against writing: a text keeps silent when questioned, and it gives the appearance of wisdom rather than wisdom. AI, for its part, answers and even adjusts to whoever asks: it thus has some properties of dialogue that writing lacked, without thereby guaranteeing what Socrates required of the one who speaks, knowing the truth and being able to justify what one says. This page sets the Phaedrus against the six criteria that a 2026 research review proposes for judging dependence on AI: two converge directly with its objections, the others displace the question or find no counterpart there. And the history of writing suggests that a technology opens possibilities without deciding what we learn."

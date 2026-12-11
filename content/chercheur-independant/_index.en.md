@@ -1,7 +1,16 @@
 ---
 title: "Independent researcher: working and publishing outside an institution"
 og_image: "images/og-texte-chercheur-en.jpg"
-og_image_alt: "Share card: “Independent researcher”"
+constellation:  # by function, in the page's own words (as in French); on phones, the services; HAL left out (French archive, affiliation required)
+  centre: "Citable work"
+  accroche: "Publishing outside the walls: what the absence of an institution demands in return."
+  mobile: "second"
+  reperes:
+    - { principal: "A researcher identity", second: "ORCID", ancre: "the-infrastructure-publishing-outside-the-walls-a-users-guide" }
+    - { principal: "One DOI per text", second: "Zenodo", ancre: "the-infrastructure-publishing-outside-the-walls-a-users-guide" }
+    - { principal: "Circulation through preprints", second: "SSRN", ancre: "the-infrastructure-publishing-outside-the-walls-a-users-guide" }
+    - { principal: "Academic indexing", second: "Google Scholar", ancre: "the-infrastructure-publishing-outside-the-walls-a-users-guide" }
+    - { principal: "Peer review", second: "Journals", ancre: "the-infrastructure-publishing-outside-the-walls-a-users-guide" }
 url: /en/independent-researcher/
 description: "How does an independent researcher publish citable work without a university affiliation? DOIs, preprints, academic identifiers, methodological requirements — the concrete infrastructure, and an analysis of this position within the academic field."
 date: 2026-07-26

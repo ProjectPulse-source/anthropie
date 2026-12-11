@@ -166,16 +166,8 @@ def capitales(d, x, y, texte, t=22, ancre="start"):
 
 
 def blocs(lang: str) -> list[tuple[str, str, int]]:
-    """Les blocs de /ressources/ dans la langue, longueur = nombre de pages de cette langue (signature discrète)."""
-    if lang == "fr":
-        return G.blocs_corpus()
-    idx = yaml.safe_load((CONTENT / "ressources" / "_index.en.md").read_text(encoding="utf-8").split("---", 2)[1])
-    compte = {b["id"]: 0 for b in idx["blocs"]}
-    for f in CONTENT.rglob("*.en.md"):
-        m = re.search(r'^\s+bloc:\s*"?([\w-]+)', f.read_text(encoding="utf-8"), re.M)
-        if m and m.group(1) in compte:
-            compte[m.group(1)] += 1
-    return [(b["id"], (b.get("titre_barre") or b["titre"]).upper(), compte[b["id"]]) for b in idx["blocs"] if compte[b["id"]]]
+    """Les blocs de /ressources/ dans la langue (organe unique : og_escales.blocs_corpus)."""
+    return G.blocs_corpus(lang)
 
 
 def bande(d, lang, bloc, tel, carte=False):

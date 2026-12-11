@@ -1,9 +1,11 @@
-# relu le 2026-12-02 ; texte servi de /en/independent-researcher/ ; empreinte 144aa2dd9303d7f3 (88 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /en/independent-researcher/ ; empreinte 1f4136952db6a62a (107 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Independent researcher: working and publishing outside an institution
+By Stéphane Lalut, economist and independent researcher.
 How does an independent researcher publish citable work without a university affiliation?
 DOIs, preprints, academic identifiers, methodological requirements — the concrete infrastructure, and an analysis of this position within the academic field.
 Page updated 16 November 2026
+On this page: A researcher identity (ORCID) · One DOI per text (Zenodo) · Circulation through preprints (SSRN) · Academic indexing (Google Scholar) · Peer review (Journals)
 An independent researcher is a researcher who conducts and publishes work without institutional affiliation — no post, no laboratory.
 The interesting question is not the status: it is how this work becomes citable, verifiable and open to discussion without the credit a priori that an institution confers.
 This page answers in two steps: the concrete infrastructure, then the analysis of the position itself.
@@ -86,4 +88,21 @@ LinkedIn
 X
 Email
 Copy link
-By Stéphane Lalut, economist and independent researcher.
+Citable work
+A researcher identity
+ORCID
+One DOI per text
+Zenodo
+Circulation through preprints
+SSRN
+Academic indexing
+Google Scholar
+Peer review
+Journals
+Citable work
+ORCID
+Zenodo
+SSRN
+Google
+Scholar
+Journals

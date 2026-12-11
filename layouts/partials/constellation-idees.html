@@ -5,7 +5,9 @@
        recherche et le clavier ; la figure est masquée aux lecteurs d'écran, ses liens hors tabulation.
        GARDE : le build s'arrête si la figure manque ou si les repères déclarés ne sont plus les siens. */ -}}
 {{- with .Params.constellation -}}
-{{- $c := index site.Data.idees_constellations $.File.ContentBaseName -}}
+{{- /* Clé : le nom de la page ; « nom|en » pour sa version anglaise, déclarée dans les mots de la page anglaise (11/12/2026). */ -}}
+{{- $cle := cond (eq $.Lang "en") (printf "%s|en" $.File.ContentBaseName) $.File.ContentBaseName -}}
+{{- $c := index site.Data.idees_constellations $cle -}}
 {{- if not $c }}{{ errorf "constellation : %s absente de data/idees_constellations.json (python scripts/og_escales.py --constellations)" $.File.Path }}{{ end -}}
 {{- $k := "" -}}
 {{- if .derive }}{{ $k = printf "derive:%s" .derive }}{{ else }}{{ range .reperes }}{{ $k = printf "%s%s|%s|%s;" $k .principal (.second | default "") .ancre }}{{ end }}{{ end -}}
@@ -16,5 +18,5 @@
   {{- $s := "" }}{{ with .second }}{{ $s = printf " (%s)" (. | htmlEscape) }}{{ end -}}
   {{- $items = $items | append (printf `<a href="#%s">%s</a>%s` .ancre (.principal | htmlEscape) $s) -}}
 {{- end }}
-<p class="constellation-idees__reperes">Dans cette page&nbsp;: {{ delimit $items " · " | safeHTML }}</p>
+<p class="constellation-idees__reperes">{{ if eq $.Lang "en" }}On this page: {{ else }}Dans cette page&nbsp;: {{ end }}{{ delimit $items " · " | safeHTML }}</p>
 {{- end -}}

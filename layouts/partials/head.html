@@ -61,9 +61,9 @@
   {{- $ogAlt = printf "Carte de partage : « %s », escale %v de %s (%v ; âge du livre : %s) ; renvois du livre : %s" $.Title .escale $livre .date_repere .periode (delimit $r ", ") -}}
 {{- end -}}{{- end -}}
 {{- /* Constellation des idées (11/12/2026) : texte alternatif lu dans ses repères, comme la carte (scripts/og_escales.py). */ -}}
-{{- with .Params.constellation -}}{{- if not $.Params.og_image_alt -}}{{- with index site.Data.idees_constellations $.File.ContentBaseName -}}
+{{- with .Params.constellation -}}{{- if not $.Params.og_image_alt -}}{{- with index site.Data.idees_constellations (cond (eq $.Lang "en") (printf "%s|en" $.File.ContentBaseName) $.File.ContentBaseName) -}}
   {{- $r := slice -}}{{- range .reperes }}{{ $r = $r | append (cond (ne .second "") (printf "%s (%s)" .principal .second) .principal) }}{{ end -}}
-  {{- $ogAlt = printf "Carte de partage : « %s » ; %s ; repères : %s" $.Title .centre (delimit $r ", ") -}}
+  {{- $ogAlt = printf (cond (eq $.Lang "en") "Share card: “%s”; %s; landmarks: %s" "Carte de partage : « %s » ; %s ; repères : %s") $.Title .centre (delimit $r ", ") -}}
 {{- end -}}{{- end -}}{{- end -}}
 {{- /* Figures des pages de texte (11/12/2026, arbitrage définitif de l'auteur) : texte alternatif de la carte écrit par
        scripts/og_ressources_figures.py dans data/ressources_figures.json (clé « nom|langue »), comme la carte elle-même :

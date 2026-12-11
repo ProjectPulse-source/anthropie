@@ -726,6 +726,17 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-11 (nuit, fin) — Constellations des idées en anglais (chercheur indépendant, écriture)
+
+- Les deux pages d'« Idées et méthode » qui ont une version anglaise reçoivent leur constellation dans les mots de la page
+  anglaise : repères vérifiés dans les sections anglaises, figure de tête et ligne « On this page », carte, vignette et
+  vignette téléphone (`og_escales.py` bilingue : clé `nom|en`, blocs et surtitre anglais, deux-points anglais), texte
+  alternatif « Share card ». `og_ressources_texte.py` et `og_notions.py` retirés (plus rien à produire).
+- Défaut trouvé en chemin et corrigé à la source : la normalisation `plat` ne lisait pas le texte des liens Markdown, et
+  le renvoi posé sur « coupled cost registers » coupait un fragment vérifié ; elle le lit désormais comme le lecteur.
+- Titres ajoutés au registre des titres d'œuvres : *La Raison graphique*, *The Domestication of the Savage Mind* (romains
+  jusqu'ici dans la ligne des repères). Instantanés de relecture des deux pages anglaises refaits.
+
 ### 2026-12-11 (nuit, suite) — Figures publiées et attestées ; renvois vers le glossaire
 
 - `7a3f3395` poussé, déploiement 48809426559 conforme (contrôle de fumée compris) ; version servie : 66 images sur 66

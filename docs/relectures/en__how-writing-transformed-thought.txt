@@ -1,4 +1,4 @@
-# relu le 2026-12-07 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte a7f61c4fad0ab736 (231 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte 6b706a8f7a3d36dc (254 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How did writing transform thought?
 By Stéphane Lalut, economist and independent researcher.
@@ -9,6 +9,7 @@ AI, for its part, answers and even adjusts to whoever asks: it thus has some pro
 This page sets the Phaedrus against the six criteria that a 2026 research review proposes for judging dependence on AI: two converge directly with its objections, the others displace the question or find no counterpart there.
 And the history of writing suggests that a technology opens possibilities without deciding what we learn.
 Page updated 28 November 2026
+On this page: Proto-cuneiform tablets (end of the fourth millennium BCE) · Plato, the Phaedrus · Diamond Sutra (868) · Gutenberg (mid-1450s) · Goody, The Domestication of the Savage Mind (1977) · Six criteria (2026, epistemic dependence on AI)
 The result in one sentence.
 Writing transformed the conditions of thought — keeping knowledge outside memory, classifying and comparing it before one’s eyes, passing it on — printing amplified these possibilities and AI now makes it possible to delegate part of their processing; but having these means does not guarantee knowing how to use, understand or criticise them.
 From writing to artificial intelligence
@@ -230,3 +231,25 @@ LinkedIn
 X
 Email
 Copy link
+Writing
+Proto-cuneiform tablets
+end of the fourth millennium BCE
+Plato, the Phaedrus
+Diamond Sutra
+Gutenberg
+mid-1450s
+Goody, The
+Domestication of the Savage Mind
+Six criteria
+2026, epistemic dependence on AI
+Writing
+Proto-cuneiform tablets
+Plato, the
+Phaedrus
+Diamond
+Sutra
+Gutenberg
+Goody, The
+Domestication of the
+Savage Mind
+Six criteria

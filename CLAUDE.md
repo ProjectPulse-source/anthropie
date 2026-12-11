@@ -657,9 +657,13 @@ maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`.
    la carte dérivé des repères (`partials/head.html`).
 4. **Les relations du corpus (livre, ressources voisines) ne vont pas dans l'image** : elles restent des liens choisis
    page par page (« Pour aller plus loin », règle « Attribution, prolongements »).
-5. **Hors champ, déclaré** : deux de ces cinq pages ont une version anglaise (chercheur indépendant, écriture) ; elles
-   gardent leur ancienne carte (`og_ressources_texte.py`, qui ne produit plus qu'elles) jusqu'à ce que la constellation
-   passe en anglais. Les autres pages de texte ont leur propre logique depuis le 11/12/2026 : section suivante.
+5. **Versions anglaises** (auteur, 11/12/2026) : une page anglaise qui déclare `constellation:` (aujourd'hui « chercheur
+   indépendant » et « écriture », les deux qui ont une version anglaise) a sa constellation dans les mots de **la page
+   anglaise** : repères vérifiés dans les sections anglaises (deux-points anglais compris), clé `nom|en` dans
+   `data/idees_constellations.json`, ligne « On this page », bande et surtitre des blocs anglais, texte alternatif
+   « Share card ». Les anciens générateurs `og_ressources_texte.py` et `og_notions.py` sont retirés (plus aucune carte à
+   produire). La vérification lit le texte des liens Markdown comme le lecteur (`plat`) : un renvoi posé sur un mot ne
+   coupe plus un fragment. Les autres pages de texte ont leur propre logique : section suivante.
 
 ## Figures des pages de texte — une logique par ce que la page établit (auteur, 11/12/2026)
 

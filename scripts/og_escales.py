@@ -489,11 +489,19 @@ IDEES = ROOT / "data" / "idees_constellations.json"
 LEGENDE = {"fil": "filiation", "écho": "écho, réappropriation", "contraste": "opposition"}
 
 
+def cle_page(f: Path) -> str:
+    """Clé d'une page dans data/idees_constellations.json : le nom de la page, suivi de « |en » pour sa version anglaise
+    (les versions anglaises ont leur constellation depuis le 11/12/2026, dans les mots de la page anglaise)."""
+    return f.parent.name + ("|en" if f.name.endswith(".en.md") else "")
+
+
+def langue(f: Path) -> str:
+    return "en" if f.name.endswith(".en.md") else "fr"
+
+
 def pages_idees() -> list[tuple[Path, dict, str]]:
     out = []
     for f in sorted(CONTENT.rglob("*.md")):
-        if f.name.endswith(".en.md"):
-            continue
         t = f.read_text(encoding="utf-8")
         if t.startswith("---") and "\nconstellation:" in t:
             fm = yaml.safe_load(t.split("---", 2)[1])
@@ -503,7 +511,10 @@ def pages_idees() -> list[tuple[Path, dict, str]]:
 
 
 def plat(s: str) -> str:
-    s = html.unescape(re.sub(r"<[^>]+>|\{\{[^}]*\}\}", "", str(s))).replace("’", "'").replace("*", "").replace("ᵉ", "e")
+    """Texte lu comme le lecteur le voit : balises, codes de gabarit et adresses des liens Markdown retirés (un renvoi posé
+    sur un mot ne coupe pas la phrase qui le porte : « four [coupled cost registers](…) », 11/12/2026)."""
+    s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", str(s))
+    s = html.unescape(re.sub(r"<[^>]+>|\{\{[^}]*\}\}", "", s)).replace("’", "'").replace("*", "").replace("ᵉ", "e")
     return re.sub(r"[\s\u00a0\u202f]+", " ", s).lower()
 
 
@@ -568,7 +579,7 @@ def lire_idees(f: Path, fm: dict, corps: str) -> dict:
     texte = plat(" ".join([corps, str(fm.get("description", "")), str(fm.get("chapo", "")), fm["title"]]))
 
     def present(x: str, dans: str, ou: str) -> None:
-        for frag in re.split(r" : |, ", x):
+        for frag in re.split(r"\s?: |, ", x):  # deux-points français (avec espace avant) et anglais (sans)
             frag = plat(frag.strip().strip(".").strip("«» "))
             if frag and frag not in dans:
                 raise ValueError(f"« {frag} » absent {ou}")
@@ -601,17 +612,22 @@ def lire_idees(f: Path, fm: dict, corps: str) -> dict:
     return {"centre": centre, "accroche": c["accroche"], "reperes": rep, "mobile": c.get("mobile", "principal"), "cle": cle}
 
 
-def blocs_corpus() -> list[tuple[str, str, int]]:
-    idx = yaml.safe_load((CONTENT / "ressources" / "_index.md").read_text(encoding="utf-8").split("---", 2)[1])
+def blocs_corpus(lang: str = "fr") -> list[tuple[str, str, int]]:
+    """Les blocs de /ressources/ dans la langue (index et pages de cette langue) ; en anglais, les blocs sans page anglaise
+    ne figurent pas."""
+    en = lang == "en"
+    idx = yaml.safe_load((CONTENT / "ressources" / ("_index.en.md" if en else "_index.md")).read_text(encoding="utf-8")
+                         .split("---", 2)[1])
     compte = {b["id"]: 0 for b in idx["blocs"]}
     for f in CONTENT.rglob("*.md"):
-        if f.name.endswith(".en.md"):
+        if f.name.endswith(".en.md") != en:
             continue
         t = f.read_text(encoding="utf-8")
         m = re.search(r'^\s+bloc:\s*"?([\w-]+)', t, re.M)
         if t.startswith("---") and m and m.group(1) in compte:
             compte[m.group(1)] += 1
-    return [(b["id"], (b.get("titre_barre") or b["titre"]).upper(), compte[b["id"]]) for b in idx["blocs"]]
+    return [(b["id"], (b.get("titre_barre") or b["titre"]).upper(), compte[b["id"]]) for b in idx["blocs"]
+            if compte[b["id"]] or not en]
 
 
 def constellation_idees(d, centre, noeuds, ox, oy, W, H, t_sec, t_pri, t_centre, marge, ecart, air, complet=True):
@@ -760,12 +776,13 @@ def ecrire_idees(blocs) -> tuple[list[str], list]:
         try:
             idee = lire_idees(f, fm, corps)
         except ValueError as x:
-            erreurs.append(f"{f.parent.name} : {x}")
+            erreurs.append(f"{cle_page(f)} : {x}")
             continue
         courant = (fm.get("ressource") or {}).get("bloc")
-        (db, eb), (dt, et) = dessin_idees(idee, blocs, courant, page=True), dessin_idees(idee, blocs, courant, True, page=True)
-        erreurs += [f"{f.parent.name} (figure) : {m}" for m in eb + et]
-        out[f.parent.name] = {"cle": idee["cle"], "centre": idee["centre"],
+        bl = blocs[langue(f)]
+        (db, eb), (dt, et) = dessin_idees(idee, bl, courant, page=True), dessin_idees(idee, bl, courant, True, page=True)
+        erreurs += [f"{cle_page(f)} (figure) : {m}" for m in eb + et]
+        out[cle_page(f)] = {"cle": idee["cle"], "centre": idee["centre"],
                               "reperes": [{k: r[k] for k in ("principal", "second", "ancre")} for r in idee["reperes"]],
                               "bureau": svg_page(db, 720, 300, "bureau", "constellation-idees"),
                               "telephone": svg_page(dt, 720, 300, "telephone", "constellation-idees")}
@@ -802,7 +819,7 @@ def main() -> int:
     if "--essai-livre" in sys.argv:
         return essai_livre(sys.argv[sys.argv.index("--essai-livre") + 1], ages)  # brut-ok: argument de ligne de commande, pas un rang
     erreurs = ecrire_constellations(ages)  # toutes les escales, à chaque passage : une page neuve relie les autres
-    blocs = blocs_corpus()
+    blocs = {"fr": blocs_corpus(), "en": blocs_corpus("en")}
     err_idees, idees = ecrire_idees(blocs)
     erreurs += err_idees
     if erreurs:
@@ -828,12 +845,13 @@ def main() -> int:
         if seule and nom != seule:
             continue
         if not re.fullmatch(r"og-[\w-]+\.jpg", nom):
-            erreurs.append(f"{f.parent.name} : og_image {fm.get('og_image')!r} hors de la forme images/og-X.jpg")
+            erreurs.append(f"{cle_page(f)} : og_image {fm.get('og_image')!r} hors de la forme images/og-X.jpg")
             continue
         x = nom[3:-4]
-        sur = "RESSOURCES · " + next(t for b, t, _ in blocs if b == courant)
-        (dv, ev), (dm, em) = dessin_idees(idee, blocs, courant), dessin_idees(idee, blocs, courant, True)
-        for sortie, (s, err), W, H in ((f"og-{x}.jpg", carte_idees(fm["title"], idee, blocs, courant, sur), 1200, 630),
+        bl = blocs[langue(f)]
+        sur = ("RESOURCES · " if langue(f) == "en" else "RESSOURCES · ") + next(t for b, t, _ in bl if b == courant)
+        (dv, ev), (dm, em) = dessin_idees(idee, bl, courant), dessin_idees(idee, bl, courant, True)
+        for sortie, (s, err), W, H in ((f"og-{x}.jpg", carte_idees(fm["title"], idee, bl, courant, sur), 1200, 630),
                                         (f"vig-{x}.jpg", (svg(dv, 720, 378), ev), 720, 378),
                                         (f"vig-{x}-m.jpg", (svg(dm, 720, 378), em), 720, 378)):
             erreurs += [f"{sortie} : {m}" for m in err]
