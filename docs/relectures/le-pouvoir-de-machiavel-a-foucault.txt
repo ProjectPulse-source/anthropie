@@ -1,9 +1,10 @@
-# relu le 2026-11-30 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 3f0e75a9b5b52580 (246 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 7569d4301f53ecc8 (246 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 À quoi tient l’obéissance ?
 Le pouvoir, de Machiavel à Foucault
+Par Stéphane Lalut, économiste et chercheur indépendant.
 La crainte, le pacte, le corps du roi, le peuple souverain, le provisoire, la norme, la nécessité, l’attraction : de −1200 à 2012, le parcours « Pouvoir » de L’Odyssée des idées répond en neuf étapes à la question « pourquoi obéit-on ? ».
 Et trois formules célèbres du parcours ne sont pas ce qu’on croit, à commencer par « la fin justifie les moyens ».
-Page mise à jour le 16 novembre 2026
+Page mise à jour le 11 décembre 2026
 « Qu’est-ce qui fait qu’un homme obéit à un autre ? » La question ouvre, dans L’Odyssée des idées, le parcours que le livre consacre au pouvoir : onze escales datées, de −1200, horizon mythique d’Atrée, à 2012, et trois échos vers d’autres routes du livre.
 Cette page suit ce parcours en neuf étapes, deux d’entre elles réunissant chacune deux escales (1789 et 1793, 2003 et 2012) ; la crainte y revient deux fois, d’Atrée à Machiavel, si bien que les neuf étapes font apparaître huit ressorts.
 Chaque étape reçoit la même grille : l’idée, telle que le livre la résume ; le texte, cité dans sa langue d’origine avec son édition quand il a pu être lu ; la limite, le point où ce ressort de l’obéissance cède ; et l’escale du livre.
@@ -32,7 +33,7 @@ Et aussitôt : « può molto bene stare insieme esser temuto, e non odiato » �
 La limite : elle est dans la phrase même.
 La cruauté inutile, la rapacité, l’atteinte aux biens et aux femmes des sujets font passer de la crainte à la haine, que la crainte ne contrôle plus.
 La formule « la fin justifie les moyens » n’est pas dans Le Prince.
-Le contresens part du chapitre XVIII : dans les actions des princes, « si guarda al fine », on regarde au résultat, et « i mezzi saranno sempre giudicati onorevoli », les moyens seront toujours jugés honorables — par la foule, qui juge sur l’apparence et sur l’issue (Wikisource).
+C’est une paraphrase devenue proverbiale du chapitre XVIII, qui en simplifie le raisonnement : dans les actions des princes, « si guarda al fine », on regarde au résultat, et « i mezzi saranno sempre giudicati onorevoli », les moyens seront toujours jugés honorables — par la foule, qui juge sur l’apparence et sur l’issue (Wikisource).
 Le passage n’est pas seulement descriptif : il s’ouvre sur un conseil, « Facci dunque uno principe di vincere e mantenere lo stato », qu’un prince fasse donc en sorte de vaincre et de maintenir l’État.
 C’est la leçon des éditions critiques (Lisio, 1899 ; Firpo, 1972) ; le texte courant, que reprend Wikisource, porte « conto di vivere », de vivre : selon Lisio, « vivere » est une faute de copie, transmise par le manuscrit et l’édition de 1532.
 Machiavel recommande de savoir s’écarter de la morale quand la conservation de l’État l’exige, et constate que le résultat fera juger les moyens.
@@ -47,7 +48,7 @@ Pour en sortir, les hommes instituent un souverain, le Léviathan, du nom du mon
 Le texte : « during the time men live without a common Power to keep them all in awe, they are in that condition which is called Warre; and such a warre, as is of every man, against every man » — tant que les hommes vivent sans un pouvoir commun qui les tienne tous en respect, ils sont dans cette condition qu’on appelle guerre, et cette guerre est celle de chacun contre chacun (Leviathan, 1651, chapitre XIII ; Project Gutenberg).
 Le loup vient de plus loin : de Plaute, « lupus est homo homini, non homo, quom qualis sit non novit » — l’homme est un loup, non un homme, pour qui ne sait pas encore quel il est (Asinaria, v.
 495 ; The Latin Library).
-Le loup naît de l’ignorance, non de la nature.
+Le vers est celui d’un marchand qui refuse de confier de l’argent à un inconnu : le loup naît de la méfiance envers qui l’on ne connaît pas, non de la nature.
 Hobbes le reprend dans la dédicace du De Cive (1642), en dédoublant la formule : « Man to Man is a kind of God; and that Man to Man is an arrant Wolfe » — un dieu entre citoyens, un loup entre cités (traduction anglaise de 1651, Wikisource).
 La limite : le sujet ne peut être tenu de vouloir sa propre mort, et le droit de se conserver reste au cœur de la construction.
 Le Léviathan repose sur la peur même qu’il apaise : ne pas mourir sous la main de l’autre.
@@ -210,7 +211,7 @@ Sommaire, extraits et recensions →
 Questions fréquentes
 Machiavel a-t-il écrit « la fin justifie les moyens » ?
 Non, la formule n’est pas dans Le Prince.
-Le contresens part du chapitre XVIII : dans les actions des princes, écrit Machiavel, « si guarda al fine » — on regarde au résultat — et « i mezzi saranno sempre giudicati onorevoli », les moyens seront toujours jugés honorables, par la foule qui juge sur l’apparence et sur l’issue.
+C’est une paraphrase devenue proverbiale du chapitre XVIII, qui en simplifie le raisonnement : dans les actions des princes, écrit Machiavel, « si guarda al fine » — on regarde au résultat — et « i mezzi saranno sempre giudicati onorevoli », les moyens seront toujours jugés honorables, par la foule qui juge sur l’apparence et sur l’issue.
 Le passage est aussi un conseil : que le prince fasse en sorte de vaincre et de maintenir l’État, le résultat fera juger les moyens.
 Ce n’est pas une permission générale de tout faire, et sa portée morale reste discutée.
 D’où vient « l’homme est un loup pour l’homme » ?
@@ -244,4 +245,3 @@ X
 E-mail
 Copier le lien
 Couverture — L'Odyssée des idées
-Par Stéphane Lalut, économiste et chercheur indépendant.
