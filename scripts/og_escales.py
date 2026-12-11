@@ -76,18 +76,24 @@ def largeur(texte: str, nom: str, taille: int, graisse: int, italique: bool = Fa
 COURTS = {"à", "a", "y", "de", "du", "des", "d’", "la", "le", "les", "l’", "un", "une", "au", "aux", "en", "sa", "son", "ses"}
 
 
+SOUDURE = "\x1f"  # jonction interne de deux mots pour la coupe, rendue par une espace à la sortie
+
+
 def mots(texte: str) -> list[str]:
-    """Mots insécables pour la coupe : un mot d'une lettre reste avec le suivant (« à agir »), un dernier mot de trois
-    lettres au plus avec le précédent (« Napoléon III ») ; finir une ligne sur un article ou une préposition courte
-    (COURTS) n'est pas interdit mais coûte (couper) : « du » restait seul, et l'interdire laissait « mots » orphelin."""
+    """Mots pour la coupe, séparés aux seules espaces ordinaires : une espace insécable ne coupe jamais (« «\u202fwhite
+    paper\u202f» », « Flaubert\u202f: », essai du pilote du 11/12/2026 : le guillemet se détachait de son mot). Un mot
+    d'une lettre ou un nombre reste avec le suivant (« à agir », « 1 retouchée ») ; un dernier mot de trois lettres au
+    plus avec le précédent (« Napoléon III ») ; finir une ligne sur un article ou une préposition courte (COURTS) n'est
+    pas interdit mais coûte (couper)."""
     out: list[str] = []
-    for w in texte.split():
-        if out and len(out[-1].split("\xa0")[-1]) == 1 and out[-1][-1].isalpha():
-            out[-1] += "\xa0" + w
+    for w in [x for x in texte.split(" ") if x]:
+        der = out[-1].split(SOUDURE)[-1] if out else ""
+        if out and ((len(der) == 1 and der.isalpha()) or der.isdigit()):
+            out[-1] += SOUDURE + w
         else:
             out.append(w)
     if len(out) > 1 and len(out[-1]) <= 3:
-        out[-2:] = [out[-2] + "\xa0" + out[-1]]
+        out[-2:] = [out[-2] + SOUDURE + out[-1]]
     return out
 
 
@@ -97,8 +103,8 @@ def couper(texte: str, nom: str, taille: int, graisse: int, max_l: float) -> lis
     le contrôle de cadre le voit."""
     w = []
     for m in mots(texte):  # un groupe soudé plus large que la colonne se recoupe en mots
-        w += m.split("\xa0") if largeur(m, nom, taille, graisse) > max_l else [m]
-    L = lambda i, j: largeur(" ".join(w[i:j]), nom, taille, graisse)
+        w += m.split(SOUDURE) if largeur(m.replace(SOUDURE, " "), nom, taille, graisse) > max_l else [m]
+    L = lambda i, j: largeur(" ".join(w[i:j]).replace(SOUDURE, " "), nom, taille, graisse)
     n = len(w)
     best: dict = {n: (0, 0.0, [])}  # i -> (lignes, coût, coupes)
     for i in range(n - 1, -1, -1):
@@ -108,14 +114,14 @@ def couper(texte: str, nom: str, taille: int, graisse: int, max_l: float) -> lis
             if lj > max_l and j > i + 1:
                 break
             k, c, cut = best[j]
-            fin_courte = j < n and w[j - 1].split("\xa0")[-1].lower() in COURTS  # ligne finie sur « du », « des »…
+            fin_courte = j < n and w[j - 1].split(SOUDURE)[-1].lower() in COURTS  # ligne finie sur « du », « des »…
             v = (k + 1, c + (max_l - lj) ** 2 + ((0.4 * max_l) ** 2 if fin_courte else 0), [j] + cut)
             if cand is None or (v[0], v[1]) < (cand[0], cand[1]):
                 cand = v
         best[i] = cand
     coupes, out, i = best[0][2], [], 0
     for j in coupes:
-        out.append(" ".join(w[i:j]).replace("\xa0", " "))
+        out.append(" ".join(w[i:j]).replace(SOUDURE, " "))
         i = j
     return out
 
