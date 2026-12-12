@@ -1,5 +1,20 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-12 (soir) — Europe : « Comment lire ce résultat ? » mis en avant, quatre retouches de style (FR et EN)
+
+- **Demande de l'auteur** : « fais aussi les quatre retouches de style et pousse + il faut mettre un peu en avant sur la
+  forme “Comment lire ce résultat ?” ».
+- **Encadré d'ouverture** : variante `carte-point--lecture` (`_ressource-relief.scss`, propre à cette page ; la
+  `carte-point` des six autres pages ne change pas) : fond teinté du dossier, filet d'accent à gauche, titre sur sa ligne,
+  proportion principale en gras (« 1 784 indiquent un vote favorable de la France »), accès directs sous un filet en
+  police de navigation. Contrastes sur la teinte : texte 17:1, atténué 9,8:1, liens 5,9:1 ; titre 19 px au téléphone.
+- **Retouches** (restes P3 de la relecture du jour) : une seule voix, « l'auteur » (« nous », « notre relevé », « notre
+  traduction » retirés, FR et EN) ; « huit » doublons en lettres (jeton `doublons_l`) ; notation française du tableau des
+  bases (« art. 114, § 1 ») ; « Dans les votes publics » au lieu de « Sur… sur » dans la fiche de la figure des votes.
+- **Contrôles** : générateur `--check` 22 gardes ; `check-all --ci` 0 ; build de la CI et `typo_build` 0 ; liens,
+  rendu, dates, balisage visible 0 ; recette 320 à 1 440 px FR et EN, débordement 0, encadré capturé à 320, 390 et
+  768 px ; phrases changées relues ; instantanés refaits.
+
 ## 2026-12-12 — « Que peut décider la France dans l'Union européenne ? » : refonte sur le modèle de la page Niveau (FR et EN)
 
 - **Demande de l'auteur** : la structure de `/le-niveau-des-eleves-baisse-t-il/`, avec passage par vérification

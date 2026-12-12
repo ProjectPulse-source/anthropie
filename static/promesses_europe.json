@@ -1311,62 +1311,62 @@
    "lignes": [
     [
      "Marché intérieur (rapprochement des législations)",
-     "art. 114(1)",
+     "art. 114, § 1",
      "procédure législative ordinaire (majorité qualifiée)"
     ],
     [
      "Fiscalité indirecte (TVA, accises)",
-     "art. 113, al. 1",
+     "art. 113, al. 1",
      "unanimité au Conseil"
     ],
     [
      "Politique commerciale : cadre de mise en œuvre",
-     "art. 207(2)",
+     "art. 207, § 2",
      "procédure législative ordinaire (majorité qualifiée)"
     ],
     [
      "Politique commerciale : certains accords",
-     "art. 207(4)",
+     "art. 207, § 4",
      "unanimité au Conseil"
     ],
     [
      "Environnement",
-     "art. 192(1)",
+     "art. 192, § 1",
      "procédure législative ordinaire (majorité qualifiée)"
     ],
     [
      "Environnement : dispositions fiscales, aménagement du territoire, énergie",
-     "art. 192(2)",
+     "art. 192, § 2",
      "unanimité au Conseil"
     ],
     [
      "Agriculture et pêche : organisation commune des marchés",
-     "art. 43(2)",
+     "art. 43, § 2",
      "procédure législative ordinaire (majorité qualifiée)"
     ],
     [
      "Asile",
-     "art. 78(2)",
+     "art. 78, § 2",
      "procédure législative ordinaire (majorité qualifiée)"
     ],
     [
      "Immigration",
-     "art. 79(2)",
+     "art. 79, § 2",
      "procédure législative ordinaire (majorité qualifiée)"
     ],
     [
      "Politique sociale",
-     "art. 153(2)",
+     "art. 153, § 2",
      "les deux, selon les mesures"
     ],
     [
      "Ressources propres de l'Union",
-     "art. 311, al. 3",
+     "art. 311, al. 3",
      "unanimité au Conseil"
     ],
     [
      "Cadre financier pluriannuel",
-     "art. 312(2)",
+     "art. 312, § 2",
      "unanimité au Conseil"
     ]
    ]
@@ -2259,6 +2259,7 @@
   "cit_238_2": "au moins 72 % des membres du Conseil, représentant des États membres réunissant au moins 65 % de la population de l'Union",
   "fin_temoin": "28 mars 2023",
   "qmv_sp": "un",
+  "doublons_l": "huit",
   "n_cond_min": "deux",
   "n_ponderes": "deux",
   "n_actes_temoin": "trois",
@@ -2407,6 +2408,7 @@
   "cit_238_2": "at least 72% of the members of the Council, representing Member States comprising at least 65% of the population of the Union",
   "fin_temoin": "28 March 2023",
   "qmv_sp": "one",
+  "doublons_l": "eight",
   "n_cond_min": "two",
   "n_ponderes": "two",
   "n_actes_temoin": "three",

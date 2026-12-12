@@ -2487,7 +2487,8 @@ def tableaux(typ, B, tr) -> tuple[dict, dict]:
             raise Arret("U2 : instrument %s absent du relevé" % u)
         r_fr = "unanimité au Conseil" if una == "base" and plo != "base" else ("procédure législative ordinaire (majorité qualifiée)" if plo == "base" and una != "base" else "les deux, selon les mesures")
         r_en = "unanimity in the Council" if una == "base" and plo != "base" else ("ordinary legislative procedure (qualified majority)" if plo == "base" and una != "base" else "both, depending on the measure")
-        art = "art. " + u
+        # Notation française (relecture du 12/12/2026) : « art. 114, § 1 », comme le reste de la page ; « al. » reste.
+        art = "art.\u00a0" + re.sub(r"\((\d+)\)", lambda m: ", §\u00a0" + m.group(1), u)
         # Affichage anglais (relecture du 12/12/2026) : « al. » est l'abréviation française d'« alinéa ».
         art_en = "art. " + re.sub(r", al\. (\d)", lambda m: ", %s paragraph" % {"1": "first", "2": "second", "3": "third"}[m.group(1)], u)
         li.append([lfr, art, r_fr])
@@ -2514,7 +2515,7 @@ def tableaux(typ, B, tr) -> tuple[dict, dict]:
     return t, te
 
 
-MONTRE = {"fr": "Sur les votes publics du Conseil de l'Union européenne sur des actes législatifs, du {debut} au {fin}, la France a voté contre {fr_contre} et s'est abstenue {fr_abst} ; elle a voté pour dans tous les autres cas.",
+MONTRE = {"fr": "Dans les votes publics du Conseil de l'Union européenne sur des actes législatifs, du {debut} au {fin}, la France a voté contre {fr_contre} et s'est abstenue {fr_abst} ; elle a voté pour dans tous les autres cas.",
           "en": "In the public votes of the Council of the European Union on legislative acts, from {debut} to {fin}, France voted against {fr_contre} and abstained {fr_abst}; it voted in favour in every other case."}
 
 
@@ -2690,6 +2691,7 @@ def tokens_phase_b(A: dict, E: dict, RA: list, B: dict) -> None:
     for d, lang, dt in ((A, "fr", date_fr), (E, "en", date_en)):
         d["fin_temoin"] = dt(FIN_TEMOIN)
         d["qmv_sp"] = lg.lettres(regles["Majorité qualifiée sans proposition de la Commission"], lang)
+        d["doublons_l"] = lg.lettres(RELEVE["doublons"], lang)
         d["n_cond_min"] = lg.lettres(len(B["cond"]), lang)
         d["n_cond"] = d["n_cond_min"].capitalize()
         d["n_ponderes"] = lg.lettres(sum(r["pondere"] for r in RA), lang)

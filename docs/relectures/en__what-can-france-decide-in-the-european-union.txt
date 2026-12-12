@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 594677fe2589a444 (913 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte bcfa5fa26c650f1c (913 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 By Stéphane Lalut, economist and independent researcher.
@@ -330,7 +330,7 @@ none (the vote postdates the SWP dataset)
 Council result · EUR-Lex
 Two votes against that the Council’s records do not confirm.
 The second dataset, drawn from the Council’s files by SWP, counts two additional votes against by France, dated 17 May 2021, with no title or subject.
-We looked for them in the Council’s publications: its summary of the month’s acts mentions neither a meeting nor a legislative act on that day, and its voting-results search returns none between 10 May and 26 May 2021.
+The author looked for them in the Council’s publications: its summary of the month’s acts mentions neither a meeting nor a legislative act on that day, and its voting-results search returns none between 10 May and 26 May 2021.
 These two entries are therefore not counted.
 Not having found them does not prove that no vote took place: what they referred to remains unknown, and the details of the search are given further down, in the section “How the record was compiled and checked”.
 Each Member State’s votes in a table
@@ -462,7 +462,7 @@ The record.
 The Council has discontinued its open datasets (notice last reviewed on 10 March 2025); its voting results can now be read only on its search page, which refuses automated requests, and, act by act, in the “voting result” notes of its register.
 The record was therefore compiled in a browser, on 12 December 2026, page by page: 1,789 entries, exactly the total displayed by that search; filtered first on France and then on Germany, it returns the same entries.
 Among them, 1,655 fell under qualified majority and 133 under unanimity; qualified majority without a proposal from the Commission accounts for one.
-The Council displays 8 duplicate entries, identical in every field: the number of acts lies between 1,781 and 1,789.
+The Council displays eight duplicate entries, identical in every field: the number of acts lies between 1,781 and 1,789.
 These duplicates carry no vote against and no abstention (Denmark does not take part in one of them) and change no count of votes against or abstentions; without them, the share of entries in which France votes in favour remains 99.7%, as with them (99.7%).
 The second dataset.
 The dataset compiled by the German Institute for International and Security Affairs (SWP) from the Council’s data, from 22 December 2009 to 28 March 2023, was matched against the record act by act, then Member State by Member State: the counts of votes against and abstentions of 23 Member States out of 28 are identical in both sources, and the discrepancies for the other Member States are explained by the differences described below, which the data file details.
@@ -483,9 +483,9 @@ The three votes covered by the SWP dataset, up to 28 March 2023, have the same c
 Two of these votes, held before 1 November 2014, were counted in weighted votes.
 What the producer of the second dataset already wrote.
 Two SWP researchers, one of them a co-author of the dataset, wrote in December 2021, in a working paper: “France has only been outvoted once and abstained twice in all public votes since 2010”.
-Our record counts, from 2010 to 2021, one vote against and two abstentions by France: the same count, which therefore does not include the two votes against of 17 May 2021 that the dataset carries.
+This page’s record counts, from 2010 to 2021, one vote against and two abstentions by France: the same count, which therefore does not include the two votes against of 17 May 2021 that the dataset carries.
 In April 2024, the same institute wrote, for the period from 2010 to September 2023: “France, which was only outvoted five times in the entire observation period”.
-Our record counts three votes against or abstentions over that period.
+This page’s record counts three votes against or abstentions over that period.
 If “outvoted” also covers abstentions in 2024, which the 2021 sentence did not, the numerical difference is two occurrences, as many as the two disputed entries of 17 May 2021.
 In the absence of a list naming the five votes retained in the 2024 analysis, this match does not establish that they are the same acts.
 France has almost always voted in favour in the Council: did it get what it wanted?
@@ -518,7 +518,7 @@ Challenged by.
 The following studies, which challenge the first explanation if it is taken as a general one.
 In the reform of the euro area, from 2010 to 2015, France, Germany and Italy are among the five Member States for which the outcome departs most from the initial position (Lundgren and co-authors); on these reforms, France’s average distance to the outcome is close to Germany’s, 43.6 versus 47 on a 100-point scale (Degner and Leuffen); these studies of the euro-area reforms do not amount to two independent confirmations on legislative votes, and close averages demonstrate no equivalence.
 The final vote also hides part of the disagreements: on the texts debated in public by finance ministers from 2010 to 2015, among the governments that had mostly expressed disapproval, only 18% then voted against or abstained (Wratil and Hobolt); from 2004 to 2016, at least one Member State attached a formal statement to 26.89% of legislative acts, and at least one voted against 12.72% of them (Hagemann, Bailer and Herzog).
-Stéphanie Novak, who interviewed national delegations, describes an “old and well-established norm of losers rallying” (our translation).
+Stéphanie Novak, who interviewed national delegations, describes an “old and well-established norm of losers rallying” (author’s translation).
 Rallying is therefore documented in the Council.
 Not established.
 What France obtained after 2015: none of the studies read measures it.

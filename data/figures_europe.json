@@ -4,7 +4,7 @@
    "id": "votes",
    "fichier": "europe-votes",
    "titre": "Nombre brut de votes contre et d'abstentions — durées et champs de participation différents",
-   "montre": "Sur les votes publics du Conseil de l'Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s'est abstenue trois fois ; elle a voté pour dans tous les autres cas.",
+   "montre": "Dans les votes publics du Conseil de l'Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s'est abstenue trois fois ; elle a voté pour dans tous les autres cas.",
    "source": "Conseil de l'UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023",
    "precaution": "Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes."
   },

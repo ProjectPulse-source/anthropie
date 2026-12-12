@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte a413aff86e2f9890 (918 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte 7184ca33c49225c1 (918 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider la France dans l’Union européenne ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -212,7 +212,7 @@ Base (TFUE)
 Règle au Conseil
 Marché intérieur (rapprochement des législations)
 art.
-114(1)
+114, § 1
 procédure législative ordinaire (majorité qualifiée)
 Fiscalité indirecte (TVA, accises)
 art.
@@ -221,35 +221,35 @@ art.
 unanimité au Conseil
 Politique commerciale : cadre de mise en œuvre
 art.
-207(2)
+207, § 2
 procédure législative ordinaire (majorité qualifiée)
 Politique commerciale : certains accords
 art.
-207(4)
+207, § 4
 unanimité au Conseil
 Environnement
 art.
-192(1)
+192, § 1
 procédure législative ordinaire (majorité qualifiée)
 Environnement : dispositions fiscales, aménagement du territoire, énergie
 art.
-192(2)
+192, § 2
 unanimité au Conseil
 Agriculture et pêche : organisation commune des marchés
 art.
-43(2)
+43, § 2
 procédure législative ordinaire (majorité qualifiée)
 Asile
 art.
-78(2)
+78, § 2
 procédure législative ordinaire (majorité qualifiée)
 Immigration
 art.
-79(2)
+79, § 2
 procédure législative ordinaire (majorité qualifiée)
 Politique sociale
 art.
-153(2)
+153, § 2
 les deux, selon les mesures
 Ressources propres de l’Union
 art.
@@ -258,7 +258,7 @@ art.
 unanimité au Conseil
 Cadre financier pluriannuel
 art.
-312(2)
+312, § 2
 unanimité au Conseil
 Combien de bases juridiques, et comment elles ont été comptées
 Le relevé fait dans le TFUE compte 81 bases de la procédure législative ordinaire, dans 74 articles, et 49 bases où le Conseil statue à l’unanimité, dans 46 articles ; ces dernières fondent des actes législatifs et non législatifs.
@@ -332,7 +332,7 @@ aucun (vote postérieur au jeu SWP)
 résultat du Conseil · EUR-Lex
 Deux votes contre que le Conseil n’atteste pas.
 Le second jeu de données, tiré des fichiers du Conseil par la SWP, compte deux votes contre supplémentaires de la France, datés du 17 mai 2021, sans titre ni objet.
-Nous les avons cherchés dans les publications du Conseil : son récapitulatif des actes du mois ne mentionne ni réunion ni acte législatif ce jour-là, et sa recherche des votes n’en rend aucun entre le 10 mai et le 26 mai 2021.
+L’auteur les a cherchés dans les publications du Conseil : son récapitulatif des actes du mois ne mentionne ni réunion ni acte législatif ce jour-là, et sa recherche des votes n’en rend aucun entre le 10 mai et le 26 mai 2021.
 Ces deux entrées ne sont donc pas comptées.
 Ne pas les avoir retrouvées ne prouve pas qu’aucun vote n’ait eu lieu : ce qu’elles désignaient reste inconnu, et le détail de la recherche est donné plus bas, dans le bloc « Comment le relevé a été fait et contrôlé ».
 Les votes de chaque État membre en tableau
@@ -464,7 +464,7 @@ Le relevé.
 Le Conseil a cessé de publier ses fichiers de données ouverts (notice revue le 10 mars 2025) ; ses résultats de vote ne se lisent plus que sur sa page de recherche, qui refuse les requêtes automatisées, et, acte par acte, dans les notes « résultat de vote » de son registre.
 Le relevé a donc été fait dans un navigateur, le 12 décembre 2026, page par page : 1 789 entrées, exactement le total qu’affiche cette recherche ; filtrée tour à tour sur la France et sur l’Allemagne, elle rend les mêmes entrées.
 Parmi ces votes, 1 655 relevaient de la majorité qualifiée et 133 de l’unanimité ; la majorité qualifiée sans proposition de la Commission en concerne un.
-Le Conseil affiche 8 entrées en double, identiques dans tous leurs champs : le nombre d’actes est compris entre 1 781 et 1 789.
+Le Conseil affiche huit entrées en double, identiques dans tous leurs champs : le nombre d’actes est compris entre 1 781 et 1 789.
 Ces doublons ne portent ni vote contre ni abstention (le Danemark ne participe pas à l’un d’eux) et ne changent aucun compte de votes contre ou d’abstentions ; sans eux, la part des entrées où la France vote pour reste de 99,7 %, comme avec eux (99,7 %).
 Le second jeu de données.
 Le jeu constitué par l’Institut allemand pour les affaires internationales et de sécurité (SWP) à partir des données du Conseil, du 22 décembre 2009 au 28 mars 2023, a été rapproché du relevé acte par acte, puis État par État : les comptes de votes contre et d’abstentions de 23 États sur 28 sont identiques dans les deux sources, et les écarts des autres s’expliquent par les différences décrites ci-dessous, que détaille le fichier de données.
@@ -485,9 +485,9 @@ Les trois votes couverts par le jeu SWP, jusqu’au 28 mars 2023, y ont le même
 Deux de ces votes, antérieurs au 1er novembre 2014, ont été comptés en voix pondérées.
 Ce que le producteur du second jeu écrivait déjà.
 Deux chercheurs de la SWP, dont l’un des deux auteurs du jeu, écrivaient en décembre 2021, dans un document de travail : « France has only been outvoted once and abstained twice in all public votes since 2010 ».
-Notre relevé compte, de 2010 à 2021, un vote contre et deux abstentions de la France : le même compte, qui ne comprend donc pas les deux votes contre du 17 mai 2021 que porte le jeu de données.
+Le relevé de cette page compte, de 2010 à 2021, un vote contre et deux abstentions de la France : le même compte, qui ne comprend donc pas les deux votes contre du 17 mai 2021 que porte le jeu de données.
 En avril 2024, le même institut écrivait, pour la période de 2010 à septembre 2023 : « France, which was only outvoted five times in the entire observation period ».
-Notre relevé compte trois votes contre ou abstentions sur cette période.
+Le relevé de cette page compte trois votes contre ou abstentions sur cette période.
 Si « outvoted » compte aussi, en 2024, les abstentions, ce que la phrase de 2021 ne faisait pas, l’écart numérique est de deux occurrences, soit autant que les deux entrées litigieuses du 17 mai 2021.
 Faute de liste nominative des cinq votes retenus dans l’analyse de 2024, cette concordance ne permet pas d’établir qu’il s’agisse des mêmes actes.
 La France a presque toujours voté pour au Conseil : a-t-elle obtenu ce qu’elle voulait ?
@@ -515,7 +515,7 @@ Les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au
 Ses positions de départ et ce qu’elle a obtenu ne le sont pas.
 Cohérent avec.
 De 2010 à 2021, sur 1 154 votes, la France a voté contre une fois et s’est abstenue deux fois : le taux de contestation le plus bas des vingt-huit États ; celui de l’Allemagne est de 4,85 % (Pourebrahimi, tableau 3.10, dont les nombres concordent avec ceux de cette page).
-Sur les votes de 1998 à 2004, Hayes-Renshaw, van Aken et Wallace voyaient déjà deux explications possibles : ou bien la France obtient que ses intérêts soient pris en compte, ou bien sa culture politique la porte à « apparaître, au stade final de la décision, du côté de la majorité » (notre traduction).
+Sur les votes de 1998 à 2004, Hayes-Renshaw, van Aken et Wallace voyaient déjà deux explications possibles : ou bien la France obtient que ses intérêts soient pris en compte, ou bien sa culture politique la porte à « apparaître, au stade final de la décision, du côté de la majorité » (traduction de l’auteur).
 Mis en danger par.
 Les travaux suivants, qui contestent la première explication si on la tient pour générale.
 Dans la réforme de la zone euro, de 2010 à 2015, la France, l’Allemagne et l’Italie figurent parmi les cinq États pour lesquels l’issue s’écarte le plus de la position de départ (Lundgren et coauteurs) ; sur ces réformes, la distance moyenne de la France à l’issue est voisine de celle de l’Allemagne, 43,6 contre 47 sur une échelle de 100 (Degner et Leuffen) ; ces travaux sur les réformes de la zone euro ne valent pas deux confirmations indépendantes sur les votes législatifs, et une proximité de moyennes ne démontre aucune équivalence.
@@ -677,7 +677,7 @@ Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Nombre brut de votes contre et d’abstentions — durées et champs de participation différents
-Sur les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; elle a voté pour dans tous les autres cas.
+Dans les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; elle a voté pour dans tous les autres cas.
 Précaution d’interprétation.
 Comptes bruts, pas un classement d’influence : Royaume-Uni jusqu’à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l’Irlande ne participent pas à certains actes.
 Conseil de l’UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
