@@ -93,13 +93,17 @@
 .carte-point { background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-top: 2px solid var(--color-accent); padding: 0.85rem 1.1rem 1rem; }
 .carte-point > p { margin: 0; }
 .carte-point > p.carte-point__titre { font-family: var(--font-serif); font-weight: 600; font-size: 1.15rem; line-height: 1.3; color: var(--color-text); margin: 0 0 0.45rem; }
-// Encadré d'ouverture d'une page (Europe, auteur 12/12/2026 : mettre « un peu en avant » « Comment lire ce résultat ? ») :
+// Encadré d'ouverture d'une page (Europe, auteur 12/12/2026 : mettre « un peu en avant » « Comment lire ce résultat ? » ;
+// étendu le même jour au coût de la dette, « Comment lire ce chiffre ? ») :
 // fond teinté du dossier et filet d'accent à gauche, titre sur sa ligne, proportion principale en gras dans la page ;
 // les accès directs, séparés du constat par un filet, en police de navigation. Aucune couleur de données, aucun or.
 // Contrastes sur la teinte : texte 17:1, texte atténué 9,8:1, liens 5,9:1.
 .carte-point--lecture { background: var(--color-dossier-tint); border: 0; border-left: 4px solid var(--color-accent); padding: 1.05rem 1.4rem 1.1rem; margin: 1.5rem 0 1.25rem; }
 .carte-point--lecture > p.carte-point__titre { font-size: 1.35rem; color: var(--color-accent); margin: 0 0 0.45rem; }
-.carte-point--lecture > p:last-child { margin-top: 0.8rem; padding-top: 0.7rem; border-top: 1px solid var(--color-rule-soft); font: 14.5px/1.55 var(--font-sans); color: var(--color-text-muted); }
+// La ligne d'accès directs se désigne par sa classe (12/12/2026) : visée comme dernier paragraphe, elle aurait donné le style
+// de navigation au constat lui-même dans un encadré sans accès directs.
+.carte-point--lecture .carte-point__acces { margin-top: 0.8rem; padding-top: 0.7rem; border-top: 1px solid var(--color-rule-soft); }
+.carte-point--lecture .carte-point__acces p { margin: 0; font: 14.5px/1.55 var(--font-sans); color: var(--color-text-muted); }
 @media (max-width: 599px) {
   .carte-point--lecture { padding: 0.9rem 1rem 1rem; }
   .carte-point--lecture > p.carte-point__titre { font-size: 1.2rem; }

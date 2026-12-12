@@ -1,5 +1,19 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-12 (soir) — Coût de la dette : même encadré d'ouverture que la page Europe (FR et EN)
+
+- **Demande de l'auteur** : « applique le même encadré à la page coût de la dette ». Le paragraphe d'ouverture (« À la
+  question « combien coûte la dette publique ? »… », texte inchangé) passe dans l'encadré `carte-point--lecture`, titre
+  « Comment lire ce chiffre ? » (le titre de la page est déjà la question), accès directs vers la hausse depuis le creux,
+  « Est-ce beaucoup ? » et le stock rémunéré ; bouton « Réutiliser » sous l'encadré, comme sur Europe. EN : le
+  paragraphe propre à l'anglais (« France is a useful case… ») passe après le bouton et mène au ciseau.
+- **Style** : la ligne d'accès directs se désigne par sa classe (`carte-point__acces`), plus comme « dernier
+  paragraphe », qui aurait donné le style de navigation au constat dans un encadré sans accès ; Europe adapté, rendu
+  identique.
+- **Contrôles** : `check-all --ci` 0 ; build de la CI et `typo_build` 0 ; liens, rendu, dates, balisage visible ;
+  recette 320 à 1 440 px des trois pages touchées, débordement 0 ; encadré capturé à 320, 390 et 768 px ; deux
+  phrases nouvelles par page relues, instantanés du coût de la dette refaits.
+
 ## 2026-12-12 (soir) — Europe : « Comment lire ce résultat ? » mis en avant, quatre retouches de style (FR et EN)
 
 - **Demande de l'auteur** : « fais aussi les quatre retouches de style et pousse + il faut mettre un peu en avant sur la

@@ -39,9 +39,21 @@ ressource:  # index /ressources/ (layouts/ressources/list.html)
 
 {{< dossier-dette volet="1" >}}
 
-{{< reutiliser-ancre >}}
+<div class="carte-point carte-point--lecture">
+
+<p class="carte-point__titre">Comment lire ce chiffre&nbsp;?</p>
 
 À la question **«&nbsp;combien coûte la dette publique&nbsp;?&nbsp;»**, le chiffre le plus direct n'est pas l'encours, mais les **intérêts dus chaque année**&nbsp;: **{{< dette-val "interets_mdeur" >}}&nbsp;milliards d'euros en {{< dette-val "interets_annee" >}}**, soit {{< dette-val "interets_pct_pib" >}}&nbsp;% du PIB et **{{< dette-val "interets_sur_recettes_pct" >}}&nbsp;% des recettes publiques** (impôts, cotisations sociales et autres recettes&nbsp;; sur 100&nbsp;euros de recettes, {{< dette-val "interets_sur_recettes_pct" >}}&nbsp;vont aux intérêts). C'est une charge **brute**, pour l'ensemble des administrations publiques (État, collectivités locales, sécurité sociale), comptée l'année où les intérêts sont dus (Eurostat, `D41PAY`).
+
+<div class="carte-point__acces">
+
+Accès directs&nbsp;: [d'où vient la hausse depuis le creux](#hausse-depuis-le-creux) · [est-ce beaucoup&nbsp;?](#est-ce-beaucoup) · [quel stock cette facture rémunère](#stock-remunere)
+
+</div>
+
+</div>
+
+{{< reutiliser-ancre >}}
 
 ## Le ciseau&nbsp;: vingt-cinq ans de compensation, puis le retournement
 

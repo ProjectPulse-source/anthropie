@@ -75,7 +75,11 @@ onglet:  # "Further topics" panel of the dossier bar (partials/barre-bloc.html)
 
 Of the {{< ue-val "entrees" >}} entries in the record of the Council's public legislative votes, from {{< ue-val "debut" >}} to {{< ue-val "fin" >}}, **{{< ue-val "fr_pour" >}} show a vote in favour by France**, {{< ue-val "fr_a" >}} an abstention and {{< ue-val "fr_c" >}} a vote against: French governments therefore approved almost all the texts in this record. To find out what they obtained, one has to look beyond the vote, to the negotiation.
 
+<div class="carte-point__acces">
+
 Jump to: [the {{< ue-val "n_actes" >}} acts on which France did not vote in favour](#votes-au-conseil) · [what it needs to block](#regles-de-vote) · [assessing a European promise](#avant-d-evaluer)
+
+</div>
 
 </div>
 

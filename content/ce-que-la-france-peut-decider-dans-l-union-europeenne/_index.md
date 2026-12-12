@@ -70,7 +70,11 @@ onglet:  # panneau « Prolongements » de la barre du dossier (partials/barre-bl
 
 Sur les {{< ue-val "entrees" >}}&nbsp;entrées du relevé des votes législatifs publics du Conseil, du {{< ue-val "debut" >}} au {{< ue-val "fin" >}}, **{{< ue-val "fr_pour" >}} indiquent un vote favorable de la France**, {{< ue-val "fr_a" >}} une abstention et {{< ue-val "fr_c" >}} un vote contre&nbsp;: les gouvernements français ont donc approuvé presque tous les textes de ce relevé. Pour savoir ce qu'ils ont obtenu, il faut remonter du vote à la négociation.
 
+<div class="carte-point__acces">
+
 Accès directs&nbsp;: [les {{< ue-val "n_actes" >}}&nbsp;actes où la France n'a pas voté pour](#votes-au-conseil) · [ce qu'il lui faut pour bloquer](#regles-de-vote) · [évaluer une promesse européenne](#avant-d-evaluer)
+
+</div>
 
 </div>
 

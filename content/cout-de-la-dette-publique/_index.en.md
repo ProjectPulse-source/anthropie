@@ -42,11 +42,23 @@ ressource:  # index /ressources/ (layouts/ressources/list.html)
 
 {{< dossier-dette volet="1" >}}
 
+<div class="carte-point carte-point--lecture">
+
+<p class="carte-point__titre">How to read this figure?</p>
+
+To the question **"what does the debt cost"**, the most direct figure is not the stock but the **interest due each year**: **{{< dette-val "interets_mdeur" >}} billion euros in {{< dette-val "interets_annee" >}}**, or {{< dette-val "interets_pct_pib" >}}% of GDP and **{{< dette-val "interets_sur_recettes_pct" >}}% of public revenue** (taxes, social contributions and other revenue; out of every 100 euros of revenue, {{< dette-val "interets_sur_recettes_pct" >}} go to interest). It is a **gross** burden, for general government as a whole (central government, local authorities, social security), recorded in the year the interest falls due (Eurostat, `D41PAY`).
+
+<div class="carte-point__acces">
+
+Jump to: [where the rise since the trough comes from](#rise-since-the-trough) · [is that a lot?](#is-that-a-lot) · [what stock the bill pays for](#stock-paid-for)
+
+</div>
+
+</div>
+
 {{< reutiliser-ancre >}}
 
 France is a useful case well beyond France itself. It is a large advanced economy where a general mechanism became unusually clear: for twenty-five years the debt stock grew while the cost of carrying it fell, so the burden stayed quiet — and then, within a few years, the scissors began to close. What happens when that reversal arrives is now playing out in public, on a scale large enough to make the mechanism visible.
-
-To the question **"what does the debt cost"**, the most direct figure is not the stock but the **interest due each year**: **{{< dette-val "interets_mdeur" >}} billion euros in {{< dette-val "interets_annee" >}}**, or {{< dette-val "interets_pct_pib" >}}% of GDP and **{{< dette-val "interets_sur_recettes_pct" >}}% of public revenue** (taxes, social contributions and other revenue; out of every 100 euros of revenue, {{< dette-val "interets_sur_recettes_pct" >}} go to interest). It is a **gross** burden, for general government as a whole (central government, local authorities, social security), recorded in the year the interest falls due (Eurostat, `D41PAY`).
 
 ## The scissors effect: twenty-five years of offset, then the turn {#the-scissor-twenty-five-years-of-offset-then-the-turn}
 

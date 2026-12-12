@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /cout-de-la-dette-publique/ ; empreinte 825b0137ca4fe9e8 (467 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /cout-de-la-dette-publique/ ; empreinte 785182d809ad522e (469 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Combien coûte la dette publique ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -10,9 +10,11 @@ Cette page explique pourquoi, d’où vient la remontée, et pourquoi elle peut 
 Page mise à jour le 18 novembre 2026
 Dossier dette publique
 Données · INSEE T2 2026
-↓ Graphiques, données et citations à réutiliserRéutiliser cette page
+Comment lire ce chiffre ?
 À la question « combien coûte la dette publique ? », le chiffre le plus direct n’est pas l’encours, mais les intérêts dus chaque année : 65,7 milliards d’euros en 2025, soit 2,2 % du PIB et 4,2 % des recettes publiques (impôts, cotisations sociales et autres recettes ; sur 100 euros de recettes, 4,2 vont aux intérêts).
 C’est une charge brute, pour l’ensemble des administrations publiques (État, collectivités locales, sécurité sociale), comptée l’année où les intérêts sont dus (Eurostat, D41PAY).
+Accès directs : d’où vient la hausse depuis le creux · est-ce beaucoup ? · quel stock cette facture rémunère
+↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Le ciseau : vingt-cinq ans de compensation, puis le retournement
 Dette publique (T2 2026 : 119,0 % du PIB, INSEE, trimestriel) et charge d’intérêts des administrations publiques (2025 : 2,2 % du PIB, Eurostat, annuel).
 Deux échelles distinctes, une même unité : le pourcentage du PIB.
