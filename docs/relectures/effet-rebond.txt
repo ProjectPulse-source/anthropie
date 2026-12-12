@@ -1,8 +1,8 @@
-# relu le 2026-12-10 ; texte servi de /effet-rebond/ ; empreinte 81d8da301d76b0d9 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /effet-rebond/ ; empreinte 640228d2e43944c4 (253 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qu’est-ce que l’effet rebond, et quand devient-il un paradoxe de Jevons ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
-Page mise à jour le 10 décembre 2026
+Page mise à jour le 12 décembre 2026
 L’effet rebond est la part des économies d’énergie attendues d’un gain d’efficacité qui ne se réalise pas, du fait des ajustements que ce gain provoque : un service devenu plus efficace coûte moins cher, ce qui incite à en consommer davantage.
 Quand la reprise dépasse le gain, la consommation d’énergie finit plus haute qu’elle ne l’aurait été sans lui : c’est le paradoxe de Jevons.
 William Stanley Jevons l’a soutenu dès 1865 à propos du charbon ; selon le groupe d’experts de l’ONU sur le climat (GIEC), intégrer bien davantage les effets rebond aux modèles d’évaluation intégrée et aux modèles énergétiques améliorerait les scénarios d’atténuation de long terme (rapport du groupe III, chapitre 5, 2022).
@@ -115,7 +115,7 @@ rebond à l’échelle de l’économie, dans certaines études récentes d’é
 environ 100 %, à confirmer ou à réfuter
 Gillingham, Rapson et Wagner (2016), revue
 toutes échelles
-peu d’appui à un rebond supérieur au gain (backfire) dans la recherche alors disponible ; rebond macroéconomique encore mal connu
+peu d’appui à un rebond supérieur au gain (backfire) dans la recherche alors disponible ; rebond macroéconomique encore mal connu ; dans leur document de travail de 2014, rebond microéconomique total le plus souvent de l’ordre de 20 à 40 %, effets de substitution et de revenu compris
 Pour Brockway et ses coauteurs, de nombreux mécanismes du rebond sont négligés par les modèles d’évaluation intégrée et les modèles énergétiques mondiaux ; les scénarios énergétiques mondiaux risquent donc de sous-estimer le rythme futur de croissance de la demande mondiale d’énergie.
 Pour Gillingham, Rapson et Wagner (2016), la connaissance du rebond macroéconomique restait limitée, en particulier pour ce qui touche à l’innovation induite et à la croissance de la productivité.
 Sorrell (2009) juge les éléments en faveur du paradoxe de Jevons « loin d’être concluants », tout en y voyant l’indice d’un rebond plus fort, à l’échelle de l’économie, qu’on ne le suppose d’ordinaire.
@@ -124,6 +124,9 @@ Ces chiffres portent sur l’énergie, non sur les émissions, qui dépendent au
 Ils ne se lisent pas non plus de la même façon selon qu’une étude considère un gain d’efficacité exogène et sans coût ou les effets d’une politique d’efficacité particulière : cette distinction conduit à des conséquences très différentes pour le bien-être et pour l’action publique (Gillingham, Rapson et Wagner, 2016).
 Plus de 70 % des études recensées par Brockway et ses coauteurs simulent le premier cas : une hausse ponctuelle et sans coût de la productivité de l’énergie.
 En somme, la recherche citée documente des mécanismes qui réduisent les économies attendues d’un gain d’efficacité énergétique ; leur ampleur nette reste discutée, surtout à l’échelle d’une économie entière, et dépend du service considéré, des mécanismes pris en compte et de la méthode d’estimation.
+À cette échelle, une hypothèse explique en partie l’écart entre Brockway et ses coauteurs, pour qui le rebond pourrait absorber plus de la moitié des économies attendues, et Gillingham, Rapson et Wagner : la facilité avec laquelle l’énergie se substitue aux autres facteurs de production, comme le capital et le travail.
+Les estimations du rebond y sont particulièrement sensibles, une substitution plus facile allant de pair avec un rebond plus fort, et le degré de substitution à retenir dans les modèles reste très incertain (Brockway et al., 2021).
+Gillingham, Rapson et Wagner jugent, d’intuition, que l’énergie complète les autres facteurs plus qu’elle ne les remplace, ce qui les conduit à penser que les effets de croissance macroéconomique pourraient être faibles (document de travail de 2014).
 Effet rebond, paradoxe de Jevons, découplage : quelles différences ?
 Notion
 Ce qu’elle désigne
@@ -189,6 +192,7 @@ Les ordres de grandeur ne se transposent pas d’une ressource à l’autre sans
 Peut-on « corriger » l’effet rebond ?
 Des mesures réglementaires ou comportementales peuvent le contenir, mais l’efficacité seule ne garantit pas son absence : il tient à des réactions économiques, non à une erreur des consommateurs.
 Le réduire n’est d’ailleurs pas toujours souhaitable : dans bien des contextes de pays en développement, note le GIEC, le rebond peut accélérer l’accès à une énergie moderne abordable et à un minimum de consommation par habitant (rapport du groupe III, chapitre 5, 2022).
+Gillingham, Rapson et Wagner vont plus loin : réponse des consommateurs à un changement de prix relatifs, le rebond accroît le plus souvent le bien-être et ne devient un coût net que si les coûts externes de la consommation supplémentaire sont sévères ; mieux vaut donc, selon eux, juger une politique d’efficacité sur l’ensemble de ses coûts et de ses avantages que chercher à « atténuer » le rebond (document de travail de 2014).
 Le premier pas est de le compter : selon une revue de 2021, de nombreux mécanismes du rebond sont négligés par les modèles d’évaluation intégrée et les modèles énergétiques mondiaux (Brockway et al., 2021).
 Pour aller plus loin
 AWP-04 — Transition énergétique : les gains environnementaux résistent-ils au changement de périmètre ? — le working paper qui distingue, pour la transition énergétique, l’effet de périmètre du transfert, et range le rebond parmi les charges engendrées (version 2, DOI : 10.5281/zenodo.24768004, PDF en accès libre).
@@ -221,6 +225,7 @@ Steve Sorrell, John Dimitropoulos et Matt Sommerville, « Empirical estimates of
 Kenneth Gillingham, David Rapson et Gernot Wagner, « The Rebound Effect and Energy Efficiency Policy », Review of Environmental Economics and Policy, vol.
 10, n° 1, 2016, p.
 68-88 (doi:10.1093/reep/rev017).
+Kenneth Gillingham, David Rapson et Gernot Wagner, « The Rebound Effect and Energy Efficiency Policy », document de travail, Resources for the Future, novembre 2014 (rff.org), version antérieure à l’article de 2016.
 Ted Nordhaus, « The Energy Rebound Battle », Issues in Science and Technology, vol.
 33, n° 4, 2017 (issues.org), sur la dénomination du postulat de Khazzoom-Brookes.
 David I.

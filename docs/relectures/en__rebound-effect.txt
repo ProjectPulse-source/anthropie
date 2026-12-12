@@ -1,8 +1,8 @@
-# relu le 2026-12-10 ; texte servi de /en/rebound-effect/ ; empreinte 2513f1d5eab9cc34 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /en/rebound-effect/ ; empreinte cf2d0e73677146c3 (253 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What is the rebound effect, and when does it become a Jevons paradox?
 By Stéphane Lalut, economist and independent researcher.
-Page updated 10 December 2026
+Page updated 12 December 2026
 The rebound effect is the share of the energy savings expected from an efficiency gain that is not realised, because of the adjustments the gain triggers: a service that becomes more efficient costs less, which encourages greater use of it.
 When the take-back exceeds the gain, energy use ends up higher than it would have been without it: this is the Jevons paradox.
 William Stanley Jevons made this argument as early as 1865, about coal; according to the UN climate panel (IPCC), incorporating rebound effects much more fully into integrated assessment models and energy system models would improve long-term mitigation scenarios (Working Group III report, chapter 5, 2022).
@@ -117,7 +117,7 @@ economy-wide rebound, in some recent general equilibrium studies
 “around 100%”, to be confirmed or refuted
 Gillingham, Rapson and Wagner (2016), review
 all scales
-“little support” for a rebound larger than the gain (backfire) in the research then available; macroeconomic rebound still poorly understood
+“little support” for a rebound larger than the gain (backfire) in the research then available; macroeconomic rebound still poorly understood; in their 2014 working paper, total microeconomic rebound “in most cases, on the order of 20 to 40 percent” when including all substitution and income effects
 For Brockway and co-authors, many of the mechanisms driving rebound effects are overlooked by integrated assessment and global energy models; global energy scenarios may therefore underestimate the future rate of growth of global energy demand.
 For Gillingham, Rapson and Wagner (2016), understanding of the macroeconomic rebound remained limited, particularly as it relates to induced innovation and productivity growth.
 Sorrell (2009) finds the evidence for Jevons’ Paradox “far from conclusive”, but notes that it does suggest that economy-wide rebound effects are larger than is conventionally assumed.
@@ -126,6 +126,9 @@ These figures concern energy, not emissions, which also depend on the energy sou
 Nor do they read the same way depending on whether a study considers a costless exogenous efficiency gain or the effects of a specific efficiency policy: a distinction that leads to very different welfare and policy implications (Gillingham, Rapson and Wagner, 2016).
 More than 70% of the studies reviewed by Brockway and co-authors simulate the first case: “a costless, one-off increase in the productivity of energy inputs”.
 In short, the research cited documents mechanisms that reduce the savings expected from an energy-efficiency gain; their net size remains debated, especially across a whole economy, and depends on the service considered, the mechanisms taken into account and the estimation method.
+At that scale, one assumption accounts for part of the gap between Brockway and co-authors, for whom the rebound may erode more than half of the expected savings, and Gillingham, Rapson and Wagner: how easily energy substitutes for other factors of production, such as capital and labour.
+Rebound estimates are “particularly sensitive” to it, “with easier substitution being associated with larger rebound”, and the degree of substitution that models should assume remains highly uncertain (Brockway et al., 2021).
+Gillingham, Rapson and Wagner’s intuition leads them to view energy and other inputs “as more complementary than substitutable”, and so to believe that macroeconomic growth rebound effects “may be small” (2014 working paper).
 Rebound effect, Jevons paradox, decoupling: what are the differences?
 Notion
 What it designates
@@ -192,6 +195,7 @@ Orders of magnitude cannot be carried from one resource to another without a stu
 Can the rebound effect be “corrected”?
 Regulatory or behavioural measures can contain it, but efficiency alone does not guarantee its absence: it stems from economic responses, not from a consumer error.
 Reducing it is not always desirable: in many developing-country contexts, the IPCC notes, rebound can speed up access to affordable modern energy and to a minimum level of per capita energy consumption (Working Group III report, chapter 5, 2022).
+Gillingham, Rapson and Wagner go further: as a response by consumers to a change in relative prices, rebound “in most cases leads to welfare gains”, and it becomes a net cost only if the external costs of the additional use are severe; energy-efficiency policies are therefore better judged, in their view, on their overall costs and benefits than designed to “mitigate” rebound (2014 working paper).
 The first step is to count it: according to a 2021 review, many of the mechanisms driving rebound effects are overlooked by integrated assessment and global energy models (Brockway et al., 2021).
 Further reading
 AWP-04 — Energy Transition: Do Environmental Gains Hold Across System Boundaries? — the working paper that distinguishes, for the energy transition, the boundary effect from transfer, and classes the rebound among generated burdens (version 2, DOI: 10.5281/zenodo.24768021, open-access PDF).
@@ -222,6 +226,7 @@ Kenneth Gillingham, David Rapson and Gernot Wagner, “The Rebound Effect and En
 10, no.
 1, 2016, pp.
 68-88 (doi:10.1093/reep/rev017).
+Kenneth Gillingham, David Rapson and Gernot Wagner, “The Rebound Effect and Energy Efficiency Policy”, working paper, Resources for the Future, November 2014 (rff.org), an earlier version of the 2016 article.
 Ted Nordhaus, “The Energy Rebound Battle”, Issues in Science and Technology, vol.
 33, no.
 4, 2017 (issues.org), on the naming of the Khazzoom-Brookes postulate.

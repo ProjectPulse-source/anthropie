@@ -1,5 +1,23 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-12 — Effet rebond : propositions 3 à 5 appliquées, sur le document de travail de Gillingham et al. (2014)
+
+- **Décision de l'auteur** (« Appliquer 3 à 5 maintenant ») : la version publiée de Gillingham, Rapson et Wagner (2016)
+  reste réservée aux abonnés, et le PDF du site de G. Wagner, comparé mot à mot le 11/12, est le texte de 2014. La page
+  cite donc le document de travail comme tel (« document de travail de 2014 », EN « 2014 working paper ») et l'ajoute
+  aux sources (Resources for the Future, novembre 2014 ; page de RFF lue).
+- **Ajouts, FR et EN** : ligne du tableau, rebond microéconomique total le plus souvent de l'ordre de 20 à 40 %, effets
+  de substitution et de revenu compris (p. 23) ; « En somme » : l'hypothèse qui explique en partie l'écart avec Brockway
+  et al., la facilité de substitution entre l'énergie et les autres facteurs (Brockway et al., p. 8 ; Gillingham et al.,
+  p. 20) ; FAQ « Peut-on « corriger » l'effet rebond ? » : leur argument de bien-être (p. 2, 6 et 24).
+- **Linter des compteurs** (`scripts/check-corpus-counters.py`) : le motif numérique lisait une année comme un nombre de
+  working papers (« 2014 working paper » signalé « claimed=2014 ») ; borné à trois chiffres. Témoin : « 8 Working
+  Papers », « 8 AWP » et « 12 Anthropie Working Papers » restent signalés, une année ne l'est plus.
+- **Contrôles** : `check-all --ci` à 0 ; build et `typo_build` ; balisage visible sain ; liens 0 ; dates concordantes ;
+  rendu ; relecture phrase à phrase des phrases nouvelles du texte servi (trois maladresses corrigées) ; LanguageTool :
+  0 signalement en français, 2 faux en anglais (orthographe britannique) ; instantanés refaits (253 phrases FR et EN) ;
+  recette 320 à 1 600 px FR et EN : OK.
+
 ## 2026-12-10 — Empreinte matières (AWP-04) : nouvelle série d'Eurostat adoptée (décision de l'auteur)
 
 - **Défaut** : `update_empreinte_matieres.py` s'arrêtait depuis le 03/12 (« fenêtre incomplète ») et le workflow
