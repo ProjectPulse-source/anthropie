@@ -1,19 +1,26 @@
 {
- "releve_le": "2026-10-06",
+ "releve_le": "2026-12-12",
+ "population_conseil_lue_le": "2026-12-12",
  "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources : TFUE et TUE (EUR-Lex), Conseil de l'UE, SWP / GESIS (doi 10.7802/2560, CC BY 4.0), Commission européenne",
  "meta": {
   "page": "https://stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/",
   "protocole": "fiches de preuve, prolongement U (U-E1 à U-E4) ; phase B du 12/10/2026 (U6, U8, U9)",
   "releve_conseil": {
-   "date": "2026-10-06",
-   "entrees": 1755,
+   "date": "2026-12-12",
+   "entrees": 1789,
    "doublons": 8,
    "debut": "2009-12-22",
-   "fin": "2026-10-01",
+   "fin": "2026-12-11",
    "regles": {
-    "Majorité qualifiée": 1622,
-    "Unanimité": 132,
+    "Majorité qualifiée": 1655,
+    "Unanimité": 133,
     "Majorité qualifiée sans proposition de la Commission": 1
+   },
+   "doublons_vote_france": {
+    "pour": 8,
+    "contre": 0,
+    "abstention": 0,
+    "ne_participe_pas": 0
    }
   },
   "temoin_votes": "Public Voting Data of the Council of the EU, v2.0.0, SWP, doi 10.7802/2560",
@@ -145,17 +152,852 @@
    }
   ]
  },
+ "population_conseil": {
+  "source": "Conseil de l'UE, décision (UE, Euratom) 2025/2427 du 17 novembre 2025, annexe III du règlement intérieur (CELEX 32025D2427), applicable à partir du 1er janvier 2026",
+  "celex": "32025D2427",
+  "date_decision": "2025-11-17",
+  "applicable_le": "2026-01-01",
+  "lu_le": "2026-12-12",
+  "pieces": {
+   "fr": {
+    "fichier": "sondes/europe/conseil_population/32025D2427_fra.xhtml",
+    "url": "http://publications.europa.eu/resource/cellar/13522885-cb32-11f0-8da2-01aa75ed71a1.0009.03/DOC_1",
+    "sha256": "58fb69e8e2dbd09b4999cf3b1ca5c3991a97f50e05120cbb5805b30dae6d514c"
+   },
+   "en": {
+    "fichier": "sondes/europe/conseil_population/32025D2427_eng.xhtml",
+    "url": "http://publications.europa.eu/resource/cellar/13522885-cb32-11f0-8da2-01aa75ed71a1.0006.03/DOC_1",
+    "sha256": "bf770fa944b0a4e638311c6b845eaea0238b5c8f658f901f317b6d653f902569"
+   }
+  },
+  "total_ue27": 452162974,
+  "seuil_majorite_qualifiee": {
+   "pct": 65,
+   "population": 293905933
+  },
+  "etats": [
+   {
+    "etat": "DE",
+    "nom": "Allemagne",
+    "name": "Germany",
+    "population": 83502300,
+    "part_population_ue_pct": 18.47,
+    "pourcentage_indicatif_conseil": 18.47
+   },
+   {
+    "etat": "FR",
+    "nom": "France",
+    "name": "France",
+    "population": 68635943,
+    "part_population_ue_pct": 15.18,
+    "pourcentage_indicatif_conseil": 15.18
+   },
+   {
+    "etat": "IT",
+    "nom": "Italie",
+    "name": "Italy",
+    "population": 59635202,
+    "part_population_ue_pct": 13.19,
+    "pourcentage_indicatif_conseil": 13.19
+   },
+   {
+    "etat": "ES",
+    "nom": "Espagne",
+    "name": "Spain",
+    "population": 49093546,
+    "part_population_ue_pct": 10.86,
+    "pourcentage_indicatif_conseil": 10.86
+   },
+   {
+    "etat": "PL",
+    "nom": "Pologne",
+    "name": "Poland",
+    "population": 37475594,
+    "part_population_ue_pct": 8.29,
+    "pourcentage_indicatif_conseil": 8.29
+   },
+   {
+    "etat": "RO",
+    "nom": "Roumanie",
+    "name": "Romania",
+    "population": 19036031,
+    "part_population_ue_pct": 4.21,
+    "pourcentage_indicatif_conseil": 4.21
+   },
+   {
+    "etat": "NL",
+    "nom": "Pays-Bas",
+    "name": "Netherlands",
+    "population": 18191086,
+    "part_population_ue_pct": 4.02,
+    "pourcentage_indicatif_conseil": 4.02
+   },
+   {
+    "etat": "BE",
+    "nom": "Belgique",
+    "name": "Belgium",
+    "population": 11900123,
+    "part_population_ue_pct": 2.63,
+    "pourcentage_indicatif_conseil": 2.63
+   },
+   {
+    "etat": "CZ",
+    "nom": "Tchéquie",
+    "name": "Czechia",
+    "population": 10921096,
+    "part_population_ue_pct": 2.42,
+    "pourcentage_indicatif_conseil": 2.42
+   },
+   {
+    "etat": "PT",
+    "nom": "Portugal",
+    "name": "Portugal",
+    "population": 10749635,
+    "part_population_ue_pct": 2.38,
+    "pourcentage_indicatif_conseil": 2.38
+   },
+   {
+    "etat": "SE",
+    "nom": "Suède",
+    "name": "Sweden",
+    "population": 10583000,
+    "part_population_ue_pct": 2.34,
+    "pourcentage_indicatif_conseil": 2.34
+   },
+   {
+    "etat": "EL",
+    "nom": "Grèce",
+    "name": "Greece",
+    "population": 10409547,
+    "part_population_ue_pct": 2.3,
+    "pourcentage_indicatif_conseil": 2.3
+   },
+   {
+    "etat": "HU",
+    "nom": "Hongrie",
+    "name": "Hungary",
+    "population": 9539502,
+    "part_population_ue_pct": 2.11,
+    "pourcentage_indicatif_conseil": 2.11
+   },
+   {
+    "etat": "AT",
+    "nom": "Autriche",
+    "name": "Austria",
+    "population": 9180000,
+    "part_population_ue_pct": 2.03,
+    "pourcentage_indicatif_conseil": 2.03
+   },
+   {
+    "etat": "BG",
+    "nom": "Bulgarie",
+    "name": "Bulgaria",
+    "population": 6437360,
+    "part_population_ue_pct": 1.42,
+    "pourcentage_indicatif_conseil": 1.42
+   },
+   {
+    "etat": "DK",
+    "nom": "Danemark",
+    "name": "Denmark",
+    "population": 5985790,
+    "part_population_ue_pct": 1.32,
+    "pourcentage_indicatif_conseil": 1.32
+   },
+   {
+    "etat": "FI",
+    "nom": "Finlande",
+    "name": "Finland",
+    "population": 5626971,
+    "part_population_ue_pct": 1.24,
+    "pourcentage_indicatif_conseil": 1.24
+   },
+   {
+    "etat": "SK",
+    "nom": "Slovaquie",
+    "name": "Slovakia",
+    "population": 5456246,
+    "part_population_ue_pct": 1.21,
+    "pourcentage_indicatif_conseil": 1.21
+   },
+   {
+    "etat": "IE",
+    "nom": "Irlande",
+    "name": "Ireland",
+    "population": 5440278,
+    "part_population_ue_pct": 1.2,
+    "pourcentage_indicatif_conseil": 1.2
+   },
+   {
+    "etat": "HR",
+    "nom": "Croatie",
+    "name": "Croatia",
+    "population": 3874350,
+    "part_population_ue_pct": 0.86,
+    "pourcentage_indicatif_conseil": 0.86
+   },
+   {
+    "etat": "LT",
+    "nom": "Lituanie",
+    "name": "Lithuania",
+    "population": 2890664,
+    "part_population_ue_pct": 0.64,
+    "pourcentage_indicatif_conseil": 0.64
+   },
+   {
+    "etat": "SI",
+    "nom": "Slovénie",
+    "name": "Slovenia",
+    "population": 2130850,
+    "part_population_ue_pct": 0.47,
+    "pourcentage_indicatif_conseil": 0.47
+   },
+   {
+    "etat": "LV",
+    "nom": "Lettonie",
+    "name": "Latvia",
+    "population": 1860565,
+    "part_population_ue_pct": 0.41,
+    "pourcentage_indicatif_conseil": 0.41
+   },
+   {
+    "etat": "EE",
+    "nom": "Estonie",
+    "name": "Estonia",
+    "population": 1369995,
+    "part_population_ue_pct": 0.3,
+    "pourcentage_indicatif_conseil": 0.3
+   },
+   {
+    "etat": "CY",
+    "nom": "Chypre",
+    "name": "Cyprus",
+    "population": 982966,
+    "part_population_ue_pct": 0.22,
+    "pourcentage_indicatif_conseil": 0.22
+   },
+   {
+    "etat": "LU",
+    "nom": "Luxembourg",
+    "name": "Luxembourg",
+    "population": 680084,
+    "part_population_ue_pct": 0.15,
+    "pourcentage_indicatif_conseil": 0.15
+   },
+   {
+    "etat": "MT",
+    "nom": "Malte",
+    "name": "Malta",
+    "population": 574250,
+    "part_population_ue_pct": 0.13,
+    "pourcentage_indicatif_conseil": 0.13
+   }
+  ],
+  "hypothese_figure": "Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour. Exemples théoriques, sans prévision d'alliance.",
+  "groupes": [
+   {
+    "etats": [
+     "FR"
+    ],
+    "cumulative": true,
+    "population": 68635943,
+    "nombre_etats": 1,
+    "part_population_ue_pct": 15.18,
+    "verdict": "ne_bloque_pas"
+   },
+   {
+    "etats": [
+     "FR",
+     "DE"
+    ],
+    "cumulative": true,
+    "population": 152138243,
+    "nombre_etats": 2,
+    "part_population_ue_pct": 33.65,
+    "verdict": "ne_bloque_pas"
+   },
+   {
+    "etats": [
+     "FR",
+     "DE",
+     "IT"
+    ],
+    "cumulative": true,
+    "population": 211773445,
+    "nombre_etats": 3,
+    "part_population_ue_pct": 46.84,
+    "verdict": "ne_bloque_pas_trop_peu_d_etats"
+   },
+   {
+    "etats": [
+     "FR",
+     "DE",
+     "IT",
+     "MT"
+    ],
+    "cumulative": true,
+    "population": 212347695,
+    "nombre_etats": 4,
+    "part_population_ue_pct": 46.96,
+    "verdict": "bloque"
+   },
+   {
+    "etats": [
+     "FR",
+     "MT",
+     "LU",
+     "CY"
+    ],
+    "cumulative": false,
+    "population": 70873243,
+    "nombre_etats": 4,
+    "part_population_ue_pct": 15.67,
+    "verdict": "ne_bloque_pas_population_insuffisante"
+   }
+  ],
+  "regles": {
+   "textes": "TUE, art. 16, § 4 (règle générale) ; TFUE, art. 238, § 3 (calcul sur les États participants) ; TFUE, art. 238, § 2 (sans proposition de la Commission)",
+   "membres_min_majorite_qualifiee": 15,
+   "minorite_blocage_population_plus_de_pct": 35,
+   "minorite_blocage_population_plus_de_habitants": 158257041,
+   "minorite_blocage_etats_min": 4,
+   "minorite_blocage_par_le_nombre_etats": 13,
+   "sans_proposition_commission_membres_min_pct": 72,
+   "essais_fictifs": [
+    "quatre petits pays -> ne bloque pas (population)",
+    "trois grands -> ne bloque pas (etats)",
+    "quatre dont trois grands -> bloque",
+    "treize États qui ne votent pas pour, quelle que soit leur population -> bloque",
+    "douze petits États -> ne bloque pas (population)",
+    "population égale au seuil : 158 257 041 habitants hors du oui -> ne bloque pas (population)",
+    "un habitant de plus : 158 257 042 hors du oui -> bloque"
+   ]
+  },
+  "controle": "lu par le script dans le XHTML archivé (empreintes vérifiées) ; gardes U10 et U11, mutations vues mordre"
+ },
+ "transposition_serie": {
+  "indicateur": "déficit de transposition : part des directives du marché unique dont l'échéance est passée et qui ne sont pas transposées, en %, France et moyenne de l'Union, par édition du tableau d'affichage",
+  "source": "Commission européenne, tableaux d'affichage du marché intérieur puis du marché unique (24 éditions, 2009-2025) ; compilation de l'auteur",
+  "pieces": {
+   "serie": {
+    "fichier": "sondes/europe/transposition_serie/SERIE_TRANSPOSITION_FR_UE.csv",
+    "sha256": "687a7c7bf89bbaf49bcaade5c05bcc0e8bc76c5f2fbeed42048426a1be4efbed"
+   },
+   "objectif_2007": {
+    "fr": {
+     "fichier": "sondes/europe/transposition_serie/CE_2007-03_conclusions_ST-7224-2007-REV-1_fr.pdf",
+     "sha256": "13b841fc81016ca8a54be658615662aa4bddd0b091fda7f655a5ff4ccfef8a24"
+    },
+    "en": {
+     "fichier": "sondes/europe/transposition_serie/CE_2007-03_conclusions_ST-7224-2007-REV-1_en.pdf",
+     "sha256": "a7b1a75aa518dcbcdc301ac2f371bdc3cb0a085174557d482847e6a250f2283d"
+    }
+   },
+   "page_transposition": {
+    "fichier": "sondes/europe/transposition_serie/page_transposition_en_ligne_2026-12-12.txt",
+    "sha256": "5ae5477fcb7c8bf1a48a7b6bf668c1c82759e9cbaec8108c1d33c3dc24b79388",
+    "releve_le": "2026-12-12",
+    "objet": "date limite des notifications prises en compte par la dernière édition (garde U14)"
+   }
+  },
+  "controle": "valeurs transcrites des éditions archivées (fichier et emplacement sur chaque ligne), chacune rapprochée de la valeur « last report » de l'édition suivante quand elle existe ; empreinte vérifiée par le générateur ; dernière édition égale aux valeurs publiées, édition précédente cohérente avec le texte de la Commission (hausse de 120 %, moyenne de 0.8 %) ; gardes U12, U12 bis, U13, U13 bis, U13 ter et U14, mutations vues mordre",
+  "objectif_conseil_europeen": {
+   "pct": 1.0,
+   "echeance": 2009,
+   "texte": "conclusions de la présidence, Conseil européen de Bruxelles des 8 et 9 mars 2007 (7224/1/07 REV 1), point 9"
+  },
+  "ruptures": [
+   "rythme : semestriel jusqu'à la référence du 10 décembre 2015, annuel depuis celle du 11 décembre 2016",
+   "directives suivies : environ 1 500 en 2011, environ 1 000 depuis 2016",
+   "composition de l'Union : UE-27, puis UE-28 avec la Croatie (2013), Royaume-Uni compté jusqu'à la référence de décembre 2019",
+   "aucune valeur pour la France en novembre 2011 (tableau introuvable)"
+  ],
+  "calcul": {
+   "editions": 24,
+   "editions_comparees": 23,
+   "france_sous_moyenne": 17,
+   "france_egale_moyenne": 3,
+   "france_au_dessus_moyenne": 3,
+   "france_min": 0.1,
+   "france_min_annee": 2023,
+   "france_max": 1.2,
+   "france_max_annee": 2010,
+   "france_au_dessus_objectif": 3,
+   "derniere_edition_avant_la_derniere_a_la_moyenne": "2015-12-10",
+   "hausse_derniere_edition": {
+    "hausse_publiee": 120,
+    "hausse_centrale": 120.0,
+    "intervalle": [
+     90.9,
+     155.6
+    ]
+   },
+   "hausse_edition_points": {
+    "fr": 0.6,
+    "ue": 0.3
+   },
+   "avance_edition_precedente_points": 0.3,
+   "notifications": {
+    "prises_en_compte_jusqu_au": "2025-12-05",
+    "echeance_directives": "2025-11-30"
+   }
+  },
+  "valeurs": [
+   {
+    "date_reference": "2009-05-11",
+    "edition": "IMS 19",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.8,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 19 » : internal_market_scoreboard/score19_en.pdf, fig. 5 (Etats a 1 % ou moins ; FR 13 directives)"
+   },
+   {
+    "date_reference": "2009-05-11",
+    "edition": "IMS 19",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.0,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 19 » : score19_en.pdf, fig. 1 et texte (« at 1% for the third consecutive time »)"
+   },
+   {
+    "date_reference": "2009-11-10",
+    "edition": "IMS 20",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 20 » : score20_en.pdf, fig. 2"
+   },
+   {
+    "date_reference": "2009-11-10",
+    "edition": "IMS 20",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 20 » : score20_en.pdf, texte (« At 0.7%, the EU average »)"
+   },
+   {
+    "date_reference": "2010-05-10",
+    "edition": "IMS 21",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.2,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 21 » : score21_en.pdf, fig. 4 (Etats au-dessus de 1 % ; FR 18 directives)"
+   },
+   {
+    "date_reference": "2010-05-10",
+    "edition": "IMS 21",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.9,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 21 » : score21_en.pdf, texte (« Today's EU average transposition is at 0.9% »)"
+   },
+   {
+    "date_reference": "2010-11-10",
+    "edition": "IMS 22",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.8,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 22 » : score22_en.pdf, fig. 2 (FR 12 directives)"
+   },
+   {
+    "date_reference": "2010-11-10",
+    "edition": "IMS 22",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.9,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 22 » : score22_en.pdf, texte (« stands at 0.9% »)"
+   },
+   {
+    "date_reference": "2011-05-10",
+    "edition": "IMS 23",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.0,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 23 » : score23_en.pdf, fig. 2 (FR 15 directives)"
+   },
+   {
+    "date_reference": "2011-05-10",
+    "edition": "IMS 23",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.2,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 23 » : score26_en.pdf, fig. 1 (etiquette ; le texte de IMS 23 dit seulement « above the 1% »)"
+   },
+   {
+    "date_reference": "2011-11",
+    "edition": "IMS 24",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": null,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 24 » : non obtenu (PDF absent de l'archive web de l'UE, absent en ligne)"
+   },
+   {
+    "date_reference": "2011-11",
+    "edition": "IMS 24",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.2,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 24 » : score26_en.pdf, fig. 1 (etiquette)"
+   },
+   {
+    "date_reference": "2012-05-10",
+    "edition": "IMS 25",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.4,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 25 » : score25_en.pdf, fig. 2 (Etats a 1 % ou moins)"
+   },
+   {
+    "date_reference": "2012-05-10",
+    "edition": "IMS 25",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.9,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 25 » : score25_en.pdf, texte (« to 0.9 % »)"
+   },
+   {
+    "date_reference": "2012-11-11",
+    "edition": "IMS 26",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.3,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 26 » : score26_en.pdf, fig. 3 (FR 4 directives)"
+   },
+   {
+    "date_reference": "2012-11-11",
+    "edition": "IMS 26",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « IMS 26 » : score26_en.pdf, fig. 1 et texte (« stands at 0.6 % »)"
+   },
+   {
+    "date_reference": "2013-05-12",
+    "edition": "SMS 2013",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.4,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2013 » : fiches_france/2013-france_en.pdf"
+   },
+   {
+    "date_reference": "2013-05-12",
+    "edition": "SMS 2013",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2013 » : transposition_ue/2013_..._en.pdf, texte (« stands at 0.6 % »)"
+   },
+   {
+    "date_reference": "2013-11-10",
+    "edition": "SMS 2014-02",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2014-02 » : fiches_france/2014-02-france_en.pdf"
+   },
+   {
+    "date_reference": "2013-11-10",
+    "edition": "SMS 2014-02",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2014-02 » : fiches_france/2014-02-france_en.pdf et transposition_ue/2014_02_..._en.pdf"
+   },
+   {
+    "date_reference": "2014-05-11",
+    "edition": "SMS 2014-07",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2014-07 » : fiches_france/2014-07-france_en.pdf (7 directives)"
+   },
+   {
+    "date_reference": "2014-05-11",
+    "edition": "SMS 2014-07",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2014-07 » : fiches_france/2014-07-france_en.pdf"
+   },
+   {
+    "date_reference": "2014-11-10",
+    "edition": "SMS 2015-04",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2015-04 » : fiches_france/2015-04-france_en.pdf"
+   },
+   {
+    "date_reference": "2014-11-10",
+    "edition": "SMS 2015-04",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.5,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2015-04 » : fiches_france/2015-04-france_en.pdf"
+   },
+   {
+    "date_reference": "2015-05-10",
+    "edition": "SMS 2015-09",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2015-09 » : fiches_france/2015-09-france_en.pdf"
+   },
+   {
+    "date_reference": "2015-05-10",
+    "edition": "SMS 2015-09",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2015-09 » : fiches_france/2015-09-france_en.pdf"
+   },
+   {
+    "date_reference": "2015-12-10",
+    "edition": "SMS 2016",
+    "rythme": "semestriel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.0,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2016 » : fiches_france/2016-france_en.pdf"
+   },
+   {
+    "date_reference": "2015-12-10",
+    "edition": "SMS 2016",
+    "rythme": "semestriel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2016 » : fiches_france/2016-france_en.pdf"
+   },
+   {
+    "date_reference": "2016-12-11",
+    "edition": "SMS 2017",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.1,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2017 » : fiches_france/2017-france_en.pdf"
+   },
+   {
+    "date_reference": "2016-12-11",
+    "edition": "SMS 2017",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.5,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2017 » : fiches_france/2017-france_en.pdf"
+   },
+   {
+    "date_reference": "2017-12-11",
+    "edition": "SMS 2018",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.2,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2018 » : fiches_france/2018-france_en.pdf"
+   },
+   {
+    "date_reference": "2017-12-11",
+    "edition": "SMS 2018",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.9,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2018 » : fiches_france/2018-france_en.pdf"
+   },
+   {
+    "date_reference": "2018-12-10",
+    "edition": "SMS 2019 (fichier _docs/2019)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.5,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2019 (fichier _docs/2019) » : transposition_ue/2019_..._en.pdf, etiquettes des graphiques [1], [4], [5] (ordre protocolaire, FR 10e)"
+   },
+   {
+    "date_reference": "2018-12-10",
+    "edition": "SMS 2019 (fichier _docs/2019)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2019 (fichier _docs/2019) » : transposition_ue/2019_..._en.pdf"
+   },
+   {
+    "date_reference": "2019-12-10",
+    "edition": "SMS 2020 (fichier _docs/2020/07)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.3,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2020 (fichier _docs/2020/07) » : transposition_ue/2020_07_..._en.pdf, etiquettes (FR 10e) ; confirme par la page France de l'edition suivante (« last report: 0.3% », « 16.7 months », « 1.4% »)"
+   },
+   {
+    "date_reference": "2019-12-10",
+    "edition": "SMS 2020 (fichier _docs/2020/07)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS 2020 (fichier _docs/2020/07) » : transposition_ue/2020_07_..._en.pdf et texte (« now at 0.6% », « 11.5 months »)"
+   },
+   {
+    "date_reference": "2020-12-10",
+    "edition": "SMS en ligne (reference 10/12/2020 ; en ligne le 23/12/2021, premier instantane archive)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.3,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (reference 10/12/2020 ; en ligne le 23/12/2021, premier instantane archive) » : archive_it/france_en_20211223025724 (page France)"
+   },
+   {
+    "date_reference": "2020-12-10",
+    "edition": "SMS en ligne (reference 10/12/2020 ; en ligne le 23/12/2021, premier instantane archive)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.0,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (reference 10/12/2020 ; en ligne le 23/12/2021, premier instantane archive) » : archive_it/france_en_20211223025724 ; transposition_en_20211223034845 (« increased to 1% »)"
+   },
+   {
+    "date_reference": "2021-12-10",
+    "edition": "SMS en ligne (reference 10/12/2021 ; publiee entre le 06/12/2022 et le 04/03/2023 selon les instantanes)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (reference 10/12/2021 ; publiee entre le 06/12/2022 et le 04/03/2023 selon les instantanes) » : archive_it/france_en_20230304104403"
+   },
+   {
+    "date_reference": "2021-12-10",
+    "edition": "SMS en ligne (reference 10/12/2021 ; publiee entre le 06/12/2022 et le 04/03/2023 selon les instantanes)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.6,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (reference 10/12/2021 ; publiee entre le 06/12/2022 et le 04/03/2023 selon les instantanes) » : archive_it/france_en_20230304104403 ; transposition_en_20230304015307 (« grew to 1.6% »)"
+   },
+   {
+    "date_reference": "2022-12-10",
+    "edition": "SMS en ligne (reference 10/12/2022 ; publiee entre le 01/06/2023 et le 31/08/2023)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.3,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (reference 10/12/2022 ; publiee entre le 01/06/2023 et le 31/08/2023) » : archive_it/france_en_20231129195531 (tableau « Dec. 2022 »)"
+   },
+   {
+    "date_reference": "2022-12-10",
+    "edition": "SMS en ligne (reference 10/12/2022 ; publiee entre le 01/06/2023 et le 31/08/2023)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.1,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (reference 10/12/2022 ; publiee entre le 01/06/2023 et le 31/08/2023) » : archive_it/france_en_20231129195531 ; transposition_en_20231129125632"
+   },
+   {
+    "date_reference": "2023-11-30",
+    "edition": "SMS en ligne (periode 12/2022-11/2023 ; publiee entre le 29/11/2023 et le 04/03/2024)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.1,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (periode 12/2022-11/2023 ; publiee entre le 29/11/2023 et le 04/03/2024) » : archive_it/france_en_20240305131723 (tableau « Dec. 2023 ») ; transposition_en_20240902064824 (« With a deficit at 0.1%, France »)"
+   },
+   {
+    "date_reference": "2023-11-30",
+    "edition": "SMS en ligne (periode 12/2022-11/2023 ; publiee entre le 29/11/2023 et le 04/03/2024)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.7,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (periode 12/2022-11/2023 ; publiee entre le 29/11/2023 et le 04/03/2024) » : archive_it/france_en_20240305131723"
+   },
+   {
+    "date_reference": "2024-11-30",
+    "edition": "SMS en ligne (periode 12/2023-11/2024 ; en ligne le 01/06/2025, absente le 02/12/2024)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.5,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (periode 12/2023-11/2024 ; en ligne le 01/06/2025, absente le 02/12/2024) » : archive_it/france_en_20250601113202 (tableau « Dec. 2024 ») ; notifications au 05/12/2024"
+   },
+   {
+    "date_reference": "2024-11-30",
+    "edition": "SMS en ligne (periode 12/2023-11/2024 ; en ligne le 01/06/2025, absente le 02/12/2024)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 0.8,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (periode 12/2023-11/2024 ; en ligne le 01/06/2025, absente le 02/12/2024) » : archive_it/france_en_20250601113202 ; transposition_en_20250601100011 (« at 0.8% »)"
+   },
+   {
+    "date_reference": "2025-11-30",
+    "edition": "SMS en ligne (periode 12/2024-11/2025 ; publiee entre le 02/12/2025 et le 02/03/2026 ; derniere au 12/12/2026)",
+    "rythme": "annuel",
+    "zone": "France",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.1,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (periode 12/2024-11/2025 ; publiee entre le 02/12/2025 et le 02/03/2026 ; derniere au 12/12/2026) » : rapport Power BI de la Commission (releve du 06/10/2026, capture sondes/europe/sms ; relu par _R1 le 17/11/2026) ; coherent avec +120 % et +3,2 mois du texte"
+   },
+   {
+    "date_reference": "2025-11-30",
+    "edition": "SMS en ligne (periode 12/2024-11/2025 ; publiee entre le 02/12/2025 et le 02/03/2026 ; derniere au 12/12/2026)",
+    "rythme": "annuel",
+    "zone": "moyenne_UE",
+    "indicateur": "deficit_transposition_pct",
+    "valeur": 1.1,
+    "source": "Commission européenne, tableau d'affichage, édition « SMS en ligne (periode 12/2024-11/2025 ; publiee entre le 02/12/2025 et le 02/03/2026 ; derniere au 12/12/2026) » : page_transposition_en_ligne_2026-12-12 (« reached 1.1% », conformite « At 1.1% »)"
+   }
+  ]
+ },
  "gardes": [
   "U1 : typologie complète et citée (5 exclusives, 11 partagées, 7 d'appui)",
   "U2 : 81 bases PLO (74 articles), 2 conditionnelles, 49 bases à l'unanimité (46 articles ; U2 bis : règles de procédure 293(1), 294(9) écartées) ; témoin du Conseil : concordance exacte",
-  "U3 : relevé du Conseil concordant avec SWP pays par pays (écarts expliqués seulement) ; règles de vote 1622 + 132 + 1 = 1755 entrées",
-  "U4 : France 2 contre, 3 abstentions, 1750 pour (liste des actes cohérente)",
+  "U3 : relevé du Conseil concordant avec SWP pays par pays (écarts expliqués seulement) ; règles de vote 1655 + 133 + 1 = 1789 entrées",
+  "U4 : France 2 contre, 3 abstentions, 1784 pour (liste des actes cohérente)",
   "U5 : transposition contrôlée par le texte de la Commission",
   "U5 bis : hausse du déficit de la France (120 %) et de son retard moyen (+3,2 mois) lues dans le texte de la Commission ; citation « France and Hungary » et rang parmi les hausses « moderate » vérifiés",
   "U6 : 18 citations des traités (TUE 4, 5, 15, 16, 17 ; TFUE 2, 18, 76, 238, 241, 288, 293, 294) retrouvées mot pour mot, FR et EN ; protocole n° 36 relu ; TFUE 238, § 3 et 168, § 4 relus (phrases résumées)",
   "U8 : 5 actes relus (note du Conseil, acte publié FR et EN) ; 3 décomptes recoupés par SWP, 2 documentés à la source, composition État par État relue dans l'annexe (2)",
   "U3 : fiches SWP du 2021-05-17 cherchées au Conseil : aucune séance ce jour (séances 6, 10, 20, 26, 27-28 mai), une procédure écrite PESC, aucune procédure écrite législative ; SWP n'a que ces 2 fiches entre le 2021-05-10 et le 2021-05-26",
+  "U15 : France pour 1784 sur 1789 entrées = 99,7 % ; sans les 8 doublons (France pour sur chacun, relevé transcrit) 1776 sur 1781 = 99,7 % : même valeur au dixième, « sans les doublons, la part reste de … » tient ; témoin SWP : 30 fiches en double (24 groupes, dont 5 titrés, 5 fiches), France pour sur toutes",
   "U7 : citations SWP 2021 et 2024 retrouvées ; écart 2024 égal aux entrées écartées (2)",
+  "U10 : annexe III de la décision 2025/2427 relue FR et EN (empreintes) : 27 États, somme = total 452162974, parts à 0,005 point des pourcentages indicatifs, seuil 65 % = 293905933, considérant 3 et application au 1er janvier 2026 lus ; l'anglais donne les mêmes nombres",
+  "U11 : seuil 65 % = TUE 16(4) ; France 15.18 %, France + Allemagne 33.65 % sous 35 % ; avec l'Italie 46.84 %, au-dessus, à trois États pour 4 requis ; + MT 46.96 % ; France + trois moins peuplés (MT, LU, CY) 15.67 % sous 35 % ; par le nombre : 27 - 15 + 1 = 13 États",
+  "U11 : verdicts en habitants (bloque au-delà de 452162974 - 293905933 = 158257041, avec au moins 4 États ; ou 13 États) : FR (1 État, 68635943 hab.) non ; FR+DE (2 États, 152138243 hab.) non ; FR+DE+IT (3 États, 211773445 hab.) etats ; FR+DE+IT+MT (4 États, 212347695 hab.) bloque ; FR+MT+LU+CY (4 États, 70873243 hab.) population ; essais fictifs tenus : quatre petits pays -> ne bloque pas (population) ; trois grands -> ne bloque pas (etats) ; quatre dont trois grands -> bloque ; treize États qui ne votent pas pour, quelle que soit leur population -> bloque ; douze petits États -> ne bloque pas (population) ; population égale au seuil : 158 257 041 habitants hors du oui -> ne bloque pas (population) ; un habitant de plus : 158 257 042 hors du oui -> bloque",
+  "U12 : série de la transposition relue (empreinte), 24 éditions de 2009-05-11 à 2025-11-30 ; dernière édition = valeurs publiées (1.1 / 1.1 ; conformité 1.5 / 1.1 ; retard 10.2 / 9.7 mois) ; édition précédente : France 0.5, hausse centrale 120.0 %, intervalle des arrondis 90.9 à 155.6 %, hausse publiée 120 % ; Union 0.8 lue dans le texte de la Commission",
+  "U13 : objectif 1 % d'ici 2009 relu (conclusions du Conseil européen de mars 2007, FR et EN) ; 23 éditions comparées : France sous la moyenne 17, égale 3, au-dessus 3 ; minimum 0.1 (2023), maximum 1.2 (2010) ; au-dessus de 1 % : 3 ; dernière édition à égalité et au-dessus de l'objectif, première à atteindre la moyenne depuis 2015-12-10 (9 éditions entre) ; rythme semestriel jusqu'à 2015-12-10, annuel depuis 2016-12-11 ; directives : environ 1500 en 2011, environ 1000 depuis 2016",
+  "U12 bis : hausse d'une édition à l'autre : France 1,1 - 0,5 = 0,6 point, Union 1,1 - 0,8 = 0,3 point ; la France monte plus que la moyenne",
+  "U13 bis : édition précédente, France 0,5 sous la moyenne 0,8 (écart 0,3 point) ; dernière, France 1,1, moyenne 1,1 : « La France perd son avance sur la moyenne européenne » tient",
+  "U13 ter : « La France rejoint donc une moyenne qui s'est elle-même dégradée » : (a) « perd son avance » tient (U13 bis) ; (b) « rejoint » tient, dernière édition France 1,1 = moyenne 1,1 (taux publiés) ; (c) « s'est elle-même dégradée » tient, moyenne de l'Union 0,8 puis 1,1",
+  "U14 : page de la Commission relue (empreinte 5ae5477fcb7c...) : notifications prises en compte jusqu'au 2025-12-05, pour les directives à échéance du 2025-11-30 = tr_date",
   "U9 : prose FR et EN relue, jetons résolus (amender sans « sauf », classement verbal, « pour dans tous les autres cas »)",
   "Figures : version téléphone à parité avec la version détaillée (FR et EN)"
  ],
@@ -165,7 +1007,7 @@
    "fr_contre": 2,
    "fr_abst": 3,
    "fr_np": 0,
-   "fr_pour": 1750
+   "fr_pour": 1784
   },
   "bases": {
    "plo": [
@@ -342,6 +1184,21 @@
     }
    },
    "temoin": 83
+  },
+  "parts_france_pour": {
+   "pct": 99.7,
+   "pct_sd": 99.7,
+   "pour": 1784,
+   "entrees": 1789,
+   "pour_sd": 1776,
+   "entrees_sd": 1781,
+   "controle": "U15 : même valeur au dixième avec et sans les doublons ; vote de la France sur les doublons transcrit (relevés du 06/10 et du 12/12/2026)",
+   "temoin_swp": {
+    "groupes": 24,
+    "excedent": 30,
+    "groupes_titres": 5,
+    "excedent_titres": 5
+   }
   }
  },
  "tableaux": {
@@ -627,26 +1484,26 @@
    "lignes": [
     [
      "Allemagne",
-     "32",
+     "33",
      "48",
      "0"
     ],
     [
      "Autriche",
      "36",
-     "67",
+     "74",
      "0"
     ],
     [
      "Belgique",
-     "7",
-     "47",
+     "8",
+     "50",
      "0"
     ],
     [
      "Bulgarie",
-     "19",
-     "48",
+     "20",
+     "52",
      "1"
     ],
     [
@@ -663,13 +1520,13 @@
     ],
     [
      "Danemark",
-     "29",
+     "30",
      "12",
-     "159"
+     "160"
     ],
     [
      "Espagne",
-     "17",
+     "19",
      "14",
      "2"
     ],
@@ -700,19 +1557,19 @@
     [
      "Hongrie",
      "79",
-     "47",
+     "48",
      "4"
     ],
     [
      "Irlande",
      "5",
      "12",
-     "106"
+     "107"
     ],
     [
      "Italie",
      "18",
-     "12",
+     "13",
      "2"
     ],
     [
@@ -730,7 +1587,7 @@
     [
      "Luxembourg",
      "15",
-     "18",
+     "20",
      "0"
     ],
     [
@@ -742,18 +1599,18 @@
     [
      "Pays-Bas",
      "41",
-     "24",
+     "25",
      "1"
     ],
     [
      "Pologne",
      "57",
-     "40",
+     "41",
      "4"
     ],
     [
      "Portugal",
-     "8",
+     "9",
      "19",
      "0"
     ],
@@ -772,7 +1629,7 @@
     [
      "Slovaquie",
      "23",
-     "35",
+     "36",
      "4"
     ],
     [
@@ -784,13 +1641,13 @@
     [
      "Suède",
      "41",
-     "13",
+     "14",
      "2"
     ],
     [
      "Tchéquie",
      "19",
-     "54",
+     "55",
      "3"
     ]
    ]
@@ -950,7 +1807,7 @@
     ],
     [
      "Indirect taxation (VAT, excise duties)",
-     "art. 113, al. 1",
+     "art. 113, first paragraph",
      "unanimity in the Council"
     ],
     [
@@ -995,7 +1852,7 @@
     ],
     [
      "The Union's own resources",
-     "art. 311, al. 3",
+     "art. 311, third paragraph",
      "unanimity in the Council"
     ],
     [
@@ -1076,7 +1933,7 @@
      "Decision on the agreement on the interpretation of the Energy Charter Treaty",
      "22 in favour, 1 against, 4 abstentions",
      "Decision (EU) 2025/1904 of 10 September 2025",
-     "none (vote later than the SWP dataset)",
+     "none (the vote postdates the SWP dataset)",
      [
       {
        "t": "Council result",
@@ -1094,7 +1951,7 @@
      "Regulation on the “safe third country” concept",
      "23 in favour, 3 against, 0 abstentions, 1 not taking part",
      "Regulation (EU) 2026/463 of 24 February 2026",
-     "none (vote later than the SWP dataset)",
+     "none (the vote postdates the SWP dataset)",
      [
       {
        "t": "Council result",
@@ -1119,19 +1976,19 @@
     [
      "Austria",
      "36",
-     "67",
+     "74",
      "0"
     ],
     [
      "Belgium",
-     "7",
-     "47",
+     "8",
+     "50",
      "0"
     ],
     [
      "Bulgaria",
-     "19",
-     "48",
+     "20",
+     "52",
      "1"
     ],
     [
@@ -1149,14 +2006,14 @@
     [
      "Czechia",
      "19",
-     "54",
+     "55",
      "3"
     ],
     [
      "Denmark",
-     "29",
+     "30",
      "12",
-     "159"
+     "160"
     ],
     [
      "Estonia",
@@ -1178,7 +2035,7 @@
     ],
     [
      "Germany",
-     "32",
+     "33",
      "48",
      "0"
     ],
@@ -1191,19 +2048,19 @@
     [
      "Hungary",
      "79",
-     "47",
+     "48",
      "4"
     ],
     [
      "Ireland",
      "5",
      "12",
-     "106"
+     "107"
     ],
     [
      "Italy",
      "18",
-     "12",
+     "13",
      "2"
     ],
     [
@@ -1221,7 +2078,7 @@
     [
      "Luxembourg",
      "15",
-     "18",
+     "20",
      "0"
     ],
     [
@@ -1233,18 +2090,18 @@
     [
      "Netherlands",
      "41",
-     "24",
+     "25",
      "1"
     ],
     [
      "Poland",
      "57",
-     "40",
+     "41",
      "4"
     ],
     [
      "Portugal",
-     "8",
+     "9",
      "19",
      "0"
     ],
@@ -1257,7 +2114,7 @@
     [
      "Slovakia",
      "23",
-     "35",
+     "36",
      "4"
     ],
     [
@@ -1268,14 +2125,14 @@
     ],
     [
      "Spain",
-     "17",
+     "19",
      "14",
      "2"
     ],
     [
      "Sweden",
      "41",
-     "13",
+     "14",
      "2"
     ],
     [
@@ -1345,26 +2202,26 @@
   "n_cond": "Deux",
   "n_temoin": "83",
   "debut": "22 décembre 2009",
-  "fin": "1er octobre 2026",
-  "entrees": "1 755",
-  "entrees_min": "1 747",
+  "fin": "11 décembre 2026",
+  "entrees": "1 789",
+  "entrees_min": "1 781",
   "doublons": "8",
   "fr_contre": "deux fois",
   "fr_abst": "trois fois",
   "fr_c": "2",
   "fr_a": "3",
-  "fr_pour": "1 750",
-  "de_c": "32",
+  "fr_pour": "1 784",
+  "de_c": "33",
   "de_a": "48",
   "nl_c": "41",
   "pl_c": "57",
   "hu_c": "79",
   "it_c": "18",
-  "es_c": "17",
+  "es_c": "19",
   "uk_c": "56",
-  "qmv": "1 622",
-  "una": "132",
-  "releve": "6 octobre 2026",
+  "qmv": "1 655",
+  "una": "133",
+  "releve": "12 décembre 2026",
   "tr_date": "30 novembre 2025",
   "tr_def": "1,1",
   "tr_def_ue": "1,1",
@@ -1413,6 +2270,8 @@
   "dm_debut": "1er novembre 2014",
   "dm_fin_ancien": "31 octobre 2014",
   "dm_option_fin": "31 mars 2017",
+  "fr_pour_pct": "99,7",
+  "fr_pour_pct_sd": "99,7",
   "swp21_cit": "France has only been outvoted once and abstained twice in all public votes since 2010",
   "swp24_cit": "France, which was only outvoted five times in the entire observation period",
   "swp21_contre": "un",
@@ -1424,12 +2283,58 @@
   "ecart_date": "17 mai 2021",
   "ecart_avant": "10 mai",
   "ecart_apres": "26 mai 2021",
-  "releve_le": "6 octobre 2026 (votes du Conseil, relevé à cette date ; transposition au 30 novembre 2025)"
+  "pop_annee": "2026",
+  "pop_fr": "15,18",
+  "pop_de": "18,47",
+  "pop_it": "13,19",
+  "pop_frde": "33,65",
+  "pop_frdeit": "46,84",
+  "pop_manque": "19,82",
+  "pop_seuil_blocage": "35",
+  "pop_seuil": "65",
+  "pop_n_etats_bloc": "13",
+  "pop_n_etats_bloc_l": "treize",
+  "pop_total": "452 162 974",
+  "pop_decision": "décision (UE, Euratom) 2025/2427 du Conseil",
+  "pop_avec_plus_petit": "46,96",
+  "pop_plus_petit": "Malte",
+  "pop_fr_petits": "15,67",
+  "pop_petits": "Malte, Luxembourg, Chypre",
+  "pop_marge": "158 257 041",
+  "pop_seuil_hab": "293 905 933",
+  "pop_bloc_min_l": "quatre",
+  "tr_s_n": "24",
+  "tr_s_n_l": "vingt-quatre",
+  "tr_s_comp": "23",
+  "tr_s_comp_l": "vingt-trois",
+  "tr_s_sous": "17",
+  "tr_s_sous_l": "dix-sept",
+  "tr_s_egal": "3",
+  "tr_s_egal_l": "trois",
+  "tr_s_dessus": "3",
+  "tr_s_dessus_l": "trois",
+  "tr_s_sup1": "3",
+  "tr_s_sup1_l": "trois",
+  "tr_s_debut": "mai 2009",
+  "tr_s_fin": "novembre 2025",
+  "tr_s_min": "0,1",
+  "tr_s_min_an": "2023",
+  "tr_s_max": "1,2",
+  "tr_s_max_an": "2010",
+  "tr_s_dern_egal": "décembre 2015",
+  "tr_prec": "0,5",
+  "tr_prec_ue": "0,8",
+  "tr_hausse_pts": "0,6",
+  "tr_hausse_pts_ue": "0,3",
+  "tr_ecart_prec": "0,3",
+  "tr_ecart_prec_pt": "point",
+  "tr_notif": "5 décembre 2025",
+  "releve_le": "12 décembre 2026 (votes du Conseil, relevé à cette date ; transposition au 30 novembre 2025)"
  },
  "affichage_en": {
-  "exclusives": "customs union, the establishing of the competition rules necessary for the functioning of the internal market, monetary policy for the Member States whose currency is the euro, the conservation of marine biological resources under the common fisheries policy and common commercial policy",
-  "partagees": "internal market, social policy, for the aspects defined in this Treaty, economic, social and territorial cohesion, agriculture and fisheries, excluding the conservation of marine biological resources, environment, consumer protection, transport, trans-European networks, energy, area of freedom, security and justice and common safety concerns in public health matters, for the aspects defined in this Treaty",
-  "appui": "protection and improvement of human health, industry, culture, tourism, education, vocational training, youth and sport, civil protection and administrative cooperation",
+  "exclusives": "customs union, the establishing of the competition rules necessary for the functioning of the internal market, monetary policy for the Member States whose currency is the euro, the conservation of marine biological resources under the common fisheries policy, and common commercial policy",
+  "partagees": "internal market, social policy, for the aspects defined in this Treaty, economic, social and territorial cohesion, agriculture and fisheries, excluding the conservation of marine biological resources, environment, consumer protection, transport, trans-European networks, energy, area of freedom, security and justice, and common safety concerns in public health matters, for the aspects defined in this Treaty",
+  "appui": "protection and improvement of human health, industry, culture, tourism, education, vocational training, youth and sport, civil protection, and administrative cooperation",
   "cit_2_1": "When the Treaties confer on the Union exclusive competence in a specific area, only the Union may legislate and adopt legally binding acts, the Member States being able to do so themselves only if so empowered by the Union or for the implementation of Union acts.",
   "cit_2_2": "When the Treaties confer on the Union a competence shared with the Member States in a specific area, the Union and the Member States may legislate and adopt legally binding acts in that area. The Member States shall exercise their competence to the extent that the Union has not exercised its competence. The Member States shall again exercise their competence to the extent that the Union has decided to cease exercising its competence.",
   "cit_2_5": "In certain areas and under the conditions laid down in the Treaties, the Union shall have competence to carry out actions to support, coordinate or supplement the actions of the Member States, without thereby superseding their competence in these areas.",
@@ -1445,26 +2350,26 @@
   "n_cond": "Two",
   "n_temoin": "83",
   "debut": "22 December 2009",
-  "fin": "1 October 2026",
-  "entrees": "1,755",
-  "entrees_min": "1,747",
+  "fin": "11 December 2026",
+  "entrees": "1,789",
+  "entrees_min": "1,781",
   "doublons": "8",
   "fr_contre": "twice",
   "fr_abst": "three times",
   "fr_c": "2",
   "fr_a": "3",
-  "fr_pour": "1,750",
-  "de_c": "32",
+  "fr_pour": "1,784",
+  "de_c": "33",
   "de_a": "48",
   "nl_c": "41",
   "pl_c": "57",
   "hu_c": "79",
   "it_c": "18",
-  "es_c": "17",
+  "es_c": "19",
   "uk_c": "56",
-  "qmv": "1,622",
-  "una": "132",
-  "releve": "6 October 2026",
+  "qmv": "1,655",
+  "una": "133",
+  "releve": "12 December 2026",
   "tr_date": "30 November 2025",
   "tr_def": "1.1",
   "tr_def_ue": "1.1",
@@ -1513,6 +2418,8 @@
   "dm_debut": "1 November 2014",
   "dm_fin_ancien": "31 October 2014",
   "dm_option_fin": "31 March 2017",
+  "fr_pour_pct": "99.7",
+  "fr_pour_pct_sd": "99.7",
   "swp21_cit": "France has only been outvoted once and abstained twice in all public votes since 2010",
   "swp24_cit": "France, which was only outvoted five times in the entire observation period",
   "swp21_contre": "one",
@@ -1524,6 +2431,52 @@
   "ecart_date": "17 May 2021",
   "ecart_avant": "10 May",
   "ecart_apres": "26 May 2021",
-  "releve_le": "6 October 2026 (Council votes, retrieved on that date; transposition as at 30 November 2025)"
+  "pop_annee": "2026",
+  "pop_fr": "15.18",
+  "pop_de": "18.47",
+  "pop_it": "13.19",
+  "pop_frde": "33.65",
+  "pop_frdeit": "46.84",
+  "pop_manque": "19.82",
+  "pop_seuil_blocage": "35",
+  "pop_seuil": "65",
+  "pop_n_etats_bloc": "13",
+  "pop_n_etats_bloc_l": "thirteen",
+  "pop_total": "452,162,974",
+  "pop_decision": "Council Decision (EU, Euratom) 2025/2427",
+  "pop_avec_plus_petit": "46.96",
+  "pop_plus_petit": "Malta",
+  "pop_fr_petits": "15.67",
+  "pop_petits": "Malta, Luxembourg, Cyprus",
+  "pop_marge": "158,257,041",
+  "pop_seuil_hab": "293,905,933",
+  "pop_bloc_min_l": "four",
+  "tr_s_n": "24",
+  "tr_s_n_l": "twenty-four",
+  "tr_s_comp": "23",
+  "tr_s_comp_l": "twenty-three",
+  "tr_s_sous": "17",
+  "tr_s_sous_l": "seventeen",
+  "tr_s_egal": "3",
+  "tr_s_egal_l": "three",
+  "tr_s_dessus": "3",
+  "tr_s_dessus_l": "three",
+  "tr_s_sup1": "3",
+  "tr_s_sup1_l": "three",
+  "tr_s_debut": "May 2009",
+  "tr_s_fin": "November 2025",
+  "tr_s_min": "0.1",
+  "tr_s_min_an": "2023",
+  "tr_s_max": "1.2",
+  "tr_s_max_an": "2010",
+  "tr_s_dern_egal": "December 2015",
+  "tr_prec": "0.5",
+  "tr_prec_ue": "0.8",
+  "tr_hausse_pts": "0.6",
+  "tr_hausse_pts_ue": "0.3",
+  "tr_ecart_prec": "0.3",
+  "tr_ecart_prec_pt": "points",
+  "tr_notif": "5 December 2025",
+  "releve_le": "12 December 2026 (Council votes, retrieved on that date; transposition as at 30 November 2025)"
  }
 }

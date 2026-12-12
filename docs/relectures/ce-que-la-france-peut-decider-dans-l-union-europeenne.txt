@@ -1,22 +1,21 @@
-# relu le 2026-11-27 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte e57c136159cc04e0 (706 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte a413aff86e2f9890 (918 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider la France dans l’Union européenne ?
-Ce que les traités n’ont pas attribué à l’Union reste aux États : la France y décide seule, en respectant les règles communes.
-Là où l’Union est compétente, la Commission propose en règle générale, et la France vote avec les autres gouvernements au Conseil : à la majorité qualifiée, elle peut être mise en minorité ; à l’unanimité, son seul vote contre peut bloquer.
-Sur les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre deux fois et s’est abstenue trois fois.
-Ces votes disent sa position au dernier moment, non ce qu’elle a obtenu dans la négociation qui les précède.
-Page mise à jour le 27 novembre 2026
+Par Stéphane Lalut, économiste et chercheur indépendant.
+La France fixe elle-même ses programmes scolaires : les traités laissent aux États le contenu de l’enseignement.
+Au Conseil de l’Union, elle peut bloquer seule une harmonisation de la TVA, qui exige l’unanimité ; à la majorité qualifiée ordinaire, quand les Vingt-Sept votent, elle doit trouver au moins trois alliés pour bloquer un texte.
+Dans les votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, elle a voté contre deux fois, et les deux textes ont été adoptés ; elle s’est abstenue trois fois et a voté pour dans tous les autres cas.
+Page mise à jour le 12 décembre 2026
 Promesses présidentielles
+Comment lire ce résultat ?
+Sur les 1 789 entrées du relevé des votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, 1 784 indiquent un vote favorable de la France, 3 une abstention et 2 un vote contre : les gouvernements français ont donc approuvé presque tous les textes de ce relevé.
+Pour savoir ce qu’ils ont obtenu, il faut remonter du vote à la négociation.
+Accès directs : les cinq actes où la France n’a pas voté pour · ce qu’il lui faut pour bloquer · évaluer une promesse européenne
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-Le chiffre surprend : sur l’ensemble des votes publics relevés, la France ne s’est presque jamais opposée à une loi européenne au Conseil.
-Il se prête à trois lectures.
-Elle obtiendrait l’essentiel de ce qu’elle demande avant le vote ; elle contribuerait à des compromis sans tout obtenir ; ou elle se rallierait à des textes qu’elle aurait voulus autres.
-Le décompte des votes ne départage pas ces trois histoires, et cette page ne prétend pas le faire.
-Le pouvoir d’un État dans l’Union ne se mesure pas au nombre de fois où il dit non.
-Il dépend de la matière, qui fixe qui décide ; de la règle de vote, qui fixe ce qu’un seul État peut empêcher ; et de la négociation, que le vote final ne montre pas.
-La page suit cette frontière : ce que la France décide seule, ce qu’elle décide avec les autres, ce qu’elle peut bloquer ou doit accepter, ce qu’elle fait du texte adopté.
-Elle s’appuie sur le texte des traités en vigueur et sur les votes que publie le Conseil.
+Données mises à jour le 12 décembre 2026 Traités en vigueur (TUE et TFUE, version consolidée de 2016) ; Conseil de l’Union européenne : votes publics du 22 décembre 2009 au 11 décembre 2026 et population retenue pour la majorité qualifiée en 2026 ; Commission : transposition au 30 novembre 2025.
+Télécharger : CSV · JSON · méthode
 Que peut décider la France seule ?
+La France décide seule dans les matières que les traités n’ont pas confiées à l’Union, comme la sécurité nationale, et dans celles où l’Union ne fait qu’appuyer, coordonner ou compléter l’action des États, comme l’éducation ou la culture ; elle y décide dans le respect du droit de l’Union.
 Ce que les traités n’ont pas confié à l’Union reste aux États : c’est le principe d’attribution (traité sur l’Union européenne, ou TUE, art.
 4 et 5).
 Le traité nomme lui-même une matière qui reste nationale : « la sécurité nationale reste de la seule responsabilité de chaque État membre » (TUE, art.
@@ -28,7 +27,6 @@ Détenir une compétence ne dispense pas de respecter les règles communes en l�
 Chaque État doit assurer l’exécution des obligations nées des traités (coopération loyale, TUE, art.
 4, § 3) et ne peut pas, dans le domaine d’application des traités, discriminer en raison de la nationalité (TFUE, art.
 18) ; une loi française qui touche aux échanges peut en outre rencontrer les libertés de circulation du marché intérieur.
-La France décide seule dans ces matières ; elle n’y décide pas hors du droit de l’Union.
 Un même secteur peut d’ailleurs relever de plusieurs compétences : la compétence d’appui ne permet pas, sur ce seul fondement, d’harmoniser les lois nationales, mais en santé, par exemple, le traité permet aussi à l’Union de fixer des normes de qualité et de sécurité pour les organes, le sang, les médicaments et les dispositifs médicaux (TFUE, art.
 168, § 4).
 Les articles cités, mot pour mot
@@ -42,9 +40,9 @@ La coopération loyale : « Les États membres prennent toute mesure générale 
 4, § 3).
 La non-discrimination : « Dans le domaine d’application des traités, et sans préjudice des dispositions particulières qu’ils prévoient, est interdite toute discrimination exercée en raison de la nationalité » (TFUE, art.
 18).
-Les deux traités sont cités dans leur version consolidée de 2016, c’est-à-dire le texte en vigueur, modifications successives intégrées, publié au Journal officiel de l’Union, et sans la jurisprudence de la Cour qui les interprète.
+Les deux traités sont cités dans leur version consolidée de 2016, c’est-à-dire les textes en vigueur, modifications successives intégrées, publiés au Journal officiel de l’Union européenne ; la jurisprudence de la Cour qui les interprète n’est pas prise en compte.
 « La France décide seule » ne veut pas dire « le président décide seul ».
-Une décision nationale peut demander une loi, un décret ou l’intervention d’autres autorités françaises : la page Que peut décider le président de la République seul ? les distingue.
+Une décision nationale peut exiger une loi, un décret ou l’intervention d’autres autorités françaises : la page Que peut décider le président de la République seul ? les distingue.
 Dans quelles matières l’Union décide-t-elle ?
 Le TFUE range les compétences attribuées à l’Union en trois catégories principales (art.
 2 à 6).
@@ -55,7 +53,10 @@ Compétence partagée (art.
 4) : l’Union et les États peuvent légiférer, les États dans la mesure où l’Union n’a pas exercé la sienne.
 Elle couvre notamment le marché intérieur, l’agriculture et la pêche, l’environnement, les transports et l’énergie.
 Appui, coordination, complément (art.
-6) : la santé humaine, l’industrie, la culture, l’éducation et les autres domaines nommés dans la section précédente, où la loi reste nationale.
+6) : les États gardent leurs lois ; l’Union appuie, coordonne ou complète leur action, et ses actes, même législatifs, ne peuvent pas harmoniser les lois nationales (art.
+2, § 5).
+Cela couvre la santé humaine, l’industrie, la culture, l’éducation et les autres domaines nommés dans la section précédente : la France fixe par exemple elle-même ses programmes scolaires (art.
+165).
 Ce que disent les articles 2 à 6 du TFUE
 L’article 2, § 1, sur la compétence exclusive : « Lorsque les traités attribuent à l’Union une compétence exclusive dans un domaine déterminé, seule l’Union peut légiférer et adopter des actes juridiquement contraignants, les États membres ne pouvant le faire par eux-mêmes que s’ils sont habilités par l’Union, ou pour mettre en œuvre les actes de l’Union. » L’article 2, § 2, sur la compétence partagée : « Lorsque les traités attribuent à l’Union une compétence partagée avec les États membres dans un domaine déterminé, l’Union et les États membres peuvent légiférer et adopter des actes juridiquement contraignants dans ce domaine.
 Les États membres exercent leur compétence dans la mesure où l’Union n’a pas exercé la sienne.
@@ -140,13 +141,14 @@ la protection civile
 Appui, coordination, complément (art.
 6)
 la coopération administrative
+Là où l’Union est compétente, reste à savoir qui écrit le texte, et qui le vote.
 Qui met un texte à l’agenda, qui le propose, qui l’adopte ?
-Là où l’Union est compétente, trois pouvoirs se distinguent.
-Proposer revient en règle à la Commission (TUE, art.
+Trois pouvoirs se distinguent.
+Proposer revient en règle générale à la Commission (TUE, art.
 17, § 2 ; TFUE, art.
 294, § 2).
-Un gouvernement ne dépose donc pas lui-même un projet de loi européenne.
-Mettre un sujet à l’agenda lui reste ouvert, avec d’autres.
+Un gouvernement peut demander un texte européen ; il ne le dépose pas.
+Mettre un sujet à l’agenda lui reste ouvert, s’il agit avec d’autres.
 Le Conseil peut demander à la Commission de lui soumettre des propositions, et, si elle ne le fait pas, elle doit lui en donner les raisons (TFUE, art.
 241).
 Dans la coopération judiciaire en matière pénale et la coopération policière, les actes peuvent aussi être adoptés « sur initiative d’un quart des États membres » (art.
@@ -173,17 +175,27 @@ Le Conseil de l’Union européenne réunit un représentant de chaque État mem
 L’article 293 du TFUE, premier paragraphe : lorsque le Conseil statue sur proposition de la Commission, « le Conseil ne peut amender la proposition que statuant à l’unanimité, sauf dans les cas visés à l’article 294, paragraphes 10 et 13, aux articles 310, 312, 314 et à l’article 315, deuxième alinéa ».
 Deuxième paragraphe : « Tant que le Conseil n’a pas statué, la Commission peut modifier sa proposition tout au long des procédures conduisant à l’adoption d’un acte de l’Union ».
 Selon quelle règle le Conseil décide-t-il ?
-La règle dépend de la base juridique, l’article du traité sur lequel l’acte est fondé.
+Minorité de blocage au Conseil en 2026 : part de la population et nombre d’États, exemples théoriques (décision (UE, Euratom) 2025/2427 du Conseil ; calcul de l’auteur).
+À la majorité qualifiée ordinaire, quand les Vingt-Sept votent, la France, qui représente 15,18 % de la population de l’Union retenue par le Conseil pour 2026, ne peut pas bloquer seule un texte : il lui faut soit au moins trois autres États pesant ensemble plus de 19,82 % de la population, soit treize États, elle comprise, qui ne votent pas pour, quelle que soit leur population.
+À l’unanimité, en revanche, le seul vote contre de la France suffit à empêcher l’adoption.
+La règle applicable dépend de la base juridique, l’article du traité sur lequel l’acte est fondé.
 Le cas général est la majorité qualifiée, définie comme « au moins 55 % des membres du Conseil, comprenant au moins quinze d’entre eux et représentant des États membres réunissant au moins 65 % de la population de l’Union » (TUE, art.
 16, § 4) ; quand le Conseil ne statue ni sur proposition de la Commission ni sur proposition du haut représentant de l’Union pour les affaires étrangères et la politique de sécurité, il faut « au moins 72 % des membres du Conseil, représentant des États membres réunissant au moins 65 % de la population de l’Union » (TFUE, art.
 238, § 2).
 Le même article 16 ajoute : « Une minorité de blocage doit inclure au moins quatre membres du Conseil ».
-C’est la règle générale ; quand, en application des traités, tous les membres du Conseil ne prennent pas part au vote, le traité calcule la majorité qualifiée et la minorité de blocage sur les seuls États participants (TFUE, art.
+C’est la règle générale ; quand, en application des traités, tous les membres du Conseil ne prennent pas part au vote, la majorité qualifiée et la minorité de blocage se calculent sur les seuls États participants (TFUE, art.
 238, § 3).
 Aucun État ne forme donc seul une minorité de blocage, et la France peut être mise en minorité.
-La majorité qualifiée ne vaut pourtant pas pour tout changement du texte : quand le Conseil statue sur proposition de la Commission, il « ne peut amender la proposition que statuant à l’unanimité », sauf aux étapes de conciliation de la procédure législative et pour certaines décisions budgétaires (TFUE, art.
-293, § 1) ; la Commission, elle, peut modifier sa proposition tant que le Conseil n’a pas statué (§ 2).
-Un État peut donc empêcher seul une modification que la Commission n’accepte pas, sans pouvoir empêcher seul l’adoption de la proposition qu’elle soutient.
+Ce qu’il faut à la France pour bloquer.
+Par la population, il lui faut au moins trois autres États qui représentent ensemble plus de 19,82 % de la population de l’Union.
+Avec l’Allemagne et l’Italie, elle atteint 46,84 %, mais à trois États seulement : un quatrième, quel qu’il soit, suffit alors.
+Avec les trois États les moins peuplés, elle reste loin du seuil.
+Une minorité de blocage peut aussi réunir treize États qui ne votent pas pour, quelle que soit leur population, puisque la majorité qualifiée en exige quinze.
+Ce calcul dit ce qu’exige la règle, non quelles coalitions se forment ; il vaut pour 2026 : le Conseil fixe chaque année la population de chaque État d’après les chiffres d’Eurostat (décision (UE, Euratom) 2025/2427 du Conseil), et le relevé des votes, plus bas, couvre aussi des années où s’appliquaient d’autres chiffres de population et, plus tôt encore, d’autres règles de vote.
+Il concerne la majorité qualifiée ordinaire, celle des textes proposés par la Commission ou par le haut représentant : quand le Conseil statue sans proposition de l’un ou de l’autre (majorité dite renforcée, 72 % des membres), la règle des quatre États ne s’applique pas, et la France, l’Allemagne et l’Italie (46,84 %) y bloquent à trois.
+La majorité qualifiée ne vaut pourtant pas pour tout changement du texte : on l’a vu, quand le Conseil statue sur proposition de la Commission, il « ne peut amender la proposition que statuant à l’unanimité », sauf aux étapes de conciliation de la procédure législative et pour certaines décisions budgétaires (TFUE, art.
+293, § 1).
+Un État peut donc empêcher seul une modification que la Commission n’accepte pas ; à la majorité qualifiée, il ne peut pas empêcher seul l’adoption d’une proposition que la Commission soutient.
 Le relevé des votes, plus bas, traverse trois régimes de la majorité qualifiée : les voix pondérées, puis la double majorité avec la faculté de demander l’ancien calcul, puis la double majorité seule.
 Les voix des États ont été pondérées jusqu’au 31 octobre 2014.
 La double majorité s’applique depuis le 1er novembre 2014 ; jusqu’au 31 mars 2017, un membre du Conseil pouvait encore demander l’ancien calcul (protocole n° 36 sur les dispositions transitoires).
@@ -191,10 +203,10 @@ Dans d’autres matières, le Conseil statue à l’unanimité : la fiscalité i
 Voter contre ou s’abstenir.
 À la majorité qualifiée, voter contre et s’abstenir empêchent tous deux que la voix de l’État contribue à la majorité favorable.
 Mais les deux positions ne disent pas la même chose politiquement.
-À l’unanimité, une abstention ne bloque pas : un vote contre peut bloquer.
+À l’unanimité, une abstention ne bloque pas : un vote contre suffit à bloquer.
 Le traité l’écrit ainsi : « Les abstentions des membres présents ou représentés ne font pas obstacle à l’adoption des délibérations du Conseil qui requièrent l’unanimité » (TFUE, art.
 238, § 4).
-La règle, matière par matière, pour les instruments que nomment le livre et les programmes
+La règle de vote, matière par matière, pour une sélection de bases juridiques
 Matière
 Base (TFUE)
 Règle au Conseil
@@ -249,28 +261,32 @@ art.
 312(2)
 unanimité au Conseil
 Combien de bases juridiques, et comment elles ont été comptées
-Le relevé du TFUE compte 81 bases de la procédure législative ordinaire, dans 74 articles, et 49 bases où le Conseil statue à l’unanimité, dans 46 articles ; ces dernières fondent des actes législatifs et non législatifs.
+Le relevé fait dans le TFUE compte 81 bases de la procédure législative ordinaire, dans 74 articles, et 49 bases où le Conseil statue à l’unanimité, dans 46 articles ; ces dernières fondent des actes législatifs et non législatifs.
 Les mentions de l’unanimité qui règlent la procédure sans fonder un acte (l’amendement par le Conseil de la proposition de la Commission, art.
 293, § 1 ; les amendements du Parlement qui ont reçu un avis négatif de la Commission, art.
 294, § 9) sont écartées, comme les autres articles qui décrivent la procédure.
 Ces nombres ne mesurent ni le poids des matières, ni la fréquence des actes adoptés sur chacune de ces bases.
-Le texte est la version consolidée du TFUE publiée au Journal officiel de l’Union le 7 juin 2016.
-Chaque domaine des articles 3, 4 et 6 est cité mot pour mot, et la complétude de chaque liste est relue dans le texte.
-Ces 81 bases et les deux bases conditionnelles ont été comparées à la liste que publiait le Secrétariat général du Conseil dans son guide de cette procédure de 2010 (annexe III, 83 bases distinctes) : les deux listes concordent exactement.
-Cette comparaison a fait apparaître des bases qui renvoient à la procédure sans la nommer (articles 42, 62 et 177), lues et ajoutées.
-Deux bases suivent une procédure qui dépend de la mesure (articles 83, § 2, et 136, § 1).
-Les mentions qui ne fondent pas un acte (freins d’urgence, passerelles, articles qui décrivent la procédure) sont écartées, chacune avec son motif, dans le fichier de données.
-La liste de l’unanimité repose sur le mot : une base qui y renverrait sans l’employer échapperait au relevé, et elle n’a pas de second producteur sur le même périmètre.
+Le texte est la version consolidée du TFUE publiée au Journal officiel de l’Union européenne le 7 juin 2016.
+Chaque domaine des articles 3, 4 et 6 est cité mot pour mot, et la complétude de chaque liste est vérifiée sur le texte.
+Deux autres bases suivent une procédure qui dépend de la mesure (articles 83, § 2, et 136, § 1).
+Les 81 bases de la procédure législative ordinaire et ces deux bases conditionnelles ont été comparées à la liste que le Secrétariat général du Conseil publiait en 2010 dans son guide de cette procédure (annexe III, 83 bases distinctes).
+La comparaison a fait apparaître des bases qui renvoient à la procédure sans la nommer (articles 42, 62 et 177) ; une fois celles-ci lues et ajoutées, les deux listes concordent exactement.
+Les mentions qui ne fondent pas un acte (freins d’urgence, passerelles, articles qui décrivent la procédure) sont écartées ; le fichier de données donne le motif de chacune.
+La liste des bases à l’unanimité repose sur la présence du mot « unanimité » : une base qui renverrait à cette règle sans employer le mot échapperait au relevé, et aucune autre source ne dresse cette liste sur le même périmètre.
 Un inventaire universitaire de 2014 (S.
-Polidori, Eurostudium3w) compte 55 dispositions du TFUE à l’unanimité, Conseil européen compris ; ce n’est pas la même unité, et il ne contrôle donc pas ce relevé.
+Polidori, Eurostudium3w) compte 55 dispositions du TFUE à l’unanimité, Conseil européen compris ; ce n’est pas la même unité, et il ne permet donc pas de contrôler ce relevé.
 Comment la France vote-t-elle au Conseil ?
-Le résultat en une phrase.
-Sur les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; elle a voté pour dans tous les autres cas.
+Votes contre et abstentions de chaque État membre dans les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026.
+Le Royaume-Uni n’y figure que jusqu’à son retrait, la Croatie depuis son adhésion en 2013, et le Danemark et l’Irlande ne participent pas à certains actes : ces comptes bruts ne constituent pas un classement d’influence.
+Dans les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; elle a voté pour dans tous les autres cas.
+Un pays qui vote rarement contre n’est pas nécessairement un pays qui obtient davantage.
+Ces barres montrent des votes, pas des rapports de force.
+TéléchargerCiterDonnées
 Les cinq textes ont tous été adoptés.
 Sur les deux contre lesquels elle a voté, la France a été mise en minorité : c’est la majorité qualifiée à l’œuvre.
-Sur les trois actes où elle s’est abstenue, la France n’a pas voté contre.
-Mais, à la majorité qualifiée, son abstention ne contribue pas à réunir la majorité favorable, pas davantage qu’un vote contre.
-Chaque ligne du tableau renvoie au résultat publié par le Conseil et à l’acte paru au Journal officiel, daté après le vote, le temps de la signature.
+À la majorité qualifiée, ses trois abstentions ne contribuent pas plus qu’un vote contre à réunir la majorité favorable.
+Chaque ligne du tableau renvoie au résultat publié par le Conseil et à l’acte paru au Journal officiel, dont la date, postérieure au vote, est celle de la signature.
+La colonne « Second jeu » rapproche chaque décompte de celui du jeu de données de l’Institut allemand pour les affaires internationales et de sécurité (SWP), qui s’arrête au 28 mars 2023.
 Les actes où la France n’a pas voté pour
 Date du vote
 Vote de la France
@@ -315,35 +331,30 @@ règlement (UE) 2026/463 du 24 février 2026
 aucun (vote postérieur au jeu SWP)
 résultat du Conseil · EUR-Lex
 Deux votes contre que le Conseil n’atteste pas.
-Un second jeu de données, tiré des fichiers du Conseil par un institut allemand, la SWP, compte deux votes contre de la France de plus, datés du 17 mai 2021, sans titre ni objet.
+Le second jeu de données, tiré des fichiers du Conseil par la SWP, compte deux votes contre supplémentaires de la France, datés du 17 mai 2021, sans titre ni objet.
 Nous les avons cherchés dans les publications du Conseil : son récapitulatif des actes du mois ne mentionne ni réunion ni acte législatif ce jour-là, et sa recherche des votes n’en rend aucun entre le 10 mai et le 26 mai 2021.
 Ces deux entrées ne sont donc pas comptées.
-Ne pas les avoir retrouvées ne prouve pas qu’aucun vote n’a eu lieu : ce qu’elles désignaient reste inconnu, et le détail de la recherche est dans le repli « Comment le relevé a été fait et contrôlé ».
-Un pays qui vote rarement contre n’est pas nécessairement un pays qui obtient davantage.
-Ces barres montrent des votes, pas des rapports de force.
-Votes contre et abstentions de chaque État membre dans les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026.
-Le Royaume-Uni n’y figure que jusqu’à son retrait, la Croatie depuis son adhésion en 2013, et le Danemark et l’Irlande ne participent pas à certains actes : ces comptes bruts ne constituent pas un classement d’influence.
-TéléchargerCiterDonnées
+Ne pas les avoir retrouvées ne prouve pas qu’aucun vote n’ait eu lieu : ce qu’elles désignaient reste inconnu, et le détail de la recherche est donné plus bas, dans le bloc « Comment le relevé a été fait et contrôlé ».
 Les votes de chaque État membre en tableau
 État membre
 Contre
 Abstention
 Ne participe pas
 Allemagne
-32
+33
 48
 0
 Autriche
 36
-67
+74
 0
 Belgique
-7
-47
+8
+50
 0
 Bulgarie
-19
-48
+20
+52
 1
 Chypre
 13
@@ -354,11 +365,11 @@ Croatie
 12
 1
 Danemark
-29
+30
 12
-159
+160
 Espagne
-17
+19
 14
 2
 Estonie
@@ -379,15 +390,15 @@ Grèce
 1
 Hongrie
 79
-47
+48
 4
 Irlande
 5
 12
-106
+107
 Italie
 18
-12
+13
 2
 Lettonie
 7
@@ -399,7 +410,7 @@ Lituanie
 3
 Luxembourg
 15
-18
+20
 0
 Malte
 15
@@ -407,14 +418,14 @@ Malte
 0
 Pays-Bas
 41
-24
+25
 1
 Pologne
 57
-40
+41
 4
 Portugal
-8
+9
 19
 0
 Roumanie
@@ -427,7 +438,7 @@ Royaume-Uni
 72
 Slovaquie
 23
-35
+36
 4
 Slovénie
 6
@@ -435,13 +446,13 @@ Slovénie
 0
 Suède
 41
-13
+14
 2
 Tchéquie
 19
-54
+55
 3
-Sur le même relevé, l’Allemagne a voté contre 32 fois et s’est abstenue 48 fois.
+Sur le même relevé, l’Allemagne a voté contre 33 fois et s’est abstenue 48 fois.
 Les Pays-Bas ont voté contre 41 fois, la Pologne 57 fois.
 La Hongrie l’a fait 79 fois.
 Ce que ces chiffres ne disent pas.
@@ -450,66 +461,107 @@ Ils ne mesurent ni leur influence dans la négociation, ni ce qu’ils ont obten
 Le relevé ne couvre que les votes publics sur des actes législatifs : ni les actes non législatifs, ni la politique étrangère, ni les discussions qui précèdent le vote.
 Comment le relevé a été fait et contrôlé
 Le relevé.
-Le Conseil a cessé de publier ses fichiers de données ouverts (notice revue le 10 mars 2025) ; ses résultats de vote ne se lisent plus que sur sa page de recherche, qui n’accepte pas les programmes, et, acte par acte, dans les notes « résultat de vote » de son registre.
-Le relevé a donc été fait dans un navigateur, le 6 octobre 2026, page par page : 1 755 entrées, exactement le total que la page annonce ; la recherche, filtrée tour à tour sur la France et sur l’Allemagne, rend les mêmes entrées.
-Parmi ces votes, 1 622 relevaient de la majorité qualifiée, 132 de l’unanimité et un de la majorité qualifiée sans proposition de la Commission.
-Le Conseil affiche 8 entrées en double, identiques dans tous leurs champs : le nombre d’actes est compris entre 1 747 et 1 755.
-Ces doublons sont des votes unanimes et ne changent aucun compte de votes contre ou d’abstentions.
+Le Conseil a cessé de publier ses fichiers de données ouverts (notice revue le 10 mars 2025) ; ses résultats de vote ne se lisent plus que sur sa page de recherche, qui refuse les requêtes automatisées, et, acte par acte, dans les notes « résultat de vote » de son registre.
+Le relevé a donc été fait dans un navigateur, le 12 décembre 2026, page par page : 1 789 entrées, exactement le total qu’affiche cette recherche ; filtrée tour à tour sur la France et sur l’Allemagne, elle rend les mêmes entrées.
+Parmi ces votes, 1 655 relevaient de la majorité qualifiée et 133 de l’unanimité ; la majorité qualifiée sans proposition de la Commission en concerne un.
+Le Conseil affiche 8 entrées en double, identiques dans tous leurs champs : le nombre d’actes est compris entre 1 781 et 1 789.
+Ces doublons ne portent ni vote contre ni abstention (le Danemark ne participe pas à l’un d’eux) et ne changent aucun compte de votes contre ou d’abstentions ; sans eux, la part des entrées où la France vote pour reste de 99,7 %, comme avec eux (99,7 %).
 Le second jeu de données.
-Le jeu constitué par l’Institut allemand pour les affaires internationales et de sécurité (SWP) à partir des données du Conseil, du 22 décembre 2009 au 28 mars 2023, a été rapproché du relevé acte par acte, puis État par État : les comptes de votes contre et d’abstentions de 23 États sur 28 sont identiques dans les deux sources, et les écarts des autres s’expliquent.
-Un acte du 28 mars 2023 manque au jeu SWP, arrêté deux semaines plus tard.
-Deux entrées du jeu SWP sans titre et unanimes n’ont pas pu être corroborées ; elles ne changent aucun compte de votes contre ou d’abstentions.
-Les deux votes contre du 17 mai 2021.
-Parmi les sources consultables aujourd’hui, ils ne figurent que dans le jeu SWP, sans titre ni objet, chacun avec la France seule contre.
-Ils portent des identifiants de procédure de vote des fichiers ouverts du Conseil, que celui-ci ne publie plus.
-Le coauteur du jeu, Paul Bochtler, nous en a précisé la provenance le 23 novembre 2026 : le service de données liées du Conseil, aujourd’hui hors ligne, rendait ces deux procédures, numérotées 4637 et 4782, à chacun des téléchargements de la SWP, de décembre 2022 à juillet 2023, avec un résultat, une date et la position de chaque État, mais sans document lié, donc sans titre.
-Leur présence dans les données ouvertes historiques du Conseil est donc établie ; qu’elles correspondent à deux votes distincts ne l’est pas : elles portent la même date et la même répartition des votes, et la seconde n’a aucune métadonnée, si bien qu’elle peut être un doublon de la première.
-Le récapitulatif mensuel des actes du Conseil pour mai 2021 (document ST 8962/21, publié le 28 juin 2021) ne mentionne aucune réunion du Conseil ce jour-là ; il n’y porte qu’un acte, une décision de politique étrangère et de sécurité commune adoptée par procédure écrite, hors du champ des actes législatifs, et aucune procédure écrite législative dans le mois.
-La recherche des votes du Conseil, lue le 12 octobre 2026, rend des votes le 10 mai, puis le 26 mai 2021, et aucun entre les deux ; le registre des documents du Conseil ne contient aucun résultat de vote la semaine du 17 mai 2021, alors qu’il contient ceux de la semaine précédente.
-Faute d’avoir pu les corroborer, le compte publié ne les intègre pas.
+Le jeu constitué par l’Institut allemand pour les affaires internationales et de sécurité (SWP) à partir des données du Conseil, du 22 décembre 2009 au 28 mars 2023, a été rapproché du relevé acte par acte, puis État par État : les comptes de votes contre et d’abstentions de 23 États sur 28 sont identiques dans les deux sources, et les écarts des autres s’expliquent par les différences décrites ci-dessous, que détaille le fichier de données.
+Un acte voté le 28 mars 2023 manque au jeu SWP, pourtant arrêté deux semaines plus tard.
+Deux autres entrées du jeu SWP, sans titre et adoptées à l’unanimité, n’ont pas pu être corroborées ; elles ne changent aucun compte de votes contre ou d’abstentions.
+Les deux entrées du 17 mai 2021.
+Parmi les sources consultables aujourd’hui, elles ne figurent que dans le jeu SWP, sans titre ni objet, chacune avec la France seule contre.
+Elles portent des identifiants de procédure de vote des fichiers ouverts du Conseil, 4637 et 4782, que celui-ci ne publie plus.
+Qu’elles correspondent à deux votes distincts n’est pas établi : elles portent la même date et la même répartition des votes, et la seconde n’a aucune métadonnée, si bien qu’elle peut être un doublon de la première.
+Le récapitulatif mensuel des actes du Conseil pour mai 2021 (document ST 8962/21, publié le 28 juin 2021) ne mentionne aucune réunion du Conseil ce jour-là ; pour ce jour, il ne porte qu’un acte, une décision de politique étrangère et de sécurité commune adoptée par procédure écrite, hors du champ des actes législatifs, et il ne signale aucune procédure écrite législative dans le mois.
+La recherche des votes du Conseil, consultée le 12 octobre 2026, rend des votes le 10 mai, puis le 26 mai 2021, et aucun entre les deux ; le registre des documents du Conseil ne contient aucun résultat de vote la semaine du 17 mai 2021, alors qu’il contient ceux de la semaine précédente.
+Faute de corroboration, le compte publié ne les intègre pas.
 Quel acte elles concernaient, et s’il s’agit d’une erreur de saisie, d’un doublon ou d’un vote jamais publié, aucune des pièces lues ne permet de le dire.
 Les cinq actes.
 Pour chacun, la note « résultat de vote » du Conseil et l’acte publié au Journal officiel, en français et en anglais, ont été archivés le 12 octobre 2026.
-Le décompte est lu dans l’annexe de la note et sur la page de recherche du Conseil ; le script vérifie dans les pièces archivées la procédure, la date du vote et, dans l’acte, son numéro, sa date et la mention de la décision du Conseil à la date du vote.
-Les trois votes couverts par le jeu SWP, jusqu’au 28 mars 2023, y ont le même décompte, que le script recalcule depuis ce jeu ; les deux suivants sont documentés à la source, sans second jeu : le script relit, État par État, la composition de chacun dans l’annexe archivée de la note du Conseil.
+Le décompte est lu dans l’annexe de la note et sur la page de recherche du Conseil ; le script qui produit les chiffres et les contrôles de la page (voir « Sources ») vérifie dans les pièces archivées la procédure, la date du vote et, dans l’acte, son numéro, sa date et la mention de la décision du Conseil à cette date.
+Les trois votes couverts par le jeu SWP, jusqu’au 28 mars 2023, y ont le même décompte, que le script recalcule depuis ce jeu ; les deux suivants sont documentés à la source, sans second jeu : le script relit, pour chacun, le vote de chaque État dans l’annexe archivée de la note du Conseil.
 Deux de ces votes, antérieurs au 1er novembre 2014, ont été comptés en voix pondérées.
 Ce que le producteur du second jeu écrivait déjà.
-Deux chercheurs de la SWP, dont le coauteur du jeu, écrivaient en décembre 2021, dans un document de travail : « France has only been outvoted once and abstained twice in all public votes since 2010 ».
+Deux chercheurs de la SWP, dont l’un des deux auteurs du jeu, écrivaient en décembre 2021, dans un document de travail : « France has only been outvoted once and abstained twice in all public votes since 2010 ».
 Notre relevé compte, de 2010 à 2021, un vote contre et deux abstentions de la France : le même compte, qui ne comprend donc pas les deux votes contre du 17 mai 2021 que porte le jeu de données.
-En avril 2024, le même institut écrit, pour 2010 à septembre 2023 : « France, which was only outvoted five times in the entire observation period ».
+En avril 2024, le même institut écrivait, pour la période de 2010 à septembre 2023 : « France, which was only outvoted five times in the entire observation period ».
 Notre relevé compte trois votes contre ou abstentions sur cette période.
-Si « outvoted » compte aussi, en 2024, les abstentions, ce que la phrase de 2021 ne faisait pas, l’écart numérique est de deux occurrences, comme les deux fiches litigieuses du 17 mai 2021.
-Faute de liste nominative des cinq votes retenus dans l’analyse de 2024, cette concordance ne permet pas d’établir qu’il s’agit des mêmes actes.
-Pourquoi un État peut-il voter oui à un texte qu’il voulait différent ?
+Si « outvoted » compte aussi, en 2024, les abstentions, ce que la phrase de 2021 ne faisait pas, l’écart numérique est de deux occurrences, soit autant que les deux entrées litigieuses du 17 mai 2021.
+Faute de liste nominative des cinq votes retenus dans l’analyse de 2024, cette concordance ne permet pas d’établir qu’il s’agisse des mêmes actes.
+La France a presque toujours voté pour au Conseil : a-t-elle obtenu ce qu’elle voulait ?
 Le vote final n’enregistre que la dernière étape d’une séquence.
 D’abord, chaque gouvernement arrive avec une position : ce qu’il demande, ce qu’il refuse.
 Ensuite, le texte se négocie.
 La Commission peut modifier sa proposition tant que le Conseil n’a pas statué, le Parlement européen arrête ses propres positions et, du côté des gouvernements, « Un comité des représentants permanents des gouvernements des États membres est responsable de la préparation des travaux du Conseil » (TUE, art.
 16, § 7).
-Puis un texte final est mis aux voix, qui peut s’écarter de ce que chaque État demandait au départ.
-Enfin, chaque État vote pour, contre, s’abstient ou ne participe pas.
-Un « oui » à cette dernière étape est compatible avec les trois histoires du début : l’État a obtenu l’essentiel de ce qu’il demandait, il a contribué à un compromis sans tout obtenir, ou il s’est rallié à un texte qu’il aurait voulu autre.
+Puis un texte final, qui peut s’écarter de ce que chaque État demandait au départ, est mis aux voix.
+Enfin, chaque État vote pour ou contre, s’abstient ou ne participe pas.
+Un « oui » à cette dernière étape est compatible avec trois histoires : l’État a obtenu l’essentiel de ce qu’il demandait, il a contribué à un compromis sans tout obtenir, ou il s’est rallié à un texte qu’il aurait voulu autre.
 Le décompte ne permet pas de les départager.
 Il faudrait, pour cela, des sources sur la négociation elle-même, acte par acte, que le relevé des votes ne contient pas.
 Le vote final est une observation, non l’historique des préférences et des concessions.
+Ce que la recherche ajoute.
+Le vote final permet de dire que le gouvernement français a accepté le texte soumis au Conseil ; il ne révèle ni ce que ce gouvernement demandait au départ, ni ce qu’il a dû abandonner en chemin.
+Dans le relevé de cette page, l’Allemagne a voté contre 33 fois et la France 2 fois.
+Sur un autre terrain, celui des réformes de la zone euro de 2010 à 2015, Degner et Leuffen trouvent pour la France et l’Allemagne des distances moyennes voisines entre positions initiales et accords obtenus, et l’étude de Lundgren et ses coauteurs les range parmi les cinq États les moins favorisés par l’issue de ces réformes.
+Un vote final et la distance entre une position initiale et un accord ne mesurent pas la même chose, même lorsqu’ils portent sur une même réforme.
+Pour juger du succès d’un gouvernement dans une négociation, il faut comparer ce qu’il demandait avec ce qu’il a obtenu : compter ses refus ne suffit pas.
+Le ralliement d’un gouvernement à un texte qu’il désapprouvait est documenté au Conseil ; aucun des travaux lus ne mesure sa fréquence parmi les votes de la France.
+Confrontation à la recherche : votes et négociations
+Mesuré ici.
+Les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026 : la France a voté contre deux fois et s’est abstenue trois fois.
+Ses positions de départ et ce qu’elle a obtenu ne le sont pas.
+Cohérent avec.
+De 2010 à 2021, sur 1 154 votes, la France a voté contre une fois et s’est abstenue deux fois : le taux de contestation le plus bas des vingt-huit États ; celui de l’Allemagne est de 4,85 % (Pourebrahimi, tableau 3.10, dont les nombres concordent avec ceux de cette page).
+Sur les votes de 1998 à 2004, Hayes-Renshaw, van Aken et Wallace voyaient déjà deux explications possibles : ou bien la France obtient que ses intérêts soient pris en compte, ou bien sa culture politique la porte à « apparaître, au stade final de la décision, du côté de la majorité » (notre traduction).
+Mis en danger par.
+Les travaux suivants, qui contestent la première explication si on la tient pour générale.
+Dans la réforme de la zone euro, de 2010 à 2015, la France, l’Allemagne et l’Italie figurent parmi les cinq États pour lesquels l’issue s’écarte le plus de la position de départ (Lundgren et coauteurs) ; sur ces réformes, la distance moyenne de la France à l’issue est voisine de celle de l’Allemagne, 43,6 contre 47 sur une échelle de 100 (Degner et Leuffen) ; ces travaux sur les réformes de la zone euro ne valent pas deux confirmations indépendantes sur les votes législatifs, et une proximité de moyennes ne démontre aucune équivalence.
+Le vote final tait par ailleurs une partie des désaccords : sur les textes débattus en public par les ministres des finances de 2010 à 2015, parmi les gouvernements qui avaient surtout exprimé leur désaccord, 18 % seulement ont ensuite voté contre ou se sont abstenus (Wratil et Hobolt) ; de 2004 à 2016, au moins un État a joint une déclaration formelle à 26,89 % des actes législatifs, et au moins un a voté contre sur 12,72 % d’entre eux (Hagemann, Bailer et Herzog).
+Stéphanie Novak, qui a interrogé les délégations, décrit une « norme ancienne et bien implantée de ralliement des perdants ».
+Le ralliement est donc documenté au Conseil.
+Non établi.
+Ce que la France a obtenu après 2015 : aucune des études lues ne le mesure.
+Laquelle des lectures vaut pour chacun des textes du relevé, et si la France joint des déclarations à ses votes favorables.
+Références lues
+Pourebrahimi Andouhjerdi, A., Essays on legislative decision-making in the European Union, thèse de doctorat, université de Leiden, 2025, hdl 1887/4175838.
+Hayes-Renshaw, F., van Aken, W. et Wallace, H., « When and Why the Council of Ministers of the EU Votes Explicitly », Institut universitaire européen, document de travail RSCAS 2005/25 (publié dans le Journal of Common Market Studies, 44(1), 2006).
+Lundgren, M., Bailer, S., Dellmuth, L., Tallberg, J. et Târlea, S., « Bargaining success in the reform of the Eurozone », European Union Politics, 20(1), 2019, manuscrit accepté.
+Degner, H. et Leuffen, D., « Franco-German cooperation and the rescuing of the Eurozone », European Union Politics, 20(1), 2019.
+Wratil, C. et Hobolt, S., « Public deliberations in the Council of the European Union: Introducing and validating DICEU », European Union Politics, 20(3), 2019.
+Hagemann, S., Bailer, S. et Herzog, A., « Signals to Their Parliaments?
+Governments’ Use of Votes and Policy Statements in the EU Council », Journal of Common Market Studies, 57(3), 2019, manuscrit accepté.
+Novak, S., « L’opacité du consensus.
+La prise de décision au Conseil de l’Union européenne », La Vie des idées, 26 juin 2009.
+Revue de littérature vérifiée le 12 décembre 2026 : chaque référence a été lue dans la version indiquée, aux sections qui fondent ce qui en est dit.
 La France transpose-t-elle les directives à temps ?
-Après le vote, la France doit appliquer ce qui a été adopté, qu’elle l’ait voté ou non.
+Déficit de transposition des directives du marché unique, France et moyenne de l’Union, édition par édition (Commission européenne, tableaux d’affichage ; série reconstituée par l’auteur).
+Selon le tableau d’affichage de la Commission, au 30 novembre 2025, 1,1 % des directives du marché unique arrivées à échéance n’avaient pas été notifiées comme entièrement transposées par la France, autant qu’en moyenne dans l’Union et au-dessus de l’objectif de 1 % fixé par le Conseil européen ; sur la série que l’auteur a reconstituée à partir de 24 éditions, la France n’avait plus atteint ni dépassé cette moyenne depuis l’édition de décembre 2015, et elle était en dessous dans 17 des 23 éditions comparées depuis mai 2009.
+Après le vote, la France doit appliquer les actes qui la lient, même si elle a voté contre.
 Pour une directive, le traité dit : « La directive lie tout État membre destinataire quant au résultat à atteindre, tout en laissant aux instances nationales la compétence quant à la forme et aux moyens » (TFUE, art.
 288) ; chaque directive fixe la date avant laquelle la transposer.
-La Commission mesure chaque année, dans son tableau d’affichage du marché unique, la part des directives du marché unique qui ne sont pas transposées à temps : c’est le déficit de transposition.
+La Commission mesure chaque année, dans son tableau d’affichage du marché unique, la part des directives de ce marché qui ne sont pas transposées à temps : c’est le déficit de transposition.
 Au 30 novembre 2025, ce déficit était de 1,1 % en France, la même valeur que la moyenne de l’Union.
-Cela représente 11 directives sur 1 022.
+Cela représente 11 directives sur 1 022 : celles dont la Commission n’avait pas reçu la notification complète au 5 décembre 2025, pour les directives arrivées à échéance au plus tard le 30 novembre 2025 ; c’est un indicateur de notification, distinct du déficit de conformité, présenté ci-dessous.
+Cet indicateur ne dit ni combien de directives ont connu un retard depuis résorbé, ni si leur transposition est juridiquement correcte.
 La Commission compte aussi les directives qu’elle tient pour mal transposées, d’après ses procédures d’infraction : c’est le déficit de conformité, de 1,5 % pour la France.
 La moyenne de l’Union est de 1,1 %.
 Une procédure engagée n’est pas un manquement constaté par la Cour.
 La Commission range la France parmi les neuf États qui cumulent un déficit de transposition élevé et un déficit de conformité élevé.
-Le retard de la France augmente.
-La même édition du tableau d’affichage range la France parmi les États dont le déficit connaît, par rapport à l’édition précédente, une hausse que la Commission qualifie d’inquiétante (« worrying rise » : « France and Hungary (120%) »).
-Elle la range aussi parmi ceux dont la durée moyenne de retard s’allonge le plus (+3,2 mois : la plus forte des hausses que la Commission juge modérées ; seule celle de la Hongrie est plus marquée).
-Comment ces valeurs ont été relevées, et l’objectif fixé
-La Commission ne publie ces valeurs que dans un tableau interactif, sans fichier : elles ont été relevées sur une capture archivée, et les moyennes de l’Union contrôlées par le texte de la Commission.
-Le Conseil européen avait fixé en 2007 un objectif de déficit de transposition de 1 %.
-La Commission l’a ramené à 0,5 % (Acte pour le marché unique de 2011, communication de mars 2023).
+La France perd son avance sur la moyenne européenne.
+Entre l’édition précédente et la dernière, son déficit est passé de 0,5 % à 1,1 %, celui de l’Union de 0,8 % à 1,1 % ; l’écart favorable à la France, de 0,3 point, a disparu.
+La France rejoint donc une moyenne qui s’est elle-même dégradée de 0,3 point, quand son propre déficit augmentait de 0,6 point.
+La même édition du tableau d’affichage cite la France parmi les États dont le déficit connaît, par rapport à l’édition précédente, une hausse que la Commission qualifie d’inquiétante (« worrying rise » : « France and Hungary (120%) »).
+Elle la compte aussi parmi ceux dont la durée moyenne de retard s’allonge le plus (+3,2 mois : la plus forte des hausses que la Commission juge modérées ; seule celle de la Hongrie est plus marquée).
+La série longue situe ce mouvement : sur 23 éditions comparées, la France a été sous la moyenne de l’Union dans 17, à égalité dans 3 et au-dessus dans 3 ; son déficit a varié de 0,1 % (2023) à 1,2 % (2010), et n’a dépassé l’objectif de 1 % que dans 3 éditions.
+Cette série situe la France par rapport à la moyenne à chaque date ; elle ne mesure pas une évolution à périmètre constant : l’auteur l’a reconstituée à partir de 24 éditions du tableau d’affichage, entre lesquelles ont changé le nombre de directives suivies, le rythme de publication et la composition de l’Union.
+Relevé des valeurs et objectif fixé
+La Commission ne publie la dernière édition que dans un tableau interactif, sans fichier : ses valeurs ont été relevées sur une capture archivée, et les moyennes de l’Union contrôlées sur le texte de la Commission.
+La série de la figure a été relevée édition par édition dans les tableaux d’affichage de la Commission (documents de 2009 à 2020, pages conservées par l’archive web de l’Union pour 2021 à 2025) ; chaque valeur a été rapprochée de celle que rappelle l’édition suivante, quand elle existe ; la valeur de la France manque pour novembre 2011, faute d’édition retrouvée.
+Le Conseil européen a fixé en 2007 un objectif de déficit de transposition de 1 %.
+La Commission a proposé de le ramener à 0,5 % (Acte pour le marché unique de 2011, communication de mars 2023), mais ses tableaux d’affichage continuent de mesurer les États par rapport à l’objectif de 1 %.
 Les indicateurs de transposition de la France
 Indicateur, au 30 novembre 2025
 France
@@ -538,23 +590,26 @@ Un retard peut ouvrir une procédure en manquement : la Commission, après avoir
 Lorsque l’État n’a pas communiqué ses mesures de transposition d’une directive adoptée selon une procédure législative, la Cour peut, dès qu’elle constate le manquement, lui infliger une somme forfaitaire ou une astreinte, dans la limite du montant indiqué par la Commission (art.
 260, § 3).
 Avant d’évaluer une promesse européenne, que faut-il vérifier ?
-Une promesse de campagne qui touche à l’Europe se lit avec cinq questions, dans cet ordre.
+Une promesse de campagne qui touche à l’Europe s’examine en cinq questions, dans cet ordre.
 La matière a-t-elle été attribuée à l’Union ?
-Sinon, la France décide seule, dans le respect des règles communes ; si la compétence est partagée, la marge dépend de ce que l’Union a déjà adopté.
+Sinon, ou si l’Union n’y fait qu’appuyer, coordonner ou compléter l’action des États, la France décide seule, dans le respect des règles communes ; si la compétence est partagée, la marge dépend de ce que l’Union a déjà adopté.
 Qui doit proposer ?
-En règle la Commission : la France peut demander une proposition, par le Conseil ou avec d’autres États, non la déposer seule.
-Quelle règle de vote fixe la base juridique ?
-À la majorité qualifiée, la France peut être mise en minorité ; à l’unanimité, son vote contre peut bloquer, son abstention non.
+En règle générale, la Commission : la France peut demander une proposition, par le Conseil ou avec d’autres États, mais non la déposer seule.
+Quelle règle de vote la base juridique fixe-t-elle ?
+À la majorité qualifiée, la France peut être mise en minorité ; à l’unanimité, son vote contre suffit à bloquer, son abstention non.
 Que devra faire la France après l’adoption ?
 Appliquer un règlement, transposer une directive avant la date fixée, sous le contrôle de la Commission et de la Cour.
 Que montrera le vote final ?
 La position de la France au dernier moment, non ce qu’elle a obtenu en chemin.
-Ce que cette page ne dit pas
-Elle ne dit pas si l’Union décide trop ou trop peu, ni si la France y pèse beaucoup ou peu : aucune des mesures présentées ne le mesure.
-Elle ne rapporte pas les votes contre et les abstentions au nombre de votes auxquels chaque État pouvait prendre part ; une telle normalisation demanderait de construire ces dénominateurs, et ne dirait toujours rien de l’influence.
-Elle ne compte ni les actes de la Commission, ni les décisions de la Banque centrale européenne, ni les arrêts de la Cour de justice, ni les votes du Conseil sur des actes non législatifs, comme les décisions relatives à la signature d’un accord commercial : les décisions de janvier 2026 sur la signature de l’accord entre l’Union et le Mercosur, adoptées par procédure écrite, sont hors du relevé, quel qu’ait été le vote de chaque État.
-Elle lit les traités en vigueur, sans jurisprudence.
-Les votes sont arrêtés au 1er octobre 2026, la transposition au 30 novembre 2025.
+Synthèse
+Ce qu’il faut retenir
+Dire « je changerai la règle européenne » laisse une question en suspens : qui devra dire oui ?
+Dans les matières que les traités n’ont pas confiées à l’Union, et dans celles où l’Union ne fait qu’appuyer l’action des États, comme l’éducation, la France décide seule, dans le respect du droit de l’Union.
+Ailleurs, la Commission propose en règle générale ; le Conseil, où la France siège avec les autres gouvernements, statue et, dans la procédure législative ordinaire, adopte le texte avec le Parlement européen.
+Dans les votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois, s’est abstenue trois fois et a voté pour dans tous les autres cas : ses gouvernements ont approuvé presque tous les textes, et ce qu’ils ont obtenu se lit dans la négociation, non dans le vote.
+À celui qui promet de bloquer un texte européen, demandons si le refus de la France suffit et, dans le cas contraire, sur quels alliés il compte.
+À celui qui promet de le remplacer, demandons qui proposera le nouveau texte et quelle majorité l’adoptera.
+Empêcher une décision et en faire adopter une autre sont deux promesses distinctes.
 Changer les règles européennes
 Un président peut-il tenir ses promesses ?
 Ce qu’il peut vraiment décider — et ce qui lui échappe
@@ -566,19 +621,38 @@ Exemplaire numérique de consultation offert, sans contrepartie, dans la limite 
 Votre exemplaire, disponible immédiatement →
 Version papier : 19,90 € · Kindle : 9,99 €
 Sommaire, extraits et recensions →
+Ce que cette page ne dit pas
+Si l’Union décide trop ou trop peu, et si la France y pèse beaucoup ou peu : aucun des indicateurs présentés ne permet d’en juger.
+L’influence de chaque État : la page ne rapporte pas les votes contre et les abstentions au nombre de votes auxquels chaque État pouvait prendre part ; une telle normalisation demanderait de construire ces dénominateurs, et ne dirait toujours rien de l’influence.
+Les coalitions : le calcul de la minorité de blocage dit ce qu’exige la règle, non quelles coalitions se forment.
+Les autres décisions de l’Union : la page ne compte ni les actes de la Commission, ni les décisions de la Banque centrale européenne, ni les arrêts de la Cour de justice, ni les votes du Conseil sur des actes non législatifs, comme ceux qui portent sur la signature d’un accord commercial.
+Ainsi, les décisions de janvier 2026 sur la signature de l’accord entre l’Union et le Mercosur, adoptées par procédure écrite, sont hors du relevé, quel qu’ait été le vote de chaque État.
+La jurisprudence : la page lit les traités en vigueur, sans la jurisprudence de la Cour qui les interprète.
+Les dates : les votes sont arrêtés au 11 décembre 2026 et la transposition au 30 novembre 2025 ; la population est celle que le Conseil retient pour 2026.
 Questions fréquentes
 La France peut-elle bloquer une loi européenne ?
 Cela dépend de la règle de vote que le traité fixe pour la matière.
-À la majorité qualifiée, la règle la plus fréquente, aucun État ne bloque seul : en règle générale, une minorité de blocage doit réunir au moins quatre membres du Conseil, et quand, en application des traités, certains États ne prennent pas part au vote, elle se calcule sur les seuls États participants (article 238, paragraphe 3, du TFUE).
+À la majorité qualifiée, la règle la plus fréquente, aucun État ne bloque seul : en principe, une minorité de blocage doit réunir au moins quatre membres du Conseil, et quand, en application des traités, certains États ne prennent pas part au vote, elle se calcule sur les seuls États participants (article 238, paragraphe 3, du TFUE).
 Là où le traité exige l’unanimité, par exemple pour la fiscalité indirecte (article 113 du TFUE) ou le cadre financier pluriannuel (article 312), un seul vote contre suffit à empêcher l’adoption ; une abstention, non.
+Que peut décider la France sans l’Union européenne ?
+Tout ce que les traités n’ont pas attribué à l’Union appartient aux États (traité sur l’Union européenne, art.
+4 et 5) : le traité nomme lui-même la sécurité nationale, qui reste de la seule responsabilité de chaque État.
+Dans la santé, l’industrie, la culture, le tourisme, l’éducation, la protection civile et la coopération administrative, la loi demeure nationale et l’Union ne fait qu’appuyer, coordonner ou compléter l’action des États (TFUE, art.
+6), sans exclure d’autres compétences de l’Union dans le même secteur, comme les normes de qualité et de sécurité des médicaments (art.
+168, § 4).
+Dans tous les cas, la France décide dans le respect du droit de l’Union : elle ne peut pas, par exemple, dans le domaine d’application des traités, discriminer en raison de la nationalité.
 Combien de fois la France a-t-elle voté contre une loi européenne ?
-Sur les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre deux fois et s’est abstenue trois fois.
+Dans les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s’est abstenue trois fois.
 Les textes contre lesquels elle a voté ont été adoptés à la majorité qualifiée.
-Sur le même relevé, l’Allemagne a voté contre 32 fois et les Pays-Bas 41 fois ; ces comptes bruts ne mesurent pas l’influence d’un État.
+Sur le même relevé, l’Allemagne a voté contre 33 fois et les Pays-Bas 41 fois ; ces comptes bruts ne mesurent pas l’influence d’un État.
+Un vote pour de la France veut-il dire qu’elle a obtenu ce qu’elle voulait ?
+Pas nécessairement.
+Le vote final enregistre la position de la France au dernier moment, après une négociation qu’il ne montre pas : un vote pour est compatible avec un texte qui lui donne l’essentiel de ce qu’elle demandait, avec un compromis où elle a cédé sur certains points, ou avec un ralliement à un texte qu’elle aurait voulu autre.
+Le décompte des votes ne permet pas de départager ces lectures ; il faudrait des sources sur la négociation, acte par acte.
 La France transpose-t-elle les directives européennes à temps ?
-Selon le tableau d’affichage du marché unique de la Commission, au 30 novembre 2025, 1,1 % des directives du marché unique dont l’échéance était passée n’étaient pas transposées en France, comme en moyenne dans l’Union.
-La Commission vise 0,5 %.
-Les directives qu’elle tient pour mal transposées, d’après ses procédures d’infraction, représentaient 1,5 % pour la France.
+Selon le tableau d’affichage du marché unique de la Commission, au 30 novembre 2025, 1,1 % des directives de ce marché dont l’échéance était passée n’avaient pas été notifiées comme entièrement transposées par la France, comme en moyenne dans l’Union.
+L’objectif fixé par le Conseil européen en 2007 est de 1 % ; la Commission a proposé de le ramener à 0,5 %.
+Les directives qu’elle tenait pour mal transposées, d’après ses procédures d’infraction, représentaient 1,5 % pour la France.
 La moyenne de l’Union était de 1,1 %.
 Selon la même édition, le déficit de la France a augmenté de 120 % par rapport à l’édition précédente.
 Sources
@@ -586,37 +660,63 @@ Traité sur l’Union européenne, version consolidée, Journal officiel de l’
 4, 5, 15, 16 et 17.
 Traité sur le fonctionnement de l’Union européenne, même Journal officiel, art.
 2 à 6, 18, 76, 238, 241, 258 à 260, 288, 293 et 294, ensemble du traité pour les bases juridiques ; protocole n° 36 sur les dispositions transitoires.
-Conseil de l’Union européenne, recherche des résultats de vote sur les actes législatifs (relevé du 6 octobre 2026) ; notes « résultat de vote » du registre public des documents, liées aux cinq actes du tableau ; récapitulatif mensuel des actes du Conseil, mai 2021 (ST 8962/21, 28 juin 2021) ; Secrétariat général du Conseil, Guide to the ordinary legislative procedure, 2010, annexe III (doi 10.2860/74684).
+Conseil de l’Union européenne, recherche des résultats de vote sur les actes législatifs (relevé du 12 décembre 2026) ; notes « résultat de vote » du registre public des documents, liées aux cinq actes du tableau ; récapitulatif mensuel des actes du Conseil, mai 2021 (ST 8962/21, 28 juin 2021) ; Secrétariat général du Conseil, Guide to the ordinary legislative procedure, 2010, annexe III (doi 10.2860/74684).
+Conseil de l’Union européenne, décision (UE, Euratom) 2025/2427 du 17 novembre 2025 modifiant son règlement intérieur, annexe III (population de chaque État membre pour la majorité qualifiée, applicable en 2026), Journal officiel de l’Union européenne, série L, 27 novembre 2025 (EUR-Lex, CELEX 32025D2427).
 Journal officiel de l’Union européenne (EUR-Lex), les cinq actes du tableau, liés ligne par ligne.
 Ondarza, Nicolai von et Bochtler, Paul, Public Voting Data of the Council of the EU, version 2.0.0, SWP, 2023, doi 10.7802/2560, licence CC BY 4.0.
 Commission européenne, tableau d’affichage du marché unique et de la compétitivité, transposition, édition arrêtée au 30 novembre 2025.
-Les chiffres, les contrôles et la figure sont produits par un script unique.
-Il relit le traité archivé, où chaque citation est retrouvée mot pour mot, le jeu SWP et les pièces archivées des cinq actes.
-Les comptes de votes par État, relevés dans le navigateur, et le décompte de chaque acte, lu dans l’annexe de la note du Conseil, sont transcrits dans le script, qui s’arrête si le recalcul depuis le jeu SWP les contredit sur la période commune ; les votes postérieurs à mars 2023 n’ont pas de second jeu.
-Pour les deux votes contre du jeu SWP que le compte écarte, le script relit le récapitulatif archivé des actes du Conseil de mai 2021 et vérifie que le jeu SWP ne porte qu’eux entre les deux votes qui les encadrent dans la recherche du Conseil, transcrits.
-Les indicateurs de transposition sont transcrits d’une capture, et leurs moyennes de l’Union contrôlées par le texte de la Commission.
+Les chiffres, les contrôles et les figures sont produits par un script unique.
+Il relit les traités archivés, où il retrouve chaque citation mot pour mot, puis le jeu SWP et les pièces archivées des cinq actes.
+Les comptes de votes par État, relevés dans le navigateur, et le décompte de chaque acte, lu dans l’annexe de la note du Conseil, sont transcrits dans le script, qui s’arrête si le recalcul depuis le jeu SWP les contredit sur la période commune, hors des écarts expliqués dans le fichier de données ; les votes postérieurs à mars 2023 n’ont pas de second jeu.
+Pour les deux votes contre du jeu SWP que le compte écarte, le script relit le récapitulatif archivé des actes du Conseil de mai 2021 et vérifie qu’entre les deux votes qui les encadrent dans la recherche du Conseil (votes transcrits dans le script), le jeu SWP ne contient aucune autre entrée.
+La population de chaque État est lue par le script dans la décision archivée du Conseil, et le script s’arrête si les parts qu’il en calcule ne redonnent pas, à l’arrondi près, celles que publie la décision ; le calcul de la minorité de blocage est de l’auteur.
+Les indicateurs de transposition sont transcrits d’une capture, et leurs moyennes de l’Union contrôlées sur le texte de la Commission.
 Télécharger les données (licence CC BY 4.0) : CSV, en format long ; JSON, avec les bases juridiques, les écarts expliqués, les cinq actes et le compte rendu des contrôles.
-Ce jeu est aussi archivé sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent : doi:10.5281/zenodo.23212664, identifiant commun à toutes les versions, qui mène à la plus récente, celle du 12 octobre 2026 ; les corrections apportées depuis n’y figurent pas encore.
+Ce jeu est aussi archivé sur Zenodo, avec les six autres jeux de la même série et leur note de méthode, sous un identifiant permanent : doi:10.5281/zenodo.23212664, identifiant commun à toutes les versions, qui mène à la plus récente, celle du 12 octobre 2026 ; les corrections apportées depuis n’y figurent pas encore.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Nombre brut de votes contre et d’abstentions — durées et champs de participation différents
-Sur les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; elle a voté pour dans tous les autres cas.
+Sur les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; elle a voté pour dans tous les autres cas.
 Précaution d’interprétation.
 Comptes bruts, pas un classement d’influence : Royaume-Uni jusqu’à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l’Irlande ne participent pas à certains actes.
-Conseil de l’UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
+Conseil de l’UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
+Télécharger en PNG
+SVG
+Minorité de blocage au Conseil en 2026 : part de la population et nombre d’États
+Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour.
+En 2026, la France seule (15,18 % de la population de l’Union prise en compte au Conseil) ne bloque pas un texte, ni avec l’Allemagne (33,65 %) ; avec l’Allemagne et l’Italie (46,84 %), la population dépasse le seuil de 35 %, mais il manque un quatrième État ; une fois ajouté l’État le moins peuplé, Malte (46,96 %, quatre États), le groupe bloque.
+La France et les trois États les moins peuplés (Malte, Luxembourg, Chypre), qui réunissent ensemble 15,67 %, ne bloquent pas : population insuffisante.
+Précaution d’interprétation.
+Les quatre premières lignes s’additionnent ; la dernière teste une autre coalition.
+Règle générale (TUE, art.
+16, § 4) : un texte est adopté avec au moins 15 États sur 27 représentant au moins 65 % de la population ; il est bloqué si au moins 4 États qui ne votent pas pour réunissent plus de 35 % de la population, ou si au moins 13 États, quelle que soit leur population, ne votent pas pour.
+Une abstention compte comme un vote qui ne soutient pas le texte.
+Quand des États ne prennent pas part au vote, le calcul se fait sur les seuls participants (TFUE, art.
+238, § 3) ; quand le Conseil ne statue ni sur proposition de la Commission ni sur celle du haut représentant, il faut 72 % des membres et 65 % de la population.
+Population fixée chaque année par le Conseil d’après Eurostat.
+Conseil de l’UE, décision (UE, Euratom) 2025/2427 du 17 novembre 2025, annexe III ; calcul de l’auteur, en habitants
+Télécharger en PNG
+SVG
+Déficit de transposition des directives du marché unique, France et moyenne de l’Union
+Par édition du tableau d’affichage de la Commission, de mai 2009 à novembre 2025, le déficit de transposition de la France est sous la moyenne de l’Union dans 17 des 23 éditions comparées, à égalité dans 3 et au-dessus dans 3 ; en novembre 2025, il atteint la moyenne, à 1,1 %, pour la première fois depuis décembre 2015.
+Précaution d’interprétation.
+Série reconstituée par l’auteur à partir de 24 éditions du tableau d’affichage de la Commission.
+Le nombre de directives suivies (environ 1 500 en 2011, environ 1 000 depuis 2016), le rythme et la composition de l’Union ont changé : la série situe la France par rapport à la moyenne à chaque date, elle ne mesure pas une évolution à périmètre constant.
+Aucune donnée pour la France en novembre 2011.
+Commission européenne, tableaux d’affichage du marché intérieur puis du marché unique (24 éditions, 2009-2025) ; compilation de l’auteur
 Télécharger en PNG
 SVG
 Citer cette page
-Lalut, Stéphane (2026). « Que peut décider la France dans l’Union européenne ? » Données TUE et TFUE, Conseil de l’UE, Journal officiel, SWP / GESIS et Commission, relevé du 6 octobre 2026 (votes du Conseil, relevé à cette date ; transposition au 30 novembre 2025). https://stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/
+Lalut, Stéphane (2026). « Que peut décider la France dans l’Union européenne ? » Données TUE et TFUE, Conseil de l’UE, Journal officiel, SWP / GESIS et Commission, relevé du 12 décembre 2026 (votes du Conseil, relevé à cette date ; transposition au 30 novembre 2025). https://stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/
 Copier la citation
 En trois phrases
-Ce que les traités n’ont pas attribué à l’Union reste aux États : la France y décide seule, en respectant les règles communes.
-Là où l’Union est compétente, la Commission propose en règle générale, et le Conseil vote le plus souvent à la majorité qualifiée, parfois à l’unanimité.
-Sur les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre deux fois et s’est abstenue trois fois ; un vote pour ne dit pas ce qu’elle a obtenu ou cédé dans la négociation.
+Dans les matières que les traités n’ont pas confiées à l’Union, et dans celles où l’Union ne fait qu’appuyer l’action des États, comme l’éducation, la France décide seule, en respectant les règles communes.
+Ailleurs, la Commission propose en règle générale, et le Conseil vote le plus souvent à la majorité qualifiée, parfois à l’unanimité ; à la majorité qualifiée, la France ne bloque un texte qu’avec au moins trois autres États.
+Dans les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois, et les deux textes ont été adoptés ; elle s’est abstenue trois fois et a voté pour dans tous les autres cas : ces votes ne disent pas ce qu’elle a obtenu ou cédé dans la négociation.
 Copier le résumé
 Les données
-Les votes contre, abstentions et non-participations de chaque État membre au Conseil, les cinq actes où la France n’a pas voté pour avec leur décompte et leurs références, les bases juridiques du TFUE par règle de décision et les indicateurs de transposition de la France ; le même contenu existe en CSV, en format long, lisible dans un tableur.
+Les votes contre, abstentions et non-participations de chaque État membre au Conseil, les cinq actes où la France n’a pas voté pour, avec leur décompte et leurs références, les bases juridiques du TFUE par règle de décision et les indicateurs de transposition de la France ; le même contenu existe en CSV, en format long, lisible dans un tableur.
 Télécharger en JSON CSV
 Données et graphiques CC BY 4.0 — réutilisation libre, y compris commerciale, en citant la source.
 Texte soumis au droit d’auteur — citation courte libre, reproduction intégrale sur demande.
@@ -629,14 +729,101 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 75 phrase(s)
+Cinq barres, en pourcentage de la population de l'Union retenue par le Conseil pour 2026, à la majorité qualifiée ordinaire, les Vingt-Sept prenant part au vote et tous les autres États votant pour, avec le seuil de 35 % : la France seule, 15,18 %, ne bloque pas ; avec l'Allemagne, 33,65 %, ne bloque pas ; avec l'Italie, 46,84 %, ne bloque pas, faute d'un quatrième État ; avec Malte, 46,96 %, bloque ; la France avec les trois États les moins peuplés (Malte, Luxembourg, Chypre), 15,67 %, ne bloque pas, faute de population.
 Barres horizontales, une par État membre, triées par total : votes contre en foncé, abstentions en clair, avec les deux nombres après chaque barre ; la France, en bleu, est en bas de la liste.
 Les valeurs sont dans le tableau sous la figure.
+Deux courbes, part des directives du marché unique non transposées à temps, par édition du tableau d'affichage de la Commission, de mai 2009 à novembre 2025 : France en bleu, moyenne de l'Union en gris, objectif de 1 % en tirets.
+La France est sous la moyenne dans 17 des 23 éditions comparées ; son déficit va de 0,1 % (2023) à 1,2 % (2010) ; à la dernière édition, la France et la moyenne sont à 1,1 %.
+Aucune donnée pour la France en novembre 2011.
 Couverture — Un président peut-il tenir ses promesses ?
 Nombre brut de votes contre et d'abstentions — durées et champs de participation différents
+Minorité de blocage au Conseil en 2026 : part de la population et nombre d'États
+Déficit de transposition des directives du marché unique, France et moyenne de l'Union
+Minorité de blocage au Conseil en 2026 : part de la population et nombre d'États
+Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour.
+Exemples théoriques, sans prévision d'alliance.
+France
+autres États
+plus de 35 % : minorité de blocage, avec au moins quatre États
+France
+1 État
+France
+ne bloque pas
++ Allemagne
+2 États
+France
+Allemagne
+ne bloque pas
++ Italie
+3 États
+France
+Allemagne
+Italie
+ne bloque pas : trois États seulement
++ Malte
+4 États
+France
+Allemagne
+Italie
+bloque
+France et les trois États
+4 États
+les moins peuplés (Malte, Luxembourg, Chypre)
+France
+ne bloque pas : population insuffisante
+Conseil de l'UE, décision (UE, Euratom) 2025/2427 du 17 novembre 2025, annexe III ; calcul de l'auteur, en habitants
+Les quatre premières lignes s'additionnent ; la dernière teste une autre coalition.
+Règle générale (TUE, art.
+16, § 4) : un texte est adopté avec au moins 15 États sur 27 représentant au moins 65 % de la population ; il est bloqué si au moins 4 États qui ne votent pas pour réunissent plus de 35 % de la population, ou si au moins 13 États, quelle que soit leur population, ne votent pas pour.
+Une abstention compte comme un vote qui ne soutient pas le texte.
+Quand des États ne prennent pas part au vote, le calcul se fait sur les seuls participants (TFUE, art.
+238, § 3) ; quand le Conseil ne statue ni sur proposition de la Commission ni sur celle du haut représentant, il faut 72 % des membres et 65 % de la population.
+Population fixée chaque année par le Conseil d'après Eurostat.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Minorité de blocage au Conseil en 2026 : part de la population et nombre d'États
+Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour.
+Exemples théoriques, sans prévision d'alliance.
+France
+autres États
+plus de 35 % : minorité de blocage, avec au moins quatre États
+France
+France
+1 État
+ne bloque pas
++ Allemagne
+France
+Allemagne
+2 États
+ne bloque pas
++ Italie
+France
+Allemagne
+Italie
+3 États
+ne bloque pas : trois États seulement
++ Malte
+France
+Allemagne
+Italie
+4 États
+bloque
+France et les trois États les moins peuplés
+(Malte, Luxembourg, Chypre)
+France
+4 États
+ne bloque pas : population insuffisante
+Conseil de l'UE, décision (UE, Euratom) 2025/2427 du 17 novembre 2025, annexe III ; calcul de l'auteur, en habitants
+Les quatre premières lignes s'additionnent ; la dernière teste une autre coalition.
+Règle générale (TUE, art.
+16, § 4) : un texte est adopté avec au moins 15 États sur 27 représentant au moins 65 % de la population ; il est bloqué si au moins 4 États qui ne votent pas pour réunissent plus de 35 % de la population, ou si au moins 13 États, quelle que soit leur population, ne votent pas pour.
+Une abstention compte comme un vote qui ne soutient pas le texte.
+Quand des États ne prennent pas part au vote, le calcul se fait sur les seuls participants (TFUE, art.
+238, § 3) ; quand le Conseil ne statue ni sur proposition de la Commission ni sur celle du haut représentant, il faut 72 % des membres et 65 % de la population.
+Population fixée chaque année par le Conseil d'après Eurostat.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/
 Nombre brut de votes contre et d'abstentions — durées et champs de participation différents
 par État membre, votes publics du
-Conseil de l'UE sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026
+Conseil de l'UE sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026
 contre
 abstention
 Royaume-Uni
@@ -651,14 +838,14 @@ Slovaquie
 Belgique
 Suède
 Danemark
-Estonie
 Luxembourg
-Malte
 Espagne
-Finlande
+Estonie
+Malte
 Italie
-Lettonie
+Finlande
 Portugal
+Lettonie
 Slovénie
 Roumanie
 Irlande
@@ -667,11 +854,11 @@ Chypre
 Grèce
 Lituanie
 France
-Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
+Conseil de l'UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
 Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Nombre brut de votes contre et d'abstentions — durées et champs de participation différents
-par État membre, votes publics du Conseil de l'UE sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026
+par État membre, votes publics du Conseil de l'UE sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026
 contre
 abstention
 Royaume-Uni
@@ -686,14 +873,14 @@ Slovaquie
 Belgique
 Suède
 Danemark
-Estonie
 Luxembourg
-Malte
 Espagne
-Finlande
+Estonie
+Malte
 Italie
-Lettonie
+Finlande
 Portugal
+Lettonie
 Slovénie
 Roumanie
 Irlande
@@ -702,7 +889,31 @@ Chypre
 Grèce
 Lituanie
 France
-Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
+Conseil de l'UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023
 Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/
-Par Stéphane Lalut, économiste et chercheur indépendant.
+Déficit de transposition des directives du marché unique,
+France et moyenne de l'Union
+part des directives dont l'échéance est passée et qui ne sont pas transposées, par édition du tableau d'affichage, de mai 2009 à novembre 2025
+France
+moyenne de l'Union
+objectif fixé par le Conseil européen en 2007 : 1 %
+éditions semestrielles, puis annuelles
+Commission européenne, tableaux d'affichage du marché intérieur puis du marché unique (24 éditions, 2009-2025) ; compilation de l'auteur
+Série reconstituée par l'auteur à partir de 24 éditions du tableau d'affichage de la Commission.
+Le nombre de directives suivies (environ 1 500 en 2011, environ 1 000 depuis 2016), le rythme et la composition de l'Union ont changé : la série situe la France par rapport à la moyenne à chaque date, elle ne mesure pas une évolution à périmètre constant.
+Aucune donnée pour la France en novembre 2011.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Déficit de transposition des directives du marché unique, France et moyenne de l'Union
+part des directives dont l'échéance est passée et qui ne sont pas transposées, par édition du tableau d'affichage, de mai 2009 à novembre 2025
+France
+moyenne de l'Union
+éditions semestrielles, puis annuelles
+objectif fixé par le Conseil européen en 2007 : 1 %
+France 1,1 %
+moyenne 1,1 %
+Commission européenne, tableaux d'affichage du marché intérieur puis du marché unique (24 éditions, 2009-2025) ; compilation de l'auteur
+Série reconstituée par l'auteur à partir de 24 éditions du tableau d'affichage de la Commission.
+Le nombre de directives suivies (environ 1 500 en 2011, environ 1 000 depuis 2016), le rythme et la composition de l'Union ont changé : la série situe la France par rapport à la moyenne à chaque date, elle ne mesure pas une évolution à périmètre constant.
+Aucune donnée pour la France en novembre 2011.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/

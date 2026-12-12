@@ -4,19 +4,51 @@
    "id": "votes",
    "fichier": "europe-votes",
    "titre": "Nombre brut de votes contre et d'abstentions — durées et champs de participation différents",
-   "montre": "Sur les votes publics du Conseil de l'Union européenne sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre deux fois et s'est abstenue trois fois ; elle a voté pour dans tous les autres cas.",
-   "source": "Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023",
+   "montre": "Sur les votes publics du Conseil de l'Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s'est abstenue trois fois ; elle a voté pour dans tous les autres cas.",
+   "source": "Conseil de l'UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi 10.7802/2560, du 22 décembre 2009 au 28 mars 2023",
    "precaution": "Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion (2013) ; le Danemark et l'Irlande ne participent pas à certains actes."
+  },
+  {
+   "id": "blocage",
+   "fichier": "europe-blocage",
+   "titre": "Minorité de blocage au Conseil en 2026 : part de la population et nombre d'États",
+   "montre": "Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour. En 2026, la France seule (15,18 % de la population de l'Union prise en compte au Conseil) ne bloque pas un texte, ni avec l'Allemagne (33,65 %) ; avec l'Allemagne et l'Italie (46,84 %), la population dépasse le seuil de 35 %, mais il manque un quatrième État ; une fois ajouté l'État le moins peuplé, Malte (46,96 %, quatre États), le groupe bloque. La France et les trois États les moins peuplés (Malte, Luxembourg, Chypre), qui réunissent ensemble 15,67 %, ne bloquent pas : population insuffisante.",
+   "source": "Conseil de l'UE, décision (UE, Euratom) 2025/2427 du 17 novembre 2025, annexe III ; calcul de l'auteur, en habitants",
+   "precaution": "Les quatre premières lignes s'additionnent ; la dernière teste une autre coalition. Règle générale (TUE, art. 16, § 4) : un texte est adopté avec au moins 15 États sur 27 représentant au moins 65 % de la population ; il est bloqué si au moins 4 États qui ne votent pas pour réunissent plus de 35 % de la population, ou si au moins 13 États, quelle que soit leur population, ne votent pas pour. Une abstention compte comme un vote qui ne soutient pas le texte. Quand des États ne prennent pas part au vote, le calcul se fait sur les seuls participants (TFUE, art. 238, § 3) ; quand le Conseil ne statue ni sur proposition de la Commission ni sur celle du haut représentant, il faut 72 % des membres et 65 % de la population. Population fixée chaque année par le Conseil d'après Eurostat."
+  },
+  {
+   "id": "transposition",
+   "fichier": "europe-transposition",
+   "titre": "Déficit de transposition des directives du marché unique, France et moyenne de l'Union",
+   "montre": "Par édition du tableau d'affichage de la Commission, de mai 2009 à novembre 2025, le déficit de transposition de la France est sous la moyenne de l'Union dans 17 des 23 éditions comparées, à égalité dans 3 et au-dessus dans 3 ; en novembre 2025, il atteint la moyenne, à 1,1 %, pour la première fois depuis décembre 2015.",
+   "source": "Commission européenne, tableaux d'affichage du marché intérieur puis du marché unique (24 éditions, 2009-2025) ; compilation de l'auteur",
+   "precaution": "Série reconstituée par l'auteur à partir de 24 éditions du tableau d'affichage de la Commission. Le nombre de directives suivies (environ 1 500 en 2011, environ 1 000 depuis 2016), le rythme et la composition de l'Union ont changé : la série situe la France par rapport à la moyenne à chaque date, elle ne mesure pas une évolution à périmètre constant. Aucune donnée pour la France en novembre 2011."
   }
  ],
  "en": [
   {
    "id": "votes",
    "fichier": "europe-votes-en",
-   "titre": "Raw number of votes against and abstentions — different lengths of membership and fields of participation",
-   "montre": "In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times; it voted in favour in every other case.",
-   "source": "Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023",
+   "titre": "Raw number of votes against and abstentions — different lengths of membership and scopes of participation",
+   "montre": "In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 11 December 2026, France voted against twice and abstained three times; it voted in favour in every other case.",
+   "source": "Council of the EU, voting results search (retrieved 12 December 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023",
    "precaution": "Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts."
+  },
+  {
+   "id": "blocage",
+   "fichier": "europe-blocage-en",
+   "titre": "Blocking minority in the Council in 2026: share of the population and number of States",
+   "montre": "Assumption: ordinary qualified majority, all twenty-seven Member States take part, all other States vote in favour. In 2026, France alone (15.18% of the Union's population counted in the Council) does not block an act, nor does it together with Germany (33.65%); with Germany and Italy (46.84%), the population exceeds the 35% threshold, but a fourth State is missing; once the least populous State, Malta, is added (46.96%, four States), the group blocks. France and the three least populous States (Malta, Luxembourg, Cyprus) together account for 15.67% and do not block: population too small.",
+   "source": "Council Decision (EU, Euratom) 2025/2427 of 17 November 2025, Annex III; author's calculation, in inhabitants",
+   "precaution": "The first four rows are cumulative; the last one tests a different coalition. General rule (TEU, Art. 16(4)): an act is adopted with at least 15 of the 27 States representing at least 65% of the population; it is blocked if at least 4 States not voting in favour bring together more than 35% of the population, or if at least 13 States, whatever their population, do not vote in favour. An abstention counts as a vote that does not support the act. When some States do not take part in the vote, the calculation covers the participating States only (TFEU, Art. 238(3)); when the Council acts on a proposal from neither the Commission nor the High Representative, 72% of the members and 65% of the population are required. Population set each year by the Council on the basis of Eurostat data."
+  },
+  {
+   "id": "transposition",
+   "fichier": "europe-transposition-en",
+   "titre": "Transposition deficit of Single Market directives, France and EU average",
+   "montre": "By edition of the Commission's scoreboard, from May 2009 to November 2025, France's transposition deficit is below the EU average in 17 of the 23 editions compared, equal to it in 3 and above it in 3; in November 2025, it reaches the average, at 1.1%, for the first time since December 2015.",
+   "source": "European Commission, Internal Market Scoreboard then Single Market Scoreboard (24 editions, 2009-2025); compiled by the author",
+   "precaution": "Series compiled by the author from 24 editions of the Commission's scoreboard. The number of directives monitored (about 1,500 in 2011, about 1,000 since 2016), the frequency and the membership of the Union have changed: the series places France relative to the average at each date; it does not measure a change on a constant basis. No data for France in November 2011."
   }
  ]
 }

@@ -56,7 +56,8 @@ explicatif-causal, notion, corpus, usage) et pourquoi ; ses critères propres, r
 
 ### Croyance initiale
 
-À REMPLIR
+À REMPLIR — le malentendu : « À l'arrivée, le lecteur pourrait croire que… ; après lecture, il doit pouvoir expliquer
+pourquoi… » (règle du 12/12/2026, « Aller au bout de la démonstration »).
 
 ### Découverte principale
 
@@ -83,6 +84,18 @@ rien, l'écrire : la page le dira (« ce graphe décrit, il ne tranche pas »), 
 
 À REMPLIR
 
+### Objection la plus forte
+
+À REMPLIR — l'objection qui pourrait renverser la découverte, le test qui lui répond et son sort : réfutée, la conclusion
+reste sans atténuation ; réussie, le champ est réduit ou la conclusion corrigée. Puis les deux questions : « Qu'affirmons-nous de
+trop ? Que savons-nous que nous n'avons pas encore dit ? »
+
+### Formats relus isolément
+
+À REMPLIR — carte d'index (description), chapô, résultats en tête de section, légendes et textes alternatifs, titres des
+volets repliés, réponses de la FAQ, texte à réutiliser, traduction : chacun relu seul ; pour chacun, ce qu'il affirme de trop
+et ce qu'il doit dire. Un format qu'on peut retirer sans rien perdre est coupé ou reçoit une fonction.
+
 ### Valeur finale
 
 À REMPLIR
@@ -106,4 +119,6 @@ porte) ou écarté (avec son motif).
 (`outils_du_produit.py ressource`), protocole du type, scénarios d'architecture, panel avant, contre-expertise de phase A,
 gardes vues mordre, figures téléphone, relecture de langue, recette 320-1280 (`recette.py`), panel après, gate
 éditorial, relecture phrase à phrase FR et EN, instantané de relecture, contre-expertise de la page, accord de l'auteur,
-ligne du registre des ressources (sujets) et ligne du domaine dans la carte des compétences.
+ligne du registre des ressources (sujets) et ligne du domaine dans la carte des compétences ; depuis le 12/12/2026 : premier
+écran à 390 px, impression réelle, clavier, cas limites fictifs des gardes de seuil, cohérence des versions (FR, EN, dépôt
+archivé), contrôle de sens (« quel mot ferait dire à la preuve davantage qu'elle n'établit ? »).

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1264" role="img" font-variant-numeric="tabular-nums" aria-labelledby="ebm-t ebm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="ebm-t">Blocking minority in the Council in 2026: share of the population and number of States</title><desc id="ebm-d">Five horizontal bars, one per group of States not voting in favour, on a scale from 0 to 50% of the Union's population counted in the Council in 2026 (452,162,974 inhabitants); vertical line at 35%. Assumption: ordinary qualified majority, all twenty-seven Member States take part, all other States vote in favour. Theoretical examples, not a forecast of alliances. The first four rows are cumulative: France, 1 State: 15.18%, does not block; + Germany, 2 States: 33.65%, does not block; + Italy, 3 States: 46.84%, does not block: only three States; + Malta, 4 States: 46.96%, blocks. The last one tests a different coalition: France and the three least populous States (Malta, Luxembourg, Cyprus), 4 States: 15.67%, does not block: population too small. Calculation in inhabitants: a group blocks through population if it brings together more than 158,257,041 (total minus the threshold of 293,905,933), with at least four States; thirteen States block whatever their population.</desc>
+<rect width="300" height="1264" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Blocking minority in the</text>
+<text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">Council in 2026: share of the</text>
+<text x="0" y="64" font-size="17" font-weight="600" fill="#0A0A0E">population and number of</text>
+<text x="0" y="86" font-size="17" font-weight="600" fill="#0A0A0E">States</text>
+<text x="0.0" y="120.0" font-size="13.5" fill="#52514e" text-anchor="start">Assumption: ordinary qualified</text>
+<text x="0.0" y="138.0" font-size="13.5" fill="#52514e" text-anchor="start">majority, all twenty-seven Member</text>
+<text x="0.0" y="156.0" font-size="13.5" fill="#52514e" text-anchor="start">States take part, all other States</text>
+<text x="0.0" y="174.0" font-size="13.5" fill="#52514e" text-anchor="start">vote in favour. Theoretical</text>
+<text x="0.0" y="192.0" font-size="13.5" fill="#52514e" text-anchor="start">examples, not a forecast of</text>
+<text x="0.0" y="210.0" font-size="13.5" fill="#52514e" text-anchor="start">alliances.</text>
+<rect x="0.0" y="222" width="12" height="12" fill="#184f95"/>
+<text x="17.0" y="233.0" font-size="13.5" fill="#0A0A0E" text-anchor="start">France</text>
+<rect x="83.2" y="222" width="12" height="12" fill="#8a8f98"/>
+<text x="100.2" y="233.0" font-size="13.5" fill="#0A0A0E" text-anchor="start">other States</text>
+<text x="165.2" y="262.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">more than 35%:</text>
+<text x="165.2" y="280.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">blocking minority,</text>
+<text x="165.2" y="298.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">with at least four States</text>
+<text x="0.0" y="324.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">France</text>
+<text x="300.0" y="324.0" font-size="13.5" fill="#52514e" text-anchor="end">1 State</text>
+<rect x="0.00" y="330.0" width="71.65" height="22" fill="#184f95"/>
+<text x="4.0" y="345.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<text x="242.0" y="346.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">15.18%</text>
+<text x="0.0" y="370.0" font-size="13.5" fill="#6f6c66" text-anchor="start">does not block</text>
+<text x="0.0" y="396.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">+ Germany</text>
+<text x="300.0" y="396.0" font-size="13.5" fill="#52514e" text-anchor="end">2 States</text>
+<rect x="0.00" y="402.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="417.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="402.0" width="87.17" height="22" fill="#8a8f98"/>
+<text x="75.6" y="417.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Germany</text>
+<text x="242.0" y="418.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">33.65%</text>
+<text x="0.0" y="442.0" font-size="13.5" fill="#6f6c66" text-anchor="start">does not block</text>
+<text x="0.0" y="468.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">+ Italy</text>
+<text x="300.0" y="468.0" font-size="13.5" fill="#52514e" text-anchor="end">3 States</text>
+<rect x="0.00" y="474.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="489.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="474.0" width="86.17" height="22" fill="#8a8f98"/>
+<text x="75.6" y="489.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Germany</text>
+<rect x="158.81" y="474.0" width="62.25" height="22" fill="#8a8f98"/>
+<text x="171.2" y="489.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Italy</text>
+<text x="242.0" y="490.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">46.84%</text>
+<text x="0.0" y="514.0" font-size="13.5" fill="#6f6c66" text-anchor="start">does not block:</text>
+<text x="0.0" y="532.0" font-size="13.5" fill="#6f6c66" text-anchor="start">only three States</text>
+<text x="0.0" y="558.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">+ Malta</text>
+<text x="300.0" y="558.0" font-size="13.5" fill="#52514e" text-anchor="end">4 States</text>
+<rect x="0.00" y="564.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="579.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="564.0" width="86.17" height="22" fill="#8a8f98"/>
+<text x="75.6" y="579.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Germany</text>
+<rect x="158.81" y="564.0" width="61.25" height="22" fill="#8a8f98"/>
+<text x="171.2" y="579.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Italy</text>
+<rect x="221.06" y="564.0" width="0.60" height="22" fill="#8a8f98"/>
+<text x="242.0" y="580.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">46.96%</text>
+<text x="0.0" y="604.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">blocks</text>
+<text x="0.0" y="644.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">France and the three least</text>
+<text x="300.0" y="644.0" font-size="13.5" fill="#52514e" text-anchor="end">4 States</text>
+<text x="0.0" y="662.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">populous States</text>
+<text x="0.0" y="680.0" font-size="13.5" fill="#52514e" text-anchor="start">(Malta, Luxembourg, Cyprus)</text>
+<rect x="0.00" y="686.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="701.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="686.0" width="0.60" height="22" fill="#8a8f98"/>
+<rect x="72.25" y="686.0" width="0.71" height="22" fill="#8a8f98"/>
+<rect x="72.96" y="686.0" width="1.03" height="22" fill="#8a8f98"/>
+<text x="242.0" y="702.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">15.67%</text>
+<line x1="165.2" y1="684.0" x2="165.2" y2="710.0" stroke="#0A0A0E" stroke-width="1.5"/>
+<text x="0.0" y="726.0" font-size="13.5" fill="#6f6c66" text-anchor="start">does not block: population too small</text>
+<line x1="165.2" y1="304.0" x2="165.2" y2="590.0" stroke="#0A0A0E" stroke-width="1.5"/>
+<line x1="0" y1="738" x2="236.0" y2="738" stroke="#e1e0d9"/>
+<line x1="0.0" y1="738" x2="0.0" y2="742" stroke="#e1e0d9"/>
+<text x="0.0" y="757.0" font-size="13.5" fill="#6f6c66" text-anchor="start">0</text>
+<line x1="47.2" y1="738" x2="47.2" y2="742" stroke="#e1e0d9"/>
+<text x="47.2" y="757.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">10</text>
+<line x1="94.4" y1="738" x2="94.4" y2="742" stroke="#e1e0d9"/>
+<text x="94.4" y="757.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">20</text>
+<line x1="141.6" y1="738" x2="141.6" y2="742" stroke="#e1e0d9"/>
+<text x="141.6" y="757.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">30</text>
+<line x1="188.8" y1="738" x2="188.8" y2="742" stroke="#e1e0d9"/>
+<text x="188.8" y="757.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">40</text>
+<line x1="236.0" y1="738" x2="236.0" y2="742" stroke="#e1e0d9"/>
+<text x="236.0" y="757.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">50%</text>
+<line x1="0" y1="766.0" x2="300" y2="766.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0" y="787.0" font-size="13.5" fill="#52514e">Council Decision (EU, Euratom)</text>
+<text class="pied-source" x="0" y="804.0" font-size="13.5" fill="#52514e">2025/2427 of 17 November 2025, Annex</text>
+<text class="pied-source" x="0" y="821.0" font-size="13.5" fill="#52514e">III; author's calculation, in</text>
+<text class="pied-source" x="0" y="838.0" font-size="13.5" fill="#52514e">inhabitants</text>
+<text class="pied-note" x="0" y="859.0" font-size="13.5" fill="#52514e">The first four rows are cumulative;</text>
+<text class="pied-note" x="0" y="876.0" font-size="13.5" fill="#52514e">the last one tests a different</text>
+<text class="pied-note" x="0" y="893.0" font-size="13.5" fill="#52514e">coalition. General rule (TEU,</text>
+<text class="pied-note" x="0" y="910.0" font-size="13.5" fill="#52514e">Art. 16(4)): an act is adopted with at</text>
+<text class="pied-note" x="0" y="927.0" font-size="13.5" fill="#52514e">least 15 of the 27 States representing</text>
+<text class="pied-note" x="0" y="944.0" font-size="13.5" fill="#52514e">at least 65% of the population; it is</text>
+<text class="pied-note" x="0" y="961.0" font-size="13.5" fill="#52514e">blocked if at least 4 States not</text>
+<text class="pied-note" x="0" y="978.0" font-size="13.5" fill="#52514e">voting in favour bring together more</text>
+<text class="pied-note" x="0" y="995.0" font-size="13.5" fill="#52514e">than 35% of the population, or if at</text>
+<text class="pied-note" x="0" y="1012.0" font-size="13.5" fill="#52514e">least 13 States, whatever their</text>
+<text class="pied-note" x="0" y="1029.0" font-size="13.5" fill="#52514e">population, do not vote in favour. An</text>
+<text class="pied-note" x="0" y="1046.0" font-size="13.5" fill="#52514e">abstention counts as a vote that does</text>
+<text class="pied-note" x="0" y="1063.0" font-size="13.5" fill="#52514e">not support the act. When some States</text>
+<text class="pied-note" x="0" y="1080.0" font-size="13.5" fill="#52514e">do not take part in the vote, the</text>
+<text class="pied-note" x="0" y="1097.0" font-size="13.5" fill="#52514e">calculation covers the participating</text>
+<text class="pied-note" x="0" y="1114.0" font-size="13.5" fill="#52514e">States only (TFEU, Art. 238(3)); when</text>
+<text class="pied-note" x="0" y="1131.0" font-size="13.5" fill="#52514e">the Council acts on a proposal from</text>
+<text class="pied-note" x="0" y="1148.0" font-size="13.5" fill="#52514e">neither the Commission nor the High</text>
+<text class="pied-note" x="0" y="1165.0" font-size="13.5" fill="#52514e">Representative, 72% of the members and</text>
+<text class="pied-note" x="0" y="1182.0" font-size="13.5" fill="#52514e">65% of the population are required.</text>
+<text class="pied-note" x="0" y="1199.0" font-size="13.5" fill="#52514e">Population set each year by the</text>
+<text class="pied-note" x="0" y="1216.0" font-size="13.5" fill="#52514e">Council on the basis of Eurostat data.</text>
+<text class="pied-licence" x="0" y="1237.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="1254.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+</svg>

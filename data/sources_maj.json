@@ -206,6 +206,15 @@
    "cadence": "irrégulier (votes du Conseil, transposition)", "nature": "irrégulier (votes du Conseil, transposition)", "revoir_avant": "2027-01-12"
   },
   {
+   "id": "conseil-population", "producteur": "Conseil de l'UE (d'après Eurostat)",
+   "objet": "Population de chaque État membre pour la majorité qualifiée : annexe III du règlement intérieur du Conseil, décision annuelle (lue : décision (UE, Euratom) 2025/2427, CELEX 32025D2427, applicable au 1er janvier 2026)",
+   "mode": "manuel", "pages": ["/ce-que-la-france-peut-decider-dans-l-union-europeenne/", "/en/what-can-france-decide-in-the-european-union/"],
+   "generateurs": ["update_promesses_europe.py"], "jeu": "data/promesses_europe.json", "date_cle": "population_conseil_lue_le",
+   "cadence": "annuel (décision du Conseil applicable au 1er janvier, chiffres d'Eurostat au 30 septembre précédent)",
+   "nature": "annuel ; pour 2027 : projet de décision du Conseil ST 14916/26 du 9 novembre 2026 (accord du groupe Antici du 10/11/2026 signalé), applicable au 1er janvier 2027 s'il est adopté : archiver la décision publiée au JO (XHTML de Cellar FR et EN, empreintes) dans sondes/europe/conseil_population/, puis remplacer POP dans le générateur",
+   "revoir_avant": "2027-01-15"
+  },
+  {
    "id": "promesses-mesurer", "producteur": "Insee, France Travail",
    "objet": "Chômage au sens du BIT, demandeurs d'emploi",
    "mode": "manuel", "pages": ["/comment-savoir-si-une-promesse-est-tenue/", "/en/how-can-we-tell-whether-a-promise-was-kept/"],

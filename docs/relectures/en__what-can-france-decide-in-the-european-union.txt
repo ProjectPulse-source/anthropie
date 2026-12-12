@@ -1,34 +1,32 @@
-# relu le 2026-11-30 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 68ceb17036274ebf (697 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 594677fe2589a444 (913 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
-What the Treaties have not conferred on the Union remains with the Member States: France decides alone there, while respecting the common rules.
-Where the Union has competence, the Commission generally proposes, and France votes with the other governments in the Council: under qualified majority, it can be outvoted; under unanimity, its single vote against can block.
-In the public votes of the Council on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times.
-These votes record its position at the last moment, not what it obtained in the negotiation that precedes them.
-Page updated 27 November 2026
+By Stéphane Lalut, economist and independent researcher.
+France sets its own school curricula: the Treaties leave the content of teaching to the Member States.
+In the Council of the Union, it can block VAT harmonisation on its own, since that requires unanimity; under ordinary qualified majority, when all twenty-seven vote, it needs at least three allies to block a text.
+In the public legislative votes of the Council, from 22 December 2009 to 11 December 2026, it voted against twice, and the two texts were adopted; it abstained three times and voted in favour in every other case.
+Page updated 12 December 2026
 Presidential promises
+How to read this result?
+Of the 1,789 entries in the record of the Council’s public legislative votes, from 22 December 2009 to 11 December 2026, 1,784 show a vote in favour by France, 3 an abstention and 2 a vote against: French governments therefore approved almost all the texts in this record.
+To find out what they obtained, one has to look beyond the vote, to the negotiation.
+Jump to: the five acts on which France did not vote in favour · what it needs to block · assessing a European promise
 ↓ Charts, data and citations to reuseReuse this page
-The figure is surprising: across all the public votes recorded, France has almost never opposed a European law in the Council.
-It lends itself to three readings.
-France would obtain most of what it asks for before the vote; it would contribute to compromises without obtaining everything; or it would rally to texts it would have wanted otherwise.
-The vote count does not decide between these three stories, and this page does not claim to.
-A Member State’s power in the Union is not measured by the number of times it says no.
-It depends on the area, which sets who decides; on the voting rule, which sets what a single Member State can prevent; and on the negotiation, which the final vote does not show.
-The page follows that boundary: what France decides alone, what it decides with others, what it can block or must accept, and what it does with the adopted text.
-It relies on the text of the Treaties in force and on the votes published by the Council.
+Data updated on 12 December 2026 Treaties in force (TEU and TFEU, 2016 consolidated version); Council of the European Union: public votes from 22 December 2009 to 11 December 2026 and population used for qualified majority in 2026; Commission: transposition as at 30 November 2025.
+Download: CSV · JSON · method
 What can France decide alone?
+France decides alone in the areas the Treaties have not conferred on the Union, such as national security, and in those where the Union only supports, coordinates or supplements the action of the Member States, such as education or culture, and it does so in compliance with Union law.
 Whatever the Treaties have not entrusted to the Union remains with the Member States: this is the principle of conferral (Treaty on European Union, or TEU, art.
 4 and 5).
 The Treaty itself names one matter that stays national: “national security remains the sole responsibility of each Member State” (TEU, art.
 4(2)).
-In other areas, the law stays national and the Union only supports, coordinates or supplements the action of the Member States, without harmonising their laws: protection and improvement of human health, industry, culture, tourism, education, vocational training, youth and sport, civil protection and administrative cooperation (Treaty on the Functioning of the European Union, or TFEU, art.
+In other areas, the law stays national and the Union only supports, coordinates or supplements the action of the Member States, without harmonising their laws: protection and improvement of human health, industry, culture, tourism, education, vocational training, youth and sport, civil protection, and administrative cooperation (Treaty on the Functioning of the European Union, or TFEU, art.
 2(5) and art.
 6).
 Holding a competence does not exempt a Member State from the common rules when it exercises it.
 Each Member State must ensure fulfilment of the obligations arising from the Treaties (sincere cooperation, TEU, art.
 4(3)) and may not, within the scope of application of the Treaties, discriminate on grounds of nationality (TFEU, art.
 18); a French law that affects trade may also come up against the freedoms of movement of the internal market.
-France decides alone in these matters; it does not decide outside Union law.
 The same sector may also fall under several competences: supporting competence does not, on that basis alone, allow national laws to be harmonised, but in health, for example, the Treaty also allows the Union to set standards of quality and safety for organs, blood, medicinal products and medical devices (TFEU, art.
 168(4)).
 The articles quoted, word for word
@@ -36,13 +34,13 @@ The TEU sets the rule: “competences not conferred upon the Union in the Treati
 4(1)).
 The principle of conferral: “the Union shall act only within the limits of the competences conferred upon it by the Member States in the Treaties to attain the objectives set out therein” (art.
 5(2)).
-In the areas of support, coordination and supplement, the Union’s legally binding acts “shall not entail harmonisation of Member States’ laws or regulations” (TFEU, art.
+In the areas of support, coordination and supplementation, the Union’s legally binding acts “shall not entail harmonisation of Member States’ laws or regulations” (TFEU, art.
 2(5)).
 Sincere cooperation: “The Member States shall take any appropriate measure, general or particular, to ensure fulfilment of the obligations arising out of the Treaties or resulting from the acts of the institutions of the Union” (TEU, art.
 4(3)).
 Non-discrimination: “Within the scope of application of the Treaties, and without prejudice to any special provisions contained therein, any discrimination on grounds of nationality shall be prohibited” (TFEU, art.
 18).
-Both Treaties are quoted in their 2016 consolidated version, that is the text in force with its successive amendments incorporated, as published in the Official Journal of the Union, in their official English text and without the case law of the Court that interprets them.
+Both Treaties are quoted in their official English text, in the 2016 consolidated version published in the Official Journal of the European Union (that is, the texts in force with their successive amendments incorporated), without the case law of the Court that interprets them.
 “France decides alone” does not mean “the president decides alone”.
 A national decision may require a law, a decree or the involvement of other French authorities: the page What can the French president decide alone? sets them apart.
 In which areas does the Union decide?
@@ -50,13 +48,16 @@ The TFEU classifies the competences conferred on the Union into three main categ
 2 to 6).
 Exclusive competence (art.
 3): only the Union legislates, the Member States being able to do so only if empowered by the Union or to implement its acts.
-It covers customs union, the establishing of the competition rules necessary for the functioning of the internal market, monetary policy for the Member States whose currency is the euro, the conservation of marine biological resources under the common fisheries policy and common commercial policy, as well as certain international agreements.
+It covers customs union, the establishing of the competition rules necessary for the functioning of the internal market, monetary policy for the Member States whose currency is the euro, the conservation of marine biological resources under the common fisheries policy, and common commercial policy, as well as certain international agreements.
 Shared competence (art.
 4): the Union and the Member States may legislate, the Member States to the extent that the Union has not exercised its competence.
 It covers in particular the internal market, agriculture and fisheries, the environment, transport and energy.
-Support, coordination, supplement (art.
-6): human health, industry, culture, education and the other areas named in the previous section, where the law stays national.
-What articles 2 to 6 of the TFEU say
+Support, coordination, supplementation (art.
+6): the Member States keep their laws; the Union supports, coordinates or supplements their action, and its acts, even legislative ones, cannot harmonise national laws (art.
+2(5)).
+This covers human health, industry, culture, education and the other areas named in the previous section: France, for instance, sets its own school curricula (art.
+165).
+What Articles 2 to 6 of the TFEU say
 Article 2(1), on exclusive competence: “When the Treaties confer on the Union exclusive competence in a specific area, only the Union may legislate and adopt legally binding acts, the Member States being able to do so themselves only if so empowered by the Union or for the implementation of Union acts.” Article 2(2), on shared competence: “When the Treaties confer on the Union a competence shared with the Member States in a specific area, the Union and the Member States may legislate and adopt legally binding acts in that area.
 The Member States shall exercise their competence to the extent that the Union has not exercised its competence.
 The Member States shall again exercise their competence to the extent that the Union has decided to cease exercising its competence.” The list of shared competences is not closed: any competence conferred that is neither exclusive nor supporting is shared (art.
@@ -140,18 +141,19 @@ civil protection
 Competence to support, coordinate or supplement (art.
 6)
 administrative cooperation
+Where the Union has competence, the question becomes who writes the text, and who votes on it.
 Who puts a text on the agenda, who proposes it, who adopts it?
-Where the Union has competence, three powers are distinct.
-Proposing belongs, as a rule, to the Commission (TEU, art.
+Three distinct powers are then at stake.
+Proposing falls, as a rule, to the Commission (TEU, art.
 17(2); TFEU, art.
 294(2)).
-A government therefore does not itself table a draft European law.
-Putting a subject on the agenda remains open to it, together with others.
+A government may ask for a European text; it does not table it.
+Putting a subject on the agenda remains open to a government, acting with others.
 The Council may ask the Commission to submit proposals to it, and if the Commission does not, it must give the Council its reasons (TFEU, art.
 241).
 In judicial cooperation in criminal matters and police cooperation, acts may also be adopted “on the initiative of a quarter of the Member States” (art.
 76).
-Adopting belongs, under the ordinary legislative procedure, to the European Parliament and to the Council of the European Union.
+Adopting falls, under the ordinary legislative procedure, to the European Parliament and the Council of the European Union.
 Two institutions have similar names: in the Council of the European Union sits one minister from each Member State, depending on the subject (agriculture, finance, environment…); in the European Council sit the Heads of State or Government, who set the general political directions and do not vote on laws (TEU, art.
 15(1): “It shall not exercise legislative functions”).
 The votes on this page are those of the Council of the European Union.
@@ -159,8 +161,8 @@ What the proposal changes for France.
 Once the proposal has been tabled, the Council may amend it only unanimously, except in the cases the Treaty lists (conciliation with the European Parliament, budgetary and financial procedures); the Commission, for its part, may alter its proposal as long as the Council has not acted (TFEU, art.
 293).
 Outside these exceptions, the Council cannot itself amend the proposal against France’s vote, and a majority of Member States, France included, is not enough to amend it either.
-The text can still change without France’s agreement: the Commission may alter its proposal and, under the ordinary legislative procedure, the Council may adopt by qualified majority the Parliament’s amendments that the Commission has taken over, at first reading, or that have received its favourable opinion, at second reading (TEU, art.
-16(3); TFEU, arts.
+The text can still change without France’s agreement: the Commission may alter its proposal and, under the ordinary legislative procedure, the Council may adopt by qualified majority the Parliament’s amendments that the Commission has accepted, at first reading, or that have received its favourable opinion, at second reading (TEU, art.
+16(3); TFEU, art.
 293 and 294).
 The articles quoted, word for word
 The Commission’s initiative: “Union legislative acts may only be adopted on the basis of a Commission proposal, except where the Treaties provide otherwise” (TEU, art.
@@ -173,18 +175,27 @@ The Council of the European Union consists of a representative of each Member St
 Article 293 TFEU, first paragraph: where the Council acts on a proposal from the Commission, “it may amend that proposal only by acting unanimously, except in the cases referred to in paragraphs 10 and 13 of Article 294, in Articles 310, 312 and 314 and in the second paragraph of Article 315”.
 Second paragraph: “As long as the Council has not acted, the Commission may alter its proposal at any time during the procedures leading to the adoption of a Union act”.
 What voting rules apply in the Council?
-The rule depends on the legal basis, the article of the Treaty on which the act is founded.
+Blocking minority in the Council in 2026: share of population and number of Member States, theoretical examples (Council Decision (EU, Euratom) 2025/2427; author’s calculation).
+Under ordinary qualified majority, when all twenty-seven vote, France, which accounts for 15.18% of the Union’s population as used by the Council for 2026, cannot block a text alone: it needs either at least three other Member States that together account for more than 19.82% of the population, or thirteen Member States, France included, not voting in favour, whatever their population.
+Under unanimity, by contrast, France’s vote against is enough on its own to prevent adoption.
+The applicable rule depends on the legal basis, the article of the Treaty on which the act is founded.
 The general case is qualified majority, defined as “at least 55% of the members of the Council, comprising at least fifteen of them and representing Member States comprising at least 65% of the population of the Union” (TEU, art.
-16(4)); where the Council does not act on a proposal from the Commission or from the High Representative of the Union for Foreign Affairs and Security Policy, it takes “at least 72% of the members of the Council, representing Member States comprising at least 65% of the population of the Union” (TFEU, art.
+16(4)); where the Council does not act on a proposal from the Commission or from the High Representative of the Union for Foreign Affairs and Security Policy, the threshold is “at least 72% of the members of the Council, representing Member States comprising at least 65% of the population of the Union” (TFEU, art.
 238(2)).
-The same article 16 adds: “A blocking minority must include at least four Council members”.
-That is the general rule; where, under the Treaties, not all the members of the Council take part in the vote, the Treaty calculates the qualified majority and the blocking minority on the participating Member States alone (TFEU, art.
+The same Article 16 adds: “A blocking minority must include at least four Council members”.
+That is the general rule; where, under the Treaties, not all the members of the Council take part in the vote, the qualified majority and the blocking minority are calculated on the participating Member States alone (TFEU, art.
 238(3)).
 No Member State therefore forms a blocking minority on its own, and France can be outvoted.
-Qualified majority does not, however, cover every change to the text: when the Council acts on a proposal from the Commission, it can amend that proposal only by unanimity, except at the conciliation stages of the legislative procedure and for certain budgetary decisions (TFEU, art.
-293(1)); the Commission, for its part, may alter its proposal as long as the Council has not acted (art.
-293(2)).
-A Member State can therefore block on its own an amendment the Commission does not accept, without being able to block on its own the adoption of the proposal the Commission supports.
+What France needs to block.
+By population, it needs at least three other Member States that together account for more than 19.82% of the Union’s population.
+With Germany and Italy, it reaches 46.84%, but with only three Member States: a fourth one, whichever it is, is then enough.
+With the three least populous Member States, it remains far below the threshold.
+A blocking minority can also gather thirteen Member States not voting in favour, whatever their population, since qualified majority requires fifteen.
+This calculation states what the rule requires, not which coalitions form; it holds for 2026: the Council sets the population of each Member State every year from Eurostat figures (Council Decision (EU, Euratom) 2025/2427), and the record of votes, further down, also covers years when other population figures applied and, earlier still, other voting rules.
+It concerns ordinary qualified majority, that of texts proposed by the Commission or by the High Representative: when the Council acts on a proposal from neither (so-called reinforced majority, 72% of the members), the four-State rule does not apply, and France, Germany and Italy (46.84%) can block such a text on their own.
+Qualified majority does not, however, cover every change to the text: as seen above, when the Council acts on a proposal from the Commission, it can amend that proposal only by unanimity, except at the conciliation stages of the legislative procedure and for certain budgetary decisions (TFEU, art.
+293(1)).
+A Member State can therefore single-handedly block an amendment that the Commission does not accept; under qualified majority, it cannot single-handedly block the adoption of a proposal that the Commission supports.
 The record of votes, further down, spans three regimes of qualified majority: weighted votes, then the double majority with the option of requesting the former calculation, then the double majority alone.
 The Member States’ votes were weighted until 31 October 2014.
 The double majority has applied since 1 November 2014; until 31 March 2017, a member of the Council could still request the former calculation (Protocol No 36 on transitional provisions).
@@ -192,10 +203,10 @@ In other areas, the Council acts unanimously: indirect taxation, the Union’s o
 Voting against or abstaining.
 Under qualified majority, voting against and abstaining both prevent the Member State’s vote from counting towards the favourable majority.
 But the two positions do not say the same thing politically.
-Under unanimity, an abstention does not block: a vote against can block.
+Under unanimity, an abstention does not block: a vote against is enough to block.
 The Treaty puts it this way: “Abstentions by Members present in person or represented shall not prevent the adoption by the Council of acts which require unanimity” (TFEU, art.
 238(4)).
-The rule, area by area, for the instruments named in the book and in programmes
+The voting rule, area by area, for a selection of legal bases
 Area
 Legal basis (TFEU)
 Rule in the Council
@@ -205,8 +216,7 @@ art.
 ordinary legislative procedure (qualified majority)
 Indirect taxation (VAT, excise duties)
 art.
-113, al.
-1
+113, first paragraph
 unanimity in the Council
 Commercial policy: implementing framework
 art.
@@ -242,36 +252,39 @@ art.
 both, depending on the measure
 The Union’s own resources
 art.
-311, al.
-3
+311, third paragraph
 unanimity in the Council
 Multiannual financial framework
 art.
 312(2)
 unanimity in the Council
 How many legal bases, and how they were counted
-The inventory of the TFEU contains 81 legal bases of the ordinary legislative procedure, in 74 articles, and 49 legal bases where the Council acts unanimously, in 46 articles; the latter ground legislative and non-legislative acts.
-Mentions of unanimity that govern the procedure without grounding an act (amendment by the Council of the Commission’s proposal, art.
+The inventory drawn up from the TFEU counts 81 legal bases for the ordinary legislative procedure, in 74 articles, and 49 legal bases on which the Council acts unanimously, in 46 articles; the latter serve as the basis for both legislative and non-legislative acts.
+References to unanimity that govern the procedure without serving as the basis for an act (amendment by the Council of the Commission’s proposal, art.
 293(1); amendments of Parliament on which the Commission has delivered a negative opinion, art.
-294(9)) are set aside, like the other articles that describe the procedure.
-These numbers measure neither the weight of the areas nor how often acts are adopted on each base.
+294(9)) are excluded, like the other articles that describe the procedure.
+These numbers measure neither the weight of the areas nor how often acts are adopted on each basis.
 The text is the consolidated version of the TFEU published in the Official Journal of the European Union on 7 June 2016, read in French and in English.
-Each area of articles 3, 4 and 6 is quoted word for word, the completeness of each list is reread in the text, and the English lists have the same number of areas as the French ones.
-These 81 legal bases and the two conditional ones were compared with the list that the General Secretariat of the Council published in its 2010 guide to that procedure (annex III, 83 distinct bases): the two lists match exactly.
-This comparison brought out bases that refer to the procedure without naming it (articles 42, 62 and 177), which were read and added.
-Two bases follow a procedure that depends on the measure (articles 83(2) and 136(1)).
-Mentions that do not ground an act (emergency brakes, bridging clauses, articles describing the procedure) are set aside, each with its reason, in the data file.
-The unanimity list relies on the word: a base that referred to unanimity without using it would escape the inventory, and the list has no second producer on the same scope.
+Each area of Articles 3, 4 and 6 is quoted word for word, each list has been checked for completeness against the text, and the English lists have the same number of areas as the French ones.
+Two other bases follow a procedure that depends on the measure (Articles 83(2) and 136(1)).
+The 81 legal bases for the ordinary legislative procedure and these two conditional ones were compared with the list that the General Secretariat of the Council published in 2010 in its guide to that procedure (Annex III, 83 distinct bases).
+The comparison brought out bases that refer to the procedure without naming it (Articles 42, 62 and 177); once these had been read and added, the two lists matched exactly.
+Provisions that do not serve as the basis for an act (emergency brakes, bridging clauses, articles describing the procedure) are excluded, each with its reason recorded in the data file.
+The list of bases requiring unanimity relies on the presence of the word “unanimité” in the French text: a basis that required unanimity without using the word would escape the inventory, and no other list covering the same scope exists to check it against.
 A 2014 academic inventory (S.
-Polidori, Eurostudium3w) counts 55 TFEU provisions requiring unanimity, European Council included; it is not the same unit, so it does not check this inventory.
+Polidori, Eurostudium3w) counts 55 TFEU provisions requiring unanimity, including unanimity in the European Council; since its unit differs, it cannot serve as a check on this inventory.
 How does France vote in the Council?
-The result in one sentence.
-In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times; it voted in favour in every other case.
+Votes against and abstentions of each Member State in the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 11 December 2026.
+The United Kingdom appears only until its withdrawal, Croatia since its accession in 2013, and Denmark and Ireland do not take part in some acts: these raw counts are not a ranking of influence.
+In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 11 December 2026, France voted against twice and abstained three times; it voted in favour in every other case.
+A country that rarely votes against is not necessarily a country that obtains more.
+These bars show votes, not balances of power.
+DownloadCiteData
 All five texts were adopted.
 On the two it voted against, France was outvoted: qualified majority at work.
-On the three acts on which it abstained, France did not vote against.
-But under qualified majority, its abstention does not help to reach the favourable majority, any more than a vote against does.
-Each row of the table links to the result published by the Council and to the act in the Official Journal, dated after the vote, once signed.
+Under qualified majority, its three abstentions do not help to reach the favourable majority, any more than a vote against does.
+Each row of the table links to the result published by the Council and to the act published in the Official Journal, whose date, later than the vote, is that of its signature.
+The “Second dataset” column compares each count with that of the dataset compiled by the German Institute for International and Security Affairs (SWP), which ends on 28 March 2023.
 The acts on which France did not vote in favour
 Date of the vote
 France’s vote
@@ -306,25 +319,20 @@ abstention
 Decision on the agreement on the interpretation of the Energy Charter Treaty
 22 in favour, 1 against, 4 abstentions
 Decision (EU) 2025/1904 of 10 September 2025
-none (vote later than the SWP dataset)
+none (the vote postdates the SWP dataset)
 Council result · EUR-Lex
 23 February 2026
 against
 Regulation on the “safe third country” concept
 23 in favour, 3 against, 0 abstentions, 1 not taking part
 Regulation (EU) 2026/463 of 24 February 2026
-none (vote later than the SWP dataset)
+none (the vote postdates the SWP dataset)
 Council result · EUR-Lex
-Two votes against that the Council does not attest.
-A second dataset, drawn from the Council’s files by a German institute, SWP, counts two more votes against by France, dated 17 May 2021, with no title or subject.
-We looked for them in the Council’s publications: its summary of the month’s acts mentions neither a meeting nor a legislative act on that day, and its search of votes returns none between 10 May and 26 May 2021.
+Two votes against that the Council’s records do not confirm.
+The second dataset, drawn from the Council’s files by SWP, counts two additional votes against by France, dated 17 May 2021, with no title or subject.
+We looked for them in the Council’s publications: its summary of the month’s acts mentions neither a meeting nor a legislative act on that day, and its voting-results search returns none between 10 May and 26 May 2021.
 These two entries are therefore not counted.
-Not having found them does not prove that no vote took place: what they referred to remains unknown, and the details of the search are in the collapsed section “How the record was compiled and checked”.
-A country that rarely votes against is not necessarily a country that obtains more.
-These bars show votes, not balances of power.
-Votes against and abstentions of each Member State in the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 1 October 2026.
-The United Kingdom appears only until its withdrawal, Croatia since its accession in 2013, and Denmark and Ireland do not take part in some acts: these raw counts are not a ranking of influence.
-DownloadCiteData
+Not having found them does not prove that no vote took place: what they referred to remains unknown, and the details of the search are given further down, in the section “How the record was compiled and checked”.
 Each Member State’s votes in a table
 Member State
 Against
@@ -332,15 +340,15 @@ Abstention
 Not taking part
 Austria
 36
-67
+74
 0
 Belgium
-7
-47
+8
+50
 0
 Bulgaria
-19
-48
+20
+52
 1
 Croatia
 4
@@ -352,12 +360,12 @@ Cyprus
 1
 Czechia
 19
-54
+55
 3
 Denmark
-29
+30
 12
-159
+160
 Estonia
 7
 26
@@ -371,7 +379,7 @@ France
 3
 0
 Germany
-32
+33
 48
 0
 Greece
@@ -380,15 +388,15 @@ Greece
 1
 Hungary
 79
-47
+48
 4
 Ireland
 5
 12
-106
+107
 Italy
 18
-12
+13
 2
 Latvia
 7
@@ -400,7 +408,7 @@ Lithuania
 3
 Luxembourg
 15
-18
+20
 0
 Malta
 15
@@ -408,14 +416,14 @@ Malta
 0
 Netherlands
 41
-24
+25
 1
 Poland
 57
-40
+41
 4
 Portugal
-8
+9
 19
 0
 Romania
@@ -424,25 +432,25 @@ Romania
 3
 Slovakia
 23
-35
+36
 4
 Slovenia
 6
 15
 0
 Spain
-17
+19
 14
 2
 Sweden
 41
-13
+14
 2
 United Kingdom
 56
 118
 72
-In the same record, Germany voted against 32 times and abstained 48 times.
+In the same record, Germany voted against 33 times and abstained 48 times.
 The Netherlands voted against 41 times, Poland 57 times.
 Hungary did so 79 times.
 What these figures do not say.
@@ -451,66 +459,107 @@ They measure neither their influence in the negotiation, nor what they obtained 
 The record covers only public votes on legislative acts: not non-legislative acts, not foreign policy, not the discussions that precede the vote.
 How the record was compiled and checked
 The record.
-The Council has discontinued its open datasets (notice last reviewed on 10 March 2025); its voting results can now be read only on its search page, which does not accept automated programs, and, act by act, in the “voting result” notes of its register.
-The record was therefore compiled in a browser, on 6 October 2026, page by page: 1,755 entries, exactly the total announced by the page; the search, filtered in turn on France and on Germany, returns the same entries.
-Among them, 1,622 were taken by qualified majority, 132 by unanimity and one by qualified majority without a proposal from the Commission.
-The Council displays 8 duplicate entries, identical in every field: the number of acts lies between 1,747 and 1,755.
-These duplicates are unanimous votes and change no count of votes against or abstentions.
+The Council has discontinued its open datasets (notice last reviewed on 10 March 2025); its voting results can now be read only on its search page, which refuses automated requests, and, act by act, in the “voting result” notes of its register.
+The record was therefore compiled in a browser, on 12 December 2026, page by page: 1,789 entries, exactly the total displayed by that search; filtered first on France and then on Germany, it returns the same entries.
+Among them, 1,655 fell under qualified majority and 133 under unanimity; qualified majority without a proposal from the Commission accounts for one.
+The Council displays 8 duplicate entries, identical in every field: the number of acts lies between 1,781 and 1,789.
+These duplicates carry no vote against and no abstention (Denmark does not take part in one of them) and change no count of votes against or abstentions; without them, the share of entries in which France votes in favour remains 99.7%, as with them (99.7%).
 The second dataset.
-The dataset compiled by the German Institute for International and Security Affairs (SWP) from the Council’s data, from 22 December 2009 to 28 March 2023, was matched against the record act by act, then Member State by Member State: the counts of votes against and abstentions of 23 Member States out of 28 are identical in both sources, and the gaps of the others are explained.
-One act of 28 March 2023 is missing from the SWP dataset, frozen two weeks later.
-Two untitled, unanimous entries of the SWP dataset could not be corroborated; they change no count of votes against or abstentions.
-The two votes against of 17 May 2021.
-Among the sources that can be consulted today, they appear only in the SWP dataset, with no title or subject, each with France alone against.
-They carry voting-procedure identifiers from the Council’s open files, which the Council no longer publishes.
-The dataset’s co-author, Paul Bochtler, set out their provenance to us on 23 November 2026: the Council’s linked-data service, now offline, returned these two procedures, numbered 4637 and 4782, in every download made by the SWP from December 2022 to July 2023, with an outcome, a date and each Member State’s position, but no linked document, and hence no title.
-Their presence in the Council’s historical open data is therefore established; that they represent two distinct votes is not: they bear the same date and the same pattern of votes, and the second has no metadata, so it may be a duplicate of the first.
-The Council’s monthly summary of acts for May 2021 (document ST 8962/21, published on 28 June 2021) mentions no Council meeting on that day; it lists only one act then, a common foreign and security policy decision adopted by written procedure, outside the scope of legislative acts, and no legislative written procedure in the month.
-The Council’s search of votes, read on 12 October 2026, returns votes on 10 May and then on 26 May 2021, and none in between; the Council’s document register contains no voting result in the week of 17 May 2021, while it does contain those of the previous week.
+The dataset compiled by the German Institute for International and Security Affairs (SWP) from the Council’s data, from 22 December 2009 to 28 March 2023, was matched against the record act by act, then Member State by Member State: the counts of votes against and abstentions of 23 Member States out of 28 are identical in both sources, and the discrepancies for the other Member States are explained by the differences described below, which the data file details.
+One act voted on 28 March 2023 is missing from the SWP dataset, even though the dataset was frozen two weeks later.
+Two other untitled entries in the SWP dataset, adopted unanimously, could not be corroborated; they change no count of votes against or abstentions.
+The two entries of 17 May 2021.
+Among the sources that can be consulted today, they appear only in the SWP dataset, with no title or subject, each with France alone voting against.
+They carry voting-procedure identifiers from the Council’s open files, 4637 and 4782, which the Council no longer publishes.
+That they represent two distinct votes is not established: they bear the same date and the same pattern of votes, and the second has no metadata, so it may be a duplicate of the first.
+The Council’s monthly summary of acts for May 2021 (document ST 8962/21, published on 28 June 2021) mentions no Council meeting on that day; for that day it lists only one act, a common foreign and security policy decision adopted by written procedure, outside the scope of legislative acts, and it reports no legislative written procedure in the month.
+The Council’s voting-results search, consulted on 12 October 2026, returns votes on 10 May and then on 26 May 2021, and none in between; the Council’s document register contains no voting result in the week of 17 May 2021, while it does contain those of the previous week.
 As they could not be corroborated, the published count does not include them.
-Which act they concerned, and whether they reflect a data-entry error, a duplicate or a vote never published, none of the documents read makes it possible to say.
+None of the documents read makes it possible to say which act they concerned, or whether they reflect a data-entry error, a duplicate or a vote that was never published.
 The five acts.
 For each, the Council’s “voting result” note and the act published in the Official Journal, in French and in English, were archived on 12 October 2026.
-The count is read in the annex to the note and on the Council’s search page; the script checks in the archived documents the procedure, the date of the vote and, in the act, its number, its date and the mention of the Council’s decision on the date of the vote.
-The three votes covered by the SWP dataset, up to 28 March 2023, have the same count there, which the script recalculates from that dataset; the two later ones are documented at the source, with no second dataset: the script rereads, Member State by Member State, the composition of each one in the archived annex of the Council note.
+The count is taken from the annex to the note and from the Council’s search page; the script that produces the page’s figures and checks (see “Sources”) verifies, in the archived documents, the procedure, the date of the vote and, in the act, its number, its date and the statement that the Council adopted it on that date.
+The three votes covered by the SWP dataset, up to 28 March 2023, have the same count there, which the script recalculates from that dataset; the two later ones are documented at the source, with no second dataset: the script reads each Member State’s vote on each of them in the archived annex to the Council note.
 Two of these votes, held before 1 November 2014, were counted in weighted votes.
 What the producer of the second dataset already wrote.
 Two SWP researchers, one of them a co-author of the dataset, wrote in December 2021, in a working paper: “France has only been outvoted once and abstained twice in all public votes since 2010”.
 Our record counts, from 2010 to 2021, one vote against and two abstentions by France: the same count, which therefore does not include the two votes against of 17 May 2021 that the dataset carries.
-In April 2024, the same institute writes, for 2010 to September 2023: “France, which was only outvoted five times in the entire observation period”.
+In April 2024, the same institute wrote, for the period from 2010 to September 2023: “France, which was only outvoted five times in the entire observation period”.
 Our record counts three votes against or abstentions over that period.
-If “outvoted” also covers abstentions in 2024, which the 2021 sentence did not, the numerical difference is two occurrences, like the two disputed entries of 17 May 2021.
+If “outvoted” also covers abstentions in 2024, which the 2021 sentence did not, the numerical difference is two occurrences, as many as the two disputed entries of 17 May 2021.
 In the absence of a list naming the five votes retained in the 2024 analysis, this match does not establish that they are the same acts.
-Why can a Member State vote yes to a text it wanted to be different?
+France has almost always voted in favour in the Council: did it get what it wanted?
 The final vote records only the last step of a sequence.
 First, each government arrives with a position: what it asks for, what it refuses.
 Next, the text is negotiated.
 The Commission may alter its proposal as long as the Council has not acted, the European Parliament adopts its own positions and, on the governments’ side, “A Committee of Permanent Representatives of the Governments of the Member States shall be responsible for preparing the work of the Council” (TEU, art.
 16(7)).
-Then a final text is put to the vote, which may depart from what each Member State asked for at the outset.
-Finally, each Member State votes in favour, against, abstains or does not take part.
-A “yes” at this last step is compatible with the three stories of the opening: the Member State obtained most of what it asked for, it contributed to a compromise without obtaining everything, or it rallied to a text it would have wanted otherwise.
+Then a final text, which may depart from what each Member State asked for at the outset, is put to the vote.
+Finally, each Member State votes in favour or against, abstains, or does not take part.
+A “yes” at this last step is compatible with three stories: the Member State obtained most of what it asked for, it contributed to a compromise without obtaining everything, or it rallied to a text it would have preferred to see drafted differently.
 The count does not allow them to be told apart.
 That would require sources on the negotiation itself, act by act, which the record of votes does not contain.
 The final vote is an observation, not a history of preferences and concessions.
+What research adds.
+The final vote shows that the French government accepted the text put to the Council; it reveals neither what that government asked for at the outset nor what it had to give up along the way.
+In this page’s record, Germany voted against 33 times and France twice.
+In another field, the reforms of the euro area from 2010 to 2015, Degner and Leuffen find, for France and Germany, similar average distances between initial positions and the agreements reached, and the study by Lundgren and co-authors ranks them among the five Member States least favoured by the outcome of these reforms.
+A final vote and the distance between an initial position and an agreement do not measure the same thing, even when they concern the same reform.
+To judge a government’s success in a negotiation, one must compare what it asked for with what it obtained: counting its refusals is not enough.
+The rallying of a government to a text it disapproved of is documented in the Council; none of the studies read measures its frequency among France’s votes.
+Tested against the research literature: votes and negotiations
+Measured here.
+The public votes of the Council on legislative acts, from 22 December 2009 to 11 December 2026: France voted against twice and abstained three times.
+Not measured: its initial positions and what it obtained.
+Consistent with.
+From 2010 to 2021, out of 1,154 votes, France voted against once and abstained twice: the lowest contestation rate of the twenty-eight Member States; Germany’s is 4.85% (Pourebrahimi, Table 3.10, whose numbers match those of this page).
+On the votes of 1998 to 2004, Hayes-Renshaw, van Aken and Wallace already saw two possible explanations: either France gets its interests accommodated, or its political culture leads it “to prefer to appear at the final stage of decision on the side of the majority”.
+Challenged by.
+The following studies, which challenge the first explanation if it is taken as a general one.
+In the reform of the euro area, from 2010 to 2015, France, Germany and Italy are among the five Member States for which the outcome departs most from the initial position (Lundgren and co-authors); on these reforms, France’s average distance to the outcome is close to Germany’s, 43.6 versus 47 on a 100-point scale (Degner and Leuffen); these studies of the euro-area reforms do not amount to two independent confirmations on legislative votes, and close averages demonstrate no equivalence.
+The final vote also hides part of the disagreements: on the texts debated in public by finance ministers from 2010 to 2015, among the governments that had mostly expressed disapproval, only 18% then voted against or abstained (Wratil and Hobolt); from 2004 to 2016, at least one Member State attached a formal statement to 26.89% of legislative acts, and at least one voted against 12.72% of them (Hagemann, Bailer and Herzog).
+Stéphanie Novak, who interviewed national delegations, describes an “old and well-established norm of losers rallying” (our translation).
+Rallying is therefore documented in the Council.
+Not established.
+What France obtained after 2015: none of the studies read measures it.
+Which of the readings holds for each text of the record, and whether France attaches statements to its votes in favour.
+References read
+Pourebrahimi Andouhjerdi, A., Essays on legislative decision-making in the European Union, doctoral thesis, Leiden University, 2025, hdl 1887/4175838.
+Hayes-Renshaw, F., van Aken, W. and Wallace, H., “When and Why the Council of Ministers of the EU Votes Explicitly”, European University Institute, RSCAS working paper 2005/25 (published in the Journal of Common Market Studies, 44(1), 2006).
+Lundgren, M., Bailer, S., Dellmuth, L., Tallberg, J. and Târlea, S., “Bargaining success in the reform of the Eurozone”, European Union Politics, 20(1), 2019, accepted manuscript.
+Degner, H. and Leuffen, D., “Franco-German cooperation and the rescuing of the Eurozone”, European Union Politics, 20(1), 2019.
+Wratil, C. and Hobolt, S., “Public deliberations in the Council of the European Union: Introducing and validating DICEU”, European Union Politics, 20(3), 2019.
+Hagemann, S., Bailer, S. and Herzog, A., “Signals to Their Parliaments?
+Governments’ Use of Votes and Policy Statements in the EU Council”, Journal of Common Market Studies, 57(3), 2019, accepted manuscript.
+Novak, S., “L’opacité du consensus.
+La prise de décision au Conseil de l’Union européenne”, La Vie des idées, 26 June 2009.
+Literature review checked on 12 December 2026: each reference was read in the version indicated, in the sections on which what is said of it rests.
 Does France transpose directives on time?
-After the vote, France must apply what has been adopted, whether or not it voted for it.
+Transposition deficit of Single Market directives, France and EU average, edition by edition (European Commission, scoreboards; series reconstructed by the author).
+According to the Commission’s scoreboard, as at 30 November 2025, 1.1% of the Single Market directives past their deadline had not been notified by France as fully transposed, the same as the EU average and above the 1% target set by the European Council; in the series the author reconstructed from 24 editions, France’s deficit had not reached or exceeded that average since the December 2015 edition, and was below it in 17 of the 23 editions compared since May 2009.
+After the vote, France must apply the acts that bind it, even if it voted against them.
 For a directive, the Treaty states: “A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed, but shall leave to the national authorities the choice of form and methods” (TFEU, art.
 288); each directive sets the date by which it must be transposed.
 Every year, in its Single Market Scoreboard, the European Commission measures the share of Single Market directives that are not transposed on time: this is the transposition deficit.
 As at 30 November 2025, this deficit stood at 1.1% in France, the same value as the EU average.
-That amounts to 11 directives out of 1,022.
+That amounts to 11 directives out of 1,022: those for which the Commission had not received complete notification by 5 December 2025, for directives whose deadline fell on or before 30 November 2025; it is an indicator of notification, distinct from the conformity deficit, discussed below.
+This indicator says neither how many directives were late and have since been transposed, nor whether their transposition is legally correct.
 The Commission also counts the directives it considers incorrectly transposed, on the basis of its infringement proceedings: this is the conformity deficit, at 1.5% for France.
 The EU average is 1.1%.
 The opening of infringement proceedings does not itself establish a breach found by the Court.
 The Commission places France among the nine Member States that combine a high transposition deficit and a high conformity deficit.
-France’s delay is growing.
-The same edition of the scoreboard places France among the Member States whose deficit shows a “worrying rise” compared with the previous edition (“France and Hungary (120%)”).
-It also places France among those whose average transposition delay lengthens the most (+3.2 months: the largest of the increases the Commission calls moderate; only Hungary’s is sharper).
-How these values were recorded, and the target set
-The Commission publishes these values only in an interactive table, with no file: they were recorded from an archived screenshot, and the EU averages checked against the Commission’s text.
+France loses its lead over the EU average.
+Between the previous edition and the latest one, its deficit went from 0.5% to 1.1%, and the EU’s from 0.8% to 1.1%.
+France’s favourable gap of 0.3 percentage points has disappeared: France has thus drawn level with an average that itself deteriorated by 0.3 percentage points, while its own deficit rose by 0.6 percentage points.
+The same edition of the scoreboard names France among the Member States whose deficit shows a “worrying rise” compared with the previous edition (“France and Hungary (120%)”).
+It also counts France among those whose average transposition delay lengthens the most (+3.2 months: the largest of the increases the Commission calls moderate; only Hungary’s is sharper).
+The long series puts this movement in context: over 23 editions compared, France was below the EU average in 17, level with it in 3 and above it in 3; its deficit ranged from 0.1% (2023) to 1.2% (2010), and exceeded the 1% target in only 3 editions.
+This series places France relative to the average at each date; it does not measure a change on a constant basis: the author reconstructed it from 24 editions of the scoreboard, between which the number of directives tracked, the publication frequency and EU membership changed.
+How these values were recorded, and what target was set
+The Commission publishes the latest edition only in an interactive table, with no file: its values were recorded from an archived screenshot, and the EU averages checked against the Commission’s text.
+The series in the chart was recorded edition by edition from the Commission’s scoreboards (documents from 2009 to 2020, pages kept by the EU web archive for 2021 to 2025); each value was checked against the figure restated in the following edition, where there is one; the November 2011 value for France is missing, as no edition was found for that date.
 The European Council set a transposition deficit target of 1% in 2007.
-The Commission lowered it to 0.5% (Single Market Act of 2011, Communication of March 2023).
+The Commission has proposed lowering it to 0.5% (Single Market Act of 2011, Communication of March 2023), but its scoreboards still measure Member States against the 1% target.
 France’s transposition indicators
 Indicator, as at 30 November 2025
 France
@@ -539,37 +588,59 @@ A delay can lead to infringement proceedings: the Commission, after giving the M
 Where a Member State has failed to notify measures transposing a directive adopted under a legislative procedure, the Court may, as soon as it finds the infringement, impose a lump sum or a penalty payment, not exceeding the amount specified by the Commission (art.
 260(3)).
 Before assessing a European promise, what should be checked?
-A campaign promise that touches on Europe can be read with five questions, in this order.
+A campaign promise that touches on Europe can be tested against five questions, in this order.
 Has the area been conferred on the Union?
-If not, France decides alone, while respecting the common rules; if the competence is shared, the room for manoeuvre depends on what the Union has already adopted.
+If not, or if the Union may only support, coordinate or supplement the action of the Member States in that area, France decides alone, while respecting the common rules; if the competence is shared, the room for manoeuvre depends on what the Union has already adopted.
 Who must propose?
-As a rule the Commission: France can ask for a proposal, through the Council or with other Member States, not table one alone.
+As a rule, the Commission: France can ask for a proposal, through the Council or with other Member States, but cannot table one alone.
 Which voting rule does the legal basis set?
-Under qualified majority, France can be outvoted; under unanimity, its vote against can block, its abstention cannot.
+Under qualified majority, France can be outvoted; under unanimity, its vote against is enough to block, its abstention is not.
 What will France have to do after adoption?
 Apply a regulation, transpose a directive by the set date, under the supervision of the Commission and the Court.
 What will the final vote show?
 France’s position at the last moment, not what it obtained along the way.
-What this page does not say
-It does not say whether the Union decides too much or too little, nor whether France carries much or little weight in it: none of the measures presented measures that.
-It does not relate votes against and abstentions to the number of votes in which each Member State could take part; such a normalisation would require building these denominators, and would still say nothing about influence.
-It counts neither acts of the Commission, nor decisions of the European Central Bank, nor judgments of the Court of Justice, nor Council votes on non-legislative acts, such as decisions on signing a trade agreement: the January 2026 decisions on signing the agreement between the Union and Mercosur, adopted by written procedure, fall outside the record, whatever each Member State’s vote.
-It reads the Treaties in force, without case law.
-The votes stand as at 1 October 2026, transposition as at 30 November 2025.
+Summary
+What to remember
+Saying “I will change the European rule” leaves a question open: who will have to say yes?
+In the areas the Treaties have not conferred on the Union, and in those where the Union only supports the action of the Member States, such as education, France decides alone, in compliance with Union law.
+Elsewhere, the Commission generally proposes; the Council, in which France sits alongside the other governments, acts and, in the ordinary legislative procedure, adopts the text with the European Parliament.
+In the Council’s public legislative votes, from 22 December 2009 to 11 December 2026, France voted against twice, abstained three times and voted in favour in every other case: its governments approved almost all the texts, and what they obtained shows in the negotiation, not in the vote.
+Whoever promises to block a European text should be asked whether France’s refusal is enough and, if not, which allies they count on.
+Whoever promises to replace it should be asked who will propose the new text and which majority will adopt it.
+Preventing a decision and having another one adopted are two distinct promises.
 Changing the European rules Un président peut-il tenir ses promesses?, the author’s book, in French: contents, excerpts and reviews →
+What this page does not say
+Whether the Union decides too much or too little, and whether France carries much or little weight in it: none of the indicators presented makes it possible to judge that.
+The influence of each Member State: the page does not relate votes against and abstentions to the number of votes in which each Member State could take part; such a normalisation would require building those denominators, and would still say nothing about influence.
+Coalitions: the blocking-minority calculation states what the rule requires, not which coalitions form.
+The Union’s other decisions: the page counts neither acts of the Commission, nor decisions of the European Central Bank, nor judgments of the Court of Justice, nor Council votes on non-legislative acts, such as those on signing a trade agreement.
+Thus the January 2026 decisions on signing the agreement between the Union and Mercosur, adopted by written procedure, fall outside the record, whatever each Member State’s vote.
+Case law: the page reads the Treaties in force, without the case law of the Court that interprets them.
+Dates: votes run to 11 December 2026 and transposition to 30 November 2025; the population is the one the Council uses for 2026.
 Frequently asked questions
 Can France block a European law?
 That depends on the voting rule the Treaty sets for the area.
-Under qualified majority, the most frequent rule, no Member State can block alone: as a general rule, a blocking minority must include at least four Council members, and where, under the Treaties, some Member States do not take part in the vote, it is calculated on the participating Member States alone (article 238(3) TFEU).
-Where the Treaty requires unanimity, for example for indirect taxation (article 113 TFEU) or the multiannual financial framework (article 312), a single vote against is enough to prevent adoption; an abstention is not.
+Under qualified majority, the most frequent rule, no Member State can block alone: in principle, a blocking minority must include at least four Council members, and where, under the Treaties, some Member States do not take part in the vote, it is calculated on the participating Member States alone (Article 238(3) TFEU).
+Where the Treaty requires unanimity, for example for indirect taxation (Article 113 TFEU) or the multiannual financial framework (Article 312), a single vote against is enough to prevent adoption; an abstention is not.
+What can France decide without the European Union?
+Everything the Treaties have not conferred on the Union remains with the Member States (Treaty on European Union, art.
+4 and 5): the Treaty itself names national security, which remains the sole responsibility of each Member State.
+In health, industry, culture, tourism, education, civil protection and administrative cooperation, the law stays national and the Union only supports, coordinates or supplements the action of the Member States (TFEU, art.
+6), without excluding other Union competences in the same sector, such as quality and safety standards for medicinal products (art.
+168(4)).
+In every case, France decides in compliance with Union law: it may not, for instance, within the scope of application of the Treaties, discriminate on grounds of nationality.
 How many times has France voted against a European law?
-In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times.
+In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 11 December 2026, France voted against twice and abstained three times.
 The texts it voted against were adopted by qualified majority.
-In the same record, Germany voted against 32 times and the Netherlands 41 times; these raw counts do not measure a Member State’s influence.
+In the same record, Germany voted against 33 times and the Netherlands 41 times; these raw counts do not measure a Member State’s influence.
+Does a vote in favour by France mean it got what it wanted?
+Not necessarily.
+The final vote records France’s position at the last moment, after a negotiation that the vote does not show: a vote in favour is compatible with a text that gives France most of what it asked for, with a compromise in which it gave ground on some points, or with rallying to a text it would have preferred to see drafted differently.
+The count of votes cannot tell these readings apart; that would require sources on the negotiation, act by act.
 Does France transpose EU directives on time?
-According to the European Commission’s Single Market Scoreboard, as at 30 November 2025, 1.1% of Single Market directives whose deadline had passed had not been transposed in France, the same as the EU average.
-The Commission’s target is 0.5%.
-The directives it considers incorrectly transposed, on the basis of its infringement proceedings, amounted to 1.5% for France.
+According to the European Commission’s Single Market Scoreboard, as at 30 November 2025, 1.1% of Single Market directives whose deadline had passed had not been notified by France as fully transposed, the same as the EU average.
+The target set by the European Council in 2007 is 1%; the Commission has proposed lowering it to 0.5%.
+The directives it considered incorrectly transposed, on the basis of its infringement proceedings, amounted to 1.5% for France.
 The EU average was 1.1%.
 According to the same edition, France’s deficit rose by 120% compared with the previous edition.
 Sources
@@ -577,38 +648,64 @@ Treaty on European Union, consolidated version, Official Journal of the European
 4, 5, 15, 16 and 17.
 Treaty on the Functioning of the European Union, same Official Journal, art.
 2 to 6, 18, 76, 238, 241, 258 to 260, 288, 293 and 294, and the whole Treaty for the legal bases; Protocol No 36 on transitional provisions.
-Council of the European Union, search of voting results on legislative acts (recorded on 6 October 2026); “voting result” notes of the public register of documents, linked to the five acts of the table; monthly summary of Council acts, May 2021 (ST 8962/21, 28 June 2021); General Secretariat of the Council, Guide to the ordinary legislative procedure, 2010, annex III (doi 10.2860/74684).
+Council of the European Union, search of voting results on legislative acts (recorded on 12 December 2026); “voting result” notes of the public register of documents, linked to the five acts of the table; monthly summary of Council acts, May 2021 (ST 8962/21, 28 June 2021); General Secretariat of the Council, Guide to the ordinary legislative procedure, 2010, Annex III (doi 10.2860/74684).
+Council of the European Union, Council Decision (EU, Euratom) 2025/2427 of 17 November 2025 amending its Rules of Procedure, Annex III (population of each Member State for qualified majority, applicable in 2026), Official Journal of the European Union, L series, 27 November 2025 (EUR-Lex, CELEX 32025D2427).
 Official Journal of the European Union (EUR-Lex), the five acts of the table, linked row by row.
 Ondarza, Nicolai von and Bochtler, Paul, Public Voting Data of the Council of the EU, version 2.0.0, SWP, 2023, doi 10.7802/2560, CC BY 4.0 licence.
 European Commission, Single Market and Competitiveness Scoreboard, transposition, edition as at 30 November 2025.
-The figures, the checks and the chart are produced by a single script.
-It rereads the archived Treaty, where each quotation is found word for word, the SWP dataset and the archived documents of the five acts.
-The counts of votes by Member State, recorded in a browser, and the count of each act, read in the annex to the Council’s note, are transcribed in the script, which stops if the recalculation from the SWP dataset contradicts them over the common period; votes after March 2023 have no second dataset.
-For the two votes against in the SWP dataset that the count sets aside, the script rereads the archived summary of the Council’s acts for May 2021 and checks that the SWP dataset carries nothing but them between the two votes that frame them in the Council’s search, which are transcribed.
+The figures, the checks and the charts are produced by a single script.
+It reads the archived Treaties, in which it finds each quotation word for word, as well as the SWP dataset and the archived documents of the five acts.
+The counts of votes by Member State, recorded in a browser, and the count of each act, read in the annex to the Council’s note, are transcribed in the script, which stops if the recalculation from the SWP dataset contradicts them over the common period, apart from the discrepancies explained in the data file; for votes after March 2023 there is no second dataset.
+For the two votes against in the SWP dataset that the count sets aside, the script reads the archived summary of the Council’s acts for May 2021 and checks that, between the two votes that frame them in the Council’s search (votes transcribed in the script), the SWP dataset contains no other entry.
+The population of each Member State is read by the script from the archived Council decision, and the script stops if the shares it calculates do not match, after rounding, those stated in the decision; the blocking-minority calculation is the author’s.
 The transposition indicators are transcribed from a screenshot, and their EU averages checked against the Commission’s text.
 Download the data (CC BY 4.0 licence): CSV, long format; JSON, with the legal bases, the explained gaps, the five acts and the report of the checks.
-This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
+This dataset is also archived on Zenodo, with the six other datasets in the same series and their methods note, under a permanent identifier: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
-Raw number of votes against and abstentions — different lengths of membership and fields of participation
-In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times; it voted in favour in every other case.
+Raw number of votes against and abstentions — different lengths of membership and scopes of participation
+In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 11 December 2026, France voted against twice and abstained three times; it voted in favour in every other case.
 Interpretive caveat.
 Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
-Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
+Council of the EU, voting results search (retrieved 12 December 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
+Download PNG
+SVG
+Blocking minority in the Council in 2026: share of the population and number of States
+Assumption: ordinary qualified majority, all twenty-seven Member States take part, all other States vote in favour.
+In 2026, France alone (15.18% of the Union’s population counted in the Council) does not block an act, nor does it together with Germany (33.65%); with Germany and Italy (46.84%), the population exceeds the 35% threshold, but a fourth State is missing; once the least populous State, Malta, is added (46.96%, four States), the group blocks.
+France and the three least populous States (Malta, Luxembourg, Cyprus) together account for 15.67% and do not block: population too small.
+Interpretive caveat.
+The first four rows are cumulative; the last one tests a different coalition.
+General rule (TEU, Art.
+16(4)): an act is adopted with at least 15 of the 27 States representing at least 65% of the population; it is blocked if at least 4 States not voting in favour bring together more than 35% of the population, or if at least 13 States, whatever their population, do not vote in favour.
+An abstention counts as a vote that does not support the act.
+When some States do not take part in the vote, the calculation covers the participating States only (TFEU, Art.
+238(3)); when the Council acts on a proposal from neither the Commission nor the High Representative, 72% of the members and 65% of the population are required.
+Population set each year by the Council on the basis of Eurostat data.
+Council Decision (EU, Euratom) 2025/2427 of 17 November 2025, Annex III; author’s calculation, in inhabitants
+Download PNG
+SVG
+Transposition deficit of Single Market directives, France and EU average
+By edition of the Commission’s scoreboard, from May 2009 to November 2025, France’s transposition deficit is below the EU average in 17 of the 23 editions compared, equal to it in 3 and above it in 3; in November 2025, it reaches the average, at 1.1%, for the first time since December 2015.
+Interpretive caveat.
+Series compiled by the author from 24 editions of the Commission’s scoreboard.
+The number of directives monitored (about 1,500 in 2011, about 1,000 since 2016), the frequency and the membership of the Union have changed: the series places France relative to the average at each date; it does not measure a change on a constant basis.
+No data for France in November 2011.
+European Commission, Internal Market Scoreboard then Single Market Scoreboard (24 editions, 2009-2025); compiled by the author
 Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
-“What can France decide in the European Union?” TEU and TFEU, Council of the EU, Official Journal, SWP / GESIS and European Commission data, retrieved 6 October 2026 (Council votes, retrieved on that date; transposition as at 30 November 2025). https://stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
+“What can France decide in the European Union?” TEU and TFEU, Council of the EU, Official Journal, SWP / GESIS and European Commission data, retrieved 12 December 2026 (Council votes, retrieved on that date; transposition as at 30 November 2025). https://stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
 Copy citation
 In three sentences
-What the Treaties have not conferred on the Union remains with the Member States: France decides alone there, while respecting the common rules.
-Where the Union has competence, the Commission generally proposes, and the Council votes most often by qualified majority, sometimes unanimously.
-In the public votes of the Council on legislative acts, from 22 December 2009 to 1 October 2026, France voted against twice and abstained three times; a vote in favour does not say what it obtained or gave up in the negotiation.
+In the areas the Treaties have not conferred on the Union, and in those where the Union only supports the action of the Member States, such as education, France decides alone, while respecting the common rules.
+Elsewhere, the Commission generally proposes and the Council votes, sometimes unanimously but most often by qualified majority, under which France can block a text only with at least three other Member States.
+In the public votes of the Council on legislative acts, from 22 December 2009 to 11 December 2026, France voted against twice, and the two texts were adopted; it abstained three times and voted in favour in every other case: these votes do not say what it obtained or gave up in the negotiation.
 Copy summary
 The data
-The votes against, abstentions and non-participation of each Member State in the Council, the five acts on which France did not vote in favour with their count and references, the TFEU legal bases by decision rule and France’s transposition indicators; the same content exists in CSV, long format, readable in a spreadsheet.
+The votes against, abstentions and non-participation of each Member State in the Council, the five acts on which France did not vote in favour, with their count and references, the TFEU legal bases by decision rule and France’s transposition indicators; the same content is available in CSV (long format), readable in a spreadsheet.
 Download JSON CSV
 Data and charts CC BY 4.0 — free reuse, including commercial, with attribution.
 Text under copyright — short quotations permitted, full reproduction on request.
@@ -621,12 +718,103 @@ LinkedIn
 X
 Email
 Copy link
+Five bars, as a percentage of the Union's population used by the Council for 2026, under ordinary qualified majority, all twenty-seven taking part and all other Member States voting in favour, with the 35% threshold: France alone, 15.18%, does not block; with Germany, 33.65%, does not block; with Italy, 46.84%, does not block, for lack of a fourth Member State; with Malta, 46.96%, blocks; France with the three least populous Member States (Malta, Luxembourg, Cyprus), 15.67%, does not block, for lack of population.
 Horizontal bars, one per Member State, sorted by total: votes against in a dark shade, abstentions in a light shade, with both numbers after each bar; France, in blue, is at the bottom of the list.
 The values are in the table below the figure.
-Raw number of votes against and abstentions — different lengths of membership and fields of participation
-Raw number of votes against and abstentions — different lengths of membership and fields of participation
+Two lines, share of Single Market directives not transposed on time, by edition of the Commission's scoreboard, from May 2009 to November 2025: France in blue, EU average in grey, 1% target dashed.
+France is below the average in 17 of the 23 editions compared; its deficit ranges from 0.1% (2023) to 1.2% (2010); in the latest edition, France and the average stand at 1.1%.
+No data for France in November 2011.
+Raw number of votes against and abstentions — different lengths of membership and scopes of participation
+Blocking minority in the Council in 2026: share of the population and number of States
+Transposition deficit of Single Market directives, France and EU average
+Blocking minority in the
+Council in 2026: share of the population and number of
+States
+Assumption: ordinary qualified majority, all twenty-seven Member
+States take part, all other States vote in favour.
+Theoretical examples, not a forecast of alliances.
+France
+other States
+more than 35%: blocking minority, with at least four States
+France
+1 State
+France
+does not block
++ Germany
+2 States
+France
+Germany
+does not block
++ Italy
+3 States
+France
+Germany
+Italy
+does not block: only three States
++ Malta
+4 States
+France
+Germany
+Italy
+blocks
+France and the three least
+4 States
+populous States (Malta, Luxembourg, Cyprus)
+France
+does not block: population too small
+Council Decision (EU, Euratom) 2025/2427 of 17 November 2025, Annex III; author's calculation, in inhabitants
+The first four rows are cumulative; the last one tests a different coalition.
+General rule (TEU, Art.
+16(4)): an act is adopted with at least 15 of the 27 States representing at least 65% of the population; it is blocked if at least 4 States not voting in favour bring together more than 35% of the population, or if at least 13 States, whatever their population, do not vote in favour.
+An abstention counts as a vote that does not support the act.
+When some States do not take part in the vote, the calculation covers the participating States only (TFEU, Art.
+238(3)); when the Council acts on a proposal from neither the Commission nor the High Representative, 72% of the members and 65% of the population are required.
+Population set each year by the Council on the basis of Eurostat data.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Blocking minority in the Council in 2026: share of the population and number of States
+Assumption: ordinary qualified majority, all twenty-seven Member States take part, all other States vote in favour.
+Theoretical examples, not a forecast of alliances.
+France
+other States
+more than 35%: blocking minority, with at least four States
+France
+France
+1 State
+does not block
++ Germany
+France
+Germany
+2 States
+does not block
++ Italy
+France
+Germany
+Italy
+3 States
+does not block: only three States
++ Malta
+France
+Germany
+Italy
+4 States
+blocks
+France and the three least populous States
+(Malta, Luxembourg, Cyprus)
+France
+4 States
+does not block: population too small
+Council Decision (EU, Euratom) 2025/2427 of 17 November 2025, Annex III; author's calculation, in inhabitants
+The first four rows are cumulative; the last one tests a different coalition.
+General rule (TEU, Art.
+16(4)): an act is adopted with at least 15 of the 27 States representing at least 65% of the population; it is blocked if at least 4 States not voting in favour bring together more than 35% of the population, or if at least 13 States, whatever their population, do not vote in favour.
+An abstention counts as a vote that does not support the act.
+When some States do not take part in the vote, the calculation covers the participating States only (TFEU, Art.
+238(3)); when the Council acts on a proposal from neither the Commission nor the High Representative, 72% of the members and 65% of the population are required.
+Population set each year by the Council on the basis of Eurostat data.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
+Raw number of votes against and abstentions — different lengths of membership and scopes of participation
 by Member State, public votes of the
-Council of the EU on legislative acts, 22 December 2009 to 1 October 2026
+Council of the EU on legislative acts, 22 December 2009 to 11 December 2026
 against
 abstention
 United Kingdom
@@ -641,14 +829,14 @@ Slovakia
 Belgium
 Sweden
 Denmark
-Estonia
 Luxembourg
-Malta
 Spain
-Finland
+Estonia
+Malta
 Italy
-Latvia
+Finland
 Portugal
+Latvia
 Slovenia
 Romania
 Ireland
@@ -657,11 +845,11 @@ Cyprus
 Greece
 Lithuania
 France
-Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
+Council of the EU, voting results search (retrieved 12 December 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
 Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
-Raw number of votes against and abstentions — different lengths of membership and fields of participation
-by Member State, public votes of the Council of the EU on legislative acts, 22 December 2009 to 1 October 2026
+Raw number of votes against and abstentions — different lengths of membership and scopes of participation
+by Member State, public votes of the Council of the EU on legislative acts, 22 December 2009 to 11 December 2026
 against
 abstention
 United Kingdom
@@ -676,14 +864,14 @@ Slovakia
 Belgium
 Sweden
 Denmark
-Estonia
 Luxembourg
-Malta
 Spain
-Finland
+Estonia
+Malta
 Italy
-Latvia
+Finland
 Portugal
+Latvia
 Slovenia
 Romania
 Ireland
@@ -692,7 +880,35 @@ Cyprus
 Greece
 Lithuania
 France
-Council of the EU, voting results search (retrieved 6 October 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
+Council of the EU, voting results search (retrieved 12 December 2026); check: SWP / GESIS, doi 10.7802/2560, 22 December 2009 to 28 March 2023
 Raw counts, not a ranking of influence: United Kingdom until its withdrawal (2020), Croatia since its accession (2013); Denmark and Ireland do not take part in some acts.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
-By Stéphane Lalut, economist and independent researcher.
+Transposition deficit of
+Single Market directives,
+France and EU average
+share of directives whose deadline has passed and which have not been transposed, by edition of the scoreboard, from May 2009 to
+November 2025
+France
+EU average
+target set by the European
+Council in 2007: 1%
+half-yearly editions, then annual
+European Commission, Internal Market Scoreboard then Single Market Scoreboard (24 editions, 2009-2025); compiled by the author
+Series compiled by the author from 24 editions of the Commission's scoreboard.
+The number of directives monitored (about 1,500 in 2011, about 1,000 since 2016), the frequency and the membership of the Union have changed: the series places France relative to the average at each date; it does not measure a change on a constant basis.
+No data for France in November 2011.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Transposition deficit of Single Market directives, France and EU average
+share of directives whose deadline has passed and which have not been transposed, by edition of the scoreboard, from May 2009 to November 2025
+France
+EU average
+half-yearly editions, then annual
+target set by the
+European Council in 2007: 1%
+France 1.1%
+average 1.1%
+European Commission, Internal Market Scoreboard then Single Market Scoreboard (24 editions, 2009-2025); compiled by the author
+Series compiled by the author from 24 editions of the Commission's scoreboard.
+The number of directives monitored (about 1,500 in 2011, about 1,000 since 2016), the frequency and the membership of the Union have changed: the series places France relative to the average at each date; it does not measure a change on a constant basis.
+No data for France in November 2011.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
