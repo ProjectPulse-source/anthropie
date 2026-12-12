@@ -17,6 +17,12 @@
   rendu ; relecture phrase à phrase des phrases nouvelles du texte servi (trois maladresses corrigées) ; LanguageTool :
   0 signalement en français, 2 faux en anglais (orthographe britannique) ; instantanés refaits (253 phrases FR et EN) ;
   recette 320 à 1 600 px FR et EN : OK.
+- **Publication** (l'auteur : « pousse ») : `ead83fbc..d997b292`, avec `404b8c36` (constellations des idées en anglais,
+  autre session, montré avant) ; `d997b292` fusionne le commit du robot de veille du projet de loi de finances
+  (`ead83fbc`, `plf_veille.json` seul), arrivé sur l'origine entre-temps ; `check-all --ci` à 0 sur l'état fusionné.
+  Déploiement 48985458543 réussi (contrôle de fumée compris) ; version servie attestée, FR et EN : texte servi = build =
+  instantané relu (253 phrases chacune, 0 écart ; témoin : une valeur altérée dans le build, 2 écarts vus) ; IndexNow
+  48985458487 : `/effet-rebond/` et `/en/rebound-effect/` soumises.
 
 ## 2026-12-10 — Empreinte matières (AWP-04) : nouvelle série d'Eurostat adoptée (décision de l'auteur)
 
