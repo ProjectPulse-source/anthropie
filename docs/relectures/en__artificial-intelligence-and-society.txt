@@ -1,4 +1,4 @@
-# relu le 2026-12-09 ; texte servi de /en/artificial-intelligence-and-society/ ; empreinte 43cead7970e08394 (356 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /en/artificial-intelligence-and-society/ ; empreinte 4493e41396fe989a (359 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Artificial Intelligence and Society: Costs, Knowledge and Power
 By Stéphane Lalut, economist and independent researcher.
@@ -7,7 +7,7 @@ But what becomes of the costs it does not show, the work it is said to replace, 
 And who checks its answers?
 In six texts published in 2026 in three French journals, two books and a working paper, the economist Stéphane Lalut offers an economic, historical and social reading of it.
 This page summarises them in English; the texts themselves are in French.
-Page updated 5 December 2026
+Page updated 12 December 2026
 What a system does not see or count does not disappear: it passes to others.
 To the districts of Marseille where data centres are being built, to those whose work escapes the metrics, to those who contest least, to the user who has to check.
 The thread that connects these texts; a reading based on those published from January to 3 November 2026.
@@ -240,6 +240,9 @@ For the answers of large language models, ANTHROPIE describes how verification i
 607).
 It follows the effects at school, where part of the burden passes to the teacher, who has to check, contextualise and rewrite (p.
 606).
+The shift onto the judge can be measured.
+A study, whose protocol has been pre-registered since 12 December 2026, examines court decisions that record false legal references, as listed in Damien Charlotin’s database: it sets out to measure who performs the verification work they require, and who bears its cost.
+Its hypotheses, decision rules and coding scheme were deposited before any of the cases meant to test them was coded: “La dette de vérification devant les juges : protocole préenregistré” (Zenodo, 2026; in French, with an English summary).
 Two pages of this website take up this question.
 How did writing transform thought? sets the two objections to writing in Plato’s Phaedrus against criteria proposed in 2026 for judging dependence on AI: a correct answer is not yet knowledge.
 A French literature activity for the Première class (students aged 16-17; page in French) has students compare two answers on who wrote a famous quotation, written on the model of an AI assistant’s, then look for the answer in the works themselves.

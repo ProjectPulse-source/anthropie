@@ -22,11 +22,15 @@
 
 meta:
   registry_version: "1.25"
-  last_updated: "2026-11-04"
+  last_updated: "2026-12-12"
   maintainer: "Stéphane Lalut"
   total_works: 44
   source_registry: "registre_soumissions_v73.xlsx"
   changelog:
+    v1_30: |
+      Ajout d'une œuvre de type preregistration : « La dette de vérification devant les juges : protocole préenregistré »
+      (Zenodo 10.5281/zenodo.25137597, concept 25137596, 2026-12-12). 46 entrées après l'ajout. total_works reste à 44 :
+      le registre comptait déjà 45 entrées pour 44 déclarées avant cet ajout, écart antérieur dont la cause n'est pas établie.
     v1_29: |
       AWP-04 version 2 (FR 10.5281/zenodo.24768004, EN 24768021 ; concepts 19269243 / 19439920 inchangés),
       publiée le 2026-12-03 sous un nouveau titre : effet de périmètre distingué du transfert, deux comptabilités du
@@ -1238,6 +1242,28 @@ works:
       en: "Direct payment for healthcare did not begin with 1980s structural adjustment. Drawing on colonial archives, Valéry Ridde shows that colonial Senegal already charged African patients — hospital fees, medical taxes, provider bonuses — behind a proclaimed policy of free care."
     related_works: [awp-03]
     notes: "2e parcours Lectures. Commande Barbara Blum. Publiée 2026-07-03, recension du livre de Valéry Ridde (Science et bien commun, 2025). DOI au format compact OpenEdition (10.4000/16ihm)."
+
+  # ===========================================================================
+  # Protocole préenregistré : dette de vérification (dépôt P1)
+  # ===========================================================================
+  - id: prereg-dette-verification
+    type: preregistration
+    canonical_title:
+      fr: "La dette de vérification devant les juges : protocole préenregistré"
+    publication_date_fr: "2026-12-12"
+    license: "CC-BY 4.0"
+    abstract_short:
+      fr: "Protocole préenregistré (protocole v2.1, amendement v2.2, précision du 12/12/2026) d'une étude des décisions de justice qui consignent des références juridiques fausses, recensées par l'AI Hallucination Cases Database : qui accomplit le travail de vérification qu'elles exigent, et qui en supporte le coût. Déposé avant le codage des affaires qui doivent l'éprouver ; aucun résultat."
+      en: "Pre-registered protocol (protocol v2.1, amendment v2.2, clarification of 12 December 2026) for a study of court decisions that record false legal references, as listed in the AI Hallucination Cases Database: who performs the verification work they require, and who bears its cost. Deposited before the coding of the cases meant to test it; no results."
+    keywords:
+      fr: [dette de vérification, hallucinations, références juridiques fausses, juridictions, sanctions, répartition des coûts, préenregistrement]
+      en: [verification debt, hallucinations, false legal references, courts, sanctions, cost allocation, preregistration]
+    deposits:
+      zenodo_fr: { doi: "10.5281/zenodo.25137597", url: "https://doi.org/10.5281/zenodo.25137597", status: published, date: "2026-12-12", version: "1", concept_doi: "10.5281/zenodo.25137596" }
+    site_pages:
+      fr: "https://stephane-lalut.com/intelligence-artificielle-et-societe/#verification"
+      en: "https://stephane-lalut.com/en/artificial-intelligence-and-society/#verification"
+    notes: "Dépôt P1 de la recherche « dette de vérification » (chantier 06_PROMOTION/RECHERCHE_DETTE_VERIFICATION_2026-12-05/PHASE_2/DEPOT_P1) ; communauté Zenodo anthropie-working-papers ; publié par l'API le 12/12/2026 sur mandat de l'auteur. L'article de résultats sera une œuvre distincte."
 
 # =============================================================================
 # CHANTIER DE COMPLETION RÉSIDUEL (v1.2)

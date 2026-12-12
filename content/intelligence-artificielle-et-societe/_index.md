@@ -4,13 +4,15 @@ og_image: "images/og-texte-ia.jpg"
 description: "Chacun sur son terrain, six textes de Stéphane Lalut parus en 2026 dans En attendant Nadeau, Terrestres et Sociologie du travail montrent un signal pris pour ce qu'il devait établir : une dépendance pour une nécessité, une métrique pour le travail accompli, l'absence de recours pour une décision juste. Avec deux de ses livres et le working paper AWP-06, ils traitent l'intelligence artificielle comme fait économique, historique, politique, culturel et social."
 chapo: "L'intelligence artificielle promet de simplifier le travail, d'améliorer les décisions et de faciliter l'accès au savoir. Mais que deviennent les coûts qu'elle ne montre pas, le travail qu'elle prétend remplacer, les erreurs qu'une administration ne corrige pas quand personne ne les conteste ? Et qui vérifie ses réponses ? À partir de six textes parus en 2026 dans trois revues, de deux de ses livres et d'un document de travail, l'économiste Stéphane Lalut en propose une lecture économique, historique et sociale."
 date: 2026-12-04
-lastmod: 2026-12-05
+lastmod: 2026-12-12
 og_title: "Intelligence artificielle et société — S. Lalut"
 journal:  # révisions qui changent la lecture de la page (registre interne, jamais affiché)
   - date: 2026-12-04
     texte: "Création du dossier (commande /dossier-ia-societe, décision de l'auteur du 04/12/2026), après lecture intégrale des six textes, des passages des deux livres et des pages liées ; citations vérifiées sur les versions parues ; vérification contradictoire arbitrée le même jour (fil élargi aux six textes, attributions précisées)."
   - date: 2026-12-05
     texte: "Refonte de forme (maquette D+, arbitrée le 05/12/2026 après deux vérifications contradictoires et un test du premier écran) : chapô qui part des questions du lecteur, phrase du fil en exergue avec ceux qui supportent le report, quatre axes, réponse en tête de chaque question, tableau du report, schémas, confrontation à la recherche sur la nécessité ; aucune conclusion modifiée."
+  - date: 2026-12-12
+    texte: "Ajout, dans « Qui vérifie, quand la réponse est fluide ? », de l'étude préenregistrée le 12/12/2026 sur la dette de vérification devant les juges (protocole déposé sur Zenodo, DOI 10.5281/zenodo.25137597), sur mandat de l'auteur ; aucun résultat annoncé."
 # Maquette D+ (partials/fil-axes.html ; shortcodes tableau-report, chaine-etapes) : chaque phrase reprend la page.
 fil:
   phrase: "Ce qu'un dispositif ne voit pas ou ne compte pas ne disparaît pas pour autant : il passe à d'autres."
@@ -236,6 +238,8 @@ Le jalon «&nbsp;Algorithmes&nbsp;: prédire sans voir, gouverner sans nom&nbsp;
 <p class="surtitre-bloc">Ce que disent les textes</p>
 
 Pour les réponses des grands modèles de langage, *ANTHROPIE* décrit un report de la vérification&nbsp;: «&nbsp;L'ordre phrastique impeccable déporte le désordre de la vérification&nbsp;» (p.&nbsp;589)&nbsp;; le livre parle plus loin d'une «&nbsp;dette de vérification&nbsp;» qui «&nbsp;bascule sur l'usager, l'éditeur, le juge&nbsp;» (p.&nbsp;607). Il en suit les effets à l'école, où une part de la charge passe à l'enseignant, «&nbsp;tenu de vérifier, contextualiser, réécrire&nbsp;» (p.&nbsp;606).
+
+Le report vers le juge se prête à une mesure. Une étude, dont le protocole est préenregistré depuis le 12&nbsp;décembre&nbsp;2026, examine les décisions de justice qui consignent des références juridiques fausses, recensées par la base de Damien Charlotin&nbsp;: elle se propose de mesurer qui accomplit le travail de vérification qu'elles exigent, et qui en supporte le coût. Ses hypothèses, ses règles de décision et sa grille de codage ont été déposées avant que soient codées les affaires appelées à les éprouver&nbsp;: [«&nbsp;La dette de vérification devant les juges&nbsp;: protocole préenregistré&nbsp;»](https://doi.org/10.5281/zenodo.25137597) (Zenodo, 2026).
 
 Deux pages du site traitent cette question. [«&nbsp;Comment l'écriture a-t-elle transformé la pensée&nbsp;?&nbsp;»](/comment-lecriture-a-transforme-la-pensee/) confronte les deux objections du *Phèdre* de Platon à l'écriture aux critères proposés en 2026 pour juger la dépendance à l'IA&nbsp;: une réponse juste n'est pas encore un savoir. L'[activité de littérature pour la Première](/enseignants/litterature/) fait comparer aux élèves deux réponses sur l'auteur d'une citation célèbre, rédigées sur le modèle de celles d'un assistant d'IA, puis chercher la réponse dans les œuvres elles-mêmes.
 

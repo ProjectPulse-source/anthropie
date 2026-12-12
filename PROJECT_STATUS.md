@@ -750,6 +750,15 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-12 (nuit) — Étude préenregistrée « dette de vérification » : dépôt Zenodo et dossier IA
+
+- Protocole préenregistré déposé sur Zenodo (communauté Anthropie), sur mandat de l'auteur : DOI 10.5281/zenodo.25137597 (concept 25137596) ; fichiers servis identiques aux fichiers visés.
+- Dossier « Intelligence artificielle et société », FR et EN : un paragraphe dans « Qui vérifie, quand la réponse est
+  fluide ? » présente l'étude et renvoie au protocole, sans résultat annoncé ; journal interne et `lastmod` au 12/12 ;
+  instantanés de relecture refaits.
+- `data/works.yaml` : entrée `prereg-dette-verification` (type `preregistration`) ; `total_works` laissé à 44 (le
+  registre comptait déjà 45 entrées avant l'ajout, cause non établie). `static/llms.txt` : une ligne FR, une ligne EN.
+
 ### 2026-12-11 (nuit, fin) — Constellations des idées en anglais (chercheur indépendant, écriture)
 
 - Les deux pages d'« Idées et méthode » qui ont une version anglaise reçoivent leur constellation dans les mots de la page

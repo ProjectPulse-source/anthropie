@@ -5,13 +5,15 @@ og_image: "images/og-texte-ia-en.jpg"
 description: "Each in its own field, six texts by Stéphane Lalut published in 2026 in three French journals (En attendant Nadeau, Terrestres, Sociologie du travail) show a signal being taken for what it was supposed to establish: dependence for necessity, a metric for work done, the absence of appeals for a just decision. Together with two books and a working paper by the same author, they treat artificial intelligence as an economic, historical, political, cultural and social fact."
 chapo: "Artificial intelligence promises to simplify work, improve decisions and widen access to knowledge. But what becomes of the costs it does not show, the work it is said to replace, the errors an administration does not correct when no one contests them? And who checks its answers? In six texts published in 2026 in three French journals, two books and a working paper, the economist Stéphane Lalut offers an economic, historical and social reading of it. This page summarises them in English; the texts themselves are in French."
 date: 2026-12-04
-lastmod: 2026-12-05
+lastmod: 2026-12-12
 og_title: "Artificial Intelligence and Society — S. Lalut"
 journal:  # internal register, never displayed
   - date: 2026-12-04
     texte: "Dossier created (decision of the author, 04/12/2026), after a full reading of the six texts, the book passages and the related pages; quotations checked against the published versions; adversarial checking arbitrated the same day (thread extended to all six texts, attributions made more precise)."
   - date: 2026-12-05
     texte: "Form revision (mock-up D+, arbitrated on 05/12/2026 after two rounds of adversarial checking and a first-screen test): standfirst starting from the reader's questions, the connecting thread set out at the top with those who bear the shift, four axes, the answer at the head of each question, table of the shift, diagrams, research literature on necessity; no conclusion changed."
+  - date: 2026-12-12
+    texte: "Added, in \"Who checks, when the answer is fluent?\", the study pre-registered on 12/12/2026 on verification debt before the courts (protocol deposited on Zenodo, DOI 10.5281/zenodo.25137597), on the author's instruction; no result announced."
 # Mock-up D+ (partials/fil-axes.html; shortcodes tableau-report, chaine-etapes): every sentence comes from the page.
 fil:
   phrase: "What a system does not see or count does not disappear: it passes to others."
@@ -237,6 +239,8 @@ The milestone "Algorithmes : prédire sans voir, gouverner sans nom" ("Algorithm
 <p class="surtitre-bloc">What the texts say</p>
 
 For the answers of large language models, *ANTHROPIE* describes how verification is passed on: the flawless order of sentences shifts the disorder of verification onto the user (French edition p. 589); further on, the book speaks of a verification debt that falls on the user, the publisher and the judge (p. 607). It follows the effects at school, where part of the burden passes to the teacher, who has to check, contextualise and rewrite (p. 606).
+
+The shift onto the judge can be measured. A study, whose protocol has been pre-registered since 12 December 2026, examines court decisions that record false legal references, as listed in Damien Charlotin's database: it sets out to measure who performs the verification work they require, and who bears its cost. Its hypotheses, decision rules and coding scheme were deposited before any of the cases meant to test them was coded: [“<span lang="fr">La dette de vérification devant les juges&nbsp;: protocole préenregistré</span>”](https://doi.org/10.5281/zenodo.25137597) (Zenodo, 2026; in French, with an English summary).
 
 Two pages of this website take up this question. [How did writing transform thought?](/en/how-writing-transformed-thought/) sets the two objections to writing in Plato's *Phaedrus* against criteria proposed in 2026 for judging dependence on AI: a correct answer is not yet knowledge. A [French literature activity](/enseignants/litterature/) for the *Première* class (students aged 16-17; page in French) has students compare two answers on who wrote a famous quotation, written on the model of an AI assistant's, then look for the answer in the works themselves.
 

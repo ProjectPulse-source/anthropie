@@ -1,4 +1,4 @@
-# relu le 2026-12-09 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte f755520100149075 (352 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte 703bc601bf3a397d (355 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Intelligence artificielle et société : coûts, savoir et pouvoir
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -6,7 +6,7 @@ L’intelligence artificielle promet de simplifier le travail, d’améliorer le
 Mais que deviennent les coûts qu’elle ne montre pas, le travail qu’elle prétend remplacer, les erreurs qu’une administration ne corrige pas quand personne ne les conteste ?
 Et qui vérifie ses réponses ?
 À partir de six textes parus en 2026 dans trois revues, de deux de ses livres et d’un document de travail, l’économiste Stéphane Lalut en propose une lecture économique, historique et sociale.
-Page mise à jour le 5 décembre 2026
+Page mise à jour le 12 décembre 2026
 Ce qu’un dispositif ne voit pas ou ne compte pas ne disparaît pas pour autant : il passe à d’autres.
 Aux quartiers marseillais où s’installent des data centers, à ceux dont le travail échappe aux métriques, à ceux qui contestent le moins, à l’usager qui doit vérifier.
 Le fil qui relie ces textes ; lecture établie sur ceux parus de janvier au 3 novembre 2026.
@@ -239,6 +239,9 @@ Pour les réponses des grands modèles de langage, ANTHROPIE décrit un report d
 607).
 Il en suit les effets à l’école, où une part de la charge passe à l’enseignant, « tenu de vérifier, contextualiser, réécrire » (p.
 606).
+Le report vers le juge se prête à une mesure.
+Une étude, dont le protocole est préenregistré depuis le 12 décembre 2026, examine les décisions de justice qui consignent des références juridiques fausses, recensées par la base de Damien Charlotin : elle se propose de mesurer qui accomplit le travail de vérification qu’elles exigent, et qui en supporte le coût.
+Ses hypothèses, ses règles de décision et sa grille de codage ont été déposées avant que soient codées les affaires appelées à les éprouver : « La dette de vérification devant les juges : protocole préenregistré » (Zenodo, 2026).
 Deux pages du site traitent cette question. « Comment l’écriture a-t-elle transformé la pensée ? » confronte les deux objections du Phèdre de Platon à l’écriture aux critères proposés en 2026 pour juger la dépendance à l’IA : une réponse juste n’est pas encore un savoir.
 L’activité de littérature pour la Première fait comparer aux élèves deux réponses sur l’auteur d’une citation célèbre, rédigées sur le modèle de celles d’un assistant d’IA, puis chercher la réponse dans les œuvres elles-mêmes.
 « Parler sans savoir à qui » (En attendant Nadeau, hors-série « États du livre », 11 août 2026) oppose deux régimes culturels.
