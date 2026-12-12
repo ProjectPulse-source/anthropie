@@ -77,14 +77,16 @@ PATTERNS = [
         r"\b(two|three|four|five|six|seven|eight|nine|ten)\s+AWP\b",
         re.IGNORECASE,
     ), "en_word"),
-    # Numériques AWP (FR + EN, ambigu sur la langue → détection par chemin)
+    # Numériques AWP (FR + EN, ambigu sur la langue → détection par chemin).
+    # Trois chiffres au plus : une année n'est pas un compteur (« in their 2014 working
+    # paper », page effet rebond, 12/12/2026, signalée « claimed=2014 »).
     (re.compile(
-        r"\b(\d+)\s+(?:Anthropie|Anthropy)?\s*Working\s+Papers?\b",
+        r"\b(\d{1,3})\s+(?:Anthropie|Anthropy)?\s*Working\s+Papers?\b",
         re.IGNORECASE,
     ), "numeric"),
     # Numériques AWP sigle
     (re.compile(
-        r"\b(\d+)\s+AWP\b",
+        r"\b(\d{1,3})\s+AWP\b",
         re.IGNORECASE,
     ), "numeric"),
     # Périphrase « N textes » : compte les AWP SANS les nommer. Tous les motifs
