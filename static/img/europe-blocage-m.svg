@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1241" role="img" font-variant-numeric="tabular-nums" aria-labelledby="ebm-t ebm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="ebm-t">Minorité de blocage au Conseil en 2026 : part de la population et nombre d'États</title><desc id="ebm-d">Cinq barres horizontales, une par groupe d'États qui ne votent pas pour, sur une échelle de 0 à 50 % de la population de l'Union prise en compte au Conseil en 2026 (452 162 974 habitants) ; ligne verticale à 35 %. Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour. Exemples théoriques, sans prévision d'alliance. Les quatre premières lignes s'additionnent : France, 1 État : 15,18 %, ne bloque pas ; + Allemagne, 2 États : 33,65 %, ne bloque pas ; + Italie, 3 États : 46,84 %, ne bloque pas : trois États seulement ; + Malte, 4 États : 46,96 %, bloque. La dernière teste une autre coalition : France et les trois États les moins peuplés (Malte, Luxembourg, Chypre), 4 États : 15,67 %, ne bloque pas : population insuffisante. Calcul en habitants : un groupe bloque par la population s'il en réunit plus de 158 257 041 (total moins le seuil de 293 905 933), avec au moins quatre États ; treize États bloquent quelle que soit leur population.</desc>
+<rect width="300" height="1241" fill="#ffffff"/>
+<text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Minorité de blocage au Conseil</text>
+<text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">en 2026 : part de la</text>
+<text x="0" y="64" font-size="17" font-weight="600" fill="#0A0A0E">population et nombre d'États</text>
+<text x="0.0" y="98.0" font-size="13.5" fill="#52514e" text-anchor="start">Hypothèse : majorité qualifiée</text>
+<text x="0.0" y="116.0" font-size="13.5" fill="#52514e" text-anchor="start">ordinaire, les Vingt-Sept</text>
+<text x="0.0" y="134.0" font-size="13.5" fill="#52514e" text-anchor="start">participent, tous les autres États</text>
+<text x="0.0" y="152.0" font-size="13.5" fill="#52514e" text-anchor="start">votent pour. Exemples théoriques,</text>
+<text x="0.0" y="170.0" font-size="13.5" fill="#52514e" text-anchor="start">sans prévision d&#x27;alliance.</text>
+<rect x="0.0" y="182" width="12" height="12" fill="#184f95"/>
+<text x="17.0" y="193.0" font-size="13.5" fill="#0A0A0E" text-anchor="start">France</text>
+<rect x="83.2" y="182" width="12" height="12" fill="#8a8f98"/>
+<text x="100.2" y="193.0" font-size="13.5" fill="#0A0A0E" text-anchor="start">autres États</text>
+<text x="165.2" y="222.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">plus de 35 % :</text>
+<text x="165.2" y="240.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">minorité de blocage,</text>
+<text x="165.2" y="258.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">avec au moins quatre États</text>
+<text x="0.0" y="284.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">France</text>
+<text x="300.0" y="284.0" font-size="13.5" fill="#52514e" text-anchor="end">1 État</text>
+<rect x="0.00" y="290.0" width="71.65" height="22" fill="#184f95"/>
+<text x="4.0" y="305.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<text x="242.0" y="306.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">15,18 %</text>
+<text x="0.0" y="330.0" font-size="13.5" fill="#6f6c66" text-anchor="start">ne bloque pas</text>
+<text x="0.0" y="356.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">+ Allemagne</text>
+<text x="300.0" y="356.0" font-size="13.5" fill="#52514e" text-anchor="end">2 États</text>
+<rect x="0.00" y="362.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="377.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="362.0" width="87.17" height="22" fill="#8a8f98"/>
+<text x="75.6" y="377.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Allemagne</text>
+<text x="242.0" y="378.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">33,65 %</text>
+<text x="0.0" y="402.0" font-size="13.5" fill="#6f6c66" text-anchor="start">ne bloque pas</text>
+<text x="0.0" y="428.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">+ Italie</text>
+<text x="300.0" y="428.0" font-size="13.5" fill="#52514e" text-anchor="end">3 États</text>
+<rect x="0.00" y="434.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="449.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="434.0" width="86.17" height="22" fill="#8a8f98"/>
+<text x="75.6" y="449.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Allemagne</text>
+<rect x="158.81" y="434.0" width="62.25" height="22" fill="#8a8f98"/>
+<text x="171.2" y="449.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Italie</text>
+<text x="242.0" y="450.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">46,84 %</text>
+<text x="0.0" y="474.0" font-size="13.5" fill="#6f6c66" text-anchor="start">ne bloque pas :</text>
+<text x="0.0" y="492.0" font-size="13.5" fill="#6f6c66" text-anchor="start">trois États seulement</text>
+<text x="0.0" y="518.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">+ Malte</text>
+<text x="300.0" y="518.0" font-size="13.5" fill="#52514e" text-anchor="end">4 États</text>
+<rect x="0.00" y="524.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="539.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="524.0" width="86.17" height="22" fill="#8a8f98"/>
+<text x="75.6" y="539.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Allemagne</text>
+<rect x="158.81" y="524.0" width="61.25" height="22" fill="#8a8f98"/>
+<text x="171.2" y="539.9" font-size="13.5" fill="#0A0A0E" text-anchor="start">Italie</text>
+<rect x="221.06" y="524.0" width="0.60" height="22" fill="#8a8f98"/>
+<text x="242.0" y="540.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">46,96 %</text>
+<text x="0.0" y="564.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">bloque</text>
+<text x="0.0" y="604.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">France et les trois États</text>
+<text x="300.0" y="604.0" font-size="13.5" fill="#52514e" text-anchor="end">4 États</text>
+<text x="0.0" y="622.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">les moins peuplés</text>
+<text x="0.0" y="640.0" font-size="13.5" fill="#52514e" text-anchor="start">(Malte, Luxembourg, Chypre)</text>
+<rect x="0.00" y="646.0" width="70.65" height="22" fill="#184f95"/>
+<text x="4.0" y="661.9" font-size="13.5" fill="#ffffff" text-anchor="start">France</text>
+<rect x="71.65" y="646.0" width="0.60" height="22" fill="#8a8f98"/>
+<rect x="72.25" y="646.0" width="0.71" height="22" fill="#8a8f98"/>
+<rect x="72.96" y="646.0" width="1.03" height="22" fill="#8a8f98"/>
+<text x="242.0" y="662.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">15,67 %</text>
+<line x1="165.2" y1="644.0" x2="165.2" y2="670.0" stroke="#0A0A0E" stroke-width="1.5"/>
+<text x="0.0" y="686.0" font-size="13.5" fill="#6f6c66" text-anchor="start">ne bloque pas : population insuffisante</text>
+<line x1="165.2" y1="264.0" x2="165.2" y2="550.0" stroke="#0A0A0E" stroke-width="1.5"/>
+<line x1="0" y1="698" x2="236.0" y2="698" stroke="#e1e0d9"/>
+<line x1="0.0" y1="698" x2="0.0" y2="702" stroke="#e1e0d9"/>
+<text x="0.0" y="717.0" font-size="13.5" fill="#6f6c66" text-anchor="start">0</text>
+<line x1="47.2" y1="698" x2="47.2" y2="702" stroke="#e1e0d9"/>
+<text x="47.2" y="717.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">10</text>
+<line x1="94.4" y1="698" x2="94.4" y2="702" stroke="#e1e0d9"/>
+<text x="94.4" y="717.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">20</text>
+<line x1="141.6" y1="698" x2="141.6" y2="702" stroke="#e1e0d9"/>
+<text x="141.6" y="717.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">30</text>
+<line x1="188.8" y1="698" x2="188.8" y2="702" stroke="#e1e0d9"/>
+<text x="188.8" y="717.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">40</text>
+<line x1="236.0" y1="698" x2="236.0" y2="702" stroke="#e1e0d9"/>
+<text x="236.0" y="717.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">50 %</text>
+<line x1="0" y1="726.0" x2="300" y2="726.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0" y="747.0" font-size="13.5" fill="#52514e">Conseil de l'UE, décision (UE,</text>
+<text class="pied-source" x="0" y="764.0" font-size="13.5" fill="#52514e">Euratom) 2025/2427 du</text>
+<text class="pied-source" x="0" y="781.0" font-size="13.5" fill="#52514e">17 novembre 2025, annexe III ; calcul</text>
+<text class="pied-source" x="0" y="798.0" font-size="13.5" fill="#52514e">de l'auteur, en habitants</text>
+<text class="pied-note" x="0" y="819.0" font-size="13.5" fill="#52514e">Les quatre premières lignes</text>
+<text class="pied-note" x="0" y="836.0" font-size="13.5" fill="#52514e">s'additionnent ; la dernière teste une</text>
+<text class="pied-note" x="0" y="853.0" font-size="13.5" fill="#52514e">autre coalition. Règle générale (TUE,</text>
+<text class="pied-note" x="0" y="870.0" font-size="13.5" fill="#52514e">art. 16, § 4) : un texte est adopté</text>
+<text class="pied-note" x="0" y="887.0" font-size="13.5" fill="#52514e">avec au moins 15 États sur 27</text>
+<text class="pied-note" x="0" y="904.0" font-size="13.5" fill="#52514e">représentant au moins 65 % de la</text>
+<text class="pied-note" x="0" y="921.0" font-size="13.5" fill="#52514e">population ; il est bloqué si au moins</text>
+<text class="pied-note" x="0" y="938.0" font-size="13.5" fill="#52514e">4 États qui ne votent pas pour</text>
+<text class="pied-note" x="0" y="955.0" font-size="13.5" fill="#52514e">réunissent plus de 35 % de la</text>
+<text class="pied-note" x="0" y="972.0" font-size="13.5" fill="#52514e">population, ou si au moins 13 États,</text>
+<text class="pied-note" x="0" y="989.0" font-size="13.5" fill="#52514e">quelle que soit leur population, ne</text>
+<text class="pied-note" x="0" y="1006.0" font-size="13.5" fill="#52514e">votent pas pour. Une abstention compte</text>
+<text class="pied-note" x="0" y="1023.0" font-size="13.5" fill="#52514e">comme un vote qui ne soutient pas le</text>
+<text class="pied-note" x="0" y="1040.0" font-size="13.5" fill="#52514e">texte. Quand des États ne prennent pas</text>
+<text class="pied-note" x="0" y="1057.0" font-size="13.5" fill="#52514e">part au vote, le calcul se fait sur</text>
+<text class="pied-note" x="0" y="1074.0" font-size="13.5" fill="#52514e">les seuls participants (TFUE,</text>
+<text class="pied-note" x="0" y="1091.0" font-size="13.5" fill="#52514e">art. 238, § 3) ; quand le Conseil ne</text>
+<text class="pied-note" x="0" y="1108.0" font-size="13.5" fill="#52514e">statue ni sur proposition de la</text>
+<text class="pied-note" x="0" y="1125.0" font-size="13.5" fill="#52514e">Commission ni sur celle du haut</text>
+<text class="pied-note" x="0" y="1142.0" font-size="13.5" fill="#52514e">représentant, il faut 72 % des membres</text>
+<text class="pied-note" x="0" y="1159.0" font-size="13.5" fill="#52514e">et 65 % de la population. Population</text>
+<text class="pied-note" x="0" y="1176.0" font-size="13.5" fill="#52514e">fixée chaque année par le Conseil</text>
+<text class="pied-note" x="0" y="1193.0" font-size="13.5" fill="#52514e">d'après Eurostat.</text>
+<text class="pied-licence" x="0" y="1214.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="1231.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+</svg>

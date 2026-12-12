@@ -2,7 +2,9 @@
 
 Page : `/ce-que-la-france-peut-decider-dans-l-union-europeenne/` (FR) · `/en/what-can-france-decide-in-the-european-union/`
 (EN) · ouverte le 2026-10-06 ; refondue le 2026-10-12 ; fiche écrite le 2026-11-17, à la reprise du lot « promesses-a »
-(`D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-a\`), après la relecture des sources.
+(`D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-a\`), après la relecture des sources ;
+reprise le 2026-12-12 (lot `europe-1212`, même dossier) : refonte sur le modèle de la page « Le niveau des élèves baisse-t-il ? »,
+décisions de l'auteur du 12/12 (modèle complet ; un passage du contradicteur externe, sur la maquette).
 
 ## Forme
 
@@ -28,6 +30,14 @@ qu'elle veut.
 
 ### Découverte principale
 
+**Reprise du 12/12/2026.** Votes prolongés jusqu'au 11/12/2026 (relevé `LOTS\europe-1212\SOURCES\RELEVE_CONSEIL_2026-12-12.md` :
+1 789 entrées, France inchangée, période d'octobre reproduite à l'identique). Deux découvertes s'ajoutent, chacune portée par
+une ligne de preuve : (1) à la majorité qualifiée, la France et l'Allemagne réunies pèsent 33,65 % de la population retenue
+pour 2026, sous les 35 % d'une minorité de blocage (décision (UE, Euratom) 2025/2427, annexe III, lue par le générateur) ;
+(2) les études qui mesurent ce que chaque État obtient ne trouvent pas la France plus favorisée que l'Allemagne, qui vote
+bien plus souvent contre (`LOTS\europe-1212\RECHERCHE\LITTERATURE.md`, F10, F15, F16 ; chiffres relus par la session dans
+les pièces : Pourebrahimi 2025, tableau 3.10 ; Lundgren et al. 2019, p. 16 ; Degner et Leuffen 2019, p. 6).
+
 Sur les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026, la France a voté contre
 deux fois et s'est abstenue trois fois ; ces votes disent sa position au dernier moment, non ce qu'elle a obtenu dans la
 négociation, et le décompte ne départage pas trois lectures possibles. — Lignes qui la portent : relecture `_R1`, § 6
@@ -48,11 +58,23 @@ la France n'a pas voté pour, la note « résultat de vote » du Conseil et l'ac
 
 ### Pouvoir discriminant
 
+**Reprise du 12/12/2026.** Le décompte ne départage toujours pas les trois lectures acte par acte ; la recherche sert de témoin
+sur une autre population : à résultats de négociation voisins (zone euro, 2010-2015), la France et l'Allemagne ont des votes
+opposés (0,26 % contre 4,85 % de contestation, 2010-2021) — un vote favorable ne signale donc pas, à lui seul, un meilleur
+résultat (lecture 1 moins évidente) ; la part de désaccords tus au vote (Wratil et Hobolt 2019 ; Hagemann et al. 2019) rend
+la lecture 3 plausible comme comportement courant. Rapprochement de l'auteur, dit comme tel sur la page ; périodes et textes
+différents du relevé, dits au contact. Le calcul de la minorité de blocage départage « la France peut bloquer seule » et « elle
+ne peut rien empêcher » : il dit ce qu'exige la règle, non les coalitions.
+
 Les trois lectures du petit nombre de votes contre (elle obtient l'essentiel ; elle contribue à des compromis ; elle se
 rallie) sont soutenues dans le débat ; le décompte ne les départage pas, et la page le dit en langage courant ; il faudrait des
 sources sur la négociation, acte par acte. Les comptes par État décrivent des votes, non des rapports de force.
 
 ### Limite
+
+**Reprise du 12/12/2026.** Population : chiffres de 2026 seulement (la décision pour 2027 est en projet, document du Conseil
+ST 14916/26) ; le calcul ignore la règle des États qui ne participent pas (dite au contact). Recherche : aucune mesure du
+succès de la France après 2015 ; plusieurs travaux lus en document de travail ou manuscrit accepté (dit dans les sources).
 
 Le relevé ne couvre que les votes publics sur des actes législatifs (ni actes non législatifs, ni politique étrangère, ni
 négociation) ; les comptes bruts ne sont pas rapportés aux votes possibles ; transposition au 30/11/2025 (dernière édition,
@@ -71,6 +93,8 @@ liste des entrées sans les compter par État ni les relier aux traités.
 
 ### Raccords
 
+- « Pour aller plus loin » (règle du 03/12/2026) : écarté — aucune destination n'apporte une lecture que la barre du dossier
+  Promesses et les liens du texte (président, référendum, livre) n'offrent pas déjà.
 - Définition de l'anthropie : écartée (page de faits).
 - Livre *Un président peut-il tenir ses promesses ?* : retenu (bloc d'appel « Changer les règles européennes » : deux
   préférences françaises, l'une adoptée, l'autre bloquée).
@@ -86,6 +110,13 @@ par les moteurs génératifs ; état initial et relevés J+30, J+60 : à inscrir
 
 ## Étapes de la méthode
 
+Reprise du 12/12/2026 (lot `europe-1212`, état détaillé dans `LOT.md`) : relevé des votes prolongé et contrôlé (fait) ;
+relecture des sources par un rédacteur séparé (`SOURCES\RELECTURE_R2.md`) ; recherche (`RECHERCHE\LITTERATURE.md`, fait,
+chiffres relus par la session) ; trois scénarios (`A\SCENARIOS.md`, B retenu) ; figure de la minorité de blocage ; juge
+interne à l'aveugle (trois passes, `JUGE\`), vérification contradictoire sur un dossier avant/après à l'aveugle (trois
+pièces arbitrées le 12/12, `ARBITRATIONS\ENTRANTE_2026-12-12_*europe*`), recette 320-1 440 px et impression, relecture
+phrase à phrase FR et EN du texte servi (deux relecteurs séparés, `RELECTURE\`) : faits le 12/12/2026.
+
 - Plan d'outils : non fait à la reprise (page existante).
 - Protocole du type : fait (2026-11-17, relecture `_R1` ; consolidation des traités et édition de la transposition
   vérifiées comme les dernières).
@@ -95,4 +126,8 @@ par les moteurs génératifs ; état initial et relevés J+30, J+60 : à inscrir
 - Figures téléphone : fait (parité ; figure inchangée).
 - Recette 320-1 440 px : faite (débordement 0).
 - Juge interne à l'aveugle, contre-expertise de la page : voir `LOT.md` du lot.
-- Relecture phrase à phrase, instantané, accord de l'auteur : à la publication.
+- Relecture phrase à phrase : faite le 12/12/2026 (FR 916 lignes, 84 remarques dont 2 P1 ; EN 914 lignes, 87 remarques
+  dont 4 P1 ; application tracée dans `RELECTURE\APPLICATION.md`).
+- Fiche D0 et carte des compétences : faites (12/12/2026, feuille de route GEO, bloc Europe et ligne `europe`).
+- Accord de l'auteur : « fais la relecture phrase à phrase puis pousse la refonte » (12/12/2026).
+- Instantané de relecture, publication, attestation de la version servie : voir `LOT.md`.

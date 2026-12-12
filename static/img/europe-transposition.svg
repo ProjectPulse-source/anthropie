@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 463" role="img" font-variant-numeric="tabular-nums" aria-labelledby="et-t et-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="et-t">Déficit de transposition des directives du marché unique, France et moyenne de l&#x27;Union</title><desc id="et-d">Deux courbes, par édition du tableau d&#x27;affichage de la Commission (24 éditions, de mai 2009 à novembre 2025) : déficit de transposition des directives du marché unique de la France (en bleu, points pleins) et moyenne de l&#x27;Union (en gris, points évidés), en pourcentage des directives dont l&#x27;échéance est passée et qui ne sont pas transposées. Ligne en tirets à 1 % : objectif fixé par le Conseil européen en 2007. Filet vertical entre décembre 2015 et décembre 2016 : éditions semestrielles, puis annuelles. Valeurs en %, France puis moyenne de l&#x27;Union : mai 2009 : 0,8 et 1,0 ; novembre 2009 : 0,7 et 0,7 ; mai 2010 : 1,2 et 0,9 ; novembre 2010 : 0,8 et 0,9 ; mai 2011 : 1,0 et 1,2 ; novembre 2011 : aucune donnée et 1,2 ; mai 2012 : 0,4 et 0,9 ; novembre 2012 : 0,3 et 0,6 ; mai 2013 : 0,4 et 0,6 ; novembre 2013 : 0,6 et 0,7 ; mai 2014 : 0,6 et 0,7 ; novembre 2014 : 0,6 et 0,5 ; mai 2015 : 0,7 et 0,7 ; décembre 2015 : 1,0 et 0,7 ; décembre 2016 : 1,1 et 1,5 ; décembre 2017 : 0,2 et 0,9 ; décembre 2018 : 0,5 et 0,7 ; décembre 2019 : 0,3 et 0,6 ; décembre 2020 : 0,3 et 1,0 ; décembre 2021 : 0,6 et 1,6 ; décembre 2022 : 0,3 et 1,1 ; novembre 2023 : 0,1 et 0,7 ; novembre 2024 : 0,5 et 0,8 ; novembre 2025 : 1,1 et 1,1. Sur les 23 éditions où les deux valeurs existent, la France est sous la moyenne dans 17, à égalité dans 3 et au-dessus dans 3.</desc>
+<rect width="720" height="463" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="14" fill="#0A0A0E" text-anchor="start" font-weight="600">Déficit de transposition des directives du marché unique, France et moyenne de l&#x27;Union</text>
+<text x="0.0" y="34.0" font-size="12" fill="#52514e" text-anchor="start">part des directives dont l&#x27;échéance est passée et qui ne sont pas transposées, par édition du tableau</text>
+<text x="0.0" y="50.0" font-size="12" fill="#52514e" text-anchor="start">d&#x27;affichage, de mai 2009 à novembre 2025</text>
+<line x1="46" y1="70.0" x2="68" y2="70.0" stroke="#184f95" stroke-width="2"/>
+<circle cx="57" cy="70.0" r="3.2" fill="#184f95"/>
+<text x="74.0" y="74.0" font-size="11" fill="#0A0A0E" text-anchor="start">France</text>
+<line x1="135" y1="70.0" x2="157" y2="70.0" stroke="#8a8f98" stroke-width="1.5"/>
+<circle cx="146" cy="70.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<text x="163.6" y="74.0" font-size="11" fill="#0A0A0E" text-anchor="start">moyenne de l&#x27;Union</text>
+<text x="40.0" y="334.0" font-size="11" fill="#6f6c66" text-anchor="end">0 %</text>
+<line x1="46" y1="270.0" x2="586" y2="270.0" stroke="#e1e0d9"/>
+<text x="40.0" y="274.0" font-size="11" fill="#6f6c66" text-anchor="end">0,5 %</text>
+<text x="40.0" y="214.0" font-size="11" fill="#6f6c66" text-anchor="end">1 %</text>
+<line x1="46" y1="150.0" x2="586" y2="150.0" stroke="#e1e0d9"/>
+<text x="40.0" y="154.0" font-size="11" fill="#6f6c66" text-anchor="end">1,5 %</text>
+<line x1="46" y1="90.0" x2="586" y2="90.0" stroke="#e1e0d9"/>
+<text x="40.0" y="94.0" font-size="11" fill="#6f6c66" text-anchor="end">2 %</text>
+<line x1="46" y1="330.0" x2="586" y2="330.0" stroke="#c9cdd3"/>
+<line x1="46.0" y1="330.0" x2="46.0" y2="334.0" stroke="#c9cdd3"/>
+<line x1="77.8" y1="330.0" x2="77.8" y2="334.0" stroke="#c9cdd3"/>
+<line x1="109.5" y1="330.0" x2="109.5" y2="334.0" stroke="#c9cdd3"/>
+<line x1="141.3" y1="330.0" x2="141.3" y2="334.0" stroke="#c9cdd3"/>
+<line x1="173.1" y1="330.0" x2="173.1" y2="334.0" stroke="#c9cdd3"/>
+<line x1="204.8" y1="330.0" x2="204.8" y2="334.0" stroke="#c9cdd3"/>
+<line x1="236.6" y1="330.0" x2="236.6" y2="334.0" stroke="#c9cdd3"/>
+<line x1="268.4" y1="330.0" x2="268.4" y2="334.0" stroke="#c9cdd3"/>
+<line x1="300.1" y1="330.0" x2="300.1" y2="334.0" stroke="#c9cdd3"/>
+<line x1="331.9" y1="330.0" x2="331.9" y2="334.0" stroke="#c9cdd3"/>
+<line x1="363.6" y1="330.0" x2="363.6" y2="334.0" stroke="#c9cdd3"/>
+<line x1="395.4" y1="330.0" x2="395.4" y2="334.0" stroke="#c9cdd3"/>
+<line x1="427.2" y1="330.0" x2="427.2" y2="334.0" stroke="#c9cdd3"/>
+<line x1="458.9" y1="330.0" x2="458.9" y2="334.0" stroke="#c9cdd3"/>
+<line x1="490.7" y1="330.0" x2="490.7" y2="334.0" stroke="#c9cdd3"/>
+<line x1="522.5" y1="330.0" x2="522.5" y2="334.0" stroke="#c9cdd3"/>
+<line x1="554.2" y1="330.0" x2="554.2" y2="334.0" stroke="#c9cdd3"/>
+<line x1="586.0" y1="330.0" x2="586.0" y2="334.0" stroke="#c9cdd3"/>
+<text x="61.9" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2009</text>
+<text x="125.4" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2011</text>
+<text x="188.9" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2013</text>
+<text x="252.5" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2015</text>
+<text x="316.0" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2017</text>
+<text x="379.5" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2019</text>
+<text x="443.1" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2021</text>
+<text x="506.6" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2023</text>
+<text x="570.1" y="347.0" font-size="11" fill="#6f6c66" text-anchor="middle">2025</text>
+<text x="282.4" y="101.0" font-size="11" fill="#6f6c66" text-anchor="middle">éditions semestrielles,</text>
+<text x="282.4" y="114.0" font-size="11" fill="#6f6c66" text-anchor="middle">puis annuelles</text>
+<line x1="282.4" y1="121.0" x2="282.4" y2="330.0" stroke="#c9cdd3"/>
+<line x1="46" y1="210.0" x2="586" y2="210.0" stroke="#52514e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="593.0" y="215.0" font-size="11" fill="#52514e" text-anchor="start">objectif fixé par</text>
+<text x="593.0" y="228.0" font-size="11" fill="#52514e" text-anchor="start">le Conseil européen</text>
+<text x="593.0" y="241.0" font-size="11" fill="#52514e" text-anchor="start">en 2007 : 1 %</text>
+<polyline points="57.3,210.0 73.2,246.0 89.0,222.0 105.0,222.0 120.8,186.0 137.2,186.0 152.6,222.0 168.6,258.0 184.5,258.0 200.3,246.0 216.1,246.0 232.1,270.0 247.8,246.0 266.4,246.0 298.3,150.0 330.1,222.0 361.7,246.0 393.5,258.0 425.3,210.0 457.0,138.0 488.8,198.0 519.7,246.0 551.5,234.0 583.2,198.0" fill="none" stroke="#8a8f98" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="57.3,234.0 73.2,246.0 89.0,186.0 105.0,234.0 120.8,210.0" fill="none" stroke="#184f95" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="152.6,282.0 168.6,294.0 184.5,282.0 200.3,258.0 216.1,258.0 232.1,258.0 247.8,246.0 266.4,210.0 298.3,198.0 330.1,306.0 361.7,270.0 393.5,294.0 425.3,294.0 457.0,258.0 488.8,294.0 519.7,318.0 551.5,270.0 583.2,198.0" fill="none" stroke="#184f95" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="57.3" cy="210.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="73.2" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="89.0" cy="222.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="105.0" cy="222.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="120.8" cy="186.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="137.2" cy="186.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="152.6" cy="222.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="168.6" cy="258.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="184.5" cy="258.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="200.3" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="216.1" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="232.1" cy="270.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="247.8" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="266.4" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="298.3" cy="150.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="330.1" cy="222.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="361.7" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="393.5" cy="258.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="425.3" cy="210.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="457.0" cy="138.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="488.8" cy="198.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="519.7" cy="246.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="551.5" cy="234.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="583.2" cy="198.0" r="3.2" fill="#ffffff" stroke="#8a8f98" stroke-width="1.3"/>
+<circle cx="57.3" cy="234.0" r="3" fill="#184f95"/>
+<circle cx="73.2" cy="246.0" r="3" fill="#184f95"/>
+<circle cx="89.0" cy="186.0" r="3" fill="#184f95"/>
+<circle cx="105.0" cy="234.0" r="3" fill="#184f95"/>
+<circle cx="120.8" cy="210.0" r="3" fill="#184f95"/>
+<circle cx="152.6" cy="282.0" r="3" fill="#184f95"/>
+<circle cx="168.6" cy="294.0" r="3" fill="#184f95"/>
+<circle cx="184.5" cy="282.0" r="3" fill="#184f95"/>
+<circle cx="200.3" cy="258.0" r="3" fill="#184f95"/>
+<circle cx="216.1" cy="258.0" r="3" fill="#184f95"/>
+<circle cx="232.1" cy="258.0" r="3" fill="#184f95"/>
+<circle cx="247.8" cy="246.0" r="3" fill="#184f95"/>
+<circle cx="266.4" cy="210.0" r="3" fill="#184f95"/>
+<circle cx="298.3" cy="198.0" r="3" fill="#184f95"/>
+<circle cx="330.1" cy="306.0" r="3" fill="#184f95"/>
+<circle cx="361.7" cy="270.0" r="3" fill="#184f95"/>
+<circle cx="393.5" cy="294.0" r="3" fill="#184f95"/>
+<circle cx="425.3" cy="294.0" r="3" fill="#184f95"/>
+<circle cx="457.0" cy="258.0" r="3" fill="#184f95"/>
+<circle cx="488.8" cy="294.0" r="3" fill="#184f95"/>
+<circle cx="519.7" cy="318.0" r="3" fill="#184f95"/>
+<circle cx="551.5" cy="270.0" r="3" fill="#184f95"/>
+<circle cx="583.2" cy="198.0" r="3" fill="#184f95"/>
+<text x="591.2" y="198.8" font-size="12" fill="#184f95" text-anchor="start" font-weight="600">France 1,1 %</text>
+<text x="591.2" y="184.8" font-size="12" fill="#6f6c66" text-anchor="start">moyenne 1,1 %</text>
+<line x1="0" y1="356.0" x2="720" y2="356.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0" y="371.0" font-size="11" fill="#52514e">Commission européenne, tableaux d'affichage du marché intérieur puis du marché unique (24 éditions, 2009-2025) ;</text>
+<text class="pied-source" x="0" y="385.0" font-size="11" fill="#52514e">compilation de l'auteur</text>
+<text class="pied-note" x="0" y="399.0" font-size="11" fill="#52514e">Série reconstituée par l'auteur à partir de 24 éditions du tableau d'affichage de la Commission. Le nombre de</text>
+<text class="pied-note" x="0" y="413.0" font-size="11" fill="#52514e">directives suivies (environ 1 500 en 2011, environ 1 000 depuis 2016), le rythme et la composition de l'Union ont</text>
+<text class="pied-note" x="0" y="427.0" font-size="11" fill="#52514e">changé : la série situe la France par rapport à la moyenne à chaque date, elle ne mesure pas une évolution à périmètre</text>
+<text class="pied-note" x="0" y="441.0" font-size="11" fill="#52514e">constant. Aucune donnée pour la France en novembre 2011.</text>
+<text class="pied-licence" x="0" y="455.0" font-size="11" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/</text>
+</svg>

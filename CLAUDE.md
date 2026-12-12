@@ -481,6 +481,43 @@ de validité, outil réutilisable) ; et **chaque bloc significatif apporte du no
 difficulté résolue ou question nécessaire), sinon il est supprimé, fusionné ou réécrit. L'accord de l'auteur reste la
 décision finale ; la règle du push est inchangée.
 
+**Aller au bout de la démonstration (12/12/2026)** — pilote Europe, trois vérifications contradictoires arbitrées
+(`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-12_doctrine_ressources_europe_arbitrage.md`,
+`…_arbitrage_cc_europe_arbitrage.md`, `…_europe_decisions_cc_arbitrage.md` ; délégation de l'auteur, « ton arbitrage final et
+action »). Le défaut corrigé : la page **sous-affirmait** — elle finissait sur « trois lectures ouvertes » quand son relevé
+établissait une réponse. Les contrôles cherchaient les excès ; personne ne cherchait ce qu'on taisait.
+
+1. **Conclure au plus juste.** Écrire d'abord la conclusion la plus précise que les preuves autorisent ; tenter de la réfuter ;
+   si l'objection réussit, réduire le champ ou corriger ; si elle échoue, garder la conclusion **sans l'atténuer**. Une
+   conclusion valable dans toutes les interprétations encore possibles doit apparaître ; une interprétation mieux étayée se
+   défend, raisons données. **Une question ouverte n'efface jamais une réponse établie.**
+2. **Deux questions de relecture**, à chaque format : « Qu'affirmons-nous de trop ? Que savons-nous que nous n'avons pas encore
+   dit ? » ; et, pour le sens : « Quel mot ferait dire à la preuve davantage qu'elle n'établit ? » (« voté contre » est
+   observable, « résisté » suppose la négociation). Un test vérifie un écart, une date, un seuil ; jamais qu'un indicateur
+   mesure une influence.
+3. **Quatre destinations d'une réserve** : la condition qui change le verdict va dans la phrase ; la précision qui empêche un
+   contresens, près de la preuve ; l'information qui permet de refaire le calcul, en méthode ; la précaution qui ne change ni
+   le sens, ni la vérification, ni l'usage est supprimée.
+4. **Titres.** Un titre affirmatif est légitime quand la démonstration établit ce qu'il avance et que son champ reste
+   intelligible seul ; la question convient quand elle organise l'enquête ; un point d'interrogation ne corrige jamais une
+   prémisse fausse. Le titre et le résumé d'un volet replié se lisent fermés : ils n'affirment rien que le volet ne démontre.
+5. **Une forme par affirmation examinée**, section par section (droit, données, série, interprétation…), jamais par habitude
+   ni par quota de figures, de chiffres, de questions ou de réserves.
+6. **Formats écrits et relus isolément** : carte d'index, chapô, légende, texte alternatif, titre de volet, réponse de FAQ,
+   texte à réutiliser, traduction. Au premier écran, à 390 px aussi (les repères y sont masqués), le fait dominant précède la
+   navigation étendue.
+7. **« Le résultat en une phrase » : au plus une étiquette par page**, là où elle aide à se repérer (aucune sur Europe) ; le
+   bloc `div.resultat-phrase` reste, seul vérifié par la machine. Les autres pages changent à leur reprise.
+8. **Une garde par mot qui porte le verdict** (« rejoint » : égalité ; « perd son avance » : passage de sous la moyenne à
+   égalité ou au-dessus ; « s'est dégradée » : hausse), avec ses cas limites essayés sur données fictives ; un qualificatif
+   vrai sur les seules valeurs arrondies (« le double ») ne se publie pas. Une garde dont la phrase a disparu est retirée.
+9. **Recette** : impression réelle de la page (blocs ouverts, images chargées), clavier, cohérence des versions FR, EN et
+   dépôt archivé.
+
+Déploiement : Europe (pilote), puis coût de la dette ; une escale pour l'incipit, l'attribution et la chute, gabarit gelé
+intact. Fiche de conception : champs « Objection la plus forte » et « Formats relus isolément » ajoutés au gabarit (discipline,
+sans verrou nouveau).
+
 **Méthode d'une refonte, dans l'ordre** : phase A (version de référence, fiche de conception, protocole du type,
 diagnostic, défauts des règles 8 à 16, panel « avant », deux ou trois scénarios, contre-expertise) → arbitrage (pièce
 archivée verbatim avant lecture, chaque affirmation vérifiée sur les données) → phase B (texte, gardes nouvelles vues

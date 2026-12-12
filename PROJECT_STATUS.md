@@ -1,5 +1,67 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-12 (soir) — Coût de la dette : même encadré d'ouverture que la page Europe (FR et EN)
+
+- **Demande de l'auteur** : « applique le même encadré à la page coût de la dette ». Le paragraphe d'ouverture (« À la
+  question « combien coûte la dette publique ? »… », texte inchangé) passe dans l'encadré `carte-point--lecture`, titre
+  « Comment lire ce chiffre ? » (le titre de la page est déjà la question), accès directs vers la hausse depuis le creux,
+  « Est-ce beaucoup ? » et le stock rémunéré ; bouton « Réutiliser » sous l'encadré, comme sur Europe. EN : le
+  paragraphe propre à l'anglais (« France is a useful case… ») passe après le bouton et mène au ciseau.
+- **Style** : la ligne d'accès directs se désigne par sa classe (`carte-point__acces`), plus comme « dernier
+  paragraphe », qui aurait donné le style de navigation au constat dans un encadré sans accès ; Europe adapté, rendu
+  identique.
+- **Contrôles** : `check-all --ci` 0 ; build de la CI et `typo_build` 0 ; liens, rendu, dates, balisage visible ;
+  recette 320 à 1 440 px des trois pages touchées, débordement 0 ; encadré capturé à 320, 390 et 768 px ; deux
+  phrases nouvelles par page relues, instantanés du coût de la dette refaits.
+
+## 2026-12-12 (soir) — Europe : « Comment lire ce résultat ? » mis en avant, quatre retouches de style (FR et EN)
+
+- **Demande de l'auteur** : « fais aussi les quatre retouches de style et pousse + il faut mettre un peu en avant sur la
+  forme “Comment lire ce résultat ?” ».
+- **Encadré d'ouverture** : variante `carte-point--lecture` (`_ressource-relief.scss`, propre à cette page ; la
+  `carte-point` des six autres pages ne change pas) : fond teinté du dossier, filet d'accent à gauche, titre sur sa ligne,
+  proportion principale en gras (« 1 784 indiquent un vote favorable de la France »), accès directs sous un filet en
+  police de navigation. Contrastes sur la teinte : texte 17:1, atténué 9,8:1, liens 5,9:1 ; titre 19 px au téléphone.
+- **Retouches** (restes P3 de la relecture du jour) : une seule voix, « l'auteur » (« nous », « notre relevé », « notre
+  traduction » retirés, FR et EN) ; « huit » doublons en lettres (jeton `doublons_l`) ; notation française du tableau des
+  bases (« art. 114, § 1 ») ; « Dans les votes publics » au lieu de « Sur… sur » dans la fiche de la figure des votes.
+- **Contrôles** : générateur `--check` 22 gardes ; `check-all --ci` 0 ; build de la CI et `typo_build` 0 ; liens,
+  rendu, dates, balisage visible 0 ; recette 320 à 1 440 px FR et EN, débordement 0, encadré capturé à 320, 390 et
+  768 px ; phrases changées relues ; instantanés refaits.
+
+## 2026-12-12 — « Que peut décider la France dans l'Union européenne ? » : refonte sur le modèle de la page Niveau (FR et EN)
+
+- **Demande de l'auteur** : la structure de `/le-niveau-des-eleves-baisse-t-il/`, avec passage par vérification
+  contradictoire ; trois pièces reçues et arbitrées par délégation (« ton arbitrage final et action »), arbitrages dans
+  `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-12_*europe*` ; lot
+  `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\europe-1212\` (`LOT.md` fait l'état).
+- **Défaut corrigé** : la page sous-affirmait. Elle finissait sur « trois lectures ouvertes » quand son relevé établissait
+  une réponse : sur 1 789 entrées des votes législatifs publics du Conseil, la France a voté pour dans 1 784, contre deux
+  fois (textes adoptés), abstention trois fois. Chapô et carte « Comment lire ce résultat ? » le disent d'entrée ; aucune
+  étiquette « Le résultat en une phrase » (le bloc reste).
+- **Données** : relevé prolongé au 11/12/2026 (34 entrées nouvelles, 8 doublons du Conseil traités) ; minorité de blocage
+  calculée sur la population 2026 du Conseil (décision 2025/2427, annexe III, archivée), figure `europe-blocage` à cinq
+  lignes, verdicts calculés en habitants entiers ; série de transposition reconstituée sur 24 éditions (2009-2025),
+  figure `europe-transposition`, attribution à la Commission et à la reconstitution de l'auteur séparées ; bloc
+  « Confrontation à la recherche » (sept études lues). Générateur : gardes U10 à U15, 22 gardes tenues ; « le double »,
+  vrai sur les seules valeurs arrondies, retiré avec sa garde.
+- **Courriel privé** retiré de la page (C7, publié à part le même jour, `53026271`).
+- **Méthode, pour toutes les pages** : CLAUDE.md, « Aller au bout de la démonstration (12/12/2026) », neuf règles ;
+  gabarit de conception, champs « Objection la plus forte » et « Formats relus isolément ».
+- **Relecture phrase à phrase du texte servi**, FR (916 lignes, 84 remarques, 2 P1) et EN (914 lignes, 87 remarques,
+  4 P1), par deux relecteurs séparés ; corrections appliquées dans la prose et, pour les textes produits, dans le
+  générateur (« al. » en anglais, virgule de série, fiche de la figure de blocage, « ne bloque pas : trois États
+  seulement », note de la figure de blocage complétée : haut représentant et 65 % de la population pour la
+  majorité renforcée) ; rapports et application dans `LOTS\europe-1212\RELECTURE\`.
+- **Contrôles** (12/12, sur l'état commité) : générateur `--check`, 22 gardes tenues, mutations de l'autotest vues
+  mordre ; `check-all --ci` à 0 ; build de la CI (`hugo --minify` puis `typo_build`, 0 défaut) ; liens 0 ; rendu des
+  ressources conforme ; dates concordantes ; balisage visible sain ; linter de langue lu (un vrai défaut, une virgule
+  dans « Réutiliser », corrigé FR et EN ; le reste, orthographe britannique et titres dans l'autre langue) ; recette
+  320 à 1 440 px FR et EN, débordement 0, lectures contre figure sous le seuil ; instantanés refaits (918 phrases FR,
+  913 EN), aucune phrase non relue sur les deux pages.
+- **Fiche D0** : refonte inscrite dans la feuille de route GEO (relevés J+30 le 11/01/2027, J+60 le 10/02/2027) ; ligne
+  Europe de la carte des compétences mise à jour.
+
 ## 2026-12-12 — Effet rebond : propositions 3 à 5 appliquées, sur le document de travail de Gillingham et al. (2014)
 
 - **Décision de l'auteur** (« Appliquer 3 à 5 maintenant ») : la version publiée de Gillingham, Rapson et Wagner (2016)

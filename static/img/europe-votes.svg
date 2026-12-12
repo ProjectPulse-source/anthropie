@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 691" role="img" font-variant-numeric="tabular-nums" aria-labelledby="ev-t ev-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<title id="ev-t">Nombre brut de votes contre et d&#x27;abstentions — durées et champs de participation différents</title><desc id="ev-d">Barres horizontales par État membre, triées par total : votes contre (foncé) et abstentions (clair). Royaume-Uni : 56 contre, 118 abstentions; Hongrie : 79 contre, 47 abstentions; Autriche : 36 contre, 67 abstentions; Pologne : 57 contre, 40 abstentions; Allemagne : 32 contre, 48 abstentions; Tchéquie : 19 contre, 54 abstentions; Bulgarie : 19 contre, 48 abstentions; Pays-Bas : 41 contre, 24 abstentions; Slovaquie : 23 contre, 35 abstentions; Belgique : 7 contre, 47 abstentions; Suède : 41 contre, 13 abstentions; Danemark : 29 contre, 12 abstentions; Estonie : 7 contre, 26 abstentions; Luxembourg : 15 contre, 18 abstentions; Malte : 15 contre, 17 abstentions; Espagne : 17 contre, 14 abstentions; Finlande : 19 contre, 11 abstentions; Italie : 18 contre, 12 abstentions; Lettonie : 7 contre, 20 abstentions; Portugal : 8 contre, 19 abstentions; Slovénie : 6 contre, 15 abstentions; Roumanie : 9 contre, 11 abstentions; Irlande : 5 contre, 12 abstentions; Croatie : 4 contre, 12 abstentions; Chypre : 13 contre, 1 abstention; Grèce : 7 contre, 7 abstentions; Lituanie : 6 contre, 7 abstentions; France : 2 contre, 3 abstentions. Sur 1 755 votes publiés.</desc>
+<title id="ev-t">Nombre brut de votes contre et d&#x27;abstentions — durées et champs de participation différents</title><desc id="ev-d">Barres horizontales par État membre, triées par total : votes contre (foncé) et abstentions (clair). Royaume-Uni : 56 contre, 118 abstentions; Hongrie : 79 contre, 48 abstentions; Autriche : 36 contre, 74 abstentions; Pologne : 57 contre, 41 abstentions; Allemagne : 33 contre, 48 abstentions; Tchéquie : 19 contre, 55 abstentions; Bulgarie : 20 contre, 52 abstentions; Pays-Bas : 41 contre, 25 abstentions; Slovaquie : 23 contre, 36 abstentions; Belgique : 8 contre, 50 abstentions; Suède : 41 contre, 14 abstentions; Danemark : 30 contre, 12 abstentions; Luxembourg : 15 contre, 20 abstentions; Espagne : 19 contre, 14 abstentions; Estonie : 7 contre, 26 abstentions; Malte : 15 contre, 17 abstentions; Italie : 18 contre, 13 abstentions; Finlande : 19 contre, 11 abstentions; Portugal : 9 contre, 19 abstentions; Lettonie : 7 contre, 20 abstentions; Slovénie : 6 contre, 15 abstentions; Roumanie : 9 contre, 11 abstentions; Irlande : 5 contre, 12 abstentions; Croatie : 4 contre, 12 abstentions; Chypre : 13 contre, 1 abstention; Grèce : 7 contre, 7 abstentions; Lituanie : 6 contre, 7 abstentions; France : 2 contre, 3 abstentions. Sur 1 789 votes publiés.</desc>
 <rect width="720" height="691" fill="#ffffff"/>
 <text x="0.0" y="18.0" font-size="14" fill="#0A0A0E" text-anchor="start" font-weight="600">Nombre brut de votes contre et d&#x27;abstentions — durées et champs de participation différents</text>
-<text x="0.0" y="36.0" font-size="12" fill="#52514e" text-anchor="start">par État membre, votes publics du Conseil de l&#x27;UE sur des actes législatifs, du 22 décembre 2009 au 1er octobre 2026</text>
+<text x="0.0" y="36.0" font-size="12" fill="#52514e" text-anchor="start">par État membre, votes publics du Conseil de l&#x27;UE sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026</text>
 <rect x="130" y="48" width="12" height="10" fill="#52514e"/>
 <text x="146.0" y="57.0" font-size="11" fill="#52514e" text-anchor="start">contre</text>
 <rect x="220" y="48" width="12" height="10" fill="#c9cdd3"/>
@@ -13,80 +13,80 @@
 <text x="656.0" y="83.0" font-size="11" fill="#6f6c66" text-anchor="start">56 · 118</text>
 <text x="122.0" y="102.0" font-size="11" fill="#52514e" text-anchor="end">Hongrie</text>
 <rect x="130" y="91" width="236.1" height="15" fill="#52514e"/>
-<rect x="366.1" y="91" width="140.5" height="15" fill="#c9cdd3"/>
-<text x="512.6" y="102.0" font-size="11" fill="#6f6c66" text-anchor="start">79 · 47</text>
+<rect x="366.1" y="91" width="143.4" height="15" fill="#c9cdd3"/>
+<text x="515.5" y="102.0" font-size="11" fill="#6f6c66" text-anchor="start">79 · 48</text>
 <text x="122.0" y="121.0" font-size="11" fill="#52514e" text-anchor="end">Autriche</text>
 <rect x="130" y="110" width="107.6" height="15" fill="#52514e"/>
-<rect x="237.6" y="110" width="200.2" height="15" fill="#c9cdd3"/>
-<text x="443.8" y="121.0" font-size="11" fill="#6f6c66" text-anchor="start">36 · 67</text>
+<rect x="237.6" y="110" width="221.1" height="15" fill="#c9cdd3"/>
+<text x="464.7" y="121.0" font-size="11" fill="#6f6c66" text-anchor="start">36 · 74</text>
 <text x="122.0" y="140.0" font-size="11" fill="#52514e" text-anchor="end">Pologne</text>
 <rect x="130" y="129" width="170.3" height="15" fill="#52514e"/>
-<rect x="300.3" y="129" width="119.5" height="15" fill="#c9cdd3"/>
-<text x="425.9" y="140.0" font-size="11" fill="#6f6c66" text-anchor="start">57 · 40</text>
+<rect x="300.3" y="129" width="122.5" height="15" fill="#c9cdd3"/>
+<text x="428.9" y="140.0" font-size="11" fill="#6f6c66" text-anchor="start">57 · 41</text>
 <text x="122.0" y="159.0" font-size="11" fill="#52514e" text-anchor="end">Allemagne</text>
-<rect x="130" y="148" width="95.6" height="15" fill="#52514e"/>
-<rect x="225.6" y="148" width="143.4" height="15" fill="#c9cdd3"/>
-<text x="375.1" y="159.0" font-size="11" fill="#6f6c66" text-anchor="start">32 · 48</text>
+<rect x="130" y="148" width="98.6" height="15" fill="#52514e"/>
+<rect x="228.6" y="148" width="143.4" height="15" fill="#c9cdd3"/>
+<text x="378.1" y="159.0" font-size="11" fill="#6f6c66" text-anchor="start">33 · 48</text>
 <text x="122.0" y="178.0" font-size="11" fill="#52514e" text-anchor="end">Tchéquie</text>
 <rect x="130" y="167" width="56.8" height="15" fill="#52514e"/>
-<rect x="186.8" y="167" width="161.4" height="15" fill="#c9cdd3"/>
-<text x="354.2" y="178.0" font-size="11" fill="#6f6c66" text-anchor="start">19 · 54</text>
+<rect x="186.8" y="167" width="164.4" height="15" fill="#c9cdd3"/>
+<text x="357.1" y="178.0" font-size="11" fill="#6f6c66" text-anchor="start">19 · 55</text>
 <text x="122.0" y="197.0" font-size="11" fill="#52514e" text-anchor="end">Bulgarie</text>
-<rect x="130" y="186" width="56.8" height="15" fill="#52514e"/>
-<rect x="186.8" y="186" width="143.4" height="15" fill="#c9cdd3"/>
-<text x="336.2" y="197.0" font-size="11" fill="#6f6c66" text-anchor="start">19 · 48</text>
+<rect x="130" y="186" width="59.8" height="15" fill="#52514e"/>
+<rect x="189.8" y="186" width="155.4" height="15" fill="#c9cdd3"/>
+<text x="351.2" y="197.0" font-size="11" fill="#6f6c66" text-anchor="start">20 · 52</text>
 <text x="122.0" y="216.0" font-size="11" fill="#52514e" text-anchor="end">Pays-Bas</text>
 <rect x="130" y="205" width="122.5" height="15" fill="#52514e"/>
-<rect x="252.5" y="205" width="71.7" height="15" fill="#c9cdd3"/>
-<text x="330.3" y="216.0" font-size="11" fill="#6f6c66" text-anchor="start">41 · 24</text>
+<rect x="252.5" y="205" width="74.7" height="15" fill="#c9cdd3"/>
+<text x="333.2" y="216.0" font-size="11" fill="#6f6c66" text-anchor="start">41 · 25</text>
 <text x="122.0" y="235.0" font-size="11" fill="#52514e" text-anchor="end">Slovaquie</text>
 <rect x="130" y="224" width="68.7" height="15" fill="#52514e"/>
-<rect x="198.7" y="224" width="104.6" height="15" fill="#c9cdd3"/>
-<text x="309.3" y="235.0" font-size="11" fill="#6f6c66" text-anchor="start">23 · 35</text>
+<rect x="198.7" y="224" width="107.6" height="15" fill="#c9cdd3"/>
+<text x="312.3" y="235.0" font-size="11" fill="#6f6c66" text-anchor="start">23 · 36</text>
 <text x="122.0" y="254.0" font-size="11" fill="#52514e" text-anchor="end">Belgique</text>
-<rect x="130" y="243" width="20.9" height="15" fill="#52514e"/>
-<rect x="150.9" y="243" width="140.5" height="15" fill="#c9cdd3"/>
-<text x="297.4" y="254.0" font-size="11" fill="#6f6c66" text-anchor="start">7 · 47</text>
+<rect x="130" y="243" width="23.9" height="15" fill="#52514e"/>
+<rect x="153.9" y="243" width="149.4" height="15" fill="#c9cdd3"/>
+<text x="309.3" y="254.0" font-size="11" fill="#6f6c66" text-anchor="start">8 · 50</text>
 <text x="122.0" y="273.0" font-size="11" fill="#52514e" text-anchor="end">Suède</text>
 <rect x="130" y="262" width="122.5" height="15" fill="#52514e"/>
-<rect x="252.5" y="262" width="38.9" height="15" fill="#c9cdd3"/>
-<text x="297.4" y="273.0" font-size="11" fill="#6f6c66" text-anchor="start">41 · 13</text>
+<rect x="252.5" y="262" width="41.8" height="15" fill="#c9cdd3"/>
+<text x="300.4" y="273.0" font-size="11" fill="#6f6c66" text-anchor="start">41 · 14</text>
 <text x="122.0" y="292.0" font-size="11" fill="#52514e" text-anchor="end">Danemark</text>
-<rect x="130" y="281" width="86.7" height="15" fill="#52514e"/>
-<rect x="216.7" y="281" width="35.9" height="15" fill="#c9cdd3"/>
-<text x="258.5" y="292.0" font-size="11" fill="#6f6c66" text-anchor="start">29 · 12</text>
-<text x="122.0" y="311.0" font-size="11" fill="#52514e" text-anchor="end">Estonie</text>
-<rect x="130" y="300" width="20.9" height="15" fill="#52514e"/>
-<rect x="150.9" y="300" width="77.7" height="15" fill="#c9cdd3"/>
-<text x="234.6" y="311.0" font-size="11" fill="#6f6c66" text-anchor="start">7 · 26</text>
-<text x="122.0" y="330.0" font-size="11" fill="#52514e" text-anchor="end">Luxembourg</text>
-<rect x="130" y="319" width="44.8" height="15" fill="#52514e"/>
-<rect x="174.8" y="319" width="53.8" height="15" fill="#c9cdd3"/>
-<text x="234.6" y="330.0" font-size="11" fill="#6f6c66" text-anchor="start">15 · 18</text>
-<text x="122.0" y="349.0" font-size="11" fill="#52514e" text-anchor="end">Malte</text>
-<rect x="130" y="338" width="44.8" height="15" fill="#52514e"/>
-<rect x="174.8" y="338" width="50.8" height="15" fill="#c9cdd3"/>
-<text x="231.6" y="349.0" font-size="11" fill="#6f6c66" text-anchor="start">15 · 17</text>
-<text x="122.0" y="368.0" font-size="11" fill="#52514e" text-anchor="end">Espagne</text>
-<rect x="130" y="357" width="50.8" height="15" fill="#52514e"/>
-<rect x="180.8" y="357" width="41.8" height="15" fill="#c9cdd3"/>
-<text x="228.6" y="368.0" font-size="11" fill="#6f6c66" text-anchor="start">17 · 14</text>
-<text x="122.0" y="387.0" font-size="11" fill="#52514e" text-anchor="end">Finlande</text>
-<rect x="130" y="376" width="56.8" height="15" fill="#52514e"/>
-<rect x="186.8" y="376" width="32.9" height="15" fill="#c9cdd3"/>
-<text x="225.7" y="387.0" font-size="11" fill="#6f6c66" text-anchor="start">19 · 11</text>
-<text x="122.0" y="406.0" font-size="11" fill="#52514e" text-anchor="end">Italie</text>
-<rect x="130" y="395" width="53.8" height="15" fill="#52514e"/>
-<rect x="183.8" y="395" width="35.9" height="15" fill="#c9cdd3"/>
-<text x="225.7" y="406.0" font-size="11" fill="#6f6c66" text-anchor="start">18 · 12</text>
-<text x="122.0" y="425.0" font-size="11" fill="#52514e" text-anchor="end">Lettonie</text>
-<rect x="130" y="414" width="20.9" height="15" fill="#52514e"/>
-<rect x="150.9" y="414" width="59.8" height="15" fill="#c9cdd3"/>
-<text x="216.7" y="425.0" font-size="11" fill="#6f6c66" text-anchor="start">7 · 20</text>
-<text x="122.0" y="444.0" font-size="11" fill="#52514e" text-anchor="end">Portugal</text>
-<rect x="130" y="433" width="23.9" height="15" fill="#52514e"/>
-<rect x="153.9" y="433" width="56.8" height="15" fill="#c9cdd3"/>
-<text x="216.7" y="444.0" font-size="11" fill="#6f6c66" text-anchor="start">8 · 19</text>
+<rect x="130" y="281" width="89.7" height="15" fill="#52514e"/>
+<rect x="219.7" y="281" width="35.9" height="15" fill="#c9cdd3"/>
+<text x="261.5" y="292.0" font-size="11" fill="#6f6c66" text-anchor="start">30 · 12</text>
+<text x="122.0" y="311.0" font-size="11" fill="#52514e" text-anchor="end">Luxembourg</text>
+<rect x="130" y="300" width="44.8" height="15" fill="#52514e"/>
+<rect x="174.8" y="300" width="59.8" height="15" fill="#c9cdd3"/>
+<text x="240.6" y="311.0" font-size="11" fill="#6f6c66" text-anchor="start">15 · 20</text>
+<text x="122.0" y="330.0" font-size="11" fill="#52514e" text-anchor="end">Espagne</text>
+<rect x="130" y="319" width="56.8" height="15" fill="#52514e"/>
+<rect x="186.8" y="319" width="41.8" height="15" fill="#c9cdd3"/>
+<text x="234.6" y="330.0" font-size="11" fill="#6f6c66" text-anchor="start">19 · 14</text>
+<text x="122.0" y="349.0" font-size="11" fill="#52514e" text-anchor="end">Estonie</text>
+<rect x="130" y="338" width="20.9" height="15" fill="#52514e"/>
+<rect x="150.9" y="338" width="77.7" height="15" fill="#c9cdd3"/>
+<text x="234.6" y="349.0" font-size="11" fill="#6f6c66" text-anchor="start">7 · 26</text>
+<text x="122.0" y="368.0" font-size="11" fill="#52514e" text-anchor="end">Malte</text>
+<rect x="130" y="357" width="44.8" height="15" fill="#52514e"/>
+<rect x="174.8" y="357" width="50.8" height="15" fill="#c9cdd3"/>
+<text x="231.6" y="368.0" font-size="11" fill="#6f6c66" text-anchor="start">15 · 17</text>
+<text x="122.0" y="387.0" font-size="11" fill="#52514e" text-anchor="end">Italie</text>
+<rect x="130" y="376" width="53.8" height="15" fill="#52514e"/>
+<rect x="183.8" y="376" width="38.9" height="15" fill="#c9cdd3"/>
+<text x="228.6" y="387.0" font-size="11" fill="#6f6c66" text-anchor="start">18 · 13</text>
+<text x="122.0" y="406.0" font-size="11" fill="#52514e" text-anchor="end">Finlande</text>
+<rect x="130" y="395" width="56.8" height="15" fill="#52514e"/>
+<rect x="186.8" y="395" width="32.9" height="15" fill="#c9cdd3"/>
+<text x="225.7" y="406.0" font-size="11" fill="#6f6c66" text-anchor="start">19 · 11</text>
+<text x="122.0" y="425.0" font-size="11" fill="#52514e" text-anchor="end">Portugal</text>
+<rect x="130" y="414" width="26.9" height="15" fill="#52514e"/>
+<rect x="156.9" y="414" width="56.8" height="15" fill="#c9cdd3"/>
+<text x="219.7" y="425.0" font-size="11" fill="#6f6c66" text-anchor="start">9 · 19</text>
+<text x="122.0" y="444.0" font-size="11" fill="#52514e" text-anchor="end">Lettonie</text>
+<rect x="130" y="433" width="20.9" height="15" fill="#52514e"/>
+<rect x="150.9" y="433" width="59.8" height="15" fill="#c9cdd3"/>
+<text x="216.7" y="444.0" font-size="11" fill="#6f6c66" text-anchor="start">7 · 20</text>
 <text x="122.0" y="463.0" font-size="11" fill="#52514e" text-anchor="end">Slovénie</text>
 <rect x="130" y="452" width="17.9" height="15" fill="#52514e"/>
 <rect x="147.9" y="452" width="44.8" height="15" fill="#c9cdd3"/>
@@ -120,7 +120,7 @@
 <rect x="136.0" y="585" width="9.0" height="15" fill="#9db5d8"/>
 <text x="150.9" y="596.0" font-size="11" fill="#0A0A0E" text-anchor="start" font-weight="600">2 · 3</text>
 <line x1="0" y1="612.0" x2="720" y2="612.0" stroke="#e1e0d9"/>
-<text class="pied-source" x="0" y="627.0" font-size="11" fill="#52514e">Conseil de l'UE, recherche des résultats de vote (relevé du 6 octobre 2026) ; contrôle : SWP / GESIS, doi</text>
+<text class="pied-source" x="0" y="627.0" font-size="11" fill="#52514e">Conseil de l'UE, recherche des résultats de vote (relevé du 12 décembre 2026) ; contrôle : SWP / GESIS, doi</text>
 <text class="pied-source" x="0" y="641.0" font-size="11" fill="#52514e">10.7802/2560, du 22 décembre 2009 au 28 mars 2023</text>
 <text class="pied-note" x="0" y="655.0" font-size="11" fill="#52514e">Comptes bruts, pas un classement d'influence : Royaume-Uni jusqu'à son retrait (2020), Croatie depuis son adhésion</text>
 <text class="pied-note" x="0" y="669.0" font-size="11" fill="#52514e">(2013) ; le Danemark et l'Irlande ne participent pas à certains actes.</text>

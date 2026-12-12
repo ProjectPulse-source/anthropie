@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte af94065656c625fe (464 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte 2e02a70f6a5a47e8 (466 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What does French public debt actually cost?
 By Stéphane Lalut, economist and independent researcher.
@@ -10,12 +10,14 @@ This page explains why, where the rise comes from, and why it can last even if t
 Page updated 18 November 2026
 Public debt dossier
 Data · INSEE Q2 2026
+How to read this figure?
+To the question “what does the debt cost”, the most direct figure is not the stock but the interest due each year: 65.7 billion euros in 2025, or 2.2% of GDP and 4.2% of public revenue (taxes, social contributions and other revenue; out of every 100 euros of revenue, 4.2 go to interest).
+It is a gross burden, for general government as a whole (central government, local authorities, social security), recorded in the year the interest falls due (Eurostat, D41PAY).
+Jump to: where the rise since the trough comes from · is that a lot? · what stock the bill pays for
 ↓ Charts, data and citations to reuseReuse this page
 France is a useful case well beyond France itself.
 It is a large advanced economy where a general mechanism became unusually clear: for twenty-five years the debt stock grew while the cost of carrying it fell, so the burden stayed quiet — and then, within a few years, the scissors began to close.
 What happens when that reversal arrives is now playing out in public, on a scale large enough to make the mechanism visible.
-To the question “what does the debt cost”, the most direct figure is not the stock but the interest due each year: 65.7 billion euros in 2025, or 2.2% of GDP and 4.2% of public revenue (taxes, social contributions and other revenue; out of every 100 euros of revenue, 4.2 go to interest).
-It is a gross burden, for general government as a whole (central government, local authorities, social security), recorded in the year the interest falls due (Eurostat, D41PAY).
 The scissors effect: twenty-five years of offset, then the turn
 Public debt (Q2 2026: 119.0% of GDP, INSEE, quarterly) and the interest burden of general government (2025: 2.2% of GDP, Eurostat, annual).
 Two separate scales, one shared unit: percent of GDP.

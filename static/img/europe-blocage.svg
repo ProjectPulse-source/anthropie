@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 523" role="img" font-variant-numeric="tabular-nums" aria-labelledby="eb-t eb-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="eb-t">Minorité de blocage au Conseil en 2026 : part de la population et nombre d&#x27;États</title><desc id="eb-d">Cinq barres horizontales, une par groupe d&#x27;États qui ne votent pas pour, sur une échelle de 0 à 50 % de la population de l&#x27;Union prise en compte au Conseil en 2026 (452 162 974 habitants) ; ligne verticale à 35 %. Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour. Exemples théoriques, sans prévision d&#x27;alliance. Les quatre premières lignes s&#x27;additionnent : France, 1 État : 15,18 %, ne bloque pas ; + Allemagne, 2 États : 33,65 %, ne bloque pas ; + Italie, 3 États : 46,84 %, ne bloque pas : trois États seulement ; + Malte, 4 États : 46,96 %, bloque. La dernière teste une autre coalition : France et les trois États les moins peuplés (Malte, Luxembourg, Chypre), 4 États : 15,67 %, ne bloque pas : population insuffisante. Calcul en habitants : un groupe bloque par la population s&#x27;il en réunit plus de 158 257 041 (total moins le seuil de 293 905 933), avec au moins quatre États ; treize États bloquent quelle que soit leur population.</desc>
+<rect width="720" height="523" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="14" fill="#0A0A0E" text-anchor="start" font-weight="600">Minorité de blocage au Conseil en 2026 : part de la population et nombre d&#x27;États</text>
+<text x="0.0" y="36.0" font-size="12" fill="#52514e" text-anchor="start">Hypothèse : majorité qualifiée ordinaire, les Vingt-Sept participent, tous les autres États votent pour.</text>
+<text x="0.0" y="52.0" font-size="12" fill="#52514e" text-anchor="start">Exemples théoriques, sans prévision d&#x27;alliance.</text>
+<rect x="172.0" y="68" width="12" height="10" fill="#184f95"/>
+<text x="188.0" y="77.0" font-size="11" fill="#0A0A0E" text-anchor="start">France</text>
+<rect x="243.6" y="68" width="12" height="10" fill="#8a8f98"/>
+<text x="259.6" y="77.0" font-size="11" fill="#0A0A0E" text-anchor="start">autres États</text>
+<text x="393.2" y="102.0" font-size="12" fill="#0A0A0E" text-anchor="middle">plus de 35 % : minorité de blocage,</text>
+<text x="393.2" y="116.0" font-size="12" fill="#0A0A0E" text-anchor="middle">avec au moins quatre États</text>
+<text x="162.0" y="149.3" font-size="12" fill="#0A0A0E" text-anchor="end" font-weight="600">France</text>
+<rect x="172.00" y="130.0" width="95.93" height="30" fill="#184f95"/>
+<text x="178.0" y="149.0" font-size="11" fill="#ffffff" text-anchor="start">France</text>
+<text x="504.0" y="142.0" font-size="12" fill="#0A0A0E" text-anchor="start" font-weight="600">15,18 %</text>
+<text x="562.1" y="142.0" font-size="12" fill="#52514e" text-anchor="start">1 État</text>
+<text x="504.0" y="157.0" font-size="12" fill="#6f6c66" text-anchor="start">ne bloque pas</text>
+<text x="162.0" y="193.3" font-size="12" fill="#0A0A0E" text-anchor="end" font-weight="600">+ Allemagne</text>
+<rect x="172.00" y="174.0" width="94.93" height="30" fill="#184f95"/>
+<text x="178.0" y="193.0" font-size="11" fill="#ffffff" text-anchor="start">France</text>
+<rect x="267.93" y="174.0" width="116.71" height="30" fill="#8a8f98"/>
+<text x="273.9" y="193.0" font-size="11" fill="#0A0A0E" text-anchor="start">Allemagne</text>
+<text x="504.0" y="186.0" font-size="12" fill="#0A0A0E" text-anchor="start" font-weight="600">33,65 %</text>
+<text x="562.1" y="186.0" font-size="12" fill="#52514e" text-anchor="start">2 États</text>
+<text x="504.0" y="201.0" font-size="12" fill="#6f6c66" text-anchor="start">ne bloque pas</text>
+<text x="162.0" y="237.3" font-size="12" fill="#0A0A0E" text-anchor="end" font-weight="600">+ Italie</text>
+<rect x="172.00" y="218.0" width="94.93" height="30" fill="#184f95"/>
+<text x="178.0" y="237.0" font-size="11" fill="#ffffff" text-anchor="start">France</text>
+<rect x="267.93" y="218.0" width="115.71" height="30" fill="#8a8f98"/>
+<text x="273.9" y="237.0" font-size="11" fill="#0A0A0E" text-anchor="start">Allemagne</text>
+<rect x="384.65" y="218.0" width="83.35" height="30" fill="#8a8f98"/>
+<text x="399.2" y="237.0" font-size="11" fill="#0A0A0E" text-anchor="start">Italie</text>
+<text x="504.0" y="230.0" font-size="12" fill="#0A0A0E" text-anchor="start" font-weight="600">46,84 %</text>
+<text x="562.1" y="230.0" font-size="12" fill="#52514e" text-anchor="start">3 États</text>
+<text x="504.0" y="245.0" font-size="12" fill="#6f6c66" text-anchor="start">ne bloque pas : trois États seulement</text>
+<text x="162.0" y="281.3" font-size="12" fill="#0A0A0E" text-anchor="end" font-weight="600">+ Malte</text>
+<rect x="172.00" y="262.0" width="94.93" height="30" fill="#184f95"/>
+<text x="178.0" y="281.0" font-size="11" fill="#ffffff" text-anchor="start">France</text>
+<rect x="267.93" y="262.0" width="115.71" height="30" fill="#8a8f98"/>
+<text x="273.9" y="281.0" font-size="11" fill="#0A0A0E" text-anchor="start">Allemagne</text>
+<rect x="384.65" y="262.0" width="82.35" height="30" fill="#8a8f98"/>
+<text x="399.2" y="281.0" font-size="11" fill="#0A0A0E" text-anchor="start">Italie</text>
+<rect x="468.00" y="262.0" width="0.80" height="30" fill="#8a8f98"/>
+<text x="504.0" y="274.0" font-size="12" fill="#0A0A0E" text-anchor="start" font-weight="600">46,96 %</text>
+<text x="562.1" y="274.0" font-size="12" fill="#52514e" text-anchor="start">4 États</text>
+<text x="504.0" y="289.0" font-size="12" fill="#0A0A0E" text-anchor="start" font-weight="600">bloque</text>
+<text x="162.0" y="325.3" font-size="12" fill="#0A0A0E" text-anchor="end" font-weight="600">France et les trois États</text>
+<text x="162.0" y="339.3" font-size="12" fill="#0A0A0E" text-anchor="end" font-weight="600">les moins peuplés</text>
+<text x="162.0" y="353.3" font-size="11" fill="#52514e" text-anchor="end">(Malte, Luxembourg, Chypre)</text>
+<rect x="172.00" y="320.0" width="94.93" height="30" fill="#184f95"/>
+<text x="178.0" y="339.0" font-size="11" fill="#ffffff" text-anchor="start">France</text>
+<rect x="267.93" y="320.0" width="0.80" height="30" fill="#8a8f98"/>
+<rect x="268.74" y="320.0" width="0.95" height="30" fill="#8a8f98"/>
+<rect x="269.69" y="320.0" width="1.37" height="30" fill="#8a8f98"/>
+<text x="504.0" y="332.0" font-size="12" fill="#0A0A0E" text-anchor="start" font-weight="600">15,67 %</text>
+<text x="562.1" y="332.0" font-size="12" fill="#52514e" text-anchor="start">4 États</text>
+<text x="504.0" y="347.0" font-size="12" fill="#6f6c66" text-anchor="start">ne bloque pas : population insuffisante</text>
+<line x1="393.2" y1="122.0" x2="393.2" y2="366.0" stroke="#0A0A0E" stroke-width="1.5"/>
+<line x1="172" y1="362" x2="488.0" y2="362" stroke="#e1e0d9"/>
+<line x1="172.0" y1="362" x2="172.0" y2="366" stroke="#e1e0d9"/>
+<text x="172.0" y="379.0" font-size="11" fill="#6f6c66" text-anchor="middle">0 %</text>
+<line x1="235.2" y1="362" x2="235.2" y2="366" stroke="#e1e0d9"/>
+<text x="235.2" y="379.0" font-size="11" fill="#6f6c66" text-anchor="middle">10 %</text>
+<line x1="298.4" y1="362" x2="298.4" y2="366" stroke="#e1e0d9"/>
+<text x="298.4" y="379.0" font-size="11" fill="#6f6c66" text-anchor="middle">20 %</text>
+<line x1="361.6" y1="362" x2="361.6" y2="366" stroke="#e1e0d9"/>
+<text x="361.6" y="379.0" font-size="11" fill="#6f6c66" text-anchor="middle">30 %</text>
+<line x1="424.8" y1="362" x2="424.8" y2="366" stroke="#e1e0d9"/>
+<text x="424.8" y="379.0" font-size="11" fill="#6f6c66" text-anchor="middle">40 %</text>
+<line x1="488.0" y1="362" x2="488.0" y2="366" stroke="#e1e0d9"/>
+<text x="488.0" y="379.0" font-size="11" fill="#6f6c66" text-anchor="middle">50 %</text>
+<line x1="0" y1="388.0" x2="720" y2="388.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0" y="403.0" font-size="11" fill="#52514e">Conseil de l'UE, décision (UE, Euratom) 2025/2427 du 17 novembre 2025, annexe III ; calcul de l'auteur, en habitants</text>
+<text class="pied-note" x="0" y="417.0" font-size="11" fill="#52514e">Les quatre premières lignes s'additionnent ; la dernière teste une autre coalition. Règle générale (TUE,</text>
+<text class="pied-note" x="0" y="431.0" font-size="11" fill="#52514e">art. 16, § 4) : un texte est adopté avec au moins 15 États sur 27 représentant au moins 65 % de la population ; il est</text>
+<text class="pied-note" x="0" y="445.0" font-size="11" fill="#52514e">bloqué si au moins 4 États qui ne votent pas pour réunissent plus de 35 % de la population, ou si au moins 13 États,</text>
+<text class="pied-note" x="0" y="459.0" font-size="11" fill="#52514e">quelle que soit leur population, ne votent pas pour. Une abstention compte comme un vote qui ne soutient pas le texte.</text>
+<text class="pied-note" x="0" y="473.0" font-size="11" fill="#52514e">Quand des États ne prennent pas part au vote, le calcul se fait sur les seuls participants (TFUE, art. 238, § 3) ;</text>
+<text class="pied-note" x="0" y="487.0" font-size="11" fill="#52514e">quand le Conseil ne statue ni sur proposition de la Commission ni sur celle du haut représentant, il faut 72 % des</text>
+<text class="pied-note" x="0" y="501.0" font-size="11" fill="#52514e">membres et 65 % de la population. Population fixée chaque année par le Conseil d'après Eurostat.</text>
+<text class="pied-licence" x="0" y="515.0" font-size="11" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/ce-que-la-france-peut-decider-dans-l-union-europeenne/</text>
+</svg>
