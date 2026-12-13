@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte bcfa5fa26c650f1c (913 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 8f246e6be4870fc2 (913 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 By Stéphane Lalut, economist and independent researcher.
@@ -7,7 +7,7 @@ In the Council of the Union, it can block VAT harmonisation on its own, since th
 In the public legislative votes of the Council, from 22 December 2009 to 11 December 2026, it voted against twice, and the two texts were adopted; it abstained three times and voted in favour in every other case.
 Page updated 12 December 2026
 Presidential promises
-How to read this result?
+What do France’s votes in the Council show?
 Of the 1,789 entries in the record of the Council’s public legislative votes, from 22 December 2009 to 11 December 2026, 1,784 show a vote in favour by France, 3 an abstention and 2 a vote against: French governments therefore approved almost all the texts in this record.
 To find out what they obtained, one has to look beyond the vote, to the negotiation.
 Jump to: the five acts on which France did not vote in favour · what it needs to block · assessing a European promise
@@ -508,19 +508,19 @@ A final vote and the distance between an initial position and an agreement do no
 To judge a government’s success in a negotiation, one must compare what it asked for with what it obtained: counting its refusals is not enough.
 The rallying of a government to a text it disapproved of is documented in the Council; none of the studies read measures its frequency among France’s votes.
 Tested against the research literature: votes and negotiations
-Measured here.
+What we observe.
 The public votes of the Council on legislative acts, from 22 December 2009 to 11 December 2026: France voted against twice and abstained three times.
 Not measured: its initial positions and what it obtained.
-Consistent with.
+What other studies add.
 From 2010 to 2021, out of 1,154 votes, France voted against once and abstained twice: the lowest contestation rate of the twenty-eight Member States; Germany’s is 4.85% (Pourebrahimi, Table 3.10, whose numbers match those of this page).
 On the votes of 1998 to 2004, Hayes-Renshaw, van Aken and Wallace already saw two possible explanations: either France gets its interests accommodated, or its political culture leads it “to prefer to appear at the final stage of decision on the side of the majority”.
-Challenged by.
+What weakens this reading.
 The following studies, which challenge the first explanation if it is taken as a general one.
 In the reform of the euro area, from 2010 to 2015, France, Germany and Italy are among the five Member States for which the outcome departs most from the initial position (Lundgren and co-authors); on these reforms, France’s average distance to the outcome is close to Germany’s, 43.6 versus 47 on a 100-point scale (Degner and Leuffen); these studies of the euro-area reforms do not amount to two independent confirmations on legislative votes, and close averages demonstrate no equivalence.
 The final vote also hides part of the disagreements: on the texts debated in public by finance ministers from 2010 to 2015, among the governments that had mostly expressed disapproval, only 18% then voted against or abstained (Wratil and Hobolt); from 2004 to 2016, at least one Member State attached a formal statement to 26.89% of legislative acts, and at least one voted against 12.72% of them (Hagemann, Bailer and Herzog).
 Stéphanie Novak, who interviewed national delegations, describes an “old and well-established norm of losers rallying” (author’s translation).
 Rallying is therefore documented in the Council.
-Not established.
+What remains open.
 What France obtained after 2015: none of the studies read measures it.
 Which of the readings holds for each text of the record, and whether France attaches statements to its votes in favour.
 References read

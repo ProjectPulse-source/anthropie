@@ -41,7 +41,7 @@ ressource:  # index /ressources/ (layouts/ressources/list.html)
 
 <div class="carte-point carte-point--lecture">
 
-<p class="carte-point__titre">Comment lire ce chiffre&nbsp;?</p>
+<p class="carte-point__titre">Quel chiffre mesure le coût de la dette publique&nbsp;?</p>
 
 À la question **«&nbsp;combien coûte la dette publique&nbsp;?&nbsp;»**, le chiffre le plus direct n'est pas l'encours, mais les **intérêts dus chaque année**&nbsp;: **{{< dette-val "interets_mdeur" >}}&nbsp;milliards d'euros en {{< dette-val "interets_annee" >}}**, soit {{< dette-val "interets_pct_pib" >}}&nbsp;% du PIB et **{{< dette-val "interets_sur_recettes_pct" >}}&nbsp;% des recettes publiques** (impôts, cotisations sociales et autres recettes&nbsp;; sur 100&nbsp;euros de recettes, {{< dette-val "interets_sur_recettes_pct" >}}&nbsp;vont aux intérêts). C'est une charge **brute**, pour l'ensemble des administrations publiques (État, collectivités locales, sécurité sociale), comptée l'année où les intérêts sont dus (Eurostat, `D41PAY`).
 

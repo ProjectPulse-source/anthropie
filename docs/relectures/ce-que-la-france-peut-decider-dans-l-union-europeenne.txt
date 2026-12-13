@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte 7184ca33c49225c1 (918 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte 8aa08475231a9de0 (918 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider la France dans l’Union européenne ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -7,7 +7,7 @@ Au Conseil de l’Union, elle peut bloquer seule une harmonisation de la TVA, qu
 Dans les votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, elle a voté contre deux fois, et les deux textes ont été adoptés ; elle s’est abstenue trois fois et a voté pour dans tous les autres cas.
 Page mise à jour le 12 décembre 2026
 Promesses présidentielles
-Comment lire ce résultat ?
+Que disent les votes de la France au Conseil ?
 Sur les 1 789 entrées du relevé des votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, 1 784 indiquent un vote favorable de la France, 3 une abstention et 2 un vote contre : les gouvernements français ont donc approuvé presque tous les textes de ce relevé.
 Pour savoir ce qu’ils ont obtenu, il faut remonter du vote à la négociation.
 Accès directs : les cinq actes où la France n’a pas voté pour · ce qu’il lui faut pour bloquer · évaluer une promesse européenne
@@ -510,19 +510,19 @@ Un vote final et la distance entre une position initiale et un accord ne mesuren
 Pour juger du succès d’un gouvernement dans une négociation, il faut comparer ce qu’il demandait avec ce qu’il a obtenu : compter ses refus ne suffit pas.
 Le ralliement d’un gouvernement à un texte qu’il désapprouvait est documenté au Conseil ; aucun des travaux lus ne mesure sa fréquence parmi les votes de la France.
 Confrontation à la recherche : votes et négociations
-Mesuré ici.
+Ce que nous observons.
 Les votes publics du Conseil sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026 : la France a voté contre deux fois et s’est abstenue trois fois.
-Ses positions de départ et ce qu’elle a obtenu ne le sont pas.
-Cohérent avec.
+Ses positions de départ et ce qu’elle a obtenu ne sont pas mesurés ici.
+Ce qu’apportent les autres travaux.
 De 2010 à 2021, sur 1 154 votes, la France a voté contre une fois et s’est abstenue deux fois : le taux de contestation le plus bas des vingt-huit États ; celui de l’Allemagne est de 4,85 % (Pourebrahimi, tableau 3.10, dont les nombres concordent avec ceux de cette page).
-Sur les votes de 1998 à 2004, Hayes-Renshaw, van Aken et Wallace voyaient déjà deux explications possibles : ou bien la France obtient que ses intérêts soient pris en compte, ou bien sa culture politique la porte à « apparaître, au stade final de la décision, du côté de la majorité » (traduction de l’auteur).
-Mis en danger par.
+Sur les votes de 1998 à 2004, Hayes-Renshaw, van Aken et Wallace voyaient déjà deux explications possibles : ou bien la France obtient que ses intérêts soient pris en compte, ou bien sa culture politique la porte à « apparaître, au stade final de la décision, du côté de la majorité » (notre traduction).
+Ce qui fragilise cette lecture.
 Les travaux suivants, qui contestent la première explication si on la tient pour générale.
 Dans la réforme de la zone euro, de 2010 à 2015, la France, l’Allemagne et l’Italie figurent parmi les cinq États pour lesquels l’issue s’écarte le plus de la position de départ (Lundgren et coauteurs) ; sur ces réformes, la distance moyenne de la France à l’issue est voisine de celle de l’Allemagne, 43,6 contre 47 sur une échelle de 100 (Degner et Leuffen) ; ces travaux sur les réformes de la zone euro ne valent pas deux confirmations indépendantes sur les votes législatifs, et une proximité de moyennes ne démontre aucune équivalence.
 Le vote final tait par ailleurs une partie des désaccords : sur les textes débattus en public par les ministres des finances de 2010 à 2015, parmi les gouvernements qui avaient surtout exprimé leur désaccord, 18 % seulement ont ensuite voté contre ou se sont abstenus (Wratil et Hobolt) ; de 2004 à 2016, au moins un État a joint une déclaration formelle à 26,89 % des actes législatifs, et au moins un a voté contre sur 12,72 % d’entre eux (Hagemann, Bailer et Herzog).
 Stéphanie Novak, qui a interrogé les délégations, décrit une « norme ancienne et bien implantée de ralliement des perdants ».
 Le ralliement est donc documenté au Conseil.
-Non établi.
+Ce qui reste ouvert.
 Ce que la France a obtenu après 2015 : aucune des études lues ne le mesure.
 Laquelle des lectures vaut pour chacun des textes du relevé, et si la France joint des déclarations à ses votes favorables.
 Références lues

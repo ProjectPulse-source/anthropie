@@ -44,7 +44,7 @@ ressource:  # index /ressources/ (layouts/ressources/list.html)
 
 <div class="carte-point carte-point--lecture">
 
-<p class="carte-point__titre">How to read this figure?</p>
+<p class="carte-point__titre">Which figure measures the cost of the public debt?</p>
 
 To the question **"what does the debt cost"**, the most direct figure is not the stock but the **interest due each year**: **{{< dette-val "interets_mdeur" >}} billion euros in {{< dette-val "interets_annee" >}}**, or {{< dette-val "interets_pct_pib" >}}% of GDP and **{{< dette-val "interets_sur_recettes_pct" >}}% of public revenue** (taxes, social contributions and other revenue; out of every 100 euros of revenue, {{< dette-val "interets_sur_recettes_pct" >}} go to interest). It is a **gross** burden, for general government as a whole (central government, local authorities, social security), recorded in the year the interest falls due (Eurostat, `D41PAY`).
 
