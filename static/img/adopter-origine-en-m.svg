@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1132" role="img" font-variant-numeric="tabular-nums" aria-labelledby="aom-t aom-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<title id="aom-t">Who initiated the laws promulgated in France?</title><desc id="aom-d">100% bars by legislature of promulgation, scope studied: share of the laws arising from a private member&#x27;s bill tabled in the National Assembly, from one tabled in the Senate, from a Government bill; a dotted line marks half, a triangle the lower bound. 14th (2012-2017): 46% of parliamentary origin (98 laws out of 214); at least 41% (87 laws); all kinds: 42% (110 out of 260). 15th (2017-2022): 53% of parliamentary origin (108 laws out of 202); at least 51% (103 laws); all kinds: 46% (114 out of 249). 16th (2022-2024): 66% of parliamentary origin (55 laws out of 83); all kinds: 58% (55 out of 95). 17th (since 2024), ongoing: 82% of parliamentary origin (78 laws out of 95); all kinds: 76% (85 out of 112).</desc>
+<title id="aom-t">Who initiated the laws promulgated in France?</title><desc id="aom-d">100% bars by legislature of promulgation, scope studied: share of the laws arising from a private member&#x27;s bill tabled in the National Assembly, from one tabled in the Senate, from a Government bill; a dotted line marks half, a triangle the lower bound. 14th (2012-2017): 46% of parliamentary origin (98 laws out of 214); at least 41% (87 laws); all kinds: 42% (110 out of 260). 15th (2017-2022): 53% of parliamentary origin (108 laws out of 202); at least 51% (103 laws); all kinds: 46% (114 out of 249). 16th (2022-2024): 66% of parliamentary origin (55 laws out of 83); all kinds: 58% (55 out of 95). 17th (since 2024), ongoing: 83% of parliamentary origin (86 laws out of 103); all kinds: 77% (93 out of 121).</desc>
 <rect width="300" height="1132" fill="#ffffff"/>
 <text x="0.0" y="20.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">Who initiated the laws</text>
 <text x="0.0" y="42.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">promulgated in France?</text>
@@ -42,23 +42,23 @@
 <text class="val" x="0.0" y="594.0" font-size="13.5" fill="#52514e" text-anchor="start">out of 83)</text>
 <text class="val" x="0.0" y="613.0" font-size="13.5" fill="#52514e" text-anchor="start">all kinds: 58% (55 out of 95)</text>
 <text x="0.0" y="637.0" font-size="15" fill="#0A0A0E" text-anchor="start" font-weight="600">17th (since 2024) *</text>
-<rect x="0.0" y="645" width="151.6" height="24" fill="#184f95"/>
-<rect x="151.6" y="645" width="94.7" height="24" fill="#7fa3cf"/>
-<rect x="246.3" y="645" width="53.7" height="24" fill="#c9c5c0"/>
+<rect x="0.0" y="645" width="154.4" height="24" fill="#184f95"/>
+<rect x="154.4" y="645" width="96.1" height="24" fill="#7fa3cf"/>
+<rect x="250.5" y="645" width="49.5" height="24" fill="#c9c5c0"/>
 <line x1="150.0" y1="641" x2="150.0" y2="673" stroke="#0A0A0E" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text class="val" x="0.0" y="696.0" font-size="13.5" fill="#52514e" text-anchor="start">82% of parliamentary origin (78 laws</text>
-<text class="val" x="0.0" y="715.0" font-size="13.5" fill="#52514e" text-anchor="start">out of 95)</text>
-<text class="val" x="0.0" y="734.0" font-size="13.5" fill="#52514e" text-anchor="start">all kinds: 76% (85 out of 112)</text>
+<text class="val" x="0.0" y="696.0" font-size="13.5" fill="#52514e" text-anchor="start">83% of parliamentary origin (86 laws</text>
+<text class="val" x="0.0" y="715.0" font-size="13.5" fill="#52514e" text-anchor="start">out of 103)</text>
+<text class="val" x="0.0" y="734.0" font-size="13.5" fill="#52514e" text-anchor="start">all kinds: 77% (93 out of 121)</text>
 <line x1="0" y1="755" x2="22" y2="755" stroke="#0A0A0E" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="30.0" y="760.0" font-size="13.5" fill="#52514e" text-anchor="start">half</text>
 <polygon points="11.0,768.0 6.0,775.0 16.0,775.0" fill="#0A0A0E"/>
 <text x="30.0" y="780.0" font-size="13.5" fill="#52514e" text-anchor="start">lower bound: origin established by</text>
 <text x="30.0" y="798.0" font-size="13.5" fill="#52514e" text-anchor="start">both sources</text>
-<text x="0.0" y="816.0" font-size="13.5" fill="#52514e" text-anchor="start">* ongoing on 6 October 2026</text>
+<text x="0.0" y="816.0" font-size="13.5" fill="#52514e" text-anchor="start">* ongoing on 12 December 2026</text>
 <line x1="0" y1="838.0" x2="300" y2="838.0" stroke="#e1e0d9"/>
 <text class="pied-source" x="0.0" y="859.0" font-size="13.5" fill="#52514e" text-anchor="start">National Assembly (open data,</text>
 <text class="pied-source" x="0.0" y="876.0" font-size="13.5" fill="#52514e" text-anchor="start">legislative files) and Senate (Dosleg</text>
-<text class="pied-source" x="0.0" y="893.0" font-size="13.5" fill="#52514e" text-anchor="start">database), 6 October 2026; Journal</text>
+<text class="pied-source" x="0.0" y="893.0" font-size="13.5" fill="#52514e" text-anchor="start">database), 12 December 2026; Journal</text>
 <text class="pied-source" x="0.0" y="910.0" font-size="13.5" fill="#52514e" text-anchor="start">officiel</text>
 <text class="pied-note" x="0.0" y="931.0" font-size="13.5" fill="#52514e" text-anchor="start">Scope: laws promulgated, excluding</text>
 <text class="pied-note" x="0.0" y="948.0" font-size="13.5" fill="#52514e" text-anchor="start">laws authorising a treaty, finance and</text>

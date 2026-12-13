@@ -1,0 +1,60 @@
+{
+ "annee": 2027,
+ "textes": {
+  "PLF": {
+   "dossier": "DLR5L17N54629",
+   "etapes": [
+    {
+     "code": "AN1-DEBATS-DEC",
+     "date": "2026-11-04",
+     "libelle": "rejeté"
+    },
+    {
+     "code": "CMP-DEC",
+     "date": "2026-12-09",
+     "libelle": "Désaccord"
+    },
+    {
+     "code": "ANNLEC-DGVT",
+     "date": "2026-12-11",
+     "libelle": ""
+    }
+   ]
+  },
+  "PLFSS": {
+   "dossier": "DLR5L17N54951",
+   "etapes": [
+    {
+     "code": "AN1-DEBATS-DEC",
+     "date": "2026-10-23",
+     "libelle": "rejeté"
+    },
+    {
+     "code": "CMP-DEC",
+     "date": "2026-11-26",
+     "libelle": "Désaccord"
+    },
+    {
+     "code": "ANNLEC-DGVT",
+     "date": "2026-12-08",
+     "libelle": ""
+    },
+    {
+     "code": "ANNLEC-DGVT",
+     "date": "2026-12-11",
+     "libelle": ""
+    },
+    {
+     "code": "ANNLEC-MOTION-VOTE",
+     "date": "2026-12-11",
+     "libelle": "Motion rejetée"
+    },
+    {
+     "code": "ANNLEC-MOTION-VOTE",
+     "date": "2026-12-11",
+     "libelle": "Motion rejetée"
+    }
+   ]
+  }
+ }
+}

@@ -36,6 +36,8 @@ déposées en premier lieu à l'Assemblée n'ont pas été examinées en séance
 (sondes du registre à la source ; les 1 085 lois = baromètre de l'application des lois de l'Assemblée ; recalcul des XVIe et
 XVIIe par les numéros de dossier du Sénat) et P1-2 (reclassement des lois spéciales, LOLF, art. 1er, 5°).
 
+Relecture du 12/12/2026 (lot promesses-c) : relevé du 12/12 (test décisif rejoué, 19 mutations, aucune ligne du 06/10 changée) ; XVIIe 86 lois d'origine parlementaire sur 103 dans le champ (`_R1`, P1-2, qui en compte 87 sur 104 avec la loi n° 2026-1158, enregistrée par le seul baromètre au 12/12) ; onze engagements, dont trois en décembre 2026 sur les textes budgétaires pour 2027 (`_R1`, P1-1 et § 7, point 1 ; garde B10).
+
 ### Mécanisme explicatif
 
 Les deux constats ne se contredisent pas : ils ne portent pas sur les mêmes textes (lois promulguées, propositions du Sénat
@@ -61,6 +63,14 @@ la page le dit (« Ce que l'origine ne dit pas »).
 
 L'origine au dépôt n'est ni l'influence ni le contenu ; la XVIIe est en cours ; la phrase sur les propositions ne s'appuie
 que sur la borne du pire cas ; aucune donnée lue n'explique pourquoi une proposition n'est pas venue en séance.
+
+### Objection la plus forte
+
+Une proposition de loi peut être un texte du Gouvernement sous un autre nom : la part d'origine parlementaire ne dirait rien de qui fait la loi. Test : bloc « Confrontation à la recherche » (soutien du Gouvernement mesuré par la procédure accélérée en 2021-2022 ; poids des propositions dans les articles et le volume en 2014-2016 ; aucune étude ne chiffre l'auteur réel). Sort : l'objection réduit la portée (origine formelle, non auteur ni poids), la page le disait ; le constat sur l'origine reste. Qu'affirmons-nous de trop ? Les données de la XVIIe au présent sans date (corrigé), le dernier mot sans la révision. Que savons-nous que nous n'avons pas encore dit ? Le budget 2027 en cours ; la série longue du Sénat ; la règle de 2008 qui borne le 49.3 hors budgets : dits.
+
+### Formats relus isolément
+
+Chapô ; encadré « Réponse courte » ; résultat en une phrase de l'origine ; paragraphe du budget 2027 (jetons, garde B10) ; phrase des motions en attente (jeton, garde B4 ter) ; réponses de FAQ ; bloc à réutiliser ; textes des figures (datés au relevé) ; carte de partage (régénérée, datée) : relus seuls le 12/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -99,3 +109,4 @@ mise en ligne.
 - Recette 320-1 440 px : faite (débordement 0) ; figure et lecture côte à côte mesurées (+85 px, sous le seuil de 150).
 - Juge interne à l'aveugle, contre-expertise de la page : voir `LOT.md` du lot.
 - Relecture phrase à phrase, instantané, accord de l'auteur : à la publication.
+- Lot promesses-c (12/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-c\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.

@@ -1,62 +1,55 @@
-# relu le 2026-11-30 ; texte servi de /en/who-can-get-a-law-passed-in-france/ ; empreinte 033000d82f558cf2 (560 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/who-can-get-a-law-passed-in-france/ ; empreinte f496140d0fc5d3e8 (585 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can get a law passed in France?
-Do laws mostly come from the Government?
-Since the 15th legislature (2017-2022; a legislature is the term of the National Assembly), most ordinary laws promulgated in France, excluding treaties, have arisen from a bill tabled by a deputy or a senator; for the 15th, narrowly (at least 103 laws out of 202).
-This result depends on what is counted: adding the laws with a procedure of their own (the State and social security budgets and acts of the same nature, laws that supplement or amend the Constitution), a majority of laws of parliamentary origin only appears with the 16th (2022-2024).
-Yet in each of the three completed legislatures (2012-2024), about nine in ten ordinary private members’ bills tabled first in the National Assembly were not debated in plenary before the legislature ended, according to the Assembly’s data.
-The two findings do not contradict each other: they do not bear on the same texts, and, in the National Assembly, private members’ bills far outnumber government bills.
-Getting a law passed also takes several keys, which the Constitution shares out: the Prime Minister and members of Parliament can table bills, but the Government has priorities on the agenda and alone can ask the National Assembly to reach a final decision.
-The passing of statutes belongs to Parliament, and three situations must be distinguished: the passing of a bill at one stage without the National Assembly voting on it (article 49, paragraph 3), the bringing into force (article 47) or implementation (article 47-1) of budget provisions by ordinance, without a statute passed by vote, and the passing of a law by referendum (article 11).
-Page updated 19 November 2026
+By Stéphane Lalut, economist and independent researcher.
+Parliament passes statutes (article 24).
+The Prime Minister, deputies and senators can initiate them.
+If the two Houses pass a private member's bill in identical terms, the Government has no general right of veto.
+If they remain in disagreement, only the Government can ask the National Assembly to reach a final decision (article 45), except notably for an amendment to the Constitution.
+In the 16th legislature (2022-2024), 55 of the 83 ordinary laws promulgated, excluding treaties, arose from a bill tabled by a deputy or a senator; yet, when the Assembly was dissolved in June 2024, 91% of the ordinary private members' bills tabled first in the National Assembly had never been debated there in plenary, according to its data.
+How can this gap be explained?
+Page updated 13 December 2026
 Presidential promises
+Two results, two starting points
+They do not start from the same texts.
+The first starts from the laws and goes back to their origin: of the 83 ordinary laws promulgated in the 16th legislature, excluding treaties, 32 arose from a private member’s bill tabled in the Assembly, 23 from one tabled in the Senate, 28 from a government bill.
+The second starts from the private members’ bills and follows what became of them: of the 1,241 ordinary private members’ bills tabled first in the Assembly, 1,131 had not been debated there in plenary before the dissolution, according to its data.
+Private members’ bills far outnumber government bills: a small share of them, once passed, can supply most of the ordinary laws promulgated, excluding treaties, even though the majority of deputies’ bills did not reach the floor.
+Direct access: who tables laws · the bills that reach the floor · article 49, paragraph 3, and the budget · judging a promise that needs a law
 ↓ Charts, data and citations to reuseReuse this page
-The Constitution gives Parliament the passing of statutes: “Parliament shall pass statutes.” (art.
-24).
-Three situations stand apart from it.
-When the Prime Minister makes a bill an issue of a vote of confidence, the bill is considered passed at that stage, unless a motion of no confidence is carried (art.
+The Constitution entrusts the passing of statutes to Parliament (art.
+24): “Parliament shall pass statutes.” Three situations depart from this rule.
+When the Prime Minister makes a bill an issue of a vote of confidence, the bill is considered passed at the stage it has reached, unless a motion of no confidence is carried (art.
 49, para.
 3).
 If Parliament has not reached a decision within the time limits, the provisions of a Finance Bill or Social Security Financing Bill (the State budget or the social security budget) may be brought into force (art.
 47) or implemented (art.
 47-1) by ordinance, without becoming a statute passed by vote.
 Lastly, a law may be passed by referendum (art.
-11); none has been passed that way since 2012; the last referendum was held on 29 May 2005.
-This page therefore follows the route that every law promulgated since 2012 has taken, through Parliament: who tabled each of them, whether the private members’ bills tabled in the National Assembly were debated in plenary, how many times article 49, paragraph 3 was used.
-The Constitution is quoted in the English translation published by the Conseil constitutionnel.
-Short answer.
-Getting a law passed takes three keys; the Prime Minister holds a fourth, which is optional.
-Tabling: “Both the Prime Minister and Members of Parliament shall have the right to initiate legislation.” (art.
-39).
-Reaching the floor: each House sets its agenda, but the Government has priorities in it (art.
-48).
-Concluding: the two Houses must agree on an identical text or, failing that, the National Assembly has the final say, which only the Government can ask it to exercise (art.
-45; institutional acts relating to the Senate require the agreement of both Houses).
-And the Prime Minister can make the passing of certain bills an issue of a vote of confidence, at the risk of a no-confidence vote (arts.
-49 and 50).
-So the Government does not get laws passed on its own, and members of Parliament, who have tabled most of the laws promulgated since the 15th legislature (2017) in the scope studied, do not hold the other keys on their own.
+11); none has been passed that way since 2012, the last referendum having been held on 29 May 2005.
+This page therefore follows the route that all laws promulgated since 2012 have taken, that of Parliament, article 49.3 included: who tabled each of them, whether the private members’ bills tabled in the National Assembly were debated in plenary, and how many times article 49, paragraph 3, was used.
+The Constitution is quoted in the English translation published by the Constitutional Council (Conseil constitutionnel).
 Who initiated the laws promulgated?
 Do laws mostly come from the Government?
-The formal origin of each law promulgated, that is, who tabled the text, makes it possible to check.
+The formal origin of each promulgated law, that is, who tabled the text, makes it possible to check.
 A text from the Government is a government bill; one from a deputy or a senator, a private member’s bill.
-A promulgated law is a law passed that the President of the Republic has made enforceable.
-The count covers ordinary laws, those that follow the common procedure.
-It leaves aside the laws with a procedure or an origin of their own: laws authorising a treaty (which allow France to ratify or approve an international agreement), finance and social security financing acts (the State and social security budgets, and the special acts that the Institutional Act classes as finance acts), institutional acts (provided for by the Constitution to specify some of its rules) and constitutional acts (which amend the Constitution).
+A promulgated law is one that has been passed and that the President of the Republic has made enforceable; a legislature (législature) is the term of a National Assembly, from one election to the next.
+The count covers ordinary laws, those that follow the standard legislative procedure.
+It leaves aside the laws with a procedure or an origin of their own: laws authorising a treaty (which allow France to ratify or approve an international agreement), finance and social security financing acts (the State and social security budgets, and the special acts that the Institutional Act on Finance Laws classes as finance acts), institutional acts (provided for by the Constitution to specify some of its rules) and constitutional acts (which amend the Constitution).
 Laws promulgated, assigned to the legislature of their promulgation, by the origin of the text at its initial tabling.
-Scope studied: ordinary laws, excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts.
-The finding in one sentence.
-In the scope studied, the share of the laws promulgated that arose from a private member’s bill is 46% during the 14th legislature (2012-2017), then above half: 53% during the 15th (at least 51%), 66% during the 16th and 82% during the 17th, ongoing on 6 October 2026.
-What origin does not tell.
-It says who tabled the text, not who wanted it nor what became of it.
-A private member’s bill may have been prepared with a ministry or supported by the Government; a government bill may be deeply changed by Parliament.
+Scope studied: laws promulgated, excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts.
+In the scope studied, the share of the laws promulgated that arose from a private member’s bill is 46% during the 14th legislature (2012-2017), then rises above half: 53% during the 15th (at least 51% if only parliamentary origins confirmed by both National Assembly and Senate data are counted), 66% during the 16th and 83% during the 17th, still ongoing as at 12 December 2026.
+What origin does not tell us.
+It says who tabled the text, not who wanted it or what became of it.
+A private member’s bill may have been prepared with a ministry or supported by the Government; a government bill may be substantially amended by Parliament.
 The rising share of private members’ bills therefore does not measure growing autonomy of members of Parliament: none of these series observes such influences.
 DownloadCiteData
-The figure’s values in a table
+The figure's values in a table
 Legislature of promulgation
 Laws in the scope
 Government bill
-Private member’s bill tabled in the Assembly
-Private member’s bill tabled in the Senate
+Private member's bill tabled in the Assembly
+Private member's bill tabled in the Senate
 Parliamentary origin
 Share of parliamentary origin
 14th legislature (2012-2017)
@@ -80,13 +73,13 @@ Share of parliamentary origin
 23
 55
 66%
-17th legislature (since 2024, ongoing on 6 October 2026)
-95
+17th legislature (since 2024, ongoing on 12 December 2026)
+103
 17
-48
-30
-78
-82%
+53
+33
+86
+83%
 Between two legislatures (June 2024)
 4
 0
@@ -94,18 +87,26 @@ Between two legislatures (June 2024)
 1
 4
 100%
+What takes the share past half during the 15th.
+From the 14th to the 15th legislature, the laws in scope arising from a private member’s bill rise from 98 to 108, while those arising from a government bill fall from 116 to 94.
+Had laws arising from government bills stayed at 116, the 108 laws of parliamentary origin of the 15th would have accounted for only 48% of the laws in scope: a minority.
+Against 94 laws arising from government bills, the 98 laws of parliamentary origin of the 14th would have accounted for 51%.
+On the full count, without the lower bound, the fall in government bills would thus have sufficed to take the share past half; the rise in private members’ bills would not.
+If only the 87 laws of parliamentary origin confirmed by both sources (National Assembly data and the Senate’s Dosleg database) in the 14th are kept, against the 94 laws arising from government bills in the 15th, the share falls to 48%; it falls further if the laws of the 15th whose origin rests on the Senate alone are also counted as not of parliamentary origin.
+In these cases, both movements are needed to exceed half.
+This calculation breaks a result down; it does not say why fewer government bills became law.
 Does the scope change the answer?
 For the 15th legislature, yes.
 During the 15th, 53% of the laws in the scope studied are of parliamentary origin, but only 46% counting all kinds except treaties (114 laws out of 249).
-This second count puts finance, institutional and constitutional acts back in; it also gives 42% during the 14th, 58% during the 16th and 76% during the 17th.
-The majority of laws of parliamentary origin during the 15th therefore depends on the scope chosen.
-That of the 16th and 17th does not.
-These laws are left out of the main count because their origin or procedure is set apart.
-Articles 47 and 47-1 of the Constitution speak only of Finance Bills and Social Security Financing Bills, and all these acts come here from a government bill.
-The special acts of December 2024 and December 2025, which allowed taxes to keep being collected when no finance act had been passed in time, are counted among them: the Institutional Act on finance laws gives them that character (article 1), although the National Assembly and the Senate class them as ordinary laws.
+This second count puts finance, institutional and constitutional acts back in; it also gives 42% during the 14th, 58% during the 16th and 77% during the 17th.
+Whether laws of parliamentary origin are a majority during the 15th therefore depends on the scope chosen.
+During the 16th and 17th, they are a majority in both counts.
+Finance, institutional and constitutional acts are left out of the main count because specific rules govern their origin or procedure.
+Articles 47 and 47-1 of the Constitution refer only to Finance Bills and Social Security Financing Bills, and all finance and social security financing acts come here from a government bill.
+The special acts of December 2024 and December 2025, which allowed taxes to keep being collected when no finance act had been passed in time, are counted among them: the Institutional Act on Finance Laws gives them the status of finance acts (article 1), although the National Assembly and the Senate class them as ordinary laws.
 Institutional acts follow their own rules (art.
 46): failing agreement between the two Houses, the National Assembly may pass them on a final reading only by an absolute majority of its members, and those relating to the Senate must be passed in identical terms by the two Houses.
-Laws authorising a treaty, all from a government bill, are counted nowhere.
+Laws authorising a treaty, all from a government bill, are not included in any share: the table below only gives their number.
 The wording of article 46
 Article 46: “failing agreement between the two Houses, the text may be passed by the National Assembly on a final reading only by an absolute majority of the Members thereof.” And: “Institutional Acts relating to the Senate must be passed in identical terms by the two Houses.”
 All kinds except treaties, by legislature
@@ -142,23 +143,24 @@ Laws authorising a treaty (outside every count)
 1
 41
 17th (ongoing)
-112
-85
-76%
-8
+121
+93
+77%
+9
 9 / 7
 0
-32
-Lastly, four laws promulgated in June 2024, after the dissolution of the Assembly and before the 17th legislature, belong to no legislature: they have their own row in the table, and all of them originated as private members’ bills.
+36
+Lastly, four laws promulgated in June 2024, after the dissolution of the Assembly and before the 17th legislature, belong to no legislature: they have their own row in the first table, that of the figure’s values, and all of them originated as private members’ bills.
 What was checked, and how
 Each law promulgated since June 2012 is matched, by its number in the Journal officiel, between the National Assembly’s open data and the Senate’s Dosleg database.
-When both sources know a law, they give the same origin for all laws.
-Some laws of the 14th and 15th legislatures are missing from the Assembly’s files, because their file was opened under the previous legislature: their origin rests on the Senate alone, hence the “at least” bound in the table and the triangle in the figure.
+Every law that appears in both sources is given the same origin by each.
+Some laws of the 14th and 15th legislatures are missing from the Assembly’s data files, because their legislative files were opened under the previous legislature: their origin rests on the Senate alone, hence the “at least” bound in the table and the triangle in the figure.
 Two checks come from elsewhere.
-Session by session, from 2017-2018 to 2024-2025, the number of laws promulgated excluding treaties is exactly the one counted by the barometer of the application of laws, published by the National Assembly from DILA data.
-And the Senate writes, for 2024-2025: « Sur la session, 80 % des lois adoptées (45 sur 56) sont d’origine parlementaire, contre 58 % en 2023-2024 » [our translation: “Over the session, 80% of the laws adopted (45 out of 56) originated as private members’ bills, against 58% in 2023-2024”]; the law-by-law count gives 45 laws of parliamentary origin out of 56.
-For 2023-2024, it gives 30 out of 51, or 58.8%, which the table rounds to 59%; the Senate, quoted above, gives the whole number below.
-The Senate speaks of laws adopted, this count of laws promulgated: the two counts coincide for 2024-2025.
+Session by session, from 2017-2018 to 2024-2025, the number of laws promulgated excluding treaties is exactly the one counted by the barometer of the application of laws, published by the National Assembly from data of the DILA (Direction de l’information légale et administrative, publisher of the Journal officiel).
+And the Senate writes, for 2024-2025: « Sur la session, 80 % des lois adoptées (45 sur 56) sont d'origine parlementaire, contre 58 % en 2023-2024 » [our translation: “Over the session, 80% of the laws adopted (45 out of 56) originated as private members' bills, compared with 58% in 2023-2024”]; the law-by-law count gives 45 laws of parliamentary origin out of 56.
+For 2023-2024, it gives 30 out of 51, or 58.8%, which the table rounds to 59%; the Senate, quoted above, rounds it down to the nearest whole number.
+The Senate counts laws adopted, while this count covers laws promulgated: the two counts coincide for 2024-2025.
+The table stops at that session, the last one covered by the Senate’s report on the application of laws: it serves this check, and is not meant to show a trend from one session to the next.
 By session, all kinds except treaties
 Session
 Laws promulgated, excluding treaties
@@ -201,16 +203,16 @@ Few.
 In each of the three completed legislatures, about nine in ten ordinary private members’ bills tabled first in the National Assembly had not been debated in plenary by the end of the legislature, according to the Assembly’s data: 1,402 out of 1,555 during the 14th (90%), 1,964 out of 2,160 during the 15th (91%), 1,131 out of 1,241 during the 16th (91%).
 The ongoing 17th is not counted.
 Not being debated in plenary amounts neither to rejection nor to a ban, and the content of such a bill has not necessarily disappeared: it may be taken up in another text, or in an amendment.
-Nor do these fractions compare from one legislature to the next like rates: the 16th, cut short by the dissolution, left texts less than half as much time to be considered (median time from tabling to the end of the legislature, calculated over all private members’ bills tabled in the Assembly: 381 days, against 1,064 during the 14th).
-The worst case: bills the Assembly’s bulletins do not count
-These figures count the bills tabled in the Assembly’s open data.
-Its statistical bulletins count slightly fewer: 17, 5 and 3 fewer private members’ bills depending on the legislature, with no list that would identify the texts concerned.
+Nor can these fractions be compared from one legislature to the next as rates: the 16th, cut short by the dissolution, left texts less than half as much time to be considered (median time from tabling to the end of the legislature, calculated over all private members’ bills tabled in the Assembly: 382 days, compared with 1,064 during the 14th).
+Sensitivity test: removing the net difference between the bills in the Assembly's data and those in its bulletins
+These figures count the bills tabled as recorded in the Assembly’s open data.
+Its statistical bulletins count slightly fewer private members’ bills (by 17, 5 and 3, depending on the legislature), with no list that would identify the texts concerned.
 Removing this whole excess both from the total and from the bills not debated leaves 1,385 out of 1,538, 1,959 out of 2,155 and 1,128 out of 1,238: still about nine in ten.
-The values in a table, with the worst-case bound
+The values in a table, with the sensitivity test removing the net difference
 Legislature of tabling
-Ordinary private members’ bills tabled first in the Assembly
-No plenary debate found in the Assembly’s data before the end of the legislature
-Worst case: excess over the bulletins removed
+Ordinary private members' bills tabled first in the Assembly
+No plenary debate found in the Assembly's data before the end of the legislature
+After removing the net difference with the bulletins
 Bills tabled: data / bulletins
 Median time from tabling to end of legislature (days)
 14th (2012-2017)
@@ -230,72 +232,72 @@ Median time from tabling to end of legislature (days)
 1,131
 1,128 out of 1,238
 1,318 / 1,315
-381
+382
 How do the two findings fit together?
-They do not contradict each other, because they do not bear on the same texts.
-The first starts from the laws promulgated, Senate bills included, assigned to the legislature of their promulgation; the second from the private members’ bills tabled in the Assembly, assigned to the legislature of their tabling.
-A small share of private members’ bills that succeed can supply most of the laws promulgated, because private members’ bills far outnumber government bills: according to the Assembly’s bulletins, 1,694 private members’ bills were tabled there first during the 14th legislature, against 294 government bills; among the texts tabled first in the Assembly, the gap exceeds a factor of five in each of the three completed legislatures.
+They do not contradict each other, because they do not start from the same texts.
+The first starts from the laws promulgated, assigned to the legislature of their promulgation, including those arising from private members’ bills tabled in the Senate; the second from the private members’ bills tabled in the Assembly, assigned to the legislature of their tabling.
+A small share of private members’ bills, once passed, can supply most of the laws promulgated, because private members’ bills far outnumber government bills: according to the Assembly’s bulletins, 1,694 private members’ bills were tabled there first during the 14th legislature, compared with 294 government bills; among the texts tabled first in the Assembly, the ratio exceeds five to one in each of the three completed legislatures.
 What these measures establish
 What they do not establish
-Who tabled each law promulgated, at the initial tabling
+Who tabled each promulgated law, at the initial tabling
 Who wanted or drafted the text, or what amendments made of it
 That most private members’ bills tabled in the Assembly were not debated in plenary before their legislature ended
-Why: none of the data read links this fate to an agenda decision, or to article 40
+Why: none of the data read links this fate to an agenda decision, or to the financial admissibility rule of article 40
 The number of uses of article 49.3 and the bills concerned
 The content of the resulting laws, or what a vote would have produced
 Who decides what reaches the floor?
 Each House, first: under article 48, “the agenda shall be determined by each House.” The same article reserves two sitting weeks out of four for the Government, for the texts and debates it asks to have placed on the agenda, in the order it sets.
-It also gives it priority, at its request, for certain texts, including the State and social security budget bills.
+The article also gives the Government priority, at its request, for certain texts, including the State and social security budget bills.
 And it guarantees one sitting day a month to opposition and minority groups.
 The agenda is therefore shared, and priority on the agenda does not guarantee that a text will be passed.
 Another rule limits what members of Parliament can propose: their bills and amendments are not admissible where their enactment would reduce public revenue, or create or increase public expenditure (art.
 40).
-According to the National Assembly, article 40 forbids offsetting expenditure, but allows a loss of revenue to be offset by another revenue (the “gage”).
-When a private member’s bill is tabled, however, its Bureau accepts that expenditure be offset; article 40 can then be raised against the text at any point in the debate.
+According to the National Assembly, article 40 does not allow new or increased expenditure to be offset, but allows a loss of revenue to be offset by another source of revenue (the “gage”).
+When a private member’s bill is tabled, however, the Assembly’s Bureau (its governing body) accepts that expenditure be offset; article 40 can then be raised against the text at any point in the debate.
 The data on this page do not say which of these filters set aside a given bill: they contain neither the decisions to place bills on the agenda nor the rulings of inadmissibility.
 The wording of articles 48 and 40
 Article 48, paragraph 2: “During two weeks of sittings out of four, priority shall be given, in the order determined by the Government, to the consideration of texts and to debates which it requests to be included on the agenda.” Paragraph 3: “In addition, the consideration of Finance Bills, Social Security Financing Bills and, subject to the provisions of the following paragraph, texts transmitted by the other House at least six weeks previously, as well as bills concerning a state of emergency and requests for authorization referred to in article 35, shall, upon Government request, be included on the agenda with priority.” Paragraph 5: “One day of sitting per month shall be given to an agenda determined by each House upon the initiative of the opposition groups in the relevant House, as well as upon that of the minority groups.”
-Article 40: “Private Members’ Bills and amendments introduced by Members of Parliament shall not be admissible where their enactment would result in either a diminution of public revenue or the creation or increase of any public expenditure.”
+Article 40: “Private Members' Bills and amendments introduced by Members of Parliament shall not be admissible where their enactment would result in either a diminution of public revenue or the creation or increase of any public expenditure.”
 According to the National Assembly’s summary sheet no.
-52 (September 2023), on “public revenue”, in the plural: “L’emploi du pluriel a pour effet d’autoriser la compensation d’une perte de recettes par l’augmentation d’une autre recette.” [our translation: “The use of the plural has the effect of allowing a loss of revenue to be offset by an increase in another revenue.”].
-On “public expenditure”, in the singular (“une charge publique” in the French text): “la création ou l’aggravation d’une charge ne peut être gagée” [our translation: “the creation or increase of a charge cannot be offset”].
-On the tabling of private members’ bills, it adds: “Conformément à une tradition établie, le Bureau veille néanmoins à ne pas restreindre excessivement l’initiative parlementaire.
-À ce titre, il admet par exemple qu’une charge puisse être compensée.” [our translation: “In accordance with an established tradition, the Bureau nevertheless takes care not to restrict parliamentary initiative excessively.
-For example, it accepts that a charge may be offset.”] According to the same sheet, the Government or any deputy can then raise article 40 at any time (article 89 of the Assembly’s Rules of Procedure).
+52 (September 2023), on “public revenue” (“ressources publiques”, in the plural in the French text): « L'emploi du pluriel a pour effet d'autoriser la compensation d'une perte de recettes par l'augmentation d'une autre recette. » [our translation: “The use of the plural has the effect of allowing a loss of revenue to be offset by an increase in another source of revenue.”] On “public expenditure”, in the singular (“une charge publique” in the French text): « la création ou l'aggravation d'une charge ne peut être gagée » [our translation: “the creation or increase of an expenditure cannot be offset”].
+On the tabling of private members’ bills, it adds: « Conformément à une tradition établie, le Bureau veille néanmoins à ne pas restreindre excessivement l'initiative parlementaire.
+À ce titre, il admet par exemple qu'une charge puisse être compensée. » [our translation: “In accordance with an established tradition, the Bureau nevertheless takes care not to restrict parliamentary initiative excessively.
+For example, it accepts that an expenditure may be offset.”] According to the same sheet, the Government or any deputy can then raise article 40 at any time (article 89 of the Assembly’s Rules of Procedure).
 Who has the final say between the two Houses?
-The principle is agreement: “Every Government or Private Member’s Bill shall be considered successively in the two Houses of Parliament with a view to the passing of an identical text.” (Constitution, art.
-45).
-When agreement does not come, article 45 sets a sequence, and each step has its actor.
+The principle is agreement (Constitution, art.
+45): “Every Government or Private Member's Bill shall be considered successively in the two Houses of Parliament with a view to the passing of an identical text.” When agreement is not reached, article 45 sets out a sequence in which each step belongs to a particular actor.
 A joint committee, with equal numbers of deputies and senators, may be convened to propose a text on the provisions still under debate.
 It may be convened after two readings in each House, or after a single one if the Government has applied the accelerated procedure without the Conferences of Presidents of the two Houses being jointly opposed.
 Convening it falls to the Prime Minister or, for a private member’s bill, to the Presidents of the two Houses acting jointly.
-The committee’s text goes through the Government: it is the Government that may submit it to both Houses, and no amendment to it is admissible without its consent.
-If that fails, the final say of the National Assembly can only come from the Government: if the committee fails to agree on a common text, or if that text is not passed, the Government may, after a further reading in each House, ask the National Assembly to reach a final decision.
+The committee’s text goes through the Government: it is the Government that may submit it to both Houses, and no amendment to it is admissible without the Government’s consent.
+If that route fails, only the Government can give the National Assembly the final say: if the committee does not agree on a common text, or if that text is not passed, the Government may, after a further reading in each House, ask the National Assembly to reach a final decision.
 This holds for a private member’s bill too.
 The Government can open this procedure; it cannot guarantee that the Assembly will pass the text.
+It cannot open it for every text: an amendment to the Constitution must “be passed by the two Houses in identical terms” (art.
+89), and article 46 states: “Institutional Acts relating to the Senate must be passed in identical terms by the two Houses.”
 Lastly, the Government has a floor tool, the single vote (art.
 44): at its request, the House proceeds to a single vote on all or part of the text, on the sole basis of the amendments the Government has proposed or accepted.
 The House still votes, but on the text as the Government accepts it.
 The wording of articles 45 and 44
-Article 45, paragraph 2: “If, as a result of a failure to agree by the two Houses, it has proved impossible to pass a Government or Private Member’s Bill after two readings by each House or, if the Government has decided to apply the accelerated procedure without the two Conferences of Presidents being jointly opposed, after a single reading of such Bill by each House, the Prime Minister, or in the case of a Private Members’ Bill, the Presidents of the two Houses acting jointly, may convene a joint committee, composed of an equal number of members from each House, to propose a text on the provisions still under debate.” Paragraph 3: “The text drafted by the joint committee may be submitted by the Government to both Houses for approval.
+Article 45, paragraph 2: “If, as a result of a failure to agree by the two Houses, it has proved impossible to pass a Government or Private Member's Bill after two readings by each House or, if the Government has decided to apply the accelerated procedure without the two Conferences of Presidents being jointly opposed, after a single reading of such Bill by each House, the Prime Minister, or in the case of a Private Members' Bill, the Presidents of the two Houses acting jointly, may convene a joint committee, composed of an equal number of members from each House, to propose a text on the provisions still under debate.” Paragraph 3: “The text drafted by the joint committee may be submitted by the Government to both Houses for approval.
 No amendment shall be admissible without the consent of the Government.” Paragraph 4: “If the joint committee fails to agree on a common text, or if the text is not passed as provided in the foregoing paragraph, the Government may, after a further reading by the National Assembly and by the Senate, ask the National Assembly to reach a final decision.”
 Article 44, paragraph 3: “If the Government so requests, the House before which the Bill is tabled shall proceed to a single vote on all or part of the text under debate, on the sole basis of the amendments proposed or accepted by the Government.”
 What does article 49, paragraph 3 change?
-It allows the Prime Minister, after deliberation by the Council of Ministers, to make the passing of a bill an issue of a vote of confidence before the National Assembly: the bill is then considered passed at that stage of its consideration, without the deputies voting on it, unless a motion of no confidence, tabled within the following twenty-four hours, is carried.
+It allows the Prime Minister, after deliberation by the Council of Ministers, to make the passing of a bill an issue of a vote of confidence before the National Assembly: the bill is then considered passed at the stage its consideration has reached, without the deputies voting on it, unless a motion of no confidence, tabled within the following twenty-four hours, is carried.
 The paragraph covers Finance Bills and Social Security Financing Bills; beyond those texts, the Prime Minister may use the procedure for only one other government or private member’s bill per session.
-The use covers the current stage: the bill is finally passed only if that stage is the last one (final reading, or a joint committee text already passed by the Senate); otherwise, consideration goes on.
+Each use applies to the current stage: the bill is finally passed only if that stage is the last one (final reading, or a joint committee text already passed by the Senate); otherwise, consideration goes on.
 The same bill may be subject to several uses, including during the same reading; each is counted once.
-The motion of no confidence targets the Government, and paragraph 2 of the article allows it to be carried only by a majority of the members of the Assembly, only the votes cast in favour being counted.
+The motion of no confidence targets the Government, and paragraph 2 of the article allows it to be carried only by a majority of the members of the Assembly, counting solely the votes cast in favour.
 If it is carried, the bill is not considered passed at that stage, and the Prime Minister must tender the resignation of the Government to the President of the Republic (art.
 50).
 The wording of articles 49 and 50
 Article 49, paragraph 3: “The Prime Minister may, after deliberation by the Council of Ministers, make the passing of a Finance Bill or Social Security Financing Bill an issue of a vote of confidence before the National Assembly.
-In that event, the Bill shall be considered passed unless a resolution of no-confidence, tabled within the subsequent twenty-four hours, is carried as provided for in the foregoing paragraph.” And: “In addition, the Prime Minister may use the said procedure for one other Government or Private Members’ Bill per session.” Paragraph 2: “Solely votes cast in favour of the no-confidence resolution shall be counted and the latter shall not be passed unless it secures a majority of the Members of the House.”
+In that event, the Bill shall be considered passed unless a resolution of no-confidence, tabled within the subsequent twenty-four hours, is carried as provided for in the foregoing paragraph.” And: “In addition, the Prime Minister may use the said procedure for one other Government or Private Members' Bill per session.” Paragraph 2: “Solely votes cast in favour of the no-confidence resolution shall be counted and the latter shall not be passed unless it secures a majority of the Members of the House.”
 Article 50: “When the National Assembly passes a resolution of no-confidence, or when it fails to endorse the Government programme or general policy statement, the Prime Minister shall tender the resignation of the Government to the President of the Republic.”
-Uses of article 49, paragraph 3, each counted once, by the categories of that paragraph: the public finance programming bill counts as an “other bill”.
+Uses of article 49, paragraph 3, each counted once, according to the categories of that paragraph: the public finance programming bill counts as an “other bill”.
 This count covers all bills, finance bills included.
 DownloadCiteData
-The figure’s values in a table
+The figure's values in a table
 Legislature
 Uses of art.
 49, para.
@@ -327,128 +329,152 @@ Finance and social security financing acts promulgated with at least one use
 0
 5 out of 8
 17th (ongoing)
-8
-3
-8
+11
+5
+11
 0
 1
-3 out of 8
-During the 14th legislature, article 49, paragraph 3 was used 6 times, on 2 bills that were neither Finance Bills nor Social Security Financing Bills; during the 15th, once; during the 16th, 23 times on 6 bills, 21 of these uses on Finance Bills or Social Security Financing Bills and 2 on the public finance programming act; during the ongoing 17th, 8 times on 3 bills, all of them finance bills.
-The National Assembly’s summary sheet on this procedure gives the same totals up to the 16th: “Cet instrument a néanmoins été utilisé à six reprises, sur deux projets de loi différents, sous la XIVe législature, à une reprise sous la XVe législature, et à 23 reprises sous la XVIe législature.” [our translation: “This instrument was nevertheless used six times, on two different bills, during the 14th legislature, once during the 15th legislature, and 23 times during the 16th legislature.”].
+3 out of 9
+During the 14th legislature, article 49, paragraph 3, was used 6 times, on 2 bills that were neither Finance Bills nor Social Security Financing Bills; during the 15th, once; during the 16th, 23 times on 6 bills, 21 of these uses on Finance Bills or Social Security Financing Bills and 2 on the public finance programming bill; during the ongoing 17th, as at 12 December 2026, 11 times on 5 bills, all of them Finance Bills or Social Security Financing Bills.
+The National Assembly’s summary sheet on this procedure gives the same totals up to the 16th: « Cet instrument a néanmoins été utilisé à six reprises, sur deux projets de loi différents, sous la XIVe législature, à une reprise sous la XVe législature, et à 23 reprises sous la XVIe législature. » [our translation: “This instrument was nevertheless used six times, on two different bills, during the 14th legislature, once during the 15th legislature, and 23 times during the 16th legislature.”]
 Counting laws rather than uses changes the picture.
-During the 16th legislature, 5 of the 8 finance or social security financing acts promulgated went through at least one use, at one stage or more of their consideration; the others went through none.
-During the ongoing 17th, it is 3 out of 8.
-These numbers describe the procedure followed, not the content of the bills nor what a vote would have produced, and they do not explain why use differs from one legislature to another.
-No motion of no confidence was carried on these uses, from the 14th to the 16th legislature.
-On 2 December 2024, article 49, paragraph 3 was used on the joint committee text of the Social Security Financing Bill for 2025; according to the same sheet, “La première motion déposée a été adoptée selon la majorité qualifiée requise” [our translation: “The first motion tabled was carried by the required qualified majority”].
+During the 16th legislature, 5 of the 8 finance or social security financing acts promulgated were subject to at least one use, at one stage or more of their consideration; the others to none.
+During the ongoing 17th, it is 3 out of 9 as at 12 December 2026.
+These numbers describe the procedure followed, not the content of the bills or what a vote would have produced, and they do not explain why use differs from one legislature to another.
+No motion of no confidence was carried following these uses, from the 14th to the 16th legislature.
+On 2 December 2024, article 49, paragraph 3, was used on the joint committee text of the Social Security Financing Bill for 2025; according to the same sheet, « La première motion déposée a été adoptée selon la majorité qualifiée requise » [our translation: “The first motion tabled was carried by the required qualified majority”].
 The bill was not considered passed at that stage, and the Prime Minister had to tender the resignation of the Government.
+The budget for 2027, under consideration: three uses of article 49.3 for two bills.
+The National Assembly rejected at first reading the Social Security Financing Bill on 23 October 2026 and the Finance Bill on 4 November 2026; after the joint committee failed on each, the Prime Minister made the bills an issue of confidence at the further reading on 8 December 2026 on the Social Security Financing Bill and on 11 December 2026 on each of the two bills.
+On 12 December 2026, the motions of no confidence tabled after the two uses of 11 December 2026 (Finance Bill for 2027 and Social Security Financing Bill for 2027, at further reading) had not yet been put to the vote.
+The sequence illustrates three rules set out on this page: a priority on the agenda does not guarantee passage; a use applies to one stage, and consideration continues; the same bill may receive several uses during the same reading.
 The two other situations.
-If Parliament has not reached a decision within the time limit set by the Constitution, the provisions of the State budget bill (art.
-47) or of the social security budget bill (art.
-47-1) may be brought into force (art.
+If Parliament has not reached a decision within the time limit set by the Constitution, the provisions of the State budget bill or of the social security budget bill may be brought into force (art.
 47) or implemented (art.
 47-1) by ordinance.
-These ordinances do not make a statute passed by vote: they apply the provisions of a bill.
+These ordinances do not amount to a statute passed by vote: they apply the provisions of a bill.
 A referendum, by contrast, passes a law without Parliament voting on its text: where the outcome is favourable to the bill, the President of the Republic promulgates the resulting statute (art.
 11).
-When it is held on the Government’s recommendation, Parliament debates, and article 11 provides for no vote: the Government makes a statement before each House, followed by a debate.
-The page Can the French president call a referendum? counts them.
+When it is held on the Government’s recommendation, article 11 provides for no vote by Parliament: the Government makes a statement before each House, followed by a debate.
+The page Can the French president call a referendum? counts the referendums held.
 The wording of articles 47, 47-1 and 11
 Article 47: “Should Parliament fail to reach a decision within seventy days, the provisions of the Bill may be brought into force by Ordinance.” Article 47-1: “Should Parliament fail to reach a decision within fifty days, the provisions of the Bill may be implemented by Ordinance.”
-Article 11: “Where the outcome of the referendum is favourable to the Government Bill or to the Private Members’ Bill, the President of the Republic shall promulgate the resulting statute within fifteen days following the proclamation of the results of the vote.” And: “Where the referendum is held on the recommendation of the Government, the latter shall make a statement before each House and the same shall be followed by a debate.”
+Article 11: “Where the outcome of the referendum is favourable to the Government Bill or to the Private Members' Bill, the President of the Republic shall promulgate the resulting statute within fifteen days following the proclamation of the results of the vote.” And: “Where the referendum is held on the recommendation of the Government, the latter shall make a statement before each House and the same shall be followed by a debate.”
 What was checked, and how
-The uses are read in the National Assembly’s legislative files, and counted twice by two different routes of the same producer, with the same dates.
+The uses are read in the National Assembly’s legislative files, and counted through two different channels from the same producer, which give the same dates.
 They are compared, session by session, with the Assembly’s statistical bulletins: same numbers of uses and of motions.
 A single date differs, by one day, for a use in November 2022; the official record of the sitting confirms the date in the data.
-For a few motions, the data do not contain the vote; the bulletins give their ballots, all below the required majority.
-The finance acts concerned are found through the Assembly’s file identifier, common to both files; the script checks that each use classed as on a Finance Bill or Social Security Financing Bill bears on an act of that kind, and no other.
+For a few motions, the data do not contain the vote; the bulletins give the results of these votes, all below the required majority.
+The finance acts concerned are found through the Assembly’s legislative-file identifier, common to both data files; the script that produces this page checks that each use classed as being on a Finance Bill or Social Security Financing Bill bears on an act of that kind, and that no other use does.
+Tested against the research literature: how much weight the origin of a law carries
+Measured here.
+The formal origin, at tabling, of each law promulgated since 2012; what became of the private members’ bills tabled in the Assembly; the uses of article 49.3.
+Not measured: who wrote the texts, and how much weight they carry.
+Consistent with.
+The rise continues a longer series.
+According to the Senate’s annual counts, which also include finance acts and institutional acts, the share of laws arising from a private member’s bill stayed between 7 and 25% from one legislature to the next from 1959 to 2007, except from 1997 to 2002 (35%); it exceeded a third after the 2008 revision, which shared the agenda between the Government and the Houses, and has exceeded half since 2022 (counts grouped here by legislature, to the nearest year, and recomputed from each row’s counts: the Senate’s table prints a total of “435” laws instead of 45 for 2008-2009, and a share of government bills of “33%” when they number 11 out of 56 for 2024-2025).
+Challenged by.
+The work that rules out reading origin as weight or as authorship.
+In 2014-2015 and 2015-2016, private members’ bills made up 29% and 54% of the laws passed, respectively, but 11% and 17% of the articles and 5 to 10% of the volume of the texts, according to two members of the Assembly’s staff (Schenberg and Thiers, 2017).
+In 2021-2022, the accelerated procedure, which only the Government can trigger, was used on 22 of the 30 Assembly private members’ bills considered by the Senate (Senate annual report): support from the Government, not proof that it wrote those texts.
+Nor is the rise the effect of the lack of a majority alone: from 1988 to 1992, under a minority government but before the agenda was shared, the share stayed at 14% (Senate counts).
+And if all recent uses of article 49.3 concern finance bills, it is also because, since 2008, the Constitution has limited the procedure to one other text per session, while it remains unlimited for budgets; from 1988 to 1991, Prime Minister Michel Rocard used it mostly on ordinary bills, 16 times out of 28 (de Saint-Sernin, 2023).
+Not established.
+None of the studies consulted quantifies the share of the laws passed that were drafted in a ministry; no measure of the content of the laws of the 16th and 17th legislatures was read; the sources read do not separate the effect of the 2008 rules, that of the relative majority and that of the dwindling number of government bills tabled.
+References read
+Sénat, Direction de la Séance, Rapport statistique annuel, “Comparaisons statistiques pluriannuelles”, table E, “Origine des lois promulguées depuis 1959”, 2024-2025 session.
+Schenberg, R. and Thiers, É., “Le temps législatif à l’Assemblée nationale.
+Regard sur la révision constitutionnelle de 2008 et ses effets”, Débats du LIEPP, no.
+3, Sciences Po, 2017.
+Sénat, Direction de la Séance, La séance plénière et l’activité du Sénat (1er octobre 2021 - 30 septembre 2022), volume I, 2023.
+de Saint-Sernin, J., “‘49.3 budgétaire’ et ‘49.3 social’”, 11th French Congress of Constitutional Law, Toulon, 2023.
+Literature review checked on 12 December 2026: each reference was read in the version indicated, in the sections on which what is said of it rests.
 How to judge a promise that requires a law?
-Three questions place a promise of a law, without assuming anything about its content.
+Three questions situate a promise to pass a law, without assuming anything about its content.
 Who will table the text?
 The Government or a member of Parliament.
-A bill or an amendment from a member of Parliament cannot create or increase public expenditure, and a loss of revenue must be offset by another revenue (art.
+A bill or an amendment from a member of Parliament cannot create or increase public expenditure, and a loss of revenue must be offset by another source of revenue (art.
 40, as read by the National Assembly).
-When a bill is tabled, the National Assembly nevertheless accepts that expenditure be offset, article 40 remaining applicable afterwards.
+When a private member’s bill is tabled, the National Assembly nevertheless accepts that expenditure be offset, article 40 remaining applicable afterwards.
 Article 40 does not cover the Government’s texts.
 Who will put it on the agenda?
 The Government in its priority weeks, a House in its own, an opposition or minority group on its monthly day (art.
 48).
 Who will have the final say?
-Agreement between the two Houses; failing that, the National Assembly, if the Government asks it to (art.
-45); or, at the last stage, a use of article 49.3, at the risk of a no-confidence vote (arts.
-49 and 50).
+The two Houses must agree on the same text.
+Under the conditions of article 45, the Government may nevertheless ask the National Assembly to reach a final decision, except, notably, for an amendment to the Constitution or an institutional act relating to the Senate.
 If a referral is made before promulgation, the Constitutional Council may still strike down all or part of the text (art.
 61).
 A law passed is not yet a law applied: the page Does a law apply as soon as it is passed? takes it from there.
 And the page What can the French president decide alone? deals with what he decides without going through a law.
 What this page does not say
-It does not measure the Government’s influence on private members’ bills, nor Parliament’s on government bills: the origin of a law is not its content, and amendments are not counted.
+It does not measure the Government’s influence on private members’ bills, or Parliament’s on government bills: the origin of a law is not its content, and amendments are not counted.
 It does not link the number of uses of article 49.3 to the composition of the Assembly: a coincidence in time does not establish a link.
-It does not say what becomes of the bills that are not debated, nor why they did not reach the floor.
-The counts of bills tabled do not match the Assembly’s bulletins text by text: the sentence on private members’ bills rests only on the worst-case bound.
+It does not say what becomes of the bills that are not debated, or why they did not reach the floor.
+The counts of bills tabled differ from those of the Assembly’s bulletins, with no possible text-by-text reconciliation: the finding on the private members’ bills not debated in plenary holds even after removing the net difference between the two counts.
 It counts neither budget ordinances nor laws passed by referendum.
-What has to be voted Un président peut-il tenir ses promesses?, the author’s book, in French: contents, excerpts and reviews →
+What has to be passed Un président peut-il tenir ses promesses ?, the author's book, in French: contents, excerpts and reviews →
 Frequently asked questions
 Who can propose a law in France?
-Under article 39 of the Constitution, “Both the Prime Minister and Members of Parliament shall have the right to initiate legislation.” (English translation published by the Conseil constitutionnel).
-A text from the Government is a government bill (projet de loi); one from a deputy or a senator is a private member’s bill (proposition de loi).
-In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), 55 of the 83 laws promulgated during the 16th legislature arose from a private member’s bill, 28 from a government bill.
-A private member’s bill is, however, not admissible if it creates or increases public expenditure, nor if it reduces public revenue without offsetting the loss by another revenue (article 40, as the National Assembly applies it); when the bill is tabled, the National Assembly accepts that expenditure be offset, article 40 remaining applicable afterwards.
+Under article 39 of the Constitution (English translation published by the Constitutional Council), "Both the Prime Minister and Members of Parliament shall have the right to initiate legislation." A text from the Government is a government bill (projet de loi); one from a deputy or a senator is a private member's bill (proposition de loi).
+In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), 55 of the 83 laws promulgated during the 16th legislature arose from a private member's bill, 28 from a government bill.
+A private member's bill is, however, not admissible if it creates or increases public expenditure, or if it reduces public revenue without offsetting the loss by another source of revenue (article 40, as the National Assembly applies it); when the bill is tabled, the National Assembly accepts that expenditure be offset, article 40 remaining applicable afterwards.
 Can a law be passed in France without Parliament voting on its text?
-Three situations must be distinguished: making the passing of a bill an issue of a vote of confidence, which has the bill considered passed at one stage without the deputies voting on it, unless a motion of no confidence is carried (articles 49, paragraph 3, and 50); bringing a budget into force, or implementing it, by ordinance if Parliament has not reached a decision within the time limits, without a statute passed by vote (articles 47 and 47-1); passing a law by referendum (article 11).
+Three situations must be distinguished: making the passing of a bill an issue of a vote of confidence, under which the bill is considered passed at one stage without the deputies voting on it, unless a motion of no confidence is carried (articles 49, paragraph 3, and 50); bringing a budget into force, or implementing it, by ordinance if Parliament has not reached a decision within the time limits, without a statute passed by vote (articles 47 and 47-1); passing a law by referendum (article 11).
 Sources
-National Assembly, open data on the legislative files of the 14th to 17th legislatures (version of 6 October 2026); annual statistical bulletins; summary sheets no.
+National Assembly, open data on the legislative files of the 14th to 17th legislatures (version of 12 December 2026); annual statistical bulletins; summary sheets no.
 64 “La mise en cause de la responsabilité du Gouvernement” and no.
 52 on the financial admissibility of parliamentary initiatives (in French).
-Senate, Dosleg database (version of 6 October 2026); information report no.
+Senate, Dosleg database (version of 12 December 2026); information report no.
 802 (2025-2026) on the application of laws, p.
 44 (in French).
 Journal officiel, DILA data; Constitution, arts.
-11, 24, 39, 40, 44, 45, 46, 47, 47-1, 48, 49 and 50, read on Légifrance (API) in French and quoted in the English translation published by the Conseil constitutionnel.
+11, 24, 39, 40, 44, 45, 46, 47, 47-1, 48, 49, 50, 61 and 89, read on Légifrance (API) in French and quoted in the English translation published by the Constitutional Council.
 The figures, quotations, checks and charts are produced by a single script.
 It reads the origin of laws, the private members’ bills and the uses of article 49.3 in the data of the National Assembly, the Senate and the Journal officiel, and finds each quotation word for word in its archived document.
-The bills counted by the Assembly’s statistical bulletins, published as images, are transcribed by hand and serve for the worst case and for the ratio of private members’ bills to government bills; the bulletins’ uses of article 49.3, read in their text, serve as a cross-check.
-The script stops if a figure no longer meets the conditions on which the main sentences rest.
+The bills counted by the Assembly’s statistical bulletins, mostly published as images, are transcribed by hand (one bulletin, being machine-readable, was read by text extraction, then checked) and are used for the sensitivity test removing the net difference and for the ratio of private members’ bills to government bills; the bulletins’ uses of article 49.3, read in their text, serve as a cross-check.
+The script stops if a value no longer meets the conditions on which the main sentences rest.
 Download the data (CC BY 4.0 licence): CSV, long format; JSON, with definitions and the record of the checks (field names and some labels in French).
-This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23212664, the identifier shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
+This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23212664, shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Who initiated the laws promulgated in France?
-In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), the share of the laws promulgated in France that arose from a private member’s bill is 46% during the 14th legislature, 53% during the 15th (at least 51%), 66% during the 16th and 82% during the 17th, ongoing on 6 October 2026; all kinds except treaties, 42, 46, 58 and 76%.
+In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), the share of the laws promulgated in France that arose from a private member's bill is 46% during the 14th legislature, 53% during the 15th (at least 51%), 66% during the 16th and 83% during the 17th, ongoing on 12 December 2026; all kinds except treaties, 42, 46, 58 and 77%.
 Formal origin at the initial tabling, not influence.
 Interpretive caveat.
 Scope: laws promulgated, excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts.
 Origin at the initial tabling, not influence.
 All kinds: same count with institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.
-National Assembly (open data, legislative files) and Senate (Dosleg database), 6 October 2026; Journal officiel
+National Assembly (open data, legislative files) and Senate (Dosleg database), 12 December 2026; Journal officiel
 Download PNG
 SVG
 Uses of Article 49(3) on bills
 The Prime Minister made the passing of a bill an issue of a vote of confidence (art.
 49, para.
-3) 6 times during the 14th legislature, once during the 15th, 23 times during the 16th, 21 of them on a Finance Bill or Social Security Financing Bill, and 8 times during the 17th, ongoing on 6 October 2026; each use is counted once.
+3) 6 times during the 14th legislature, once during the 15th, 23 times during the 16th, 21 of them on a Finance Bill or Social Security Financing Bill, and 11 times during the 17th, ongoing on 12 December 2026; each use is counted once.
 Interpretive caveat.
 Categories of art.
 49, para.
-3: the public finance programming bill counts as an 'other bill’.
+3: the public finance programming bill counts as an 'other bill'.
 Each use of Article 49(3) is counted once; the same bill may be subject to several uses, including during the same reading.
-17th ongoing on 6 October 2026.
+17th ongoing on 12 December 2026.
 National Assembly: legislative files, statistical bulletins, summary sheet no.
 64 (Government responsibility)
 Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Who can get a law passed in France?” National Assembly, Senate (Dosleg), Journal officiel, Légifrance data, retrieved 6 October 2026 (National Assembly open data and the Senate’s Dosleg database of 6 October 2026, Journal officiel; National Assembly statistical bulletins). https://stephane-lalut.com/en/who-can-get-a-law-passed-in-france/
+“Who can get a law passed in France?” National Assembly, Senate (Dosleg), Journal officiel, Légifrance data, retrieved 12 December 2026 (National Assembly open data and the Senate's Dosleg database of 12 December 2026, Journal officiel; National Assembly statistical bulletins). https://stephane-lalut.com/en/who-can-get-a-law-passed-in-france/
 Copy citation
 In three sentences
-In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), the share of the laws promulgated in France that arose from a private member’s bill is 46% during the 14th legislature, 53% during the 15th (at least 51%), 66% during the 16th and 82% during the ongoing 17th; counting all kinds except treaties, the 15th falls below half (46%).
-About nine in ten ordinary private members’ bills tabled first in the National Assembly were not debated in plenary before their legislature ended according to the Assembly’s data, from the 14th to the 16th, worst case included.
-Article 49, paragraph 3 was used 23 times during the 16th legislature, 21 of them on Finance Bills or Social Security Financing Bills.
+In the scope studied (excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts), the share of the laws promulgated in France that arose from a private member’s bill is 46% during the 14th legislature, 53% during the 15th (at least 51% if only parliamentary origins confirmed by both National Assembly and Senate data are counted), 66% during the 16th and 83% during the ongoing 17th; counting all kinds except treaties, the 15th falls below half (46%).
+About nine in ten ordinary private members’ bills tabled first in the National Assembly were not debated in plenary before their legislature ended, according to the Assembly’s data, from the 14th to the 16th, even after removing the net difference between these data and the Assembly’s statistical bulletins.
+Article 49, paragraph 3, was used 23 times during the 16th legislature, 21 of them on Finance Bills or Social Security Financing Bills.
 Copy summary
 The data
-The origin of the laws promulgated by legislature, by kind and by session, the private members’ bills tabled in the National Assembly and not debated in the chamber, and the uses of article 49, paragraph 3; the same content exists as CSV, in long format, readable in a spreadsheet.
+The origin of the laws promulgated, by legislature, by kind and by session; the private members' bills tabled in the National Assembly and not debated in the chamber; and the uses of article 49, paragraph 3.
+The same content exists as CSV, in long format, readable in a spreadsheet.
 Download JSON CSV
 Data and charts CC BY 4.0 — free reuse, including commercial, with attribution.
 Text under copyright — short quotations permitted, full reproduction on request.
@@ -461,10 +487,10 @@ LinkedIn
 X
 Email
 Copy link
-100% bars by legislature, from the 14th to the ongoing 17th: share of the laws arising from a private member's bill tabled in the National Assembly, from one tabled in the Senate, from a Government bill; a dotted line marks half, a triangle the lower bound where the origin of some laws rests on a single source.
+100% stacked bars by legislature, from the 14th to the ongoing 17th: share of the laws arising from a private member’s bill tabled in the National Assembly, from one tabled in the Senate, from a government bill; a dotted line marks half, a triangle the lower bound where the origin of some laws rests on a single source.
 The share of parliamentary origin is below half for the 14th and above for the following ones; on the right, the share for all kinds except treaties.
 The values are in the table below the figure.
-Horizontal bars by legislature: uses of Article 49(3) on a Finance Bill or Social Security Financing Bill, and on another bill, with under each bar the number of distinct bills and the motions of no confidence carried.
+Horizontal bars by legislature: uses of article 49.3 on a Finance Bill or Social Security Financing Bill, and on another bill, with, under each bar, the number of distinct bills and the motions of no confidence carried.
 Those of the 14th and 15th concern other bills; those of the 16th mostly, and those of the ongoing 17th entirely, concern Finance Bills or Social Security Financing Bills.
 The values are in the table below the figure.
 Who initiated the laws promulgated in France?
@@ -482,11 +508,11 @@ Government bill
 16th (2022-2024)
 66% of parliamentary origin (55 laws out of 83) all kinds: 58% (55 out of 95)
 17th (since 2024) *
-82% of parliamentary origin (78 laws out of 95) all kinds: 76% (85 out of 112)
+83% of parliamentary origin (86 laws out of 103) all kinds: 77% (93 out of 121)
 half
 lower bound: origin established by both sources
-* ongoing on 6 October 2026
-National Assembly (open data, legislative files) and Senate (Dosleg database), 6 October 2026; Journal officiel
+* ongoing on 12 December 2026
+National Assembly (open data, legislative files) and Senate (Dosleg database), 12 December 2026; Journal officiel
 Scope: laws promulgated, excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts.
 Origin at the initial tabling, not influence.
 All kinds: same count with institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.
@@ -503,10 +529,10 @@ Government bill
 16th (2022-2024)
 all kinds: 58%
 17th (since 2024) *
-all kinds: 76%
+all kinds: 77%
 lower bound: origin established by both sources
-* ongoing on 6 October 2026
-National Assembly (open data, legislative files) and Senate (Dosleg database), 6 October 2026; Journal officiel
+* ongoing on 12 December 2026
+National Assembly (open data, legislative files) and Senate (Dosleg database), 12 December 2026; Journal officiel
 Scope: laws promulgated, excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts.
 Origin at the initial tabling, not influence.
 All kinds: same count with institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.
@@ -526,16 +552,16 @@ Security Financing Bill
 23 uses on 6 bills 21 of them on a Finance Bill or
 Social Security Financing Bill
 17th (since 2024) *
-8 uses on 3 bills all on a Finance Bill or Social
+11 uses on 5 bills all on a Finance Bill or Social
 Security Financing Bill 1 motion of no confidence carried
-* ongoing on 6 October 2026
+* ongoing on 12 December 2026
 National Assembly: legislative files, statistical bulletins, summary sheet no.
 64 (Government responsibility)
 Categories of art.
 49, para.
 3: the public finance programming bill counts as an 'other bill'.
 Each use of Article 49(3) is counted once; the same bill may be subject to several uses, including during the same reading.
-17th ongoing on 6 October 2026.
+17th ongoing on 12 December 2026.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Uses of Article 49(3) on bills
 number of uses, by legislature; each use is counted once
@@ -548,14 +574,13 @@ other bill
 16th (2022-2024)
 23 uses on 6 bills · 21 of them on a Finance Bill or Social Security Financing Bill
 17th (since 2024) *
-8 uses on 3 bills · all on a Finance Bill or Social Security Financing Bill · 1 motion of no confidence carried
-* ongoing on 6 October 2026
+11 uses on 5 bills · all on a Finance Bill or Social Security Financing Bill · 1 motion of no confidence carried
+* ongoing on 12 December 2026
 National Assembly: legislative files, statistical bulletins, summary sheet no.
 64 (Government responsibility)
 Categories of art.
 49, para.
 3: the public finance programming bill counts as an 'other bill'.
 Each use of Article 49(3) is counted once; the same bill may be subject to several uses, including during the same reading.
-17th ongoing on 6 October 2026.
+17th ongoing on 12 December 2026.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-can-get-a-law-passed-in-france/
-By Stéphane Lalut, economist and independent researcher.

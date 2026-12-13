@@ -73,6 +73,7 @@ import html
 import io
 import json
 import re
+import statistics
 import sys
 from pathlib import Path
 
@@ -93,7 +94,13 @@ OUT_STATIC = ROOT / "static" / "promesses_adopter.json"
 OUT_CSV = ROOT / "static" / "promesses_adopter.csv"
 OUT_FIGURES = ROOT / "data" / "figures_adopter.json"
 OUT_IMG = ROOT / "static" / "img"
-RELEVE = "06/10/2026"
+# Date du relevé : écrite par sources_adopter/extraire_sources.py (lot promesses-c, 12/12/2026 ; avant : huit dates
+# écrites en dur, au 06/10/2026). Toutes les dates affichées du relevé en dérivent.
+RELEVE_ISO = json.loads((SRC / "releve.json").read_text(encoding="utf-8"))["releve_le"]
+_ra, _rm, _rj = map(int, RELEVE_ISO.split("-"))
+RELEVE = "%02d/%02d/%d" % (_rj, _rm, _ra)
+RELEVE_EN = "%d %s %d" % (_rj, ("January", "February", "March", "April", "May", "June", "July", "August", "September",
+                                 "October", "November", "December")[_rm - 1], _ra)
 LEGS = ["14", "15", "16"]          # législatures closes
 LEGS4 = LEGS + ["17"]              # XVIIe en cours au relevé
 HORS = "hors législature"          # lois promulguées entre la dissolution du 9/06/2024 et la XVIIe
@@ -109,9 +116,9 @@ EXCLUES = {"traite": ("lois autorisant un traité", "laws authorising a treaty",
                       "which allow France to ratify or approve an international agreement"),
            "finances_fss": ("lois de finances et de financement de la sécurité sociale",
                             "finance and social security financing acts",
-                            "les budgets de l'État et de la sécurité sociale, et les lois spéciales que la loi organique range parmi "
-                             "les lois de finances",
-                            "the State and social security budgets, and the special acts that the Institutional Act classes as "
+                            "les budgets de l'État et de la sécurité sociale, et les lois spéciales qui, selon la loi organique "
+                             "relative aux lois de finances, en font partie",
+                            "the State and social security budgets, and the special acts that the Institutional Act on Finance Laws classes as "
                              "finance acts"),
            "organique": ("lois organiques", "institutional acts",
                          "prévues par la Constitution pour en préciser certaines règles",
@@ -125,6 +132,7 @@ F40 = "legifrance_f9291b41835cc8352403e4275a0e8dd814c7b9323d0378c16d32be09378a9b
 F44 = "legifrance_5ee859a43d6b1be91900d234fd312cf127cd05c7329a5f2344e19a08e8a85239.json"
 F45 = "legifrance_9767001efce4060f18bf83ee36faa2520135b46643c9df910a43c3c796ee09a8.json"
 F46 = "legifrance_1f70232b4cf7e1974df029784880c1046f354f517814bb2b158513c2485f5de0.json"
+F89 = "legifrance_0caaf2457602bce55a86b6825cd567e7bca2a4a2d82794135566b840d7c58eee.json"  # lot promesses-c : révision, accord des deux assemblées (archive de la page « Référendum »)
 F47 = "legifrance_e2fae015864cb4994e10a7f7ad9779c982c55d53b650f4d4b2daab722737ef32.json"
 F471 = "legifrance_74afd091f62437967e0ac556cbc0b4753a8b19d4a449da0d160ddeee232005c8.json"
 F48 = "legifrance_376cbf6be973f815b0e9c33efecf371b16a12234c1193d3601a1df641c7b12bb.json"
@@ -140,6 +148,7 @@ CONST = {  # clé -> (fichier, citation exacte)
     "11b": (F11, "Lorsque le référendum est organisé sur proposition du Gouvernement, celui-ci fait, devant chaque "
                  "assemblée, une déclaration qui est suivie d'un débat."),
     "24": (F24, "Le Parlement vote la loi."),
+    "89": (F89, "voté par les deux assemblées en termes identiques"),
     "39": (F39, "L'initiative des lois appartient concurremment au Premier ministre et aux membres du Parlement."),
     "40": (F40, "Les propositions et amendements formulés par les membres du Parlement ne sont pas recevables lorsque "
                 "leur adoption aurait pour conséquence soit une diminution des ressources publiques, soit la création ou "
@@ -200,6 +209,7 @@ CONST_EN = {
     "11b": ("11", "Where the referendum is held on the recommendation of the Government, the latter shall make a statement "
                   "before each House and the same shall be followed by a debate."),
     "24": ("24", "Parliament shall pass statutes."),
+    "89": ("89", "be passed by the two Houses in identical terms"),
     "39": ("39", "Both the Prime Minister and Members of Parliament shall have the right to initiate legislation."),
     "40": ("40", "Private Members' Bills and amendments introduced by Members of Parliament shall not be admissible where "
                  "their enactment would result in either a diminution of public revenue or the creation or increase of any "
@@ -257,12 +267,12 @@ TEMOINS_TR = {
     "cit_fiche64": "This instrument was nevertheless used six times, on two different bills, during the 14th legislature, once "
                    "during the 15th legislature, and 23 times during the 16th legislature.",
     "cit_censure": "The first motion tabled was carried by the required qualified majority",
-    "cit_senat_origine": "Over the session, 80% of the laws adopted (45 out of 56) originated as private members' bills, against 58% in "
+    "cit_senat_origine": "Over the session, 80% of the laws adopted (45 out of 56) originated as private members' bills, compared with 58% in "
                          "2023-2024",
-    "cit_fiche52": "The use of the plural has the effect of allowing a loss of revenue to be offset by an increase in another revenue.",
-    "cit_fiche52b": "the creation or increase of a charge cannot be offset",
+    "cit_fiche52": "The use of the plural has the effect of allowing a loss of revenue to be offset by an increase in another source of revenue.",
+    "cit_fiche52b": "the creation or increase of an expenditure cannot be offset",
     "cit_fiche52c": "In accordance with an established tradition, the Bureau nevertheless takes care not to restrict "
-                    "parliamentary initiative excessively. For example, it accepts that a charge may be offset.",
+                    "parliamentary initiative excessively. For example, it accepts that an expenditure may be offset.",
 }
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 MOIS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
@@ -590,6 +600,127 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
     g.append("B4 : engagements XIV %d, XV %d, XVI %d (= fiche 64 et bulletins) ; XVI %d PLF/PLFSS + %d LPFP ; 0 motion adoptee XIV-XVI"
              % (eng["14"]["n"], eng["15"]["n"], eng["16"]["n"], eng["16"]["fin"], eng["16"]["lpfp"]))
 
+    # --- B4 ter (lot promesses-c, 12/12/2026) : motions de la XVIIe sans acte de vote au relevé = motions pas encore
+    # votées. La page le dit, daté (jeton censure_attente) ; au-delà de 10 jours, ce n'est plus une attente : arrêt.
+    from datetime import date as _date
+    attente = [r for r in E if r["legislature"] == "17" and r["motions_statut"].startswith("issue inconnue")]
+    for r in attente:
+        if (_date.fromisoformat(RELEVE_ISO) - _date.fromisoformat(r["date"])).days > 10:
+            raise Arret("B4 ter : motion sans acte de vote depuis plus de 10 jours (%s, %s) : lire le compte rendu" % (r["date"], r["titre"]))
+        if r["etape"] not in ETAPE or not any(rx.match(r["titre"]) for rx, _ in TITRE_EN):
+            raise Arret("B4 ter : titre ou etape sans traduction : %s / %s" % (r["titre"], r["etape"]))
+    cit["censure_attente"] = cit["en_censure_attente"] = ""
+    if attente:
+        par_date = collections.OrderedDict()
+        for r in sorted(attente, key=lambda r: r["date"]):
+            par_date.setdefault(r["date"], []).append(r)
+        fr_, en_ = [], []
+        for d, lst in par_date.items():
+            an_, mo_, jo_ = map(int, d.split("-"))
+            dfr = "%d%s %s %d" % (jo_, "er" if jo_ == 1 else "", MOIS[mo_ - 1], an_)
+            den = "%d %s %d" % (jo_, MOIS_EN[mo_ - 1], an_)
+            etapes = {r["etape"] for r in lst}
+            tfr = lg.enumere([r["titre"][0].lower() + r["titre"][1:] + ("" if len(etapes) == 1 else ", " + ETAPE[r["etape"]][0])
+                              for r in lst], "fr") + (", en " + ETAPE[lst[0]["etape"]][0] if len(etapes) == 1 else "")
+            ten = lg.enumere([next(m % rx.match(r["titre"]).group(1) for rx, m in TITRE_EN if rx.match(r["titre"]))
+                              + ("" if len(etapes) == 1 else ", " + ETAPE[r["etape"]][1]) for r in lst], "en")                 + (", at " + ETAPE[lst[0]["etape"]][1] if len(etapes) == 1 else "")
+            n = len(lst)
+            fr_.append(("après l'engagement du %s (%s)" if n == 1 else "après les %s engagements du %s (%s)")
+                       % ((dfr, tfr) if n == 1 else (lg.lettres(n, "fr"), dfr, tfr)))
+            en_.append(("after the use of %s (%s)" if n == 1 else "after the %s uses of %s (%s)")
+                       % ((den, ten) if n == 1 else (lg.lettres(n, "en"), den, ten)))
+        cit["censure_attente"] = ("Au %s, les motions de censure déposées %s n'avaient pas encore été mises aux voix."
+                                  % (RELEVE, lg.enumere(fr_, "fr")))
+        cit["en_censure_attente"] = ("On %s, the motions of no confidence tabled %s had not yet been put to the vote."
+                                     % (RELEVE_EN, lg.enumere(en_, "en")))
+    g.append("B4 ter : %d engagement(s) de la XVIIe aux motions non votees au %s (moins de 10 jours)" % (len(attente), RELEVE))
+    # --- B10 (lot promesses-c, 12/12/2026) : étapes des textes budgétaires de l'année suivante, lues par extraire_sources.py
+    # dans les dossiers de l'Assemblée (budget_suivi.json). Le paragraphe ne dit « rejeté » que si la décision porte ce
+    # libellé, « désaccord » que si la commission mixte paritaire l'a constaté, et chaque engagement doit être dans E3.
+    bs = json.loads((SRC / "budget_suivi.json").read_text(encoding="utf-8"))
+    fr_b, en_b = [], []
+    nom = {"PLF": ("le projet de loi de finances", "the Finance Bill"),
+           "PLFSS": ("le projet de loi de financement de la sécurité sociale", "the Social Security Financing Bill")}
+
+    def jfr(d):
+        a_, m_, j_ = map(int, d.split("-"))
+        return "%d%s %s %d" % (j_, "er" if j_ == 1 else "", MOIS[m_ - 1], a_)
+
+    def jen(d):
+        a_, m_, j_ = map(int, d.split("-"))
+        return "%d %s %d" % (j_, MOIS_EN[m_ - 1], a_)
+    rejets, cmp_, eng_b, eng_par_texte = [], [], [], []
+    for cle in ("PLFSS", "PLF"):
+        t = bs["textes"].get(cle)
+        if not t:
+            raise Arret("B10 : %s pour %d absent des dossiers de l'Assemblee" % (cle, bs["annee"]))
+        e = {x["code"]: x for x in t["etapes"]}
+        d1 = e.get("AN1-DEBATS-DEC")
+        if not d1 or d1["libelle"] != "rejeté":
+            raise Arret("B10 : %s : premiere lecture a l'Assemblee non rejetee (%s) : reecrire le paragraphe" % (cle, d1))
+        rejets.append((cle, d1["date"]))
+        c = e.get("CMP-DEC")
+        if not c or c["libelle"].lower() != "désaccord":
+            raise Arret("B10 : %s : commission mixte paritaire sans desaccord constate (%s)" % (cle, c))
+        cmp_.append((cle, c["date"]))
+        for x in t["etapes"]:
+            if x["code"].endswith("-DGVT"):
+                if not any(r["dossier_texte"] == t["dossier"] and r["date"] == x["date"] for r in E):
+                    raise Arret("B10 : engagement du %s sur %s absent d'E3" % (x["date"], cle))
+                eng_b.append(x["date"])
+                eng_par_texte.append((cle, x["date"]))
+    if any(x["code"] == "PROM-PUB" for t in bs["textes"].values() for x in t["etapes"]):
+        raise Arret("B10 : un texte budgetaire de l'annee suivante est promulgue : reecrire le paragraphe")
+    eng_b = sorted(eng_b)
+    j1 = sorted(set(eng_b))
+    cit["bud_annee"] = cit["en_bud_annee"] = str(bs["annee"])
+    cit["bud_rejets"] = lg.enumere(["%s le %s" % (nom[c][0], jfr(d)) for c, d in sorted(rejets, key=lambda x: x[1])], "fr")
+    cit["en_bud_rejets"] = lg.enumere(["%s on %s" % (nom[c][1], jen(d)) for c, d in sorted(rejets, key=lambda x: x[1])], "en")
+    cit["bud_cmp"] = lg.enumere([jfr(d) for c, d in sorted(cmp_, key=lambda x: x[1])], "fr")
+    cit["en_bud_cmp"] = lg.enumere([jen(d) for c, d in sorted(cmp_, key=lambda x: x[1])], "en")
+    def nfois(d, lang):  # P2 du juge interne (PV15) : chaque date dit sur quel texte porte l'engagement
+        cles = sorted({c for c, x in eng_par_texte if x == d}, key=lambda c: c != "PLFSS")
+        if lang == "fr":
+            sur = {"PLF": "le projet de loi de finances", "PLFSS": "le projet de loi de financement de la sécurité sociale"}
+            quoi = "sur chacun des deux textes" if len(cles) == 2 and eng_b.count(d) == 2 else "sur " + sur[cles[0]]
+            return "le %s %s" % (jfr(d), quoi)
+        sur = {"PLF": "the Finance Bill", "PLFSS": "the Social Security Financing Bill"}
+        quoi = "on each of the two bills" if len(cles) == 2 and eng_b.count(d) == 2 else "on " + sur[cles[0]]
+        return "on %s %s" % (jen(d), quoi)
+    cit["bud_eng"] = lg.enumere([nfois(d, "fr") for d in j1], "fr")
+    cit["en_bud_eng"] = lg.enumere([nfois(d, "en") for d in j1], "en")
+    def jours(dates, lang):  # « le 8 décembre 2026 et le 11 décembre 2026 » ; deux engagements le même jour : « deux fois le … »
+        import collections as _co
+        n = _co.Counter(dates)
+        if lang == "fr":
+            return lg.enumere([("le %s" % jfr(d)) if k == 1 else ("%s fois le %s" % (lg.lettres(k, "fr"), jfr(d)))
+                               for d, k in sorted(n.items())], "fr")
+        return lg.enumere([("on %s" % jen(d)) if k == 1 else ("%s on %s" % ({2: "twice"}.get(k, "%d times" % k), jen(d)))
+                           for d, k in sorted(n.items())], "en")
+    sfr, sen = [], []
+    for i, (cle, dc) in enumerate(sorted(cmp_, key=lambda x: x[1])):
+        dts = [x for c, x in eng_par_texte if c == cle]
+        if not dts or min(dts) <= dc:
+            raise Arret("B10 : %s : engagement absent ou anterieur a l'echec de la commission (%s) : %s" % (cle, dc, dts))
+        if i == 0:
+            sfr.append("pour %s, la commission mixte paritaire a échoué le %s, et le Premier ministre a engagé la responsabilité "
+                       "du Gouvernement en nouvelle lecture %s" % (nom[cle][0], jfr(dc), jours(dts, "fr")))
+            sen.append("for %s, the joint committee failed on %s, and the Prime Minister made the bill an issue of confidence at "
+                       "the further reading %s" % (nom[cle][1], jen(dc), jours(dts, "en")))
+        else:
+            sfr.append("pour %s, elle a échoué le %s, et il l'a engagée %s" % (nom[cle][0], jfr(dc), jours(dts, "fr")))
+            sen.append("for %s, it failed on %s, and he did so %s" % (nom[cle][1], jen(dc), jours(dts, "en")))
+    cit["bud_suite"] = "\u00a0; ".join(sfr)
+    cit["bud_suite"] = cit["bud_suite"][0].upper() + cit["bud_suite"][1:] + "."
+    cit["en_bud_suite"] = "; ".join(sen)
+    cit["en_bud_suite"] = cit["en_bud_suite"][0].upper() + cit["en_bud_suite"][1:] + "."
+    cit["bud_n_eng"] = lg.lettres(len(eng_b), "fr")
+    cit["en_bud_n_eng"] = lg.lettres(len(eng_b), "en")
+    g.append("B10 : textes budgetaires pour %d : premieres lectures rejetees (%s), CMP en desaccord (%s), %d engagements en "
+             "nouvelle lecture, tous dans E3 ; aucun promulgue" % (bs["annee"], ", ".join(d for _, d in rejets),
+                                                                     ", ".join(d for _, d in cmp_), len(eng_b)))
+
+
     # --- B7 : lois financières promulguées ayant fait l'objet d'au moins un engagement (jointure par dossier AN)
     dossier_loi = {}
     for r in L:
@@ -628,7 +759,7 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
             raise Arret("B5 : %s : extraction sous le bulletin, le pire cas change de sens" % l)
         dur = sorted(int(r["duree_jours"]) for r in I if r["legislature"] == l and r["origine"] == "parlementaire")
         e1[l] = {"N": N, "Z": Z, "U": U, "ext": ext, "bul": bul, "exces": e, "Nw": N - e, "Zw": Z - e,
-                 "mediane_jours": dur[(len(dur) - 1) // 2]}
+                 "mediane_jours": int(statistics.median(dur) + 0.5)}  # médiane usuelle, arrondie au jour (lot promesses-c, _R1 P2-3)
         if not 2 * (Z - e) > N - e:
             raise Arret("B5 : %s : pire cas %d/%d : « plus de la moitie » faux" % (l, Z - e, N - e))
     dix = {round(10 * x[k1] / x[k2]) for x in e1.values() for k1, k2 in (("Z", "N"), ("Zw", "Nw"))}
@@ -647,6 +778,16 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
     g.append("B5 : E1 pire cas XIV %d/%d, XV %d/%d, XVI %d/%d (exces sur bulletins %d, %d, %d) ; dixieme unique %d"
              % (tuple(v for l in LEGS for v in (e1[l]["Zw"], e1[l]["Nw"])) + tuple(e1[l]["exces"] for l in LEGS) + (dix.pop(),)))
     dixieme = round(10 * e1["14"]["Z"] / e1["14"]["N"])
+    # B11 (lot promesses-c, 13/12/2026) : décomposition de la XIVe à la XVe, contrefactuels arrondis comme à l'affichage
+    a_, b_ = leg["14"], leg["15"]
+    cf = [round(100 * b_["P"] / (a_["gouv"] + b_["P"])), round(100 * a_["P"] / (b_["gouv"] + a_["P"])),
+          round(100 * a_["Pmin"] / (b_["gouv"] + a_["Pmin"]))]
+    cf15 = 100 * a_["P"] / (b_["gouv"] + (b_["P"] - b_["Pmin"]) + a_["P"])  # borne basse de la XVe (juge, 13/12)
+    cf2b = 100 * a_["Pmin"] / (b_["gouv"] + (b_["P"] - b_["Pmin"]) + a_["Pmin"])  # prudence sur les deux (« baisse encore »)
+    if not (cf[0] < 50 < cf[1] and cf[2] < 50 and cf15 < 50 and cf2b < 100 * a_["Pmin"] / (b_["gouv"] + a_["Pmin"])
+            and b_["P"] > a_["P"] and b_["gouv"] < a_["gouv"]):
+        raise Arret("B11 : decomposition XIV-XV (%d %%, %d %%, borne basse %d %%) : phrases de la page fausses" % tuple(cf))
+    g.append("B11 : decomposition XIV-XV : projets inchanges %d %% ; propositions inchangees %d %% ; borne basse %d %%" % tuple(cf))
     return {"leg": leg, "hl": hl, "ses": ses, "eng": eng, "e1": e1, "cit": cit, "dix": dixieme}, g
 
 
@@ -656,13 +797,16 @@ def pct(a, b) -> float:
 
 def affichage(r: dict, lang: str) -> dict:
     N = (lambda v, d=0: lg.nombre(v, d, lang))
-    A = {"releve": RELEVE if lang == "fr" else "6 October 2026"}
+    A = {"releve": RELEVE if lang == "fr" else RELEVE_EN}
     for l, x in r["leg"].items():
         A.update({"N%s" % l: N(x["N"]), "P%s" % l: N(x["P"]), "Pmin%s" % l: N(x["Pmin"]), "G%s" % l: N(x["gouv"]),
                   "AN%s" % l: N(x["AN"]), "SEN%s" % l: N(x["SEN"]), "T%s" % l: N(x["traites"]),
                   "Ppct%s" % l: N(pct(x["P"], x["N"])), "Pminpct%s" % l: N(pct(x["Pmin"], x["N"])),
                   "Ntot%s" % l: N(x["Ntot"]), "Ptot%s" % l: N(x["Ptot"]), "Ptotpct%s" % l: N(pct(x["Ptot"], x["Ntot"])),
                   "Norg%s" % l: N(x["Norg"]), "Porg%s" % l: N(x["Porg"]), "Nfin%s" % l: N(x["Nfin"])})
+    a_, b_ = r["leg"]["14"], r["leg"]["15"]  # B11
+    A.update({"cf_g": N(pct(b_["P"], a_["gouv"] + b_["P"])), "cf_p": N(pct(a_["P"], b_["gouv"] + a_["P"])),
+              "cf_pm": N(pct(a_["Pmin"], b_["gouv"] + a_["Pmin"]))})
     for l, x in r["eng"].items():
         A.update({"E%s" % l: N(x["n"]), "Efin%s" % l: N(x["fin"]), "Etextes%s" % l: N(x["textes"]),
                   "Eautre%s" % l: N(x["n"] - x["fin"]), "Lfin%s" % l: N(x["lois_fin"]), "Lfineng%s" % l: N(x["lois_fin_engagees"]),
@@ -682,16 +826,16 @@ def affichage(r: dict, lang: str) -> dict:
               "s2324_P": N(s3["P"]), "s2324_N": N(s3["N"]), "s2324_pct": N(pct(s3["P"], s3["N"]), 1),
               "s2324_arr": N(pct(s3["P"], s3["N"]))})
     if lang == "fr":
-        A["releve_le"] = ("06/10/2026 (données de l'Assemblée nationale et base Dosleg du Sénat du 06/10/2026, Journal "
+        A["releve_le"] = (RELEVE + " (données de l'Assemblée nationale et base Dosleg du Sénat du " + RELEVE + ", Journal "
                           "officiel ; bulletins statistiques de l'Assemblée nationale)")
         A.update({k: v for k, v in r["cit"].items() if not k.startswith("en_")})
     else:
-        A["releve_le"] = ("6 October 2026 (National Assembly open data and the Senate's Dosleg database of 6 October 2026, "
+        A["releve_le"] = (RELEVE_EN + " (National Assembly open data and the Senate's Dosleg database of " + RELEVE_EN + ", "
                           "Journal officiel; National Assembly statistical bulletins)")
         for k, v in r["cit"].items():
             if k.startswith("en_"):
                 continue
-            if k.startswith("cit_art") or k.startswith("censure_"):
+            if k.startswith("cit_art") or k.startswith("censure_") or k.startswith("bud_"):
                 A[k] = r["cit"]["en_" + k]
             else:
                 A[k] = v  # citation de témoin : l'original français, suivi de sa traduction (_tr)
@@ -708,7 +852,7 @@ def tableaux(r: dict, lang: str) -> dict:
     def nomleg(l):
         if fr_:
             return R[l] + " (" + PER[l] + (", en cours au " + RELEVE if l == "17" else "") + ")"
-        return R[l] + " legislature (" + PER[l] + (", ongoing on 6 October 2026" if l == "17" else "") + ")"
+        return R[l] + " legislature (" + PER[l] + (", ongoing on " + RELEVE_EN if l == "17" else "") + ")"
 
     def part(P, Pmin, n):
         s = pc(pct(P, n))
@@ -749,7 +893,7 @@ def tableaux(r: dict, lang: str) -> dict:
                             "lignes": eng},
             "e1": {"entetes": ["Législature de dépôt", "Propositions de loi ordinaires déposées à l'Assemblée",
                                "Sans examen en séance retrouvé dans les données de l'Assemblée avant la fin de la législature",
-                               "Pire cas : excès sur les bulletins retiré", "Dépôts de propositions : données / bulletins",
+                               "Après retrait de l'écart net avec les bulletins", "Dépôts de propositions : données / bulletins",
                                "Durée médiane entre dépôt et fin de législature (jours)"], "lignes": e1},
         }
     return {
@@ -767,7 +911,7 @@ def tableaux(r: dict, lang: str) -> dict:
                                     "Finance and social security financing acts promulgated with at least one use"], "lignes": eng},
         "e1": {"entetes": ["Legislature of tabling", "Ordinary private members' bills tabled first in the Assembly",
                            "No plenary debate found in the Assembly's data before the end of the legislature",
-                           "Worst case: excess over the bulletins removed", "Bills tabled: data / bulletins",
+                           "After removing the net difference with the bulletins", "Bills tabled: data / bulletins",
                            "Median time from tabling to end of legislature (days)"], "lignes": e1},
     }
 
@@ -813,11 +957,11 @@ def triangle(x, y, s=6) -> str:
 
 
 T = {
-    "fr": {"src1": "Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 06/10/2026 ; Journal officiel",
+    "fr": {"src1": "Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), " + RELEVE + " ; Journal officiel",
            "note1": "Champ : lois promulguées, {champ}. Origine au dépôt initial, non l'influence. Toutes natures : même compte, "
                     "lois organiques, financières et constitutionnelles réintégrées, traités toujours exclus.",
            "src2": "Assemblée nationale : dossiers législatifs, bulletins statistiques, fiche n° 64 (engagements de responsabilité)",
-           "note2": "Catégories de l'art. 49, al. 3 : la loi de programmation des finances publiques est un « autre projet ». "
+           "note2": "Catégories de l'art. 49, al. 3 : le projet de loi de programmation des finances publiques est un « autre projet ». "
                     "Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours "
                     "d'une même lecture. XVIIe en cours au " + RELEVE + ".",
            "t1": "Qui est à l'origine des lois promulguées ?",
@@ -834,19 +978,19 @@ T = {
            "tous": "tous sur un projet de loi de finances ou de financement de la sécurité sociale",
            "aucun": "aucun sur un projet de loi de finances ou de financement de la sécurité sociale",
            "motion": ("motion de censure adoptée", "motions de censure adoptées")},
-    "en": {"src1": "National Assembly (open data, legislative files) and Senate (Dosleg database), 6 October 2026; Journal officiel",
+    "en": {"src1": "National Assembly (open data, legislative files) and Senate (Dosleg database), " + RELEVE_EN + "; Journal officiel",
            "note1": "Scope: laws promulgated, {champ}. Origin at the initial tabling, not influence. All kinds: same count with "
                     "institutional, finance, social security financing and constitutional acts put back in, treaties still excluded.",
            "src2": "National Assembly: legislative files, statistical bulletins, summary sheet no. 64 (Government responsibility)",
            "note2": "Categories of art. 49, para. 3: the public finance programming bill counts as an 'other bill'. Each use of "
                     "Article 49(3) is counted once; the same bill may be subject to several uses, including during the same "
-                    "reading. 17th ongoing on 6 October 2026.",
+                    "reading. 17th ongoing on " + RELEVE_EN + ".",
            "t1": "Who initiated the laws promulgated in France?",
            "s1": "share of the laws in the scope studied, by legislature of promulgation; dotted line: half",
            "l1": ["private member's bill, National Assembly", "private member's bill, Senate", "Government bill"],
            "bb": "lower bound: origin established by both sources",
            "au_moins": "(at least {})", "toutes": "all kinds: {}", "moitie": "half",
-           "encours": "* ongoing on 6 October 2026", "pc": "{}%",
+           "encours": "* ongoing on " + RELEVE_EN, "pc": "{}%",
            "t2": "Uses of Article 49(3) on bills",
            "s2": "number of uses, by legislature; each use is counted once",
            "l2": ["Finance Bill or Social Security Financing Bill", "other bill"],
@@ -1231,6 +1375,15 @@ def autotest(S: dict) -> list[str]:
     def citation47(m):
         m["const"]["47c"]["texte"] = m["const"]["47c"]["texte"].replace("soixante-dix jours", "soixante jours")
 
+    def decomposition(m):  # B11 : cinq lois parlementaires de la XIVe rendues gouvernementales (la XIVe reste sous la moitié)
+        n = 0
+        for r in m["lois"]:
+            if r["legislature"] == "14" and r["nature"] == "ordinaire" and r["origine"].startswith("parlementaire") and n < 5:
+                for k in ("origine", "origine_AN", "origine_Dosleg"):
+                    if r[k]:
+                        r[k] = "gouvernement"
+                n += 1
+
     def majorite(m):
         n = 0
         for r in m["lois"]:
@@ -1324,6 +1477,13 @@ def autotest(S: dict) -> list[str]:
                         r[k] = "gouvernement"
                 return
 
+    def attente_vieille(m):  # B4 ter : une motion de la XVIIe sans acte de vote 30 jours après son engagement
+        from datetime import date as _d, timedelta as _t
+        for r in reversed(m["eng"]):  # le dernier engagement de la XVIIe, hors de la période des bulletins
+            if r["legislature"] == "17":
+                r["motions_statut"], r["date"] = "issue inconnue (motion sans acte de vote)", str(_d.fromisoformat(RELEVE_ISO) - _t(days=30))
+                return
+
     def fin_xv(m):  # une loi financière de la XVe rattachée au dossier d'un texte engagé (49.3) de la XVIe
         engage = next(r["dossier_texte"] for r in m["eng"] if r["legislature"] == "16")
         for r in m["lois"]:
@@ -1340,9 +1500,11 @@ def autotest(S: dict) -> list[str]:
             ("origine changee dans une source", origine, "B2", "origine AN"),
             ("loi 2024-2025 retiree", retire, "B3", "session 2024-2025"),
             ("engagement XVIe retire", engagement, "B4", "fiche n"),
+            ("motion XVIIe sans vote depuis 30 jours", attente_vieille, "B4 ter", "plus de 10 jours"),
             ("art. 49 altere", citation, "B1", "49b"),
             ("art. 47 altere", citation47, "B1", "47c"),
             ("XIVe rendue majoritaire", majorite, "B2", "moins de la moitie"),
+            ("XIVe : cinq lois parlementaires rendues gouvernementales", decomposition, "B11", "decomposition"),
             ("XVe majoritaire toutes natures", champ_xv, "B2", "depend du champ"),
             ("nature non declaree", nature, "B6", "nature"),
             ("un engagement par texte et par etape", unite, "B8", "plusieurs engagements"),
@@ -1405,11 +1567,11 @@ def _main() -> int:
     import cairosvg
     csvt = csv_texte(r)
     payload = {
-        "releve_le": "2026-10-06",
+        "releve_le": RELEVE_ISO,
         "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Assemblée nationale, Sénat (Dosleg), Journal officiel "
                     "(DILA), Légifrance",
         "meta": {"page": "https://" + PAGE_URL,
-                 "protocole": "fiches de preuve v2, volet Adopter, E1 (pire cas, écart déclaré), E2 et E3 ; refonte du 12/10/2026",
+                 "protocole": "fiches de preuve v2, volet Adopter, E1 (test de sensibilité au retrait de l'écart net, écart déclaré), E2 et E3 ; refonte du 12/10/2026",
                  "constitution": {k: v["id"] for k, v in S["const"].items()},
                  "temoins": {k: v["sha256_document"] for k, v in S["pages"].items()},
                  "definitions": {
@@ -1431,12 +1593,12 @@ def _main() -> int:
                                           "dossier de l'Assemblée porte au moins un engagement, à une étape quelconque "
                                           "(jointure par l'identifiant de dossier)",
                      "E1": "proposition de loi ordinaire déposée en premier lieu à l'Assemblée ; « sans examen en séance "
-                           "retrouvé dans les données de l'Assemblée avant la fin de la législature » ; pire cas : excès "
+                           "retrouvé dans les données de l'Assemblée avant la fin de la législature » ; test de sensibilité : excès "
                            "des dépôts extraits sur les bulletins statistiques de l'AN retiré du champ et des propositions "
                            "sans examen (écart au protocole déclaré)"},
                  "limites": "l'origine formelle n'observe ni l'influence du Gouvernement sur une proposition, ni les "
                             "amendements ; les dépôts extraits ne concordent pas texte par texte avec les bulletins de "
-                            "l'Assemblée : E1 est publié sur la borne du pire cas ; les lois sont rattachées à la législature "
+                            "l'Assemblée : E1 est publié y compris après retrait de l'écart net ; les lois sont rattachées à la législature "
                             "de promulgation, les propositions à celle de leur dépôt"},
         "gardes": g,
         "calcul": {"legislatures": r["leg"], "entre_deux_legislatures": r["hl"], "sessions": r["ses"], "engagements": r["eng"]},

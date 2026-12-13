@@ -1,19 +1,24 @@
-# relu le 2026-11-19 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte c8e5a1d177dd3d30 (561 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte b8a89b3bb6c70fe1 (586 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire adopter une loi ?
-Les lois viennent-elles surtout du Gouvernement ?
-Depuis la XVe législature (2017-2022), la majorité des lois ordinaires promulguées, hors traités, est issue d’une proposition déposée par un député ou un sénateur ; pour la XVe, c’est de peu (au moins 103 lois sur 202).
-Ce résultat dépend de ce qu’on compte : en y ajoutant les lois à procédure propre (budgets de l’État et de la sécurité sociale et lois de même nature, lois qui complètent ou modifient la Constitution), la majorité de lois d’origine parlementaire n’apparaît qu’avec la XVIe (2022-2024).
-Pourtant, dans chacune des trois législatures closes (2012-2024), environ neuf propositions de loi ordinaires sur dix déposées en premier lieu à l’Assemblée nationale n’ont pas été examinées en séance avant la fin de la législature, d’après les données de l’Assemblée.
-Les deux constats ne se contredisent pas : ils ne portent pas sur les mêmes textes, et, à l’Assemblée, les propositions déposées sont bien plus nombreuses que les projets.
-Faire adopter une loi demande en outre plusieurs clés, que la Constitution répartit : le Premier ministre comme les parlementaires peuvent déposer, mais le Gouvernement a des priorités à l’ordre du jour et peut seul demander à l’Assemblée nationale de statuer définitivement.
-Le vote de la loi appartient au Parlement, et trois situations sont à distinguer : l’adoption d’un texte à une étape sans vote de l’Assemblée nationale sur celui-ci (article 49, alinéa 3), la mise en vigueur (article 47) ou en œuvre (article 47-1) de dispositions budgétaires par ordonnance, sans loi votée, et l’adoption d’une loi par référendum (article 11).
-Page mise à jour le 19 novembre 2026
+Par Stéphane Lalut, économiste et chercheur indépendant.
+Le Parlement vote la loi (article 24).
+Le Premier ministre, les députés et les sénateurs peuvent en prendre l’initiative.
+Si les deux assemblées adoptent une proposition de loi dans les mêmes termes, le Gouvernement ne dispose d’aucun droit de veto général.
+En cas de désaccord persistant, lui seul peut demander à l’Assemblée nationale de trancher (article 45), sauf notamment pour une révision de la Constitution.
+Sous la XVIe législature (2022-2024), 55 des 83 lois ordinaires promulguées hors traités étaient issues d’une proposition d’un député ou d’un sénateur ; pourtant, à la dissolution de juin 2024, 91 % des propositions de loi ordinaires déposées en premier lieu à l’Assemblée nationale n’y avaient jamais été examinées en séance, d’après ses données.
+Comment expliquer cet écart ?
+Page mise à jour le 13 décembre 2026
 Promesses présidentielles
+Deux résultats, deux points de départ
+Ils ne partent pas des mêmes textes.
+Le premier part des lois et remonte à leur origine : sur les 83 lois ordinaires promulguées hors traités sous la XVIe législature, 32 sont issues d’une proposition déposée à l’Assemblée, 23 d’une proposition déposée au Sénat, 28 d’un projet du Gouvernement.
+Le second part des propositions et suit leur sort : sur les 1 241 propositions de loi ordinaires déposées en premier lieu à l’Assemblée, 1 131 n’y ont pas été examinées en séance avant la dissolution, d’après ses données.
+Les propositions sont bien plus nombreuses que les projets : une petite part d’entre elles, en aboutissant, peut fournir la plupart des lois ordinaires promulguées hors traités, alors même que la majorité des propositions des députés n’a pas atteint la séance.
+Accès directs : qui dépose les lois · les propositions qui arrivent en séance · l’article 49, alinéa 3, et le budget · juger une promesse de loi
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-La Constitution confie le vote de la loi au Parlement : « Le Parlement vote la loi. » (art.
-24).
-Trois situations s’en distinguent.
+La Constitution confie le vote de la loi au Parlement (art.
+24) : « Le Parlement vote la loi. » Trois situations s’en distinguent.
 L’engagement, par le Premier ministre, de la responsabilité du Gouvernement fait considérer un texte comme adopté à une étape, sauf si une motion de censure est adoptée (art.
 49, al.
 3).
@@ -22,29 +27,17 @@ Si le Parlement ne s’est pas prononcé dans les délais, les dispositions d’
 47-1) par ordonnance, sans devenir une loi votée.
 Enfin, une loi peut être adoptée par référendum (art.
 11) ; aucune ne l’a été depuis 2012, le dernier référendum datant du 29 mai 2005.
-Cette page suit donc la voie qu’ont prise toutes les lois promulguées depuis 2012, celle du Parlement : qui a déposé chacune d’elles, si les propositions de loi déposées à l’Assemblée nationale ont été examinées en séance, combien de fois la responsabilité du Gouvernement a été engagée sur un texte.
-Réponse courte.
-Faire adopter une loi demande trois clés ; le Premier ministre en tient une quatrième, facultative.
-Déposer : « L’initiative des lois appartient concurremment au Premier ministre et aux membres du Parlement. » (art.
-39).
-Venir en séance : chaque assemblée fixe son ordre du jour, mais le Gouvernement y dispose de priorités (art.
-48).
-Conclure : il faut un texte identique des deux assemblées, ou, à défaut, le dernier mot de l’Assemblée nationale, que seul le Gouvernement peut lui demander (art.
-45 ; les lois organiques relatives au Sénat exigent l’accord des deux assemblées).
-Et le Premier ministre peut engager la responsabilité du Gouvernement sur certains textes, au risque d’une censure (art.
-49 et 50).
-Le Gouvernement ne fait donc pas adopter les lois seul, et les parlementaires, qui déposent la majorité des lois promulguées depuis la XVe législature (2017) dans le champ étudié, ne tiennent pas seuls les autres clés.
+Cette page suit donc la voie qu’ont prise toutes les lois promulguées depuis 2012, celle du Parlement, engagements de responsabilité compris : qui a déposé chacune d’elles, si les propositions de loi déposées à l’Assemblée nationale ont été examinées en séance, combien de fois la responsabilité du Gouvernement a été engagée sur un texte.
 Qui est à l’origine des lois promulguées ?
 Les lois viennent-elles surtout du Gouvernement ?
 L’origine formelle de chaque loi promulguée, c’est-à-dire qui a déposé le texte, permet de le vérifier.
 Un texte du Gouvernement est un projet de loi ; un texte d’un député ou d’un sénateur, une proposition de loi.
 Une loi promulguée est une loi adoptée que le président de la République a rendue exécutoire ; une législature est la durée du mandat d’une Assemblée nationale, d’une élection à la suivante.
 Le compte porte sur les lois ordinaires, celles qui suivent la procédure commune.
-Il laisse de côté les lois qui ont leur procédure ou leur origine propre : lois autorisant un traité (qui autorisent la France à ratifier ou approuver un accord international), lois de finances et de financement de la sécurité sociale (les budgets de l’État et de la sécurité sociale, et les lois spéciales que la loi organique range parmi les lois de finances), lois organiques (prévues par la Constitution pour en préciser certaines règles) et lois constitutionnelles (qui modifient la Constitution).
+Il laisse de côté les lois qui ont leur procédure ou leur origine propre : lois autorisant un traité (qui autorisent la France à ratifier ou approuver un accord international), lois de finances et de financement de la sécurité sociale (les budgets de l’État et de la sécurité sociale, et les lois spéciales qui, selon la loi organique relative aux lois de finances, en font partie), lois organiques (prévues par la Constitution pour en préciser certaines règles) et lois constitutionnelles (qui modifient la Constitution).
 Lois promulguées, rattachées à la législature de leur promulgation, selon l’origine du texte au dépôt initial.
-Champ étudié : lois ordinaires, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
-Le résultat en une phrase.
-Dans le champ étudié, la part des lois promulguées issues d’une proposition déposée par un parlementaire est de 46 % sous la XIVe législature (2012-2017), puis dépasse la moitié : 53 % sous la XVe (au moins 51 %), 66 % sous la XVIe et 82 % sous la XVIIe, en cours au 06/10/2026.
+Champ étudié : lois promulguées, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
+Dans le champ étudié, la part des lois promulguées issues d’une proposition déposée par un parlementaire est de 46 % sous la XIVe législature (2012-2017), puis dépasse la moitié : 53 % sous la XVe (au moins 51 % avec les seules origines confirmées par l’Assemblée nationale et par le Sénat), 66 % sous la XVIe et 83 % sous la XVIIe, en cours au 12/12/2026.
 Ce que l’origine ne dit pas.
 Elle dit qui a déposé le texte, non qui l’a voulu ni ce qu’il est devenu.
 Une proposition de loi peut avoir été préparée avec un ministère ou soutenue par le Gouvernement ; un projet peut être profondément modifié par le Parlement.
@@ -79,13 +72,13 @@ XVIe (2022-2024)
 23
 55
 66 %
-XVIIe (depuis 2024, en cours au 06/10/2026)
-95
+XVIIe (depuis 2024, en cours au 12/12/2026)
+103
 17
-48
-30
-78
-82 %
+53
+33
+86
+83 %
 Entre deux législatures (juin 2024)
 4
 0
@@ -93,18 +86,26 @@ Entre deux législatures (juin 2024)
 1
 4
 100 %
+Ce qui, sous la XVe, fait passer la part au-dessus de la moitié.
+De la XIVe à la XVe législature, les lois du champ issues d’une proposition passent de 98 à 108, celles issues d’un projet du Gouvernement reculent de 116 à 94.
+Si les projets étaient restés au nombre de 116, les 108 lois d’origine parlementaire de la XVe n’auraient représenté que 48 % des lois du champ : une minorité.
+Face à 94 projets, les 98 lois d’origine parlementaire de la XIVe auraient représenté 51 % des lois du champ.
+Avec le décompte complet, sans la borne basse, le recul des projets aurait donc suffi à porter la part au-dessus de la moitié, la hausse des propositions non.
+Si l’on ne retient que les 87 lois d’origine parlementaire confirmées par les deux sources (données de l’Assemblée nationale et base Dosleg du Sénat) sous la XIVe, face aux 94 lois issues de projets sous la XVe, la part tombe à 48 % ; elle baisse encore si l’on compte aussi parmi les lois non parlementaires de la XVe celles dont l’origine ne repose que sur le Sénat.
+Dans ces cas, il faut les deux mouvements pour dépasser la moitié.
+Ce calcul décompose un résultat ; il ne dit pas pourquoi moins de projets du Gouvernement sont devenus des lois.
 Le champ change-t-il la réponse ?
 Pour la XVe législature, oui.
 Sous la XVe, 53 % des lois du champ étudié sont d’origine parlementaire, mais 46 % seulement toutes natures réunies hors traités (114 lois sur 249).
-Ce second compte réintègre les lois financières, organiques et constitutionnelles ; il donne aussi 42 % sous la XIVe, 58 % sous la XVIe et 76 % sous la XVIIe.
-La majorité de lois d’origine parlementaire sous la XVe dépend donc du champ retenu.
-Celle des XVIe et XVIIe n’en dépend pas.
-Ces lois sont écartées du compte principal parce que leur origine ou leur procédure est fixée à part.
-Les articles 47 et 47-1 de la Constitution ne parlent que de projets de loi de finances ou de financement de la sécurité sociale, et toutes ces lois viennent ici d’un projet du Gouvernement.
-Les lois spéciales de décembre 2024 et de décembre 2025, qui ont permis de continuer à percevoir les impôts faute de loi de finances votée à temps, y sont comptées : la loi organique relative aux lois de finances leur donne ce caractère (article 1er), bien que l’Assemblée et le Sénat les classent parmi les lois ordinaires.
+Ce second compte réintègre les lois financières, organiques et constitutionnelles ; il donne aussi 42 % sous la XIVe, 58 % sous la XVIe et 77 % sous la XVIIe.
+Que les lois d’origine parlementaire soient majoritaires sous la XVe dépend donc du champ retenu.
+Sous les XVIe et XVIIe, elles le sont dans les deux comptes.
+Les lois financières, organiques et constitutionnelles sont écartées du compte principal parce que leur origine ou leur procédure est fixée à part.
+Les articles 47 et 47-1 de la Constitution ne parlent que de projets de loi de finances ou de financement de la sécurité sociale, et toutes les lois de finances et de financement de la sécurité sociale viennent ici d’un projet du Gouvernement.
+Les lois spéciales de décembre 2024 et de décembre 2025, qui ont permis de continuer à percevoir les impôts faute de loi de finances votée à temps, y sont comptées : la loi organique relative aux lois de finances leur donne le caractère de lois de finances (article 1er), bien que l’Assemblée et le Sénat les classent parmi les lois ordinaires.
 Les lois organiques suivent leurs propres règles (art.
 46) : faute d’accord entre les deux assemblées, l’Assemblée nationale ne peut les adopter en dernière lecture qu’à la majorité absolue de ses membres, et celles qui concernent le Sénat doivent être votées dans les mêmes termes par les deux assemblées.
-Les lois autorisant un traité, toutes issues d’un projet, ne sont comptées nulle part.
+Les lois autorisant un traité, toutes issues d’un projet, n’entrent dans aucun calcul de part : le tableau qui suit ne fait que les dénombrer.
 La lettre de l’article 46
 Article 46 : « faute d’accord entre les deux assemblées, le texte ne peut être adopté par l’Assemblée nationale en dernière lecture qu’à la majorité absolue de ses membres. » Et : « Les lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées. »
 Toutes natures hors traités, par législature
@@ -141,23 +142,24 @@ XVIe
 1
 41
 XVIIe (en cours)
-112
-85
-76 %
-8
+121
+93
+77 %
+9
 9 / 7
 0
-32
-Enfin, quatre lois promulguées en juin 2024, après la dissolution de l’Assemblée et avant la XVIIe législature, ne relèvent d’aucune législature : elles ont leur ligne dans le tableau, et toutes sont d’origine parlementaire.
+36
+Enfin, quatre lois promulguées en juin 2024, après la dissolution de l’Assemblée et avant la XVIIe législature, ne relèvent d’aucune législature : elles ont leur ligne dans le premier tableau, celui des valeurs de la figure, et toutes sont d’origine parlementaire.
 Ce qui a été vérifié, et comment
-Chaque loi promulguée depuis juin 2012 est rapprochée, par son numéro au Journal officiel, entre les données ouvertes de l’Assemblée nationale et la base Dosleg du Sénat.
-Quand les deux sources la connaissent, elles donnent la même origine pour toutes les lois.
-Certaines lois de la XIVe et de la XVe législatures manquent aux fichiers de l’Assemblée, parce que leur dossier a été ouvert sous la législature précédente : leur origine ne repose que sur le Sénat, d’où la borne « au moins » du tableau et le triangle de la figure.
-Deux contrôles viennent d’ailleurs.
-Session par session, de 2017-2018 à 2024-2025, le nombre de lois promulguées hors traités est exactement celui que compte le baromètre de l’application des lois, publié par l’Assemblée nationale à partir des données de la DILA.
+Pour chaque loi promulguée depuis juin 2012, les données ouvertes de l’Assemblée nationale et la base Dosleg du Sénat sont rapprochées par le numéro de la loi au Journal officiel.
+Pour toutes les lois présentes dans les deux sources, celles-ci donnent la même origine.
+Certaines lois des XIVe et XVe législatures manquent aux fichiers de l’Assemblée, parce que leur dossier a été ouvert sous la législature précédente : leur origine ne repose que sur le Sénat, d’où la borne « au moins » du tableau et le triangle de la figure.
+Deux contrôles viennent d’autres sources.
+Session par session, de 2017-2018 à 2024-2025, le nombre de lois promulguées hors traités est exactement celui que compte le baromètre de l’application des lois, publié par l’Assemblée nationale à partir des données de la Direction de l’information légale et administrative (DILA).
 Et le Sénat écrit, pour 2024-2025 : « Sur la session, 80 % des lois adoptées (45 sur 56) sont d’origine parlementaire, contre 58 % en 2023-2024 » ; le décompte loi par loi donne 45 lois d’origine parlementaire sur 56.
-Pour 2023-2024, il donne 30 sur 51, soit 58,8 %, que le tableau arrondit à 59 % ; le Sénat, cité ci-dessus, donne l’unité inférieure.
+Pour 2023-2024, il donne 30 sur 51, soit 58,8 %, que le tableau arrondit à 59 % ; le Sénat, cité ci-dessus, retient l’unité inférieure.
 Le Sénat parle de lois adoptées, ce relevé de lois promulguées : les deux comptes coïncident pour 2024-2025.
+Le tableau s’arrête à cette session, la dernière que couvre le rapport du Sénat sur l’application des lois : il sert à ce contrôle, et non à montrer une tendance d’une session à l’autre.
 Par session, toutes natures sauf les traités
 Session
 Lois promulguées hors traités
@@ -200,16 +202,16 @@ Peu.
 Dans chacune des trois législatures closes, environ neuf propositions de loi ordinaires sur dix déposées en premier lieu à l’Assemblée nationale n’avaient pas été examinées en séance à la fin de la législature, d’après les données de l’Assemblée : 1 402 sur 1 555 sous la XIVe (90 %), 1 964 sur 2 160 sous la XVe (91 %), 1 131 sur 1 241 sous la XVIe (91 %).
 La XVIIe, en cours, n’est pas comptée.
 L’absence d’examen en séance ne vaut ni rejet ni interdiction, et le contenu d’une telle proposition n’a pas forcément disparu : il peut être repris par un autre texte, ou par un amendement.
-Ces fractions ne se comparent pas non plus d’une législature à l’autre comme des taux : la XVIe, écourtée par la dissolution, a laissé aux textes un temps d’examen plus de deux fois plus court (durée médiane entre dépôt et fin de législature, calculée sur l’ensemble des propositions de loi déposées à l’Assemblée : 381 jours, contre 1 064 sous la XIVe).
-Le pire cas : les dépôts que les bulletins de l’Assemblée ne comptent pas
+Ces fractions ne se comparent pas non plus d’une législature à l’autre comme des taux : la XVIe, écourtée par la dissolution, a laissé aux textes moins de la moitié du temps d’examen de la XIVe (durée médiane entre dépôt et fin de législature, calculée sur l’ensemble des propositions de loi déposées à l’Assemblée : 382 jours, contre 1 064).
+Test de sensibilité : retirer l’écart net entre les dépôts des données de l’Assemblée et ceux de ses bulletins
 Ces nombres comptent les dépôts dans les données ouvertes de l’Assemblée.
 Ses bulletins statistiques en comptent un peu moins : 17, 5 et 3 propositions de moins selon la législature, sans liste qui permette d’identifier les textes en cause.
-En retirant tout cet excès à la fois du total et des propositions restées sans examen, il en reste 1 385 sur 1 538, 1 959 sur 2 155 et 1 128 sur 1 238 : toujours environ neuf sur dix.
-Les valeurs en tableau, avec la borne du pire cas
+Si l’on retire tout cet excès à la fois du total et des propositions restées sans examen, il en reste 1 385 sur 1 538, 1 959 sur 2 155 et 1 128 sur 1 238 : toujours environ neuf sur dix.
+Les valeurs en tableau, avec le test de sensibilité au retrait de l’écart net
 Législature de dépôt
 Propositions de loi ordinaires déposées à l’Assemblée
 Sans examen en séance retrouvé dans les données de l’Assemblée avant la fin de la législature
-Pire cas : excès sur les bulletins retiré
+Après retrait de l’écart net avec les bulletins
 Dépôts de propositions : données / bulletins
 Durée médiane entre dépôt et fin de législature (jours)
 XIVe (2012-2017)
@@ -229,28 +231,28 @@ XVIe (2022-2024)
 1 131
 1 128 sur 1 238
 1 318 / 1 315
-381
+382
 Comment ces deux constats tiennent-ils ensemble ?
-Ils ne se contredisent pas, parce qu’ils ne portent pas sur les mêmes textes.
-Le premier part des lois promulguées, propositions du Sénat comprises, rattachées à la législature de leur promulgation ; le second part des propositions déposées à l’Assemblée, rattachées à la législature de leur dépôt.
-Une petite part de propositions qui aboutissent peut fournir la majorité des lois promulguées, parce que les propositions sont bien plus nombreuses que les projets : selon les bulletins de l’Assemblée, 1 694 propositions de loi y ont été déposées en premier lieu sous la XIVe législature, contre 294 projets ; parmi les textes déposés en premier lieu à l’Assemblée, l’écart dépasse un facteur cinq dans chacune des trois législatures closes.
+Ils ne se contredisent pas, parce qu’ils ne partent pas des mêmes textes.
+Le premier part des lois promulguées, rattachées à la législature de leur promulgation, y compris celles qui sont issues d’une proposition du Sénat ; le second part des propositions déposées à l’Assemblée, rattachées à la législature de leur dépôt.
+Une petite part des propositions, en aboutissant, peut fournir la majorité des lois promulguées, parce que les propositions sont bien plus nombreuses que les projets : selon les bulletins de l’Assemblée, 1 694 propositions de loi y ont été déposées en premier lieu sous la XIVe législature, contre 294 projets ; parmi les textes déposés en premier lieu à l’Assemblée, le rapport entre propositions et projets dépasse cinq dans chacune des trois législatures closes.
 Ce que ces mesures établissent
 Ce qu’elles n’établissent pas
 Qui a déposé chaque loi promulguée, au dépôt initial
 Qui a voulu ou rédigé le texte, ni ce que les amendements en ont fait
 Que la plupart des propositions déposées à l’Assemblée n’ont pas été examinées en séance avant la fin de leur législature
-Pourquoi : aucune des données lues ne relie ce sort à une décision d’ordre du jour, ni à l’article 40
+Pourquoi : aucune des données lues ne relie ce sort à une décision d’ordre du jour, ni à l’irrecevabilité financière de l’article 40
 Le nombre d’engagements de responsabilité et les textes qui en ont fait l’objet
-Le contenu des lois qui en sont issues, ou ce qu’un vote aurait donné
+Le contenu des lois qui en sont issues, ni ce qu’un vote aurait donné
 Qui décide de ce qui vient en séance ?
 Chaque assemblée, d’abord : selon l’article 48, « l’ordre du jour est fixé par chaque assemblée. » Le même article réserve au Gouvernement deux semaines de séance sur quatre, pour les textes et les débats dont il demande l’inscription, dans l’ordre qu’il fixe.
-Il lui donne aussi, s’il le demande, une priorité pour certains textes, dont les projets de budget de l’État et de la sécurité sociale.
+L’article lui donne aussi, à sa demande, une priorité pour certains textes, dont les projets de budget de l’État et de la sécurité sociale.
 Et il garantit un jour de séance par mois aux groupes d’opposition et aux groupes minoritaires.
 L’ordre du jour est donc partagé, et une priorité d’ordre du jour ne garantit pas l’adoption d’un texte.
-Une autre règle limite ce que les parlementaires peuvent proposer : leurs propositions et amendements ne sont pas recevables si leur adoption diminuait les ressources publiques, ou créait ou aggravait une charge publique (art.
+Une autre règle limite ce que les parlementaires peuvent proposer : leurs propositions et amendements ne sont pas recevables si leur adoption diminue les ressources publiques, ou crée ou aggrave une charge publique (art.
 40).
 Selon l’Assemblée nationale, l’article 40 interdit de compenser une charge, mais permet de compenser une perte de recettes par une autre recette, le « gage ».
-Au dépôt d’une proposition de loi, son Bureau admet toutefois qu’une charge soit compensée ; l’article 40 peut ensuite être opposé au texte à tout moment de la discussion.
+Au dépôt d’une proposition de loi, le Bureau de l’Assemblée admet toutefois qu’une charge soit compensée ; l’article 40 peut ensuite être opposé au texte à tout moment de la discussion.
 Les données de cette page ne disent pas lequel de ces filtres a écarté telle ou telle proposition : elles ne contiennent ni les décisions d’inscription à l’ordre du jour, ni les déclarations d’irrecevabilité.
 La lettre des articles 48 et 40
 Article 48, alinéa 2 : « Deux semaines de séance sur quatre sont réservées par priorité, et dans l’ordre que le Gouvernement a fixé, à l’examen des textes et aux débats dont il demande l’inscription à l’ordre du jour. » Alinéa 3 : « En outre, l’examen des projets de loi de finances, des projets de loi de financement de la sécurité sociale et, sous réserve des dispositions de l’alinéa suivant, des textes transmis par l’autre assemblée depuis six semaines au moins, des projets relatifs aux états de crise et des demandes d’autorisation visées à l’article 35 est, à la demande du Gouvernement, inscrit à l’ordre du jour par priorité. » Alinéa 5 : « Un jour de séance par mois est réservé à un ordre du jour arrêté par chaque assemblée à l’initiative des groupes d’opposition de l’assemblée intéressée ainsi qu’à celle des groupes minoritaires. »
@@ -259,16 +261,17 @@ Selon la fiche de synthèse n° 52 de l’Assemblée nationale (septembre 2023),
 Pour le dépôt des propositions de loi, elle précise : « Conformément à une tradition établie, le Bureau veille néanmoins à ne pas restreindre excessivement l’initiative parlementaire.
 À ce titre, il admet par exemple qu’une charge puisse être compensée. » Selon la même fiche, le Gouvernement ou tout député peut ensuite opposer l’article 40 à tout moment (article 89 du Règlement de l’Assemblée).
 Qui a le dernier mot entre les deux assemblées ?
-Le principe est l’accord : « Tout projet ou proposition de loi est examiné successivement dans les deux Assemblées du Parlement en vue de l’adoption d’un texte identique. » (Constitution, art.
-45).
-Quand l’accord ne vient pas, l’article 45 fixe une séquence, et chaque étape a son acteur.
+Le principe est l’accord (Constitution, art.
+45) : « Tout projet ou proposition de loi est examiné successivement dans les deux Assemblées du Parlement en vue de l’adoption d’un texte identique. » Quand l’accord ne vient pas, l’article 45 fixe une séquence, et chaque étape a son acteur.
 Une commission mixte paritaire, composée de députés et de sénateurs en nombre égal, peut être réunie pour proposer un texte sur les points encore en discussion.
 Elle peut l’être après deux lectures dans chaque assemblée, ou après une seule si le Gouvernement a engagé la procédure accélérée sans que les Conférences des présidents des deux assemblées s’y opposent conjointement.
 La réunir revient au Premier ministre ou, pour une proposition de loi, aux présidents des deux assemblées agissant conjointement.
 Le texte de cette commission passe par le Gouvernement : c’est lui qui peut le soumettre aux deux assemblées, et aucun amendement n’y est recevable sans son accord.
-En cas d’échec, le dernier mot de l’Assemblée nationale ne peut venir que du Gouvernement : si la commission n’aboutit pas à un texte commun, ou si ce texte n’est pas adopté, il peut, après une nouvelle lecture dans chaque assemblée, demander à l’Assemblée nationale de statuer définitivement.
+En cas d’échec, seul le Gouvernement peut donner le dernier mot à l’Assemblée nationale : si la commission n’aboutit pas à un texte commun, ou si ce texte n’est pas adopté, il peut, après une nouvelle lecture dans chaque assemblée, demander à l’Assemblée nationale de statuer définitivement.
 C’est vrai aussi d’une proposition de loi.
 Le Gouvernement peut ouvrir cette procédure ; il ne garantit pas que l’Assemblée vote le texte.
+Il ne peut pas l’ouvrir pour tous les textes : le projet ou la proposition de révision de la Constitution doit être « voté par les deux assemblées en termes identiques » (art.
+89), et l’article 46 précise : « Les lois organiques relatives au Sénat doivent être votées dans les mêmes termes par les deux assemblées. »
 Le Gouvernement dispose enfin d’un outil de séance, le vote unique (art.
 44) : s’il le demande, l’assemblée se prononce par un seul vote sur tout ou partie du texte, en ne retenant que les amendements qu’il a proposés ou acceptés.
 L’assemblée vote toujours, mais sur le texte tel que le Gouvernement l’accepte.
@@ -277,18 +280,18 @@ Article 45, alinéa 2 : « Lorsque, par suite d’un désaccord entre les deux A
 Aucun amendement n’est recevable sauf accord du Gouvernement. » Alinéa 4 : « Si la commission mixte ne parvient pas à l’adoption d’un texte commun ou si ce texte n’est pas adopté dans les conditions prévues à l’alinéa précédent, le Gouvernement peut, après une nouvelle lecture par l’Assemblée nationale et par le Sénat, demander à l’Assemblée nationale de statuer définitivement. »
 Article 44, alinéa 3 : « Si le Gouvernement le demande, l’Assemblée saisie se prononce par un seul vote sur tout ou partie du texte en discussion en ne retenant que les amendements proposés ou acceptés par le Gouvernement. »
 Que change l’article 49, alinéa 3 ?
-Il permet au Premier ministre, après délibération du Conseil des ministres, d’engager la responsabilité du Gouvernement devant l’Assemblée nationale sur un texte : le texte est alors considéré comme adopté à cette étape de son examen, sans que les députés votent sur lui, sauf si une motion de censure, déposée dans les vingt-quatre heures qui suivent, est adoptée.
+Il permet au Premier ministre, après délibération du Conseil des ministres, d’engager la responsabilité du Gouvernement devant l’Assemblée nationale sur un texte : le texte est alors considéré comme adopté à cette étape de son examen, sans être soumis au vote des députés, sauf si une motion de censure, déposée dans les vingt-quatre heures qui suivent, est adoptée.
 L’alinéa vise les projets de loi de finances et de financement de la sécurité sociale ; hors de ces textes, le Premier ministre ne peut y recourir que pour un autre projet ou une proposition de loi par session.
 L’engagement vaut pour l’étape en cours : le texte n’est adopté définitivement que si cette étape est la dernière (lecture définitive, ou texte de commission mixte paritaire déjà adopté par le Sénat) ; sinon, l’examen continue.
 Un même projet peut recevoir plusieurs engagements, y compris au cours d’une même lecture ; chacun est compté une fois.
 La motion de censure vise le Gouvernement, et l’alinéa 2 ne la laisse adopter qu’à la majorité des membres composant l’Assemblée, seuls les votes favorables étant recensés.
-Si elle est adoptée, le texte n’est pas considéré comme adopté à cette étape, et le Premier ministre doit remettre au Président de la République la démission du Gouvernement (art.
+Si elle est adoptée, le texte n’est pas considéré comme adopté à cette étape, et le Premier ministre doit remettre au président de la République la démission du Gouvernement (art.
 50).
 La lettre des articles 49 et 50
 Article 49, alinéa 3 : « Le Premier ministre peut, après délibération du Conseil des ministres, engager la responsabilité du Gouvernement devant l’Assemblée nationale sur le vote d’un projet de loi de finances ou de financement de la sécurité sociale.
 Dans ce cas, ce projet est considéré comme adopté, sauf si une motion de censure, déposée dans les vingt-quatre heures qui suivent, est votée dans les conditions prévues à l’alinéa précédent. » Et : « Le Premier ministre peut, en outre, recourir à cette procédure pour un autre projet ou une proposition de loi par session. » Alinéa 2 : « Seuls sont recensés les votes favorables à la motion de censure qui ne peut être adoptée qu’à la majorité des membres composant l’Assemblée. »
 Article 50 : « Lorsque l’Assemblée nationale adopte une motion de censure ou lorsqu’elle désapprouve le programme ou une déclaration de politique générale du Gouvernement, le Premier ministre doit remettre au Président de la République la démission du Gouvernement. »
-Engagements de responsabilité du Gouvernement sur un texte, chacun compté une fois, selon les catégories de l’article 49, alinéa 3 : la loi de programmation des finances publiques y relève d’« un autre projet ».
+Engagements de responsabilité du Gouvernement sur un texte, chacun compté une fois, selon les catégories de l’article 49, alinéa 3 : le projet de loi de programmation des finances publiques y relève de la catégorie « un autre projet ».
 Ce relevé porte sur tous les textes, lois de finances comprises.
 TéléchargerCiterDonnées
 Les valeurs de la figure en tableau
@@ -323,41 +326,65 @@ XVIe
 0
 5 sur 8
 XVIIe (en cours)
-8
-3
-8
+11
+5
+11
 0
 1
-3 sur 8
-Sous la XIVe législature, la responsabilité du Gouvernement a été engagée 6 fois, sur 2 projets de loi qui n’étaient ni des projets de loi de finances ni de financement de la sécurité sociale ; sous la XVe, 1 fois ; sous la XVIe, 23 fois sur 6 textes, dont 21 engagements sur des projets de loi de finances ou de financement de la sécurité sociale et 2 sur la loi de programmation des finances publiques ; sous la XVIIe, en cours, 8 fois sur 3 textes, tous financiers.
+3 sur 9
+Sous la XIVe législature, la responsabilité du Gouvernement a été engagée 6 fois, sur 2 projets de loi qui n’étaient ni des projets de loi de finances ni des projets de loi de financement de la sécurité sociale ; sous la XVe, 1 fois ; sous la XVIe, 23 fois sur 6 textes, dont 21 engagements sur des projets de loi de finances ou de financement de la sécurité sociale et 2 sur le projet de loi de programmation des finances publiques ; sous la XVIIe, en cours, au 12/12/2026, 11 fois sur 5 textes, tous financiers.
 La fiche de l’Assemblée nationale consacrée à cette procédure donne les mêmes totaux jusqu’à la XVIe : « Cet instrument a néanmoins été utilisé à six reprises, sur deux projets de loi différents, sous la XIVe législature, à une reprise sous la XVe législature, et à 23 reprises sous la XVIe législature. »
 Compter en lois plutôt qu’en engagements change l’image.
-Sous la XVIe législature, 5 des 8 lois de finances ou de financement de la sécurité sociale promulguées ont fait l’objet d’au moins un engagement, à une étape au moins de leur examen ; les autres n’en ont eu aucun.
-Sous la XVIIe, en cours, c’est 3 sur 8.
+Sous la XVIe législature, 5 des 8 lois de finances ou de financement de la sécurité sociale promulguées ont fait l’objet d’au moins un engagement à l’une des étapes de leur examen ; les autres n’en ont eu aucun.
+Sous la XVIIe, en cours, c’est 3 sur 9 au 12/12/2026.
 Ces nombres décrivent la procédure suivie, non le contenu des textes ni ce qu’un vote aurait donné, et ils n’expliquent pas pourquoi l’usage diffère d’une législature à l’autre.
 Aucune motion de censure n’a été adoptée sur ces engagements, de la XIVe à la XVIe législature.
-Le 2 décembre 2024, la responsabilité du Gouvernement a été engagée sur le texte de la commission mixte paritaire du projet de loi de financement de la sécurité sociale pour 2025 ; selon la même fiche, « La première motion déposée a été adoptée selon la majorité qualifiée requise ».
+Le 2 décembre 2024, la responsabilité du Gouvernement a été engagée sur le texte de la commission mixte paritaire du projet de loi de financement de la sécurité sociale pour 2025 ; la même fiche indique : « La première motion déposée a été adoptée selon la majorité qualifiée requise ».
 Le texte n’a pas été considéré comme adopté à cette étape, et le Premier ministre a dû remettre la démission du Gouvernement.
+Le budget pour 2027, en cours d’examen : trois engagements de responsabilité pour deux projets de loi.
+L’Assemblée nationale a rejeté en première lecture le projet de loi de financement de la sécurité sociale le 23 octobre 2026 et le projet de loi de finances le 4 novembre 2026 ; après l’échec, pour chacun, de la commission mixte paritaire, le Premier ministre a engagé la responsabilité du Gouvernement en nouvelle lecture le 8 décembre 2026 sur le projet de loi de financement de la sécurité sociale et le 11 décembre 2026 sur chacun des deux textes.
+Au 12/12/2026, les motions de censure déposées après les deux engagements du 11 décembre 2026 (projet de loi de finances pour 2027 et projet de loi de financement de la sécurité sociale pour 2027, en nouvelle lecture) n’avaient pas encore été mises aux voix.
+La séquence illustre trois règles de cette page : une priorité d’ordre du jour ne garantit pas l’adoption ; un engagement vaut pour une étape, et l’examen continue ; un même projet peut en recevoir plusieurs au cours d’une même lecture.
 Les deux autres situations.
-Si le Parlement ne s’est pas prononcé dans le délai que fixe la Constitution, les dispositions du projet de budget de l’État (art.
-47) ou de celui de la sécurité sociale (art.
-47-1) peuvent être mises en vigueur (art.
+Si le Parlement ne s’est pas prononcé dans le délai que fixe la Constitution, les dispositions du projet de budget de l’État ou de celui de la sécurité sociale peuvent être mises en vigueur (art.
 47) ou en œuvre (art.
 47-1) par ordonnance.
-Ces ordonnances ne font pas une loi votée : elles appliquent les dispositions d’un projet.
-Le référendum, lui, adopte une loi sans vote du Parlement sur son texte : si le résultat est favorable au texte, le Président de la République promulgue la loi (art.
+Ces ordonnances ne constituent pas une loi votée : elles appliquent les dispositions d’un projet.
+Le référendum, lui, adopte une loi sans vote du Parlement sur son texte : si le résultat est favorable au texte, le président de la République promulgue la loi (art.
 11).
-Quand il est organisé sur proposition du Gouvernement, le Parlement débat, et l’article 11 ne prévoit pas de vote : le Gouvernement fait devant chaque assemblée une déclaration suivie d’un débat.
+Quand il est organisé sur proposition du Gouvernement, l’article 11 ne prévoit pas de vote du Parlement : le Gouvernement fait devant chaque assemblée une déclaration suivie d’un débat.
 La page Un président peut-il recourir au référendum ? en fait le compte.
 La lettre des articles 47, 47-1 et 11
 Article 47 : « Si le Parlement ne s’est pas prononcé dans un délai de soixante-dix jours, les dispositions du projet peuvent être mises en vigueur par ordonnance. » Article 47-1 : « Si le Parlement ne s’est pas prononcé dans un délai de cinquante jours, les dispositions du projet peuvent être mises en oeuvre par ordonnance. »
 Article 11 : « Lorsque le référendum a conclu à l’adoption du projet ou de la proposition de loi, le Président de la République promulgue la loi dans les quinze jours qui suivent la proclamation des résultats de la consultation. » Et : « Lorsque le référendum est organisé sur proposition du Gouvernement, celui-ci fait, devant chaque assemblée, une déclaration qui est suivie d’un débat. »
 Ce qui a été vérifié, et comment
-Les engagements sont lus dans les dossiers législatifs de l’Assemblée nationale, et comptés deux fois par deux voies différentes du même producteur, avec les mêmes dates.
+Les engagements sont lus dans les dossiers législatifs de l’Assemblée nationale, et dénombrés par deux voies différentes du même producteur, qui donnent les mêmes dates.
 Ils sont comparés, session par session, aux bulletins statistiques de l’Assemblée : mêmes nombres d’engagements et de motions.
 Une seule date diffère, d’un jour, pour un engagement de novembre 2022 ; le compte rendu officiel de la séance confirme la date des données.
 Pour quelques motions, les données ne contiennent pas l’acte de vote ; les bulletins donnent leurs scrutins, tous sous la majorité requise.
-Les lois financières concernées sont retrouvées par l’identifiant de dossier de l’Assemblée, commun aux deux fichiers ; le script vérifie que chaque engagement classé sur un projet de loi de finances ou de financement de la sécurité sociale porte sur une loi de cette nature, et aucun autre.
+Les lois financières concernées sont retrouvées par l’identifiant de dossier de l’Assemblée, commun aux deux fichiers ; le script qui produit cette page vérifie que chaque engagement rangé parmi ceux qui visent un projet de loi de finances ou de financement de la sécurité sociale porte bien sur une loi de cette nature, et qu’aucun autre engagement ne porte sur une telle loi.
+Confrontation à la recherche : ce que pèse l’origine d’une loi
+Mesuré ici.
+L’origine formelle, au dépôt, de chaque loi promulguée depuis 2012 ; le sort des propositions déposées à l’Assemblée ; les engagements de responsabilité.
+Qui a écrit les textes, et ce qu’ils pèsent, ne l’est pas.
+Cohérent avec.
+La hausse prolonge une série plus longue.
+Selon les décomptes annuels du Sénat, qui comptent aussi les lois de finances et les lois organiques, la part des lois issues d’une proposition est restée entre 7 et 25 % d’une législature à l’autre de 1959 à 2007, sauf de 1997 à 2002 (35 %) ; elle dépasse un tiers après la révision de 2008, qui a partagé l’ordre du jour entre le Gouvernement et les assemblées, puis la moitié depuis 2022 (décomptes regroupés ici par législature, à l’année près, et recalculés à partir des effectifs de chaque ligne : le tableau du Sénat imprime pour 2008-2009 un total de « 435 » lois au lieu de 45, et pour 2024-2025 une part des projets de « 33 % » quand ils sont 11 sur 56).
+Mis en danger par.
+Les travaux qui interdisent de lire l’origine d’une loi comme la mesure de son poids ou comme le nom de son auteur.
+En 2014-2015 et 2015-2016, les propositions de loi représentaient respectivement 29 et 54 % des lois adoptées, mais 11 et 17 % des articles et 5 à 10 % du volume des textes, selon deux membres des services de l’Assemblée (Schenberg et Thiers, 2017).
+En 2021-2022, la procédure accélérée, que seul le Gouvernement peut engager, l’a été sur 22 des 30 propositions de l’Assemblée examinées au Sénat (rapport annuel du Sénat) : un soutien du Gouvernement, non la preuve qu’il a écrit ces textes.
+La hausse n’est pas non plus l’effet de la seule absence de majorité : de 1988 à 1992, sous un gouvernement minoritaire mais avant le partage de l’ordre du jour, la part est restée à 14 % (décomptes du Sénat).
+Et si tous les engagements récents portent sur des textes financiers, c’est aussi que, depuis 2008, la Constitution limite leur usage à un autre texte par session, quand il reste illimité pour les budgets ; de 1988 à 1991, Michel Rocard engageait la responsabilité de son gouvernement surtout sur des textes ordinaires, 16 fois sur 28 (de Saint-Sernin, 2023).
+Non établi.
+Aucune des études lues ne chiffre la part des lois votées qui ont été préparées dans un ministère ; aucune mesure du contenu des lois des XVIe et XVIIe législatures n’a été lue ; les sources lues ne séparent pas l’effet des règles de 2008, celui de la majorité relative et celui de la raréfaction des projets déposés.
+Références lues
+Sénat, Direction de la Séance, Rapport statistique annuel, « Comparaisons statistiques pluriannuelles », tableau E, « Origine des lois promulguées depuis 1959 », session 2024-2025.
+Schenberg, R. et Thiers, É., « Le temps législatif à l’Assemblée nationale.
+Regard sur la révision constitutionnelle de 2008 et ses effets », Débats du LIEPP, n° 3, Sciences Po, 2017.
+Sénat, Direction de la Séance, La séance plénière et l’activité du Sénat (1er octobre 2021 - 30 septembre 2022), tome I, 2023.
+de Saint-Sernin, J., « “49.3 budgétaire” et “49.3 social” », XIe Congrès français de droit constitutionnel, Toulon, 2023.
+Revue de littérature vérifiée le 12 décembre 2026 : chaque référence a été lue dans la version indiquée, aux sections qui fondent ce qui en est dit.
 Comment juger une promesse qui demande une loi ?
 Trois questions situent une promesse de loi, sans rien supposer de son contenu.
 Qui déposera le texte ?
@@ -370,9 +397,8 @@ Qui l’inscrira à l’ordre du jour ?
 Le Gouvernement sur ses semaines prioritaires, une assemblée sur les siennes, un groupe d’opposition ou minoritaire sur son jour mensuel (art.
 48).
 Qui aura le dernier mot ?
-L’accord des deux assemblées ; à défaut, l’Assemblée nationale, si le Gouvernement le lui demande (art.
-45) ; ou, à la dernière étape, un engagement de responsabilité, au risque d’une censure (art.
-49 et 50).
+Les deux assemblées doivent s’accorder sur un même texte.
+Dans les conditions de l’article 45, le Gouvernement peut toutefois demander à l’Assemblée nationale de statuer définitivement, sauf notamment pour une révision de la Constitution ou une loi organique relative au Sénat.
 Saisi avant la promulgation, le Conseil constitutionnel peut encore censurer tout ou partie du texte (art.
 61).
 Une loi adoptée n’est pas encore une loi appliquée : la page Une loi votée s’applique-t-elle tout de suite ? prend le relais.
@@ -381,7 +407,7 @@ Ce que cette page ne dit pas
 Elle ne mesure pas l’influence du Gouvernement sur les propositions de loi, ni celle du Parlement sur les projets : l’origine d’une loi n’est pas son contenu, et les amendements ne sont pas comptés.
 Elle ne relie pas le nombre d’engagements de responsabilité à la composition de l’Assemblée : une coïncidence de dates n’établit pas un lien.
 Elle ne dit pas ce que deviennent les propositions sans examen en séance, ni pourquoi elles n’y sont pas venues.
-Les décomptes de dépôts ne concordent pas texte par texte avec les bulletins de l’Assemblée : la phrase sur les propositions ne s’appuie que sur la borne du pire cas.
+Les décomptes de dépôts diffèrent de ceux des bulletins de l’Assemblée, sans rapprochement possible texte par texte : le constat sur les propositions restées sans examen vaut aussi après retrait de l’écart net entre les deux comptes.
 Elle ne compte ni les ordonnances budgétaires ni les lois référendaires.
 Ce qu’il faut faire voter
 Un président peut-il tenir ses promesses ?
@@ -398,32 +424,32 @@ Questions fréquentes
 Qui peut proposer une loi en France ?
 Selon l’article 39 de la Constitution, « L’initiative des lois appartient concurremment au Premier ministre et aux membres du Parlement. » Un texte du Gouvernement est un projet de loi ; un texte d’un député ou d’un sénateur est une proposition de loi.
 Dans le champ étudié (hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles), 55 des 83 lois promulguées sous la XVIe législature étaient issues d’une proposition, 28 d’un projet.
-Une proposition n’est toutefois pas recevable si elle crée ou aggrave une charge publique, ni si elle diminue les ressources publiques sans compenser la perte par une autre recette (article 40, tel que l’Assemblée nationale l’applique) ; au dépôt, l’Assemblée nationale admet qu’une charge soit compensée, l’article 40 restant opposable ensuite.
+Une proposition n’est toutefois pas recevable si elle crée ou aggrave une charge publique, ni si elle diminue les ressources publiques sans compenser la perte par une autre recette (article 40, tel que l’Assemblée nationale l’applique) ; au dépôt, l’Assemblée admet cependant qu’une charge soit compensée, l’article 40 restant opposable ensuite.
 Une loi peut-elle être adoptée sans vote du Parlement sur son texte ?
-Trois situations sont à distinguer : l’engagement de responsabilité du Gouvernement, qui fait considérer un texte comme adopté à une étape sans vote des députés sur lui, sauf censure (articles 49, alinéa 3, et 50) ; la mise en vigueur ou en œuvre d’un budget par ordonnance si le Parlement ne s’est pas prononcé dans les délais, sans loi votée (articles 47 et 47-1) ; l’adoption d’une loi par référendum (article 11).
+Trois situations sont à distinguer : l’engagement de responsabilité du Gouvernement, qui fait considérer un texte comme adopté à une étape sans qu’il soit soumis au vote des députés, sauf censure (articles 49, alinéa 3, et 50) ; la mise en vigueur ou en œuvre d’un budget par ordonnance si le Parlement ne s’est pas prononcé dans les délais, sans loi votée (articles 47 et 47-1) ; l’adoption d’une loi par référendum (article 11).
 Sources
-Assemblée nationale, données ouvertes des dossiers législatifs des XIVe à XVIIe législatures (version du 06/10/2026) ; bulletins statistiques annuels ; fiches de synthèse n° 64 « La mise en cause de la responsabilité du Gouvernement » et n° 52 sur la recevabilité financière des initiatives parlementaires.
-Sénat, base Dosleg (version du 06/10/2026) ; rapport d’information n° 802 (2025-2026) sur l’application des lois, p.
+Assemblée nationale, données ouvertes des dossiers législatifs des XIVe à XVIIe législatures (version du 12/12/2026) ; bulletins statistiques annuels ; fiches de synthèse n° 64 « La mise en cause de la responsabilité du Gouvernement » et n° 52 sur la recevabilité financière des initiatives parlementaires.
+Sénat, base Dosleg (version du 12/12/2026) ; rapport d’information n° 802 (2025-2026) sur l’application des lois, p.
 44.
 Journal officiel, données de la DILA ; Constitution, art.
-11, 24, 39, 40, 44, 45, 46, 47, 47-1, 48, 49 et 50, lus sur Légifrance (API).
+11, 24, 39, 40, 44, 45, 46, 47, 47-1, 48, 49, 50, 61 et 89, lus sur Légifrance (API).
 Les chiffres, les citations, les contrôles et les figures sont produits par un script unique.
 Il lit l’origine des lois, les propositions et les engagements dans les données de l’Assemblée nationale, du Sénat et du Journal officiel, et retrouve chaque citation mot pour mot dans son document archivé.
-Les dépôts comptés par les bulletins statistiques de l’Assemblée, publiés en image, sont transcrits à la main et servent au calcul du pire cas et au rapport des propositions aux projets ; les engagements des bulletins, lus dans leur texte, servent de témoin.
+Les dépôts comptés par les bulletins statistiques de l’Assemblée, publiés pour la plupart en image, sont transcrits à la main (un bulletin publié en texte a été lu par extraction, puis relu) et servent au test de sensibilité au retrait de l’écart net et au rapport des propositions aux projets ; les engagements des bulletins, lus dans leur texte, servent de témoin.
 Le script s’arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases.
 Télécharger les données (licence CC BY 4.0) : CSV, en format long ; JSON, avec les définitions et le compte rendu des contrôles.
-Ce jeu est aussi archivé sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer : doi:10.5281/zenodo.23212664, identifiant commun à toutes les versions, qui mène à la plus récente, celle du 12 octobre 2026 ; les corrections apportées depuis n’y figurent pas encore.
+Ce jeu est aussi archivé sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer : doi:10.5281/zenodo.23212664, commun à toutes les versions, qui mène à la plus récente, celle du 12 octobre 2026 ; les corrections apportées depuis n’y figurent pas encore.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Qui est à l’origine des lois promulguées ?
-Dans le champ étudié (hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles), la part des lois promulguées issues d’une proposition déposée par un parlementaire est de 46 % sous la XIVe législature, 53 % sous la XVe (au moins 51 %), 66 % sous la XVIe et 82 % sous la XVIIe, en cours au 06/10/2026 ; toutes natures hors traités, 42, 46, 58 et 76 %.
+Dans le champ étudié (hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles), la part des lois promulguées issues d’une proposition déposée par un parlementaire est de 46 % sous la XIVe législature, 53 % sous la XVe (au moins 51 %), 66 % sous la XVIe et 83 % sous la XVIIe, en cours au 12/12/2026 ; toutes natures hors traités, 42, 46, 58 et 77 %.
 Origine formelle au dépôt initial, non l’influence.
 Précaution d’interprétation.
 Champ : lois promulguées, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
 Origine au dépôt initial, non l’influence.
 Toutes natures : même compte, lois organiques, financières et constitutionnelles réintégrées, traités toujours exclus.
-Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 06/10/2026 ; Journal officiel
+Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 12/12/2026 ; Journal officiel
 Télécharger en PNG
 SVG
 Engagements de responsabilité sur un texte (art.
@@ -431,22 +457,22 @@ Engagements de responsabilité sur un texte (art.
 3)
 Le Premier ministre a engagé la responsabilité du Gouvernement sur un texte (art.
 49, al.
-3) 6 fois sous la XIVe législature, 1 fois sous la XVe, 23 fois sous la XVIe, dont 21 sur un projet de loi de finances ou de financement de la sécurité sociale, et 8 fois sous la XVIIe, en cours au 06/10/2026 ; chaque engagement est compté une fois.
+3) 6 fois sous la XIVe législature, 1 fois sous la XVe, 23 fois sous la XVIe, dont 21 sur un projet de loi de finances ou de financement de la sécurité sociale, et 11 fois sous la XVIIe, en cours au 12/12/2026 ; chaque engagement est compté une fois.
 Précaution d’interprétation.
 Catégories de l’art.
 49, al.
-3 : la loi de programmation des finances publiques est un « autre projet ».
+3 : le projet de loi de programmation des finances publiques est un « autre projet ».
 Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours d’une même lecture.
-XVIIe en cours au 06/10/2026.
+XVIIe en cours au 12/12/2026.
 Assemblée nationale : dossiers législatifs, bulletins statistiques, fiche n° 64 (engagements de responsabilité)
 Télécharger en PNG
 SVG
 Citer cette page
-Lalut, Stéphane (2026). « Qui peut faire adopter une loi ? » Données Assemblée nationale, Sénat (Dosleg), Journal officiel, Légifrance, relevé du 06/10/2026 (données de l’Assemblée nationale et base Dosleg du Sénat du 06/10/2026, Journal officiel ; bulletins statistiques de l’Assemblée nationale). https://stephane-lalut.com/qui-peut-faire-adopter-une-loi/
+Lalut, Stéphane (2026). « Qui peut faire adopter une loi ? » Données Assemblée nationale, Sénat (Dosleg), Journal officiel, Légifrance, relevé du 12/12/2026 (données de l’Assemblée nationale et base Dosleg du Sénat du 12/12/2026, Journal officiel ; bulletins statistiques de l’Assemblée nationale). https://stephane-lalut.com/qui-peut-faire-adopter-une-loi/
 Copier la citation
 En trois phrases
-Dans le champ étudié (hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles), la part des lois promulguées issues d’une proposition déposée par un parlementaire est de 46 % sous la XIVe législature, 53 % sous la XVe (au moins 51 %), 66 % sous la XVIe et 82 % sous la XVIIe en cours ; toutes natures hors traités, la XVe passe sous la moitié (46 %).
-Environ neuf propositions de loi ordinaires sur dix déposées en premier lieu à l’Assemblée n’ont pas été examinées en séance avant la fin de leur législature d’après les données de l’Assemblée, de la XIVe à la XVIe, pire cas compris.
+Dans le champ étudié (hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles), la part des lois promulguées issues d’une proposition déposée par un parlementaire est de 46 % sous la XIVe législature, 53 % sous la XVe (au moins 51 % si l’on ne retient que les origines parlementaires confirmées par les données de l’Assemblée nationale et par celles du Sénat), 66 % sous la XVIe et 83 % sous la XVIIe en cours ; toutes natures hors traités, la XVe passe sous la moitié (46 %).
+Environ neuf propositions de loi ordinaires sur dix déposées en premier lieu à l’Assemblée n’ont pas été examinées en séance avant la fin de leur législature, de la XIVe à la XVIe, d’après les données de l’Assemblée ; le constat tient aussi après retrait de l’écart net entre ces données et ses bulletins statistiques.
 La responsabilité du Gouvernement a été engagée 23 fois sous la XVIe législature au titre de l’article 49, alinéa 3, dont 21 sur des projets de loi de finances ou de financement de la sécurité sociale.
 Copier le résumé
 Les données
@@ -463,12 +489,11 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 96 phrase(s)
-Barres à 100 % par législature, de la XIVe à la XVIIe en cours : part des lois issues d'une proposition déposée à l'Assemblée nationale, d'une proposition déposée au Sénat, d'un projet du Gouvernement ; des pointillés marquent la moitié, un triangle la borne basse quand l'origine de certaines lois ne repose que sur une source.
-La part d'origine parlementaire est sous la moitié pour la XIVe et au-dessus pour les suivantes ; à droite, la part toutes natures hors traités.
+Barres à 100 % par législature, de la XIVe à la XVIIe en cours : part des lois issues d’une proposition déposée à l’Assemblée nationale, d’une proposition déposée au Sénat, d’un projet du Gouvernement ; des pointillés marquent la moitié, un triangle la borne basse quand l’origine de certaines lois ne repose que sur une source.
+La part d’origine parlementaire est sous la moitié pour la XIVe et au-dessus pour les suivantes ; à droite, la part toutes natures hors traités.
 Les valeurs sont dans le tableau sous la figure.
 Barres horizontales par législature : engagements de responsabilité sur un projet de loi de finances ou de financement de la sécurité sociale, et sur un autre projet ou une proposition, avec sous chaque barre le nombre de textes distincts et les motions de censure adoptées.
-Ceux de la XIVe et de la XVe portent sur d'autres projets ; ceux de la XVIe portent en majorité, et ceux de la XVIIe en cours en totalité, sur des projets de loi de finances ou de financement de la sécurité sociale.
+Ceux de la XIVe et de la XVe portent sur d’autres projets ; ceux de la XVIe portent en majorité, et ceux de la XVIIe en cours en totalité, sur des projets de loi de finances ou de financement de la sécurité sociale.
 Les valeurs sont dans le tableau sous la figure.
 Couverture — Un président peut-il tenir ses promesses ?
 Qui est à l'origine des lois promulguées ?
@@ -487,11 +512,11 @@ XVe (2017-2022)
 XVIe (2022-2024)
 66 % d'origine parlementaire (55 lois sur 83) toutes natures : 58 % (55 sur 95)
 XVIIe (depuis 2024) *
-82 % d'origine parlementaire (78 lois sur 95) toutes natures : 76 % (85 sur 112)
+83 % d'origine parlementaire (86 lois sur 103) toutes natures : 77 % (93 sur 121)
 moitié
 borne basse : origine établie par les deux sources
-* en cours au 06/10/2026
-Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 06/10/2026 ; Journal officiel
+* en cours au 12/12/2026
+Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 12/12/2026 ; Journal officiel
 Champ : lois promulguées, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
 Origine au dépôt initial, non l'influence.
 Toutes natures : même compte, lois organiques, financières et constitutionnelles réintégrées, traités toujours exclus.
@@ -508,10 +533,10 @@ XVe (2017-2022)
 XVIe (2022-2024)
 toutes natures : 58 %
 XVIIe (depuis 2024) *
-toutes natures : 76 %
+toutes natures : 77 %
 borne basse : origine établie par les deux sources
-* en cours au 06/10/2026
-Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 06/10/2026 ; Journal officiel
+* en cours au 12/12/2026
+Assemblée nationale (données ouvertes, dossiers législatifs) et Sénat (base Dosleg), 12/12/2026 ; Journal officiel
 Champ : lois promulguées, hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles.
 Origine au dépôt initial, non l'influence.
 Toutes natures : même compte, lois organiques, financières et constitutionnelles réintégrées, traités toujours exclus.
@@ -529,14 +554,14 @@ XVe (2017-2022)
 XVIe (2022-2024)
 23 engagements sur 6 textes dont 21 sur un projet de loi de finances ou de financement de la sécurité sociale
 XVIIe (depuis 2024) *
-8 engagements sur 3 textes tous sur un projet de loi de finances ou de financement de la sécurité sociale 1 motion de censure adoptée
-* en cours au 06/10/2026
+11 engagements sur 5 textes tous sur un projet de loi de finances ou de financement de la sécurité sociale 1 motion de censure adoptée
+* en cours au 12/12/2026
 Assemblée nationale : dossiers législatifs, bulletins statistiques, fiche n° 64 (engagements de responsabilité)
 Catégories de l'art.
 49, al.
-3 : la loi de programmation des finances publiques est un « autre projet ».
+3 : le projet de loi de programmation des finances publiques est un « autre projet ».
 Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours d'une même lecture.
-XVIIe en cours au 06/10/2026.
+XVIIe en cours au 12/12/2026.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Engagements de responsabilité sur un texte (art.
 49, al.
@@ -551,13 +576,12 @@ XVe (2017-2022)
 XVIe (2022-2024)
 23 engagements sur 6 textes · dont 21 sur un projet de loi de finances ou de financement de la sécurité sociale
 XVIIe (depuis 2024) *
-8 engagements sur 3 textes · tous sur un projet de loi de finances ou de financement de la sécurité sociale · 1 motion de censure adoptée
-* en cours au 06/10/2026
+11 engagements sur 5 textes · tous sur un projet de loi de finances ou de financement de la sécurité sociale · 1 motion de censure adoptée
+* en cours au 12/12/2026
 Assemblée nationale : dossiers législatifs, bulletins statistiques, fiche n° 64 (engagements de responsabilité)
 Catégories de l'art.
 49, al.
-3 : la loi de programmation des finances publiques est un « autre projet ».
+3 : le projet de loi de programmation des finances publiques est un « autre projet ».
 Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours d'une même lecture.
-XVIIe en cours au 06/10/2026.
+XVIIe en cours au 12/12/2026.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-adopter-une-loi/
-Par Stéphane Lalut, économiste et chercheur indépendant.
