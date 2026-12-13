@@ -15,7 +15,9 @@
   l'identique avant modification.
 - **Contrôles** : `check-all --ci` à 0 ; build CI (`hugo --minify` + `typo_build`) : balisage visible, liens et ancres,
   dates, rendu, provenance, relecture stricte ; relecture phrase à phrase FR et EN du texte servi, instantanés refaits ;
-  recette 320-1 600 px : écarts « colonnes écrasées » du tableau des votes identiques sur la version en ligne, antérieurs.
+  recette 320-1 600 px : écarts « colonnes écrasées » du tableau des votes identiques sur la version en ligne, antérieurs ;
+  corrigés ensuite : classe `ue-table--france` dans `ue-tableau.html`, en-têtes, dates et liens sans retour à la ligne
+  (`_dette-monde.scss`), mesurés avant et après ; recette OK aux douze combinaisons.
 - **Dossier** : `D:\PRO\06_PROMOTION\RECHERCHE_DOSSIER_PROMESSES_2026-10-05\brouillon_primaute\` ; deux contre-expertises
   arbitrées (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-13_primaute*`). Accord de l'auteur : « oui
   intègre et publie ».

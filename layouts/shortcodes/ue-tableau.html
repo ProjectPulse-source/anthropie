@@ -3,7 +3,8 @@
        viennent du générateur ; tableau absent = échec de build. La classe dette-monde-table est celle des tableaux
        de données du site (défile dans .table-scroll sur téléphone).
        Phase B (12/10/2026) : une cellule peut être une liste de liens [{t, u}] (documents primaires des cinq actes),
-       rendus « a · b » ; troisième argument "ouvert" : tableau affiché déplié (il porte la preuve du paragraphe). */ -}}
+       rendus « a · b » ; troisième argument "ouvert" : tableau affiché déplié (il porte la preuve du paragraphe).
+       13/12/2026 : classe ue-table--<nom> pour régler un tableau sans toucher aux autres (_dette-monde.scss). */ -}}
 {{- $nom := .Get 0 -}}
 {{- $t := "" -}}
 {{- $en := eq .Page.Lang "en" -}}
@@ -11,7 +12,7 @@
 {{- if not $t -}}{{- errorf "ue-tableau: tableau %q absent de data/promesses_europe.json (page %s)" $nom .Page.RelPermalink -}}{{- end -}}
 <details class="repli"{{ if eq (.Get 2) "ouvert" }} open{{ end }}><summary>{{ .Get 1 }}</summary>
 <div class="table-scroll">
-<table class="dette-monde-table">
+<table class="dette-monde-table ue-table--{{ $nom }}">
 <thead><tr>{{ range $t.entetes }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
 <tbody>
 {{- range $t.lignes }}

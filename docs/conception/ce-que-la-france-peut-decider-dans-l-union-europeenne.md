@@ -147,5 +147,8 @@ et `ENTRANTE_2026-12-13_primaute_v2_arbitrage.md`.
 - Relecture phrase à phrase FR et EN du texte servi : faite le 13/12/2026 (trois corrections FR, trois EN) ; instantanés
   refaits.
 - Recette 320-1 600 px (FR et EN) : faite ; ancre `#primaute` conforme ; écarts « colonnes écrasées » du tableau des votes
-  (FR à 320-768, EN à 1 024) identiques sur la version en ligne `77b17e1a`, antérieurs à l'ajout, non traités ici.
+  (FR à 320-768, EN à 1 024) identiques sur la version en ligne `77b17e1a`, antérieurs à l'ajout ; corrigés le même soir
+  sur demande de l'auteur (« élargis les colonnes et publie ») : classe `ue-table--france` (gabarit `ue-tableau`), en-têtes,
+  dates et liens sans retour à la ligne (`_dette-monde.scss`) ; mesuré avant et après (colonne la plus étroite : 79 → 98 px,
+  dates 89 → 135 px à 1 024 px EN) ; recette OK aux douze combinaisons, témoin vu mordre.
 - Accord de l'auteur : « oui intègre et publie » (13/12/2026).
