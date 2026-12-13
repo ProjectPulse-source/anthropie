@@ -1,10 +1,11 @@
-# relu le 2026-11-19 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte a916125974a459f2 (342 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte e5ad4bbf33f115c3 (343 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Neuf promesses de campagne : que peut vraiment faire un président ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Un président peut-il augmenter les salaires, baisser les prix, faire embaucher, rendre le pays plus sûr, expulser davantage ?
 L’exécutif, président et Gouvernement, décide une partie de chaque promesse, presque jamais toute : le reste passe par un vote, une négociation, ou dépend d’acteurs qu’il ne commande pas.
 La frontière n’est pas au même endroit selon le thème.
-Page mise à jour le 19 novembre 2026
+Page mise à jour le 13 décembre 2026
 Promesses présidentielles
 Aucun texte n’oblige un président à exécuter son programme : un programme de campagne n’est pas un acte juridique, et la Constitution confie au Gouvernement, non au président, le soin de déterminer et conduire « la politique de la Nation » (article 20).
 Une promesse présidentielle ne désigne donc pas nécessairement un pouvoir du président : elle peut engager l’action du Gouvernement, exiger une loi, dépendre d’une négociation ou attendre une décision qu’aucun membre de l’exécutif ne peut imposer.
@@ -41,7 +42,8 @@ Une promesse de faire augmenter les salaires du privé demande qu’un employeur
 L’exécutif ne fixe directement qu’un plancher, le salaire minimum interprofessionnel de croissance (Smic), qui monte déjà sans lui par une formule légale.
 Le nœud est un étage : presque tous ses instruments agissent entre le salaire et le compte, sur le revenu disponible, pas sur le montant du haut de la fiche de paie.
 À la main de l’exécutif.
-Le Gouvernement peut relever le Smic par décret au-delà de ce que produit la formule, à la fixation annuelle du 1ᵉʳ janvier ou en cours d’année (articles L3231-6 à L3231-10 du code du travail) : c’est le « coup de pouce », dont le dernier date du 1ᵉʳ juillet 2012 selon le rapport 2025 du groupe d’experts sur le Smic.
+Le Gouvernement peut relever le Smic par décret au-delà de ce que produit la formule, à la fixation annuelle du 1ᵉʳ janvier ou en cours d’année (articles L3231-6 à L3231-10 du code du travail) : c’est le « coup de pouce ».
+Le dernier date du 1ᵉʳ décembre 2026 : le décret n° 2026-1082 du 25 novembre 2026 a relevé le Smic de 1,6 % en anticipant la revalorisation du 1ᵉʳ janvier et en y ajoutant un coup de pouce, selon le ministère du Travail ; le précédent datait du 1ᵉʳ juillet 2012, selon le rapport 2025 du groupe d’experts sur le Smic.
 Il peut aussi avancer une revalorisation automatique, comme au 1ᵉʳ novembre 2024 : la décision portait alors sur la date, pas sur le montant.
 Le barème de la prime d’activité, complément de revenu versé aux travailleurs modestes, est fixé par décret (article L842-3 du code de la sécurité sociale), tout comme le taux des cotisations d’assurance vieillesse (article L241-3 du même code).
 Un arrêté du ministre chargé du travail peut enfin rendre une grille de branche obligatoire pour toute la branche (article L2261-15 du code du travail).
@@ -108,7 +110,7 @@ Une promesse d’emploi demande que des embauches s’ajoutent à celles qui aur
 Or l’embauche salariée privée porte la signature d’un employeur, et aucun acte public ne signe à sa place.
 Le nœud se situe là : l’État règle largement les conditions de l’embauche, il ne signe pas le contrat, et il devra encore prouver qu’un résultat chiffré lui revient.
 À la main de l’exécutif.
-Le Gouvernement règle par décret le prix du travail près du Smic : le décret n° 2025-887 du 4 septembre 2025 fixe, pour 2026, les paramètres de la réduction de cotisations patronales que la loi de financement de la sécurité sociale pour 2025 a refondue à ce niveau.
+Le Gouvernement règle par décret le prix du travail près du Smic : la loi a refondu au 1ᵉʳ janvier 2026 la réduction de cotisations patronales (code de la sécurité sociale, article L241-13), dont un décret fixe les paramètres (article D241-7) ; trois versions de ces paramètres se sont succédé en 2026, au 1ᵉʳ janvier, au 15 juin et au 11 novembre, et ceux que le décret n° 2025-887 du 4 septembre 2025 prévoyait pour 2026 ont été remplacés avant d’entrer en vigueur.
 Les aides à l’embauche d’un apprenti se fixent aussi par décret, et leur barème a changé trois fois en trois ans, dont deux fois par les décrets n° 2025-174 du 22 février 2025 et n° 2026-168 du 6 mars 2026.
 Le régime des sanctions des demandeurs d’emploi est précisé par le décret n° 2025-478 du 30 mai 2025, pris pour l’application de la loi « plein emploi », dont le Conseil d’État a rejeté les recours en septembre 2026.
 Si la négociation de l’assurance-chômage échoue, un décret dit « de carence » fixe la règle en dernier ressort.
@@ -312,12 +314,12 @@ Les textes cités sont ceux que le livre Un président peut-il tenir ses promess
 Ensemble : Constitution du 4 octobre 1958, articles 20, 34 et 64.
 Santé : code de la santé publique, article L.
 1434-4.
-Salaires : code du travail, articles L3231-1 à L3231-12, L2261-15, L2261-19, L2261-24, L2261-25, L2261-32 à L2261-34 ; code de la sécurité sociale, articles L842-3 et L241-3 ; décret n° 2025-1228 du 17 décembre 2025 ; Groupe d’experts sur le Smic, rapport 2025.
+Salaires : code du travail, articles L3231-1 à L3231-12, L2261-15, L2261-19, L2261-24, L2261-25, L2261-32 à L2261-34 ; code de la sécurité sociale, articles L842-3 et L241-3 ; décrets n° 2025-1228 du 17 décembre 2025 et n° 2026-1082 du 25 novembre 2026 ; Groupe d’experts sur le Smic, rapport 2025.
 Prix : décret n° 2022-423 du 25 mars 2022 ; code de commerce, article L.
 410-2 ; code de l’énergie, article L.
 337-4 ; directive (UE) 2022/542 du Conseil du 5 avril 2022, annexe III ; traité sur le fonctionnement de l’Union européenne, article 113 ; Cour des comptes, mars 2024 ; Insee, document de travail n° F1404, juin 2014.
 École : Conseil d’État, décision n° 493513 du 28 novembre 2024 ; Depp, Note d’information n° 26.09, avril 2026.
-Emploi : décrets n° 2025-887 du 4 septembre 2025, n° 2025-174 du 22 février 2025, n° 2026-168 du 6 mars 2026 et n° 2025-478 du 30 mai 2025 ; convention d’assurance chômage du 15 novembre 2024 et arrêté du 19 juin 2026 ; loi n° 2026-470 du 11 juin 2026 ; code du travail, articles L.
+Emploi : code de la sécurité sociale, articles L241-13 et D241-7 (versions en vigueur en 2026) ; décrets n° 2025-887 du 4 septembre 2025, n° 2025-174 du 22 février 2025, n° 2026-168 du 6 mars 2026 et n° 2025-478 du 30 mai 2025 ; convention d’assurance chômage du 15 novembre 2024 et arrêté du 19 juin 2026 ; loi n° 2026-470 du 11 juin 2026 ; code du travail, articles L.
 2261-15, L.
 2261-17 et L.
 6121-1 ; Conseil constitutionnel, décision n° 88-244 DC du 20 juillet 1988 ; Dares et Institut des politiques publiques, juin 2026 ; France Stratégie, évaluation du CICE, 2020.
@@ -339,6 +341,4 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 1 phrase(s)
 Couverture — Un président peut-il tenir ses promesses ?
-Par Stéphane Lalut, économiste et chercheur indépendant.

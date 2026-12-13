@@ -1,5 +1,21 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-13 (nuit) — « Neuf promesses » : correctif minimal de deux faits périmés (FR et EN)
+
+- **Page** `/que-peut-faire-un-president-promesse-par-promesse/` : (1) « Salaires » disait que le dernier coup de pouce au
+  Smic datait du 1ᵉʳ juillet 2012 ; le décret n° 2026-1082 du 25/11/2026 en accorde un au 1ᵉʳ décembre 2026 (relèvement de
+  1,6 %, revalorisation anticipée et coup de pouce, selon le ministère du Travail) ; 2012 devient « le précédent ».
+  (2) « Emploi » donnait le décret n° 2025-887 pour celui qui fixe les paramètres 2026 de la réduction de cotisations
+  patronales ; cette version de l'article D241-7 est restée « morte-née » : L241-13 refondu au 1ᵉʳ janvier 2026, trois
+  versions des paramètres (1ᵉʳ janvier, 15 juin, 11 novembre). Sources de la page complétées ; journal et `lastmod` au 13/12.
+- **Vérification** : Légifrance (historique des versions de D241-7 et L241-13, identifiants LEGIARTI) ; décret n° 2026-1082
+  et communiqué du ministère lus en page rendue (le script était refusé) ; relevés du lot
+  `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-d\RELECTURE\CITATIONS_neuf_mesurer.md`, l. 47, 115, 182.
+- **Contrôles** : `outils\chaine_ressource.py` sur les deux adresses, reportée sur `origin/main` 7df793fa : `check-all --ci`,
+  build CI et `typo_build`, liens, rendu, dates, balisage visible, relecture attestée, recette 320-1 440 px : tout à 0.
+- **Hors de ce correctif** : la seconde passe du lot `promesses-d` sur les quatre pages (Neuf promesses, Mesurer, Appliquer,
+  Délais) est prête et attend le jugement externe à l'aveugle avant publication (`LOTS\promesses-d\LOT.md`).
+
 ## 2026-12-13 (soir) — Europe : la primauté du droit de l'Union, ses conditions et ses limites devant la Constitution (FR et EN)
 
 - **Page** `/ce-que-la-france-peut-decider-dans-l-union-europeenne/` : sous-section « Et si une décision française se heurte au

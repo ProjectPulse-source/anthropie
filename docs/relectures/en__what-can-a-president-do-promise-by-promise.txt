@@ -1,10 +1,11 @@
-# relu le 2026-11-19 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 6cd3f74e0c660b3e (373 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 7d5c51b35ee41860 (376 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Nine campaign promises: what can a president really do?
+By Stéphane Lalut, economist and independent researcher.
 Can a president raise wages, lower prices, get people hired, make the country safer, deport more people?
 The executive, president and Government, decides part of each promise, almost never all of it: the rest goes through a vote, a negotiation, or depends on actors he does not command.
 The boundary does not fall in the same place from one theme to another.
-Page updated 19 November 2026
+Page updated 13 December 2026
 Presidential promises
 No text obliges a president to carry out his programme: a campaign programme is not a legal act, and the Constitution entrusts the Government, not the president, with determining and conducting “the policy of the Nation” (article 20).
 A presidential promise therefore does not necessarily designate a power of the president: it may commit the Government to act, require a statute, depend on a negotiation or wait for a decision that no member of the executive can impose.
@@ -41,7 +42,9 @@ A promise to raise private-sector wages requires an employer to pay more.
 The executive directly sets only a floor, the Smic, France’s minimum wage, which already rises without it through a statutory formula.
 The crux lies at one level: almost all its instruments act between the wage and the bank account, on disposable income, not on the amount at the top of the pay slip.
 In the executive’s hands.
-The Government can raise the Smic by decree beyond what the formula produces, at the annual uprating of 1 January or during the year (articles L3231-6 to L3231-10 of the Labour Code): this is the “coup de pouce”, the last of which dates from 1 July 2012 according to the 2025 report of the group of experts on the Smic.
+The Government can raise the Smic by decree beyond what the formula produces, at the annual uprating of 1 January or during the year (articles L3231-6 to L3231-10 of the Labour Code): this is the “coup de pouce”.
+The latest dates from 1 December 2026: decree no.
+2026-1082 of 25 November 2026 raised the Smic by 1.6%, bringing forward the 1 January uprating and adding a coup de pouce, according to the Ministry of Labour; the previous one dated from 1 July 2012, according to the 2025 report of the group of experts on the Smic.
 It can also bring forward an automatic uprating, as on 1 November 2024: the decision then concerned the date, not the amount.
 The schedule of the prime d’activité (in-work benefit) is set by decree (article L842-3 of the Social Security Code), as is the rate of old-age insurance contributions (article L241-3 of the same code).
 Finally, an order of the minister responsible for labour can make an industry-wide pay scale binding on the whole industry (article L2261-15 of the Labour Code).
@@ -110,8 +113,8 @@ A jobs promise requires hires to be added to those that would have taken place w
 Yet private-sector salaried hiring bears an employer’s signature, and no public act signs in its place.
 That is where the crux lies: the State largely regulates the conditions of hiring, it does not sign the contract, and it will still have to prove that a quantified result is due to it.
 In the executive’s hands.
-The Government regulates by decree the price of labour near the Smic: decree no.
-2025-887 of 4 September 2025 sets, for 2026, the parameters of the reduction in employer contributions that the 2025 social security financing act recast at that level.
+The Government regulates by decree the price of labour near the Smic: the law recast the reduction in employer contributions on 1 January 2026 (Social Security Code, article L241-13), and a decree sets its parameters (article D241-7); three versions of those parameters followed one another in 2026, on 1 January, 15 June and 11 November, and those that decree no.
+2025-887 of 4 September 2025 provided for 2026 were replaced before they came into force.
 Hiring subsidies for an apprentice are also set by decree, and their schedule has changed three times in three years, twice through decrees no.
 2025-174 of 22 February 2025 and no.
 2026-168 of 6 March 2026.
@@ -322,8 +325,9 @@ Quotations from French texts are our translation.
 Overall: Constitution of 4 October 1958, articles 20, 34 and 64.
 Health: Public Health Code, article L.
 1434-4.
-Wages: Labour Code, articles L3231-1 to L3231-12, L2261-15, L2261-19, L2261-24, L2261-25, L2261-32 to L2261-34; Social Security Code, articles L842-3 and L241-3; decree no.
-2025-1228 of 17 December 2025; Group of experts on the Smic, 2025 report.
+Wages: Labour Code, articles L3231-1 to L3231-12, L2261-15, L2261-19, L2261-24, L2261-25, L2261-32 to L2261-34; Social Security Code, articles L842-3 and L241-3; decrees no.
+2025-1228 of 17 December 2025 and no.
+2026-1082 of 25 November 2026; Group of experts on the Smic, 2025 report.
 Prices: decree no.
 2022-423 of 25 March 2022; Commercial Code, article L.
 410-2; Energy Code, article L.
@@ -332,7 +336,7 @@ F1404, June 2014.
 Schools: Conseil d’État, decision no.
 493513 of 28 November 2024; Depp, Note d’information no.
 26.09, April 2026.
-Jobs: decrees no.
+Jobs: Social Security Code, articles L241-13 and D241-7 (versions in force in 2026); decrees no.
 2025-887 of 4 September 2025, no.
 2025-174 of 22 February 2025, no.
 2026-168 of 6 March 2026 and no.
@@ -371,4 +375,3 @@ LinkedIn
 X
 Email
 Copy link
-By Stéphane Lalut, economist and independent researcher.
