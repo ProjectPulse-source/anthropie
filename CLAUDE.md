@@ -514,8 +514,9 @@ action »). Le défaut corrigé : la page **sous-affirmait** — elle finissait 
 9. **Recette** : impression réelle de la page (blocs ouverts, images chargées), clavier, cohérence des versions FR, EN et
    dépôt archivé.
 
-Déploiement : Europe (pilote), puis coût de la dette ; une escale pour l'incipit, l'attribution et la chute, gabarit gelé
-intact. Fiche de conception : champs « Objection la plus forte » et « Formats relus isolément » ajoutés au gabarit (discipline,
+Déploiement : Europe publiée le 12/12/2026 (pilote) ; encadré du coût de la dette publié le 12/12/2026 ; puis les sept autres
+pages des Promesses (lots `promesses-c`, `promesses-d`), puis les autres ressources ; une escale pour l'incipit, l'attribution
+et la chute, gabarit gelé intact. Fiche de conception : champs « Objection la plus forte » et « Formats relus isolément » ajoutés au gabarit (discipline,
 sans verrou nouveau).
 
 **Méthode d'une refonte, dans l'ordre** : phase A (version de référence, fiche de conception, protocole du type,

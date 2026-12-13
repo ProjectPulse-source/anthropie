@@ -1,5 +1,31 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-13 — Promesses, seconde passe (lot `promesses-c`) : « Pouvoirs », « Adopter », « Référendum » refondus et publiés (FR et EN)
+
+- **Méthode** : `/reprise-ressource` (méthode `METHODE_REPRISE_RESSOURCE.md`, § R2), au niveau du pilote Europe. Relecture des
+  sources par quatre relecteurs, recherche (30 fiches), relevés du 12/12 vérifiés inchangés le 13/12 (dossiers et scrutins de
+  l'Assemblée, Dosleg, CONSTIT), juges internes à l'aveugle, premier écran testé, trois lectures externes à l'aveugle
+  arbitrées, relecture phrase à phrase du texte servi (six relecteurs, FR et EN). Dossier : `D:\PRO\06_PROMOTION\
+  INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-c\` (`LOT.md`, `A_ARBITRER.md`, `EXTERNE\`, `RELECTURE\`).
+- **Pouvoirs** : la réponse au premier écran (trois actes sur douze sans autre acteur dans leur disposition) ; encadré « Comment
+  lire cette réponse ? » ; section et tableau des motions de censure et des déclarations de politique générale de 2012 à 2026
+  (registre des scrutins, gardes C1 à C4 et C1 bis de couverture : le fichier ouvert de la XIVe s'arrête au 24/11/2016,
+  complété par les analyses officielles nos 1355-1380) ; confrontation à la recherche ; P0 de la version en ligne corrigé
+  (promulgation : « seulement » niait la saisine du Conseil constitutionnel).
+- **Adopter** : ouverture réécrite (« Le Parlement vote la loi » ; aucun droit de veto général du Gouvernement ; les deux
+  constats sur la XVIe, hors traités) ; encadré qui les concilie par leurs populations ; décomposition de la XIVe à la XVe
+  (garde B11) ; budget 2027 en séquence datée (B10, chronologie) ; « test de sensibilité au retrait de l'écart net » ;
+  article 89 lu ; la légende anglaise de la figure de l'article 49.3 lit la date du relevé (elle portait le 6 octobre en dur).
+- **Référendum** : « Oui, par trois voies, mais aucune ne dépend de lui seul » ; pratique de l'article 89, objet des scrutins,
+  bornes de la réserve sur la dissolution ; registre arrêté au 11 décembre 2026 ; confrontation à la recherche.
+- **Communs** : `ressource.refonte` au 13/12 ; `static/llms.txt` : dossier « Promesses présidentielles » (FR, EN) ; ligne
+  « Déploiement » du `CLAUDE.md`.
+- **Envois** : les messages programmés qui citent « Adopter » et « Référendum » (LYCEES-EMC-2026-12, 523 messages,
+  14-17/12 ; ENSEIGNANTS-INDIVIDUELS-2026-12, 11-12/01/2027) : décision de l'auteur (13/12 : « on ne reporte aucun envoi
+  programmé ; on met à jour les messages »). Mise à jour faite après la publication par `LOTS\promesses-c\outils\
+  maj_messages_programmes.py` (83 % au 12 décembre 2026, registre au 11 décembre 2026), tracée dans le `PROGRAMME.json` et le
+  `REGISTRE_CAMPAGNES.csv` de chaque campagne.
+
 ## 2026-12-12 (soir) — Coût de la dette : même encadré d'ouverture que la page Europe (FR et EN)
 
 - **Demande de l'auteur** : « applique le même encadré à la page coût de la dette ». Le paragraphe d'ouverture (« À la
