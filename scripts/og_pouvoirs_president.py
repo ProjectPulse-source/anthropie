@@ -16,8 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import og_dossier_dette as og  # noqa: E402
 
 ATTRIBUTS = ["condition", "autre_autorite", "partage", "limite"]
-COLS = ["Condition", "Autre", "Partagé", "Cadre"]
-COLS_EN = ["Condition", "Other", "Shared", "Limit"]
+COLS = ["Condition", "Autre", "Même nature", "Cadre"]
+COLS_EN = ["Condition", "Other", "Same kind", "Limit"]
 
 
 def matrice(d, inv: list[dict], lang: str = "fr") -> None:

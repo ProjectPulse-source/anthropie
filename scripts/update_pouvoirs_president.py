@@ -117,8 +117,8 @@ ATTRIBUTS_EN = {"condition": "Recommendation, consultation or act of another act
                 "autre_autorite": "Another actor steps in for what follows (including optionally)",
                 "partage": "Other authorities hold a power of the same kind",
                 "limite": "Other written limit: time, subject or effect"}
-COURTS = {"fr": ["Exigé avant l'acte", "Autre acteur pour la suite", "Pouvoir partagé", "Autre cadre écrit"],
-          "en": ["Required before the act", "Another actor afterwards", "Shared power", "Other written limit"]}
+COURTS = {"fr": ["Exigé avant l'acte", "Autre acteur pour la suite", "Pouvoir de même nature détenu par d'autres", "Autre encadrement écrit"],
+          "en": ["Required before the act", "Another actor afterwards", "Power of the same kind held by others", "Other written limit"]}
 TEMPORALITES = {"avant", "pendant", "après", "permanent"}
 # Structure des renvois (relecture juridique, § 2) : nombre d'actes distingués dans chaque article visé.
 ACTES_PAR_RENVOI = {"8": 2, "11": 2, "12": 1, "16": 1, "18": 2, "54": 1, "56": 2, "61": 1}
@@ -289,6 +289,24 @@ def garde_prose(pages: dict) -> str:
         raise Arret("G8 : aucun paragraphe ne donne le compte par renvoi (la sensibilite exigee par l'arbitrage a disparu)")
     return ("G8 : %d paragraphe(s) donnent le compte par renvoi, tous dans le repli de methode, avec son denominateur et "
             "le compte par acte ; chapo et description par jeton" % n)
+
+
+ALT_MATRICE = re.compile(r'figure-svg fichier="%s(?:-en)?" alt="([^"]*)"' % FIG)
+
+
+def garde_alt(pages: dict, A: dict) -> str:
+    """G-alt (visa du 13/12/2026, V11-2) : le texte alternatif de la matrice dit le résultat que montre la figure,
+    avec les comptes et la liste que calcule le générateur (il est écrit en clair dans la page)."""
+    for lang, md in pages.items():
+        m = ALT_MATRICE.search(md)
+        if not m:
+            raise Arret("G-alt page %s : matrice sans texte alternatif" % lang)
+        alt = m.group(1).replace("’", "'").lower()
+        att = [A[lang][k] for k in ("n_actes", "n_seuls_acte", "n_encadres_acte", "seuls_acte_liste")]
+        manque = [x for x in att if x.replace("’", "'").lower() not in alt]
+        if manque:
+            raise Arret("G-alt page %s : le texte alternatif de la matrice ne dit pas %s" % (lang, manque))
+    return "G-alt : texte alternatif de la matrice = comptes et liste du generateur, FR et EN"
 
 
 COMPTE_DISPOSITION = re.compile(r"compt\w* par disposition|counted by provision", re.I)
@@ -518,11 +536,11 @@ LICENCE = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · " + PAGE_URL,
 LICENCE_M = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com",
              "en": "Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"}
 TXT = {
-    "fr": {"titre": "Les {n} dispositions de l’article 19, acte par acte : ce que le texte de chaque article exige avant, "
+    "fr": {"titre": "Les {n} dispositions visées par l’article 19, acte par acte : ce que le texte de chaque article exige avant, "
                     "qui il fait intervenir ensuite",
-           "t1": "L’article 19 dispense de contreseing {n} dispositions",
+           "t1": "L’article 19 dispense de contreseing les actes de {n} dispositions",
            "t2": "acte par acte, selon le découpage de l’auteur : ce que le texte de chaque article exige ou fait intervenir",
-           "titre_m": "L’article 19 dispense de contreseing {n} dispositions : acte par acte, selon le découpage de l’auteur, "
+           "titre_m": "L’article 19 dispense de contreseing les actes de {n} dispositions : acte par acte, selon le découpage de l’auteur, "
                        "ce que dit chaque article",
            "source": "Constitution du 4 octobre 1958, art. 8, 11, 12, 16, 18, 19, 54, 56, 61, en vigueur, lus sur "
                      "Légifrance {lu}",
@@ -530,18 +548,18 @@ TXT = {
                    "dans cet article ; ne dit rien des autres articles ni de la pratique. « Exigé avant » : proposition, "
                    "consultation ou acte d’un autre acteur ; « autre acteur » : institution, autorité ou corps électoral à "
                    "qui l’article attribue une intervention distincte après l’acte, même facultative ; les modalités "
-                   "matérielles d’exécution ne comptent pas. « Pouvoir partagé » : d’autres autorités, nommées par "
-                   "l’article, détiennent un pouvoir de même nature ; « autre cadre écrit » : limite de temps, d’objet ou "
+                   "matérielles d’exécution ne comptent pas. « Pouvoir de même nature détenu par d’autres » : d’autres "
+                   "autorités, nommées par l’article, détiennent un pouvoir de même nature, qu’elles exercent séparément ; « autre encadrement écrit » : limite de temps, d’objet ou "
                    "d’effet que l’article fixe à l’acte.",
            "note_m": "Case pleine : citation exacte de l’article ; case vide : rien dans cet article, ce qui ne dit rien "
-                     "des autres articles ni de la pratique. « Pouvoir partagé » : d’autres autorités ont un pouvoir de "
-                     "même nature. Définitions et citations : section « Comment le tableau est-il établi ? » de la page.",
+                     "des autres articles ni de la pratique. « Pouvoir de même nature détenu par d’autres » : d’autres "
+                     "autorités ont un pouvoir de même nature. Définitions et citations : section « Comment le tableau est-il établi ? » de la page.",
            "renvoi": "art. ", "plein": "présent", "vide": "absent"},
-    "en": {"titre": "The {n} provisions of article 19 of the French Constitution, act by act: what the text of each "
+    "en": {"titre": "The {n} provisions referred to in article 19 of the French Constitution, act by act: what the text of each "
                     "article requires beforehand, whom it brings in afterwards",
-           "t1": "Article 19 exempts {n} provisions from countersignature",
+           "t1": "Article 19 exempts from countersignature the acts of {n} provisions",
            "t2": "act by act, as divided by the author: what the text of each article requires or brings in",
-           "titre_m": "Article 19 exempts {n} provisions from countersignature: act by act, as divided by the author, "
+           "titre_m": "Article 19 exempts from countersignature the acts of {n} provisions: act by act, as divided by the author, "
                        "what each article says",
            "source": "Constitution of 4 October 1958, arts. 8, 11, 12, 16, 18, 19, 54, 56, 61 (Légifrance, read {lu}; "
                      "English translation: Conseil constitutionnel)",
@@ -549,12 +567,12 @@ TXT = {
                    "nothing in that article; says nothing of other articles or of practice. “Required before”: "
                    "recommendation, consultation or act of another actor; “another actor”: an institution, authority or "
                    "electorate to which the article assigns a distinct intervention after the act, even an optional "
-                   "one; practical arrangements for carrying out the act are not counted. “Shared power”: other "
-                   "authorities, named by the article, hold a power of the same kind; “other written limit”: a limit of time, "
+                   "one; practical arrangements for carrying out the act are not counted. “Power of the same kind held by others”: other "
+                   "authorities, named by the article, hold a power of the same kind, which they exercise separately; “other written limit”: a limit of time, "
                    "subject or effect that the article places on the act.",
            "note_m": "Filled cell: exact quotation of the article; empty cell: nothing in that article, which says "
-                     "nothing of other articles or of practice. “Shared power”: other authorities hold a power of the "
-                     "same kind. Definitions and quotations: section “How is the table established?” on the page.",
+                     "nothing of other articles or of practice. “Power of the same kind held by others”: other authorities "
+                     "hold a power of the same kind. Definitions and quotations: section “How is the table established?” on the page.",
            "renvoi": "art. ", "plein": "present", "vide": "absent"},
 }
 
@@ -580,11 +598,11 @@ def lignes_de(inv: list[dict], base: dict, lang: str) -> list[dict]:
 
 def desc_figure(r: dict, A: dict, lang: str) -> str:
     if lang == "fr":
-        return ("Matrice de %s actes, selon le découpage de l'auteur, répartis entre les %s dispositions de l'article 19, et quatre colonnes. Une case pleine "
+        return ("Matrice de %s actes, selon le découpage de l'auteur, répartis entre les %s dispositions visées par l'article 19, et quatre colonnes. Une case pleine "
                 "signifie que l'article lui-même contient une citation exacte de l'élément. %s actes n'y ont ni "
                 "élément exigé avant l'acte ni autre acteur pour la suite : %s."
                 % (A["n_actes"], A["n_renvois"], A["n_seuls_acte_maj"], A["seuls_acte_liste"]))
-    return ("Matrix of %s acts, as divided by the author, spread over the %s provisions of article 19, and four columns. A filled cell means that "
+    return ("Matrix of %s acts, as divided by the author, spread over the %s provisions referred to in article 19, and four columns. A filled cell means that "
             "the article itself contains an exact quotation of the element. %s acts have neither an element required "
             "before the act nor another actor afterwards: %s."
             % (A["n_actes"], A["n_renvois"], A["n_seuls_acte_maj"], A["seuls_acte_liste"]))
@@ -673,7 +691,10 @@ def figure_m(r: dict, base: dict, A: dict, lang: str, svg_d: str) -> str:
                 e.append('<circle cx="7" cy="%.1f" r="6" fill="%s"/>' % (y - 4.5, BLEU))
             else:
                 e.append('<circle cx="7" cy="%.1f" r="5.5" fill="none" stroke="%s" stroke-width="1.5"/>' % (y - 4.5, VIDE))
-            e.append(txt(20, y, COURTS[lang][k], pied_figure.POLICE_M, INK if plein else MUTED))
+            ls = pied_figure.coupe(COURTS[lang][k], 34)
+            for j, l in enumerate(ls):
+                e.append(txt(20, y + 17 * j, l, pied_figure.POLICE_M, INK if plein else MUTED))
+            y += 17 * (len(ls) - 1)
     return pied_figure.pied_mobile(e, y + 14, [(T["source"], INK2, "pied-source"), (T["note_m"], INK2, "pied-note"),
                                                (LICENCE_M[lang], MUTED, "pied-licence")], GRID)
 
@@ -1042,6 +1063,13 @@ def _main() -> int:
             if hc:
                 log("ALERTE estimation hors cadre (%s) : %s" % (nom, " | ".join(hc[:3])))
     gardes.append(garde_motif(base, base["_en"], pages, [html.unescape(re.sub(r"<[^>]+>", " ", s)) for s in svgs.values()]))
+    gardes.append(garde_alt(pages, A))
+    try:  # témoin de G-alt : un compte altéré dans le texte alternatif doit être arrêté
+        garde_alt({"fr": pages["fr"].replace("Trois actes seulement", "Quatre actes seulement", 1), "en": pages["en"]}, A)
+    except Arret:
+        log("autotest : la mutation a mordu : G-alt, compte altere dans le texte alternatif")
+    else:
+        raise Arret("autotest : G-alt n'a pas mordu sur un compte altere")
     fiches_fig = fiches_figures(svgs, A)
     gardes.append(garde_prose_figure([html.unescape(re.sub(r"<[^>]+>", " ", s)) for s in svgs.values()]
                                      + [f["montre"] for l in fiches_fig.values() for f in l]))

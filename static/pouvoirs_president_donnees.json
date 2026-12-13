@@ -38,6 +38,7 @@
   "G8 : 2 paragraphe(s) donnent le compte par renvoi, tous dans le repli de methode, avec son denominateur et le compte par acte ; chapo et description par jeton",
   "C1-C4 : 76 scrutins lus (registres AN XIV a XVII, empreintes) ; motions {14: 4, 15: 5, 16: 34, 17: 25} ; adoptees XIV-XVI 0, XVII 1 ; temoin des dossiers (motions adoptees apres un engagement) concordant ; declaration desapprouvee XVII 1",
   "G5 : aucun motif « sans tiers » dans 731 textes (pages, bases, figures)",
+  "G-alt : texte alternatif de la matrice = comptes et liste du generateur, FR et EN",
   "G8 figure : aucun compte par disposition dans 6 textes de figure",
   "parite telephone : 4 figures, cases identiques au bureau, police >= 13.5"
  ],
@@ -543,7 +544,7 @@
      "cite": "La procédure prévue au dernier alinéa de l'article 13 est applicable à ces nominations.",
      "temporalite": "avant",
      "facultatif": false,
-     "justification": "Avis public des commissions compétentes, qui précède la nomination et peut l'empêcher aux trois cinquièmes (art. 13) : d'où son rang avant l'acte."
+     "justification": "Avis public des commissions compétentes, qui précède la nomination et peut l'empêcher si les votes négatifs, additionnés dans les deux commissions, atteignent trois cinquièmes des suffrages exprimés (art. 13) : d'où son rang avant l'acte."
     }
    ],
    "autre_autorite": null,
@@ -553,7 +554,7 @@
      "cite": "trois par le président de l'Assemblée nationale, trois par le président du Sénat",
      "temporalite": "permanent",
      "facultatif": false,
-     "justification": "Deux autres autorités nomment chacune trois membres."
+     "justification": "Deux autres autorités nomment chacune trois membres ; la procédure de l'article 13 vaut aussi pour leurs nominations, mais devant la seule commission compétente de leur assemblée (art. 56)."
     }
    ],
    "limite": [

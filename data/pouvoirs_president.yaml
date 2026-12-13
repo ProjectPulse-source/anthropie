@@ -272,11 +272,11 @@ inventaire_19:
     acte: {art: "56", cite: "Trois des membres sont nommés par le Président de la République"}
     condition:
       - {art: "56", cite: "La procédure prévue au dernier alinéa de l'article 13 est applicable à ces nominations.", temporalite: avant, facultatif: false,
-         justification: "Avis public des commissions compétentes, qui précède la nomination et peut l'empêcher aux trois cinquièmes (art. 13) : d'où son rang avant l'acte."}
+         justification: "Avis public des commissions compétentes, qui précède la nomination et peut l'empêcher si les votes négatifs, additionnés dans les deux commissions, atteignent trois cinquièmes des suffrages exprimés (art. 13) : d'où son rang avant l'acte."}
     autre_autorite: null
     partage:
       - {art: "56", cite: "trois par le président de l'Assemblée nationale, trois par le président du Sénat", temporalite: permanent, facultatif: false,
-         justification: "Deux autres autorités nomment chacune trois membres."}
+         justification: "Deux autres autorités nomment chacune trois membres ; la procédure de l'article 13 vaut aussi pour leurs nominations, mais devant la seule commission compétente de leur assemblée (art. 56)."}
     limite:
       - {art: "56", cite: "dont le mandat dure neuf ans et n'est pas renouvelable", temporalite: permanent, facultatif: false,
          justification: "Durée et non-renouvellement du mandat."}
@@ -422,7 +422,7 @@ pouvoirs:
     bref: "Le président de la République nomme trois des neuf membres, mais les commissions des deux assemblées peuvent l'empêcher si leurs votes négatifs, additionnés, atteignent trois cinquièmes des suffrages exprimés. Il désigne aussi le président du Conseil, sans avis préalable, mais parmi les membres du Conseil."
     pouvoir: "Nommer trois membres du Conseil constitutionnel, désigner son président"
     articles: ["56", "13", "19", "ord58-1067-1"]
-    decide: "Deux actes distincts. Le président nomme trois des neuf membres ; trois autres sont nommés par le président de l'Assemblée nationale, trois par le président du Sénat. Il désigne aussi le président du Conseil : « Le Président est nommé par le Président de la République. »"
+    decide: "Deux actes distincts. Le président nomme trois des neuf membres ; trois autres sont nommés par le président de l'Assemblée nationale, trois par le président du Sénat ; la procédure de l'article 13 vaut aussi pour ces six nominations, mais devant la seule commission compétente de l'assemblée concernée. Il désigne aussi le président du Conseil : « Le Président est nommé par le Président de la République. »"
     condition: "Pour les trois membres, avant la nomination, « la procédure prévue au dernier alinéa de l'article 13 est applicable à ces nominations » : avis public de la commission compétente de chaque assemblée, et nomination impossible « lorsque l'addition des votes négatifs dans chaque commission représente au moins trois cinquièmes des suffrages exprimés au sein des deux commissions » (art. 13). Pour la désignation du président du Conseil, l'article 56 ne prévoit aucun avis."
     tiers: "Après la nomination, l'article 56 ne fait intervenir aucun autre acteur. Le mandat des membres « dure neuf ans et n'est pas renouvelable » ; le président du Conseil « a voix prépondérante en cas de partage »."
     portee_texte: "Le choix appartient au président de la République ; pour les membres, une opposition qualifiée des deux commissions peut l'empêcher."
