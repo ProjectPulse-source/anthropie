@@ -35,6 +35,8 @@ scrutin (sept saisines, une conforme, 23,2 % des soutiens requis). — Lignes qu
 proclamations, décisions RIP et motifs exacts) et § 8 (fraîcheur au 17/11/2026 : aucune décision, aucun scrutin, aucun dépôt
 depuis le 05/10).
 
+Relecture du 12/12/2026 (lot promesses-c) : registre inchangé au 11/12/2026 (`_R1`, § 9 ; incréments CONSTIT du 23/11 et du 11/12 rejoués par la session) ; pratique de l'article 89 (fiche n° 55 de l'Assemblée, `_R1`, § 7) et objets des scrutins (`_R1`, § 7, point 1) ajoutés.
+
 ### Mécanisme explicatif
 
 Chaque voie fait intervenir d'autres acteurs avant le président (proposition, vote identique, motion) ou après lui (électeurs,
@@ -59,6 +61,14 @@ l'ériger en explication.
 Lecture des textes et des décisions citées, sans doctrine ni consultation juridique ; registre arrêté au 05/10/2026 ; la
 proclamation dit combien de oui et de non, pas pourquoi ; la page ne compare pas le contenu du traité de Lisbonne à celui du
 texte rejeté en 2005.
+
+### Objection la plus forte
+
+Le titre demande si le président « peut » ; la page établit qu'il ne peut pas seul : un lecteur pressé lirait « non ». Test : chapô et encadré qui répondent « non, pas de sa seule initiative » puis disent les trois voies. Sort : la réponse est précisée, non renversée. Qu'affirmons-nous de trop ? La réserve de la dissolution donnée comme « jugée », sans bornes (corrigé) ; « les corrections » de Zenodo (corrigé). Que savons-nous que nous n'avons pas encore dit ? Les objets des scrutins, la pratique du Congrès, l'examen qui écarte le référendum, l'intérim : dits.
+
+### Formats relus isolément
+
+Chapô ; encadré d'ouverture (corrigé le 12/12 : « toutes les révisions faites selon l'article 89 sauf une ») ; une seule étiquette « Le résultat en une phrase » ; réponses de FAQ ; bloc à réutiliser ; textes des figures ; carte de partage : relus seuls le 12/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -98,3 +108,4 @@ route GEO à la mise en ligne.
 - Recette 320-1 440 px : faite (débordement 0) ; figures et lectures côte à côte mesurées.
 - Juge interne à l'aveugle, contre-expertise de la page : voir `LOT.md` du lot.
 - Relecture phrase à phrase, instantané, accord de l'auteur : à la publication.
+- Lot promesses-c (12/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-c\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.

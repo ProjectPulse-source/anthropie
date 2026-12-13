@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 562" role="img" font-variant-numeric="tabular-nums" aria-labelledby="rpm-t rpm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 596" role="img" font-variant-numeric="tabular-nums" aria-labelledby="rpm-t rpm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <title id="rpm-t">The shared-initiative referendum, 2015-2026</title><desc id="rpm-d">Referrals to the Conseil constitutionnel: 7; meeting the statutory conditions: 1; support of one tenth of registered voters reached: 0; put to a referendum: 0. The bill that met the conditions collected 1,093,030 signatures of support for 4,717,396 required, 23.2% of the threshold.</desc>
-<rect width="300" height="562" fill="#ffffff"/>
+<rect width="300" height="596" fill="#ffffff"/>
 <text x="0.0" y="20.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">The shared-initiative</text>
 <text x="0.0" y="42.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">referendum, 2015-2026</text>
 <text x="0.0" y="82.0" font-size="13.5" fill="#52514e" text-anchor="start">Referrals</text>
@@ -26,10 +26,12 @@
 <line x1="0" y1="404.0" x2="300" y2="404.0" stroke="#e1e0d9"/>
 <text class="pied-source" x="0" y="425.0" font-size="13.5" fill="#52514e">Conseil constitutionnel, 'RIP'</text>
 <text class="pied-source" x="0" y="442.0" font-size="13.5" fill="#52514e">decisions (DILA CONSTIT database, as</text>
-<text class="pied-source" x="0" y="459.0" font-size="13.5" fill="#52514e">at 5 Oct. 2026); Constitution, art. 11</text>
-<text class="pied-note" x="0" y="480.0" font-size="13.5" fill="#52514e">Three other bills tabled 'under</text>
-<text class="pied-note" x="0" y="497.0" font-size="13.5" fill="#52514e">article 11' (Senate, National</text>
-<text class="pied-note" x="0" y="514.0" font-size="13.5" fill="#52514e">Assembly) gave rise to no decision.</text>
-<text class="pied-licence" x="0" y="535.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="552.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+<text class="pied-source" x="0" y="459.0" font-size="13.5" fill="#52514e">at 11 Dec. 2026); Constitution,</text>
+<text class="pied-source" x="0" y="476.0" font-size="13.5" fill="#52514e">art. 11</text>
+<text class="pied-note" x="0" y="497.0" font-size="13.5" fill="#52514e">Three other bills tabled 'under</text>
+<text class="pied-note" x="0" y="514.0" font-size="13.5" fill="#52514e">article 11' (Senate, National</text>
+<text class="pied-note" x="0" y="531.0" font-size="13.5" fill="#52514e">Assembly) gave rise to no decision in</text>
+<text class="pied-note" x="0" y="548.0" font-size="13.5" fill="#52514e">the register consulted.</text>
+<text class="pied-licence" x="0" y="569.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="586.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>

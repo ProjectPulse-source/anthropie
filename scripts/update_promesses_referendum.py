@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Prolongement « Référendum » du dossier Promesses : le registre des référendums nationaux et le référendum
-d'initiative partagée, arrêtés au 05/10/2026.
+d'initiative partagée, arrêtés au 11/12/2026 (05/10/2026 jusqu'au lot promesses-c).
 
 Protocole : D:/PRO/06_PROMOTION/RECHERCHE_DOSSIER_PROMESSES_2026-10-05/FICHES_PREUVE.md, « Prolongement R » (gelé au
 commit 324c9cd du dépôt D:/PRO) ; tests décisifs R-E1 et R-E2 (commit 368a020), décision de l'auteur du 06/10/2026 sur
@@ -11,7 +11,7 @@ ARBITRAGE_CE_RELECTURE_JURIDIQUE_PROMESSES_2026-10-12.md.
 Entrées (script LOCAL : les archives ne sont pas dans le dépôt du site ; il s'arrête si elles manquent ; aucune lecture
 en direct, aucune donnée nouvelle ne peut entrer en silence) :
   - stock CONSTIT de la DILA (décisions du Conseil constitutionnel), global du 13/07/2025 et incréments jusqu'au
-    05/10/2026, extrait sous .../sondes/referendum/constit/ ;
+    11/12/2026 (lot promesses-c ; 05/10/2026 auparavant), extrait sous .../sondes/referendum/constit/ ;
   - articles de la Constitution, de l'ordonnance n° 58-1067, de la loi organique n° 2013-1114 et du code civil archivés
     par le serveur `sources` (API Légifrance, D:/PRO/02_FABRIQUE/sources/archive) ;
   - pièces hors Légifrance archivées le 12/10/2026 avec leur empreinte (REFONTE_PILOTE/REFERENDUM/sources_phase_b/,
@@ -79,7 +79,11 @@ import langue_generee as lg  # noqa: E402  -- nombres et lettres (organe commun)
 import temoin_parite  # noqa: E402  -- témoin positif de la parité téléphone (organe commun)
 import pied_figure  # noqa: E402  -- pied commun des figures détaillées
 
-ARRETE = "2026-10-05"
+ARRETE = "2026-12-11"  # dernier incrément CONSTIT lu (lot promesses-c, 12/12/2026 ; registre inchangé depuis le 05/10/2026)
+_aa, _am, _aj = map(int, ARRETE.split("-"))
+ARRETE_FR = "%02d/%02d/%d" % (_aj, _am, _aa)
+ARRETE_EN = "%d %s %d" % (_aj, ("Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.",
+                                "Dec.")[_am - 1], _aa)
 PAGE_URL = "stephane-lalut.com/un-president-peut-il-recourir-au-referendum/"
 PAGE_URL_EN = "stephane-lalut.com/en/can-the-french-president-call-a-referendum/"
 OUT_DATA = ROOT / "data" / "promesses_referendum.json"
@@ -596,7 +600,7 @@ MOTIFS = {
                ("m23_9", 9, "le législateur peut toujours modifier, compléter ou abroger des dispositions législatives antérieures, qu'elles résultent d'une loi votée par le Parlement ou d'une loi adoptée par voie de référendum",
                 "the legislature may always amend, supplement or repeal earlier legislative provisions, whether they result from an act passed by Parliament or from an act adopted by referendum"),
                ("m23_10", 10, "elle ne porte pas, au sens de l'article 11 de la Constitution, sur une « réforme » relative à la politique sociale",
-                "it does not relate, within the meaning of Article 11 of the Constitution, to a \"reform\" concerning social policy")],
+                "it does not relate, within the meaning of Article 11 of the Constitution, to a ‘reform’ concerning social policy")],
     "2023-5": [("m235_8", 8, "l'interdiction de fixer l'âge légal de départ à la retraite au-delà de soixante-deux ans n'emporte donc pas de changement de l'état du droit",
                 "the prohibition on setting the legal retirement age above sixty-two therefore does not change the state of the law"),
                ("m235_10", 10, "Elle a ainsi pour seul effet d'abonder le budget d'une branche de la sécurité sociale",
@@ -616,7 +620,7 @@ MOTIFS = {
                 "it relates neither to the social policy of the nation and the public services contributing to it, nor to any of the other subjects listed in the first paragraph of Article 11 of the Constitution"),
                ("m26_11", 11, "n'emporte pas de changement de l'état du droit", "does not change the state of the law"),
                ("m26_13", 13, "la proposition de loi ne porte pas non plus sur une « réforme » au sens de l'article 11 de la Constitution",
-                "nor does the bill relate to a \"reform\" within the meaning of Article 11 of the Constitution")],
+                "nor does the bill relate to a ‘reform’ within the meaning of Article 11 of the Constitution")],
 }
 CONDITION = {"2": ("2° de l'art. 45-2, objet de l'article 11", "art. 45-2, 2°: subject of article 11"),
              "3": ("3° de l'art. 45-2, disposition contraire à la Constitution", "art. 45-2, 3°: provision contrary to the Constitution")}
@@ -819,14 +823,14 @@ def liste_oui(R, lang) -> str:
 T = {
     "fr": {"t1": "Les référendums nationaux depuis 1958", "s1": "date du scrutin et part des « oui » parmi les suffrages exprimés, état au {arrete}",
            "d1": "Frise de 1958 à 2026 portant {N} référendums nationaux : {A} adoptés et {R} rejetés (1969 et 2005) ; aucun scrutin depuis le {dernier}. Part des oui parmi les exprimés : {liste}.",
-           "src1": "Conseil constitutionnel, proclamations des résultats (stock CONSTIT de la DILA, arrêté au 05/10/2026) ; Journal officiel",
+           "src1": "Conseil constitutionnel, proclamations des résultats (stock CONSTIT de la DILA, arrêté au " + ARRETE_FR + ") ; Journal officiel",
            "note1": "Référendums nationaux des art. 11 et 89 seulement (aucun n'a eu lieu au titre de l'art. 88-5) ; hors scrutin du 28/09/1958 et consultations locales.",
            "adopte": "adopté", "rejete": "rejeté", "aucun": "aucun référendum depuis {annees_depuis} ans",
            "moitie": "50 % des exprimés",
            "t2": "Le référendum d'initiative partagée, de 2015 au {arrete}", "s2": "propositions de loi soumises au Conseil constitutionnel, et ce qu'elles sont devenues",
            "d2": "Saisines du Conseil constitutionnel : {S_chiffre} ; jugées conformes : {C_chiffre} ; soutien d'un dixième des inscrits réuni : 0 ; soumises au référendum : 0. La proposition conforme a recueilli {soutiens} soutiens pour {seuil} requis, soit {part_seuil} % du seuil.",
-           "src2": "Conseil constitutionnel, décisions « RIP » (stock CONSTIT, arrêté au 05/10/2026) ; Constitution, art. 11",
-           "note2": "{depots_maj} autres propositions déposées « en application de l'article 11 » (Sénat, Assemblée) n'ont fait l'objet d'aucune décision.",
+           "src2": "Conseil constitutionnel, décisions « RIP » (stock CONSTIT, arrêté au " + ARRETE_FR + ") ; Constitution, art. 11",
+           "note2": "{depots_maj} autres propositions déposées « en application de l'article 11 » (Sénat, Assemblée) n'ont fait l'objet d'aucune décision dans le registre consulté.",
            "e1": "Saisines du Conseil", "e2": "Jugées conformes", "e3": "Soutien d'un dixième des inscrits réuni", "e4": "Soumises au référendum",
            "sout": "Soutiens recueillis : {soutiens}", "seuil": "Seuil : {seuil} (un dixième des inscrits)",
            "part": "{part_seuil} % du seuil",
@@ -834,14 +838,14 @@ T = {
            "t2m": "Le référendum d'initiative partagée, 2015-{an_arrete}", "dernier_m": "Aucun scrutin depuis le {dernier}"},
     "en": {"t1": "National referendums in France since 1958", "s1": "date of the vote and share of 'yes' among valid votes, as at {arrete}",
            "d1": "Timeline from 1958 to 2026 with {N} national referendums: {A} adopted and {R} rejected (1969 and 2005); no vote since {dernier}. Share of yes votes among valid votes: {liste}.",
-           "src1": "Conseil constitutionnel, proclamations of results (DILA CONSTIT database, as at 5 Oct. 2026); Journal officiel",
+           "src1": "Conseil constitutionnel, proclamations of results (DILA CONSTIT database, as at " + ARRETE_EN + "); Journal officiel",
            "note1": "National referendums under articles 11 and 89 only (none was held under article 88-5); excludes the vote of 28 Sept. 1958 and local consultations.",
            "adopte": "adopted", "rejete": "rejected", "aucun": "no referendum for {annees_depuis} years",
            "moitie": "50% of valid votes",
            "t2": "The shared-initiative referendum, 2015 to {arrete}", "s2": "Private Members' Bills referred to the Conseil constitutionnel, and what became of them",
            "d2": "Referrals to the Conseil constitutionnel: {S_chiffre}; meeting the statutory conditions: {C_chiffre}; support of one tenth of registered voters reached: 0; put to a referendum: 0. The bill that met the conditions collected {soutiens} signatures of support for {seuil} required, {part_seuil}% of the threshold.",
-           "src2": "Conseil constitutionnel, 'RIP' decisions (DILA CONSTIT database, as at 5 Oct. 2026); Constitution, art. 11",
-           "note2": "{depots_maj} other bills tabled 'under article 11' (Senate, National Assembly) gave rise to no decision.",
+           "src2": "Conseil constitutionnel, 'RIP' decisions (DILA CONSTIT database, as at " + ARRETE_EN + "); Constitution, art. 11",
+           "note2": "{depots_maj} other bills tabled 'under article 11' (Senate, National Assembly) gave rise to no decision in the register consulted.",
            "e1": "Referrals", "e2": "Met the statutory conditions", "e3": "Backed by one tenth of registered voters", "e4": "Put to a referendum",
            "sout": "Signatures collected: {soutiens}", "seuil": "Threshold: {seuil} (one tenth of registered voters)",
            "part": "{part_seuil}% of the threshold",
