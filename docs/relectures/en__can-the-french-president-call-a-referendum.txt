@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte 1b252d5b6fc8b918 (544 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte af6e093fbd81445a (545 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the French president call a referendum?
 By Stéphane Lalut, economist and independent researcher.
@@ -7,11 +7,11 @@ From 4 October 1958 to 11 December 2026, nine national referendums were held, th
 Since 2015, members of Parliament backed by voters have also been able to initiate a procedure, the shared initiative, that may lead to a referendum: as of 11 December 2026, of seven bills examined by the Conseil constitutionnel (Constitutional Council), one met the conditions and could gather support; none has led to a vote.
 Page updated 13 December 2026
 Presidential promises
-How to read this answer
+Whom does the president need in order to put a text to a referendum?
 To put a text to a referendum, the president never acts on his initiative alone: he needs a recommendation from the Government or from both Houses (article 11), or a vote of the two Houses in identical terms (article 89).
 In the two other cases, the French text is worded in the indicative: the president puts to a referendum a shared-initiative bill, tabled by members of Parliament and backed by voters, that at least one of the two Houses has not considered within the time limit (article 11; see below), which this page reads as an obligation; for the accession of a State to the European Union, the referendum is the rule, unless Parliament authorises the Congress route and the president chooses it (article 88-5).
 Nor does he freely choose the subject, which article 11 defines.
-And the referendum is not the only route for an amendment to the Constitution: every amendment made under article 89 but one went through Congress.
+And the referendum is not the only route for an amendment to the Constitution: a Government Bill may instead be submitted by the president to Congress, the route taken by every amendment made under article 89 but one.
 Direct access: the three routes · the nine votes · the shared initiative · judging a referendum promise
 ↓ Charts, data and citations to reuseReuse this page
 Promising to put a reform to the voters means promising to use a route other than a parliamentary vote alone.
@@ -330,24 +330,25 @@ Passed by the Assembly on 16 March 2021, amended by the Senate on 10 May 2021, p
 The two Houses therefore never passed it in identical terms, which article 89 requires before any referendum.
 This case shows a condition of article 89 that was not met; it does not explain why no referendum has been held since 2005.
 Tested against the research literature: why so few referendums
-Measured here.
+What we observe.
 The register of referendums proclaimed by the Conseil constitutionnel and its decisions on the shared initiative.
 Not measured: why no referendum has been held since 2005.
-Consistent with.
+What other studies add.
 The risk that a referendum becomes a vote on whoever calls it: in 1992, the vote on the Maastricht Treaty closely tracked voters’ judgement of François Mitterrand (Franklin, van der Eijk and Marsh, 1995, a simple association, without controlling for other factors).
-In 2005, writes the political scientist Laurence Morel, choosing a referendum was the riskiest option “whereas the parliamentary route was unobstructed” (our translation).
+About the 2005 referendum, announced by Jacques Chirac on 14 July 2004, the political scientist Pierre Martin notes a paradox: “from the sole standpoint of ratification, choosing a referendum was the riskiest option, whereas the parliamentary route was unobstructed”; he explains it as a domestic political operation (restoring the president’s legitimacy, dividing the left-wing opposition, among other aims).
+Laurence Morel, on the contrary, sees in it a new use, the “politically mandatory” referendum, which forces itself on whoever calls it “as a necessity that is hard to avoid” (our translations).
 For the shared initiative, the Senate’s Law Committee called the label “popular-initiative referendum” “misleading” (report No.
 373, 2013, our translation), and the Conseil constitutionnel wrote in 2020 that the procedure remained “dissuasive and hard to follow” for the citizens asked to support a bill (decision No.
 2019-1-9 RIP, our translation).
-Challenged by.
-The reading that would make every vote a vote on the president: in 2005, the survey by CEVIPOF, the Sciences Po centre for political research, puts first “social fears and the rejection of the European project”, the executive’s unpopularity adding to them only “at the margin” (Brouard and Sauger, 2005, our translation).
+What weakens this reading.
+A referendum does not always come down to a vote on whoever calls it: in 2005, the two surveys by CEVIPOF, the Sciences Po centre for political research, which cover voting intentions collected before the vote, put first “social fears and the rejection of the European project”, the executive’s unpopularity adding to them only “at the margin” (Brouard and Sauger, 2005, our translation).
 And the Congress alternative does not on its own explain the absence of referendums since 2005: it existed before, and only one amendment made under article 89 went through a referendum, in 2000 (National Assembly).
-Not established.
+What remains open.
 No study we read examines why the presidents elected since 2007 have not called a referendum; no quantitative study we read covers the 1969 vote; how often France votes, compared with other European democracies, remains to be established from a reliable source.
 References read
 Franklin, M.
-N., van der Eijk, C. and Marsh, M., “Referendum Outcomes and Trust in Government: Public Support for Europe in the Wake of Maastricht”, West European Politics, 18(3), 1995.
-Morel, L., “Les usages du référendum sous la Cinquième République: un Président en perte d’initiative”, and Brouard, S. and Sauger, N., “Comprendre la victoire du ‘Non’”, in A.
+N., van der Eijk, C. and Marsh, M., “Referendum Outcomes and Trust in Government: Public Support for Europe in the Wake of Maastricht”, West European Politics, 18(3), 1995 (read in the author’s version).
+Morel, L., “Les usages du référendum sous la Cinquième République: un Président en perte d’initiative”, Martin, P., “Le choix de Chirac ou Pourquoi Jacques Chirac a-t-il choisi la voie référendaire pour la ratification du Traité constitutionnel ?”, and Brouard, S. and Sauger, N., “Comprendre la victoire du ‘Non’”, in A.
 Laurent and N.
 Sauger (eds), Le référendum de ratification du Traité constitutionnel européen du 29 mai 2005, Cahiers du CEVIPOF, no.
 42, 2005.
