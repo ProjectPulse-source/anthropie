@@ -36,6 +36,8 @@ adresser un message au Parlement, désigner le président du Conseil constitutio
 contresignés. — Ligne qui la porte : relecture `_R1a`, § 1 bis (recompte acte par acte à la source, le 17/11/2026 : 3 sur
 12, 2 sur 8 par disposition) et `_R1b`, § 2 (53 citations exactes, 35 textes inchangés depuis leur lecture).
 
+Relecture du 12/12/2026 (lot promesses-c) : recompte confirmé à la source (`_R1b`, § 9 : 12 actes, 9 encadrés, 3 retenus ; `_R1a`, § 1 bis) ; 37 textes relus par l'API le 12/12, identiques. La configuration sans majorité, que la page n'envisageait pas, est établie par le registre des scrutins de l'Assemblée (`_R1a`, § 7, point 2 ; tableau généré, gardes C1 à C4).
+
 ### Mécanisme explicatif
 
 Le contreseing partage la responsabilité d'un acte entre le président et le Gouvernement. L'article 19 en dispense certains
@@ -62,6 +64,14 @@ renvois relue dans l'article 19 : un acte oublié ou ajouté arrête le généra
 Lecture documentaire, sans certification juridique ; le découpage en douze actes est celui de la page (un autre, qui
 compterait à part le message de l'article 16 ou la promulgation de l'article 11, changerait le nombre d'actes) ; les comptes
 ne mesurent ni l'autonomie du président ni la pratique ; intervenir ne veut pas toujours dire empêcher.
+
+### Objection la plus forte
+
+La dissolution et l'article 16 se décident en pratique par le président seul : compter la consultation comme une intervention sous-estimerait son pouvoir. Test : la page lit la lettre et dit les deux sens (une consultation n'empêche pas ; une proposition, l'avis des commissions aux trois cinquièmes, la démission du Premier ministre peuvent empêcher), encadré d'ouverture. Sort : l'objection borne la portée du compte, elle ne le renverse pas ; la conclusion reste. Qu'affirmons-nous de trop ? Les P2 de `_R1a` et `_R1b` (corrigés). Que savons-nous que nous n'avons pas encore dit ? La configuration sans majorité, la promulgation contresignée, le seul « seul » de la Constitution (art. 29), l'art. 49, al. 3 au-delà des lois de finances : dits.
+
+### Formats relus isolément
+
+Chapô (réponse établie, comptes en jetons) ; encadré d'ouverture (les deux sens d'« intervenir », la majorité) ; résultat en une phrase de la matrice ; tableau des motions (source et règle de majorité sous le tableau) ; réponses de FAQ, dont la nouvelle sur le Gouvernement sans majorité ; bloc à réutiliser (« selon le découpage de la page ») ; textes des figures et cartes de partage : relus seuls le 12/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -107,3 +117,4 @@ mise en ligne de la version reprise.
 - Relecture phrase à phrase FR et EN, instantané de relecture : à la publication.
 - Contre-expertise de la page : paquet externe du lot (à envoyer par l'auteur).
 - Accord de l'auteur : non fait (préparation de nuit).
+- Lot promesses-c (12/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-c\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.

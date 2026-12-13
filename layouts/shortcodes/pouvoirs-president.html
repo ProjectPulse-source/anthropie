@@ -74,8 +74,8 @@
 {{- /* Inventaire de l'article 19, acte par acte : chaque citation que le générateur a retrouvée mot pour mot dans le
        texte archivé (scripts/update_pouvoirs_president.py, garde G2 ; G2-EN), sa justification (G6), et la raison de
        chaque case vide décisive. */ -}}
-{{- $libs := dict "acte" "Acte" "condition" "Exigé avant l'acte" "autre_autorite" "Autre acteur pour la suite" "partage" "Pouvoir de même nature ailleurs" "limite" "Autre encadrement écrit" -}}
-{{- if $en -}}{{- $libs = dict "acte" "Act" "condition" "Required before the act" "autre_autorite" "Another actor afterwards" "partage" "Power of the same kind elsewhere" "limite" "Other written limit" -}}{{- end -}}
+{{- $libs := dict "acte" "Acte" "condition" "Exigé avant l'acte" "autre_autorite" "Autre acteur pour la suite" "partage" "Pouvoir de même nature détenu par d'autres" "limite" "Autre encadrement écrit" -}}
+{{- if $en -}}{{- $libs = dict "acte" "Act" "condition" "Required before the act" "autre_autorite" "Another actor afterwards" "partage" "Power of the same kind held by others" "limite" "Other written limit" -}}{{- end -}}
 {{- if not $d.inventaire_19 -}}{{ errorf "pouvoirs-president: inventaire_19 absent (%s)" .Page.File.Path }}{{- end -}}
 <div class="table-scroll">
 <table class="pouvoirs-table pouvoirs-citations">

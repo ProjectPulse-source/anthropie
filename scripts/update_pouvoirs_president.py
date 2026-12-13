@@ -82,6 +82,27 @@ OUT_CSV = ROOT / "static" / "pouvoirs_president_donnees.csv"
 OUT_FIGURES = ROOT / "data" / "figures_pouvoirs.json"
 OUT_IMG = ROOT / "static" / "img"
 FIG = "pouvoirs-article19"
+# Lot promesses-c (12/12/2026) : registres des scrutins publics de l'Assemblée (open data), archivés avec leurs empreintes ;
+# section « Qui détermine la politique de la Nation ? », tableau des motions de censure et des déclarations de politique
+# générale (art. 49, al. 1) par législature, les XIVe et XVe servant de témoin. Gardes C1 à C4.
+SCRUTINS = ROOT.parents[1] / "06_PROMOTION" / "RECHERCHE_DOSSIER_PROMESSES_2026-10-05" / "sondes" / "decider" / "scrutins_AN_20261212"
+SCRUTINS_RELEVE = "2026-12-12"
+SCRUTINS_SHA = {14: "01aeaa3426844b32898492cc54b36aa1d2aabeeddbd94939132af41798e1cd16",
+                15: "ca00f314b6957c9b0f32951a79d393f35a6cfd9f09626a11730984c94985084b",
+                16: "adc5e57d3ad5904fd11e176b531b3d525d4ecfdf78db9587f93a14452601126b",
+                17: "4f551a409446ad272bd348dc68c58f34a0f2ebb93e8d437712cd8972a3a2375e"}
+SCRUTINS14_COMPL = SCRUTINS.parent / "scrutins_AN14_complement_20261212.csv"  # nos 1355-1380, absents du fichier ouvert
+SCRUTINS14_COMPL_SHA = "cfa9cf8591555ec13d2ebc661a0185a1ad2ce4b06195d9c6f39df7c2aa715b89"
+# C1 bis : une législature close doit être couverte jusqu'à sa fin de séances (le fichier ouvert de la XIVe s'arrêtait
+# au 24/11/2016). Fins : derniers travaux en séance avant les élections (fin février 2017 et 2022) ; dissolution (9/6/2024).
+FIN_SEANCES = {14: "2017-02-01", 15: "2022-02-01", 16: "2024-06-01"}
+# Numéros absents chez le producteur lui-même (pages /dyn/15/scrutins/3781 et 3782 : 404 le 12/12/2026), entre le
+# 25 et le 26/05/2021 : ni motion de censure ni déclaration ces jours-là.
+TROUS_DECLARES = {15: {3781, 3782}}
+COUV = {}
+E3_ADOPTER = ROOT / "scripts" / "sources_adopter" / "e3_engagements.csv"  # témoin C3 (autre extraction du même producteur)
+MOIS_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+MOIS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 PAGE_URL = "stephane-lalut.com/pouvoirs-du-president-de-la-republique/"
 PAGE_URL_EN = "stephane-lalut.com/en/what-can-the-french-president-decide-alone/"
 LEGIFRANCE = "https://www.legifrance.gouv.fr/loda/article_lc/"
@@ -469,15 +490,19 @@ def affichage(r: dict, base: dict, lang: str) -> dict:
         **{k: v[1 if lang == "fr" else 2] for k, v in PROSE.items()},
     }
     if lang == "fr":
-        d["releve_le"] = "%s (textes lus sur Légifrance du %s au %s)" % (
-            date.fromisoformat(r["releve_le"]).strftime("%d/%m/%Y"),
-            date.fromisoformat(r["lu_min"]).strftime("%d/%m/%Y"), date.fromisoformat(r["releve_le"]).strftime("%d/%m/%Y"))
+        if r["lu_min"] == r["releve_le"]:  # lot promesses-c : tous les textes relus le même jour
+            d["releve_le"] = "%s (textes lus sur Légifrance le %s)" % (date.fromisoformat(r["releve_le"]).strftime("%d/%m/%Y"),
+                                                                       date.fromisoformat(r["releve_le"]).strftime("%d/%m/%Y"))
+        else:
+            d["releve_le"] = "%s (textes lus sur Légifrance du %s au %s)" % (
+                date.fromisoformat(r["releve_le"]).strftime("%d/%m/%Y"),
+                date.fromisoformat(r["lu_min"]).strftime("%d/%m/%Y"), date.fromisoformat(r["releve_le"]).strftime("%d/%m/%Y"))
     else:
         f = "%#d %B %Y" if sys.platform == "win32" else "%-d %B %Y"
-        d["releve_le"] = ("%s (texts read on Légifrance from %s to %s; quoted in the English translation published by "
-                          "the Conseil constitutionnel)" % (date.fromisoformat(r["releve_le"]).strftime(f),
-                                                            date.fromisoformat(r["lu_min"]).strftime(f),
-                                                            date.fromisoformat(r["releve_le"]).strftime(f)))
+        lus_en = ("on %s" % date.fromisoformat(r["releve_le"]).strftime(f) if r["lu_min"] == r["releve_le"] else
+                  "from %s to %s" % (date.fromisoformat(r["lu_min"]).strftime(f), date.fromisoformat(r["releve_le"]).strftime(f)))
+        d["releve_le"] = ("%s (texts read on Légifrance %s; quoted in the English translation published by "
+                          "the Conseil constitutionnel)" % (date.fromisoformat(r["releve_le"]).strftime(f), lus_en))
     return d
 
 
@@ -674,14 +699,14 @@ def fiches_figures(svgs: dict, A: dict) -> dict:
         titre = html.unescape(re.search(r"<title[^>]*>(.*?)</title>", svg).group(1))
         a = A[lang]
         if lang == "fr":
-            montre = ("Les %s dispositions que l'article 19 dispense de contreseing contiennent %s actes. %s de ces actes font intervenir, dans leur "
+            montre = ("Les %s dispositions que l'article 19 dispense de contreseing contiennent, selon le découpage de la page, %s actes. %s de ces actes font intervenir, dans leur "
                       "propre article, un autre acteur avant ou après la décision du président. %s seulement n'y prévoient "
                       "ni proposition, consultation ou acte d'un autre acteur avant l'acte, ni intervention d'un autre "
                       "acteur pour la suite : %s. Ce compte décrit le texte de chaque article, non la pratique."
                       % (a["n_renvois"], a["n_actes"], a["n_encadres_acte"].capitalize(), a["n_seuls_acte_maj"],
                          a["seuls_acte_liste"]))
         else:
-            montre = ("The %s provisions that article 19 exempts from countersignature contain %s acts. %s of these acts bring in, in their own article, "
+            montre = ("The %s provisions that article 19 exempts from countersignature contain, as this page divides them, %s acts. %s of these acts bring in, in their own article, "
                       "another actor before or after the president's decision. Only %s provide there for neither a "
                       "recommendation, consultation or act of another actor before the act nor the intervention of "
                       "another actor afterwards: %s. This count describes the text of each article, not practice."
@@ -718,6 +743,172 @@ def csv_texte(r: dict, base: dict) -> str:
         w.writerow(["", "", "qui fixe les regles : " + c["objet"], "", "regle", "oui", c["art"], c["cite"], "", "", "",
                     "", a["legiarti"], a["lu_le"]])
     return buf.getvalue()
+
+
+def charger_scrutins() -> list[dict]:
+    """C1 : registres archivés, empreinte vérifiée ; motions de censure (art. 49, al. 2 et 3) et votes sur une déclaration de
+    politique générale ou un programme (art. 49, al. 1), une ligne par scrutin."""
+    import csv as _csv, hashlib, unicodedata, zipfile
+    sa = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower()
+    out = []
+    COUV.clear()
+    for leg, sha in SCRUTINS_SHA.items():
+        z = SCRUTINS / ("AN%d_scrutins.json.zip" % leg)
+        if not z.is_file() or hashlib.sha256(z.read_bytes()).hexdigest() != sha:
+            raise Arret("C1 : registre des scrutins AN%d absent ou empreinte differente de SCRUTINS_SHA (%s)" % (leg, z))
+        zz = zipfile.ZipFile(z)
+        noms = zz.namelist()
+        lot = (json.loads(zz.read(noms[0]))["scrutins"]["scrutin"] if len(noms) == 1
+               else [json.loads(zz.read(n))["scrutin"] for n in noms])
+        COUV[leg] = {int(o["numero"]): o["dateScrutin"][:10] for o in lot  # Assemblée seule : le fichier de la XVIe
+                     if str(o.get("uid", "")).startswith("VTANR")}      # porte aussi un scrutin du Congrès
+        for o in lot:
+            obj = ((o.get("objet") or {}).get("libelle") or "").strip()
+            low = sa(obj)  # sans accents : le scrutin n° 1 de la XVe est libellé « declaration de politique generale »
+            if low.startswith("la motion de censure"):
+                genre = "censure"
+            elif "declaration de politique generale" in low or "programme du gouvernement" in low:
+                genre = "confiance"
+            else:
+                continue
+            sy = o["syntheseVote"]
+            out.append({"leg": leg, "numero": int(o["numero"]), "date": o["dateScrutin"][:10], "genre": genre,
+                        "alinea3": "alinea 3" in low, "pour": int(sy["decompte"]["pour"]),
+                        "contre": int(sy["decompte"].get("contre") or 0), "requis": int(sy["nbrSuffragesRequis"]),
+                        "sort": ((o.get("sort") or {}).get("code") or "").strip(), "objet": obj})
+    if not SCRUTINS14_COMPL.is_file() or hashlib.sha256(SCRUTINS14_COMPL.read_bytes()).hexdigest() != SCRUTINS14_COMPL_SHA:
+        raise Arret("C1 : complement de la XIVe absent ou empreinte differente (%s)" % SCRUTINS14_COMPL)
+    with open(SCRUTINS14_COMPL, encoding="utf-8", newline="") as fh:
+        for r in _csv.DictReader(fh):
+            COUV[14][int(r["numero"])] = r["date"]
+            if r["genre"] != "autre":
+                out.append({"leg": 14, "numero": int(r["numero"]), "date": r["date"], "genre": r["genre"],
+                            "alinea3": "alinea 3" in sa(r["objet"]), "pour": int(r["pour"]), "contre": int(r["contre"]),
+                            "requis": int(r["requis"]), "sort": r["sort"], "objet": r["objet"]})
+    couverture(COUV)
+    return sorted(out, key=lambda x: (x["leg"], x["date"], x["numero"]))
+
+
+def couverture(couv: dict) -> None:
+    """C1 bis : numérotation continue depuis 1 ; une législature close couverte jusqu'à sa fin de séances."""
+    for leg, d in couv.items():
+        nums = sorted(d)
+        if nums[0] != 1 or nums[-1] != len(nums) + len(TROUS_DECLARES.get(leg, ())) or \
+                any(t in d for t in TROUS_DECLARES.get(leg, ())):
+            raise Arret("C1 bis : legislature %s : numerotation des scrutins discontinue (%d a %d, %d scrutins)"
+                        % (leg, nums[0], nums[-1], len(nums)))
+        if leg in FIN_SEANCES and d[nums[-1]] < FIN_SEANCES[leg]:
+            raise Arret("C1 bis : legislature %s : dernier scrutin le %s, avant la fin des seances (%s) : registre tronque"
+                        % (leg, d[nums[-1]], FIN_SEANCES[leg]))
+
+
+def calculer_censure(sc: list[dict], e3: list[dict]) -> tuple[dict, list[str]]:
+    """C2 à C4 : comptes par législature et conditions dont dépendent les phrases de la page."""
+    g = []
+    for x in sc:  # C2 : le sort publié suit la règle de l'article 49 (motion : majorité des membres ; déclaration : des exprimés)
+        if (x["sort"] == "adopté") != (x["pour"] >= x["requis"]):
+            raise Arret("C2 : scrutin %d (legislature %s) : sort « %s » contredit le decompte %d / %d requis"
+                        % (x["numero"], x["leg"], x["sort"], x["pour"], x["requis"]))
+    par = {}
+    for leg in SCRUTINS_SHA:
+        m = [x for x in sc if x["leg"] == leg and x["genre"] == "censure"]
+        c = [x for x in sc if x["leg"] == leg and x["genre"] == "confiance"]
+        rej = [x for x in m if x["sort"] != "adopté"]
+        try:  # la phrase nomme la date de la plus forte : un ex aequo à l'unité l'interdirait (organe commun)
+            top = lg.extremum(rej, lambda x: x["pour"], 0, quoi="plus forte motion rejetee") if rej else None
+        except ValueError as e:
+            raise Arret("C4 : legislature %s : %s" % (leg, e))
+        par[leg] = {"n": len(m), "adoptees": [x for x in m if x["sort"] == "adopté"], "max_rejet": top,
+                    "conf_ok": sum(1 for x in c if x["sort"] == "adopté"), "conf_ko": [x for x in c if x["sort"] != "adopté"]}
+    # C3, témoin : motions adoptées après un engagement (art. 49, al. 3) = celles que l'extraction des dossiers législatifs
+    # (page « Qui peut faire adopter une loi ? », e3_engagements.csv) compte, législature par législature.
+    for leg in SCRUTINS_SHA:
+        a_sc = sum(1 for x in par[leg]["adoptees"] if x["alinea3"])
+        a_e3 = sum(int(r["motions_adoptees"] or 0) for r in e3 if r["legislature"] == str(leg))
+        if a_sc != a_e3:
+            raise Arret("C3 : legislature %s : %d motion(s) adoptee(s) sur un engagement au registre des scrutins, %d dans les dossiers"
+                        % (leg, a_sc, a_e3))
+    # C4 : conditions des phrases. Aucune motion adoptée sous les XIVe à XVIe, une seule sous la XVIIe ; une déclaration de
+    # politique générale désapprouvée sous la XVIIe, aucune avant ; aucune déclaration soumise au vote sous la XVIe.
+    if any(par[l]["adoptees"] for l in (14, 15, 16)) or len(par[17]["adoptees"]) != 1:
+        raise Arret("C4 : motions adoptees %s : « aucune avant la XVIIe, une seule depuis » faux"
+                    % {l: len(par[l]["adoptees"]) for l in par})
+    if any(par[l]["conf_ko"] for l in (14, 15, 16)) or len(par[17]["conf_ko"]) != 1 or par[16]["conf_ok"]:
+        raise Arret("C4 : declarations de politique generale : phrase de la page fausse (%s)"
+                    % {l: (par[l]["conf_ok"], len(par[l]["conf_ko"])) for l in par})
+    m1415 = max(par[14]["max_rejet"]["pour"], par[15]["max_rejet"]["pour"])
+    if not m1415 < par[16]["max_rejet"]["pour"]:  # « jamais aussi près » : la XVIe dépasse les deux législatures témoins
+        raise Arret("C4 : la plus forte motion des XIVe et XVe (%d) n'est pas sous celle de la XVIe" % m1415)
+    g.append("C1-C4 : %d scrutins lus (registres AN XIV a XVII, empreintes) ; motions %s ; adoptees XIV-XVI 0, XVII 1 ; "
+             "temoin des dossiers (motions adoptees apres un engagement) concordant ; declaration desapprouvee XVII 1"
+             % (len(sc), {l: par[l]["n"] for l in par}))
+    return par, g
+
+
+def autotest_censure(sc: list[dict], e3: list[dict]) -> list[str]:
+    import copy as _c
+    out = []
+    tronque = {k: dict(v) for k, v in COUV.items()}
+    tronque[14] = {n: d for n, d in tronque[14].items() if n <= 1354}  # le fichier ouvert seul, sans complément
+    try:
+        couverture(tronque)
+        raise Arret("mutation C1 bis : n'a pas mordu, controle ABSENT")
+    except Arret as e:
+        if not str(e).startswith("C1 bis"):
+            raise Arret("mutation C1 bis : arretee par une autre garde : %s" % e)
+        out.append("XIVe sans son complement -> %s" % str(e)[:70])
+    m = _c.deepcopy(sc)
+    x = next(x for x in m if x["genre"] == "censure" and x["sort"] == "adopté")
+    x["pour"] = x["requis"] - 1
+    try:
+        calculer_censure(m, e3)
+        raise Arret("mutation C2 : n'a pas mordu, controle ABSENT")
+    except Arret as e:
+        if not str(e).startswith("C2"):
+            raise Arret("mutation C2 : arretee par une autre garde : %s" % e)
+        out.append("motion adoptee sous la majorite requise -> %s" % str(e)[:70])
+    m = [x for x in sc if not (x["genre"] == "censure" and x["sort"] == "adopté")]
+    try:
+        calculer_censure(m, e3)
+        raise Arret("mutation C3 : n'a pas mordu, controle ABSENT")
+    except Arret as e:
+        if not str(e).startswith("C3"):
+            raise Arret("mutation C3 : arretee par une autre garde : %s" % e)
+        out.append("motion adoptee retiree du registre -> %s" % str(e)[:70])
+    m = _c.deepcopy(sc)
+    x = next(x for x in m if x["leg"] == 15 and x["genre"] == "censure")
+    x["pour"] = 280
+    try:
+        calculer_censure(m, e3)
+        raise Arret("mutation C4 : n'a pas mordu, controle ABSENT")
+    except Arret as e:
+        if not str(e).startswith("C4"):
+            raise Arret("mutation C4 : arretee par une autre garde : %s" % e)
+        out.append("motion de la XVe portee a 280 voix -> %s" % str(e)[:70])
+    return out
+
+
+def affichage_censure(par: dict, lang: str) -> dict:
+    N = (lambda v: lg.nombre(v, 0, lang))
+
+    def jour(iso):
+        a, mo, j = map(int, iso.split("-"))
+        return ("%d%s %s %d" % (j, "er" if j == 1 else "", MOIS_FR[mo - 1], a)) if lang == "fr" else "%d %s %d" % (j, MOIS_EN[mo - 1], a)
+    d = {"cens_releve": jour(SCRUTINS_RELEVE)}
+    for leg, p in par.items():
+        t = p["max_rejet"]
+        d.update({"cens%d_n" % leg: N(p["n"]), "cens%d_adopt" % leg: N(len(p["adoptees"])),
+                  "cens%d_max" % leg: N(t["pour"]), "cens%d_max_req" % leg: N(t["requis"]), "cens%d_max_date" % leg: jour(t["date"]),
+                  "conf%d_ok" % leg: N(p["conf_ok"]),
+                  "conf%d_ko" % leg: N(len(p["conf_ko"])) if p["conf_ko"] else ("aucune" if lang == "fr" else "none")})
+    a = par[17]["adoptees"][0]
+    k = par[17]["conf_ko"][0]
+    m1415 = lg.extremum((par[14]["max_rejet"], par[15]["max_rejet"]), lambda x: x["pour"], 0, quoi="plus forte motion XIV-XV")
+    d["cens17_rejet"] = N(par[17]["n"] - len(par[17]["adoptees"]))
+    d.update({"cens17_adopt_voix": N(a["pour"]), "cens17_adopt_req": N(a["requis"]), "cens17_adopt_date": jour(a["date"]),
+              "dpg_ko_date": jour(k["date"]), "dpg_ko_pour": N(k["pour"]), "dpg_ko_contre": N(k["contre"]),
+              "cens1415_max": N(m1415["pour"]), "cens1415_max_req": N(m1415["requis"]), "cens1415_max_date": jour(m1415["date"])})
+    return d
 
 
 def mordre(m_base: dict, textes: dict, pages: dict, prefixe: str, nom: str) -> str:
@@ -824,11 +1015,19 @@ def _main() -> int:
     r, gardes = calculer(base, textes, pages)
     for m in autotest(base, textes, pages):
         log("autotest : la mutation a mordu : " + m)
+    sc = charger_scrutins()
+    e3 = list(csv.DictReader(E3_ADOPTER.open(encoding="utf-8")))
+    censure, gc = calculer_censure(sc, e3)
+    gardes += gc
+    for m in autotest_censure(sc, e3):
+        log("autotest : la mutation a mordu : " + m)
     lus = [str(base["articles"][str(c["art"])]["lu_le"]) for e in r["inventaire"]
            for c in [e["acte"]] + [x for col in COLS for x in cases(e, col)]]
     lus += [str(base["articles"][str(c["art"])]["lu_le"]) for c in r["regles"]]
     r["releve_le"], r["lu_min"] = max(lus), min(lus)
     A = {lang: affichage(r, base, lang) for lang in ("fr", "en")}
+    for lang in ("fr", "en"):
+        A[lang].update(affichage_censure(censure, lang))
     if set(A["fr"]) != set(A["en"]):
         raise Arret("blocs affichage et affichage_en : cles differentes (%s)" % sorted(set(A["fr"]) ^ set(A["en"])))
     svgs = {}
@@ -884,6 +1083,8 @@ def _main() -> int:
         "inventaire": [dict(e, legifrance={col: [LEGIFRANCE + base["articles"][str(c["art"])]["legiarti"] for c in cases(e, col)]
                                             for col in COLS if cases(e, col)}) for e in r["inventaire"]],
         "regles": r["regles"],
+        "censure": {"releve_le": SCRUTINS_RELEVE, "source": "Assemblée nationale, registres des scrutins publics (open data), "
+                    "législatures XIV à XVII", "scrutins": sc},
         "comptes": dict(r["compte"], n_renvois=r["n_renvois"], n_actes=r["n_actes"],
                         par_renvoi=r["seuls_renvoi"], par_acte=r["seuls_acte"],
                         renvois_principaux=[e["id"] for e in principaux]),
