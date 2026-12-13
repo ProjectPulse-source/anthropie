@@ -1,11 +1,11 @@
-# relu le 2026-12-13 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte 8aa08475231a9de0 (918 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte cbb5ddfdc422db57 (1011 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider la France dans l’Union européenne ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 La France fixe elle-même ses programmes scolaires : les traités laissent aux États le contenu de l’enseignement.
 Au Conseil de l’Union, elle peut bloquer seule une harmonisation de la TVA, qui exige l’unanimité ; à la majorité qualifiée ordinaire, quand les Vingt-Sept votent, elle doit trouver au moins trois alliés pour bloquer un texte.
 Dans les votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, elle a voté contre deux fois, et les deux textes ont été adoptés ; elle s’est abstenue trois fois et a voté pour dans tous les autres cas.
-Page mise à jour le 12 décembre 2026
+Page mise à jour le 13 décembre 2026
 Promesses présidentielles
 Que disent les votes de la France au Conseil ?
 Sur les 1 789 entrées du relevé des votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, 1 784 indiquent un vote favorable de la France, 3 une abstention et 2 un vote contre : les gouvernements français ont donc approuvé presque tous les textes de ce relevé.
@@ -40,9 +40,81 @@ La coopération loyale : « Les États membres prennent toute mesure générale 
 4, § 3).
 La non-discrimination : « Dans le domaine d’application des traités, et sans préjudice des dispositions particulières qu’ils prévoient, est interdite toute discrimination exercée en raison de la nationalité » (TFUE, art.
 18).
-Les deux traités sont cités dans leur version consolidée de 2016, c’est-à-dire les textes en vigueur, modifications successives intégrées, publiés au Journal officiel de l’Union européenne ; la jurisprudence de la Cour qui les interprète n’est pas prise en compte.
+Les deux traités sont cités dans leur version consolidée de 2016, c’est-à-dire les textes en vigueur, modifications successives intégrées, publiés au Journal officiel de l’Union européenne ; la page ne dépouille pas la jurisprudence de la Cour qui les interprète ; la primauté et ses limites font l’objet d’un examen ciblé ci-dessous.
 « La France décide seule » ne veut pas dire « le président décide seul ».
 Une décision nationale peut exiger une loi, un décret ou l’intervention d’autres autorités françaises : la page Que peut décider le président de la République seul ? les distingue.
+Et si une décision française se heurte au droit de l’Union ?
+Lorsqu’une loi française est incompatible avec une règle européenne d’effet direct dans le litige, le juge doit la laisser inappliquée si aucune interprétation conforme n’est possible ; il ne l’abroge pas (Cour de justice, arrêt Popławski, 2019).
+La Cour de cassation a écarté dès 1975 une loi postérieure au traité (arrêt Cafés Jacques Vabre), et le Conseil d’État a accepté en 1989 de contrôler une telle loi au regard du traité (arrêt Nicolo), sur le fondement de l’article 55 de la Constitution ; le Conseil constitutionnel, lui, rattache la primauté à l’article 88-1.
+La primauté n’est pas énoncée dans les articles des traités : la Cour de justice l’a posée en 1964 (arrêt Costa), et la déclaration n° 17 annexée au traité de Lisbonne la rappelle expressément.
+Au-dessus des lois, la Constitution : la Cour de justice et les juges français ne reconnaissent pas la même autorité ultime.
+Pour la Cour de justice, la primauté vaut aussi contre la Constitution d’un État (arrêt Internationale Handelsgesellschaft, 1970).
+Pour les juges français, la Constitution reste au sommet de l’ordre juridique interne, et deux réserves en découlent.
+Face à une loi qui se borne à transposer une directive précise et inconditionnelle, le Conseil constitutionnel limite son contrôle de fond aux principes inhérents à l’identité constitutionnelle de la France, sauf consentement du constituant.
+Le Conseil d’État écarterait l’application d’une directive ou d’un règlement, dans la stricte mesure nécessaire, si elle privait de garanties effectives une exigence constitutionnelle que le droit de l’Union ne protège pas de manière équivalente.
+Le traité impose bien à l’Union de respecter l’identité nationale des États, « inhérente à leurs structures fondamentales politiques et constitutionnelles » (TUE, art.
+4, § 2) ; mais, selon la Cour de justice, une cour constitutionnelle qui juge un acte adopté par l’Union contraire à cette identité doit saisir la Cour de justice, seule compétente pour l’invalider (arrêt Commission contre Pologne, 2025).
+Le désaccord porte donc aussi sur l’autorité qui tranche en dernier ressort.
+La Constitution permet de traiter un conflit avec un traité avant sa ratification.
+Lorsque le Conseil constitutionnel, saisi au titre de l’article 54, constate une incompatibilité, la ratification ne peut être autorisée qu’après une révision de la Constitution : ce fut le cas pour Maastricht, Amsterdam, le traité de 2004 et Lisbonne.
+Ce règlement préalable ne couvre ni le droit adopté ensuite par l’Union, ni l’interprétation qu’en donne la Cour de justice.
+Sur ce terrain, dans trois affaires de 2021, les juges français ont rappelé leurs réserves sans les opposer au droit de l’Union ; en Allemagne et en Pologne, des juges constitutionnels sont allés jusqu’au refus.
+Les trois affaires françaises portaient sur la conservation des données de connexion et le temps de travail des gendarmes (Conseil d’État), et sur le réacheminement des étrangers non admis (Conseil constitutionnel).
+La Cour constitutionnelle allemande a jugé en 2020 qu’un arrêt de la Cour de justice sur les rachats de titres publics de la BCE avait été rendu, pour le contrôle de la proportionnalité, hors de son mandat ; la procédure de la Commission a été close en 2021 sur des engagements formels de l’Allemagne.
+Le Tribunal constitutionnel polonais a déclaré en 2021 plusieurs articles du traité contraires à la Constitution polonaise, dans la mesure où ils la priveraient de son rang de loi suprême ; saisie par la Commission, la Cour de justice a constaté en 2025 le manquement de la Pologne.
+Une loi contraire au droit de l’Union ne suffit donc pas à s’en affranchir.
+Elle peut rester en vigueur tout en étant laissée inappliquée par le juge, et l’État s’expose à une procédure en manquement.
+Pour modifier une obligation européenne ou cesser d’y être soumise, la France dispose d’autres voies : obtenir la modification d’un acte de l’Union, ou une dérogation quand le droit de l’Union la prévoit ; contester la légalité d’un acte devant la Cour de justice (TFUE, art.
+263) ; faire réviser les traités, ce qui suppose, en procédure ordinaire, l’accord et la ratification de tous les États (TUE, art.
+48) ; se retirer de l’Union (TUE, art.
+50).
+Mais tant qu’elle reste soumise à une obligation européenne, ni le président ni le Parlement n’ont le pouvoir de s’en dispenser seuls.
+Le détail des textes et des affaires
+L’effet direct.
+Une règle européenne dépourvue d’effet direct ne peut être invoquée pour écarter une loi contraire ; une directive ne peut pas, par elle-même, créer d’obligations à la charge d’un particulier (arrêt Popławski, points 62 à 68).
+Le juge doit d’abord chercher une interprétation de la loi conforme au droit de l’Union (point 58).
+La primauté inscrite dans le traité de 2004, qui n’a pas été ratifié, et non reprise dans les articles du traité de Lisbonne.
+Le traité de 2004 établissant une Constitution pour l’Europe posait expressément que cette Constitution et le droit adopté par les institutions de l’Union priment le droit des États membres (art.
+I-6).
+Le Conseil constitutionnel avait jugé que cet article ne modifiait pas la portée de la primauté, telle qu’elle résulte de l’article 88-1, et que le nom de ce traité était sans incidence sur la place de la Constitution française au sommet de l’ordre juridique interne (décision n° 2004-505 DC).
+Le traité de Lisbonne ne l’a pas repris ; selon l’avis du Service juridique du Conseil annexé à la déclaration n° 17, cette absence ne change rien à l’existence du principe ni à la jurisprudence de la Cour de justice.
+La Constitution au sommet, et les deux réserves.
+Le Conseil d’État et la Cour de cassation jugent que la supériorité des traités sur les lois ne vaut pas contre les dispositions constitutionnelles (arrêts Sarran, 1998, et Fraisse, 2000).
+Le Conseil constitutionnel fonde sa réserve d’identité sur l’article 88-1 (décisions de 2006 et de 2021).
+Saisi d’une question prioritaire de constitutionnalité, il ne contrôle une loi qui se borne à transposer une directive précise et inconditionnelle au regard des droits et libertés que la Constitution garantit que si elle met en cause une règle ou un principe inhérent à l’identité constitutionnelle de la France, sans protection équivalente dans le droit de l’Union (décision n° 2021-940 QPC, point 13).
+Le Conseil d’État a posé sa propre réserve en 2021 (décision French Data Network, point 5).
+Au titre de l’article 54, le Conseil constitutionnel a exigé une révision de la Constitution avant la ratification des traités de Maastricht, d’Amsterdam, de 2004 et de Lisbonne (décisions de 1992, 1997, 2004 et 2007).
+Les données de connexion devant le Conseil d’État (2021).
+Le traité réserve la sécurité nationale à chaque État (TUE, art.
+4, § 2).
+En 2020, la Cour de justice a pourtant jugé qu’une mesure nationale prise pour la protéger n’échappe pas, pour ce seul motif, au droit de l’Union, et que celui-ci ne permet d’imposer aux opérateurs une conservation généralisée et indifférenciée des données de trafic et de localisation que face à une menace grave pour la sécurité nationale, réelle et actuelle ou prévisible (arrêt La Quadrature du Net, point 99 et dispositif).
+Devant le Conseil d’État, le gouvernement soutenait que la Cour avait excédé sa compétence.
+Le Conseil d’État a écarté l’argument : il ne lui appartient pas de contrôler le respect par la Cour de la répartition des compétences entre l’Union et les États.
+Il a jugé que la sauvegarde des intérêts fondamentaux de la Nation, la prévention des atteintes à l’ordre public, la lutte contre le terrorisme et la recherche des auteurs d’infractions ne bénéficient pas, en droit de l’Union, d’une protection équivalente à celle de la Constitution ; mais, pour chaque disposition examinée, il a conclu qu’appliquer le droit de l’Union ne les privait pas de garanties effectives.
+Il a admis la conservation généralisée des données de trafic et de localisation au titre d’une menace grave pour la sécurité nationale, à condition que cette menace soit réexaminée au moins une fois par an ; les données d’identité civile, de comptes et de paiements et les adresses IP n’étaient pas visées par ce réexamen.
+Il a écarté la loi française en tant qu’elle imposait la conservation généralisée pour d’autres finalités, et laissé au gouvernement six mois pour limiter ces finalités et adapter sa réglementation (décision French Data Network, points 46, 58 et 59).
+Le temps de travail des gendarmes devant le Conseil d’État (2021).
+Saisi du refus de transposer aux militaires de la gendarmerie la directive de 2003 sur le temps de travail, le Conseil d’État a rappelé sa réserve et jugé que la libre disposition de la force armée, exigence constitutionnelle, ne bénéficie pas en droit de l’Union d’une protection équivalente.
+Il a pourtant tranché par l’interprétation de la directive et de son champ, sans se prononcer sur cette exigence, et rejeté la requête (décision du 17 décembre 2021, n° 437125).
+Le réacheminement des étrangers devant le Conseil constitutionnel (2021).
+Saisi d’une question posée par Air France sur l’obligation faite aux transporteurs aériens de réacheminer les étrangers dont l’entrée en France est refusée, le Conseil constitutionnel a reconnu un principe inhérent à l’identité constitutionnelle de la France : l’interdiction, tirée de l’article 12 de la Déclaration de 1789, de déléguer à des personnes privées des compétences de police administrative générale inhérentes à l’exercice de la force publique.
+Il a jugé que la loi ne déléguait rien de tel, la décision de réacheminer restant aux autorités chargées du contrôle à la frontière, et l’a déclarée conforme (décision n° 2021-940 QPC).
+L’Allemagne (2020-2021).
+Le 5 mai 2020, la Cour constitutionnelle fédérale allemande a jugé que l’arrêt par lequel la Cour de justice avait validé le programme de rachats de titres publics de la BCE avait été rendu, pour son contrôle de la proportionnalité, hors de son mandat (ultra vires), et que les décisions de la BCE l’étaient aussi.
+La Commission avait engagé une procédure d’infraction ; elle l’a close le 2 décembre 2021, après que l’Allemagne eut formellement déclaré reconnaître les principes d’autonomie, de primauté, d’effectivité et d’application uniforme du droit de l’Union, ainsi que l’autorité de la Cour de justice, dont les décisions sont définitives et obligatoires.
+La Pologne (2021-2025).
+Le 7 octobre 2021, le Tribunal constitutionnel polonais, saisi par le Premier ministre, a jugé plusieurs dispositions du traité sur l’Union européenne contraires à la Constitution polonaise, en tant notamment qu’elles priveraient celle-ci de son rang de loi suprême ou permettraient aux juges d’en écarter les dispositions.
+Le 18 décembre 2025, la Cour de justice a jugé que la Pologne, au vu de cet arrêt et d’un autre du 14 juillet 2021, avait manqué à ses obligations au titre de la protection juridictionnelle effective (TUE, art.
+19, § 1) et des principes d’autonomie, de primauté, d’effectivité et d’application uniforme du droit de l’Union ; elle a aussi constaté que le Tribunal, en raison d’irrégularités dans la nomination de trois de ses membres en 2015 et de sa présidente en 2016, ne satisfaisait pas aux exigences d’un tribunal indépendant et impartial, établi préalablement par la loi.
+L’article 4, § 2, TUE, y juge-t-elle, n’autorise pas une cour constitutionnelle ou suprême à écarter une norme du droit de l’Union au motif qu’elle méconnaîtrait l’identité nationale telle que cette cour la définit ; si celle-ci estime qu’un acte de droit dérivé la méconnaît, elle doit saisir la Cour de justice d’une question préjudicielle (TFUE, art.
+267), seule la Cour pouvant constater l’invalidité d’un acte de l’Union (affaire C-448/23, points 229 et 230, et dispositif).
+Les voies pour changer une obligation européenne.
+La révision ordinaire des traités exige que les gouvernements arrêtent les modifications « d’un commun accord » et que tous les États les ratifient « conformément à leurs règles constitutionnelles respectives » (TUE, art.
+48, § 4).
+Les procédures simplifiées ont leurs propres conditions : une décision du Conseil européen révisant les politiques internes de l’Union, prise à l’unanimité, doit être approuvée par chaque État et ne peut accroître ses compétences (§ 6) ; la « passerelle » qui fait passer une matière de l’unanimité à la majorité qualifiée exige l’unanimité du Conseil européen et l’approbation du Parlement européen, ne vaut pas pour les décisions ayant des implications militaires ou de défense, et échoue si un seul parlement national s’y oppose dans les six mois (§ 7).
+Le retrait, décidé par un État « conformément à ses règles constitutionnelles », ne change pas la règle pour les autres ; les traités cessent de s’appliquer à cet État à l’entrée en vigueur de l’accord de retrait ou, à défaut, deux ans après la notification, sauf prorogation décidée à l’unanimité avec lui (TUE, art.
+50, § 1 et 3).
+La procédure en manquement est décrite plus bas, dans la section sur la transposition : elle ne conduit pas d’office à une sanction financière.
 Dans quelles matières l’Union décide-t-elle ?
 Le TFUE range les compétences attribuées à l’Union en trois catégories principales (art.
 2 à 6).
@@ -590,9 +662,12 @@ Un retard peut ouvrir une procédure en manquement : la Commission, après avoir
 Lorsque l’État n’a pas communiqué ses mesures de transposition d’une directive adoptée selon une procédure législative, la Cour peut, dès qu’elle constate le manquement, lui infliger une somme forfaitaire ou une astreinte, dans la limite du montant indiqué par la Commission (art.
 260, § 3).
 Avant d’évaluer une promesse européenne, que faut-il vérifier ?
-Une promesse de campagne qui touche à l’Europe s’examine en cinq questions, dans cet ordre.
+Une promesse de campagne qui touche à l’Europe s’examine en six questions, dans cet ordre.
 La matière a-t-elle été attribuée à l’Union ?
 Sinon, ou si l’Union n’y fait qu’appuyer, coordonner ou compléter l’action des États, la France décide seule, dans le respect des règles communes ; si la compétence est partagée, la marge dépend de ce que l’Union a déjà adopté.
+La promesse suppose-t-elle de passer outre une obligation européenne ?
+Si oui, par quel mécanisme juridique la France entend-elle la modifier ou cesser d’y être soumise ?
+Une loi nationale contraire ne suffit pas (voir plus haut).
 Qui doit proposer ?
 En règle générale, la Commission : la France peut demander une proposition, par le Conseil ou avec d’autres États, mais non la déposer seule.
 Quelle règle de vote la base juridique fixe-t-elle ?
@@ -609,6 +684,7 @@ Ailleurs, la Commission propose en règle générale ; le Conseil, où la France
 Dans les votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois, s’est abstenue trois fois et a voté pour dans tous les autres cas : ses gouvernements ont approuvé presque tous les textes, et ce qu’ils ont obtenu se lit dans la négociation, non dans le vote.
 À celui qui promet de bloquer un texte européen, demandons si le refus de la France suffit et, dans le cas contraire, sur quels alliés il compte.
 À celui qui promet de le remplacer, demandons qui proposera le nouveau texte et quelle majorité l’adoptera.
+À celui qui promet de passer outre une règle européenne, demandons par quelle voie la France la modifiera ou cessera d’y être soumise : une loi contraire ne suffit pas.
 Empêcher une décision et en faire adopter une autre sont deux promesses distinctes.
 Changer les règles européennes
 Un président peut-il tenir ses promesses ?
@@ -627,7 +703,7 @@ L’influence de chaque État : la page ne rapporte pas les votes contre et les 
 Les coalitions : le calcul de la minorité de blocage dit ce qu’exige la règle, non quelles coalitions se forment.
 Les autres décisions de l’Union : la page ne compte ni les actes de la Commission, ni les décisions de la Banque centrale européenne, ni les arrêts de la Cour de justice, ni les votes du Conseil sur des actes non législatifs, comme ceux qui portent sur la signature d’un accord commercial.
 Ainsi, les décisions de janvier 2026 sur la signature de l’accord entre l’Union et le Mercosur, adoptées par procédure écrite, sont hors du relevé, quel qu’ait été le vote de chaque État.
-La jurisprudence : la page lit les traités en vigueur, sans la jurisprudence de la Cour qui les interprète.
+La jurisprudence : la page ne dépouille pas de manière exhaustive la jurisprudence de la Cour qui interprète les traités ; la primauté et ses limites font l’objet d’un examen ciblé, à partir des arrêts fondateurs et de cinq affaires jugées de 2020 à 2025.
 Les dates : les votes sont arrêtés au 11 décembre 2026 et la transposition au 30 novembre 2025 ; la population est celle que le Conseil retient pour 2026.
 Questions fréquentes
 La France peut-elle bloquer une loi européenne ?
@@ -641,6 +717,13 @@ Dans la santé, l’industrie, la culture, le tourisme, l’éducation, la prote
 6), sans exclure d’autres compétences de l’Union dans le même secteur, comme les normes de qualité et de sécurité des médicaments (art.
 168, § 4).
 Dans tous les cas, la France décide dans le respect du droit de l’Union : elle ne peut pas, par exemple, dans le domaine d’application des traités, discriminer en raison de la nationalité.
+Le droit européen prime-t-il sur la Constitution française ?
+Pour la Cour de justice de l’Union, oui : la primauté vaut aussi contre les constitutions nationales.
+Pour les juges français, la Constitution reste au sommet de l’ordre interne, et la participation de la France à l’Union y est elle-même inscrite (art.
+88-1).
+Le Conseil constitutionnel réserve les principes inhérents à l’identité constitutionnelle de la France ; le Conseil d’État, les exigences constitutionnelles que le droit de l’Union ne protège pas de manière équivalente.
+Sous la Constitution, lorsqu’une loi est incompatible avec une règle européenne d’effet direct dans le litige, le juge doit la laisser inappliquée si aucune interprétation conforme n’est possible.
+Ni le président ni le Parlement n’ont donc le pouvoir de se dispenser seuls d’une obligation européenne.
 Combien de fois la France a-t-elle voté contre une loi européenne ?
 Dans les votes publics du Conseil de l’Union européenne sur des actes législatifs, du 22 décembre 2009 au 11 décembre 2026, la France a voté contre deux fois et s’est abstenue trois fois.
 Les textes contre lesquels elle a voté ont été adoptés à la majorité qualifiée.
@@ -657,9 +740,19 @@ La moyenne de l’Union était de 1,1 %.
 Selon la même édition, le déficit de la France a augmenté de 120 % par rapport à l’édition précédente.
 Sources
 Traité sur l’Union européenne, version consolidée, Journal officiel de l’Union européenne C 202 du 7 juin 2016 (EUR-Lex), art.
-4, 5, 15, 16 et 17.
+4, 5, 15, 16, 17, 19, 48 et 50 ; déclaration n° 17 relative à la primauté, annexée à l’acte final de la conférence intergouvernementale qui a adopté le traité de Lisbonne, avec l’avis du Service juridique du Conseil du 22 juin 2007.
 Traité sur le fonctionnement de l’Union européenne, même Journal officiel, art.
-2 à 6, 18, 76, 238, 241, 258 à 260, 288, 293 et 294, ensemble du traité pour les bases juridiques ; protocole n° 36 sur les dispositions transitoires.
+2 à 6, 18, 76, 238, 241, 258 à 260, 263, 267, 288, 293 et 294, ensemble du traité pour les bases juridiques ; protocole n° 36 sur les dispositions transitoires.
+Primauté et Constitution.
+Cour de justice de l’Union européenne, arrêts du 15 juillet 1964, Costa contre E.N.E.L., affaire 6/64 ; du 17 décembre 1970, Internationale Handelsgesellschaft, affaire 11/70 ; du 24 juin 2019, Popławski, affaire C-573/17, points 58 à 68 ; du 6 octobre 2020, La Quadrature du Net e.a., affaires jointes C-511/18, C-512/18 et C-520/18, point 99 et dispositif ; du 18 décembre 2025, Commission contre Pologne, affaire C-448/23, points 229 et 230, et dispositif (EUR-Lex).
+Constitution du 4 octobre 1958, art.
+54, 55 et 88-1.
+Conseil constitutionnel, décisions n° 92-308 DC du 9 avril 1992, n° 97-394 DC du 31 décembre 1997, n° 2004-505 DC du 19 novembre 2004, n° 2006-540 DC du 27 juillet 2006, n° 2007-560 DC du 20 décembre 2007 et n° 2021-940 QPC du 15 octobre 2021.
+Conseil d’État, Assemblée, 20 octobre 1989, Nicolo, n° 108243 ; 30 octobre 1998, Sarran et autres, n° 200286 ; 21 avril 2021, French Data Network et autres, n° 393099 ; 17 décembre 2021, n° 437125.
+Cour de cassation, chambre mixte, 24 mai 1975, Société des cafés Jacques Vabre, n° 73-13.556 ; Assemblée plénière, 2 juin 2000, Fraisse, n° 99-60.274.
+Commission européenne, paquet d’infractions du 2 décembre 2021 (clôture de la procédure engagée contre l’Allemagne).
+Cour constitutionnelle fédérale d’Allemagne, arrêt du 5 mai 2020, 2 BvR 859/15 et autres.
+Tribunal constitutionnel de Pologne, arrêt du 7 octobre 2021, K 3/21.
 Conseil de l’Union européenne, recherche des résultats de vote sur les actes législatifs (relevé du 12 décembre 2026) ; notes « résultat de vote » du registre public des documents, liées aux cinq actes du tableau ; récapitulatif mensuel des actes du Conseil, mai 2021 (ST 8962/21, 28 juin 2021) ; Secrétariat général du Conseil, Guide to the ordinary legislative procedure, 2010, annexe III (doi 10.2860/74684).
 Conseil de l’Union européenne, décision (UE, Euratom) 2025/2427 du 17 novembre 2025 modifiant son règlement intérieur, annexe III (population de chaque État membre pour la majorité qualifiée, applicable en 2026), Journal officiel de l’Union européenne, série L, 27 novembre 2025 (EUR-Lex, CELEX 32025D2427).
 Journal officiel de l’Union européenne (EUR-Lex), les cinq actes du tableau, liés ligne par ligne.

@@ -1,5 +1,25 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-13 (soir) — Europe : la primauté du droit de l'Union, ses conditions et ses limites devant la Constitution (FR et EN)
+
+- **Page** `/ce-que-la-france-peut-decider-dans-l-union-europeenne/` : sous-section « Et si une décision française se heurte au
+  droit de l'Union ? » (`#primaute`) en fin de « Que peut décider la France seule ? » : effet direct et inapplication
+  (Popławski) ; deux réserves françaises (Conseil constitutionnel, identité constitutionnelle ; Conseil d'État, French Data
+  Network) ; art. 4, § 2, TUE et C-448/23 (18/12/2025, points 229-230) ; art. 54 et révision avant ratification ; trois
+  affaires françaises de 2021 contre les refus allemand (2020, procédure close le 2/12/2021) et polonais (2021, manquement
+  en 2025) ; ce qu'une loi contraire expose et les voies licites (acte, art. 263, art. 48, art. 50). Repli des textes et
+  affaires. Liste « Avant d'évaluer une promesse » portée à six questions ; une phrase dans la synthèse ; FAQ « Le droit
+  européen prime-t-il sur la Constitution française ? » ; limite et sources ; journal et `lastmod` au 13/12.
+- **Générateur** `update_promesses_europe.py` : U6 étendue (TUE 4, § 2 ; 48, § 4 ; 50, § 1 ; FR et EN archivés dans la sonde
+  avec empreintes) ; jurisprudence citée en paraphrase seulement ; 22 citations. Témoin d'abord : données reproduites à
+  l'identique avant modification.
+- **Contrôles** : `check-all --ci` à 0 ; build CI (`hugo --minify` + `typo_build`) : balisage visible, liens et ancres,
+  dates, rendu, provenance, relecture stricte ; relecture phrase à phrase FR et EN du texte servi, instantanés refaits ;
+  recette 320-1 600 px : écarts « colonnes écrasées » du tableau des votes identiques sur la version en ligne, antérieurs.
+- **Dossier** : `D:\PRO\06_PROMOTION\RECHERCHE_DOSSIER_PROMESSES_2026-10-05\brouillon_primaute\` ; deux contre-expertises
+  arbitrées (`D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-13_primaute*`). Accord de l'auteur : « oui
+  intègre et publie ».
+
 ## 2026-12-13 — Promesses, seconde passe (lot `promesses-c`) : « Pouvoirs », « Adopter », « Référendum » refondus et publiés (FR et EN)
 
 - **Méthode** : `/reprise-ressource` (méthode `METHODE_REPRISE_RESSOURCE.md`, § R2), au niveau du pilote Europe. Relecture des

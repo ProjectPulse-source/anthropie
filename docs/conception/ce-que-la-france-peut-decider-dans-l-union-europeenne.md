@@ -131,3 +131,21 @@ phrase à phrase FR et EN du texte servi (deux relecteurs séparés, `RELECTURE\
 - Fiche D0 et carte des compétences : faites (12/12/2026, feuille de route GEO, bloc Europe et ligne `europe`).
 - Accord de l'auteur : « fais la relecture phrase à phrase puis pousse la refonte » (12/12/2026).
 - Instantané de relecture, publication, attestation de la version servie : voir `LOT.md`.
+
+Ajout du 13/12/2026 — la primauté (section « Que peut décider la France seule ? », sous-section `#primaute` ; liste
+« Avant d'évaluer une promesse » portée à six questions ; synthèse, FAQ, limites, sources). Dossier :
+`D:\PRO\06_PROMOTION\RECHERCHE_DOSSIER_PROMESSES_2026-10-05\brouillon_primaute\` (brouillons v1 à v3, tableaux de
+vérification à la source) ; contre-expertises arbitrées : `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-13_primaute_arbitrage.md`
+et `ENTRANTE_2026-12-13_primaute_v2_arbitrage.md`.
+
+- Sources lues à la source avant écriture : faites (traités, Constitution, décisions du Conseil constitutionnel, du Conseil
+  d'État et de la Cour de cassation, arrêts de la Cour de justice dont C-448/23 du 18/12/2025, BVerfG, Tribunal polonais,
+  Commission) ; EUR-Lex refusant les scripts, texte lu par Cellar ou page rendue par navigateur.
+- Contre-expertise : faite, deux tours (sur v1 et v2), arbitrées point par point.
+- Gardes : U6 étendue aux art. 4, § 2 (identité nationale), 48 et 50 du TUE (FR et EN archivés, empreintes ; la
+  jurisprudence n'est citée qu'en paraphrase) ; générateur témoin d'abord reproduit à l'identique.
+- Relecture phrase à phrase FR et EN du texte servi : faite le 13/12/2026 (trois corrections FR, trois EN) ; instantanés
+  refaits.
+- Recette 320-1 600 px (FR et EN) : faite ; ancre `#primaute` conforme ; écarts « colonnes écrasées » du tableau des votes
+  (FR à 320-768, EN à 1 024) identiques sur la version en ligne `77b17e1a`, antérieurs à l'ajout, non traités ici.
+- Accord de l'auteur : « oui intègre et publie » (13/12/2026).

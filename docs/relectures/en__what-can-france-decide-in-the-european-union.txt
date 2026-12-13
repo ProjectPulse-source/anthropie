@@ -1,11 +1,11 @@
-# relu le 2026-12-13 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 8f246e6be4870fc2 (913 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 433899a80e2eb5c5 (1008 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 By Stéphane Lalut, economist and independent researcher.
 France sets its own school curricula: the Treaties leave the content of teaching to the Member States.
 In the Council of the Union, it can block VAT harmonisation on its own, since that requires unanimity; under ordinary qualified majority, when all twenty-seven vote, it needs at least three allies to block a text.
 In the public legislative votes of the Council, from 22 December 2009 to 11 December 2026, it voted against twice, and the two texts were adopted; it abstained three times and voted in favour in every other case.
-Page updated 12 December 2026
+Page updated 13 December 2026
 Presidential promises
 What do France’s votes in the Council show?
 Of the 1,789 entries in the record of the Council’s public legislative votes, from 22 December 2009 to 11 December 2026, 1,784 show a vote in favour by France, 3 an abstention and 2 a vote against: French governments therefore approved almost all the texts in this record.
@@ -40,9 +40,83 @@ Sincere cooperation: “The Member States shall take any appropriate measure, ge
 4(3)).
 Non-discrimination: “Within the scope of application of the Treaties, and without prejudice to any special provisions contained therein, any discrimination on grounds of nationality shall be prohibited” (TFEU, art.
 18).
-Both Treaties are quoted in their official English text, in the 2016 consolidated version published in the Official Journal of the European Union (that is, the texts in force with their successive amendments incorporated), without the case law of the Court that interprets them.
+Both Treaties are quoted in their official English text, in the 2016 consolidated version published in the Official Journal of the European Union (that is, the texts in force with their successive amendments incorporated); the page does not survey the case law of the Court that interprets them, and primacy and its limits are examined specifically below.
 “France decides alone” does not mean “the president decides alone”.
 A national decision may require a law, a decree or the involvement of other French authorities: the page What can the French president decide alone? sets them apart.
+What if a French decision runs up against Union law?
+Where a French law is incompatible with a rule of Union law that has direct effect in the case at hand, the court must disapply it if no consistent interpretation is possible; it does not repeal it (Court of Justice, Popławski judgment, 2019).
+The Cour de cassation set aside a law later than the Treaty as early as 1975 (Cafés Jacques Vabre judgment), and the Conseil d’État agreed in 1989 to review such a law against the Treaty (Nicolo decision), on the basis of Article 55 of the French Constitution; the Constitutional Council, for its part, grounds primacy in Article 88-1.
+Primacy is not stated in the articles of the Treaties: the Court of Justice laid it down in 1964 (Costa judgment), and Declaration No 17 annexed to the Treaty of Lisbon expressly recalls it.
+Above the laws, the Constitution: the Court of Justice and the French courts do not recognise the same ultimate authority.
+For the Court of Justice, primacy also applies against a Member State’s constitution (Internationale Handelsgesellschaft judgment, 1970).
+For the French courts, the Constitution remains at the top of the domestic legal order, and two reservations follow.
+Faced with a law that merely transposes a precise and unconditional directive, the Constitutional Council limits its substantive review to the principles inherent in France’s constitutional identity, unless the constitution-maker has consented.
+The Conseil d’État would set aside the application of a directive or a regulation, strictly to the extent necessary, if applying it would deprive a constitutional requirement of effective safeguards and Union law did not protect that requirement in an equivalent manner.
+The Treaty does require the Union to respect the national identities of the Member States, “inherent in their fundamental structures, political and constitutional” (TEU, art.
+4(2)); but, according to the Court of Justice, a constitutional court that considers an act adopted by the Union contrary to that identity must refer the question to it, since the Court alone can declare the act invalid (Commission v Poland judgment, 2025).
+The disagreement is therefore also about which authority has the final word.
+The Constitution makes it possible to deal with a conflict with a treaty before ratification.
+Where the Constitutional Council, seised under Article 54, finds an incompatibility, ratification may be authorised only after an amendment of the Constitution: this was the case for Maastricht, Amsterdam, the 2004 Treaty and Lisbon.
+This prior settlement covers neither the law the Union adopts afterwards nor the interpretation the Court of Justice gives of it.
+In that area, in three cases in 2021, the French courts restated their reservations without invoking them against Union law; in Germany and Poland, constitutional courts went as far as refusal.
+The three French cases concerned the retention of connection data and the working time of gendarmes (Conseil d’État), and the return of foreign nationals refused entry (Constitutional Council).
+The German Federal Constitutional Court held in 2020 that a judgment of the Court of Justice on the ECB’s purchases of public-sector securities had been delivered, as regards its review of proportionality, outside its mandate; the Commission’s proceedings were closed in 2021 on formal commitments by Germany.
+The Polish Constitutional Tribunal declared in 2021 several articles of the Treaty contrary to the Polish Constitution, insofar as they would deprive it of its rank as supreme law; on an action brought by the Commission, the Court of Justice found in 2025 that Poland had failed to fulfil its obligations.
+A French law contrary to Union law is therefore not enough to escape it.
+It may remain in force while being disapplied by the courts, and the State exposes itself to infringement proceedings.
+To change a European obligation or cease to be bound by it, France has other routes: obtaining the amendment of a Union act, or a derogation where Union law provides for one; challenging the legality of an act before the Court of Justice (TFEU, art.
+263); having the Treaties revised, which, under the ordinary procedure, requires the agreement and ratification of all the Member States (TEU, art.
+48); withdrawing from the Union (TEU, art.
+50).
+But as long as France remains bound by a European obligation, neither the president nor Parliament has the power to release it from that obligation alone.
+The detail of the texts and cases
+Direct effect.
+A rule of Union law without direct effect cannot be relied on to set aside a contrary law; a directive cannot of itself impose obligations on an individual (Popławski, paragraphs 62 to 68).
+The court must first seek an interpretation of the law consistent with Union law (paragraph 58).
+Primacy written into the 2004 Treaty, which was not ratified, and not taken up in the articles of the Treaty of Lisbon.
+The 2004 Treaty establishing a Constitution for Europe expressly provided that that Constitution and the law adopted by the institutions of the Union have primacy over the law of the Member States (art.
+I-6).
+The Constitutional Council had held that this article did not alter the scope of primacy as it derives from Article 88-1, and that the name of the Treaty had no bearing on the place of the French Constitution at the top of the domestic legal order (decision No 2004-505 DC).
+The Treaty of Lisbon did not take it up; according to the opinion of the Council Legal Service annexed to Declaration No 17, this absence changes nothing in the existence of the principle or in the case law of the Court of Justice.
+The Constitution at the top, and the two reservations.
+The Conseil d’État and the Cour de cassation hold that the precedence of treaties over laws does not apply against constitutional provisions (Sarran, 1998, and Fraisse, 2000).
+The Constitutional Council bases its identity reservation on Article 88-1 (decisions of 2006 and 2021).
+When ruling on a priority question of constitutionality, it reviews a law that merely transposes a precise and unconditional directive against the rights and freedoms guaranteed by the Constitution only if the law calls into question a rule or principle inherent in France’s constitutional identity that has no equivalent protection in Union law (decision No 2021-940 QPC, paragraph 13).
+The Conseil d’État set out its own reservation in 2021 (French Data Network decision, paragraph 5).
+Under Article 54, the Constitutional Council required an amendment of the Constitution before ratification of the Treaties of Maastricht, Amsterdam, 2004 and Lisbon (decisions of 1992, 1997, 2004 and 2007).
+Connection data before the Conseil d’État (2021).
+The Treaty leaves national security to each Member State (TEU, art.
+4(2)).
+In 2020, however, the Court of Justice held that a national measure taken to protect it does not, for that reason alone, fall outside Union law, and that Union law allows operators to be required to carry out general and indiscriminate retention of traffic and location data only in the face of a serious threat to national security that is genuine and present or foreseeable (La Quadrature du Net judgment, paragraph 99 and operative part).
+Before the Conseil d’État, the government argued that the Court had exceeded its jurisdiction.
+The Conseil d’État rejected the argument: it is not for it to review whether the Court respects the division of competences between the Union and the Member States.
+It held that safeguarding the fundamental interests of the Nation, preventing breaches of public order, combating terrorism and seeking the perpetrators of criminal offences do not enjoy, in Union law, protection equivalent to that of the Constitution; but, for each provision examined, it concluded that applying Union law did not deprive them of effective safeguards.
+It accepted general retention of traffic and location data on the ground of a serious threat to national security, provided that the threat is reviewed at least once a year; data on civil identity, accounts and payments, and IP addresses were not covered by that review.
+It set aside the French law insofar as it imposed general retention for other purposes, and gave the government six months to limit those purposes and adapt its regulations (French Data Network decision, paragraphs 46, 58 and 59).
+The working time of gendarmes before the Conseil d’État (2021).
+Ruling on the refusal to apply the 2003 working time directive to the military personnel of the gendarmerie, the Conseil d’État restated its reservation and held that the free disposal of the armed forces, a constitutional requirement, does not enjoy equivalent protection in Union law.
+It nevertheless decided the case by interpreting the directive and its scope, without ruling on that requirement, and dismissed the application (decision of 17 December 2021, No 437125).
+The return of foreign nationals before the Constitutional Council (2021).
+Ruling on a question raised by Air France about the obligation of air carriers to return foreign nationals refused entry to France, the Constitutional Council recognised a principle inherent in France’s constitutional identity: the prohibition, derived from Article 12 of the 1789 Declaration, on delegating to private persons general administrative police powers inherent in the exercise of the public force.
+It held that the law delegated nothing of the kind, since the decision to return a person remains with the border control authorities, and declared it constitutional (decision No 2021-940 QPC).
+Germany (2020-2021).
+On 5 May 2020, the German Federal Constitutional Court held that the judgment in which the Court of Justice had upheld the ECB’s public sector purchase programme had been delivered, as regards its review of proportionality, outside its mandate (ultra vires), and that the ECB’s decisions were also ultra vires.
+The Commission had opened infringement proceedings; it closed them on 2 December 2021, after Germany formally declared that it recognises the principles of autonomy, primacy, effectiveness and uniform application of Union law, as well as the authority of the Court of Justice, whose decisions are final and binding.
+Poland (2021-2025).
+On 7 October 2021, the Polish Constitutional Tribunal, on an application by the Prime Minister, held several provisions of the Treaty on European Union contrary to the Polish Constitution, insofar in particular as they would deprive it of its rank as supreme law or allow judges to disregard its provisions.
+On 18 December 2025, the Court of Justice held that Poland, in view of that judgment and of another of 14 July 2021, had failed to fulfil its obligations regarding effective judicial protection (TEU, art.
+19(1)) and the principles of autonomy, primacy, effectiveness and uniform application of Union law; it also found that the Tribunal, because of irregularities in the appointment of three of its members in 2015 and of its president in 2016, did not meet the requirements of an independent and impartial tribunal previously established by law.
+Article 4(2) TEU, the Court held, does not authorise a constitutional or supreme court to disapply a rule of Union law on the ground that it disregards national identity as defined by that court; if such a court considers that an act of secondary law disregards it, it must make a reference for a preliminary ruling to the Court of Justice (TFEU, art.
+267), the Court alone having jurisdiction to declare an act of the Union invalid (case C-448/23, paragraphs 229 and 230, and operative part).
+Routes for changing a European obligation.
+Ordinary revision of the Treaties requires the governments to determine the amendments “by common accord” and all the Member States to ratify them “in accordance with their respective constitutional requirements” (TEU, art.
+48(4)).
+The simplified procedures have their own conditions: a European Council decision revising the Union’s internal policies, taken unanimously, must be approved by each Member State and cannot increase the Union’s competences (art.
+48(6)); the “passerelle” that moves an area from unanimity to qualified majority requires the unanimity of the European Council and the consent of the European Parliament, does not apply to decisions with military or defence implications, and fails if a single national parliament objects within six months (art.
+48(7)).
+Withdrawal, decided by a Member State “in accordance with its own constitutional requirements”, does not change the rule for the others; the Treaties cease to apply to that State from the entry into force of the withdrawal agreement or, failing that, two years after notification, unless extended unanimously in agreement with it (TEU, art.
+50(1) and (3)).
+Infringement proceedings are described below, in the section on transposition: they do not automatically lead to a financial penalty.
 In which areas does the Union decide?
 The TFEU classifies the competences conferred on the Union into three main categories (art.
 2 to 6).
@@ -588,9 +662,12 @@ A delay can lead to infringement proceedings: the Commission, after giving the M
 Where a Member State has failed to notify measures transposing a directive adopted under a legislative procedure, the Court may, as soon as it finds the infringement, impose a lump sum or a penalty payment, not exceeding the amount specified by the Commission (art.
 260(3)).
 Before assessing a European promise, what should be checked?
-A campaign promise that touches on Europe can be tested against five questions, in this order.
+A campaign promise that touches on Europe can be tested against six questions, in this order.
 Has the area been conferred on the Union?
 If not, or if the Union may only support, coordinate or supplement the action of the Member States in that area, France decides alone, while respecting the common rules; if the competence is shared, the room for manoeuvre depends on what the Union has already adopted.
+Does the promise involve overriding a European obligation?
+If so, by what legal mechanism does France intend to change it or cease to be bound by it?
+A contrary national law is not enough (see above).
 Who must propose?
 As a rule, the Commission: France can ask for a proposal, through the Council or with other Member States, but cannot table one alone.
 Which voting rule does the legal basis set?
@@ -607,6 +684,7 @@ Elsewhere, the Commission generally proposes; the Council, in which France sits 
 In the Council’s public legislative votes, from 22 December 2009 to 11 December 2026, France voted against twice, abstained three times and voted in favour in every other case: its governments approved almost all the texts, and what they obtained shows in the negotiation, not in the vote.
 Whoever promises to block a European text should be asked whether France’s refusal is enough and, if not, which allies they count on.
 Whoever promises to replace it should be asked who will propose the new text and which majority will adopt it.
+Whoever promises to override a European rule should be asked by which route France will change it or cease to be bound by it: a contrary law is not enough.
 Preventing a decision and having another one adopted are two distinct promises.
 Changing the European rules Un président peut-il tenir ses promesses?, the author’s book, in French: contents, excerpts and reviews →
 What this page does not say
@@ -615,7 +693,7 @@ The influence of each Member State: the page does not relate votes against and a
 Coalitions: the blocking-minority calculation states what the rule requires, not which coalitions form.
 The Union’s other decisions: the page counts neither acts of the Commission, nor decisions of the European Central Bank, nor judgments of the Court of Justice, nor Council votes on non-legislative acts, such as those on signing a trade agreement.
 Thus the January 2026 decisions on signing the agreement between the Union and Mercosur, adopted by written procedure, fall outside the record, whatever each Member State’s vote.
-Case law: the page reads the Treaties in force, without the case law of the Court that interprets them.
+Case law: the page does not survey exhaustively the case law of the Court that interprets the Treaties; primacy and its limits are examined specifically, on the basis of the founding judgments and of five cases decided from 2020 to 2025.
 Dates: votes run to 11 December 2026 and transposition to 30 November 2025; the population is the one the Council uses for 2026.
 Frequently asked questions
 Can France block a European law?
@@ -629,6 +707,13 @@ In health, industry, culture, tourism, education, civil protection and administr
 6), without excluding other Union competences in the same sector, such as quality and safety standards for medicinal products (art.
 168(4)).
 In every case, France decides in compliance with Union law: it may not, for instance, within the scope of application of the Treaties, discriminate on grounds of nationality.
+Does European law take precedence over the French Constitution?
+For the Court of Justice of the European Union, yes: primacy also applies against national constitutions.
+For the French courts, the Constitution remains at the top of the domestic legal order, and France’s participation in the Union is itself written into it (art.
+88-1).
+The Constitutional Council reserves the principles inherent in France’s constitutional identity; the Conseil d’État, the constitutional requirements that Union law does not protect in an equivalent manner.
+Below the Constitution, where a law is incompatible with a rule of Union law that has direct effect in the case at hand, the court must disapply it if no consistent interpretation is possible.
+Neither the president nor Parliament therefore has the power to release France alone from a European obligation.
 How many times has France voted against a European law?
 In the public votes of the Council of the European Union on legislative acts, from 22 December 2009 to 11 December 2026, France voted against twice and abstained three times.
 The texts it voted against were adopted by qualified majority.
@@ -645,9 +730,19 @@ The EU average was 1.1%.
 According to the same edition, France’s deficit rose by 120% compared with the previous edition.
 Sources
 Treaty on European Union, consolidated version, Official Journal of the European Union C 202 of 7 June 2016 (EUR-Lex), art.
-4, 5, 15, 16 and 17.
+4, 5, 15, 16, 17, 19, 48 and 50; Declaration No 17 concerning primacy, annexed to the Final Act of the Intergovernmental Conference which adopted the Treaty of Lisbon, with the opinion of the Council Legal Service of 22 June 2007.
 Treaty on the Functioning of the European Union, same Official Journal, art.
-2 to 6, 18, 76, 238, 241, 258 to 260, 288, 293 and 294, and the whole Treaty for the legal bases; Protocol No 36 on transitional provisions.
+2 to 6, 18, 76, 238, 241, 258 to 260, 263, 267, 288, 293 and 294, and the whole Treaty for the legal bases; Protocol No 36 on transitional provisions.
+Primacy and the Constitution.
+Court of Justice of the European Union, judgments of 15 July 1964, Costa v E.N.E.L., case 6/64; of 17 December 1970, Internationale Handelsgesellschaft, case 11/70; of 24 June 2019, Popławski, case C-573/17, paragraphs 58 to 68; of 6 October 2020, La Quadrature du Net and Others, joined cases C-511/18, C-512/18 and C-520/18, paragraph 99 and operative part; of 18 December 2025, Commission v Poland, case C-448/23, paragraphs 229 and 230, and operative part (EUR-Lex).
+French Constitution of 4 October 1958, art.
+54, 55 and 88-1.
+Constitutional Council, decisions No 92-308 DC of 9 April 1992, No 97-394 DC of 31 December 1997, No 2004-505 DC of 19 November 2004, No 2006-540 DC of 27 July 2006, No 2007-560 DC of 20 December 2007 and No 2021-940 QPC of 15 October 2021.
+Conseil d’État, Assembly, 20 October 1989, Nicolo, No 108243; 30 October 1998, Sarran and Others, No 200286; 21 April 2021, French Data Network and Others, No 393099; 17 December 2021, No 437125.
+Cour de cassation, mixed chamber, 24 May 1975, Société des cafés Jacques Vabre, No 73-13.556; plenary assembly, 2 June 2000, Fraisse, No 99-60.274.
+European Commission, December 2021 infringements package, 2 December 2021 (closure of the proceedings against Germany).
+German Federal Constitutional Court, judgment of 5 May 2020, 2 BvR 859/15 and others.
+Polish Constitutional Tribunal, judgment of 7 October 2021, K 3/21.
 Council of the European Union, search of voting results on legislative acts (recorded on 12 December 2026); “voting result” notes of the public register of documents, linked to the five acts of the table; monthly summary of Council acts, May 2021 (ST 8962/21, 28 June 2021); General Secretariat of the Council, Guide to the ordinary legislative procedure, 2010, Annex III (doi 10.2860/74684).
 Council of the European Union, Council Decision (EU, Euratom) 2025/2427 of 17 November 2025 amending its Rules of Procedure, Annex III (population of each Member State for qualified majority, applicable in 2026), Official Journal of the European Union, L series, 27 November 2025 (EUR-Lex, CELEX 32025D2427).
 Official Journal of the European Union (EUR-Lex), the five acts of the table, linked row by row.

@@ -3,8 +3,8 @@
  "pages": {
   "budget-2027-votre-commune/_index.en.md": "2026-12-05",
   "budget-2027-votre-commune/_index.md": "2026-12-05",
-  "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.en.md": "2026-11-19",
-  "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.md": "2026-11-19",
+  "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.en.md": "2026-12-13",
+  "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.md": "2026-12-13",
   "comment-savoir-si-une-promesse-est-tenue/_index.en.md": "2026-11-18",
   "comment-savoir-si-une-promesse-est-tenue/_index.md": "2026-11-18",
   "cout-de-la-dette-publique/_index.en.md": "2026-11-18",
@@ -141,14 +141,16 @@
    "2026-11-18",
    "2026-11-19",
    "2026-11-27",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.md": [
    "2026-11-05",
    "2026-11-18",
    "2026-11-19",
    "2026-11-27",
-   "2026-12-12"
+   "2026-12-12",
+   "2026-12-13"
   ],
   "chercheur-independant/_index.en.md": [
    "2026-11-05",

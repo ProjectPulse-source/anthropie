@@ -42,7 +42,9 @@ Gardes (toutes ARRÊTENT ; le texte servi n'est relu que par U9) :
       Conseil) ;
   U4  la liste des actes de la France est cohérente avec ses comptes ; le total des votes est écrit en borne ;
   U5  transposition : contrôles de test_u_e4 (moyennes dans le texte de la Commission, cohérence 11 / 1 022) ;
-  U6  chaque citation des traités ajoutée en phase B retrouvée mot pour mot, FR et EN, dans le texte archivé ; passe B3 :
+  U6  chaque citation des traités ajoutée en phase B retrouvée mot pour mot, FR et EN, dans le texte archivé (13/12/2026 :
+      TUE, art. 4, § 2, identité nationale ; art. 48, § 4 ; art. 50, § 1, pour la section sur la primauté, qui ne cite la
+      jurisprudence qu'en paraphrase) ; passe B3 :
       les phrases que la page résume sans les citer (TFUE 238, § 3, FR et EN ; TFUE 168, § 4, FR, traité complet archivé)
       et la citation anglaise du TUE, art. 16, § 4, relues dans le texte archivé ;
   U7  citations SWP 2021 et 2024 et inventaire Polidori 2014 relus dans les PDF archivés ;
@@ -360,7 +362,11 @@ _F = {"tue4": ("tue_art4.xhtml", "4019e93305fc002c4ce5ea5a65ec38457268500ec2f5c0
       "294": ("art294.xhtml", "008fd767d317c9cd77b7d1e8a994dd0e005a68e28af3aee8bc46ace5d100bab3", "art294.xhtml", "f28e77b2eb8a2d684aa8ef5d561da0d02bc6fb27187c3b24684c8f8e4cf68d3e"),
       "tue15": ("tue_art15.xhtml", "fc407122bc62cbb556b24078ab925299abc9b002fefc4ef97e3a36d1978ca36e", "arttue15.xhtml", "fe12a3e23407f7ad895b55cb9265e482975e127d94fa493f23fd19e646de56a6"),
       "288": ("art288.xhtml", "2b8a537515a628443be5144133bc98ab1fd0cf8f6130e853405efa078c655838", "art288.xhtml", "ef4f449b6aca9f1a85211972a6a24dc2bd70c65ea097d7a97b18a46717d160ec"),
-      "p36": ("protocole36.xhtml", "a8acc5216ac00e3fd81433d03677284686ee3d8492d6b606546671b876a39ba4", "protocol36.xhtml", "51608d1fd040ea38f7e85f80075c5083e98ebfd9c3c7511030c514c9bccc1265")}
+      "p36": ("protocole36.xhtml", "a8acc5216ac00e3fd81433d03677284686ee3d8492d6b606546671b876a39ba4", "protocol36.xhtml", "51608d1fd040ea38f7e85f80075c5083e98ebfd9c3c7511030c514c9bccc1265"),
+      # 13/12/2026, primauté (section « Et si une décision française se heurte au droit de l'Union ? ») : TUE, art. 48 et
+      # 50, Cellar, expressions FR (.0002) et EN (.0005) du JO C 202/2016, archivés le 13/12/2026.
+      "tue48": ("tue_art48.xhtml", "70d215a161221a4cbd903fb9366a8925e928584de6ea06dfde3ff9df8eb8b65f", "arttue48.xhtml", "ba84e3e5f9385857dd663e7356dfc30f28ff8532aa27a537031a0d2276170c1a"),
+      "tue50": ("tue_art50.xhtml", "ded3abffeab92ba7ec8ae4a1bb30cd51f65fa6c846986c14543c80d26921d220", "arttue50.xhtml", "5e2ec536f1aef2dfa033b6e444e390228509369ba516b87879c78611a16834c2")}
 CITS = {
     "cit_tue4_1": ("tue4", "toute compétence non attribuée à l'Union dans les traités appartient aux États membres",
                    "competences not conferred upon the Union in the Treaties remain with the Member States"),
@@ -396,6 +402,13 @@ CITS = {
                 "A directive shall be binding, as to the result to be achieved, upon each Member State to which it is addressed, but shall leave to the national authorities the choice of form and methods"),
     "cit_238_2": ("238", "au moins 72 % des membres du Conseil, représentant des États membres réunissant au moins 65 % de la population de l'Union",
                   "at least 72 % of the members of the Council, representing Member States comprising at least 65 % of the population of the Union"),
+    # 13/12/2026, primauté : identité nationale (TUE, art. 4, § 2), révision ordinaire (art. 48, § 4), retrait (art. 50, § 1).
+    "cit_tue4_2id": ("tue4", "inhérente à leurs structures fondamentales politiques et constitutionnelles",
+                     "inherent in their fundamental structures, political and constitutional"),
+    "cit_48_4a": ("tue48", "d'un commun accord", "by common accord"),
+    "cit_48_4b": ("tue48", "conformément à leurs règles constitutionnelles respectives",
+                  "in accordance with their respective constitutional requirements"),
+    "cit_50_1": ("tue50", "conformément à ses règles constitutionnelles", "in accordance with its own constitutional requirements"),
 }
 # Protocole n° 36 : phrases non citées mais relues (la page les résume ; elles doivent rester dans le texte archivé).
 P36_LU = {"fr": ["Jusqu'au 31 octobre 2014, les dispositions suivantes sont en vigueur", "les voix des membres sont affectées de la pondération suivante",
@@ -2802,7 +2815,7 @@ def _main() -> int:
              "Commission ; citation « France and Hungary » et rang parmi les hausses « moderate » vérifiés" % (hz[0], fr(hz[1], 1)))
     tx = textes_traite()
     CA, CE = citations_traite(tx)
-    g.append("U6 : %d citations des traités (TUE 4, 5, 15, 16, 17 ; TFUE 2, 18, 76, 238, 241, 288, 293, 294) retrouvées mot pour mot, FR et EN ; protocole n° 36 relu ; TFUE 238, § 3 et 168, § 4 relus (phrases résumées)" % len(CITS))
+    g.append("U6 : %d citations des traités (TUE 4, 5, 15, 16, 17, 48, 50 ; TFUE 2, 18, 76, 238, 241, 288, 293, 294) retrouvées mot pour mot, FR et EN ; protocole n° 36 relu ; TFUE 238, § 3 et 168, § 4 relus (phrases résumées)" % len(CITS))
     sw_rows = list(csv.DictReader(open(SWP, encoding="utf-8")))
     RA = controler_actes(ACTES, sw_rows)
     g.append("U8 : %d actes relus (note du Conseil, acte publié FR et EN) ; %d décomptes recoupés par SWP, %d documentés à la source, composition État par État relue dans l'annexe (%d)"
