@@ -54,7 +54,8 @@
   "B6 : 1098 lois = 602 du champ + 492 exclues (traite 369, finances_fss 65, organique 57, constitutionnelle 1) + 4 entre deux legislatures",
   "B9 : aucun referendum depuis 2012 au registre du Conseil constitutionnel (9 scrutins, dernier le 2005-05-29) ; mutation (scrutin de 2013) arretee",
   "B2 : origine concordante AN/Dosleg ; champ XIV 98/214, XV 103-108/202, XVI 55/83, XVII 86/103 ; toutes natures hors traites XIV 110/260, XV 114/249, XVI 55/95, XVII 93/121 ; 4 lois entre deux legislatures",
-  "B3 : champ par session = barometre (8 sessions) ; 2024-2025 45/56 = Senat ; 2023-2024 30/51 = 58.8 %",
+  "B3 : 9 sessions identiques au barometre loi par loi (hors traites et traites) ; 0 loi(s) a cheval promulgation/publication",
+  "B3 : Senat 2024-2025 45/56 ; 2023-2024 30/51 = 58.8 %",
   "B8 : 41 engagements = 41 actes distincts ; 11 couples (texte, etape) a plusieurs engagements, dont PLF 2023 en premiere lecture (2022-10-19, 2022-11-02)",
   "B4 : engagements XIV 6, XV 1, XVI 23 (= fiche 64 et bulletins) ; XVI 21 PLF/PLFSS + 2 LPFP ; 0 motion adoptee XIV-XVI",
   "B4 ter : 2 engagement(s) de la XVIIe aux motions non votees au 12/12/2026 (moins de 10 jours)",
@@ -181,6 +182,10 @@
    "2024-2025": {
     "N": 56,
     "P": 45
+   },
+   "2025-2026": {
+    "N": 55,
+    "P": 39
    }
   },
   "engagements": {
@@ -404,6 +409,12 @@
      "56",
      "45",
      "80 %"
+    ],
+    [
+     "2025-2026",
+     "55",
+     "39",
+     "71 %"
     ]
    ]
   },
@@ -661,6 +672,12 @@
      "56",
      "45",
      "80%"
+    ],
+    [
+     "2025-2026",
+     "55",
+     "39",
+     "71%"
     ]
    ]
   },
@@ -878,6 +895,12 @@
   "HLmois": "juin 2024",
   "champ": "hors lois autorisant un traité, lois de finances et de financement de la sécurité sociale, lois organiques et lois constitutionnelles",
   "champ_def": "lois autorisant un traité (qui autorisent la France à ratifier ou approuver un accord international), lois de finances et de financement de la sécurité sociale (les budgets de l'État et de la sécurité sociale, et les lois spéciales qui, selon la loi organique relative aux lois de finances, en font partie), lois organiques (prévues par la Constitution pour en préciser certaines règles) et lois constitutionnelles (qui modifient la Constitution)",
+  "s2526_P": "39",
+  "s2526_N": "55",
+  "s2526_arr": "71",
+  "s2425_arr": "80",
+  "s_moinsP": "six",
+  "s_plusG": "cinq",
   "s1718_P": "12",
   "s1718_N": "41",
   "s2425_P": "45",
@@ -1063,6 +1086,12 @@
   "HLmois": "June 2024",
   "champ": "excluding laws authorising a treaty, finance and social security financing acts, institutional acts and constitutional acts",
   "champ_def": "laws authorising a treaty (which allow France to ratify or approve an international agreement), finance and social security financing acts (the State and social security budgets, and the special acts that the Institutional Act on Finance Laws classes as finance acts), institutional acts (provided for by the Constitution to specify some of its rules) and constitutional acts (which amend the Constitution)",
+  "s2526_P": "39",
+  "s2526_N": "55",
+  "s2526_arr": "71",
+  "s2425_arr": "80",
+  "s_moinsP": "six",
+  "s_plusG": "five",
   "s1718_P": "12",
   "s1718_N": "41",
   "s2425_P": "45",

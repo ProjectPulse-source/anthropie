@@ -86,7 +86,7 @@ import temoin_parite  # noqa: E402  -- témoin positif de la parité téléphone
 import pied_figure  # noqa: E402  -- pied commun des figures détaillées
 
 SRC = ROOT / "scripts" / "sources_adopter"
-REG_APPLIQUER = ROOT / "scripts" / "sources_appliquer" / "registre_concordance.csv"
+BARO_SESSIONS = SRC / "barometre_sessions.csv"  # témoin du champ par session, loi par loi (garde B3)
 PAGE_URL = "stephane-lalut.com/qui-peut-faire-adopter-une-loi/"
 PAGE_URL_EN = "stephane-lalut.com/en/who-can-get-a-law-passed-in-france/"
 OUT_DATA = ROOT / "data" / "promesses_adopter.json"
@@ -277,7 +277,7 @@ TEMOINS_TR = {
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 MOIS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
            "December"]
-SESSIONS = ["%d-%d" % (a, a + 1) for a in range(2017, 2025)]
+SESSIONS = ["%d-%d" % (a, a + 1) for a in range(2017, 2026)]  # sessions closes (la dernière : 30/09/2026)
 MOTS = {"une": 1, "un": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "six": 6, "sept": 7, "huit": 8, "neuf": 9, "dix": 10}
 TEMOINS = {
     "cit_fiche64": ("fiche64", "Cet instrument a néanmoins été utilisé à six reprises, sur deux projets de loi différents, "
@@ -335,6 +335,14 @@ def lire_csv(p: Path, sep=",") -> list[dict]:
     return list(csv.DictReader(io.StringIO(p.read_text(encoding="utf-8")), delimiter=sep))
 
 
+def lire_extrait(p: Path) -> tuple[str, list[dict]]:
+    """Extrait précédé d'une ligne de provenance (# source: …) : la ligne est rendue avec les lignes."""
+    tete, corps = p.read_text(encoding="utf-8").split("\n", 1)
+    if not tete.startswith("# source:"):
+        raise Arret("B3 : %s sans ligne de provenance" % p.name)
+    return tete, list(csv.DictReader(io.StringIO(corps), delimiter=";"))
+
+
 def lire() -> dict:
     const = {}
     for k, (f, _) in CONST.items():
@@ -345,7 +353,7 @@ def lire() -> dict:
     pages.update(json.loads((SRC / (F52 + ".json")).read_text(encoding="utf-8")))
     pages["fiche52"]["sha256_lu"] = hashlib.sha256((SRC / (F52 + ".pdf")).read_bytes()).hexdigest()
     return {"const": const, "lois": lire_csv(SRC / "e2_lois.csv"), "eng": lire_csv(SRC / "e3_engagements.csv"),
-            "bull": lire_csv(SRC / "bulletins_493.csv"), "reg": lire_csv(REG_APPLIQUER, ";"),
+            "bull": lire_csv(SRC / "bulletins_493.csv"), "baro": lire_extrait(BARO_SESSIONS),
             "e1": lire_csv(SRC / "e1_initiatives_extrait.csv"), "dep": lire_csv(SRC / "bulletins_depots.csv"),
             "pages": pages}
 
@@ -515,20 +523,37 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
                 leg["17"]["N"], x14["Ptot"], x14["Ntot"], x15["Ptot"], x15["Ntot"], leg["16"]["Ptot"], leg["16"]["Ntot"],
                 leg["17"]["Ptot"], leg["17"]["Ntot"], len(hors)))
 
-    # --- témoins par session (autre producteur pour le champ ; publication du Sénat pour l'origine)
-    regN = collections.Counter(r["session"] for r in S["reg"])
+    # --- témoins par session. Champ : le baromètre de l'application des lois (fichier complet de l'Assemblée,
+    # barometre_sessions.csv), comparé LOI PAR LOI par numéro, traités compris (visa du 13/12/2026, V1b : une
+    # substitution de deux textes à total constant passait l'ancien compte). Même producteur que les données de
+    # l'Assemblée : il ne confirme que le champ ; l'origine, c'est la base Dosleg du Sénat qui la confirme (B2).
+    _, baro = S["baro"]
+    front = [b["numero"] for b in baro if session(b["date_promulgation"]) != session(b["date_publication"])]
     ses = {}
     for s in SESSIONS:
         o = [r for r in L if r["nature"] != "traite" and r["legislature"] != "" and session(r["date_promulgation"]) == s]
         ses[s] = {"N": len(o), "P": sum(1 for r in o if parl(r))}
-        if ses[s]["N"] != regN[s]:
-            raise Arret("B3 : session %s : %d lois hors traites ici, %d au barometre (Appliquer)" % (s, ses[s]["N"], regN[s]))
+        for conv, ici in (("non", {r["numero"] for r in o}),
+                          ("oui", {r["numero"] for r in L if r["nature"] == "traite" and session(r["date_promulgation"]) == s})):
+            la = {b["numero"] for b in baro if b["convention"] == conv and session(b["date_promulgation"]) == s}
+            if ici != la:
+                raise Arret("B3 : session %s : %s : %s ici seulement, %s au barometre "
+                            "seulement" % (s, "traites" if conv == "oui" else "lois hors traites", sorted(ici - la)[:3],
+                                            sorted(la - ici)[:3]))
+    # V1c : la phrase de la page sur les deux dernières sessions (« de … à … : n de moins issues d'une proposition,
+    # m de plus issues d'un projet ») n'est vraie que dans ce sens.
+    a, b = ses[SESSIONS[-2]], ses[SESSIONS[-1]]
+    if not (b["P"] < a["P"] and b["N"] - b["P"] > a["N"] - a["P"] and b["P"] * a["N"] < a["P"] * b["N"]):
+        raise Arret("B3 bis : %s -> %s : %d/%d -> %d/%d : « moins issues d'une proposition, plus issues d'un projet, "
+                    "part en baisse » ne tient plus, reecrire la phrase" % (SESSIONS[-2], SESSIONS[-1], a["P"], a["N"], b["P"], b["N"]))
+    g.append("B3 : %d sessions identiques au barometre loi par loi (hors traites et traites) ; %d loi(s) a cheval "
+             "promulgation/publication" % (len(SESSIONS), len(front)))
     if (ses["2024-2025"]["P"], ses["2024-2025"]["N"]) != (45, 56) or "(45 sur 56)" not in cit["cit_senat_origine"]:
         raise Arret("B3 : 2024-2025 : %d/%d contre 45 sur 56 publies par le Senat" % (ses["2024-2025"]["P"], ses["2024-2025"]["N"]))
     p2324 = 100 * ses["2023-2024"]["P"] / ses["2023-2024"]["N"]
     if not (int(p2324) == 58 and round(p2324) != 58):  # phrase : « le Sénat écrit 58 % ; arrondi, le tableau donne 59 % »
         raise Arret("B3 : 2023-2024 : %.1f %% : « 58 %% a l'unite inferieure, autre valeur a l'arrondi » faux" % p2324)
-    g.append("B3 : champ par session = barometre (8 sessions) ; 2024-2025 45/56 = Senat ; 2023-2024 %d/%d = %.1f %%"
+    g.append("B3 : Senat 2024-2025 45/56 ; 2023-2024 %d/%d = %.1f %%"
              % (ses["2023-2024"]["P"], ses["2023-2024"]["N"], p2324))
 
     # --- B8 (passe B3, 12/10/2026) : unité de E3. Le compte est celui des actes ; un même projet peut recevoir plusieurs
@@ -821,7 +846,10 @@ def affichage(r: dict, lang: str) -> dict:
     A.update({"HLn": lg.lettres(hl["N"], lang), "HLmois": ("%s %d" % (MOIS[mo - 1], an)) if lang == "fr" else "%s %d" % (MOIS_EN[mo - 1], an),
               "champ": ("hors " if lang == "fr" else "excluding ") + lg.enumere([v[0 if lang == "fr" else 1] for v in EXCLUES.values()], lang),
               "champ_def": lg.enumere(["%s (%s)" % ((v[0], v[2]) if lang == "fr" else (v[1], v[3])) for v in EXCLUES.values()], lang)})
-    s1, s2, s3 = r["ses"]["2017-2018"], r["ses"]["2024-2025"], r["ses"]["2023-2024"]
+    s1, s2, s3, s4 = r["ses"]["2017-2018"], r["ses"]["2024-2025"], r["ses"]["2023-2024"], r["ses"]["2025-2026"]
+    A.update({"s2526_P": N(s4["P"]), "s2526_N": N(s4["N"]), "s2526_arr": N(pct(s4["P"], s4["N"])),
+              "s2425_arr": N(pct(s2["P"], s2["N"])), "s_moinsP": lg.lettres(s2["P"] - s4["P"], lang),
+              "s_plusG": lg.lettres((s4["N"] - s4["P"]) - (s2["N"] - s2["P"]), lang)})
     A.update({"s1718_P": N(s1["P"]), "s1718_N": N(s1["N"]), "s2425_P": N(s2["P"]), "s2425_N": N(s2["N"]),
               "s2324_P": N(s3["P"]), "s2324_N": N(s3["N"]), "s2324_pct": N(pct(s3["P"], s3["N"]), 1),
               "s2324_arr": N(pct(s3["P"], s3["N"]))})
@@ -1357,6 +1385,22 @@ def autotest(S: dict) -> list[str]:
                 r["origine_AN"] = "gouvernement"
                 return
 
+    def echange(m):  # V1b : deux lois échangées entre 2024-2025 et 2025-2026, totaux inchangés (B3 doit mordre)
+        x = next(r for r in m["lois"] if r["nature"] == "ordinaire" and session(r["date_promulgation"]) == "2024-2025")
+        y = next(r for r in m["lois"] if r["nature"] == "ordinaire" and session(r["date_promulgation"]) == "2025-2026")
+        x["date_promulgation"], y["date_promulgation"] = y["date_promulgation"], x["date_promulgation"]
+
+    def session_2425_basse(m):  # V1c : sept lois parlementaires de 2024-2025 passées au Gouvernement (39/55 > 38/56)
+        k = 0
+        for r in m["lois"]:
+            if r["nature"] == "ordinaire" and session(r["date_promulgation"]) == "2024-2025" and r["origine"] != "gouvernement":
+                for c in ("origine", "origine_AN", "origine_Dosleg"):
+                    if r[c]:
+                        r[c] = "gouvernement"
+                k += 1
+                if k == 7:
+                    return
+
     def retire(m):
         for i, r in enumerate(m["lois"]):
             if r["nature"] == "ordinaire" and session(r["date_promulgation"]) == "2024-2025":
@@ -1499,6 +1543,8 @@ def autotest(S: dict) -> list[str]:
             ("loi financiere de la XVe engagee", fin_xv, "B7", "XIVe ou la XVe"),
             ("origine changee dans une source", origine, "B2", "origine AN"),
             ("loi 2024-2025 retiree", retire, "B3", "session 2024-2025"),
+            ("deux lois echangees entre sessions, totaux constants", echange, "B3", "ici seulement"),
+            ("2024-2025 abaissee sous 2025-2026", session_2425_basse, "B3 bis", "reecrire la phrase"),
             ("engagement XVIe retire", engagement, "B4", "fiche n"),
             ("motion XVIIe sans vote depuis 30 jours", attente_vieille, "B4 ter", "plus de 10 jours"),
             ("art. 49 altere", citation, "B1", "49b"),

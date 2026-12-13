@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte b8a89b3bb6c70fe1 (586 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte 4c4856ff8dc29606 (594 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire adopter une loi ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -10,8 +10,8 @@ Sous la XVIe législature (2022-2024), 55 des 83 lois ordinaires promulguées ho
 Comment expliquer cet écart ?
 Page mise à jour le 13 décembre 2026
 Promesses présidentielles
-Deux résultats, deux points de départ
-Ils ne partent pas des mêmes textes.
+Sous la XVIe législature, comment la plupart des lois ont-elles pu être issues de propositions, alors que la plupart des propositions des députés n’ont pas atteint la séance ?
+Les deux résultats ne partent pas des mêmes textes.
 Le premier part des lois et remonte à leur origine : sur les 83 lois ordinaires promulguées hors traités sous la XVIe législature, 32 sont issues d’une proposition déposée à l’Assemblée, 23 d’une proposition déposée au Sénat, 28 d’un projet du Gouvernement.
 Le second part des propositions et suit leur sort : sur les 1 241 propositions de loi ordinaires déposées en premier lieu à l’Assemblée, 1 131 n’y ont pas été examinées en séance avant la dissolution, d’après ses données.
 Les propositions sont bien plus nombreuses que les projets : une petite part d’entre elles, en aboutissant, peut fournir la plupart des lois ordinaires promulguées hors traités, alors même que la majorité des propositions des députés n’a pas atteint la séance.
@@ -154,13 +154,16 @@ Ce qui a été vérifié, et comment
 Pour chaque loi promulguée depuis juin 2012, les données ouvertes de l’Assemblée nationale et la base Dosleg du Sénat sont rapprochées par le numéro de la loi au Journal officiel.
 Pour toutes les lois présentes dans les deux sources, celles-ci donnent la même origine.
 Certaines lois des XIVe et XVe législatures manquent aux fichiers de l’Assemblée, parce que leur dossier a été ouvert sous la législature précédente : leur origine ne repose que sur le Sénat, d’où la borne « au moins » du tableau et le triangle de la figure.
-Deux contrôles viennent d’autres sources.
-Session par session, de 2017-2018 à 2024-2025, le nombre de lois promulguées hors traités est exactement celui que compte le baromètre de l’application des lois, publié par l’Assemblée nationale à partir des données de la Direction de l’information légale et administrative (DILA).
+Deux contrôles s’y ajoutent.
+Session par session, de 2017-2018 à 2025-2026, les lois promulguées hors traités sont, une à une, celles que compte le baromètre de l’application des lois, publié par l’Assemblée nationale à partir des données de la Direction de l’information légale et administrative (DILA), et les traités écartés sont ses conventions ; venu du même producteur que les données de l’Assemblée, ce témoin confirme le champ, non l’origine.
 Et le Sénat écrit, pour 2024-2025 : « Sur la session, 80 % des lois adoptées (45 sur 56) sont d’origine parlementaire, contre 58 % en 2023-2024 » ; le décompte loi par loi donne 45 lois d’origine parlementaire sur 56.
 Pour 2023-2024, il donne 30 sur 51, soit 58,8 %, que le tableau arrondit à 59 % ; le Sénat, cité ci-dessus, retient l’unité inférieure.
 Le Sénat parle de lois adoptées, ce relevé de lois promulguées : les deux comptes coïncident pour 2024-2025.
-Le tableau s’arrête à cette session, la dernière que couvre le rapport du Sénat sur l’application des lois : il sert à ce contrôle, et non à montrer une tendance d’une session à l’autre.
-Par session, toutes natures sauf les traités
+Pour la session 2025-2026, close le 30 septembre 2026, le rapport du Sénat sur l’application des lois, qui donne le compte du Sénat, n’est pas encore paru : l’origine de chacune des 55 lois repose sur les données de l’Assemblée et la base Dosleg du Sénat, qui concordent.
+À champ constant, la part des lois issues d’une proposition passe de 80 % (45 sur 56) en 2024-2025 à 71 % (39 sur 55) en 2025-2026 : six lois de moins issues d’une proposition, cinq de plus issues d’un projet.
+Un écart d’une session à l’autre ne fait pas une tendance : le tableau ne dit ni un retournement durable ni un recul du pouvoir des parlementaires.
+Son champ (toutes natures, hors traités, par date de promulgation) n’est pas celui de la figure par législature : les lignes du tableau ne s’ajoutent pas à celles de la figure et ne se comparent pas à elles.
+Par session (du 1er octobre au 30 septembre, selon la date de promulgation), lois de toutes natures sauf les traités
 Session
 Lois promulguées hors traités
 D’origine parlementaire
@@ -197,6 +200,10 @@ Part
 56
 45
 80 %
+2025-2026
+55
+39
+71 %
 Combien de propositions de loi arrivent en séance ?
 Peu.
 Dans chacune des trois législatures closes, environ neuf propositions de loi ordinaires sur dix déposées en premier lieu à l’Assemblée nationale n’avaient pas été examinées en séance à la fin de la législature, d’après les données de l’Assemblée : 1 402 sur 1 555 sous la XIVe (90 %), 1 964 sur 2 160 sous la XVe (91 %), 1 131 sur 1 241 sous la XVIe (91 %).
@@ -207,6 +214,7 @@ Test de sensibilité : retirer l’écart net entre les dépôts des données de
 Ces nombres comptent les dépôts dans les données ouvertes de l’Assemblée.
 Ses bulletins statistiques en comptent un peu moins : 17, 5 et 3 propositions de moins selon la législature, sans liste qui permette d’identifier les textes en cause.
 Si l’on retire tout cet excès à la fois du total et des propositions restées sans examen, il en reste 1 385 sur 1 538, 1 959 sur 2 155 et 1 128 sur 1 238 : toujours environ neuf sur dix.
+L’écart retiré est un solde : des textes comptés d’un seul côté, dans un sens comme dans l’autre, peuvent se compenser, si bien que ce solde peut cacher des différences texte par texte, que l’absence de liste ne permet pas de vérifier.
 Les valeurs en tableau, avec le test de sensibilité au retrait de l’écart net
 Législature de dépôt
 Propositions de loi ordinaires déposées à l’Assemblée
@@ -364,19 +372,19 @@ Une seule date diffère, d’un jour, pour un engagement de novembre 2022 ; le c
 Pour quelques motions, les données ne contiennent pas l’acte de vote ; les bulletins donnent leurs scrutins, tous sous la majorité requise.
 Les lois financières concernées sont retrouvées par l’identifiant de dossier de l’Assemblée, commun aux deux fichiers ; le script qui produit cette page vérifie que chaque engagement rangé parmi ceux qui visent un projet de loi de finances ou de financement de la sécurité sociale porte bien sur une loi de cette nature, et qu’aucun autre engagement ne porte sur une telle loi.
 Confrontation à la recherche : ce que pèse l’origine d’une loi
-Mesuré ici.
+Ce que nous observons.
 L’origine formelle, au dépôt, de chaque loi promulguée depuis 2012 ; le sort des propositions déposées à l’Assemblée ; les engagements de responsabilité.
-Qui a écrit les textes, et ce qu’ils pèsent, ne l’est pas.
-Cohérent avec.
+Qui a écrit les textes, et ce qu’ils pèsent, n’est pas mesuré ici.
+Ce qu’apportent les autres travaux.
 La hausse prolonge une série plus longue.
-Selon les décomptes annuels du Sénat, qui comptent aussi les lois de finances et les lois organiques, la part des lois issues d’une proposition est restée entre 7 et 25 % d’une législature à l’autre de 1959 à 2007, sauf de 1997 à 2002 (35 %) ; elle dépasse un tiers après la révision de 2008, qui a partagé l’ordre du jour entre le Gouvernement et les assemblées, puis la moitié depuis 2022 (décomptes regroupés ici par législature, à l’année près, et recalculés à partir des effectifs de chaque ligne : le tableau du Sénat imprime pour 2008-2009 un total de « 435 » lois au lieu de 45, et pour 2024-2025 une part des projets de « 33 % » quand ils sont 11 sur 56).
-Mis en danger par.
-Les travaux qui interdisent de lire l’origine d’une loi comme la mesure de son poids ou comme le nom de son auteur.
-En 2014-2015 et 2015-2016, les propositions de loi représentaient respectivement 29 et 54 % des lois adoptées, mais 11 et 17 % des articles et 5 à 10 % du volume des textes, selon deux membres des services de l’Assemblée (Schenberg et Thiers, 2017).
-En 2021-2022, la procédure accélérée, que seul le Gouvernement peut engager, l’a été sur 22 des 30 propositions de l’Assemblée examinées au Sénat (rapport annuel du Sénat) : un soutien du Gouvernement, non la preuve qu’il a écrit ces textes.
-La hausse n’est pas non plus l’effet de la seule absence de majorité : de 1988 à 1992, sous un gouvernement minoritaire mais avant le partage de l’ordre du jour, la part est restée à 14 % (décomptes du Sénat).
-Et si tous les engagements récents portent sur des textes financiers, c’est aussi que, depuis 2008, la Constitution limite leur usage à un autre texte par session, quand il reste illimité pour les budgets ; de 1988 à 1991, Michel Rocard engageait la responsabilité de son gouvernement surtout sur des textes ordinaires, 16 fois sur 28 (de Saint-Sernin, 2023).
-Non établi.
+Selon les décomptes annuels du Sénat, qui comptent aussi les lois de finances et les lois organiques, mais non les conventions internationales, la part des lois issues d’une proposition est restée entre 7 et 25 % d’une législature à l’autre de 1959 à 2007, sauf de 1997 à 2002 (35 %) ; elle dépasse un tiers après la révision de 2008, qui a partagé l’ordre du jour entre le Gouvernement et les assemblées, puis la moitié depuis 2022 (décomptes regroupés ici par législature, à l’année près, et recalculés à partir des effectifs de chaque ligne : le tableau du Sénat imprime pour 2008-2009 un total de « 435 » lois au lieu de 45, et pour 2024-2025 une part des projets de « 33 % » quand ils sont 11 sur 56).
+Ce qui fragilise cette lecture.
+L’origine d’une loi ne mesure pas son poids et ne désigne pas son auteur.
+En 2014-2015 et 2015-2016, les propositions de loi représentaient respectivement 29 et 54 % des lois adoptées, mais moins de 11 % puis 17,4 % des articles et 5 à 10 % du volume des textes, selon deux membres des services de l’Assemblée (Schenberg et Thiers, 2017).
+En 2021-2022, la procédure accélérée, que seul le Gouvernement peut engager, l’a été sur 22 des 30 propositions de l’Assemblée examinées au Sénat (calcul à partir du rapport annuel du Sénat) : le Gouvernement a accéléré l’examen de ces 22 textes, ce qui ne dit pas qui les a écrits.
+La hausse n’est pas non plus l’effet de la seule absence de majorité : de 1988 à 1992, sous des gouvernements minoritaires mais avant le partage de l’ordre du jour, la part est restée à 14 % (décomptes du Sénat).
+Et si tous les engagements récents portent sur des textes financiers, la règle de 2008, qui limite le recours à un autre texte par session quand il reste illimité pour les budgets, ne suffit pas à l’expliquer : elle n’a entraîné, selon de Saint-Sernin, ni baisse significative du recours ni « recentrage à l’égard des textes financiers ou de financement », et il a fallu attendre 2022 pour qu’il porte de nouveau sur des textes budgétaires ; de 1988 à 1991, Michel Rocard avait engagé la responsabilité de son gouvernement le plus souvent sur des textes non financiers, 16 fois sur 28 (d’après de Saint-Sernin, 2023).
+Ce qui reste ouvert.
 Aucune des études lues ne chiffre la part des lois votées qui ont été préparées dans un ministère ; aucune mesure du contenu des lois des XVIe et XVIIe législatures n’a été lue ; les sources lues ne séparent pas l’effet des règles de 2008, celui de la majorité relative et celui de la raréfaction des projets déposés.
 Références lues
 Sénat, Direction de la Séance, Rapport statistique annuel, « Comparaisons statistiques pluriannuelles », tableau E, « Origine des lois promulguées depuis 1959 », session 2024-2025.
