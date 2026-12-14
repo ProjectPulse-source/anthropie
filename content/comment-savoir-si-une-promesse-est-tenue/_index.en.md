@@ -221,6 +221,8 @@ In this box (*Emploi, chômage, revenus du travail*, 2026 edition, overview, box
 
 Unédic, the joint body that runs unemployment insurance, repeats Insee's August figure, writing that "{{< mes-val "cit_unedic" >}}", while quoting Insee's caveats: the verb "explain" lends the contribution an explanatory power that the measurement does not establish. Neither Insee nor Unédic measures what unemployment would have been without the law; saying so either way requires an evaluation that these publications do not yet contain.
 
+The gap between register and survey is not peculiar to France, and a registration rule can shift a register: in Germany, according to the Federal Employment Agency's research institute, registering social assistance recipients was behind about half of the rise in registrants in 2005; in the United Kingdom, a new benefit pushed up the number of claimants independently of the economy, and a series was rebuilt on a constant rule.
+
 {{< confrontation-recherche verifie="2026-12-13" publie="oui" resume="the same gap elsewhere, and what pledge studies count" >}}
 **What we observe.** Two measures of unemployment in France, their overlap in 2024 and the rule changes to the register since 2022. The page does not measure the effect of any policy.
 

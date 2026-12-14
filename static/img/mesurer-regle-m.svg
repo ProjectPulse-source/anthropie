@@ -27,7 +27,7 @@
 <text x="173.5" y="174.0" font-size="13.5" fill="#52514e" text-anchor="middle">2022</text>
 <text x="245.9" y="174.0" font-size="13.5" fill="#52514e" text-anchor="start">2025</text>
 <text x="239.4" y="158.0" font-size="13.5" fill="#52514e" text-anchor="middle">fin 2024</text>
-<text x="298.0" y="368.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">3e trimestre 2026 : 3,4 M</text>
+<text x="298.0" y="368.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">3ᵉ trimestre 2026 : 3,4 M</text>
 <text x="0.0" y="408.0" font-size="15.5" fill="#52514e" text-anchor="start" font-weight="600">Hors bénéficiaires du RSA</text>
 <text x="0.0" y="426.0" font-size="15.5" fill="#52514e" text-anchor="start" font-weight="600">et hors jeunes en parcours</text>
 <rect x="159.6" y="466.0" width="27.8" height="158.0" fill="#eeede8" opacity="0.6"/>
@@ -51,14 +51,14 @@
 <text x="173.5" y="464.0" font-size="13.5" fill="#52514e" text-anchor="middle">2022</text>
 <text x="245.9" y="464.0" font-size="13.5" fill="#52514e" text-anchor="start">2025</text>
 <text x="239.4" y="448.0" font-size="13.5" fill="#52514e" text-anchor="middle">fin 2024</text>
-<text x="298.0" y="658.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">3e trimestre 2026 : 2,4 M</text>
+<text x="298.0" y="658.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">3ᵉ trimestre 2026 : 2,4 M</text>
 <text x="0.0" y="682.0" font-size="13.5" fill="#52514e" text-anchor="start">Bandes : nouveau formulaire</text>
 <text x="0.0" y="700.0" font-size="13.5" fill="#52514e" text-anchor="start">d’actualisation, 2022 ; formulaire</text>
 <text x="0.0" y="718.0" font-size="13.5" fill="#52514e" text-anchor="start">modifié, octobre-novembre 2024.</text>
 <text x="0.0" y="736.0" font-size="13.5" fill="#52514e" text-anchor="start">Trait vertical pointillé : loi pour le</text>
-<text x="0.0" y="754.0" font-size="13.5" fill="#52514e" text-anchor="start">plein emploi, 1er janvier 2025.</text>
-<text x="0.0" y="772.0" font-size="13.5" fill="#52514e" text-anchor="start">Les deux séries sautent au 1er</text>
-<text x="0.0" y="790.0" font-size="13.5" fill="#52514e" text-anchor="start">trimestre 2025 et reculent au 2e</text>
+<text x="0.0" y="754.0" font-size="13.5" fill="#52514e" text-anchor="start">plein emploi, 1ᵉʳ janvier 2025.</text>
+<text x="0.0" y="772.0" font-size="13.5" fill="#52514e" text-anchor="start">Les deux séries sautent au 1ᵉʳ</text>
+<text x="0.0" y="790.0" font-size="13.5" fill="#52514e" text-anchor="start">trimestre 2025 et reculent au 2ᵉ</text>
 <text x="0.0" y="808.0" font-size="13.5" fill="#52514e" text-anchor="start">(affectées notamment par</text>
 <text x="0.0" y="826.0" font-size="13.5" fill="#52514e" text-anchor="start">l’actualisation automatique de janvier</text>
 <text x="0.0" y="844.0" font-size="13.5" fill="#52514e" text-anchor="start">à mars 2025) ; leur écart ne mesure</text>
@@ -80,10 +80,10 @@
 <text class="pied-note" x="0" y="1121.0" font-size="13.5" fill="#52514e">la Dares. Champ et période différents</text>
 <text class="pied-note" x="0" y="1138.0" font-size="13.5" fill="#52514e">de ceux de la figure du croisement</text>
 <text class="pied-note" x="0" y="1155.0" font-size="13.5" fill="#52514e">2024. Séries non labellisées depuis le</text>
-<text class="pied-note" x="0" y="1172.0" font-size="13.5" fill="#52514e">1er janvier 2025 :</text>
+<text class="pied-note" x="0" y="1172.0" font-size="13.5" fill="#52514e">1ᵉʳ janvier 2025 :</text>
 <text class="pied-note" x="0" y="1189.0" font-size="13.5" fill="#52514e">l’Autorité de la statistique publique</text>
 <text class="pied-note" x="0" y="1206.0" font-size="13.5" fill="#52514e">a suspendu leur label de 2021, valable</text>
 <text class="pied-note" x="0" y="1223.0" font-size="13.5" fill="#52514e">jusqu’au 20 mai 2026.</text>
-<text class="pied-licence" x="0" y="1244.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="1261.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+<text class="pied-licence" x="0" y="1244.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut,</text>
+<text class="pied-licence" x="0" y="1261.0" font-size="13.5" fill="#6f6c66">CC BY 4.0 · stephane-lalut.com</text>
 </svg>

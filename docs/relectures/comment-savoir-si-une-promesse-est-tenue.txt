@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /comment-savoir-si-une-promesse-est-tenue/ ; empreinte e49de703cdab6e36 (457 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /comment-savoir-si-une-promesse-est-tenue/ ; empreinte db724abc35ad231a (458 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment savoir si une promesse est tenue ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -204,6 +204,7 @@ Dans cet encadré (Emploi, chômage, revenus du travail, édition 2026, Vue d’
 Il fait état d’« une faible contribution haussière des bénéficiaires du RSA sur les taux d’activité et de chômage », et rappelle les limites de toute mesure par enquête : « l’aléa d’échantillonnage conduisant à une certaine variabilité et la difficulté à distinguer précisément les publics concernés ».
 L’Unédic, organisme paritaire qui gère l’assurance chômage, reprend le chiffre d’août de l’Insee en écrivant que « cette loi expliquerait près de la moitié de la hausse du taux de chômage depuis fin 2024 », tout en citant les réserves de l’Insee : le verbe « expliquer » prête à la contribution un pouvoir explicatif que la mesure n’établit pas.
 Ni l’Insee ni l’Unédic ne mesurent ce que le chômage aurait été sans la loi ; le dire dans un sens ou dans l’autre suppose une évaluation qui n’existe pas encore dans ces publications.
+L’écart entre registre et enquête n’est pas propre à la France, et une règle d’inscription peut déplacer un registre : en Allemagne, selon l’institut de l’agence pour l’emploi, l’inscription des allocataires de l’aide sociale était à l’origine d’environ la moitié de la hausse des inscrits en 2005 ; au Royaume-Uni, une prestation nouvelle a fait monter le nombre de demandeurs indemnisés indépendamment de l’économie, et une série a été reconstruite à règle constante.
 Confrontation à la recherche : le même écart, ailleurs, et ce que comptent les études de promesses
 Ce que nous observons.
 Deux mesures du chômage en France, leur recouvrement en 2024 et les changements de règle du registre depuis 2022.
@@ -414,7 +415,7 @@ Catégorie A publiée
 3,8 M
 4,2 M
 fin 2024
-3e trimestre 2026 : 3,4 M
+3ᵉ trimestre 2026 : 3,4 M
 Hors bénéficiaires du RSA et hors jeunes en parcours
 2,2 M
 2,6 M
@@ -423,14 +424,14 @@ Hors bénéficiaires du RSA et hors jeunes en parcours
 3,8 M
 4,2 M
 fin 2024
-3e trimestre 2026 : 2,4 M
+3ᵉ trimestre 2026 : 2,4 M
 Bandes : nouveau formulaire d’actualisation, 2022 ; formulaire modifié, octobre-novembre 2024.
-Trait vertical pointillé : loi pour le plein emploi, 1er janvier 2025.
-Les deux séries sautent au 1er trimestre 2025 et reculent au 2e (affectées notamment par l’actualisation automatique de janvier à mars 2025) ; leur écart ne mesure pas l’effet de la loi pour le plein emploi.
+Trait vertical pointillé : loi pour le plein emploi, 1ᵉʳ janvier 2025.
+Les deux séries sautent au 1ᵉʳ trimestre 2025 et reculent au 2ᵉ (affectées notamment par l’actualisation automatique de janvier à mars 2025) ; leur écart ne mesure pas l’effet de la loi pour le plein emploi.
 Dares et France Travail, moyenne trimestrielle des inscrits en fin de mois, France hors Mayotte, données CVS-CJO (série hors bénéficiaires du RSA et hors jeunes en parcours depuis 2018)
 Jeunes en parcours : en contrat d’engagement jeune (CEJ), en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares.
 Champ et période différents de ceux de la figure du croisement 2024.
-Séries non labellisées depuis le 1er janvier 2025 : l’Autorité de la statistique publique a suspendu leur label de 2021, valable jusqu’au 20 mai 2026.
+Séries non labellisées depuis le 1ᵉʳ janvier 2025 : l’Autorité de la statistique publique a suspendu leur label de 2021, valable jusqu’au 20 mai 2026.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Inscrits en catégorie A : série publiée et série hors bénéficiaires du RSA et hors jeunes en parcours
 France hors Mayotte, moyenne trimestrielle des inscrits en fin de mois, CVS-CJO ; même échelle pour les deux panneaux
@@ -449,10 +450,10 @@ Hors bénéficiaires du RSA et hors jeunes en parcours
 2025 : loi
 fin 2024 : formulaire
 Bandes : nouveau formulaire d’actualisation, 2022 ; formulaire modifié, octobre-novembre 2024.
-Trait vertical pointillé : loi pour le plein emploi, 1er janvier 2025.
-Les deux séries sautent au 1er trimestre 2025 et reculent au 2e (affectées notamment par l’actualisation automatique de janvier à mars 2025) ; leur écart ne mesure pas l’effet de la loi pour le plein emploi.
+Trait vertical pointillé : loi pour le plein emploi, 1ᵉʳ janvier 2025.
+Les deux séries sautent au 1ᵉʳ trimestre 2025 et reculent au 2ᵉ (affectées notamment par l’actualisation automatique de janvier à mars 2025) ; leur écart ne mesure pas l’effet de la loi pour le plein emploi.
 Dares et France Travail, moyenne trimestrielle des inscrits en fin de mois, France hors Mayotte, données CVS-CJO (série hors bénéficiaires du RSA et hors jeunes en parcours depuis 2018)
 Jeunes en parcours : en contrat d’engagement jeune (CEJ), en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (Pacea) ou en accompagnement individualisé des jeunes de France Travail (AIJ), selon la Dares.
 Champ et période différents de ceux de la figure du croisement 2024.
-Séries non labellisées depuis le 1er janvier 2025 : l’Autorité de la statistique publique a suspendu leur label de 2021, valable jusqu’au 20 mai 2026.
+Séries non labellisées depuis le 1ᵉʳ janvier 2025 : l’Autorité de la statistique publique a suspendu leur label de 2021, valable jusqu’au 20 mai 2026.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/comment-savoir-si-une-promesse-est-tenue/

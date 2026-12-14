@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte 406c7dad063feb06 (463 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte dcdeee2a81ff9831 (464 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How can we tell whether a promise was kept?
 By Stéphane Lalut, economist and independent researcher.
@@ -208,6 +208,7 @@ In this box (Emploi, chômage, revenus du travail, 2026 edition, overview, box 5
 It reports “a small upward contribution of RSA recipients to the activity and unemployment rates”, and recalls the limits of any survey-based measure: “sampling error, which causes some variability, and the difficulty of identifying the groups concerned precisely”.
 Unédic, the joint body that runs unemployment insurance, repeats Insee’s August figure, writing that “this law is said to explain nearly half of the rise in the unemployment rate since end-2024”, while quoting Insee’s caveats: the verb “explain” lends the contribution an explanatory power that the measurement does not establish.
 Neither Insee nor Unédic measures what unemployment would have been without the law; saying so either way requires an evaluation that these publications do not yet contain.
+The gap between register and survey is not peculiar to France, and a registration rule can shift a register: in Germany, according to the Federal Employment Agency’s research institute, registering social assistance recipients was behind about half of the rise in registrants in 2005; in the United Kingdom, a new benefit pushed up the number of claimants independently of the economy, and a series was rebuilt on a constant rule.
 Tested against the research literature: the same gap elsewhere, and what pledge studies count
 What we observe.
 Two measures of unemployment in France, their overlap in 2024 and the rule changes to the register since 2022.

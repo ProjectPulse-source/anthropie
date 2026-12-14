@@ -1492,6 +1492,8 @@ def _main() -> int:
         figs["mesurer-serie-longue%s.svg" % suf] = fig_serie_longue(Lg)
         figs["mesurer-serie-longue%s-m.svg" % suf] = fig_serie_longue_m(Lg)
     LANG = "fr"
+    # Ordinaux français en exposant dans les figures françaises (organe commun, 14/12/2026, A_ARBITRER § 6).
+    figs = {n: (pied_figure.ordinaux(s) if "-en" not in n else s) for n, s in figs.items()}
     vues = parite(figs)
     # autotest de la parité : une valeur faussée dans une version téléphone doit arrêter
     fausse = dict(figs)

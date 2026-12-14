@@ -215,6 +215,8 @@ Dans cet encadré (*Emploi, chômage, revenus du travail*, édition 2026, Vue d'
 
 L'Unédic, organisme paritaire qui gère l'assurance chômage, reprend le chiffre d'août de l'Insee en écrivant que «&nbsp;{{< mes-val "cit_unedic" >}}&nbsp;», tout en citant les réserves de l'Insee&nbsp;: le verbe «&nbsp;expliquer&nbsp;» prête à la contribution un pouvoir explicatif que la mesure n'établit pas. Ni l'Insee ni l'Unédic ne mesurent ce que le chômage aurait été sans la loi&nbsp;; le dire dans un sens ou dans l'autre suppose une évaluation qui n'existe pas encore dans ces publications.
 
+L'écart entre registre et enquête n'est pas propre à la France, et une règle d'inscription peut déplacer un registre&nbsp;: en Allemagne, selon l'institut de l'agence pour l'emploi, l'inscription des allocataires de l'aide sociale était à l'origine d'environ la moitié de la hausse des inscrits en 2005&nbsp;; au Royaume-Uni, une prestation nouvelle a fait monter le nombre de demandeurs indemnisés indépendamment de l'économie, et une série a été reconstruite à règle constante.
+
 {{< confrontation-recherche verifie="2026-12-13" publie="oui" resume="le même écart, ailleurs, et ce que comptent les études de promesses" >}}
 **Ce que nous observons.** Deux mesures du chômage en France, leur recouvrement en 2024 et les changements de règle du registre depuis 2022. La page ne mesure l'effet d'aucune politique.
 
