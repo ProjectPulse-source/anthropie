@@ -240,7 +240,9 @@ def examiner(F: dict, strict: bool = False) -> tuple[list[str], list[str]]:
     for t in T:
         brut = t["t"].rstrip()
         # « · » inclus (04/11/2026) : un séparateur ne finit jamais une ligne (règle de l'auteur : signe seul en FIN de ligne ;
-        # en début de ligne il n'est pas visé — 123 pieds de figure ainsi coupés, conformes à la règle)
+        # en début de ligne il n'est pas visé — 123 pieds de figure ainsi coupés, conformes à la règle). Depuis le 14/12/2026,
+        # l'organe pied_figure.coupe soude aussi le « · » au mot qui le précède : les figures régénérées n'ont plus de
+        # ligne qui commence par lui ; les autres restent conformes jusqu'à leur régénération (130 lignes au 14/12).
         if re.search(r"(^|\s)[+\u2212\u2013\u00b7]$", brut):
             defauts.append("R5 « %s » finit par un signe seul" % t["t"])
         if re.match(r"^[:;?!%]", t["t"].lstrip()):

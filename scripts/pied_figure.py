@@ -117,6 +117,11 @@ def coupe(s: str, n: int) -> list[str]:
     # Espaces multiples apr\u00e8s le \u00ab \u00b7 \u00bb (\u00ab (T2 2026)  \u00b7  Eurostat \u00bb, source du ciseau, 05/11/2026) : seule la premi\u00e8re
     # devenait ins\u00e9cable et la ligne se coupait encore apr\u00e8s le s\u00e9parateur.
     s = re.sub("\u00b7 +", "\u00b7\u00a0", s)
+    # Ni en fin ni en DÉBUT de ligne (14/12/2026, lot promesses-d, A_ARBITRER § 6 : 139 pieds de figures téléphone
+    # commençaient par « · stephane-lalut.com ») : le séparateur est aussi soudé au mot qui le précède, et la mention de
+    # licence « CC BY 4.0 » ne se coupe pas. lire() défait ces soudures.
+    s = re.sub(" +\u00b7", "\u00a0\u00b7", s)
+    s = s.replace("CC BY 4.0", "CC\u00a0BY\u00a04.0")
     out, cur = [], ""
     for mot in [m for m in s.split(" ") if m]:
         if cur and len(cur) + 1 + len(mot) > n:
@@ -156,14 +161,35 @@ def a_fond_blanc(svg: str, largeur: int) -> bool:
     return False
 
 
+def ordinaux(svg: str) -> str:
+    """Ordinaux français en exposant dans le TEXTE d'une figure française (14/12/2026, lot promesses-d, A_ARBITRER § 6 ;
+    contre-expertise : « 1er, 2e, 3e en français avec exposants lorsque le moteur le permet, sans transformer les données
+    textuelles ») : lettres modificatrices Unicode (« 1ᵉʳ », « 1ʳᵉ », « 2ᵉ »), comme dans la prose des pages. Seuls les nœuds
+    de texte changent, jamais les attributs ; un nombre suivi d'une ponctuation ou d'un chiffre ne change pas."""
+    def noeud(m):
+        s = m.group(1)
+        # Fin de nœud acceptée (14/12/2026, relecture FR des suites : « 1er » en fin de ligne d'une figure téléphone, et
+        # « au 2e (… » , étaient sautés).
+        s = re.sub(r"(?<![\w.,])(\d{1,3})er(?=[\s\u00a0\u202f]|$)", "\\1\u1d49\u02b3", s)
+        s = re.sub(r"(?<![\w.,])(\d{1,3})re(?=[\s\u00a0\u202f]|$)", "\\1\u02b3\u1d49", s)
+        s = re.sub(r"(?<![\w.,])(\d{1,3})e(?=[\s\u00a0\u202f]+(?:[^\W\d_]|\()|$)", "\\1\u1d49", s)
+        return ">" + s + "<"
+    # <title> et <desc> gardent « 1er » (contrôle des figures C2, 14/12/2026) : ils passent dans le texte de remplacement et
+    # dans le bloc « Réutiliser », où un lecteur d'écran lirait mal les lettres modificatrices et où la prose écrit « 1er ».
+    morceaux = re.split(r"(<(?:title|desc)\b[^>]*>.*?</(?:title|desc)>)", svg, flags=re.S)
+    return "".join(m if i % 2 else re.sub(r">([^<>]+)<", noeud, m) for i, m in enumerate(morceaux))
+
+
 def lire(svg: str, classe: str) -> str:
     """Texte d'un bloc du pied, lignes rejointes (fiches « Réutiliser »). La soudure « ·  » de coupe() ne sert
     que la coupure du SVG : elle se défait ici (05/11/2026 : depuis 8ef0d00, la licence relue ne valait plus celle du
     générateur, et dix générateurs s'arrêtaient sur « pied illisible »). Même chose pour la soudure du nom de l'auteur
     (18/11/2026 : posée dans coupe() le matin même, elle faisait échouer la comparaison de la licence relue dans sept
-    générateurs, vu sur update_dette_monde.py)."""
+    générateurs, vu sur update_dette_monde.py). Les exposants d'ordinaux() aussi (14/12/2026, contrôle des figures C2) :
+    le bloc « Réutiliser » écrit « 1er », comme la prose."""
     return " ".join(html.unescape(t) for t in re.findall(r'<text class="%s"[^>]*>(.*?)</text>' % classe, svg)
-                    ).replace("· ", "· ").replace("Stéphane\u00a0Lalut", "Stéphane Lalut")
+                    ).replace("· ", "· ").replace("Stéphane\u00a0Lalut", "Stéphane Lalut").replace("\u00a0·", " ·").replace("CC\u00a0BY\u00a04.0", "CC BY 4.0"
+                    ).replace("\u1d49\u02b3", "er").replace("\u02b3\u1d49", "re").replace("\u1d49", "e")
 
 
 def hauteur(svg: str, largeur: int) -> str:
@@ -205,7 +231,9 @@ def parite(svg_detaille: str, svg_mobile: str, fs_min: float, couleurs=()) -> li
     # deviendrait aveugle aux valeurs orange sans rien signaler (11/11/2026).
     for c in sorted(set(couleurs) | {encre_texte(c) for c in couleurs}):
         textes += re.findall(r'<text [^>]*fill="%s"[^>]*>([^<]*)</text>' % re.escape(c), svg_mobile)
-    dessines = {n for t in textes for n in re.findall(r"\d+(?:[,.]\d+)?", html.unescape(t)) if not re.fullmatch(r"(19|20)\d\d", n)}
+    # Un ordinal en exposant (« 1ᵉʳ », « 2ᵉ », organe ordinaux, 14/12/2026) n'est pas une valeur dessinée.
+    dessines = {n for t in textes for n in re.findall(r"\d+(?:[,.]\d+)?(?![\d\u1d49\u02b3])", html.unescape(t))
+                if not re.fullmatch(r"(19|20)\d\d", n)}
     ecarts = []
     if not dessines:
         ecarts.append("aucune valeur dessinée lue (contrôle aveugle)")
