@@ -25,8 +25,10 @@
 {{- $public := $p.public | default "bénéficiaires" -}}
 {{- /* Vocabulaire de la structure partenaire (auteur, 02/11/2026 : page d'essai pour universités du temps libre et associations) ; défaut « comité ». */ -}}
 {{- $structure := $p.structure | default "comité" -}}
-{{- /* Pronom accordé au genre de la structure : féminin pour « association » et « académie » (Académie de Lyon, 04/12/2026). */ -}}
-{{- $pronom := cond (in (slice "association" "académie") $structure) "Elle" "Il" -}}
+{{- /* Pronom accordé au genre de la structure : féminin pour « association » et « académie » (Académie de Lyon, 04/12/2026),
+       « société », « société savante » et « enseigne » (14/12/2026 : « Votre société… Il rend » sur les pages des Amis de
+       Victor Hugo et de la Société archéologique champenoise). Toute structure nouvelle au féminin s'ajoute ici. */ -}}
+{{- $pronom := cond (in (slice "association" "académie" "société" "société savante" "enseigne") $structure) "Elle" "Il" -}}
 {{- $fin := time.AsTime ($p.fin | default "2027-03-31") -}}
 <div class="oc" data-partner="{{ $p.partner }}"{{ with $p.partner_param }} data-partner-param="{{ . }}"{{ end }} data-structure="{{ $structure }}">
   {{- /* Encadré du décideur (avis externe Boulanger-01, 05/12/2026, point 6, accepté) : sur la page de démonstration
