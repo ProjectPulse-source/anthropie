@@ -9,7 +9,7 @@ promo_slug: "promesses-2027"  # clé D1/books.toml pour /ressources-offertes (gu
 # classement Kindle Store (KDP, « Pre-orders contribute toward sales rank … before your release »).
 date: 2026-09-22
 publishDate: 2026-09-20
-lastmod: 2026-11-01  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
+lastmod: 2026-12-14  # date de la derniere modification de contenu (fraicheur legere GEO-04 ; jamais enableGitInfo)
 description: "Un président peut décider sans que rien ne se fasse. Cet essai propose une grille en quatre zones, applicable à n'importe quelle promesse : ce qu'un président décide dans sa propre chaîne de pouvoir, ce qu'il doit faire voter, ce qu'il doit négocier avec ceux dont la signature manque, et ce qui ne dépendra jamais de lui. Elle est mise à l'épreuve sur neuf promesses écrites, datées et signées, et sur 290 entrées sourcées."
 isbn: "978-2-9586347-8-0"
 amazon_rating: 5.0       # note moyenne Amazon.fr (relevé du 22/11/2026, fiche B0HK1ZYW7C)
@@ -159,3 +159,7 @@ Une ouverture, neuf promesses, un chapitre européen, une clôture.
 Le chapitre européen&nbsp;: ce qu'un président initie politiquement, et ce que l'initiative législative ne lui donne pas.
 
 *Clôture&nbsp;: prendre une promesse de 2027, même non encore prononcée, et dire où elle casse.*
+
+## Correction du 14 décembre 2026 {#corrections}
+
+**Chapitre 5, «&nbsp;Emploi&nbsp;» (page 86 de l'édition brochée).** Les exemplaires antérieurs à cette correction écrivent, de l'évaluation de l'accompagnement rénové des allocataires du RSA&nbsp;: «&nbsp;Puis elle passe à l'ensemble des allocataires des territoires&nbsp;: l'effet net ne se distingue plus.&nbsp;» C'est inexact à ce niveau. Sur l'ensemble des allocataires des territoires pilotes, l'évaluation mesure un gain d'environ 0,9&nbsp;point d'emploi salarié à six mois&nbsp;; c'est une fois comptés les allocataires du RSA du reste de la zone d'emploi que la création nette d'emplois ne se distingue plus de zéro (Dares et Institut des politiques publiques, juin 2026). La conclusion du chapitre n'en est pas modifiée&nbsp;: une politique peut améliorer la place de ceux qu'elle accompagne sans augmenter le nombre d'emplois.

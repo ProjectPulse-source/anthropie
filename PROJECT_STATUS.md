@@ -1,5 +1,38 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-14 (suite) — Promesses : suites du lot `promesses-d` (titre, citations françaises, couleurs, figures, « Délais », erratum)
+
+- **Origine** : la liste « à arbitrer » du lot, contre-expertisée (`LOTS\promesses-d\EXTERNE\ARBITRAGE_A_ARBITRER.md`) et faite
+  le jour même. La règle de l'auteur : « on ne laisse pas traîner le travail derrière nous qui peut être fait maintenant ».
+- **Citations françaises dans les pages anglaises** : organe `layouts/partials/jeton-langue.html`, appelé par les 20 shortcodes
+  `*-val`. Une valeur citée identique en FR et en EN est balisée `lang="fr"`, et `typo_build.py` lui applique la typographie
+  française. Résultat : 110 citations sur quatre pages anglaises. Témoin de `typo_build.py` étendu (langue imbriquée), vu
+  mordre.
+- **Figures** (organe `scripts/pied_figure.py`) :
+  - pied : « · » soudé au mot qui le précède, licence insécable ;
+  - ordinaux français en exposant dans le texte des figures (`ordinaux()`), jamais dans `<title>` ni `<desc>` ; `lire()`
+    les défait pour le bloc « Réutiliser » ;
+  - commentaire de la règle R5 de `check-figures.py` rectifié.
+- **« Appliquer »** :
+  - couleurs fondées sur le sens : le bleu ne dit plus que « publié », les lois non directes sont en blanc cerné de gris ;
+  - gris foncé `#403e3a` ;
+  - trait de la moitié sur un liseré blanc ;
+  - PNG téléphone à 900 px.
+  Deux contrôles de figures : 0 P1, sort écrit (`SUITES_1412\SORT_FIGURES.md`).
+- **« Délais »** :
+  - titre anglais « Can a campaign promise have an effect within five years? » ;
+  - numerus clausus complémentaire défini (arrêté du 26/07/2010) ;
+  - 2 535 docteurs juniors de médecine générale affectés sur 2 568 participants, chiffres déclarés par le CNGE (Egora, 16/10)
+    et par la Conférence des doyens (APMnews, 04/11), lus par le générateur, garde DJ1 vue mordre.
+- **Les quatre pages** : une phrase de résultat visible avant le bloc de confrontation à la recherche, FR et EN. Lien
+  « sécurité juridique » de « Neuf promesses » vers la section primauté de la page Europe.
+- **Page du livre** : correction datée du 14/12 (chapitre 5 : l'absence d'effet net n'apparaît qu'avec le reste des zones
+  d'emploi), ancre `#corrections`.
+- **Contrôles** :
+  - gardes 27, 14 et 20 ; `check-figures` : 314 SVG, 0 défaut ;
+  - deux relecteurs séparés des phrases changées, FR et EN, tout corrigé ;
+  - chaîne à 0 sur dix pages avec instantanés de relecture.
+
 ## 2026-12-14 — Promesses, seconde passe (lot `promesses-d`) : « Neuf promesses », « Mesurer », « Appliquer », « Délais » refondus et publiés (FR et EN)
 
 - **Méthode** : `/reprise-ressource` (méthode § R2, niveau du pilote Europe). Relecture des sources et des citations à la pièce
