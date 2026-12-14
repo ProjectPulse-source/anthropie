@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte af6e093fbd81445a (545 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte 2c63e48f01e4eb14 (545 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the French president call a referendum?
 By Stéphane Lalut, economist and independent researcher.
@@ -274,7 +274,7 @@ At the date of referral, the Conseil notes, “l’article L.
 The bill, which would have prohibited setting that age any higher, “n’emporte pas de changement de l’état du droit” (“does not change the state of the law”, para.
 8), and its adoption by referendum would not alter this, because “le législateur peut toujours modifier, compléter ou abroger des dispositions législatives antérieures, qu’elles résultent d’une loi votée par le Parlement ou d’une loi adoptée par voie de référendum” (“the legislature may always amend, supplement or repeal earlier legislative provisions, whether they result from an act passed by Parliament or from an act adopted by referendum”, para.
 9).
-The Conseil concludes that “elle ne porte pas, au sens de l’article 11 de la Constitution, sur une “réforme” relative à la politique sociale” (“it does not relate, within the meaning of Article 11 of the Constitution, to a ‘reform’ concerning social policy”, para.
+The Conseil concludes that “elle ne porte pas, au sens de l’article 11 de la Constitution, sur une « réforme » relative à la politique sociale” (“it does not relate, within the meaning of Article 11 of the Constitution, to a ‘reform’ concerning social policy”, para.
 10).
 The second bill, tabled in the Senate (2023-5 RIP), was rejected for the same reason; as for the increase in a levy on income from assets and investment products that it added, the Conseil notes: “Elle a ainsi pour seul effet d’abonder le budget d’une branche de la sécurité sociale” (“Its sole effect is thus to increase the budget of one branch of social security”, para.
 10).
@@ -288,7 +288,7 @@ The decision concerns the subjects that the first paragraph of article 11 opens 
 As the bill concerned the end of life, the Conseil concludes that “elle ne porte ni sur la politique sociale de la nation et les services publics qui y concourent, ni sur aucun des autres objets mentionnés au premier alinéa de l’article 11 de la Constitution” (“it relates neither to the social policy of the nation and the public services contributing to it, nor to any of the other subjects listed in the first paragraph of Article 11 of the Constitution”, para.
 9).
 The decision then adds the ground used for the retirement bills: the bill “n’emporte pas de changement de l’état du droit” (“does not change the state of the law”, para.
-11), so “la proposition de loi ne porte pas non plus sur une “réforme” au sens de l’article 11 de la Constitution” (“nor does the bill relate to a ‘reform’ within the meaning of Article 11 of the Constitution”, para.
+11), so “la proposition de loi ne porte pas non plus sur une « réforme » au sens de l’article 11 de la Constitution” (“nor does the bill relate to a ‘reform’ within the meaning of Article 11 of the Constitution”, para.
 13).
 Three other bills were tabled “en application de l’article 11” (under article 11) without any decision of the Conseil constitutionnel concerning them in the register consulted: in the Senate, No.
 459 (20 April 2018, immigration control); in the National Assembly, No.
@@ -304,7 +304,7 @@ On its own, the vote guarantees neither that the text will be implemented nor th
 An act adopted by referendum remains an act: the legislature may later amend or repeal it, as the Conseil constitutionnel points out in decision 2023-4 RIP, quoted above.
 Some of its provisions may have to wait for implementing measures, since the Civil Code provides that, for acts, “l’entrée en vigueur de celles de leurs dispositions dont l’exécution nécessite des mesures d’application est reportée à la date d’entrée en vigueur de ces mesures” (art.
 1; our translation: “the entry into force of those of their provisions whose implementation requires implementing measures is postponed until the date on which those measures enter into force”; see does a law apply as soon as it is passed?).
-Nor does the vote shorten the time a measure takes to produce its effects (can a campaign promise produce results within five years?), and it does not choose the indicator that will tell whether the promise was kept.
+Nor does the vote shorten the time a measure takes to produce its effects (can a campaign promise have an effect within five years?), and it does not choose the indicator that will tell whether the promise was kept.
 The proclamation says how many ballots read yes and how many read no; it does not say why.
 What happened after the 2005 rejection?
 On 29 May 2005, the Bill authorising the ratification of the Treaty establishing a Constitution for Europe was rejected.

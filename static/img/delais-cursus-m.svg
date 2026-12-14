@@ -6,20 +6,20 @@
 <text x="0.0" y="64.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">d&#x27;un mandat présidentiel</text>
 <text x="0.0" y="104.0" font-size="15" fill="#0A0A0E" text-anchor="start" font-weight="600">Médecine générale</text>
 <rect x="0.0" y="114" width="90.0" height="30" fill="#c9cdd3" stroke="#ffffff" stroke-width="2"/>
-<text x="45.0" y="134.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">1er</text>
+<text x="45.0" y="134.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">1ᵉʳ</text>
 <rect x="90.0" y="114" width="90.0" height="30" fill="#c9cdd3" stroke="#ffffff" stroke-width="2"/>
-<text x="135.0" y="134.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">2e</text>
+<text x="135.0" y="134.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">2ᵉ</text>
 <rect x="180.0" y="114" width="90.0" height="30" fill="#7fa3cf" stroke="#ffffff" stroke-width="2"/>
 <text x="225.0" y="134.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">Internat</text>
 <rect x="270.0" y="114" width="30.0" height="30" fill="#184f95" stroke="#ffffff" stroke-width="2"/>
 <rect x="181.0" y="114" width="118.0" height="30" fill="none" stroke="#184f95" stroke-width="1.5"/>
-<text class="val" x="0.0" y="163.0" font-size="13.5" fill="#52514e" text-anchor="start">1er cycle : 3 ans</text>
-<text class="val" x="0.0" y="182.0" font-size="13.5" fill="#52514e" text-anchor="start">2e cycle : 3 ans</text>
+<text class="val" x="0.0" y="163.0" font-size="13.5" fill="#52514e" text-anchor="start">1ᵉʳ cycle : 3 ans</text>
+<text class="val" x="0.0" y="182.0" font-size="13.5" fill="#52514e" text-anchor="start">2ᵉ cycle : 3 ans</text>
 <text class="val" x="0.0" y="201.0" font-size="13.5" fill="#184f95" text-anchor="start" font-weight="600">Internat de médecine générale</text>
 <text class="val" x="0.0" y="220.0" font-size="13.5" fill="#184f95" text-anchor="start">4 ans, dont la dernière année en</text>
 <text class="val" x="0.0" y="239.0" font-size="13.5" fill="#184f95" text-anchor="start">autonomie supervisée</text>
-<text class="val" x="0.0" y="258.0" font-size="13.5" fill="#52514e" text-anchor="start">9 ans depuis l&#x27;admission en 2e année</text>
-<text class="val" x="0.0" y="277.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">Total : 10 ans depuis la 1re année</text>
+<text class="val" x="0.0" y="258.0" font-size="13.5" fill="#52514e" text-anchor="start">9 ans depuis l&#x27;admission en 2ᵉ année</text>
+<text class="val" x="0.0" y="277.0" font-size="13.5" fill="#0A0A0E" text-anchor="start" font-weight="600">Total : 10 ans depuis la 1ʳᵉ année</text>
 <text x="0.0" y="307.0" font-size="15" fill="#0A0A0E" text-anchor="start" font-weight="600">Mandat présidentiel</text>
 <rect x="0" y="317" width="150.0" height="30" fill="#8a8f98"/>
 <text class="val" x="75.0" y="337.0" font-size="13.5" fill="#0A0A0E" text-anchor="middle">5 ans</text>

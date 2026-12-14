@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte 91ab492755db72aa (411 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte 9b2251440b156690 (418 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une promesse peut-elle produire ses effets en cinq ans ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -110,7 +110,7 @@ Les places pourvues du numerus clausus ont été divisées par 2,5 entre 1972 et
 On comptait 8 588 places pourvues en 1972, 3 500 en 1993.
 Selon l’ONDPS, les admissions de 2021-2025 dépassent de 27 % le numerus clausus total de 2016-2020, passerelles comprises.
 Deux ruptures se lisent sur la figure.
-À partir de 2011 (en partie dès 2010), la série de la DREES ajoute au numerus clausus principal le numerus clausus complémentaire, les passerelles et les droits au remords (des entrées par réorientation).
+À partir de 2011 (en partie dès 2010), la série de la DREES ajoute au numerus clausus principal le numerus clausus complémentaire (des places en sus, réservées à des titulaires de diplômes paramédicaux ou de sage-femme ayant exercé), les passerelles et les droits au remords (des entrées par réorientation).
 En 2021, le numerus clausus disparaît et les nombres viennent de l’ONDPS, qui relève les admissions auprès des universités : ce passage n’est pas un saut d’une même mesure.
 Les étudiants soignent-ils avant la fin du cursus ?
 Oui, dès le deuxième cycle : de la première année du deuxième cycle jusqu’à leur nomination comme internes, les étudiants hospitaliers participent à l’activité hospitalière et ambulatoire, et leurs stages à l’hôpital se font sous la responsabilité de médecins (code de la santé publique, art.
@@ -145,6 +145,8 @@ Il faut distinguer cette réforme de la décision d’augmenter les admissions, 
 Le délai d’une réforme et son effet sur les délais ne sont pas non plus la même chose : la quatrième année qu’elle crée s’ouvre moins de quatre ans après la loi, et elle allonge d’un an le temps nécessaire pour former un généraliste.
 La date d’ouverture de cette quatrième année est celle que prévoit un texte d’application.
 Le 4 novembre 2026, l’agence régionale de santé de Provence-Alpes-Côte d’Azur constatait l’arrivée de ses premiers docteurs juniors en médecine générale sur leurs terrains de stage ; au 13 décembre 2026, aucune statistique nationale officielle n’en donne l’effectif constaté.
+Selon le président du Collège national des généralistes enseignants, cité par Egora le 16 octobre, 2 535 docteurs juniors de médecine générale avaient été affectés à l’issue du troisième tour de l’appariement, mi-septembre, sur 2 568 participants ; la Conférence des doyens de médecine a donné le même nombre le 4 novembre, selon APMnews.
+Ce sont des affectations déclarées, non un effectif en exercice.
 Quand les patients verront-ils la différence ?
 Aucune série de cette page ne le dit.
 Le service statistique du ministère de la Santé (DREES) écrivait en 2021, à propos des capacités de formation, que « ce levier ne peut affecter la situation démographique qu’avec un délai équivalent à la durée des études concernées » : « il faut ainsi compter de cinq à dix ans (respectivement pour le cas des sages-femmes et des médecins) pour qu’une politique axée sur ce levier ne commence à produire ses effets » (Les Dossiers de la DREES n° 76).
@@ -160,6 +162,7 @@ La même publication de la DREES montre que le nombre de généralistes en activ
 Cet effectif dépend des entrées, des départs et des choix de spécialité : il ne permet pas, à lui seul, d’identifier les causes de son évolution.
 Cette page ne décrit pas les autres horloges qu’une promesse rencontre, comme la formation des forces de l’ordre ou le temps d’une scolarité, faute d’avoir lu leurs textes.
 Un cas montre qu’une horloge peut dépasser le mandat ; il ne dit pas combien le font.
+Selon les projections de la DREES, une décision sur les admissions change l’effectif des médecins sur des décennies ; mais les internes soignent avant leur diplôme : dans des hôpitaux espagnols, un interne produisait, encadrement déduit, environ 37 % de ce que produisait un médecin titulaire.
 Confrontation à la recherche : combien de temps met une décision sur les admissions, et ce qui la limite
 Ce que nous observons.
 Les durées du cursus écrites dans les textes, les admissions, les postes d’internat ouverts et pourvus, et le nombre de médecins actifs.
@@ -222,7 +225,7 @@ Auparavant, les ministres chargés de la santé et de l’enseignement supérieu
 Combien d’étudiants sont admis dans le cursus de médecine ?
 11 133 en 2025, admis en deuxième année du premier cycle (ou en troisième par une passerelle) pour une capacité d’accueil de 11 277 places, selon l’ONDPS ; 55 078 de 2021 à 2025.
 La première année d’études n’est pas comptée.
-Les places pourvues du numerus clausus avaient été divisées par 2,5 entre 1972 (8 588) et 1993 (3 500), avant de remonter ; le champ s’est élargi à partir de 2011 (en partie dès 2010) au numerus clausus complémentaire, aux passerelles et aux droits au remords, et le numerus clausus a fixé pour la dernière fois l’ensemble des admissions en deuxième année à la rentrée 2020 ; en 2021, la première année de la réforme a encore admis le dernier contingent d’étudiants restés dans l’ancienne première année commune aux études de santé (PACES), à côté de ceux entrés à la rentrée 2020 sous le régime nouveau, selon la Cour des comptes.
+Les places pourvues du numerus clausus avaient été divisées par 2,5 entre 1972 (8 588) et 1993 (3 500), avant de remonter ; le champ s’est élargi à partir de 2011 (en partie dès 2010) au numerus clausus complémentaire (places réservées à des titulaires de diplômes paramédicaux ou de sage-femme), aux passerelles et aux droits au remords, et le numerus clausus a fixé pour la dernière fois l’ensemble des admissions en deuxième année à la rentrée 2020 ; en 2021, la première année de la réforme a encore admis le dernier contingent d’étudiants restés dans l’ancienne première année commune aux études de santé (PACES), à côté de ceux entrés à la rentrée 2020 sous le régime nouveau, selon la Cour des comptes.
 Sources
 Textes, lus sur Légifrance (API) et dans le Journal officiel de la DILA (direction de l’information légale et administrative) : arrêté du 8 avril 2013 relatif au régime des études en vue du premier et du deuxième cycle des études médicales, art.
 1 ; code de l’éducation, art.
@@ -238,6 +241,10 @@ Cour des comptes, Le troisième cycle des études de médecine, communication à
 62 (tableau n° 7) et 65 (tableau n° 10) ; L’accès aux études de santé.
 Quatre ans après la réforme, une simplification indispensable, communication à la commission des affaires sociales du Sénat, décembre 2024.
 ONDPS, note de bilan des objectifs nationaux pluriannuels 2021-2025, formation de médecins, sages-femmes, chirurgiens-dentistes et pharmaciens, 19 décembre 2025.
+Numerus clausus complémentaire : arrêté du 26 juillet 2010 relatif au nombre d’étudiants admis à la fin de la première année commune aux études de santé à poursuivre des études médicales, odontologiques, pharmaceutiques ou de sage-femme (NOR ESRS1016559A), art.
+1er et 2, abrogé en 2019 ; réponse du ministère des affaires sociales à la question écrite n° 51269, Journal officiel de l’Assemblée nationale, 29 septembre 2015.
+Affectations de docteurs juniors, déclarations rapportées par la presse : Egora, « 3 000 docteurs juniors de médecine générale en novembre ?
+Ce que disent vraiment les chiffres », 16 octobre 2026 (données du Collège national des généralistes enseignants) ; Vidal, 5 novembre 2026, d’après une dépêche APMnews du 4 novembre 2026 (Conférence des doyens de médecine).
 Télécharger les données (licence CC BY 4.0) : CSV, en format long ; JSON, avec les définitions et le compte rendu des contrôles.
 La version du 12 octobre 2026 de ce jeu de données, qui intègre la refonte de la page, est archivée sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer : doi:10.5281/zenodo.23307900 (toutes versions : doi:10.5281/zenodo.23212664) ; les ajouts et corrections faits depuis (objectifs nationaux de 2026-2030 et bornes de ceux de 2021-2025, postes d’internat, postes pourvus selon la Cour des comptes, médecins actifs de 2012 à 2026) n’y figurent pas encore.
 Comment ces chiffres ont été vérifiés, et l’écart qui reste
@@ -332,12 +339,12 @@ Former un médecin généraliste, et la durée d'un mandat présidentiel
 Les généralistes actifs, 2012-2026 : un effectif qui n'a pas augmenté
 Former un médecin généraliste, et la durée d'un mandat présidentiel
 Médecine générale
-1er
-2e
+1ᵉʳ
+2ᵉ
 Internat
-1er cycle : 3 ans 2e cycle : 3 ans
-Internat de médecine générale 4 ans, dont la dernière année en autonomie supervisée 9 ans depuis l'admission en 2e année
-Total : 10 ans depuis la 1re année
+1ᵉʳ cycle : 3 ans 2ᵉ cycle : 3 ans
+Internat de médecine générale 4 ans, dont la dernière année en autonomie supervisée 9 ans depuis l'admission en 2ᵉ année
+Total : 10 ans depuis la 1ʳᵉ année
 Mandat présidentiel
 5 ans
 Arrêté du 8 avril 2013, art.
@@ -352,12 +359,12 @@ Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Former un médecin généraliste, et la durée d'un mandat présidentiel
 en années, durées minimales écrites dans les textes en vigueur
 Médecine générale
-1er cycle
-2e cycle
+1ᵉʳ cycle
+2ᵉ cycle
 Internat de médecine générale
 Internat de médecine générale : 4 ans
 dernière année : autonomie supervisée
-9 ans depuis l'admission en 2e année
+9 ans depuis l'admission en 2ᵉ année
 Mandat présidentiel
 5 ans
 Arrêté du 8 avril 2013, art.
@@ -393,7 +400,7 @@ Jusqu'en 2020, places pourvues du numerus clausus, élargi au numerus clausus co
 Chaque barre à l'année publiée par la source, sans décalage.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/
 Les généralistes actifs, 2012-2026 : un effectif qui n'a pas augmenté
-indice 100 au 1er janvier 2012 ; médecins actifs inscrits au RPPS
+indice 100 au 1ᵉʳ janvier 2012 ; médecins actifs inscrits au RPPS
 Tous les médecins actifs : 215 930 en 2012, 242 185 en 2026 (indice 112,2)
 Généralistes actifs : 101 435 en 2012, 100 974 en 2026 (indice 99,5)
 DREES, démographie des professionnels de santé, RPPS (publication du 2 juillet 2026)
@@ -401,7 +408,7 @@ Un effectif présent, non un flux : il dépend des entrées, des départs et des
 Cercle vide : effectifs de 2024, reconstitués par la DREES (extraction du répertoire au 30 septembre 2024).
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les généralistes actifs, 2012-2026 : un effectif qui n'a pas augmenté
-indice 100 au 1er janvier 2012 ; médecins actifs inscrits au RPPS
+indice 100 au 1ᵉʳ janvier 2012 ; médecins actifs inscrits au RPPS
 2024 : reconstitué
 2012 : 215 930 médecins actifs, dont 101 435 généralistes actifs
 Tous les médecins actifs 242 185 ; indice 112,2

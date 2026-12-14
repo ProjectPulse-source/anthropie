@@ -351,6 +351,12 @@ def lire() -> dict:
     ext = (SRC / "drees_DD76_2021_page5_extrait.txt").read_text(encoding="utf-8")
     t["dd76_pdf"] = {"id": "drees_DD76_2021.pdf, page 5 (extrait archivé)", "texte": norm(re.sub(r"\s+", " ", ext)),
                      "sha": re.search(r"SHA-256 du PDF d'origine : ([0-9a-f]{64})", ext).group(1)}
+    # DJ1 (14/12/2026) : extraits de presse archivés (nombre d'affectations de docteurs juniors), même forme que l'extrait
+    # de l'ARS : lignes « # » d'en-tête (adresse, empreinte de la page reçue), puis le passage sans retouche.
+    for cle, (fic, ident) in PRESSE_DJ.items():
+        ext = (SRC / fic).read_text(encoding="utf-8")
+        t[cle] = {"id": ident, "texte": norm(" ".join(l for l in ext.splitlines() if not l.startswith("#"))),
+                  "sha": re.search(r"SHA-256 de la page complete telle que recue : ([0-9a-f]{64})", ext).group(1)}
     lignes_rpps = (SRC / "drees_rpps_lieu_diplome_extrait.csv").read_text(encoding="utf-8").splitlines()
     rpps = list(csv.reader(l for l in lignes_rpps if not l.startswith("#")))
     rpps_note = norm(" ".join(l for l in lignes_rpps if l.startswith("#")))
@@ -859,14 +865,32 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
     if not (mg < mandat and mg < duree_adm):
         raise Arret("P4 : internat (%d ans) non plus court que le mandat (%d) et que le cursus depuis l'admission (%d)"
                     % (mg, mandat, duree_adm))
+    # DJ1 (14/12/2026) : affectations de docteurs juniors de médecine générale à l'issue du troisième tour de l'appariement,
+    # données par le CNGE (Egora, 16/10) et reprises par la Conférence des doyens (APMnews, 04/11) : le même nombre dans les
+    # deux sources, moins d'affectés que de participants. Une déclaration rapportée, pas un effectif constaté (la page le dit).
+    m1 = re.search(r"(\d[\d ]*) DJ de médecine générale ont été affectés sur les (\d[\d ]*) participants", T["egora"]["texte"])
+    m2 = re.search(r"(\d[\d ]*) docteurs juniors ont été affectés", T["vidal"]["texte"])
+    if not m1 or not m2:
+        raise Arret("DJ1 : nombre d'affectations de docteurs juniors illisible dans les extraits de presse")
+    dj_aff, dj_part, dj_aff2 = (int(x.replace(" ", "")) for x in (m1.group(1), m1.group(2), m2.group(1)))
+    if dj_aff != dj_aff2 or not dj_aff < dj_part:
+        raise Arret("DJ1 : affectations %d (CNGE) et %d (doyens), participants %d : sources discordantes ou incoherentes"
+                    % (dj_aff, dj_aff2, dj_part))
+    g.append("DJ1 : %d docteurs juniors de medecine generale affectes sur %d participants (CNGE, Egora 16/10) ; meme nombre "
+             "chez les doyens (APMnews, 04/11)" % (dj_aff, dj_part))
     r = {"postes": postes, "s1": s1, "s2": s2, "mg": mg, "duree": duree, "duree_adm": duree_adm, "mandat": mandat, "nmax": nmax, "dd76": d,
          "amin": amin, "ecarts": ecarts, "ondps": o, "etr12": int(etr[i12]), "tot12": int(tot[i12]), "etr26": int(etr[i26]),
          "tot26": int(tot[i26]), "p12": p12, "p26": p26, "an_reforme": an_reforme, "loi": loi, "debut": debut, "fin": fin,
          "lois631": lois, "versions631": {k: (T[k]["debut"], T[k]["fin"]) for k in LEGI if k.startswith("L631-1")},
-         "cc": cc, "rpps": rp, "obj": obj}
+         "cc": cc, "rpps": rp, "obj": obj, "dj": {"aff": dj_aff, "part": dj_part}}
     return r, g
 
 
+# 14/12/2026 (A_ARBITRER § 7) : affectations de docteurs juniors, déclarées et rapportées par la presse (garde DJ1).
+PRESSE_DJ = {"egora": ("presse_egora_2026-10-16_docteurs_juniors_extrait.txt",
+                       "Egora, 16/10/2026, données du Collège national des généralistes enseignants (CNGE)"),
+             "vidal": ("presse_vidal_apm_2026-11-05_docteurs_juniors_extrait.txt",
+                       "Vidal, 05/11/2026, d'après APMnews du 04/11/2026 (Conférence des doyens de médecine)")}
 CITATIONS = {  # clé -> (texte source, citation exacte). Vérifiées mot pour mot (garde D1 bis) ; la page les affiche par jeton.
     "cit_cycle1": ("arrete_2013", "Le diplôme de formation générale en sciences médicales sanctionne le premier cycle ; il comprend six semestres de formation"),
     "cit_cycle2": ("arrete_2013", "Le diplôme de formation approfondie en sciences médicales, défini au présent arrêté, sanctionne le deuxième cycle ; il comprend six semestres de formation"),
@@ -906,6 +930,9 @@ CITATIONS = {  # clé -> (texte source, citation exacte). Vérifiées mot pour m
     "cit_ondps_cae1": ("ondps", "à partir de la 2ème ou 3ème année du 1er cycle"),
     "cit_ondps_onp_pass": ("ondps", "l'ONP comprend les admis de passerelles"),
     # 13/12/2026 : Cour des comptes, Le troisième cycle des études de médecine, p. 65 (médecine générale) et p. 62
+    # 14/12/2026 : affectations de docteurs juniors (DJ1), CNGE puis Conférence des doyens
+    "cit_dj_cnge": ("egora", "À l'issue du troisième tour organisé mi-septembre, 2 535 DJ de médecine générale ont été affectés sur les 2 568 participants à la procédure"),
+    "cit_dj_doyens": ("vidal", "2 535 docteurs juniors ont été affectés"),
     "cit_cc_vacants": ("cc", "le nombre de postes ouverts non pourvus a fortement diminué (43 postes en 2025, soit moins de 1 % des postes, contre 207 postes vacants en 2017)"),
     "cit_cc_surnombre": ("cc", "L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement."),
 }
@@ -981,6 +1008,7 @@ def affichage(r: dict, lang: str = "fr") -> dict:
         # de la citation (garde CC3)
         "cc_vac_pct_2017": n(r["cc"]["part_mg_2017"], 1), "cc_vac_pct_2025": n(r["cc"]["part_mg_2025"], 1),
         "obj_an": n(r["obj"]["par_an"]), "obj_vs_admis_pct": n(r["obj"]["ecart"], 0),
+        "dj_affectes": n(r["dj"]["aff"]), "dj_participants": n(r["dj"]["part"]),
         "postes_tot_2526": n(r["postes"]["2025"]["tot"]),
         **{"mg_part_%s%s" % (an[2:], str(int(an) + 1)[2:]): n(r["postes"][an]["part"], 1) for an in r["postes"]},
         "postes_cesp_mg_2627": n(r["postes"]["2026"]["mg_II"]),
@@ -1049,6 +1077,8 @@ Q2 = {  # jeton -> (portée, motif exigé)
     "postes_tot_2526": ("phrase", r"ouvert|open"),
     **{"mg_part_%s" % a: ("phrase", r"\bpart\b|share") for a in ("2324", "2425", "2526", "2627")},
     "postes_cesp_mg_2627": ("phrase", r"engagement de service public|CESP|public service commitment"),
+    # 14/12/2026 : affectations déclarées (DJ1) : la phrase dit « affectés », jamais « en poste » ni « en exercice »
+    "dj_affectes": ("phrase", r"affectés|assigned"), "dj_participants": ("phrase", r"participants"),
 }
 T_PREVU = re.compile(r"\bprévu|\bdoit commencer|\bdevait commencer|\bscheduled|\bplanned|\bis (?:due|set) to", re.I)
 # Date passée (T3) : prévu AU PASSÉ, jamais au futur, et aucun début constaté sans preuve archivée (PREUVE_DEBUT).
@@ -1163,13 +1193,14 @@ BLEU, BLEU_CLAIR, GRIS, GRIS_CLAIR = "#184f95", "#7fa3cf", "#8a8f98", "#c9cdd3"
 INK, INK2, MUTED, GRID = "#0A0A0E", "#52514e", pied_figure.ENCRE_ATTENUEE, "#e1e0d9"   # MUTED : texte seulement
 FS_D = pied_figure.POLICE_MIN      # plus petite police des figures détaillées (720 de large)
 FONT = "system-ui, -apple-system, Segoe UI, sans-serif"
-# 13/12/2026 (contrôle des figures C1, P3-3) : « CC BY 4.0 · adresse » soudé par des insécables, pour que la ligne ne
+# 14/12/2026 : la soudure locale de « CC BY 4.0 · adresse » (contrôle des figures C1, P3-3, 13/12) est remontée dans
+# l'organe commun (pied_figure.coupe, A_ARBITRER § 6) ; elle ne se fait plus ici. Motif d'origine, 13/12 : pour que la ligne ne
 # commence jamais par « · » (pied téléphone, et pied anglais du bureau, à l'adresse longue) ; pied_figure.lire() rend
 # l'espace après « · », la licence relue reste égale à celle-ci.
-LICENCES = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · " + PAGE_URL,
-            "en": "Compiled by Stéphane Lalut, CC BY 4.0 · " + PAGE_URL_EN}
-LICENCES_M = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com",
-              "en": "Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"}
+LICENCES = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · " + PAGE_URL,
+            "en": "Compiled by Stéphane Lalut, CC BY 4.0 · " + PAGE_URL_EN}
+LICENCES_M = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com",
+              "en": "Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"}
 LANG = "fr"
 WM, FS_MIN = 300, 13.5
 
@@ -1606,7 +1637,7 @@ def fig_generalistes_m(r: dict, A: dict, svg_d: str) -> str:
     return finir_m(e, y + 10, L["src3"], L["note3"].format(an=AN_REC))
 
 
-NUM = re.compile(r"(?<!\d)\d+(?:[ \u00a0\u202f,]\d{3})*(?:[.,]\d+)?(?!\d|er\b|re\b|e\b|st\b|nd\b|rd\b|th\b)")  # ordinaux exclus
+NUM = re.compile(r"(?<!\d)\d+(?:[ \u00a0\u202f,]\d{3})*(?:[.,]\d+)?(?!\d|er\b|re\b|e\b|st\b|nd\b|rd\b|th\b|[\u1d49\u02b3])")  # ordinaux exclus, en lettres ou en exposant (14/12/2026)
 
 
 def _nums(s):
@@ -1852,6 +1883,7 @@ MUTATIONS = [  # (nom, mutation, garde qui DOIT arrêter)
                 _texte("cc", "9 485 8 666 8 919", "9 485 8 667 8 919")(m)), "CC5"),
     ("postes des anciennes epreuves appeles pourvus",
      _page("fr", "En 2024, {del.cc_ouv_anc_2024} postes des anciennes épreuves ont été pourvus."), "Q2"),
+    ("affectations de docteurs juniors alterees dans l'extrait d'Egora", _texte("egora", "2 535 DJ", "2 536 DJ"), "DJ1"),
     ("citation de la Cour alteree (surnombre : bas -> haut de classement)",
      _texte("cc", "y compris ceux en bas de classement", "y compris ceux en haut de classement"), "D1 bis"),
     ("« moins de 1 % » de postes vacants ecrit en clair",
@@ -1920,6 +1952,8 @@ def _main() -> int:
         figs["delais-generalistes%s.svg" % suf] = fig_generalistes(r, AA)
         figs["delais-generalistes%s-m.svg" % suf] = fig_generalistes_m(r, AA, figs["delais-generalistes%s.svg" % suf])
     LANG = "fr"
+    # Ordinaux français en exposant dans les figures françaises (organe commun, 14/12/2026, A_ARBITRER § 6).
+    figs = {n: (pied_figure.ordinaux(s) if "-en" not in n else s) for n, s in figs.items()}
     nv = parite_mobile(figs)
     try:  # témoin positif de la parité (organe commun, 06/11/2026)
         temoin_parite.exercer(parite_mobile, figs, log)

@@ -61,6 +61,14 @@
     "id": "drees_DD76_2021.pdf, page 5 (extrait archivé)",
     "sha256": "8ca17d6661cb7ae742cf71e4dd043ca8ead9c72ee8127cbaddb4b101c47e6ed4"
    },
+   "egora": {
+    "id": "Egora, 16/10/2026, données du Collège national des généralistes enseignants (CNGE)",
+    "sha256": "d7f78228b9c4e8445ab75efe9d370469a51de36bb1d78cc6982c5c12b616c919"
+   },
+   "vidal": {
+    "id": "Vidal, 05/11/2026, d'après APMnews du 04/11/2026 (Conférence des doyens de médecine)",
+    "sha256": "dd34e602f1d83159174e293ca2cd47765a0b8c97b8587951657f4ed312bc3d5f"
+   },
    "postes_2024": {
     "id": "arrêté du 7 juillet 2024, JORF n° 0162 du 9 juillet 2024, texte 51 (JORFTEXT000049908586)",
     "sha256": "af991a269b2123869ee2662d085ab5014fbb7f4e0d295d249b496d6f100495c8"
@@ -115,8 +123,9 @@
   "CC0-CC2 : Cour des comptes, tableau n° 10 lu par position (medecine generale 2017 3306/3099, 2025 3593/3550 ; total 2025 8919/8738) ; vacants cites 207 et 43 = ouverts - pourvus ; 2025 = arrete relu (medecine generale 3593, total 8919)",
   "R1-R3 : DREES RPPS 2012-2026, 2 x 15 effectifs entiers ; generalistes 101435 -> 100974 (-0.45 %), ensemble 215930 -> 242185 (+12.16 %)",
   "O1-O2 : objectif 2026-2030 61230 / 5 ans = 12246 par an (= annexe I) ; admis 2025 11133 ; ecart +10.00 %",
+  "DJ1 : 2535 docteurs juniors de medecine generale affectes sur 2568 participants (CNGE, Egora 16/10) ; meme nombre chez les doyens (APMnews, 04/11)",
   "Q1-Q2, T2-T4, CC3 : pages FR et EN avec front matter, carte, libelles des figures",
-  "D1 bis : 38 citations des textes retrouvees mot pour mot ; D1 ter : 37 traductions, nombres controles",
+  "D1 bis : 40 citations des textes retrouvees mot pour mot ; D1 ter : 37 traductions, nombres controles",
   "parite des 6 figures telephone (28 valeurs dessinees) ; Q1-Q2 sur les fiches Reutiliser"
  ],
  "calcul": {
@@ -144,6 +153,10 @@
   "loi": "2022-12-23",
   "debut": "2026-11-02",
   "fin": "2027-11-01",
+  "dj": {
+   "aff": 2535,
+   "part": 2568
+  },
   "cc_vacants": {
    "2025": 43,
    "2017": 207
@@ -390,6 +403,8 @@
   "cc_vac_pct_2025": "1,2",
   "obj_an": "12 246",
   "obj_vs_admis_pct": "10",
+  "dj_affectes": "2 535",
+  "dj_participants": "2 568",
   "postes_tot_2526": "8 919",
   "mg_part_2425": "40,4",
   "mg_part_2526": "40,3",
@@ -439,6 +454,8 @@
   "cit_631_pass": "peuvent être admis en deuxième ou en troisième année du premier cycle",
   "cit_ondps_cae1": "à partir de la 2ème ou 3ème année du 1er cycle",
   "cit_ondps_onp_pass": "l'ONP comprend les admis de passerelles",
+  "cit_dj_cnge": "À l'issue du troisième tour organisé mi-septembre, 2 535 DJ de médecine générale ont été affectés sur les 2 568 participants à la procédure",
+  "cit_dj_doyens": "2 535 docteurs juniors ont été affectés",
   "cit_cc_vacants": "le nombre de postes ouverts non pourvus a fortement diminué (43 postes en 2025, soit moins de 1 % des postes, contre 207 postes vacants en 2017)",
   "cit_cc_surnombre": "L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement.",
   "cit_cycle1_tr": "The general training diploma in medical sciences concludes the first cycle; it comprises six semesters of training",
@@ -555,6 +572,8 @@
   "cc_vac_pct_2025": "1.2",
   "obj_an": "12,246",
   "obj_vs_admis_pct": "10",
+  "dj_affectes": "2,535",
+  "dj_participants": "2,568",
   "postes_tot_2526": "8,919",
   "mg_part_2425": "40.4",
   "mg_part_2526": "40.3",
@@ -604,6 +623,8 @@
   "cit_631_pass": "peuvent être admis en deuxième ou en troisième année du premier cycle",
   "cit_ondps_cae1": "à partir de la 2ème ou 3ème année du 1er cycle",
   "cit_ondps_onp_pass": "l'ONP comprend les admis de passerelles",
+  "cit_dj_cnge": "À l'issue du troisième tour organisé mi-septembre, 2 535 DJ de médecine générale ont été affectés sur les 2 568 participants à la procédure",
+  "cit_dj_doyens": "2 535 docteurs juniors ont été affectés",
   "cit_cc_vacants": "le nombre de postes ouverts non pourvus a fortement diminué (43 postes en 2025, soit moins de 1 % des postes, contre 207 postes vacants en 2017)",
   "cit_cc_surnombre": "L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement.",
   "cit_cycle1_tr": "The general training diploma in medical sciences concludes the first cycle; it comprises six semesters of training",
