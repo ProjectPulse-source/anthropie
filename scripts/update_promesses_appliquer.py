@@ -1651,7 +1651,39 @@ BLEU_6_12, BLEU_12_24 = "#2570d0", "#6497d8"
 # 13/12/2026 (décision de la session, P1-1) : un segment « délai non publié » (U, appliquées sans acte), en gris clair,
 # entre « plus de deux ans » et « encore en attente » ; 1 à 4 mesures par session, à peine visibles (dit en note ; « trop
 # peu pour se voir », démenti par la tranche de 2021-2022, corrigé le 13/12/2026 sur le contrôle C4, P2).
-COUL_DELAI = (BLEU, BLEU_6_12, BLEU_12_24, GRIS, GRIS_CLAIR, ORANGE)
+# 14/12/2026 (A_ARBITRER § 4 ; contre-expertise du 14/12, point 4 : un dictionnaire des catégories avant les couleurs).
+# Un code pour toute la page, fondé sur le sens, jamais sur la figure :
+#   bleu        : publié (mesure dont l'acte est identifié ; loi dont toutes les mesures sont prises ; délai) ;
+#   contour     : blanc cerné de gris, lois non directes pour les deux sources, dans la figure des classements (« les
+#                 autres » sur la page, garde A11) ;
+#   orange      : en attente ;
+#   gris clair  : aucune mesure à prendre ou « sans objet » (loi d'application directe, quelle que soit la source ;
+#                 mesure indiquée sans objet) ;
+#   gris        : information indisponible ou divergente (loi sans échéancier ; mesure « appliquée » sans acte, dite
+#                 « statut incomplet » ou « délai non publié » selon la figure : les mêmes mesures, la même couleur ;
+#                 classement divergent des deux sources) ;
+#   gris foncé  : délai de plus de deux ans (la rampe des bleus ne tient pas un quatrième pas à 3:1, voir plus haut).
+# Avant : le gris clair désignait les lois d'application directe dans « statut » et les lois NON directes dans « lois » ;
+# les mesures sans acte étaient en gris dans « mesures » et en gris clair dans « délai ».
+# 14/12/2026 (contrôles des figures C1 et C2, P2) : les lois NON directes des deux sources ne sont ni « publiées » ni
+# « en attente » : en bleu, elles donnaient au bleu un second sens. Elles sont dessinées en blanc cerné de gris (CONTOUR),
+# et le bleu ne dit plus que « publié ». marque() rend les attributs d'une marque, contour compris.
+CONTOUR = "contour"
+
+
+def marque(col) -> str:
+    return 'fill="#ffffff" stroke="%s" stroke-width="1"' % GRIS if col == CONTOUR else 'fill="%s"' % col
+
+
+def trait_moitie(x1, y1, x2, y2) -> str:
+    """Trait noir de la moitié, sur un liseré blanc (14/12/2026, contrôle des figures C1 : 2,35:1 seulement sur le bleu
+    foncé ; le liseré le détache de tout segment, clair ou foncé)."""
+    l = '<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="%s"/>'
+    return l % (x1, y1, x2, y2, "#ffffff", 4) + l % (x1, y1, x2, y2, INK, 2)
+
+
+GRIS_FONCE = "#403e3a"   # 14/12/2026 : à plus de 15 (OKLab ×100) du bleu et du gris (contrôle des figures C1, P3-4 ; #5f5c57 en était à 14,4 et 14,8)
+COUL_DELAI = (BLEU, BLEU_6_12, BLEU_12_24, GRIS_FONCE, GRIS, ORANGE)
 
 
 def nb(n) -> str:
@@ -1682,7 +1714,7 @@ def blocs_pied(src, note, mobile=False) -> list:
 def legende(e, y, items) -> None:
     x = 0
     for col, lab in items:
-        e.append('<rect x="%d" y="%d" width="11" height="11" fill="%s"/>' % (x, y - 9, col))
+        e.append('<rect x="%d" y="%d" width="11" height="11" %s/>' % (x, y - 9, marque(col)))
         e.append(txt(x + 16, y, lab, FS_D, INK2))
         x += 16 + 0.62 * FS_D * len(lab) + 18
 
@@ -1719,10 +1751,11 @@ T = {
            "l1": ["acte publié identifié", "en attente", "indiquées sans objet", "statut incomplet"],
            "attente": "{} en attente", "e1": "{a} en attente sur {n} mesures",
            "src2": "Baromètre de l'application des lois (état\u00a0au\u00a0%s) ; rapports annuels du Sénat sur l'application des lois" % RELEVE,
-           # 13/12/2026 : « Gris foncé » (deux gris dans la figure) ; le trait noir est déjà dit par le sous-titre.
-           "note2": "Gris foncé : lois que le baromètre et le Sénat classent différemment. 2024-2025 : le Sénat compte {senat} lois "
+           # 14/12/2026 : « Gris » (le gris foncé désigne désormais, sur la page, les délais de plus de deux ans) ; le trait noir
+           # est déjà dit par le sous-titre.
+           "note2": "Gris : lois que le baromètre et le Sénat classent différemment. 2024-2025 : le Sénat compte {senat} lois "
                     "d'application directe dans sa synthèse et {publie} ailleurs dans le même rapport ; les {ecart} de plus, sans liste "
-                    "nominative, sont en gris foncé.",
+                    "nominative, sont en gris.",
            "t2": "Les lois classées d'application directe, selon deux sources",
            "s2": "nombre de lois promulguées, hors conventions ; trait noir : la moitié des lois de la session",
            "d2": "Barres horizontales, une par session : lois d'application directe pour les deux sources, lois classées différemment "
@@ -1795,9 +1828,9 @@ T = {
            "l1": ["identified published instrument", "pending", "classified as “not applicable”", "incomplete status"],
            "attente": "{} pending", "e1": "{a} pending out of {n} measures",
            "src2": "Barometer of the application of laws (status at %s); Senate annual reports on the application of laws" % RELEVE_EN,
-           "note2": "Dark grey: laws that the barometer and the Senate classify differently. 2024-2025: the Senate counts {senat} "
+           "note2": "Grey: laws that the barometer and the Senate classify differently. 2024-2025: the Senate counts {senat} "
                     "directly applicable laws in its summary and {publie} elsewhere in the same report; the {ecart} extra laws, which "
-                    "it does not name, are in dark grey.",
+                    "it does not name, are in grey.",
            "t2": "Laws classified as directly applicable, according to two sources",
            "s2": "number of laws promulgated, excluding treaties; black\u00a0line: half of the session’s laws",
            "d2": "Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently by the "
@@ -1903,10 +1936,10 @@ def _barres(e, rows, x0, x1, y0, pas, vmax, graduations, moitie=False) -> None:
         a = 0
         for v, col in segs:
             if v:
-                e.append('<rect x="%.1f" y="%d" width="%.1f" height="20" fill="%s"/>' % (X(a), y, X(a + v) - X(a), col))
+                e.append('<rect x="%.1f" y="%d" width="%.1f" height="20" %s/>' % (X(a), y, X(a + v) - X(a), marque(col)))
             a += v
         if moitie:
-            e.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-width="2"/>' % (X(n / 2), y - 3, X(n / 2), y + 23, INK))
+            e.append(trait_moitie(X(n / 2), y - 3, X(n / 2), y + 23))
         e.append(txt(X(a) + 4, y + 14, etiq, FS_D, INK2))
 
 
@@ -1921,7 +1954,7 @@ def _barres_m(ident, titre, desc, sous, leg, rows, vmax, src, note, moitie=False
     y += 6
     for col, lab in leg:
         y += 19
-        e.append('<rect x="0" y="%d" width="12" height="12" fill="%s"/>' % (y - 11, col))
+        e.append('<rect x="0" y="%d" width="12" height="12" %s/>' % (y - 11, marque(col)))
         e.append('<text x="17" y="%d" font-size="13.5" fill="%s">%s</text>' % (y, INK2, esc(lab)))
     y += 10
     for lab, segs, etiq, n in rows:
@@ -1931,11 +1964,10 @@ def _barres_m(ident, titre, desc, sous, leg, rows, vmax, src, note, moitie=False
         a = 0
         for v, col in segs:
             if v:
-                e.append('<rect x="%.1f" y="%d" width="%.1f" height="14" fill="%s"/>' % (300 * a / vmax, y, 300 * v / vmax, col))
+                e.append('<rect x="%.1f" y="%d" width="%.1f" height="14" %s/>' % (300 * a / vmax, y, 300 * v / vmax, marque(col)))
             a += v
         if moitie:
-            e.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-width="2"/>'
-                     % (300 * n / 2 / vmax, y - 3, 300 * n / 2 / vmax, y + 17, INK))
+            e.append(trait_moitie(300 * n / 2 / vmax, y - 3, 300 * n / 2 / vmax, y + 17))
         y += 14 + 16
         e.append('<text x="0" y="%d" font-size="13.5" font-weight="600" fill="%s">%s</text>' % (y, INK2, esc(etiq)))
         y += 6
@@ -1996,7 +2028,7 @@ def _rows_lois(r, mobile):
         wd = "directe" if x["D"] in (0, 1) else "directes"
         wu = "divergente" if x["U"] in (0, 1) else "divergentes"
         et = L["e2"].format(d=x["D"], u=x["U"], n=x["N"], wd=wd, wu=wu) if mobile else L["lois"].format(x["N"])
-        out.append((x["session"], [(x["D"], BLEU), (x["U"], GRIS), (x["N"] - x["D"] - x["U"], GRIS_CLAIR)], et, x["N"]))
+        out.append((x["session"], [(x["D"], GRIS_CLAIR), (x["U"], GRIS), (x["N"] - x["D"] - x["U"], CONTOUR)], et, x["N"]))
     return out
 
 
@@ -2010,14 +2042,14 @@ def _note2(r: dict) -> str:
 def fig_lois(r: dict, A: dict) -> str:
     L = T[LANG]
     e = cadre(330, "al", L["t2"], L["s2"], _desc_lois(r, A))
-    legende(e, 58, list(zip((BLEU, GRIS, GRIS_CLAIR), L["l2"])))
+    legende(e, 58, list(zip((GRIS_CLAIR, GRIS, CONTOUR), L["l2"])))
     _barres(e, _rows_lois(r, False), 78, W - 60, 74, 28, 70, range(0, 71, 10), moitie=True)
     return pf.pied(e, 330 + 2, W, blocs_pied(L["src2"], _note2(r)), GRID)
 
 
 def fig_lois_m(r: dict, A: dict) -> str:
     L = T[LANG]
-    return _barres_m("alm", L["t2"], _desc_lois(r, A), L["s2"], list(zip((BLEU, GRIS, GRIS_CLAIR), L["l2"])),
+    return _barres_m("alm", L["t2"], _desc_lois(r, A), L["s2"], list(zip((GRIS_CLAIR, GRIS, CONTOUR), L["l2"])),
                      _rows_lois(r, True), 70, L["src2"], _note2(r), moitie=True)
 
 
@@ -2130,7 +2162,7 @@ def _barre_delai(e, x: dict, xa: float, largeur: float, y: float, h: float) -> N
             e.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%d" fill="%s"/>' % (x1, y, w, h, col))
         a += v
     xm = xa + largeur / 2
-    e.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s" stroke-width="2"/>' % (xm, y - 3, xm, y + h + 3, INK))
+    e.append(trait_moitie(xm, y - 3, xm, y + h + 3))
 
 
 def fig_delai(r: dict, A: dict) -> str:
@@ -2687,7 +2719,8 @@ def figures(r: dict, A: dict, A_en: dict) -> dict:
             figs[n + ".svg"] = f(r, AA)
             figs[n + "-m.svg"] = fm(r, AA)
     LANG = "fr"
-    return figs
+    # Ordinaux français en exposant dans les figures françaises (organe commun, 14/12/2026, A_ARBITRER § 6).
+    return {n: (pf.ordinaux(s) if "-en" not in n else s) for n, s in figs.items()}
 
 
 def parite(figs: dict) -> list[str]:
@@ -2903,7 +2936,7 @@ def _main() -> int:
     for n, s in figs.items():
         (OUT_IMG / n).write_text(s, encoding="utf-8")
         cairosvg.svg2png(url=str(OUT_IMG / n), write_to=str(OUT_IMG / n.replace(".svg", ".png")),
-                         output_width=600 if n.endswith("-m.svg") else 1440, background_color="white")
+                         output_width=900 if n.endswith("-m.svg") else 1440, background_color="white")
     OUT_FIGURES.write_text(json.dumps(fi, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for x in g:
         log("OK " + x)

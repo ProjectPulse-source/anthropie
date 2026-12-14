@@ -187,7 +187,7 @@ Of the {{< app-val "e4_den" >}} measures these laws called for, applied or still
 
 Yes. The barometer and the Senate, in its annual reports, each classify laws as directly applicable, but not always the same ones. The barometer classifies a law this way, under its “no measure to take” status, when its schedule contains no measure other than “not applicable”; the Senate applies its own rules. Matched law by law over the {{< app-val "nlois" >}} laws promulgated from 2017-2018 to 2024-2025, excluding {{< app-val "conventions" >}} international treaties, the two sources keep exactly the same scope, but classify {{< app-val "ndesacc" >}} laws differently.
 
-{{< figure-svg fichier="appliquer-lois-en" alt="Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently, laws that neither source classifies as directly applicable; a mark shows half of each session’s laws. In 2018-2019, directly applicable and divergent laws together exceed half. The values are in the table below the figure." >}}Laws promulgated in each session, excluding treaties. In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black line shows half of the session's laws. For 2024-2025, the Senate counts {{< app-val "s25_senat" >}} directly applicable laws in its summary and {{< app-val "s25_publie" >}} elsewhere in the same report: the gap is shown in dark grey.{{< /figure-svg >}}
+{{< figure-svg fichier="appliquer-lois-en" alt="Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently, laws that neither source classifies as directly applicable; a mark shows half of each session’s laws. In 2018-2019, directly applicable and divergent laws together exceed half. The values are in the table below the figure." >}}Laws promulgated in each session, excluding treaties. In light grey, laws directly applicable for both sources, as in the figure on the status of laws; in grey, those they classify differently; in white outlined in grey, the others; the black line shows half of the session's laws. For 2024-2025, the Senate counts {{< app-val "s25_senat" >}} directly applicable laws in its summary and {{< app-val "s25_publie" >}} elsewhere in the same report: the gap is shown in grey.{{< /figure-svg >}}
 
 {{< fig-actions id="lois" >}}
 
@@ -278,6 +278,8 @@ The break between the first two segments, according to the Senate: «&nbsp;{{< a
 For 2019-2020, the 2021 report says: «&nbsp;{{< app-val "cit_2020_62" >}}&nbsp;» [our translation: "{{< app-val "cit_2020_62_tr" >}}"]. The next one, on 2020-2021, writes: «&nbsp;{{< app-val "cit_2021_60" >}}&nbsp;» [our translation: "{{< app-val "cit_2021_60_tr" >}}"], then: «&nbsp;{{< app-val "cit_2021_62" >}}&nbsp;» [our translation: "{{< app-val "cit_2021_62_tr" >}}"].
 
 </details>
+
+France is not alone in passing laws that wait for acts of the executive (Italy, the United Kingdom, the United States), but their counts, with different scopes and definitions, do not allow countries to be ranked; and recourse to the courts does not always end the wait.
 
 {{< confrontation-recherche verifie="2026-12-13" publie="oui" resume="France is not alone, and the courts are not always enough" >}}
 **What we observe.** The laws and measures still pending in France at the date of the barometer reading, and the time taken by those published. The page measures neither the causes of a delay nor the implementation of a published measure.

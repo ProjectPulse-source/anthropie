@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte 604c9f3c2c3f9387 (961 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte 16bb15122f5c24c3 (962 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une loi votée s’applique-t-elle tout de suite ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -363,8 +363,8 @@ Le baromètre et le Sénat, dans ses rapports annuels, classent chacun des lois 
 Le baromètre classe ainsi, sous son statut « sans mesure à prendre », une loi dont l’échéancier ne comporte aucune mesure autre que « sans objet » ; le Sénat applique ses propres règles.
 Rapprochées loi par loi sur les 399 lois promulguées de 2017-2018 à 2024-2025, hors 154 conventions internationales, les deux sources retiennent exactement le même champ, mais classent différemment 24 lois.
 Lois promulguées de chaque session, hors conventions.
-En bleu, les lois d’application directe pour les deux sources ; en gris foncé, celles qu’elles classent différemment ; le trait noir marque la moitié des lois de la session.
-Pour 2024-2025, le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport : l’écart figure en gris foncé.
+En gris clair, les lois d’application directe pour les deux sources, comme dans la figure du statut des lois ; en gris, celles qu’elles classent différemment ; en blanc cerné de gris, les autres ; le trait noir marque la moitié des lois de la session.
+Pour 2024-2025, le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport : l’écart figure en gris.
 TéléchargerCiterDonnées
 Les valeurs de la figure en tableau
 Session
@@ -619,6 +619,7 @@ La rupture de définition et les deux valeurs de 2019-2020, mot pour mot
 La rupture entre les deux premiers segments, selon le Sénat : « cette année, pour la première fois, afin de ne mesurer le nombre de mesures réglementaires prises qu’à l’expiration du délai de six mois que s’impose à lui-même le Gouvernement, la période retenue comprend trois mois de moins pour les lois promulguées retenues et trois mois de plus pour les mesures réglementaires prises. »
 Pour 2019-2020, le rapport de 2021 écrit : « Le taux global d’application des lois mesuré par le Sénat cette année est de 62 % ».
 Le suivant, consacré à 2020-2021, écrit : « soit un taux inférieur à celui de l’année précédente (60 %) », puis : « En incluant les mesures d’application prises mais non prévues, ce taux est de 63 % (62 % pour l’année précédente) ».
+La France n’est pas seule à voter des lois qui attendent les actes de l’exécutif (Italie, Royaume-Uni, États-Unis), mais leurs comptes, de périmètres et de définitions différents, ne permettent pas de classer les pays ; et le recours au juge n’achève pas toujours l’attente.
 Confrontation à la recherche : la France n’est pas seule, et le juge n’y suffit pas toujours
 Ce que nous observons.
 Les lois et les mesures qui attendent, en France, au relevé, et le délai de celles qui ont paru.
@@ -717,8 +718,8 @@ Les lois classées d’application directe, selon deux sources
 Les lois d’application directe restent sous la moitié dans sept sessions sur huit, quelle que soit la source ; en 2018-2019, le baromètre en compte 25 sur 49.
 Les deux sources classent différemment 24 des 399 lois.
 Précaution d’interprétation.
-Gris foncé : lois que le baromètre et le Sénat classent différemment.
-2024-2025 : le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris foncé.
+Gris : lois que le baromètre et le Sénat classent différemment.
+2024-2025 : le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
 Baromètre de l’application des lois (état au 13/12/2026) ; rapports annuels du Sénat sur l’application des lois
 Télécharger en PNG
 SVG
@@ -801,7 +802,7 @@ sans échéancier
 20 en attente sur 51 lois
 21 en attente sur 56 lois
 Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
-Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Lois promulguées par session (1ᵉʳ oct.-30 sept.), hors conventions.
 Statuts tirés des étiquettes du baromètre : « en attente » ne veut pas dire « en retard » ; « sans mesure à prendre » dépend de l'étiquette « sans objet » et ne prouve pas que la loi ne prévoyait aucune mesure.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les lois promulguées d'octobre 2017 à septembre 2025 attendent-elles encore une mesure ?
@@ -819,7 +820,7 @@ sans échéancier
 20 en attente sur 51 lois
 21 en attente sur 56 lois
 Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
-Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Lois promulguées par session (1ᵉʳ oct.-30 sept.), hors conventions.
 Statuts tirés des étiquettes du baromètre : « en attente » ne veut pas dire « en retard » ; « sans mesure à prendre » dépend de l'étiquette « sans objet » et ne prouve pas que la loi ne prévoyait aucune mesure.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Les mesures d'application des lois, par session de la loi
@@ -837,10 +838,10 @@ statut incomplet
 88 en attente sur 731 mesures
 108 en attente sur 524 mesures
 Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
-Mesures des lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Mesures des lois promulguées par session (1ᵉʳ oct.-30 sept.), hors conventions.
 État à la date du relevé : ni un taux historique, ni un indicateur d'efficacité.
 Statut incomplet : 5 mesures, à peine visibles.
-Depuis le 1er janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
+Depuis le 1ᵉʳ janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les mesures d'application des lois, par session de la loi
 nombre de mesures recensées et leur état au 13/12/2026
@@ -857,10 +858,10 @@ statut incomplet
 88 en attente
 108 en attente
 Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
-Mesures des lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Mesures des lois promulguées par session (1ᵉʳ oct.-30 sept.), hors conventions.
 État à la date du relevé : ni un taux historique, ni un indicateur d'efficacité.
 Statut incomplet : 5 mesures, à peine visibles.
-Depuis le 1er janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
+Depuis le 1ᵉʳ janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Combien de temps les mesures d'application ont-elles mis à paraître ?
 part des mesures à prendre des lois de chaque session, selon le délai de parution ; état au 13/12/2026
@@ -880,7 +881,7 @@ la moitié des mesures à prendre
 17 % dans les six mois
 25 % dans les six mois
 Baromètre de l'application des lois (délai publié par mesure, de la loi au référencement de l'acte dans l'échéancier)
-Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Lois promulguées par session (1ᵉʳ oct.-30 sept.), hors conventions.
 Six mois : délai que la circulaire du 27 décembre 2022 fixe au Gouvernement, sauf entrée en vigueur différée ; les mesures différées ne sont pas mises à part ici.
 Mesures « sans objet » hors du compte, comme chez le producteur ; délai non publié : 5 mesures « appliquées » sans acte identifié, comptées comme chez le producteur, à peine visibles.
 Recul inégal : une mesure encore en attente peut paraître plus tard, et les sessions récentes, 2024-2025 surtout, ont moins de recul ; leur répartition au-delà d'un an n'est pas définitive.
@@ -904,7 +905,7 @@ la moitié des mesures à prendre
 17 % dans les six mois
 25 % dans les six mois
 Baromètre de l'application des lois (délai publié par mesure, de la loi au référencement de l'acte dans l'échéancier)
-Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Lois promulguées par session (1ᵉʳ oct.-30 sept.), hors conventions.
 Six mois : délai que la circulaire du 27 décembre 2022 fixe au Gouvernement, sauf entrée en vigueur différée ; les mesures différées ne sont pas mises à part ici.
 Mesures « sans objet » hors du compte, comme chez le producteur ; délai non publié : 5 mesures « appliquées » sans acte identifié, comptées comme chez le producteur, à peine visibles.
 Recul inégal : une mesure encore en attente peut paraître plus tard, et les sessions récentes, 2024-2025 surtout, ont moins de recul ; leur répartition au-delà d'un an n'est pas définitive.
@@ -924,8 +925,8 @@ non directes (les deux sources)
 21 directes, 0 divergente, sur 51
 19 directes, 6 divergentes, sur 56
 Baromètre de l'application des lois (état au 13/12/2026) ; rapports annuels du Sénat sur l'application des lois
-Gris foncé : lois que le baromètre et le Sénat classent différemment.
-2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris foncé.
+Gris : lois que le baromètre et le Sénat classent différemment.
+2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les lois classées d'application directe, selon deux sources
 nombre de lois promulguées, hors conventions ; trait noir : la moitié des lois de la session
@@ -941,8 +942,8 @@ non directes (les deux sources)
 51 lois
 56 lois
 Baromètre de l'application des lois (état au 13/12/2026) ; rapports annuels du Sénat sur l'application des lois
-Gris foncé : lois que le baromètre et le Sénat classent différemment.
-2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris foncé.
+Gris : lois que le baromètre et le Sénat classent différemment.
+2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Le taux d'application des lois publié par le Sénat, 2002-2003 à 2024-2025
 en % des mesures attendues ; six définitions successives, fonds alternés : un segment ne se compare pas à un autre

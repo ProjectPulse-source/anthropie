@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte b5838ae8a0f53ce0 (991 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte 118dbf50c7c0be50 (992 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Does a French law apply as soon as it is passed?
 By Stéphane Lalut, economist and independent researcher.
@@ -152,7 +152,7 @@ With 190 of the 547 pending measures, the laws referred to the Social Affairs Co
 The committee indicates the field of the law, not the ministry responsible for issuing the measures.
 The Senate as a check.
 The Senate, for its part, counts “fully applicable” laws: those directly applicable and those that have received all the planned measures.
-For the 2024-2025 session, it writes: “Au 31 mars 2026, 36 lois (soit 64%) adoptées au cours de la session 2024-25 sur 56 étaient entièrement applicables.” [our translation: “As at 31 March 2026, 36 of the 56 laws adopted during the 2024-25 session (64%) were fully applicable.”] It adds: “Plus précisément, 22 d’entre elles (soit 39%) étaient d’application directe et 14 (soit 25%) avaient fait l’objet de l’intégralité des mesures d’application prévues.” [our translation: “More precisely, 22 of them (39%) were directly applicable and 14 (25%) had received all the planned implementing measures.”] The barometer also counts 56 laws for this session.
+For the 2024-2025 session, it writes: “Au 31 mars 2026, 36 lois (soit 64 %) adoptées au cours de la session 2024-25 sur 56 étaient entièrement applicables.” [our translation: “As at 31 March 2026, 36 of the 56 laws adopted during the 2024-25 session (64%) were fully applicable.”] It adds: “Plus précisément, 22 d’entre elles (soit 39 %) étaient d’application directe et 14 (soit 25 %) avaient fait l’objet de l’intégralité des mesures d’application prévues.” [our translation: “More precisely, 22 of them (39%) were directly applicable and 14 (25%) had received all the planned implementing measures.”] The barometer also counts 56 laws for this session.
 On 13 December 2026, the two corresponding categories cover 34 of them: 20 with no measure to take and 14 whose measures have all been taken.
 These are two findings, on two dates, by two producers that do not classify laws in the same way: they neither add up nor confirm each other.
 The directly applicable laws are matched law by law below, from the Senate’s list; laws whose measures have all been taken are not matched here, and nothing establishes that they are the same laws on each side.
@@ -371,8 +371,8 @@ The barometer and the Senate, in its annual reports, each classify laws as direc
 The barometer classifies a law this way, under its “no measure to take” status, when its schedule contains no measure other than “not applicable”; the Senate applies its own rules.
 Matched law by law over the 399 laws promulgated from 2017-2018 to 2024-2025, excluding 154 international treaties, the two sources keep exactly the same scope, but classify 24 laws differently.
 Laws promulgated in each session, excluding treaties.
-In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black line shows half of the session’s laws.
-For 2024-2025, the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report: the gap is shown in dark grey.
+In light grey, laws directly applicable for both sources, as in the figure on the status of laws; in grey, those they classify differently; in white outlined in grey, the others; the black line shows half of the session’s laws.
+For 2024-2025, the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report: the gap is shown in grey.
 DownloadCiteData
 The figure’s values in a table
 Session
@@ -423,7 +423,7 @@ Bounds: directly applicable for both sources, then counting divergent classifica
 In seven sessions out of eight, directly applicable laws stay below half, whatever the source.
 In 2018-2019, the barometer counts 25 out of 49, more than half, while the Senate counts 22.
 The 2024-2025 gap can be read within a single Senate report.
-Its summary says: “Plus précisément, 22 d’entre elles (soit 39%) étaient d’application directe” [our translation: “More precisely, 22 of them (39%) were directly applicable”]; another page states that “le nombre de lois promulguées lors de la session 2024-2025 s’établit à 56, dont 24 d’application directe” [our translation: “the number of laws promulgated during the 2024-2025 session stands at 56, of which 24 directly applicable”].
+Its summary says: “Plus précisément, 22 d’entre elles (soit 39 %) étaient d’application directe” [our translation: “More precisely, 22 of them (39%) were directly applicable”]; another page states that “le nombre de lois promulguées lors de la session 2024-2025 s’établit à 56, dont 24 d’application directe” [our translation: “the number of laws promulgated during the 2024-2025 session stands at 56, of which 24 directly applicable”].
 The barometer counts 20.
 The gap between 20 and 22 is explained law by law by different classification rules; the one between 22 and 24 is not, for lack of a list naming the laws.
 Why the two sources diverge on 24 laws
@@ -475,8 +475,8 @@ Why do the French Senate and Government publish different rates?
 Because their counting conventions have differed and still differ in part, and because the Senate and the Government do not always assess in the same way whether a law is effectively applied.
 The gap has a history.
 In 2012-2013, rates that matched.
-The Senate writes that, “pour les lois promulguées durant l’année parlementaire 2012-2013, le taux d’application des lois s’élève à 90% (si on compte en nombre de lois) ou à environ 64% (si on compte en nombre de mesures), pourcentages calculés à partir de la base statistique du Sénat et qui recoupent parfaitement ceux calculés par les services du Gouvernement” [our translation: “for the laws promulgated during the 2012-2013 parliamentary year, the implementation rate of laws stands at 90% (counting by number of laws) or about 64% (counting by number of measures), percentages calculated from the Senate’s statistical database and which match exactly those calculated by the Government’s departments”].
-That coincidence followed an adjustment: the same report gives a “Taux brut (avant ajustement) de mise en application 56%” [our translation: “Raw rate (before adjustment) of implementation 56%”], then states: “Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement” [our translation: “After adjustment, the Senate’s statistics fully match those of the General Secretariat of the Government”].
+The Senate writes that, “pour les lois promulguées durant l’année parlementaire 2012-2013, le taux d’application des lois s’élève à 90 % (si on compte en nombre de lois) ou à environ 64 % (si on compte en nombre de mesures), pourcentages calculés à partir de la base statistique du Sénat et qui recoupent parfaitement ceux calculés par les services du Gouvernement” [our translation: “for the laws promulgated during the 2012-2013 parliamentary year, the implementation rate of laws stands at 90% (counting by number of laws) or about 64% (counting by number of measures), percentages calculated from the Senate’s statistical database and which match exactly those calculated by the Government’s departments”].
+That coincidence followed an adjustment: the same report gives a “Taux brut (avant ajustement) de mise en application 56 %” [our translation: “Raw rate (before adjustment) of implementation 56%”], then states: “Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement” [our translation: “After adjustment, the Senate’s statistics fully match those of the General Secretariat of the Government”].
 In 2017-2019, a gap and its reasons.
 For 2017-2018, once deferred measures are set aside, the Senate’s and the Government’s rates come closer, 86% for the Senate and 85% for the Government; ministerial orders, which only the Senate counted, remain a difference of scope.
 For 2018-2019, the Senate publishes 72% and reports that the Government reaches 82.4%.
@@ -484,9 +484,9 @@ In 2020, the Senate itself gave two technical reasons for the gap, ministerial o
 A rate can thus include a judgement, and not only a count.
 The Senate also pointed to optional measures: “Il faut également y ajouter 37 mesures éventuelles, pour lesquelles l’adoption d’une mesure d’application est une faculté offerte par le législateur et non une obligation.” [our translation: “To this must also be added 37 optional measures, for which the adoption of an implementing measure is an option offered by the legislature and not an obligation.”]
 What the Senate and the Government wrote in 2019 and 2020, word for word
-For 2017-2018, the Senate writes: “Il atteint désormais 78% - 86% si on exclut les mesures dont l’entrée en vigueur est différée” [our translation: “It now stands at 78% - 86% if measures whose entry into force is deferred are excluded”].
-The General Secretariat of the Government, heard by the Senate, states: “Au 31 mars 2019, ces 28 lois appelaient 461 mesures réglementaires d’application et nous en avons pris 393, soit un taux d’application de 85%” [our translation: “On 31 March 2019, these 28 laws called for 461 implementing regulations and we adopted 393 of them, an implementation rate of 85%”].
-For 2018-2019, the Senate writes: “Le taux global d’application des lois calculé par le Sénat est de 72%” [our translation: “The overall implementation rate of laws calculated by the Senate is 72%”] and adds that “les services du Secrétariat général du Gouvernement parviennent pour leur part à un taux global de 82,4%” [our translation: “the departments of the General Secretariat of the Government arrive for their part at an overall rate of 82.4%”].
+For 2017-2018, the Senate writes: “Il atteint désormais 78 % - 86 % si on exclut les mesures dont l’entrée en vigueur est différée” [our translation: “It now stands at 78% - 86% if measures whose entry into force is deferred are excluded”].
+The General Secretariat of the Government, heard by the Senate, states: “Au 31 mars 2019, ces 28 lois appelaient 461 mesures réglementaires d’application et nous en avons pris 393, soit un taux d’application de 85 %” [our translation: “On 31 March 2019, these 28 laws called for 461 implementing regulations and we adopted 393 of them, an implementation rate of 85%”].
+For 2018-2019, the Senate writes: “Le taux global d’application des lois calculé par le Sénat est de 72 %” [our translation: “The overall implementation rate of laws calculated by the Senate is 72%”] and adds that “les services du Secrétariat général du Gouvernement parviennent pour leur part à un taux global de 82,4 %” [our translation: “the departments of the General Secretariat of the Government arrive for their part at an overall rate of 82.4%”].
 In 2020, it gave the reasons: “Le taux calculé par le Sénat peut diverger de celui calculé par le Gouvernement pour des raisons techniques, qui sont de deux ordres.” [our translation: “The rate calculated by the Senate may differ from the one calculated by the Government for technical reasons, of two kinds.”] First, “le Sénat effectue un contrôle global des mesures d’application des lois, en incluant les arrêtés dont la publication est prévue par la loi.
 Ce n’est pas le cas du secrétariat général du Gouvernement.” [our translation: “the Senate carries out a comprehensive check of the implementing measures of laws, including the ministerial orders (arrêtés) whose publication is provided for by the law.
 This is not the case for the General Secretariat of the Government.”] Second, “le Sénat intègre dans son taux les mesures attendues pour des articles dont l’entrée en vigueur est différée, à la différence du Gouvernement.” [our translation: “the Senate includes in its rate the measures expected for articles whose entry into force is deferred, unlike the Government.”] It also mentioned a third ground: “Il peut également diverger pour des raisons politiques, notamment lorsque le Sénat considère qu’un décret pris ne respecte pas la volonté du législateur, et donc que la mesure attendue n’est pas prise.” [our translation: “It may also differ for political reasons, in particular when the Senate considers that a decree adopted does not respect the legislature’s intent, and therefore that the expected measure has not been taken.”]
@@ -630,18 +630,19 @@ r24-710
 a single rate, excluding optional measures and measures deferred beyond 31 March 2026
 r25-802
 The last point of the first segment and the first point kept from the next are separated by a change of definition: in order to count the measures taken only once the time limit the Government sets itself has expired, the Senate then shifts the period it uses.
-For 2024-2025, it publishes a single rate (“Taux d’application global des lois 66% (+ 4 points)” [our translation: “Overall implementation rate of laws 66% (+ 4 points)”]), on a much smaller volume of measures (“Nombre de mesures d’application prévues 394 (- 233)” [our translation: “Number of implementing measures provided for 394 (- 233)”], in the same table); it itself places this rise in a context of a drastic fall in the number of measures provided for.
+For 2024-2025, it publishes a single rate (“Taux d’application global des lois 66 % (+ 4 points)” [our translation: “Overall implementation rate of laws 66% (+ 4 points)”]), on a much smaller volume of measures (“Nombre de mesures d’application prévues 394 (- 233)” [our translation: “Number of implementing measures provided for 394 (- 233)”], in the same table); it itself places this rise in a context of a drastic fall in the number of measures provided for.
 It specifies in a note: “Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives.” [our translation: “The data taken into account are those of the measures provided for by the legislative provisions, excluding optional measures and measures deferred beyond 31 March 2026.”]
 The “+ 4 points” cannot be read in the table, which gives 59% for 2023-2024: the Senate compares with its 2023-2024 rate excluding deferred measures.
-The previous report said so: “Si l’on exclut les mesures dont le législateur a autorisé une entrée en vigueur différée, ce taux d’application s’élève à 62%” [our translation: “If measures whose deferred entry into force the legislature has authorised are excluded, this implementation rate stands at 62%”].
+The previous report said so: “Si l’on exclut les mesures dont le législateur a autorisé une entrée en vigueur différée, ce taux d’application s’élève à 62 %” [our translation: “If measures whose deferred entry into force the legislature has authorised are excluded, this implementation rate stands at 62%”].
 For 2019-2020, the reports give two values, that of the 2021 report and that of the following one, from 2022, marked with an open circle in the figure.
 A revised figure or another variant of the rate: the documents do not settle it, and the series keeps both values.
 The 2009-2010 session is not shown in the figure, for lack of a cut-off date established in the sentence that gives its rate.
 Two values for the same session and a change of definition are two distinct facts: the series keeps both.
 The change of definition and the two 2019-2020 values, word for word
 The break between the first two segments, according to the Senate: “cette année, pour la première fois, afin de ne mesurer le nombre de mesures réglementaires prises qu’à l’expiration du délai de six mois que s’impose à lui-même le Gouvernement, la période retenue comprend trois mois de moins pour les lois promulguées retenues et trois mois de plus pour les mesures réglementaires prises.” [our translation: “this year, for the first time, in order to measure the number of regulations adopted only at the end of the six-month period the Government sets itself, the period used includes three months fewer for the laws promulgated and three months more for the regulations adopted.”]
-For 2019-2020, the 2021 report says: “Le taux global d’application des lois mesuré par le Sénat cette année est de 62%” [our translation: “The overall implementation rate of laws measured by the Senate this year is 62%”].
-The next one, on 2020-2021, writes: “soit un taux inférieur à celui de l’année précédente (60%)” [our translation: “a lower rate than that of the previous year (60%)”], then: “En incluant les mesures d’application prises mais non prévues, ce taux est de 63% (62% pour l’année précédente)” [our translation: “Including implementing measures adopted but not planned, this rate is 63% (62% for the previous year)”].
+For 2019-2020, the 2021 report says: “Le taux global d’application des lois mesuré par le Sénat cette année est de 62 %” [our translation: “The overall implementation rate of laws measured by the Senate this year is 62%”].
+The next one, on 2020-2021, writes: “soit un taux inférieur à celui de l’année précédente (60 %)” [our translation: “a lower rate than that of the previous year (60%)”], then: “En incluant les mesures d’application prises mais non prévues, ce taux est de 63 % (62 % pour l’année précédente)” [our translation: “Including implementing measures adopted but not planned, this rate is 63% (62% for the previous year)”].
+France is not alone in passing laws that wait for acts of the executive (Italy, the United Kingdom, the United States), but their counts, with different scopes and definitions, do not allow countries to be ranked; and recourse to the courts does not always end the wait.
 Tested against the research literature: France is not alone, and the courts are not always enough
 What we observe.
 The laws and measures still pending in France at the date of the barometer reading, and the time taken by those published.
@@ -739,8 +740,8 @@ Laws classified as directly applicable, according to two sources
 Directly applicable laws stay below half in seven sessions out of eight, whatever the source; in 2018-2019, the barometer counts 25 out of 49.
 The two sources classify 24 of the 399 laws differently.
 Interpretive caveat.
-Dark grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in dark grey.
+Grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
 Barometer of the application of laws (status at 13 December 2026); Senate annual reports on the application of laws
 Download PNG
 SVG
@@ -953,8 +954,8 @@ not directly applicable (both sources)
 21 direct, 0 divergent, out of 51
 19 direct, 6 divergent, out of 56
 Barometer of the application of laws (status at 13 December 2026); Senate annual reports on the application of laws
-Dark grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in dark grey.
+Grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Laws classified as directly applicable, according to two sources
 number of laws promulgated, excluding treaties; black line: half of the session’s laws
@@ -970,8 +971,8 @@ not directly applicable (both sources)
 51 laws
 56 laws
 Barometer of the application of laws (status at 13 December 2026); Senate annual reports on the application of laws
-Dark grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in dark grey.
+Grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
 The implementation rate of laws as published by the
 French Senate, 2002-2003 to 2024-2025
