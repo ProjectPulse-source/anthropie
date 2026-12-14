@@ -28,14 +28,16 @@ postérieurs à droite ; fil en trait plein, écho en pointillé, contraste en t
 proportionnelles au nombre d'escales de chaque âge ; Inter et Newsreader ; aucune couleur de données.
 Rendu : SVG passé au navigateur sans tête (Playwright), polices du site intégrées et vérifiées chargées (cairosvg ne
 connaît pas Newsreader : le titre tombait en Inter, essai du 11/12/2026).
-Contrôle : aucune étiquette ne chevauche une autre étiquette, un nœud, un arc ou un bord ; la mise en page se cherche
-parmi quelques réglages fixes et s'arrête, nommée, si aucun ne passe.
+Contrôle : aucune étiquette ne chevauche une autre étiquette, un nœud, un arc ou un bord ; aucun arc ne traverse, ne
+touche ni ne frôle un nœud qui n'est pas le sien, et les branches d'un même centre restent distinctes dès la sortie de
+l'anneau (correction graphique du 14/12/2026, `departs`) ; la mise en page se cherche parmi quelques réglages fixes et
+s'arrête, nommée, si aucun ne passe.
 
     python scripts/og_escales.py                    toutes les pages à `extrait:`
     python scripts/og_escales.py og-texte-X.jpg     la seule page dont l'og_image est ce fichier
     python scripts/og_escales.py --constellations   seulement les figures de page (data/escales_constellations.json,
                                                     data/idees_constellations.json)
-    python scripts/og_escales.py --temoin           collision injectée : le contrôle doit mordre
+    python scripts/og_escales.py --temoin           collision, nœud sur un arc, branches confondues : le contrôle doit mordre
     python scripts/og_escales.py --essai-livre CSV  géométrie des 250 escales du livre (inventaire), rien d'écrit
 """
 from __future__ import annotations
@@ -45,9 +47,11 @@ import csv
 import html
 import io
 import json
+import math
 import re
 import sys
 from pathlib import Path
+from typing import NamedTuple
 
 import yaml
 
@@ -138,11 +142,33 @@ def esc(s) -> str:
     return html.escape(str(s), quote=True)
 
 
+# Écarts minimaux d'un arc, en unités du dessin, bord de trait à bord de trait (correction graphique du 14/12/2026 : sur
+# « L'écriture », l'arc du Sūtra du Diamant traversait le nœud de Platon, et les branches d'un même côté partaient
+# confondues du centre ; le contrôle ignorait les nœuds et l'écart entre branches). 11 unités font 4,2 px sur la plus
+# petite version servie (vignette téléphone, 277 px pour 720) ; les branches se mesurent à 36 unités du centre et au-delà
+# (l'anneau d'or en couvre 24).
+ECART_NOEUD, ECART_BRANCHES, ECART_TEXTE, R_BRANCHES = 11.0, 7.0, 8.0, 36.0
+# Entre deux blocs de libellés d'une même colonne, au moins AIR_LIBELLES du corps du libellé : sans cela, l'œil ne voit
+# pas où finit un libellé (« Au nom / du peuple / Foucault / Thatcher », « Pouvoir » au téléphone, contrôle du 14/12/2026).
+AIR_LIBELLES = 0.35
+# Exceptions déclarées à cette règle, une par figure, avec leur motif ; jamais une tolérance générale. Annoncée à chaque
+# passage ; signalée « à retirer » le jour où la figure tient sans elle.
+TOLERANCES_AIR = {
+    ("le-pouvoir-de-machiavel-a-foucault", "telephone"):
+        "vignette d'index au téléphone, format fixe 720 x 378 avec la bande des blocs ; quatre repères par côté en 32 px "
+        "(12 px à 277 px, le minimum) ; aucune disposition ne sépare « Au nom / du peuple », « Foucault », « Thatcher » "
+        "et « L'attraction / et les / conditions » sans couper le texte ; la figure de la page prend 340 de haut (14/12/2026)",
+}
+
+
 class Dessin:
     def __init__(self) -> None:
         self.el: list[str] = []
         self.boites: list[tuple[str, float, float, float, float]] = []
-        self.arcs: list[list[tuple[float, float]]] = []
+        self.cercles: list[tuple[str, float, float, float]] = []  # nœuds des repères : nom, centre, rayon extérieur
+        self.arcs: list = []  # dict (arc, ci-dessous) ou liste de points rognés aux nœuds (og_ressources_figures)
+        self.fautes: list[str] = []  # défauts de construction (éventail impossible), sans boîte à comparer
+        self.ecart_eventail = 0.0    # écart total des branches à l'éventail naturel, en degrés (departs)
 
     def texte(self, x, y, s, nom, taille, graisse, couleur, ancre="start", italique=False, espace=0.0, etiquette=""):
         w = largeur(s, nom, taille, graisse, italique) + espace * taille * max(len(s) - 1, 0)
@@ -156,38 +182,165 @@ class Dessin:
         return w
 
     def controle(self, W, H) -> list[str]:
-        err, B = [], self.boites
+        return list(self.defauts(W, H))
+
+    def defauts(self, W, H):
+        """Défauts un à un : la recherche de mise en page s'arrête au premier (chercher), le rapport les veut tous."""
+        yield from self.fautes
+        B = self.boites
         for i, a in enumerate(B):
             if a[1] < 0 or a[2] < 0 or a[3] > W or a[4] > H:
-                err.append(f"hors cadre : {a[0]!r}")
+                yield f"hors cadre : {a[0]!r}"
             for b in B[i + 1:]:
                 if a[1] < b[3] and b[1] < a[3] and a[2] < b[4] and b[2] < a[4]:
-                    err.append(f"chevauchement : {a[0]!r} / {b[0]!r}")
-        for k, pts in enumerate(self.arcs):
+                    yield f"chevauchement : {a[0]!r} / {b[0]!r}"
+        yield from self.defauts_arcs_rognes(B)
+        for k, a in enumerate(self.arcs):  # l'arc entier, hors de l'anneau du centre d'où il part
+            if not isinstance(a, dict):  # arc rogné (og_ressources_figures) : defauts_arcs_rognes
+                continue
+            (sx, sy), m = a["depart"], ECART_TEXTE + a["sw"] / 2
+            dehors = [p for p in a["pts"] if math.hypot(p[0] - sx, p[1] - sy) > a["r0"]]
+            touche = next((b[0] for (px, py) in dehors for b in B if not b[0].startswith("noeud")
+                           and b[1] - m < px < b[3] + m and b[2] - m < py < b[4] + m), None)
+            if touche:
+                yield f"arc vers {a['noeud']!r} traverse {touche!r}"
+            for nom, x, y, r in self.cercles:  # aucun nœud qui n'est pas le sien : ni traversé, ni touché, ni frôlé
+                if nom != a["noeud"]:
+                    ecart = min(math.hypot(px - x, py - y) for px, py in a["pts"]) - r - a["sw"] / 2
+                    if ecart < ECART_NOEUD:
+                        yield f"arc vers {a['noeud']!r} à {ecart:.1f} du nœud {nom!r}"
+            loin = [p for p in a["pts"][::2] if math.hypot(p[0] - sx, p[1] - sy) >= R_BRANCHES]
+            for b in self.arcs[k + 1:]:  # branches du même centre : distinctes dès la sortie de l'anneau
+                if not isinstance(b, dict) or b["depart"] != a["depart"]:
+                    continue
+                loin_b = [p for p in b["pts"][::2] if math.hypot(p[0] - sx, p[1] - sy) >= R_BRANCHES]
+                ecart = min((math.hypot(p[0] - q[0], p[1] - q[1]) for p in loin for q in loin_b), default=99.0) \
+                    - (a["sw"] + b["sw"]) / 2
+                if ecart < ECART_BRANCHES:
+                    yield f"branches {a['noeud']!r} et {b['noeud']!r} à {ecart:.1f}"
+
+    def defauts_arcs_rognes(self, B):
+        """Arcs de og_ressources_figures : listes de points déjà rognées aux deux nœuds qu'ils relient. Les nœuds d'un arc
+        se reconnaissent à la géométrie (centre à moins du demi-côté de sa boîte plus 18 unités d'un bout). Trois règles :
+        aucun texte touché (marge d'origine, 3 unités) ; aucun autre nœud frôlé ; deux arcs qui partent du même nœud
+        ou y arrivent, distincts à R_BRANCHES de son centre et au-delà (14/12/2026 : le contrôle ignorait les nœuds, et
+        les flèches en éventail de « Dette technologique » et du schéma de l'anthropie partaient confondues)."""
+        noeuds = [((b[1] + b[3]) / 2, (b[2] + b[4]) / 2, (b[3] - b[1]) / 2, b[0]) for b in B if b[0].startswith("noeud")]
+        rognes = [a for a in self.arcs if not isinstance(a, dict) and a]
+
+        def siens(pts):
+            return [n for n in noeuds for bx, by in (pts[0], pts[-1]) if math.hypot(bx - n[0], by - n[1]) < n[2] + 18]
+
+        for k, pts in enumerate(rognes):
             touche = next((b[0] for (px, py) in pts for b in B if not b[0].startswith("noeud")
                            and b[1] - 3 < px < b[3] + 3 and b[2] - 3 < py < b[4] + 3), None)
             if touche:
-                err.append(f"arc {k} traverse {touche!r}")
-        return err
+                yield f"arc {k} traverse {touche!r}"
+            propres = siens(pts)
+            for n in noeuds:
+                if n not in propres:
+                    ecart = min(math.hypot(px - n[0], py - n[1]) for px, py in pts) - n[2] - 1.1
+                    if ecart < ECART_NOEUD:
+                        yield f"arc {k} à {ecart:.1f} du nœud {n[3]!r}"
+            for j in range(k + 1, len(rognes)):
+                for n in set(propres) & set(siens(rognes[j])):  # nœud commun : départ ou arrivée partagés
+                    la = [p for p in pts[::2] if math.hypot(p[0] - n[0], p[1] - n[1]) >= R_BRANCHES]
+                    lb = [p for p in rognes[j][::2] if math.hypot(p[0] - n[0], p[1] - n[1]) >= R_BRANCHES]
+                    ecart = min((math.hypot(p[0] - q[0], p[1] - q[1]) for p in la for q in lb), default=99.0) - 2.2
+                    if ecart < ECART_BRANCHES:
+                        yield f"arcs {k} et {j} à {ecart:.1f} près du nœud {n[3]!r}"
 
 
-def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, marge, ecart, air, titres=True) -> None:
+# Éventail des branches (14/12/2026) : deux branches voisines partent à PAS_DEPART au moins l'une de l'autre (7 unités
+# d'écart à 36 du centre) ; chacune part entre l'horizontale et sa corde, pour que toutes s'infléchissent dans le même
+# sens, comme les courbes d'origine (tension) ; reg.kappa : la part de la corde prise d'elle-même.
+PAS_DEPART, DROIT = math.radians(16), math.radians(12)
+
+
+def tension(corde: float) -> float:
+    """Départ le plus proche de la corde permis : toute la corde sous DROIT (un rayon presque horizontal se lit de même,
+    droit ou courbe : quatre repères par côté autour de « Pourquoi obéit-on ? ») ; au-delà, 85 % de ce qui dépasse
+    (une branche montante devenue droite rompait la famille des courbes, « L'écriture », essai du 14/12/2026)."""
+    c = abs(corde)
+    return math.copysign(c - 0.15 * max(0.0, c - DROIT), corde)
+
+
+def bezier(cx, cy, qx, qy, nx, ny, n=120) -> list[tuple[float, float]]:
+    return [((1 - t) ** 2 * cx + 2 * (1 - t) * t * qx + t * t * nx, (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny)
+            for t in (s / n for s in range(n + 1))]
+
+
+def point_de_controle(cx, cy, nx, ny, angle) -> tuple[float, float]:
+    """Sur la demi-droite de départ, aux 7/10 de l'écart horizontal : la courbe garde la flèche des courbes d'origine."""
+    dx = (nx - cx) * 0.7
+    return cx + dx, cy + abs(dx) * math.tan(angle)
+
+
+def departs(cx, cy, pos, obstacles, r0, kappa) -> tuple[list[float], str, float]:
+    """Angles de départ des branches d'un côté (0 : horizontale vers l'extérieur, positif vers le bas), repères donnés
+    du haut vers le bas ; rend aussi le défaut éventuel et l'écart total à l'éventail naturel, en degrés.
+    Jusqu'au 14/12/2026 toutes partaient à l'horizontale, superposées, et la plus basse, contournant le libellé central,
+    balayait le repère du milieu (« L'écriture » : l'arc du Sūtra du Diamant traversait le nœud de Platon). Désormais :
+    chaque branche part entre l'horizontale et sa corde (tension), kappa de sa corde si rien ne l'en empêche ; une
+    branche descendante, au plus à la pente qui laisse dégagé le libellé central, sous le centre ; deux voisines écartées
+    de PAS_DEPART au moins, l'éventail naturel ramené dans les bornes que cet écart laisse atteignables (calcul exact :
+    deux passes). Bornes incompatibles : défaut nommé, la recherche essaie une autre disposition des repères."""
+    m, bornes, nat = ECART_TEXTE + 1.3 + 1, [], []  # demi-trait le plus épais, et une unité de jeu
+    for nx, ny in pos:
+        corde = math.atan2(ny - cy, abs(nx - cx))
+        lo, hi = (tension(corde), 0.0) if corde <= 0 else (0.0, tension(corde))
+        while hi >= 0 and corde > 0:  # la plus forte pente qui laisse dégagé le libellé central
+            qx, qy = point_de_controle(cx, cy, nx, ny, hi)
+            if not any(b[1] - m < px < b[3] + m and b[2] - m < py < b[4] + m for b in obstacles
+                       for px, py in bezier(cx, cy, qx, qy, nx, ny, 60) if math.hypot(px - cx, py - cy) > r0):
+                break
+            hi -= math.radians(1)
+        bornes.append((lo, hi))
+        nat.append(min(max(kappa * corde, lo), hi))
+    if any(lo > hi + 1e-9 for lo, hi in bornes):
+        return nat, "branche descendante : aucune pente ne contourne le libellé central", 0.0
+    n = len(bornes)  # bornes atteignables, exactes : la plus haute possible (L) et la plus basse possible (U) de chaque
+    L, U = [0.0] * n, [0.0] * n  # branche, l'écart de PAS_DEPART tenu avec toutes les autres
+    for i in range(n):
+        L[i] = bornes[i][0] if i == 0 else max(bornes[i][0], L[i - 1] + PAS_DEPART)
+    for i in range(n - 1, -1, -1):
+        U[i] = bornes[i][1] if i == n - 1 else min(bornes[i][1], U[i + 1] - PAS_DEPART)
+    if any(L[i] > U[i] + 1e-9 for i in range(n)):
+        return nat, "éventail impossible : branches voisines à moins de 16° au départ", 0.0
+    a = []  # l'éventail naturel ramené dans les bornes atteignables, du haut vers le bas (L[i] <= a[i] <= U[i] tenu)
+    for i in range(n):
+        a.append(max(min(max(nat[i], L[i]), U[i]), a[-1] + PAS_DEPART if a else -math.pi))
+    return a, "", sum(abs(x - y) for x, y in zip(a, nat)) * 180 / math.pi
+
+
+def arc(d: Dessin, cx, cy, nx, ny, typ: str, angle: float, noeud: str, rn: float) -> None:
+    """Branche du centre vers un repère : courbe de Bézier quadratique qui quitte le centre sous son angle (departs)."""
+    qx, qy = point_de_controle(cx, cy, nx, ny, angle)
+    tiret = TRAITS[typ]
+    sw = 2.6 if tiret else 2
+    d.el.append(f'<path d="M {cx:.1f},{cy:.1f} Q {qx:.1f},{qy:.1f} {nx:.1f},{ny:.1f}" fill="none" stroke="{BLEU}" '
+                f'stroke-opacity="0.6" stroke-width="{sw}"{tiret}/>')
+    d.arcs.append({"noeud": noeud, "depart": (cx, cy), "r0": rn + 9 + 1.5, "sw": sw,
+                   "pts": bezier(cx, cy, qx, qy, nx, ny)})
+
+
+def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, marge, reg, titres=True) -> None:
     n, date = int(e["escale"]), str(e["date_repere"])
     avant = sorted([r for r in e["renvois"] if int(r["escale"]) < n], key=lambda r: int(r["escale"]))
     apres = sorted([r for r in e["renvois"] if int(r["escale"]) > n], key=lambda r: int(r["escale"]))
     if not avant and not apres:
         fx, cotes = 0.5, []
     elif avant and apres:
-        fx, cotes = 0.5, [(avant, 0.5 - ecart), (apres, 0.5 + ecart)]
+        fx, cotes = 0.5, [(avant, 0.5 - reg.ecart), (apres, 0.5 + reg.ecart)]
     elif avant:
-        fx, cotes = 0.74, [(avant, 0.74 - 1.4 * ecart)]
+        fx, cotes = 0.74, [(avant, 0.74 - 1.4 * reg.ecart)]
     else:
-        fx, cotes = 0.26, [(apres, 0.26 + 1.4 * ecart)]
-    cx, cy, rn = ox + W * fx, oy + H * 0.40, 15
+        fx, cotes = 0.26, [(apres, 0.26 + 1.4 * reg.ecart)]
+    cx, cy, rn = ox + W * fx, oy + H * reg.hauteur, 15
     d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn + 9}" fill="none" stroke="{OR}" stroke-width="3"/>')
     d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn - 3}" fill="{BLEU}"/>')
     d.boites.append(("noeud escale", cx - rn - 10, cy - rn - 10, cx + rn + 10, cy + rn + 10))
-    yl = cy + rn + 14 + air + t_centre  # sous le départ horizontal des arcs
+    yl = cy + rn + 14 + reg.air + t_centre  # sous le départ des arcs
     d.texte(cx, yl, f"Escale {n}", "inter", t_centre, 650, BLEU, "middle", etiquette="libelle escale")
     d.texte(cx, yl + t_centre * 1.25, date, "newsreader", round(t_centre * 1.15), 600, BLEU, "middle",
             etiquette="date escale")
@@ -195,7 +348,7 @@ def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, ma
         k, gauche = len(liste), int(liste[0]["escale"]) < n
         blocs = []
         for i, r in enumerate(liste):
-            nx = ox + W * fxs + (W * 0.045 if (i % 2 and k > 2) else 0) * (1 if gauche else -1)
+            nx = ox + W * fxs + (W * reg.decal if (i % 2 and k > 2) else 0) * (1 if gauche else -1)
             if gauche:
                 xa, ancre, dispo = nx - rn - 10, "end", nx - rn - 10 - (ox + marge)
             else:
@@ -206,21 +359,23 @@ def constellation(d: Dessin, e: dict, ox, oy, W, H, t_genre, t_lib, t_centre, ma
             ys = [oy + max(H * 0.22, blocs[0][5] / 2 + 2)]
         else:  # hauteurs réelles des étiquettes : blocs empilés à écarts égaux, le nœud au milieu du sien
             ecart_v, y0, ys = (H - sum(b[5] for b in blocs)) / k, 0.0, []
+            if ecart_v < AIR_LIBELLES * t_lib:
+                d.fautes.append(f"libellés serrés : {ecart_v:.1f} entre deux blocs")
             y0 = oy + ecart_v / 2
             for b in blocs:
                 ys.append(y0 + b[5] / 2)
                 y0 += b[5] + ecart_v
-        for (r, nx, xa, ancre, lignes, h), ny in zip(blocs, ys):
-            qx, qy = cx + (nx - cx) * 0.7, cy  # courbe du fond du site, qui quitte l'escale à l'horizontale
-            tiret = TRAITS[r["type"]]
-            d.el.append(f'<path d="M {cx:.1f},{cy:.1f} Q {qx:.1f},{qy:.1f} {nx:.1f},{ny:.1f}" fill="none" stroke="{BLEU}" '
-                        f'stroke-opacity="0.6" stroke-width="{2.6 if tiret else 2}"{tiret}/>')
-            d.arcs.append([((1 - t) ** 2 * cx + 2 * (1 - t) * t * qx + t * t * nx,
-                            (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny) for t in (s / 40 for s in range(4, 37))])
+        centre = [b for b in d.boites if b[0] in ("libelle escale", "date escale")]
+        angles, faute, ecart_ev = departs(cx, cy, [(b[1], y) for b, y in zip(blocs, ys)], centre, rn + 10.5, reg.kappa)
+        d.fautes += [faute] if faute else []
+        d.ecart_eventail += ecart_ev
+        for (r, nx, xa, ancre, lignes, h), ny, angle in zip(blocs, ys, angles):
+            arc(d, cx, cy, nx, ny, r["type"], angle, f"noeud {r['escale']}", rn)
             # groupe du renvoi : layouts/shortcodes/escale-renvois.html en fait un lien si l'escale visée a sa page
             d.el.append(f'<g class="renvoi" data-escale="{r["escale"]}">')
             d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" {NOEUD}/>')
             d.boites.append((f"noeud {r['escale']}", nx - rn, ny - rn, nx + rn, ny + rn))
+            d.cercles.append((f"noeud {r['escale']}", nx, ny, rn + 1))
             y = ny - h / 2 + t_genre * 0.9
             d.texte(xa, y, f"{NOMS[r['type']]} {r['escale']}", "inter", t_genre, 650, GENRE, ancre)
             for j, l in enumerate(lignes):
@@ -251,24 +406,45 @@ def route(d: Dessin, e: dict, ages: list[dict], x0, x1, y, t_age, t_bouts) -> No
         d.texte(x1, y - 24, str(nb), "inter", t_bouts, 600, GENRE, "end", etiquette="bout fin")
 
 
-REGLAGES = [(0.20, 0), (0.17, 0), (0.23, 0), (0.20, 14), (0.16, 16), (0.23, 16), (0.14, 28), (0.26, 28)]
+class Reglage(NamedTuple):
+    ecart: float     # distance horizontale des colonnes de repères au centre (fraction de la largeur)
+    air: float       # descente du libellé central
+    decal: float     # décalage vers le centre du repère du milieu (rang impair, plus de deux repères d'un côté)
+    hauteur: float   # hauteur du centre (fraction de la hauteur de la constellation)
+    kappa: float     # part de la corde prise d'elle-même par le départ d'une branche (departs)
+
+
+# Ordre de préférence (chercher) : le moins de lignes d'étiquettes ; puis l'éventail le plus proche de l'éventail
+# naturel, par pas de 5° ; puis l'ordre de la liste : centre aux 0,40 de la hauteur (composition d'origine) avant 0,46,
+# repère du milieu rapproché du centre (0,045, composition d'origine) avant la colonne droite, libellé central au plus
+# près du centre d'abord, écart de 0,20 d'abord. Produit complet des écarts et des descentes du libellé central (jusqu'au
+# 14/12/2026, huit couples choisis à la main : il manquait 0,20 avec le libellé plus bas, seule disposition où la
+# branche basse contourne « L'écriture » sans couper « Sūtra / du Diamant » ni « Six critères », au téléphone).
+BASE = [(e, a) for a in (0, 14, 28, 40, 52, 64) for e in (0.20, 0.17, 0.23, 0.14, 0.26)]
+REGLAGES = [Reglage(e, a, dc, h, 0.4) for h in (0.40, 0.46) for dc in (0.045, 0.0) for e, a in BASE]
+# Palier de secours, essayé seulement si rien ne passe : départs au plus près de la corde (tension). Une branche partie
+# trop à plat balaie le repère voisin rapproché du centre (Machiavel et Hobbes, au téléphone, essai du 14/12/2026).
+SECOURS = [r._replace(kappa=1.0) for r in REGLAGES]
 
 
 def chercher(dessiner, W, H) -> tuple[Dessin, list[str]]:
     """Premier réglage sans collision, libellés à leur taille puis réduits de 3 px (un mot long ne se coupe pas :
-    « Décolonisation », essai sur le livre du 11/12/2026) ; sinon le dernier essai et ses défauts."""
-    err: list[str] = []
-    bons = []
-    for reduc in (0, 3):
-        for i, (ecart, air) in enumerate(REGLAGES):
-            d = Dessin()
-            dessiner(d, ecart, air, reduc)
-            err = d.controle(W, H)
-            if not err:  # le moins de lignes d'étiquettes (« John Stuart Mill » d'un tenant), une réduction de 3 px
-                bons.append((len(d.boites) + (1 if reduc else 0), reduc, i, d))  # valant une coupure ; puis l'ordre
-    if bons:
-        return min(bons, key=lambda b: b[:3])[3], []  # brut-ok: choix d'une mise en page, aucune donnée publiée
-    return d, err
+    « Décolonisation », essai sur le livre du 11/12/2026) ; sinon le premier essai et ses défauts. « Sans collision »
+    comprend, depuis le 14/12/2026, les arcs : aucun nœud étranger frôlé, branches distinctes dès la sortie de
+    l'anneau, aucun texte touché (Dessin.controle)."""
+    for palier in (REGLAGES, SECOURS):
+        bons = []
+        for reduc in (0, 3):
+            for i, reg in enumerate(palier):
+                d = Dessin()
+                dessiner(d, reg, reduc)
+                if next(d.defauts(W, H), None) is None:  # le moins de lignes d'étiquettes (« John Stuart Mill » d'un
+                    bons.append((len(d.boites) + (1 if reduc else 0), reduc, round(d.ecart_eventail / 5), i, d))  # tenant),
+        if bons:  # une réduction de 3 px valant une coupure ; puis l'éventail le plus naturel (par 5°) ; puis l'ordre
+            return min(bons, key=lambda b: b[:4])[4], []  # brut-ok: choix d'une mise en page, aucune donnée publiée
+    d = Dessin()
+    dessiner(d, REGLAGES[0], 0)
+    return d, d.controle(W, H)
 
 
 def svg_page(d: Dessin, W, H, version: str, famille: str = "escale-constellation") -> str:
@@ -322,7 +498,7 @@ def carte(titre: str, e: dict, ages: list[dict]) -> tuple[str, list[str]]:
     sur = f"L’ODYSSÉE DES IDÉES · ESCALE {e['escale']} · {str(e['date_repere']).upper()}"
     t_sur = next((t for t in (22, 21, 20, 19, 18) if largeur(sur, "inter", t, 650) + 0.1 * t * (len(sur) - 1) <= 540), 18)
 
-    def dessiner(d: Dessin, ecart, air, reduc):  # surtitre dans la colonne du titre (escale 27, « v. −336/−335 »)
+    def dessiner(d: Dessin, reg, reduc):  # surtitre dans la colonne du titre (escale 27, « v. −336/−335 »)
         d.texte(70, 92, sur, "inter", t_sur, 650, SURTITRE, espace=0.1, etiquette="surtitre")
         y = 128 + taille
         for li in lignes:
@@ -330,7 +506,7 @@ def carte(titre: str, e: dict, ages: list[dict]) -> tuple[str, list[str]]:
             y += taille * 1.16
         d.texte(70, y - taille * 1.16 + 52, "Texte intégral, en accès libre.", "newsreader", 26, 400, ACCROCHE,
                 italique=True, etiquette="accroche")
-        constellation(d, e, ox, oy, 1180 - ox, 424 - oy, 23 - reduc, 26 - reduc, 23, 0, ecart, air)
+        constellation(d, e, ox, oy, 1180 - ox, 424 - oy, 23 - reduc, 26 - reduc, 23, 0, reg)
         route(d, e, ages, 70, 1130, 474, 23, 23)
         d.el.append(f'<line x1="70" y1="540" x2="1130" y2="540" stroke="#9AA8BD" stroke-width="1.5"/>')
         d.texte(70, 588, "Stéphane Lalut", "inter", 27, 600, BLEU, etiquette="signature")
@@ -350,12 +526,12 @@ def dessin_vignette(e: dict, ages: list[dict], telephone=False, temoin=False) ->
     la colonne du texte fait 536 à 664 px à partir de 600 px d'écran, 280 à 559 px en dessous)."""
     W, H = 720, 378
 
-    def dessiner(d: Dessin, ecart, air, reduc):
+    def dessiner(d: Dessin, reg, reduc):
         if telephone:  # 32 px, soit 12 px à 277 px de large ; la nature et le numéro des renvois, sans leur titre
-            constellation(d, e, 24, 10, 672, 262, 32, 32, 32, 6, ecart, air, titres=False)
+            constellation(d, e, 24, 10, 672, 262, 32, 32, 32, 6, reg, titres=False)
             route(d, e, ages, 44, 676, 318, 32, 0)
         else:
-            constellation(d, e, 24, 12, 672, 278, 24 - reduc, 25 - reduc, 25, 6, ecart, air)
+            constellation(d, e, 24, 12, 672, 278, 24 - reduc, 25 - reduc, 25, 6, reg)
             route(d, e, ages, 44, 676, 326, 23, 23)
         if temoin:  # copie exacte de la boîte du libellé de l'escale : chevauchement certain, quel que soit le réglage
             d.boites.append(("temoin", *next(x for x in d.boites if x[0] == "libelle escale")[1:]))
@@ -609,7 +785,8 @@ def lire_idees(f: Path, fm: dict, corps: str) -> dict:
     if len(rep) < 3:
         raise ValueError("moins de trois repères : pas de constellation, un visuel simple (arbitrage du 11/12/2026)")
     cle = f"derive:{derive}" if derive else "".join(f"{r['principal']}|{r.get('second', '')}|{r['ancre']};" for r in c["reperes"])
-    return {"centre": centre, "accroche": c["accroche"], "reperes": rep, "mobile": c.get("mobile", "principal"), "cle": cle}
+    return {"centre": centre, "accroche": c["accroche"], "reperes": rep, "mobile": c.get("mobile", "principal"), "cle": cle,
+            "page": cle_page(f)}
 
 
 def blocs_corpus(lang: str = "fr") -> list[tuple[str, str, int]]:
@@ -630,18 +807,20 @@ def blocs_corpus(lang: str = "fr") -> list[tuple[str, str, int]]:
             if compte[b["id"]] or not en]
 
 
-def constellation_idees(d, centre, noeuds, ox, oy, W, H, t_sec, t_pri, t_centre, marge, ecart, air, complet=True):
+def constellation_idees(d, centre, noeuds, ox, oy, W, H, t_sec, t_pri, t_centre, marge, reg, complet=True,
+                        air_libelles=None):
     """noeuds : (principal, second, trait, ancre). Chaque repère est un lien vers sa section (figure de la page)."""
     k = len(noeuds)
     gauche, droite = noeuds[:(k + 1) // 2], noeuds[(k + 1) // 2:]
-    cotes = [(gauche, 0.5 - ecart, True), (droite, 0.5 + ecart, False)] if droite else [(gauche, 0.74 - 1.4 * ecart, True)]
-    cx, cy, rn = ox + W * (0.5 if droite else 0.74), oy + H * 0.40, 14
+    cotes = ([(gauche, 0.5 - reg.ecart, True), (droite, 0.5 + reg.ecart, False)] if droite
+             else [(gauche, 0.74 - 1.4 * reg.ecart, True)])
+    cx, cy, rn = ox + W * (0.5 if droite else 0.74), oy + H * reg.hauteur, 14
     d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn + 9}" fill="none" stroke="{OR}" stroke-width="3"/>')
     d.el.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{rn - 2}" fill="{BLEU}"/>')
     d.boites.append(("noeud centre", cx - rn - 10, cy - rn - 10, cx + rn + 10, cy + rn + 10))
     n0 = len(d.boites)
     for j, l in enumerate(couper(typo(centre), "inter", t_centre, 650, 165)):
-        d.texte(cx, cy + rn + 16 + air + t_centre + j * t_centre * 1.2, l, "inter", t_centre, 650, BLEU, "middle",
+        d.texte(cx, cy + rn + 16 + reg.air + t_centre + j * t_centre * 1.2, l, "inter", t_centre, 650, BLEU, "middle",
                 etiquette=f"centre {j}")
     bl = d.boites[n0:]  # un bloc à marge : le centre ne frôle pas les nœuds
     d.boites[n0:] = [("centre", min(b[1] for b in bl) - 8, min(b[2] for b in bl) - 8, max(b[3] for b in bl) + 8,
@@ -649,7 +828,7 @@ def constellation_idees(d, centre, noeuds, ox, oy, W, H, t_sec, t_pri, t_centre,
     for liste, fxs, a_gauche in cotes:
         kk, blocs = len(liste), []
         for i, (pri, sec, typ, ancre_s) in enumerate(liste):
-            nx = ox + W * fxs + (W * 0.045 if (i % 2 and kk > 2) else 0) * (1 if a_gauche else -1)
+            nx = ox + W * fxs + (W * reg.decal if (i % 2 and kk > 2) else 0) * (1 if a_gauche else -1)
             if a_gauche:
                 xa, ancre, dispo = nx - rn - 10, "end", nx - rn - 10 - (ox + marge)
             else:
@@ -661,20 +840,22 @@ def constellation_idees(d, centre, noeuds, ox, oy, W, H, t_sec, t_pri, t_centre,
             ys = [oy + max(H * 0.22, blocs[0][7] / 2 + 2)]
         else:
             ev, ys = (H - sum(b[7] for b in blocs)) / kk, []
+            if ev < (AIR_LIBELLES if air_libelles is None else air_libelles) * t_pri:
+                d.fautes.append(f"libellés serrés : {ev:.1f} entre deux blocs")
             y0 = oy + ev / 2
             for b in blocs:
                 ys.append(y0 + b[7] / 2)
                 y0 += b[7] + ev
-        for (lp, ls, typ, ancre_s, nx, xa, ancre, h), ny in zip(blocs, ys):
-            qx, qy = cx + (nx - cx) * 0.7, cy
-            tiret = TRAITS[typ]
-            d.el.append(f'<path d="M {cx:.1f},{cy:.1f} Q {qx:.1f},{qy:.1f} {nx:.1f},{ny:.1f}" fill="none" stroke="{BLEU}" '
-                        f'stroke-opacity="0.6" stroke-width="{2.6 if tiret else 2}"{tiret}/>')
-            d.arcs.append([((1 - t) ** 2 * cx + 2 * (1 - t) * t * qx + t * t * nx,
-                            (1 - t) ** 2 * cy + 2 * (1 - t) * t * qy + t * t * ny) for t in (s / 40 for s in range(4, 37))])
+        angles, faute, ecart_ev = departs(cx, cy, [(b[4], y) for b, y in zip(blocs, ys)],
+                                          [b for b in d.boites if b[0] == "centre"], rn + 10.5, reg.kappa)
+        d.fautes += [faute] if faute else []
+        d.ecart_eventail += ecart_ev
+        for (lp, ls, typ, ancre_s, nx, xa, ancre, h), ny, angle in zip(blocs, ys, angles):
+            arc(d, cx, cy, nx, ny, typ, angle, f"noeud {lp[0]}", rn)
             d.el.append(f'<a href="#{esc(ancre_s)}" tabindex="-1"><g class="repere">')
             d.el.append(f'<circle cx="{nx:.1f}" cy="{ny:.1f}" r="{rn}" {NOEUD}/>')
             d.boites.append((f"noeud {lp[0]}", nx - rn, ny - rn, nx + rn, ny + rn))
+            d.cercles.append((f"noeud {lp[0]}", nx, ny, rn + 1))
             y = ny - h / 2 + t_pri * 0.85
             for j, l in enumerate(lp):
                 d.texte(xa, y + t_pri * 1.18 * j, l, "inter", t_pri, 600, LIBELLE, ancre)
@@ -722,24 +903,39 @@ def noeuds_de(idee: dict, telephone=False) -> list[tuple]:
 
 
 def dessin_idees(idee: dict, blocs, courant, telephone=False, page=False) -> tuple[Dessin, list[str]]:
-    """page : figure de tête, sans la bande des blocs (la ligne d'appartenance la dit juste au-dessus), 720 x 300."""
+    """page : figure de tête, sans la bande des blocs (la ligne d'appartenance la dit juste au-dessus), 720 x 300 ; au
+    téléphone, 340 puis 380 de haut si rien ne tient en 300 (« Pouvoir » : quatre repères par côté en 32 px, libellés
+    serrés, 14/12/2026) ; la hauteur retenue est dans d.hauteur (svg_page)."""
     noeuds = noeuds_de(idee, telephone)
     if page:
-        def dessiner_page(d, ecart, air, reduc):
-            if telephone:
-                constellation_idees(d, idee["centre"], noeuds, 24, 8, 672, 284, 26, 32, 32, 6, ecart, air, complet=False)
-            else:
-                constellation_idees(d, idee["centre"], noeuds, 24, 8, 672, 286, 22 - reduc, 25 - reduc, 25, 6, ecart, air)
-        return chercher(dessiner_page, 720, 300)
+        for H in (300, 340, 380) if telephone else (300,):
+            def dessiner_page(d, reg, reduc, H=H):
+                if telephone:
+                    constellation_idees(d, idee["centre"], noeuds, 24, 8, 672, H - 16, 26, 32, 32, 6, reg, complet=False)
+                else:
+                    constellation_idees(d, idee["centre"], noeuds, 24, 8, 672, 286, 22 - reduc, 25 - reduc, 25, 6, reg)
+            d, err = chercher(dessiner_page, 720, H)
+            d.hauteur = H
+            if not err:
+                break
+        return d, err
+    exception = TOLERANCES_AIR.get((idee.get("page"), "telephone" if telephone else "bureau"))
 
-    def dessiner(d, ecart, air, reduc):
+    def dessiner(d, reg, reduc, air=None):
         if telephone:  # le libellé principal seul, 32 px sans réduction : 12,3 px à 277 px (vignette d’index), recette du 11/12
-            constellation_idees(d, idee["centre"], noeuds, 24, 10, 672, 270, 26, 32, 32, 6, ecart, air, complet=False)
+            constellation_idees(d, idee["centre"], noeuds, 24, 10, 672, 280, 26, 32, 32, 6, reg, complet=False,
+                                air_libelles=air)
             bande_corpus(d, blocs, courant, 44, 676, 326, 32)
         else:
-            constellation_idees(d, idee["centre"], noeuds, 24, 12, 672, 286, 22 - reduc, 25 - reduc, 25, 6, ecart, air)
+            constellation_idees(d, idee["centre"], noeuds, 24, 12, 672, 286, 22 - reduc, 25 - reduc, 25, 6, reg)
             bande_corpus(d, blocs, courant, 44, 676, 330, 22)
-    return chercher(dessiner, 720, 378)
+    d, err = chercher(dessiner, 720, 378)
+    if exception and not err:
+        print(f"  exception sans objet, à retirer de TOLERANCES_AIR : {idee['page']}, vignette téléphone")
+    elif exception:  # exception déclarée : seule la règle d'air entre libellés est levée, toutes les autres tiennent
+        d, err = chercher(lambda d, reg, reduc: dessiner(d, reg, reduc, air=0.0), 720, 378)
+        print(f"  exception déclarée (TOLERANCES_AIR) : {idee['page']}, vignette téléphone, libellés serrés")
+    return d, err
 
 
 def carte_idees(titre: str, idee: dict, blocs, courant, surtitre: str) -> tuple[str, list[str]]:
@@ -750,7 +946,7 @@ def carte_idees(titre: str, idee: dict, blocs, courant, surtitre: str) -> tuple[
     noeuds = [n for n, r in zip(noeuds_de(idee), idee["reperes"]) if r["carte"]][:6]  # carte : six repères au plus
     types = [n[2] for n in noeuds]
 
-    def dessiner(d, ecart, air, reduc):
+    def dessiner(d, reg, reduc):
         d.texte(70, 92, surtitre, "inter", 20, 650, SURTITRE, espace=0.1, etiquette="surtitre")
         y = 128 + taille
         for li in lignes:
@@ -759,7 +955,7 @@ def carte_idees(titre: str, idee: dict, blocs, courant, surtitre: str) -> tuple[
         for j, la in enumerate(couper(typo(idee["accroche"]), "newsreader", 26, 400, 540)):
             d.texte(70, y - taille * 1.16 + 52 + j * 32, la, "newsreader", 26, 400, ACCROCHE, italique=True,
                     etiquette=f"accroche {j}")
-        constellation_idees(d, idee["centre"], noeuds, ox, oy, 1180 - ox, 402 - oy, 22 - reduc, 25 - reduc, 23, 0, ecart, air)
+        constellation_idees(d, idee["centre"], noeuds, ox, oy, 1180 - ox, 402 - oy, 22 - reduc, 25 - reduc, 23, 0, reg)
         legende_traits(d, types, 1180, 440, 19)
         bande_corpus(d, blocs, courant, 70, 1130, 478, 21)
         d.el.append('<line x1="70" y1="540" x2="1130" y2="540" stroke="#9AA8BD" stroke-width="1.5"/>')
@@ -784,8 +980,8 @@ def ecrire_idees(blocs) -> tuple[list[str], list]:
         erreurs += [f"{cle_page(f)} (figure) : {m}" for m in eb + et]
         out[cle_page(f)] = {"cle": idee["cle"], "centre": idee["centre"],
                               "reperes": [{k: r[k] for k in ("principal", "second", "ancre")} for r in idee["reperes"]],
-                              "bureau": svg_page(db, 720, 300, "bureau", "constellation-idees"),
-                              "telephone": svg_page(dt, 720, 300, "telephone", "constellation-idees")}
+                              "bureau": svg_page(db, 720, db.hauteur, "bureau", "constellation-idees"),
+                              "telephone": svg_page(dt, 720, dt.hauteur, "telephone", "constellation-idees")}
         lues.append((f, fm, idee, courant))
     if erreurs:
         return erreurs, lues
@@ -802,8 +998,20 @@ def main() -> int:
     if "--temoin" in sys.argv:
         e = verifier(*pages()[0], ages)
         _, err = vignette(e, ages, temoin=True)
+        err = [m for m in err if "'temoin'" in m]  # le défaut injecté lui-même, pas un autre défaut de la disposition
         print("TEMOIN collision : " + (f"le contrôle MORD ({err[0]})" if err else "le contrôle NE MORD PAS"))
         mord = bool(err)
+        f, fm, corps = pages_idees()[0]  # arcs (14/12/2026) : un nœud posé sur une branche, une branche doublée à 2 unités
+        d, _ = dessin_idees(lire_idees(f, fm, corps), None, None, page=True)
+        a = d.arcs[0]
+        d.cercles.append(("temoin", *a["pts"][60], 15.0))
+        n_mord = [m for m in d.controle(720, 300) if "'temoin'" in m]
+        d.cercles.pop()
+        d.arcs.append({**a, "noeud": "temoin", "pts": [(x + 2, y) for x, y in a["pts"]]})
+        b_mord = [m for m in d.controle(720, 300) if m.startswith("branches") and "'temoin'" in m]
+        for nom, m in (("nœud sur une branche", n_mord), ("branches confondues", b_mord)):
+            print(f"TEMOIN {nom} : " + (f"le contrôle MORD ({m[0]})" if m else "le contrôle NE MORD PAS"))
+            mord = mord and bool(m)
         for f, fm, corps in pages_idees():  # repère déclaré dont un fragment n'est pas dans sa section
             if fm["constellation"].get("reperes"):
                 faux = {**fm, "constellation": {**fm["constellation"], "reperes": fm["constellation"]["reperes"] + [

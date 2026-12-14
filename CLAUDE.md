@@ -629,8 +629,9 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    constellation, route, signature et nom de domaine ; la vignette (servie à partir de 600 px d'écran) ne répète ni titre
    ni adresse, que la fiche donne dessous ; la vignette téléphone (`vig-X-m.jpg`, sous 600 px, `partials/ressource-entree.html`)
    garde la nature et le numéro des renvois à 32 px, soit 12 px à 277 px de large. Le script s'arrête sur toute collision
-   (étiquettes, nœuds, arcs, bords ; `--temoin`) ; `--essai-livre <inventaire>` passe les 250 escales du livre (0 défaut
-   le 11/12). Signées sans licence (le texte n'est pas sous CC BY) ; PDF public sans offre, avec l'adresse de la page ;
+   (étiquettes, nœuds, arcs, bords ; arc qui frôle un nœud qui n'est pas le sien ; branches confondues ; `--temoin`) ;
+   `--essai-livre <inventaire>` passe les 250 escales du livre (0 défaut le 11/12, et le 14/12 avec les règles des arcs).
+   Signées sans licence (le texte n'est pas sous CC BY) ; PDF public sans offre, avec l'adresse de la page ;
    clics de copie et de PDF comptés (`data-goatcounter-click`). Français seulement tant que le livre n'a pas d'édition
    anglaise. **Constellation dans la page** (troisième déclinaison, auteur 11/12/2026) : `{{< escale-renvois >}}`, écrit
    par `generer_extrait.py` à la fin du texte (il vérifie d'abord que `extrait.renvois` est mot pour mot celui de
@@ -688,7 +689,12 @@ maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`.
    datés ; `derive: verdicts`, verdicts des entrées de citations). Moins de trois repères : pas de constellation.
 2. **Une chaîne** : `scripts/og_escales.py` produit carte (au plus six repères, légende des traits quand ils ne sont pas
    tous des filiations, signature et domaine, **sans licence**), vignette, vignette téléphone (32 px) et la figure de
-   tête (`data/idees_constellations.json`) ; contrôle de collision et témoin de vérification des repères.
+   tête (`data/idees_constellations.json`) ; contrôle de collision, arcs compris (section « Figures de données »,
+   perfection graphique), et témoin de vérification des repères. **Géométrie des branches** (14/12/2026, `departs`) :
+   chacune part entre l'horizontale et sa corde, pour que toutes s'infléchissent dans le même sens ; 16° au moins entre
+   voisines ; une branche descendante plafonnée à la pente qui contourne le libellé central. Si nécessaire, la recherche
+   de mise en page rééquilibre légèrement : centre aux 0,46 de la hauteur au lieu de 0,40, colonne droite, libellé central
+   plus bas, puis départs au plus près de la corde.
 3. **Dans la page** (`partials/constellation-idees.html`, sous l'en-tête et la ligne d'appartenance) : la figure
    (masquée aux lecteurs d'écran, liens hors tabulation), puis la ligne visible « Dans cette page », chaque repère lié
    à sa section. Build arrêté si la figure manque ou si les repères déclarés ne sont plus les siens. Texte alternatif de
@@ -723,7 +729,9 @@ SHA-256 `e1182dd0…a64c`), après deux contre-expertises arbitrées point par p
    nuance dessinée : « peut-être », « conditionnels », « surtout »). Les données ne sont jamais dans le manifeste : axes
    et familles dans le front matter, textes d'appui par les liens des sections, jalons dans les données du Registre,
    délais dans `generer_frise_durees.py`. Chaque libellé est relu dans la page de sa langue ; un libellé absent, une
-   collision ou un texte de carte sous 29 px arrêtent tout (`--check`, `--temoin`).
+   collision ou un texte de carte sous 29 px arrêtent tout (`--check`, `--temoin`), arcs compris depuis le 14/12/2026
+   (aucun nœud étranger frôlé, flèches d'un même nœud distinctes) : `eventail` pour des flèches parties d'un même nœud,
+   `departs_etages` quand la place manque (« Dette technologique » au téléphone).
 3. **Trois images par page et par langue**, sous le nom de son `og_image` : vignette (392 px au plus étroit), vignette
    téléphone dessinée pour 32 px (jamais une réduction ; bande des blocs sans intitulé), carte 1 200 × 630 (titre et
    accroche à gauche dans 410 px, dessin du téléphone à droite, textes du dessin à 29 px au moins, signature et domaine,
@@ -957,6 +965,26 @@ les versions (téléphone, langues) ; deux contrôleurs indépendants jusqu'à z
 générateur. Verrou : `scripts/check-figures.py`, bloquant dans `check-all --ci` (chevauchements, marque recouverte,
 cadre, filets, signe seul en bord de ligne ; chasses réelles des polices, `--temoin`). Coupure des lignes : un seul
 organe, `pied_figure.coupe` (cinq copies locales retirées le 03/11/2026).
+
+**Perfection graphique : critère de validation, au même titre que l'exactitude (auteur, 14/12/2026).** « Aucune
+illustration, carte conceptuelle ou figure ne doit être publiée sans contrôle de ses intersections, de ses espacements, de
+son équilibre visuel et de sa lisibilité aux différentes résolutions. » Ce qui en découle :
+- **Chaque famille de figures a son verrou, et l'on sait ce qu'il ne voit pas.** `check-figures.py` ne lit que
+  `static/img`. Les constellations (`og_escales.py` : figure de page, carte, vignettes) et les figures des pages de texte
+  (`og_ressources_figures.py`) ont le leur dans leur générateur (`Dessin.defauts`), qui refuse d'écrire : texte contre
+  texte, nœud ou bord ; arc à moins de 8 unités d'un texte (constellations) ; **arc qui frôle un nœud qui n'est pas le
+  sien** (11 unités au moins) ; **branches d'un même nœud confondues** (7 unités au moins à 36 de son centre) ;
+  **blocs de libellés d'une colonne serrés** (moins de 0,35 corps entre deux blocs : on ne voit plus où finit un
+  libellé). La figure de page au téléphone prend 340 ou 380 de haut si rien ne tient en 300 (« Pouvoir »). Exception
+  déclarée, nominative et motivée, annoncée à chaque passage : `TOLERANCES_AIR` (vignette téléphone de « Pouvoir »,
+  format fixe). Témoins : `--temoin` des deux générateurs.
+- **Une exclusion dans un contrôle se limite à l'objet propre.** Le contrôle d'origine écartait tous les nœuds pour ne pas
+  compter celui où l'arc aboutit : il ne pouvait pas voir un arc traverser le nœud d'un autre. Cas fondateur : sur
+  « L'écriture », l'arc du Sūtra du Diamant traversait le nœud de Platon ; la mesure du 14/12/2026 en a trouvé la classe
+  sur 38 figures de constellation sur 65 (arc qui frôle ou traverse un nœud étranger) et 63 (branches parties confondues).
+- **Recette visuelle avant/après aux mêmes dimensions**, ordinateur, tablette et téléphone, contre le dernier commit ; une
+  coupure de libellé ou une allure de courbe dégradée est une régression : la comparaison des lignes de libellés avant et
+  après en donne la liste exhaustive. Méthode : skill `controle-figures`, § 2, point 9.
 
 **Texte d'une figure : taille et encre (11/11/2026).** Aucun texte ne s'affiche sous 12 px à la plus petite largeur où sa
 version est servie : **11 px au moins dans une figure détaillée** (720 de large, affichée à 786 px au plus étroit, dans

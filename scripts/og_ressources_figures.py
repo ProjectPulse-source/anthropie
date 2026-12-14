@@ -26,7 +26,7 @@ par ses mots (`preuves`). Un libellé absent, une collision ou un texte trop pet
 
     python scripts/og_ressources_figures.py              toutes les images et le texte alternatif
     python scripts/og_ressources_figures.py --check      vérifications et mise en page seulement, rien d'écrit
-    python scripts/og_ressources_figures.py --temoin     un libellé inventé doit arrêter le script (sortie 0 s'il l'arrête)
+    python scripts/og_ressources_figures.py --temoin     libellé inventé, nœud sur une flèche, flèche doublée : arrêtés (sortie 0)
 """
 from __future__ import annotations
 
@@ -139,6 +139,42 @@ def courbe(d, a, b, c=None, r0=13, r1=13, fleche=True, tiret="", op=0.7, ep=2.2)
     d.arcs.append(pts[2:-2])
 
 
+PAS_EVENTAIL = math.radians(16)  # deux flèches voisines parties d'un même nœud : 7 unités d'écart à 36 de son centre
+
+
+def eventail(s, cibles, lam=0.55, ouverture=1.15):
+    """Points de contrôle de courbes parties d'un même nœud vers plusieurs cibles : chacune part dans sa direction,
+    l'éventail des cordes ouvert de `ouverture`, et au moins PAS_EVENTAIL entre voisines ; le point de contrôle sur la
+    demi-droite de départ, à `lam` de la distance. Jusqu'au 14/12/2026, un point de contrôle commun, sur l'horizontale du
+    nœud, faisait partir toutes les flèches confondues (« Dette technologique », schéma de l'anthropie) ; contrôle :
+    og_escales.Dessin.defauts_arcs_rognes."""
+    cordes = [math.atan2(t[1] - s[1], t[0] - s[0]) for t in cibles]
+    ordre = sorted(range(len(cibles)), key=lambda i: cordes[i])
+    lo, hi = cordes[ordre[0]], cordes[ordre[-1]]
+    if hi - lo > math.pi:
+        raise ValueError("éventail à cheval sur la direction opposée : non prévu")
+    n, out = len(cibles), [None] * len(cibles)
+    pas = max(PAS_EVENTAIL, ouverture * (hi - lo) / (n - 1)) if n > 1 else 0.0
+    for k, i in enumerate(ordre):
+        a, r = (lo + hi) / 2 + (k - (n - 1) / 2) * pas, lam * math.dist(s, cibles[i])
+        out[i] = (s[0] + r * math.cos(a), s[1] + r * math.sin(a))
+    return out
+
+
+def departs_etages(s, cibles, r, pas=10.7, lam=0.85):
+    """Flèches parties d'un même nœud vers une colonne de cibles : chaque courbe part à l'horizontale, comme le dessin
+    d'origine, mais de son propre point du bord du nœud (rayon r), étagé de `pas` en hauteur dans l'ordre des cibles ;
+    point de contrôle à `lam` de l'écart horizontal. Rend, par cible, le point de départ et le point de contrôle. Garde
+    l'allure d'origine là où un éventail la changerait (schéma de l'anthropie) ou ne tient pas (« Dette technologique »
+    au téléphone : « Irréversibilisation » au-dessus, « Dette » au-dessous, fenêtre d'environ 20° pour quatre flèches)."""
+    n, out = len(cibles), [None] * len(cibles)
+    for k, i in enumerate(sorted(range(n), key=lambda i: cibles[i][1])):
+        dy, sens = (k - (n - 1) / 2) * pas, 1 if cibles[i][0] >= s[0] else -1
+        p0 = (s[0] + sens * math.sqrt(max(r * r - dy * dy, 0.0)), s[1] + dy)
+        out[i] = (p0, (p0[0] + lam * (cibles[i][0] - p0[0]), p0[1]))
+    return out
+
+
 def lignes(texte, t, g, maxw, nom="inter"):
     return G.couper(G.typo(texte), nom, t, g, maxw) if maxw else [G.typo(texte)]
 
@@ -203,8 +239,8 @@ def axes(L, tel, carte):
     noeud(d, *c, "centre", r=15, nom="ordre")
     etiquette(d, 150, 238 if tel else 230, ax["ordre"], t=32 if tel else 24, g=700, couleur=BLEU, ancre="middle", maxw=270)
     ys, xn = ([96, 172, 248], 390) if tel else ([88, 165, 242], 420)
-    for y, a in zip(ys, ax["axes"]):
-        courbe(d, c, (xn, y), c=(290, 165), r0=25, r1=13)
+    for y, a, (p0, q) in zip(ys, ax["axes"], departs_etages(c, [(xn, y) for y in ys], 24.5, lam=0.55)):
+        courbe(d, p0, (xn, y), c=q, r0=0, r1=13)
         noeud(d, xn, y, nom=a["nom"])
         if tel:
             d.texte(xn + 26, y + 11, a["nom"], "inter", 32, 700, LIB)
@@ -407,9 +443,9 @@ def chaine_registres(L, tel, carte):
         d.texte(18, dy + 62, M["dette"], "inter", 34, 700, BLEU, etiquette="dette")
         rx, ry = 500, [150, 200, 250, 300]
         d.el.append(f'<line x1="{rx}" y1="{ry[0]}" x2="{rx}" y2="{ry[-1]}" stroke="{PALE}" stroke-width="3"/>')
-        for y, rg in zip(ry, regs):
+        for y, rg, (p0, q) in zip(ry, regs, departs_etages((40, dy), [(rx, y) for y in ry], 22.5, pas=13.5)):
             doute = rg == M["doute"]
-            courbe(d, (40, dy), (rx, y), c=(300, dy), r0=21, r1=10, tiret=' stroke-dasharray="2 7"' if doute else "", op=0.45)
+            courbe(d, p0, (rx, y), c=q, r0=0, r1=10, tiret=' stroke-dasharray="2 7"' if doute else "", op=0.45)
             noeud(d, rx, y, "creux" if doute else "plat", r=10, nom=rg)
             d.texte(rx + 22, y + 11, rg, "inter", 32, 600, GENRE if doute else LIB)
     else:
@@ -428,9 +464,9 @@ def chaine_registres(L, tel, carte):
         etiquette_dessus(d, 600, y - 40, M["dette"], t=24, g=700, couleur=BLEU)
         rx, ry = [285, 395, 505, 615], 238
         d.el.append(f'<line x1="{rx[0]}" y1="{ry}" x2="{rx[-1]}" y2="{ry}" stroke="{PALE}" stroke-width="3"/>')
-        for x, rg in zip(rx, regs):
+        for x, rg, q in zip(rx, regs, eventail(dette, [(x, ry) for x in rx])):
             doute = rg == M["doute"]
-            courbe(d, dette, (x, ry), c=((600 + x) / 2 + 20, ry - 70), r0=21, r1=10,
+            courbe(d, dette, (x, ry), c=q, r0=21, r1=10,
                    tiret=' stroke-dasharray="2 7"' if doute else "", op=0.5)
             noeud(d, x, ry, "creux" if doute else "plat", r=10, nom=rg)
             d.texte(x, ry + 40, rg, "inter", 22, 600, GENRE if doute else LIB, "middle")
@@ -737,9 +773,19 @@ def main() -> int:
     if TEMOIN:  # convention du dépôt (porte des outils) : 0 si le défaut injecté est arrêté, 1 sinon
         mord = [e for e in ERREURS if "Effet de serre inventé" in e]
         autres = [e for e in ERREURS if "Effet de serre inventé" not in e]
-        print(f"Témoin : libellé inventé {'arrêté' if mord else 'NON arrêté'} ({len(mord)} langue(s)) ; "
-              f"autres défauts : {len(autres)}.{' OK' if mord and not autres else ''}")
-        return 0 if mord and not autres else 1
+        # arcs (14/12/2026) : un nœud posé sur une flèche, une flèche doublée à 2 unités (Dessin.defauts_arcs_rognes)
+        d, _ = axes(Libelles(next(p for p, sp in M.items() if sp["logique"] == "axes"), "fr", M), True, False)
+        x, y = d.arcs[0][len(d.arcs[0]) // 2]
+        d.boites.append(("noeud temoin", x - 13, y - 13, x + 13, y + 13))
+        arc_n = [e for e in d.controle(W, H) if "'noeud temoin'" in e]
+        d.boites.pop()
+        d.arcs.append([(px + 2, py) for px, py in d.arcs[0]])
+        arc_b = [e for e in d.controle(W, H) if e.startswith("arcs ")]
+        ok = bool(mord and not autres and arc_n and arc_b)
+        print(f"Témoin : libellé inventé {'arrêté' if mord else 'NON arrêté'} ({len(mord)} langue(s)) ; nœud posé sur une "
+              f"flèche {'arrêté' if arc_n else 'NON arrêté'} ; flèche doublée {'arrêtée' if arc_b else 'NON arrêtée'} ; "
+              f"autres défauts : {len(autres)}.{' OK' if ok else ''}")
+        return 0 if ok else 1
     if ERREURS:
         print("ARRET : " + "\n  ".join(ERREURS))
         return 1

@@ -932,6 +932,31 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-14 — Correction graphique des cartes conceptuelles : arcs, nœuds, branches, libellés
+
+- Défaut signalé par l'auteur sur `/comment-lecriture-a-transforme-la-pensee/` : l'arc vers « Sūtra du Diamant »
+  traversait le cercle de « Platon, le Phèdre ». Racine dans le générateur commun `scripts/og_escales.py` : tangente de
+  départ commune à toutes les branches d'un côté, repère du milieu dans le couloir de la branche basse, contrôle qui
+  écartait tous les nœuds. Mesure indépendante (navigateur, SVG produit, encre des textes), 65 figures : avant, 38 avec un
+  arc qui frôle ou traverse un nœud étranger (jusqu'à −15 unités), 63 avec des branches confondues ; après, 0.
+- Correction : angles de départ côté par côté (`departs`, résolution exacte, 16° entre voisines, plafond qui contourne le
+  libellé central), un seul tracé (`arc`) pour escales et idées, recherche de mise en page en produit complet (écarts,
+  descentes du libellé, centre à 0,40 ou 0,46, colonne droite, palier de secours), contrôle complet (`Dessin.defauts` :
+  nœuds étrangers, branches, texte à 8 unités, blocs de libellés), figure de page au téléphone à hauteur adaptée,
+  exception déclarée `TOLERANCES_AIR` (vignette téléphone de « Pouvoir »), témoins étendus.
+- Même classe dans `scripts/og_ressources_figures.py` (flèches parties confondues : schéma de l'anthropie, « Dette
+  technologique ») : `departs_etages`, `eventail`, contrôle `defauts_arcs_rognes`, témoin étendu ; 54 autres images
+  inchangées à l'octet. Une régression introduite en cours (format des arcs partagés) trouvée et corrigée avant commit.
+- Deux contrôleurs indépendants (géométrie, lecture du rendu) : aucun défaut bloquant ; leurs constats gênants traités
+  (arc trop près de « Escale 250 », libellés serrés de « Pouvoir » au téléphone, flèches de l'anthropie redevenues
+  courbes). Restes déclarés : à la sortie de l'anneau, au téléphone le plus étroit (277 px), deux branches voisines à
+  environ 2 px, qui s'écartent ensuite ; trois libellés à une ligne de plus (« 1979, traduction / française », « Plato,
+  the / Phaedrus », « Thomas / d'Aquin »), « Pouvoir » au bureau à quatre de moins.
+- Sorties : `data/idees_constellations.json`, `data/escales_constellations.json`, 51 images. `check-all --ci`, build,
+  `typo_build`, rendu, dates, liens, balisage : 0. Standard : `CLAUDE.md`, « Figures de données », « Perfection
+  graphique » (auteur, 14/12/2026) ; skill `controle-figures`, § 2, point 9. Captures, planches et mesures :
+  `D:\PRO\06_PROMOTION\CORRECTION_CONSTELLATIONS_2026-12-14\`.
+
 ### 2026-12-12 (nuit) — Étude préenregistrée « dette de vérification » : dépôt Zenodo et dossier IA
 
 - Protocole préenregistré déposé sur Zenodo (communauté Anthropie), sur mandat de l'auteur : DOI 10.5281/zenodo.25137597 (concept 25137596) ; fichiers servis identiques aux fichiers visés.
