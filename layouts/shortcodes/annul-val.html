@@ -5,12 +5,13 @@
 {{- $k := .Get 0 -}}
 {{- $a := "" -}}
 {{- $en := eq $.Page.Lang "en" -}}
-{{- with site.Data.annulation_bdf -}}{{- $a = cond $en .affichage_en .affichage -}}{{- end -}}
+{{- $fr := dict -}}
+{{- with site.Data.annulation_bdf -}}{{- $a = cond $en .affichage_en .affichage -}}{{- $fr = .affichage -}}{{- end -}}
 {{- if not $a -}}
   {{- errorf "annul-val: data/annulation_bdf.json absent ou sans bloc %s (page %s)" (cond $en "affichage_en" "affichage") .Page.RelPermalink -}}
 {{- else -}}
   {{- $v := index $a $k -}}
   {{- if not $v -}}
     {{- errorf "annul-val: cle %q inconnue du bloc affichage (page %s)" $k .Page.RelPermalink -}}
-  {{- else -}}{{- $v -}}{{- end -}}
+  {{- else -}}{{- partial "jeton-langue.html" (dict "k" $k "v" $v "fr" $fr "en" $en) -}}{{- end -}}
 {{- end -}}

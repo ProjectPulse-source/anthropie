@@ -256,12 +256,19 @@ def temoin(titres: Titres) -> int:
     brut_en = "<html lang=en><body><p>DOI : « yes » 5 % <a>Livresque des mots</a> a rule — look first —, bounded</p></body></html>"
     brut_zone = """<html lang=fr><body><code>a : b</code><a title="x : y">z</a><script>a ? b : c</script></body></html>"""
     a, b = transformer(brut_fr, titres), transformer(brut_en, titres)
+    # Langue imbriquée (14/12/2026, lot promesses-d, A_ARBITRER § 3) : une citation française balisée lang="fr" dans une page
+    # anglaise (organe layouts/partials/jeton-langue.html) garde la typographie française ; l'anglais autour reste anglais,
+    # et un passage anglais imbriqué dans le français revient aux règles anglaises.
+    brut_mix = ("<html lang=en><body><p>The Senate writes: « <span lang=fr>36 lois (soit 64 %) ; « taux » d'application</span> » and 5 %.</p><p lang=fr>Il écrit : « <span lang=en>a 5 % rule</span> » ; soit 7 %.</p></body></html>")
+    c = transformer(brut_mix, titres)
     essais = {
         "fr insecables": all(x in a for x in (f"Coût{NB}:", f"536,1{NB}milliards", f"5{NB}%", f"1{NB}234{NB};")),
         "fr apostrophe et guillemets": "l’an" in a and "Rénov’ " in a and f"«{NB}oui{NB}»" in a,
         "fr titre": "<em>Livresque des mots</em>" in a and "<em><em>" not in a,
         "en": "DOI:" in b and "“yes”" in b and "5%" in b and "<em>Livresque" in b and "first — bounded" in b,
-        "idempotence": transformer(a, titres) == a and transformer(b, titres) == b,
+        "langue imbriquee": (f"64{NB}%" in c and f"«{NB}taux{NB}»" in c and "d’application" in c and "and 5%" in c
+                             and "“<span lang=fr>" in c and "a 5% rule" in c and f"soit 7{NB}%" in c),
+        "idempotence": transformer(a, titres) == a and transformer(b, titres) == b and transformer(c, titres) == c,
         "zones brutes": transformer(brut_zone, titres) == brut_zone,
         "le controle mord": len(list(defauts(brut_fr))) >= 4 and len(list(defauts(brut_en))) >= 4 and any(n.startswith("virgule") for _, n, _ in defauts(brut_en)),
         "resultat propre": not list(defauts(a)) and not list(defauts(b)),

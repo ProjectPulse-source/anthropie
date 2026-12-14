@@ -13,13 +13,14 @@
   {{- else -}}{{- errorf "form-val: releve_le absent de data/dette_formules.json (page %s)" $.Page.RelPermalink -}}{{- end -}}
 {{- else -}}
 {{- $a := "" -}}
-{{- with site.Data.dette_formules -}}{{- $a = cond $en .affichage_en .affichage -}}{{- end -}}
+{{- $fr := dict -}}
+{{- with site.Data.dette_formules -}}{{- $a = cond $en .affichage_en .affichage -}}{{- $fr = .affichage -}}{{- end -}}
 {{- if not $a -}}
   {{- errorf "form-val: data/dette_formules.json absent ou sans bloc %s (page %s)" (cond $en "affichage_en" "affichage") .Page.RelPermalink -}}
 {{- else -}}
   {{- $v := index $a $k -}}
   {{- if not $v -}}
     {{- errorf "form-val: cle %q inconnue du bloc %s (page %s)" $k (cond $en "affichage_en" "affichage") .Page.RelPermalink -}}
-  {{- else -}}{{- $v -}}{{- end -}}
+  {{- else -}}{{- partial "jeton-langue.html" (dict "k" $k "v" $v "fr" $fr "en" $en) -}}{{- end -}}
 {{- end -}}
 {{- end -}}

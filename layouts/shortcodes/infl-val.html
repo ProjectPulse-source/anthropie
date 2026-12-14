@@ -13,13 +13,14 @@
   {{- else -}}{{- errorf "infl-val: releve_le absent de data/dette_inflation.json (page %s)" $.Page.RelPermalink -}}{{- end -}}
 {{- else -}}
 {{- $a := "" -}}
-{{- with site.Data.dette_inflation -}}{{- $a = cond $en .affichage_en .affichage -}}{{- end -}}
+{{- $fr := dict -}}
+{{- with site.Data.dette_inflation -}}{{- $a = cond $en .affichage_en .affichage -}}{{- $fr = .affichage -}}{{- end -}}
 {{- if not $a -}}
   {{- errorf "infl-val: data/dette_inflation.json absent ou sans bloc %s (page %s)" (cond $en "affichage_en" "affichage") .Page.RelPermalink -}}
 {{- else -}}
   {{- $v := index $a $k -}}
   {{- if not $v -}}
     {{- errorf "infl-val: cle %q inconnue du bloc %s (page %s)" $k (cond $en "affichage_en" "affichage") .Page.RelPermalink -}}
-  {{- else -}}{{- $v -}}{{- end -}}
+  {{- else -}}{{- partial "jeton-langue.html" (dict "k" $k "v" $v "fr" $fr "en" $en) -}}{{- end -}}
 {{- end -}}
 {{- end -}}

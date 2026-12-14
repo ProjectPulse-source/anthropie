@@ -13,7 +13,8 @@
   {{- else -}}{{- errorf "imp-val: releve_le absent de data/menages_imprevu.json (page %s)" $.Page.RelPermalink -}}{{- end -}}
 {{- else -}}
 {{- $a := "" -}}
-{{- with site.Data.menages_imprevu -}}{{- $a = cond $en .affichage_en .affichage -}}{{- end -}}
+{{- $fr := dict -}}
+{{- with site.Data.menages_imprevu -}}{{- $a = cond $en .affichage_en .affichage -}}{{- $fr = .affichage -}}{{- end -}}
 {{- if not $a -}}
   {{- errorf "imp-val: data/menages_imprevu.json absent ou sans bloc %s (page %s)" (cond $en "affichage_en" "affichage") .Page.RelPermalink -}}
 {{- else -}}
@@ -27,6 +28,6 @@
     {{- $c := replaceRE `[\s\x{00a0}\x{202f}]` "" $v | replaceRE `,` "." | replaceRE `\x{2212}` "-" -}}
     {{- if not (findRE `^-?\d+(\.\d+)?$` $c) -}}{{- errorf "imp-val: %q vaut %q, pas un nombre pour CSS (page %s)" $k $v .Page.RelPermalink -}}{{- end -}}
     {{- $c -}}
-  {{- else -}}{{- $v -}}{{- end -}}
+  {{- else -}}{{- partial "jeton-langue.html" (dict "k" $k "v" $v "fr" $fr "en" $en) -}}{{- end -}}
 {{- end -}}
 {{- end -}}

@@ -5,12 +5,13 @@
 {{- $k := .Get 0 -}}
 {{- $a := "" -}}
 {{- $en := eq .Page.Lang "en" -}}
-{{- with site.Data.promesses_delais -}}{{- $a = cond $en .affichage_en .affichage -}}{{- end -}}
+{{- $fr := dict -}}
+{{- with site.Data.promesses_delais -}}{{- $a = cond $en .affichage_en .affichage -}}{{- $fr = .affichage -}}{{- end -}}
 {{- if not $a -}}
   {{- errorf "del-val: data/promesses_delais.json absent ou sans bloc affichage de la langue (page %s)" .Page.RelPermalink -}}
 {{- else -}}
   {{- $v := index $a $k -}}
   {{- if not $v -}}
     {{- errorf "del-val: cle %q inconnue du bloc affichage (page %s)" $k .Page.RelPermalink -}}
-  {{- else -}}{{- $v -}}{{- end -}}
+  {{- else -}}{{- partial "jeton-langue.html" (dict "k" $k "v" $v "fr" $fr "en" $en) -}}{{- end -}}
 {{- end -}}

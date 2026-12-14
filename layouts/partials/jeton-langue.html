@@ -1,0 +1,17 @@
+{{- /* Un jeton d'une page anglaise resté en français : la citation originale (clé « cit_… », ou clé accompagnée de sa
+       traduction « <clé>_tr »), identique dans les blocs affichage et affichage_en. Balisée lang="fr" : scripts/typo_build.py
+       lui applique alors la typographie française (« 64 % », guillemets « ») au lieu de l'anglaise, et les lecteurs d'écran
+       la prononcent en français. Une traduction (« _tr ») ou une version anglaise officielle (« _en » : « cit_art6a_en » du jeu promesses_delais),
+       une valeur sans mot (année, nombre : « cit_fin » du jeu dette_dynamique vaut « 2012 ») ou une
+       valeur propre à l'anglais sort telle quelle.
+       Appelé par les gabarits de jetons <x>-val (lot promesses-d, A_ARBITRER § 3, 14/12/2026).
+       Paramètres : k (clé), v (valeur), fr (bloc affichage français), en (page anglaise). */ -}}
+{{- $k := .k -}}
+{{- $v := .v -}}
+{{- $orig := and .en (not (hasSuffix $k "_tr")) (not (hasSuffix $k "_en")) (or (hasPrefix $k "cit_") (isset .fr (printf "%s_tr" $k))) -}}
+{{- $mots := findRE `\p{L}{3}` (printf "%v" $v) 1 -}}
+{{- if and $orig $mots (eq (printf "%v" $v) (printf "%v" (index .fr $k))) -}}
+<span lang="fr">{{ $v }}</span>
+{{- else -}}
+{{ $v }}
+{{- end -}}
