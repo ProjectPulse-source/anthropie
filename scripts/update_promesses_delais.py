@@ -58,14 +58,38 @@ Temporalité :
   T4  « moins de quatre ans » (loi -> première année d'autonomie supervisée) et « près de cinq ans » (loi -> premiers
       diplômés au plus tôt) : inégalités STRICTES, sans quoi la phrase n'est pas écrite.
 D1 bis : citations retrouvées mot pour mot ; D1 ter : chaque nombre d'une traduction figure dans l'original.
-Autotest de mutation à chaque exécution, chaque mutation devant s'arrêter sur SA garde (liste dans autotest()).
+Ajouts du 13/12/2026 (relecture R1 du lot promesses-d, § 7, points 3 à 5 ; recherche, fiche F3 de la Cour des comptes) :
+  CC0 Cour des comptes, Le troisième cycle des études de médecine (PDF archivé) : empreinte ; tableau n° 10, p. 65, lu par
+      POSITION (médecine générale et total général, 2017 et 2025 : une case = postes ouverts en haut, pourvus en bas) ;
+  CC1 les postes vacants que la Cour CITE (p. 65, lus dans le texte) = ouverts − pourvus de son tableau, 2017 et 2025 ;
+  CC2 TÉMOIN : postes ouverts 2025 de la Cour (médecine générale, total) = arrêté du 30/07/2025 relu (annexes I + II) ;
+  CC3 prose : « moins de 1 % » de postes non pourvus ne s'écrit pas (médecine générale 2025 : 43 / 3 593 = 1,2 % ;
+      toutes spécialités : 2,0 %) — la citation de la Cour, qui le dit, reste un propos rapporté ;
+  CC4 (13/12/2026, contrôle des citations du lot) tableau n° 7, p. 62 : la note dit que le total de 2024 consolide les
+      postes des anciennes épreuves classantes et ceux des nouvelles épreuves ; anciennes + nouvelles = postes ouverts de
+      2024 lus dans le tableau ; CC5 TÉMOIN : postes des nouvelles épreuves = arrêté du 7/07/2024 relu (annexes I + II) ;
+      la page donne les postes des anciennes épreuves (jeton cc_ouv_anc_2024) au contact du total de 2024-2025 ;
+  R1  DREES RPPS : médecins actifs et généralistes actifs, chaque année 2012-2026, entiers ; la note du « Lisez-moi » sur
+      2024 (activité reconstituée) est présente dans l'extrait ; R2 « n'a pas augmenté » exige généralistes 2026 <= 2012 ;
+      R3 « augmente de N % » exige ensemble 2026 > 2012 et N (arrondi entier) >= 1 ;
+  O1  objectif 2026-2030 par an : seuil minimal / nombre d'années de la période, division exacte, égal à la valeur
+      annualisée imprimée en annexe I ; O2 « dépasse » exige objectif par an > admis de 2025 (à l'affichage) ;
+  P7  part de la médecine générale dans les postes d'internat strictement décroissante chaque année, à la décimale
+      affichée (2023-2024 à 2026-2027) ; P8 annexe II = postes des signataires d'un CESP, lu dans chaque arrêté.
+Application des contrôles du lot promesses-d (13/12/2026, RELECTURE/APPLICATION_delais.md) : 2024 reconstitué par la DREES
+marqué d'un cercle vide (année AN_REC tirée de la note que R1 exige) ; clé des deux teintes de la figure des admissions ;
+pointillés de la légende téléphone dessinés ; vocabulaire anglais unifié (residency post, resident, placement,
+supplementary numerus clausus, practising).
+Autotest de mutation à chaque exécution, chaque mutation devant s'arrêter sur SA garde (liste dans autotest()) ; depuis
+le 13/12/2026, la garde D1 bis (citations) est exercée dans verifier(), donc par l'autotest.
 
 Bilingue (06/10/2026) : un calcul, deux blocs (affichage, affichage_en) aux mêmes clés, des figures -en au même dessin ;
 l'art. 6 de la Constitution se cite en anglais dans la traduction du Conseil constitutionnel (vérifiée, garde D2) ; les
 autres textes en français, suivis de notre traduction (clés *_tr). Nombres écrits par scripts/langue_generee.py.
 
-Écrit : data/promesses_delais.json (+ static/), static/promesses_delais.csv, data/figures_delais.json,
-static/img/delais-{cursus,admissions}{,-en}{,-m}.svg/.png. Rien n'est écrit à données identiques ; --check n'écrit rien.
+Écrit : data/promesses_delais.json (+ static/ ; blocs affichage, affichage_en, tableaux, tableaux_en),
+static/promesses_delais.csv, data/figures_delais.json, static/img/delais-{cursus,admissions,generalistes}{,-en}{,-m}.svg/.png.
+Rien n'est écrit à données identiques ; --check n'écrit rien.
 """
 from __future__ import annotations
 
@@ -129,6 +153,35 @@ POSTES = {
     "2026": ("joe_20260805_0181_0015.pdf", "d067350756f90ceec9e35b62381e371e0594a700280fa7dd0991e678edf0749b", "SFHH2621473A",
              "arrêté du 4 août 2026, JORF n° 0181 du 5 août 2026, texte 15 (JORFTEXT000054618874)", "2026-2027")}
 N_CHU = 28  # lignes de CHU par tableau (« Dont Corse » est un sous-total de Marseille, exclu)
+# Annexe II de chaque arrêté lu par position : son intitulé, lu dans le texte (P8) ; les postes qu'il compte sont
+# réservés aux signataires d'un contrat d'engagement de service public (CESP).
+ANNEXE_CESP = ("ANNEXE II POSTES OUVERTS AUX ÉTUDIANTS AYANT SIGNÉ UN CONTRAT D'ENGAGEMENT DE SERVICE PUBLIC ET AYANT PASSÉ "
+               "LES ÉPREUVES NATIONALES DONNANT ACCÈS AU TROISIÈME CYCLE DES ÉTUDES DE MÉDECINE")
+# Cour des comptes (13/12/2026, relecture R1 du lot promesses-d ; recherche, fiche F3) : communication à la commission des
+# affaires sociales du Sénat, couverture « Juillet 2026 », pied de page « octobre 2026 », 153 p. PDF téléchargé sur
+# vie-publique.fr (notice 305088) et archivé ici. Page imprimée = page du PDF (vérifié : en-tête « 65 » de la page 65).
+CC_PDF = "cour_comptes_troisieme_cycle_medecine_2026.pdf"
+CC_SHA = "aaf55994b01ef0b8eabe5b3eec79bd1d3ab462a59ea8fe3b32ba77bc76f6753a"
+CC_URL = "https://vie-publique.fr/files/rapport/pdf/305088.pdf"
+CC_PAGE_T10 = 65
+# CC1 : la phrase de la Cour, nombres LUS (deux postes vacants et leurs années) ; la clé cit_cc_vacants la cite entière.
+CC_VACANTS = re.compile(r"le nombre de postes ouverts non pourvus a fortement diminué \((\d+) postes en (\d{4}), soit moins de "
+                        r"1 % des postes, contre (\d+) postes vacants en (\d{4})\)")
+# CC4-CC5 (13/12/2026, contrôle des citations du lot promesses-d) : la note du tableau n° 7 (p. 62) dit que le total de 2024
+# consolide les postes des anciennes épreuves classantes et ceux des nouvelles épreuves ; ligne « Postes ouverts » lue
+# année par année (en-tête 2017-2025).
+CC_T7_NOTE = re.compile(r"pour (\d{4}), le chiffre consolide les postes au titre des anciennes épreuves classantes "
+                        r"\((\d[\d ]*?) postes ouverts, (\d[\d ]*?) pourvus\) et aux nouvelles épreuves "
+                        r"\((\d[\d ]*?) postes ouverts, (\d[\d ]*?) postes pourvus\)")
+CC_T7_OUV = re.compile(r"Tableau n° 7: taux d'inadéquation annuel 2017-2025 .{0,400}? ((?:\d{4} ){9})Postes ouverts "
+                       r"((?:\d \d{3} ){8}\d \d{3}) Postes pourvus")
+# CC3 : « moins de 1 % » de postes non pourvus, en clair dans une phrase (hors jeton).
+CC_MOINS_1 = re.compile(r"moins de 1\s*(?:&nbsp;| | )?\s*%|less than 1\s*(?:&nbsp;| )?\s*(?:%|per\s*cent)", re.I)
+# R1 : la DREES signale, dans le « Lisez-moi » du classeur, que 2024 est reconstitué ; la figure le dit (note du pied).
+RPPS_NOTE_2024 = ("En 2024, l'extraction a été réalisée au 30 septembre. La DREES a reconstruit l’activité des professionnels "
+                  "de santé au 1er janvier 2024 en utilisant les dates de début et de fin d'activité.")
+RPPS_ANS = list(range(2012, 2027))
+AN_REC = int(re.match(r"En (\d{4}),", RPPS_NOTE_2024).group(1))   # 2024 : année reconstituée (cercle vide, tableau, CSV)
 MOTS = {"un": 1, "deux": 2, "trois": 3, "quatre": 4, "cinq": 5, "six": 6, "sept": 7, "huit": 8, "neuf": 9, "dix": 10}
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November",
@@ -142,18 +195,18 @@ TR = {
     "cit_mg": "which, for the specialty of general practice, lasts four years",
     "cit_37": "The duration of the third cycle of medical studies for the specialty of general practice mentioned in 2° of I applies "
               "to students who begin this third cycle at the start of the 2023 academic year.",
-    "cit_supervision": "The last year of the diploma of specialised studies in general practice is carried out as an internship, "
+    "cit_supervision": "The last year of the diploma of specialised studies in general practice is carried out as a placement, "
                        "under a regime of supervised autonomy",
     "cit_ambu": "in approved places of ambulatory practice where one or more general practitioners work, and as a priority in the "
                 "areas mentioned in 1° of article L. 1434-4 of the Public Health Code",
-    "cit_derog": "Exceptionally and by derogation from the first paragraph of this II, an internship may be carried out in a "
+    "cit_derog": "Exceptionally and by derogation from the first paragraph of this II, a placement may be carried out in a "
                  "hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.",
     "cit_zones": "The areas characterised by an insufficient supply of care or by difficulties in access to care",
     "cit_dj1": "The acts performed under this regime are performed by the docteur junior alone.",
-    "cit_dj3": "Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of his "
+    "cit_dj3": "Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of their "
                "practice, in accordance with the duty rosters.",
-    "cit_dj2": "The docteur junior exercises his functions by delegation and under the responsibility of the practitioner he "
-               "reports to.",
+    "cit_dj2": "The docteur junior exercises their functions by delegation and under the responsibility of the practitioner they "
+               "report to.",
     "cit_dd76_objet": "this lever can only affect the demographic situation with a delay equivalent to the length of the "
                       "studies concerned",
     "cit_dd76": "it therefore takes five to ten years (respectively for midwives and doctors) for a policy based on this "
@@ -181,16 +234,21 @@ TR = {
     "cit_ondps_nc": "This is the sum over 5 years (2016-2020) of the numbers of the total numerus clausus, which includes the "
                     "alternative-entry routes.",
     "cit_ondps_2630": "preparatory work for the national conference that is to propose the national multi-year objectives",
-    "cit_instr_interne": "The third-cycle student, working with the status of intern, carries out internships in hospital and in "
-                         "ambulatory settings, in order to discover the overall care of the patient and to begin to develop "
+    "cit_instr_interne": "The third-cycle student, working with the status of resident (interne), carries out placements in hospital "
+                         "and in ambulatory settings, in order to learn comprehensive patient care and to begin to develop "
                          "progressive autonomy, always under close supervision.",
     "cit_instr_amb": "mainly in ambulatory medicine",
-    "cit_instr_diplome": "At the end of this fourth year, the training is validated by obtaining the DES in general practice.",
+    "cit_instr_diplome": "At the end of this fourth year, the training is validated by obtaining the DES [diploma of specialised "
+                         "studies] in general practice.",
     "cit_instr_sup": "always under close supervision",
     "cit_631_moyens": "in particular as regards the financial and human resources made available, notably by the State",
     "cit_631_pass": "may be admitted to the second or third year of the first cycle",
     "cit_ondps_cae1": "from the 2nd or 3rd year of the 1st cycle",
-    "cit_ondps_onp_pass": "the ONP includes those admitted through alternative-entry routes",
+    "cit_ondps_onp_pass": "the ONP [national multi-year target] includes those admitted through alternative-entry routes",
+    "cit_cc_vacants": "the number of open posts left unfilled has fallen sharply (43 posts in 2025, i.e. less than 1% of posts, "
+                      "compared with 207 vacant posts in 2017)",
+    "cit_cc_surnombre": "Opening more posts than there are candidates is intended to leave a margin of choice to all "
+                        "candidates, including those at the bottom of the ranking.",
 }
 
 
@@ -293,9 +351,10 @@ def lire() -> dict:
     ext = (SRC / "drees_DD76_2021_page5_extrait.txt").read_text(encoding="utf-8")
     t["dd76_pdf"] = {"id": "drees_DD76_2021.pdf, page 5 (extrait archivé)", "texte": norm(re.sub(r"\s+", " ", ext)),
                      "sha": re.search(r"SHA-256 du PDF d'origine : ([0-9a-f]{64})", ext).group(1)}
-    rpps = list(csv.reader(l for l in (SRC / "drees_rpps_lieu_diplome_extrait.csv").read_text(encoding="utf-8").splitlines()
-                           if not l.startswith("#")))
-    postes = {}
+    lignes_rpps = (SRC / "drees_rpps_lieu_diplome_extrait.csv").read_text(encoding="utf-8").splitlines()
+    rpps = list(csv.reader(l for l in lignes_rpps if not l.startswith("#")))
+    rpps_note = norm(" ".join(l for l in lignes_rpps if l.startswith("#")))
+    postes, textes_postes = {}, {}
     for an, (fic, sha, nor, ref, univ) in POSTES.items():
         b = (SRC / fic).read_bytes()
         if hashlib.sha256(b).hexdigest() != sha:
@@ -305,14 +364,24 @@ def lire() -> dict:
         if nor not in texte or ("au titre de l'année universitaire %s" % univ) not in texte.replace("’", "'"):
             raise Arret("P0 : %s : NOR %s ou annee universitaire %s absents du texte" % (fic, nor, univ))
         postes[an] = [{"annexe2": "ANNEXE II" in p.get_text(), "mots": [tuple(w[:5]) for w in p.get_text("words")]} for p in doc]
+        textes_postes[an] = texte   # P8 : intitulé de l'annexe II (CESP) lu dans le texte
     for an, v in POSTES.items():
-        t["postes_%s" % an] = {"id": v[3], "sha": v[1], "texte": ""}
+        t["postes_%s" % an] = {"id": v[3], "sha": v[1], "texte": textes_postes[an]}
+    # Cour des comptes (13/12/2026) : texte entier (citations, CC1) et mots de la page du tableau n° 10 (lecture par
+    # position, CC0) ; l'empreinte se contrôle dans calculer() (CC0), où l'autotest peut la muter.
+    cb = (SRC / CC_PDF).read_bytes()
+    cdoc = fitz.open(stream=cb, filetype="pdf")
+    t["cc"] = {"id": "Cour des comptes, Le troisième cycle des études de médecine, communication à la commission des "
+                     "affaires sociales du Sénat, juillet 2026 (pied de page : octobre 2026), " + CC_URL,
+               "texte": norm(" ".join(p.get_text() for p in cdoc)), "sha": hashlib.sha256(cb).hexdigest()}
+    cc_mots = [tuple(w[:5]) for w in cdoc[CC_PAGE_T10 - 1].get_text("words")]
     pages = {"fr": PAGE_FR.read_text(encoding="utf-8"), "en": PAGE_EN.read_text(encoding="utf-8"),
              "og": OG.read_text(encoding="utf-8")}
     preuve = (SRC / PREUVE_DEBUT[0]).read_bytes() if PREUVE_DEBUT else None
     return {"textes": t, "dd76": serie, "ondps": ondps, "pdf_sha": t["ondps"]["sha"], "texte_pdf": texte_pdf,
-            "rpps": rpps, "pages": pages, "aujourdhui": dt.date.today(), "libelles": copy.deepcopy(T), "postes": postes,
-            "preuve_debut": preuve}
+            "rpps": rpps, "rpps_note": rpps_note, "pages": pages, "aujourdhui": dt.date.today(),
+            "libelles": copy.deepcopy(T), "postes": postes, "preuve_debut": preuve, "cc_mots": cc_mots,
+            "onp": copy.deepcopy(ARRETES_ONP)}
 
 
 # ------------------------------------------------------------------ postes d'internat (lecture par position, P1)
@@ -466,8 +535,175 @@ def postes_internat(S: dict, g: list) -> dict:
                     % (ans[0], r23["mg"], res[ans[0]]["mg"], r23["tot"], res[ans[0]]["tot"]))
     if round(res[ans[-1]]["part"], 1) > round(r23["part"], 1):
         raise Arret("P6 : la part de la medecine generale progresse depuis 2023 (%.1f -> %.1f %%)" % (r23["part"], res[ans[-1]]["part"]))
+    # P7 (13/12/2026, relecture R1, § 7 point 4) : « la part de la médecine générale a baissé chaque année » exige une
+    # suite STRICTEMENT décroissante à la décimale affichée, de 2023-2024 à la dernière année (deux parts qui s'affichent
+    # égales feraient lire une baisse que le lecteur ne voit pas).
+    ordre = ["2023"] + ans
+    parts = [round((r23 if a == "2023" else res[a])["part"], 1) for a in ordre]
+    if not all(x > y for x, y in zip(parts, parts[1:])):
+        raise Arret("P7 : part de la medecine generale non strictement decroissante a la decimale affichee : %s"
+                    % ", ".join("%s %.1f" % (a, p) for a, p in zip(ordre, parts)))
+    # P8 (13/12/2026, relecture R1, P2-12) : l'annexe II, que la lecture par position compte avec l'annexe I, est celle
+    # des postes réservés aux signataires d'un contrat d'engagement de service public ; son intitulé est lu.
+    for a in ans:
+        if ANNEXE_CESP not in S["textes"]["postes_%s" % a]["texte"]:
+            raise Arret("P8 : arrete %s : intitule de l'annexe II (contrat d'engagement de service public) introuvable" % a)
+    g.append("P7-P8 : part de la medecine generale %s, strictement decroissante ; annexe II = postes CESP (intitule lu, %s)"
+             % (" -> ".join("%.1f" % p for p in parts), "/".join(ans)))
     res["2023"] = r23
     return res
+
+
+# ------------------------------------------------------------------ Cour des comptes, tableau n° 10 (lecture par position)
+def cc_tableau10(W: list) -> dict:
+    """Tableau n° 10 de la Cour des comptes (p. 65), lu par POSITION. Colonnes : les sous-en-têtes « ouverts/ » des cases
+    « Postes ouverts/ pourvus », appariées à l'année d'en-tête isolée la plus proche (2017, 2025 ; les « 2017 » de « de
+    2017 à 2025 » ont un voisin à moins de 25 px et sont écartés). Ligne : le libellé de la spécialité ; dans sa case, le
+    nombre du haut = postes ouverts, celui du bas = postes pourvus. Un nombre à espace de milliers (« 3 593 ») est fait de
+    mots voisins d'une même ligne : ils sont regroupés. Rend {"mg"|"tot": {2017|2025: (ouverts, pourvus)}}."""
+    def ligne_de(w):
+        return [v for v in W if abs(v[1] - w[1]) < 2 and v is not w]
+    if not any(w[4] == "Tableau" and any(v[4] == "10" for v in ligne_de(w)) for w in W):
+        raise Arret("CC0 : « Tableau n° 10 » introuvable page %d de la Cour des comptes" % CC_PAGE_T10)
+    sous = [w for w in W if w[4] == "ouverts/"]
+    cols = {}
+    for w in W:
+        if w[4] in ("2017", "2025") and all(v[0] > w[2] + 25 or v[2] < w[0] - 25 for v in ligne_de(w)):
+            c = min(sous, key=lambda s: abs((s[0] + s[2]) / 2 - (w[0] + w[2]) / 2)) if sous else None  # brut-ok: position geometrique d'un mot dans la page du PDF, pas une valeur publiee
+            if c is None or abs((c[0] + c[2]) / 2 - (w[0] + w[2]) / 2) > 30 or int(w[4]) in cols:
+                raise Arret("CC0 : en-tete %s du tableau n° 10 sans colonne « ouverts/ » propre" % w[4])
+            cols[int(w[4])] = (c[0] - 3, c[2] + 3)
+    if sorted(cols) != [2017, 2025]:
+        raise Arret("CC0 : colonnes 2017 et 2025 du tableau n° 10 non retrouvees (%s)" % sorted(cols))
+    # nombres : mots de chiffres regroupés par ligne et par contiguïté (écart < 4 px)
+    nums = sorted((w for w in W if re.fullmatch(r"\d+", w[4])), key=lambda w: (round(w[1]), w[0]))
+    groupes = []
+    for w in nums:
+        gr = groupes[-1] if groupes else None
+        if gr and abs(gr[-1][1] - w[1]) < 1 and 0 <= w[0] - gr[-1][2] < 4:
+            gr.append(w)
+        else:
+            groupes.append([w])
+    groupes = [(gr[0][0], gr[0][1], gr[-1][2], gr[0][3], int("".join(x[4] for x in gr))) for gr in groupes]
+    out = {}
+    for cle, (m1, m2) in (("mg", ("Médecine", "générale")), ("tot", ("Total", "général"))):
+        lab = [w for w in W if w[4] == m1 and w[0] < 150 and any(v[4] == m2 for v in ligne_de(w))]
+        if len(lab) != 1:
+            raise Arret("CC0 : libelle « %s %s » trouve %d fois dans le tableau n° 10" % (m1, m2, len(lab)))
+        yc = (lab[0][1] + lab[0][3]) / 2
+        out[cle] = {}
+        for an, (xa, xb) in cols.items():
+            case = sorted((gr for gr in groupes if abs((gr[1] + gr[3]) / 2 - yc) < 16
+                           and min(gr[2], xb) - max(gr[0], xa) > 0.5 * (gr[2] - gr[0])), key=lambda gr: gr[1])  # brut-ok: position geometrique d'un mot dans la page du PDF, pas une valeur publiee
+            if len(case) != 2:
+                raise Arret("CC0 : %s %s, %d : %d nombres dans la case (ouverts en haut, pourvus en bas attendus)"
+                            % (m1, m2, an, len(case)))
+            out[cle][an] = (case[0][4], case[1][4])
+    return out
+
+
+def controle_cc(S: dict, postes: dict, g: list) -> dict:
+    """CC0 (archive et lecture), CC2 (témoin : la Cour et l'arrêté relu), CC1 (vacants cités = ouverts − pourvus)."""
+    T = S["textes"]
+    if T["cc"]["sha"] != CC_SHA:
+        raise Arret("CC0 : %s n'est pas le PDF qui a ete lu (empreinte)" % CC_PDF)
+    tab = cc_tableau10(S["cc_mots"])
+    # CC2 — témoin de producteur : les postes ouverts de 2025 que la Cour publie (d'après les arrêtés d'ouverture et les
+    # données de l'ONDPS) sont ceux de l'arrêté du 30/07/2025 relu par position, annexes I + II (CESP compris).
+    for cle, quoi in (("mg", "medecine generale"), ("tot", "total general")):
+        if tab[cle][2025][0] != postes["2025"][cle]:
+            raise Arret("CC2 : postes ouverts 2025 (%s) : Cour des comptes %d, arrete 2025-2026 relu %d (annexes I + II) : "
+                        "champ different ?" % (quoi, tab[cle][2025][0], postes["2025"][cle]))
+    m = CC_VACANTS.search(T["cc"]["texte"])
+    if not m or (m.group(2), m.group(4)) != ("2025", "2017"):
+        raise Arret("CC1 : phrase de la Cour sur les postes vacants de medecine generale introuvable (citation alteree ?)")
+    cites = {2025: int(m.group(1)), 2017: int(m.group(3))}
+    for an, v in cites.items():
+        ouv, pourv = tab["mg"][an]
+        if ouv - pourv != v:
+            raise Arret("CC1 : %d : la Cour cite %d postes vacants, son tableau n° 10 donne %d ouverts - %d pourvus = %d"
+                        % (an, v, ouv, pourv, ouv - pourv))
+    # CC4 — la note du tableau n° 7 et son tableau : postes ouverts de 2024 = anciennes épreuves + nouvelles épreuves.
+    n7, t7 = CC_T7_NOTE.search(T["cc"]["texte"]), CC_T7_OUV.search(T["cc"]["texte"])
+    if not n7 or not t7 or n7.group(1) != "2024":
+        raise Arret("CC4 : note ou ligne « Postes ouverts » du tableau n° 7 de la Cour des comptes introuvable")
+    anc_o, anc_p, nouv_o, nouv_p = (int(n7.group(k).replace(" ", "")) for k in (2, 3, 4, 5))
+    ans7 = t7.group(1).split()
+    v = t7.group(2).split()
+    ouv7 = {int(a): int(v[2 * k] + v[2 * k + 1]) for k, a in enumerate(ans7)}
+    if anc_o + nouv_o != ouv7.get(2024):
+        raise Arret("CC4 : tableau n° 7, 2024 : %s postes ouverts, la note donne %d (anciennes epreuves) + %d (nouvelles) = %d"
+                    % (ouv7.get(2024), anc_o, nouv_o, anc_o + nouv_o))
+    # CC5 — témoin : les postes des nouvelles épreuves de 2024 sont ceux de l'arrêté du 7/07/2024 relu par position
+    # (annexes I + II) ; les postes des anciennes épreuves n'y sont pas, et la page le dit au contact de ce total.
+    if nouv_o != postes["2024"]["tot"]:
+        raise Arret("CC5 : postes des nouvelles epreuves 2024 : Cour des comptes %d, arrete 2024-2025 relu %d (annexes I + II)"
+                    % (nouv_o, postes["2024"]["tot"]))
+    g.append("CC4-CC5 : tableau n° 7 (note), 2024 : %d postes ouverts (anciennes epreuves) + %d (nouvelles) = %d = tableau ; "
+             "nouvelles epreuves = arrete 2024-2025 relu (%d)" % (anc_o, nouv_o, ouv7[2024], postes["2024"]["tot"]))
+    np_tot = tab["tot"][2025][0] - tab["tot"][2025][1]
+    g.append("CC0-CC2 : Cour des comptes, tableau n° 10 lu par position (medecine generale 2017 %d/%d, 2025 %d/%d ; total "
+             "2025 %d/%d) ; vacants cites %d et %d = ouverts - pourvus ; 2025 = arrete relu (medecine generale %d, total %d)"
+             % (tab["mg"][2017] + tab["mg"][2025] + tab["tot"][2025] + (cites[2017], cites[2025], postes["2025"]["mg"],
+                                                                       postes["2025"]["tot"])))
+    return {"tab": tab, "vac": cites, "anc_2024": (anc_o, anc_p), "part_mg_2025": 100 * cites[2025] / tab["mg"][2025][0],
+            "part_mg_2017": 100 * cites[2017] / tab["mg"][2017][0], "part_np_tot_2025": 100 * np_tot / tab["tot"][2025][0]}
+
+
+# ------------------------------------------------------------------ DREES RPPS : médecins et généralistes actifs
+def rpps_series(S: dict, g: list) -> dict:
+    """R1 (lecture), R2 (« n'a pas augmenté »), R3 (« augmente de N % »)."""
+    h = S["rpps"][0]
+    rows = {(r[1], r[2]): r for r in S["rpps"][1:]}
+    ans = [lt.annee(c.replace("effectif_", "")) for c in h if c.startswith("effectif_")]
+    if ans != RPPS_ANS:
+        raise Arret("R1 : annees de l'extrait RPPS %s, attendu 2012-2026 contigues" % ans)
+    out = {}
+    for cle, k in (("ens", ("00-Ensemble", "0-Ensemble")), ("mg", ("00-Ensemble", "1-Médecine générale"))):
+        r = rows.get(k)
+        if r is None:
+            raise Arret("R1 : ligne %s absente de l'extrait RPPS" % (k,))
+        out[cle] = {}
+        for a in RPPS_ANS:
+            v = lt.entier(r[h.index("effectif_%d" % a)])
+            if v is None:
+                raise Arret("R1 : %s, %d : effectif absent ou non entier (%r)" % (k[1], a, r[h.index("effectif_%d" % a)]))
+            out[cle][a] = v
+    if norm(RPPS_NOTE_2024) not in S["rpps_note"]:
+        raise Arret("R1 : note du « Lisez-moi » sur 2024 (activite reconstituee) absente de l'extrait : la figure la cite")
+    mg, ens = out["mg"], out["ens"]
+    a0, a1 = RPPS_ANS[0], RPPS_ANS[-1]
+    if not mg[a1] <= mg[a0]:
+        raise Arret("R2 : generalistes actifs %d -> %d (%d-%d) : « n'a pas augmente » serait faux" % (mg[a0], mg[a1], a0, a1))
+    hausse = 100 * (ens[a1] / ens[a0] - 1)
+    if not (ens[a1] > ens[a0] and lg.affichee(hausse, 0) >= 1):
+        raise Arret("R3 : ensemble des medecins actifs %d -> %d (%+.2f %%) : « augmente de N %% » serait faux"
+                    % (ens[a0], ens[a1], hausse))
+    g.append("R1-R3 : DREES RPPS %d-%d, 2 x %d effectifs entiers ; generalistes %d -> %d (%+.2f %%), ensemble %d -> %d "
+             "(+%.2f %%)" % (a0, a1, len(RPPS_ANS), mg[a0], mg[a1], 100 * (mg[a1] / mg[a0] - 1), ens[a0], ens[a1], hausse))
+    return {"ens": ens, "mg": mg, "hausse_ens": hausse, "var_mg": 100 * (mg[a1] / mg[a0] - 1),
+            "idx_ens": {a: 100 * ens[a] / ens[a0] for a in RPPS_ANS}, "idx_mg": {a: 100 * mg[a] / mg[a0] for a in RPPS_ANS},
+            "an_min_mg": lg.extremum(RPPS_ANS, mg.get, 0, maxi=False)}
+
+
+# ------------------------------------------------------------------ objectif 2026-2030 contre les admis de 2025
+def objectif_annuel(S: dict, o: dict, g: list) -> dict:
+    """O1 (division exacte, valeur annualisée imprimée), O2 (« dépasse »)."""
+    A = S["onp"]["2026"]
+    nans = A["periode"][1] - A["periode"][0] + 1
+    if A["min"] % nans:
+        raise Arret("O1 : seuil minimal %d / %d ans = %.1f, non entier : la phrase devrait dire l'arrondi"
+                    % (A["min"], nans, A["min"] / nans))
+    par_an = A["min"] // nans
+    if par_an != A["annualise"]:
+        raise Arret("O1 : %d / %d = %d, l'annexe I de l'arrete imprime %d par an" % (A["min"], nans, par_an, A["annualise"]))
+    adm = o["admis_medecine"]["2025"]
+    if not lg.depasse(par_an, adm, 0):
+        raise Arret("O2 : objectif %d par an, admis 2025 %d : « depasse » serait faux" % (par_an, adm))
+    ecart = 100 * (par_an / adm - 1)
+    g.append("O1-O2 : objectif 2026-2030 %d / %d ans = %d par an (= annexe I) ; admis 2025 %d ; ecart +%.2f %%"
+             % (A["min"], nans, par_an, adm, ecart))
+    return {"par_an": par_an, "ans": nans, "ecart": ecart}
 
 
 # ------------------------------------------------------------------ calcul et gardes de valeur et de temps
@@ -614,6 +850,9 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
         raise Arret("D7 : part des diplomes a l'etranger non croissante")
     g.append("D7 : diplome a l'etranger %.1f %% (2012) -> %.1f %% (2026), stock" % (p12, p26))
     postes = postes_internat(S, g)
+    cc = controle_cc(S, postes, g)
+    rp = rpps_series(S, g)
+    obj = objectif_annuel(S, o, g)
     # P4 : « agit dans le mandat » et « plus tôt que l'objectif national » (paragraphe des postes d'internat). Elle ne peut
     # pas mordre seule (aucune mutation propre) : duree_adm = 5 + mg par construction (D1), et un internat égal au mandat
     # ferait d'abord échouer D3 (rapport non entier). Elle rend explicite la condition dont dépend la phrase.
@@ -623,7 +862,8 @@ def calculer(S: dict) -> tuple[dict, list[str]]:
     r = {"postes": postes, "s1": s1, "s2": s2, "mg": mg, "duree": duree, "duree_adm": duree_adm, "mandat": mandat, "nmax": nmax, "dd76": d,
          "amin": amin, "ecarts": ecarts, "ondps": o, "etr12": int(etr[i12]), "tot12": int(tot[i12]), "etr26": int(etr[i26]),
          "tot26": int(tot[i26]), "p12": p12, "p26": p26, "an_reforme": an_reforme, "loi": loi, "debut": debut, "fin": fin,
-         "lois631": lois, "versions631": {k: (T[k]["debut"], T[k]["fin"]) for k in LEGI if k.startswith("L631-1")}}
+         "lois631": lois, "versions631": {k: (T[k]["debut"], T[k]["fin"]) for k in LEGI if k.startswith("L631-1")},
+         "cc": cc, "rpps": rp, "obj": obj}
     return r, g
 
 
@@ -665,6 +905,9 @@ CITATIONS = {  # clé -> (texte source, citation exacte). Vérifiées mot pour m
     "cit_631_pass": ("L631-1", "peuvent être admis en deuxième ou en troisième année du premier cycle"),
     "cit_ondps_cae1": ("ondps", "à partir de la 2ème ou 3ème année du 1er cycle"),
     "cit_ondps_onp_pass": ("ondps", "l'ONP comprend les admis de passerelles"),
+    # 13/12/2026 : Cour des comptes, Le troisième cycle des études de médecine, p. 65 (médecine générale) et p. 62
+    "cit_cc_vacants": ("cc", "le nombre de postes ouverts non pourvus a fortement diminué (43 postes en 2025, soit moins de 1 % des postes, contre 207 postes vacants en 2017)"),
+    "cit_cc_surnombre": ("cc", "L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement."),
 }
 
 
@@ -727,17 +970,37 @@ def affichage(r: dict, lang: str = "fr") -> dict:
         "pg_hausse_mg_23_pct": n(100 * (r["postes"][max(POSTES)]["mg"] / r["postes"]["2023"]["mg"] - 1), 1),
         "pg_internat": lg.lettres(r["mg"], lang),
         "etr_p12": n(r["p12"], 1), "etr_p26": n(r["p26"], 1), "etr_26": n(r["etr26"]), "tot_26": n(r["tot26"]),
+        # 13/12/2026 (relecture R1 du lot promesses-d, § 7 points 3 à 5 ; recherche F3) : Cour des comptes (CC0-CC2),
+        # généralistes actifs (R1-R3), objectif par an (O1-O2), parts de la médecine générale (P7), postes CESP (P8).
+        "cc_ouv_2017": n(r["cc"]["tab"]["mg"][2017][0]), "cc_pourv_2017": n(r["cc"]["tab"]["mg"][2017][1]),
+        "cc_ouv_2025": n(r["cc"]["tab"]["mg"][2025][0]), "cc_pourv_2025": n(r["cc"]["tab"]["mg"][2025][1]),
+        "cc_vac_2017": n(r["cc"]["vac"][2017]), "cc_vac_2025": n(r["cc"]["vac"][2025]),
+        # postes ouverts en 2024 aux étudiants des anciennes épreuves classantes (Cour, tableau n° 7, note ; CC4-CC5)
+        "cc_ouv_anc_2024": n(r["cc"]["anc_2024"][0]),
+        # la part que la Cour arrondit en « moins de 1 % » dans sa phrase (son tableau imprime « 1 % ») : à donner à côté
+        # de la citation (garde CC3)
+        "cc_vac_pct_2017": n(r["cc"]["part_mg_2017"], 1), "cc_vac_pct_2025": n(r["cc"]["part_mg_2025"], 1),
+        "obj_an": n(r["obj"]["par_an"]), "obj_vs_admis_pct": n(r["obj"]["ecart"], 0),
+        "postes_tot_2526": n(r["postes"]["2025"]["tot"]),
+        **{"mg_part_%s%s" % (an[2:], str(int(an) + 1)[2:]): n(r["postes"][an]["part"], 1) for an in r["postes"]},
+        "postes_cesp_mg_2627": n(r["postes"]["2026"]["mg_II"]),
+        "mg_2012": n(r["rpps"]["mg"][2012]), "mg_2026": n(r["rpps"]["mg"][2026]),
+        "med_2012": n(r["rpps"]["ens"][2012]), "med_2026": n(r["rpps"]["ens"][2026]),
+        "med_hausse_pct": n(r["rpps"]["hausse_ens"], 0), "mg_var_pct": lg.signe(r["rpps"]["var_mg"], 1, lang),
         # 17/11/2026 (lot promesses-b, relecture P2-16) : date de la dernière lecture (communiqué de l'ARS PACA), et les
-        # arrêtés des objectifs nationaux, absents de la liste
-        "releve_le": ("17/11/2026 (textes lus sur Légifrance les 05, 06, 11 et 12/10/2026 ; instruction du 21 mai 2026 ; DREES, "
-                      "2 juillet 2026 ; ONDPS, 19 décembre 2025 ; arrêtés des objectifs nationaux du 13 septembre 2021 et du "
-                      "16 octobre 2026 ; arrêtés de postes d'internat, JO de 2023 à 2026, ceux de 2023 lus le 07/11/2026 ; "
-                      "ARS Provence-Alpes-Côte d'Azur, communiqué du 4 novembre 2026, lu le 17/11/2026)") if lang == "fr" else
-                     ("17 November 2026 (texts read on Légifrance on 5, 6, 11 and 12 October 2026; instruction of 21 May 2026; "
-                      "DREES, 2 July 2026; ONDPS, 19 December 2025; orders setting the national targets of 13 September 2021 "
-                      "and 16 October 2026; orders on residency posts, Journal officiel 2023 to 2026, those of 2023 read on "
-                      "7 November 2026; regional health agency of Provence-Alpes-Côte d'Azur, press release of 4 November 2026, "
-                      "read on 17 November 2026)"),
+        # arrêtés des objectifs nationaux, absents de la liste ; 13/12/2026 : Cour des comptes et fichier de la DREES relu
+        "releve_le": ("13/12/2026 (textes lus sur Légifrance les 05, 06, 11 et 12/10/2026 ; instruction du 21 mai 2026 ; DREES, "
+                      "2 juillet 2026, fichier relu le 13/12/2026 ; ONDPS, 19 décembre 2025 ; arrêtés des objectifs nationaux "
+                      "du 13 septembre 2021 et du 16 octobre 2026 ; arrêtés de postes d'internat, JO de 2023 à 2026, ceux de "
+                      "2023 lus le 07/11/2026 ; ARS Provence-Alpes-Côte d'Azur, communiqué du 4 novembre 2026, lu le "
+                      "17/11/2026 ; Cour des comptes, Le troisième cycle des études de médecine, juillet 2026, lu le "
+                      "13/12/2026)") if lang == "fr" else
+                     ("13 December 2026 (texts read on Légifrance on 5, 6, 11 and 12 October 2026; instruction of 21 May 2026; "
+                      "DREES, 2 July 2026, file re-read on 13 December 2026; ONDPS, 19 December 2025; orders setting the "
+                      "national targets of 13 September 2021 and 16 October 2026; orders on residency posts, Journal officiel "
+                      "2023 to 2026, those of 2023 read on 7 November 2026; regional health agency of Provence-Alpes-Côte "
+                      "d'Azur, press release of 4 November 2026, read on 17 November 2026; Cour des comptes, Le troisième "
+                      "cycle des études de médecine, July 2026, read on 13 December 2026)"),
     }
 
 
@@ -747,8 +1010,12 @@ def affichage(r: dict, lang: str = "fr") -> dict:
 # d'évolution fixé à 54 160 » ; arrêté du 16/10/2026 (JORFTEXT000054999264, NOR SFHH2618848A, JORF n° 0245 du
 # 20/10/2026), art. 2, 1° : « Pour la médecine, il est défini à un seuil minimal de 61 230 » (total de l'annexe I : 61 230),
 # sans seuil maximal. Garde D6 ter : l'objectif 2021-2025 égale celui que transcrit la note de l'ONDPS.
+# 13/12/2026 (relecture R1, § 7 point 3) : période « 2026-2030 » (titre et art. 2 de l'arrêté du 16/10/2026) et valeur
+# annualisée que l'annexe I imprime à la ligne TOTAL (« valeurs annualisées 12 246 »), lues par le relecteur R1 sur la
+# page rendue le 13/12/2026 (SOURCES\archives_relecteurs\delais\legifrance_JO_arrete_2026-10-16_ONP.txt) ; garde O1 :
+# seuil / nombre d'années = cette valeur, division exacte.
 ARRETES_ONP = {"2021": {"central": 51505, "min": 48850, "max": 54160},
-               "2026": {"min": 61230}}
+               "2026": {"min": 61230, "periode": (2026, 2030), "annualise": 12246}}
 
 
 # ------------------------------------------------------------------ gardes de prose (qualification Q, temporalité T)
@@ -772,6 +1039,16 @@ Q2 = {  # jeton -> (portée, motif exigé)
     # étudiants entrés en internat à partir de la rentrée de la réforme (loi n° 2022-1616, art. 37, II) ; une phrase
     # qui la donne sans cette cohorte la laisse lire pour tous les internes en cours.
     "pg_internat": ("phrase", r"à partir de la rentrée|academic year"),
+    # 13/12/2026 : postes de la Cour des comptes (ouverts, pourvus, vacants), objectif par an, postes de 2025-2026, parts
+    # de la médecine générale, postes des signataires d'un CESP (relecture R1, P2-12 : les dire)
+    **{"cc_ouv_%s" % a: ("phrase", r"ouvert|open") for a in ("2017", "2025")}, "cc_ouv_anc_2024": ("phrase", r"ouvert|open"),
+    **{"cc_pourv_%s" % a: ("phrase", r"pourvu|filled") for a in ("2017", "2025")},
+    **{"cc_vac_%s" % a: ("phrase", r"pourvu|vacant|unfilled|filled") for a in ("2017", "2025")},
+    **{"cc_vac_pct_%s" % a: ("phrase", r"pourvu|vacant|unfilled|filled") for a in ("2017", "2025")},
+    "obj_an": ("phrase", r"objectif|seuil|target|threshold"), "obj_vs_admis_pct": ("phrase", r"admis|admitted|admission"),
+    "postes_tot_2526": ("phrase", r"ouvert|open"),
+    **{"mg_part_%s" % a: ("phrase", r"\bpart\b|share") for a in ("2324", "2425", "2526", "2627")},
+    "postes_cesp_mg_2627": ("phrase", r"engagement de service public|CESP|public service commitment"),
 }
 T_PREVU = re.compile(r"\bprévu|\bdoit commencer|\bdevait commencer|\bscheduled|\bplanned|\bis (?:due|set) to", re.I)
 # Date passée (T3) : prévu AU PASSÉ, jamais au futur, et aucun début constaté sans preuve archivée (PREUVE_DEBUT).
@@ -811,7 +1088,9 @@ def phrases(texte: str):
             yield par, ph
 
 
-def prose(textes: dict, an_reforme: int, passee: bool = False, preuve: bool = False) -> int:
+def prose(textes: dict, an_reforme: int, passee: bool = False, preuve: bool = False, moins_1_faux: bool = True) -> int:
+    """`moins_1_faux` (CC3) : vrai quand ni la part des postes de médecine générale restés vacants en 2025, ni celle de
+    l'ensemble des postes non pourvus, ne s'affiche sous 1 % (par défaut vrai : la prudence quand on ne sait pas)."""
     n = 0
     for nom, texte in textes.items():
         for par, ph in phrases(texte):
@@ -846,6 +1125,12 @@ def prose(textes: dict, an_reforme: int, passee: bool = False, preuve: bool = Fa
                             "(PREUVE_DEBUT) : %s" % (nom, ph[:90]))
             if "fin_min" in jetons and not re.search(r"au plus tôt|pas avant|at the earliest|not before", ph, re.I):
                 raise Arret("T4 %s : fin du premier internat a quatre ans sans « au plus tot » : %s" % (nom, ph[:90]))
+            # CC3 (13/12/2026) : la Cour écrit « moins de 1 % des postes » pour 43 postes vacants sur 3 593 (1,2 %) ;
+            # repris en clair, hors de sa citation, le mot serait faux.
+            hors = JETON.sub(" ", ph)
+            if moins_1_faux and CC_MOINS_1.search(hors) and re.search(r"pourvu|vacant|unfilled|filled", hors, re.I):
+                raise Arret("CC3 %s : « moins de 1 %% » de postes non pourvus, faux pour la medecine generale en 2025 "
+                            "(cc_vac_pct_2025) comme pour l'ensemble des postes : %s" % (nom, ph[:90]))
     return n
 
 
@@ -857,12 +1142,18 @@ def textes_prose(S: dict) -> dict:
     return t
 
 
+def moins_1_faux(r: dict) -> bool:
+    return min(lg.affichee(r["cc"]["part_mg_2025"], 1), lg.affichee(r["cc"]["part_np_tot_2025"], 1)) >= 1
+
+
 def verifier(S: dict):
     r, g = calculer(S)
-    n = prose(textes_prose(S), r["an_reforme"], S.get("passee", False), preuve_debut(S))
+    n = prose(textes_prose(S), r["an_reforme"], S.get("passee", False), preuve_debut(S), moins_1_faux(r))
     # le nombre de phrases relues n'entre pas dans le jeu publié : une retouche de prose ne doit pas réécrire les données
     log("prose : %d phrases relues (pages FR et EN avec front matter, carte, libelles des figures)" % n)
-    g.append("Q1-Q2, T2-T4 : pages FR et EN avec front matter, carte, libelles des figures")
+    g.append("Q1-Q2, T2-T4, CC3 : pages FR et EN avec front matter, carte, libelles des figures")
+    # D1 bis / D1 ter dans verifier() depuis le 13/12/2026 : l'autotest les exerce (une citation altérée doit arrêter)
+    citations(S["textes"])
     return r, g
 
 
@@ -872,9 +1163,13 @@ BLEU, BLEU_CLAIR, GRIS, GRIS_CLAIR = "#184f95", "#7fa3cf", "#8a8f98", "#c9cdd3"
 INK, INK2, MUTED, GRID = "#0A0A0E", "#52514e", pied_figure.ENCRE_ATTENUEE, "#e1e0d9"   # MUTED : texte seulement
 FS_D = pied_figure.POLICE_MIN      # plus petite police des figures détaillées (720 de large)
 FONT = "system-ui, -apple-system, Segoe UI, sans-serif"
-LICENCES = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · " + PAGE_URL, "en": "Compiled by Stéphane Lalut, CC BY 4.0 · " + PAGE_URL_EN}
-LICENCES_M = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com",
-              "en": "Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"}
+# 13/12/2026 (contrôle des figures C1, P3-3) : « CC BY 4.0 · adresse » soudé par des insécables, pour que la ligne ne
+# commence jamais par « · » (pied téléphone, et pied anglais du bureau, à l'adresse longue) ; pied_figure.lire() rend
+# l'espace après « · », la licence relue reste égale à celle-ci.
+LICENCES = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · " + PAGE_URL,
+            "en": "Compiled by Stéphane Lalut, CC BY 4.0 · " + PAGE_URL_EN}
+LICENCES_M = {"fr": "Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com",
+              "en": "Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com"}
 LANG = "fr"
 WM, FS_MIN = 300, 13.5
 
@@ -916,7 +1211,7 @@ T = {
     "fr": {"src1": "Arrêté du 8 avril 2013, art. 1 ; code de l'éducation, art. L632-2 ; loi n° 2022-1616, art. 37 ; Constitution, art. 6 (Légifrance)",
            "note1": "Durées minimales, sans redoublement, interruption ni passerelle, pour les étudiants entrés en internat à partir de la rentrée 2023. Comparaison d'échelle seulement : ni l'effet d'une politique, ni la date de ses premiers effets. Des effets sur les soins restent possibles avant le diplôme : dès le deuxième cycle, les étudiants participent à l'activité hospitalière et ambulatoire, sous la responsabilité de médecins, mais cette participation ne prouve pas, à elle seule, une amélioration de l'accès aux\u00a0soins.",
            "src2": "DREES, Dossier n° 76 (2021), graphique 8, source ONDPS (1972-2020) ; ONDPS, bilan 2021-2025 (admis)",
-           "note2": "Admissions en deuxième année du premier cycle, ou directement en troisième pour certaines passerelles. Jusqu'en 2020, places pourvues du numerus clausus, élargi aux passerelles et aux droits au remords à partir de 2010-2011 ; depuis 2021, admis. Chaque barre à l'année publiée par la source, sans décalage.",
+           "note2": "Admissions en deuxième année du premier cycle, ou directement en troisième pour certaines passerelles. Jusqu'en 2020, places pourvues du numerus clausus, élargi au numerus clausus complémentaire, aux passerelles et aux droits au remords à partir de 2011 (en partie dès 2010) ; depuis 2021, admis. Chaque barre à l'année publiée par la source, sans\u00a0décalage.",
            "t1": "Former un médecin généraliste,\u00a0et la durée d'un\u00a0mandat\u00a0présidentiel",
            "s1": "en années, durées minimales écrites dans les textes en vigueur",
            "d1": "Deux barres de même échelle. En haut, le cursus de médecine générale : {a} ans de premier cycle, {b} ans de "
@@ -935,11 +1230,35 @@ T = {
            "d2": "Barres annuelles des étudiants admis en deuxième année du premier cycle : {places_1972} places pourvues en "
                  "1972, minimum de {places_min} en {an_min}, {places_2020} en 2020 ; puis de {min_admis} à {max_admis} admis par "
                  "an de 2021 à 2025 ({admis_2025} en 2025).",
-           "r1": "2010-2011 : passerelles incluses", "r2": "2021 : fin du numerus clausus", "annot": "%s : %s"},
+           # 13/12/2026 (contrôle C2) : « 2010-2011 » se lisait comme une année universitaire ; la source date deux temps
+           "r1": "2010 et 2011 : champ élargi", "r2": "2021 : fin du numerus clausus", "annot": "%s : %s",
+           # clé des deux teintes de barres (contrôle C2, P2) : deux mesures, non une valeur provisoire
+           "cle_dd76": "places pourvues (DREES)", "cle_ondps": "admis (ONDPS)",
+           # 13/12/2026 (relecture R1, § 7 point 5) : généralistes actifs, DREES RPPS. Le verbe du titre est au passé
+           # composé et gardé par R2 (2026 <= 2012) ; le présent « n'augmente pas » se lirait comme une tendance en
+           # cours, quand l'effectif remonte de 2024 à 2026.
+           "t3": "Les généralistes actifs, 2012-2026 : un effectif qui n'a pas augmenté",
+           "s3": "indice 100 au 1er janvier 2012 ; médecins actifs inscrits au RPPS",
+           "src3": "DREES, démographie des professionnels de santé, RPPS (publication du 2 juillet 2026)",
+           # 13/12/2026 (contrôles C1 P3-7 et C2 P2) : 2024 est marqué d'un cercle vide sur les deux courbes, et la note le
+           # dit ; la description ne donne plus le creux de 2024 pour un fait (« bas_rec » quand le minimum tombe sur
+           # l'année reconstituée, « bas » sinon).
+           # 13/12/2026 (contrôle C4, P3) : « 30 septembre » prend son année, celle du « Lisez-moi » de la DREES (« En 2024,
+           # l'extraction a été réalisée au 30 septembre ») ; l'année est le jeton AN_REC, tiré de cette note (garde R1).
+           "note3": "Un effectif présent, non un flux : il dépend des entrées, des départs et des choix de spécialité ; il ne permet pas, à lui seul, d’identifier les causes de son évolution. Cercle vide : effectifs de {an}, reconstitués par la DREES (extraction du répertoire au 30 septembre {an}).",
+           "d3": "Deux courbes en indice, base 100 au 1er janvier 2012, jusqu'au 1er janvier 2026. L'ensemble des médecins "
+                 "actifs passe de {med_2012} à {med_2026} (indice {idx_ens}) ; les généralistes actifs, de {mg_2012} à "
+                 "{mg_2026} (indice {idx_mg}){bas}.",
+           "bas": ", après un point bas de {mg_min} en {an_min}",
+           "bas_rec": " ; leur valeur la plus basse, {mg_min} en {an_min}, est celle d'une année que la DREES a reconstituée, "
+                      "marquée d'un cercle vide",
+           "rec_lab": "{} : reconstitué",
+           "ens": "Tous les médecins actifs", "gen": "Généralistes actifs", "fin3": "{} ; indice {}",
+           "leg_m": "{nom} : {v0} en {a0}, {v1} en {a1} (indice\u00a0{i1})", "indice": "indice"},
     "en": {"src1": "Order of 8 April 2013, art. 1; Education Code, art. L632-2; Law no. 2022-1616, art. 37; Constitution, art. 6",
            "note1": "Minimum durations, with no repeated year, interruption or alternative-entry route, for students who entered residency from the 2023 academic year onwards. Comparison of scale only: neither the effect of a policy nor the date of its first effects. Effects on care remain possible before graduation: from the second cycle onwards, students take part in hospital and outpatient activity, under the responsibility of doctors, but this participation does not by itself establish better access to\u00a0care.",
            "src2": "DREES, Dossier no. 76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)",
-           "note2": "Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes. Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted. Each bar at the year published by the source, no shift.",
+           "note2": "Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes. Until\u00a02020, places filled under the numerus clausus, widened to the supplementary numerus clausus, alternative-entry routes and reorientation entries from 2011 (partly from 2010); since 2021, students admitted. Each bar at the year published by the source, no shift.",
            "t1": "Training a general practitioner in France, and the length of a\u00a0presidential\u00a0term",
            "s1": "in years, minimum durations set by the rules in force",
            "d1": "Two bars on the same scale. Above, the general practice curriculum: {a} years of first cycle, {b} years of second "
@@ -958,7 +1277,22 @@ T = {
            "d2": "Annual bars of students admitted to the second year of the first cycle: {places_1972} places filled in 1972, a "
                  "minimum of {places_min} in {an_min}, {places_2020} in 2020; then from {min_admis} to {max_admis} admissions a "
                  "year from 2021 to 2025 ({admis_2025} in 2025).",
-           "r1": "2010-2011: alternative routes included", "r2": "2021: end of the numerus clausus", "annot": "%s: %s"},
+           "r1": "2010 and 2011: scope widened", "r2": "2021: end of the numerus clausus", "annot": "%s: %s",
+           "cle_dd76": "places filled (DREES)", "cle_ondps": "admitted (ONDPS)",
+           # 13/12/2026 (relecture EN) : « practising » partout, comme dans le corps de la page anglaise
+           "t3": "Practising general practitioners in France, 2012-2026: a headcount that has not increased",
+           "s3": "index 100 on 1 January 2012; practising doctors registered in the RPPS",
+           "src3": "DREES, demography of health professionals, RPPS (published 2 July 2026)",
+           "note3": "A headcount at a given date, not a flow: it depends on entries, departures and choices of specialty; it does not by itself identify the causes of its change. Open circle: {an} headcounts, reconstructed by DREES (register extracted on 30 September {an}).",
+           "d3": "Two index lines, base 100 on 1 January 2012, up to 1 January 2026. All practising doctors go from {med_2012} "
+                 "to {med_2026} (index {idx_ens}); practising general practitioners, from {mg_2012} to {mg_2026} (index "
+                 "{idx_mg}){bas}.",
+           "bas": ", after a low of {mg_min} in {an_min}",
+           "bas_rec": "; their lowest value, {mg_min} in {an_min}, is that of a year reconstructed by DREES, marked with an "
+                      "open circle",
+           "rec_lab": "{}: reconstructed",
+           "ens": "All practising doctors", "gen": "Practising GPs", "fin3": "{}; index {}",
+           "leg_m": "{nom}: {v0} in {a0}, {v1} in {a1} (index\u00a0{i1})", "indice": "index"},
 }
 
 
@@ -1038,6 +1372,12 @@ def fig_admissions(r: dict, A: dict) -> str:
     ya = Y(voisins) - 22
     e.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s"/>' % (X(r["amin"]) + bw / 2, ya + 4, X(r["amin"]) + bw / 2, Y(d[r["amin"]]) - 2, INK2))
     e.append(txt(X(r["amin"]) + bw / 2, ya, (L["annot"] % (r["amin"], A["places_min"])), FS_D, INK, "middle", "600"))
+    # clé des deux teintes (13/12/2026, contrôle C2, P2 : une barre plus claire se lisait comme une valeur provisoire),
+    # dans la zone vide entre les filets de 12 000 et de 9 000, au-dessus des barres d'avant 2010 (toutes < 9 000)
+    for k, (col, lab) in enumerate(((BLEU, L["cle_dd76"]), (BLEU_CLAIR, L["cle_ondps"]))):
+        yk = y0 + 26 + 16 * k
+        e.append('<rect x="%d" y="%.1f" width="10" height="10" fill="%s"/>' % (x0 + 10, yk - 9, col))
+        e.append(txt(x0 + 26, yk, lab, FS_D, INK2))
     return pied(e, H + 2, L["src2"], L["note2"])
 
 
@@ -1138,20 +1478,132 @@ def fig_admissions_m(r, A, svg_d):
         e.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="%s" stroke-dasharray="3 3"/>' % (X(a), TOP + 34, X(a), BAS, INK2))
     for a, anc in ((1972, "start"), (2000, "middle"), (2025, "end")):
         e.append(txt(X(a) + (0 if anc == "start" else bw if anc == "end" else bw / 2), BAS + 18, str(a), FS_MIN, MUTED, anc))
-    e.append(txt(X(1972), Y(d[1972]) - 8, nb(d[1972]), 15, INK, "start", "600", "val"))
+    # « 1972 : 8 588 », sur le modèle de « 2025 : 11 133 » (13/12/2026, contrôle C4, P2) : sans son année, la valeur
+    # flottait au-dessus du plateau 1972-1980, dont la barre de 1977 est plus haute ; calée sur le bord gauche de la
+    # première barre et reliée à elle par un trait au milieu de la barre.
+    xa = X(1972) + bw / 2
+    e.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s"/>' % (xa, Y(d[1972]) - 16, xa, Y(d[1972]) - 1, INK2))
+    lab72 = (L["annot"] % (1972, nb(d[1972]))).replace(" :", " :")
+    e.append(txt(X(1972), Y(d[1972]) - 19, lab72, 15, INK, "start", "600", "val"))
     haut = max(d[a] for a in range(r["amin"] - 4, r["amin"] + 5))   # au-dessus des barres voisines
     e.append(txt(X(r["amin"]) + bw / 2, Y(haut) - 8, nb(d[r["amin"]]), 15, INK, "middle", "600", "val"))
     # « 2025 : 11 133 », relié à la dernière barre par un trait (sinon lu comme la valeur de la première barre claire)
     xb = X(2025) + bw / 2
-    e.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s"/>' % (xb, Y(o[2025]) - 12, xb, Y(o[2025]) - 1, INK2))
+    # libellé remonté de 4 px (13/12/2026, contrôle C2) : sa ligne de base était à 2 px du filet de 12 000
+    e.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="%s"/>' % (xb, Y(o[2025]) - 16, xb, Y(o[2025]) - 1, INK2))
     lab25 = (L["annot"] % (2025, nb(o[2025]))).replace(" :", " :")
-    e.append(txt(X(2025) + bw, Y(o[2025]) - 15, lab25, 15, INK, "end", "600", "val"))
+    e.append(txt(X(2025) + bw, Y(o[2025]) - 19, lab25, 15, INK, "end", "600", "val"))
     y = BAS + 26
-    for ligne in coupe(L["annot"] % (r["amin"], A["places_min"]) + (" (minimum)" if LANG == "fr" else " (lowest)"), 38) + \
-            ["- - " + L["r1"], "- - " + L["r2"]]:
+    for ligne in coupe(L["annot"] % (r["amin"], A["places_min"]) + (" (minimum)" if LANG == "fr" else " (lowest)"), 38):
         y += 19
         e.append(txt(0, y, ligne, FS_MIN, INK2, cls="val"))
+    # pointillés et teintes DESSINÉS devant leur libellé (13/12/2026) : « - - » écrit se lisait comme du texte (relecture
+    # FR, P3) ; la clé des teintes répond au contrôle C2 (P2)
+    for lab in (L["r1"], L["r2"]):
+        y += 19
+        e.append('<line x1="0" y1="%.1f" x2="16" y2="%.1f" stroke="%s" stroke-dasharray="3 3"/>' % (y - 5, y - 5, INK2))
+        e.append(txt(22, y, lab, FS_MIN, INK2, cls="val"))
+    for col, lab in ((BLEU, L["cle_dd76"]), (BLEU_CLAIR, L["cle_ondps"])):
+        y += 19
+        e.append('<rect x="0" y="%.1f" width="14" height="11" fill="%s"/>' % (y - 10, col))
+        e.append(txt(22, y, lab, FS_MIN, INK2))
     return finir_m(e, y + 14, L["src2"], L["note2"])
+
+
+# ------------------------------------------------------------------ généralistes actifs (13/12/2026, relecture R1, § 7 point 5)
+# Deux courbes en indice (base 100 au 1er janvier 2012) : le bleu de la charte pour les généralistes, sujet de la figure ;
+# le gris des marques pour l'ensemble des médecins actifs, terme de comparaison (deux couleurs de données au plus). Le
+# texte d'une série grise prend l'encre atténuée (pied_figure.encre_texte). Valeurs de départ (bloc sous le point commun,
+# zone vide de tracé) et d'arrivée (à droite des derniers points), toutes lues dans r["rpps"].
+def nb1(v) -> str:
+    return en(v, 1) if LANG == "en" else fr(v, 1)
+
+
+def d3(r: dict, L: dict) -> str:
+    R = r["rpps"]
+    a0, a1, am = RPPS_ANS[0], RPPS_ANS[-1], R["an_min_mg"]
+    return L["d3"].format(med_2012=nb(R["ens"][a0]), med_2026=nb(R["ens"][a1]), idx_ens=nb1(R["idx_ens"][a1]),
+                          mg_2012=nb(R["mg"][a0]), mg_2026=nb(R["mg"][a1]), idx_mg=nb1(R["idx_mg"][a1]),
+                          bas=L["bas_rec" if am == AN_REC else "bas"].format(mg_min=nb(R["mg"][am]), an_min=am))
+
+
+def _courbe(pts, couleur, large=2.5) -> str:
+    return '<polyline points="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linejoin="round"/>' % (
+        " ".join("%.1f,%.1f" % p for p in pts), couleur, large)
+
+
+def fig_generalistes(r: dict, A: dict) -> str:
+    R, L = r["rpps"], T[LANG]
+    a0, a1 = RPPS_ANS[0], RPPS_ANS[-1]
+    H = 292
+    x0, x1, yt, yb, lo, hi = 48, 540, 66, 266, 95, 115
+    X = lambda a: x0 + (a - a0) / (a1 - a0) * (x1 - x0)  # noqa: E731
+    Y = lambda v: yb - (v - lo) / (hi - lo) * (yb - yt)  # noqa: E731
+    GT = pied_figure.encre_texte(GRIS)
+    e = cadre(H, "dg", L["t3"], L["s3"], d3(r, L))
+    for v in range(lo, hi + 1, 5):
+        e.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="%s"/>' % (x0, Y(v), x1, Y(v), GRID))
+        e.append(txt(x0 - 8, Y(v) + 4, nb(v), FS_D, MUTED, "end"))
+    for a in range(a0, a1 + 1, 2):
+        e.append(txt(X(a), yb + 19, str(a), FS_D, MUTED, "middle"))
+    for cle, coul in (("idx_ens", GRIS), ("idx_mg", BLEU)):
+        e.append(_courbe([(X(a), Y(R[cle][a])) for a in RPPS_ANS], coul))
+        for a in (a0, a1):
+            e.append('<circle cx="%.1f" cy="%.1f" r="3.5" fill="%s"/>' % (X(a), Y(R[cle][a]), coul))
+        # année reconstituée par la DREES (13/12/2026, contrôles C1 P3-7 et C2 P2) : cercle vide, renvoyé à la note
+        e.append('<circle cx="%.1f" cy="%.1f" r="3.5" fill="#ffffff" stroke="%s" stroke-width="1.8"/>'
+                 % (X(AN_REC), Y(R[cle][AN_REC]), coul))
+    # son nom sous le point des généralistes (zone vide entre la courbe et le filet de l'indice 95)
+    e.append(txt(X(AN_REC), Y(R["idx_mg"][AN_REC]) + 17, L["rec_lab"].format(AN_REC), FS_D, INK2, "middle"))
+    # départ : un bloc sous le point commun (indice 100), dans la zone que les deux tracés laissent vide
+    e.append(txt(x0 + 8, Y(100) + 18, (L["annot"] % (a0, nb(R["ens"][a0]))) + (" médecins actifs," if LANG == "fr" else
+                                                                                 " practising doctors,"), FS_D, GT, weight="600"))
+    e.append(txt(x0 + 8, Y(100) + 32, ("dont %s généralistes actifs" if LANG == "fr" else "including %s practising GPs")
+                 % nb(R["mg"][a0]), FS_D, BLEU, weight="600"))
+    # arrivée : nom de la série et valeur, centrés sur le dernier point
+    for cle, nom, coul in (("ens", L["ens"], GT), ("mg", L["gen"], BLEU)):
+        yv = Y(R["idx_" + cle][a1])
+        e.append(txt(x1 + 8, yv - 3, nom, FS_D, coul, weight="600"))
+        e.append(txt(x1 + 8, yv + 11, L["fin3"].format(nb(R[cle][a1]), nb1(R["idx_" + cle][a1])), FS_D, coul))
+    return pied(e, H + 2, L["src3"], L["note3"].format(an=AN_REC))
+
+
+def fig_generalistes_m(r: dict, A: dict, svg_d: str) -> str:
+    R, L = r["rpps"], T[LANG]
+    a0, a1 = RPPS_ANS[0], RPPS_ANS[-1]
+    GT = pied_figure.encre_texte(GRIS)
+    e, y = tete_m("dgm", L["t3"], desc_de(svg_d))
+    for ligne in coupe(L["s3"], 38):
+        y += 6
+        e.append(txt(0, y + 12, ligne, FS_MIN, INK2))
+        y += 12
+    X0, X1, lo, hi = 34, WM - 6, 95, 115
+    TOP = y + 36
+    BAS = TOP + 160
+    X = lambda a: X0 + (a - a0) / (a1 - a0) * (X1 - X0)  # noqa: E731
+    Y = lambda v: BAS - (v - lo) / (hi - lo) * (BAS - TOP)  # noqa: E731
+    for v in range(lo, hi + 1, 5):
+        e.append('<line x1="%d" y1="%.1f" x2="%d" y2="%.1f" stroke="%s" stroke-width="0.6"/>' % (X0, Y(v), X1, Y(v), GRID))
+        e.append(txt(X0 - 4, Y(v) + 5, nb(v), FS_MIN, MUTED, "end"))
+    for cle, coul in (("idx_ens", GRIS), ("idx_mg", BLEU)):
+        e.append(_courbe([(X(a), Y(R[cle][a])) for a in RPPS_ANS], coul, 2.2))
+        e.append('<circle cx="%.1f" cy="%.1f" r="3" fill="%s"/>' % (X(a1), Y(R[cle][a1]), coul))
+        e.append('<circle cx="%.1f" cy="%.1f" r="3" fill="#ffffff" stroke="%s" stroke-width="1.6"/>'
+                 % (X(AN_REC), Y(R[cle][AN_REC]), coul))   # année reconstituée (note du pied)
+    # indices d'arrivée au-dessus du dernier point (sous le point, la descente de 2024 passerait dessous)
+    for cle, coul in (("idx_ens", GT), ("idx_mg", BLEU)):
+        e.append(txt(X1, Y(R[cle][a1]) - 9, nb1(R[cle][a1]), 15, coul, "end", "600", "val"))
+    for a, anc in ((a0, "start"), ((a0 + a1) // 2 + 1, "middle"), (a1, "end")):
+        e.append(txt(X(a), BAS + 18, str(a), FS_MIN, MUTED, anc))
+    y = BAS + 30
+    for cle, nom, coul in (("ens", L["ens"], GT), ("mg", L["gen"], BLEU)):
+        ligne = L["leg_m"].format(nom=nom, v0=nb(R[cle][a0]), a0=a0, v1=nb(R[cle][a1]), a1=a1, i1=nb1(R["idx_" + cle][a1]))
+        e.append('<line x1="0" y1="%.1f" x2="14" y2="%.1f" stroke="%s" stroke-width="3"/>' % (y + 14, y + 14, coul))
+        for morceau in coupe(ligne, 33):
+            y += 19
+            e.append(txt(20, y, morceau, FS_MIN, coul, cls="val"))
+        y += 8
+    return finir_m(e, y + 10, L["src3"], L["note3"].format(an=AN_REC))
 
 
 NUM = re.compile(r"(?<!\d)\d+(?:[ \u00a0\u202f,]\d{3})*(?:[.,]\d+)?(?!\d|er\b|re\b|e\b|st\b|nd\b|rd\b|th\b)")  # ordinaux exclus
@@ -1182,18 +1634,24 @@ def parite_mobile(figs):
 
 
 MONTRE = {
-    "fr": {"cursus": "Aux règles en vigueur pour les étudiants entrés en internat à partir de la rentrée {an_reforme}, le cursus "
+    "fr": {"cursus": "Selon les règles en vigueur pour les étudiants entrés en internat à partir de la rentrée {an_reforme}, le cursus "
                      "standard de médecine générale dure au moins {duree} ans depuis la première année ({duree_adm} depuis "
                      "l'admission en deuxième année), soit {nfois} la durée d'un mandat présidentiel. Comparaison d'échelle seulement.",
            "admissions": "Les places pourvues en deuxième année du cursus de médecine ont été divisées par {rapport_baisse} entre "
                          "1972 et {an_min} ({places_min} places pourvues), puis sont remontées ; {admis_2021_2025} étudiants ont "
-                         "été admis en deuxième année (ou en troisième par une passerelle) de 2021 à 2025."},
+                         "été admis en deuxième année (ou en troisième par une passerelle) de 2021 à 2025.",
+           "generalistes": "Au 1er janvier 2026, {mg_2026} médecins généralistes étaient actifs, contre {mg_2012} au 1er "
+                           "janvier 2012 ({mg_var_pct} %), alors que l'ensemble des médecins actifs passait de "
+                           "{med_2012} à {med_2026} (+{med_hausse_pct} %)."},
     "en": {"cursus": "Under the rules in force for students who entered residency from the {an_reforme} academic year, the "
                      "standard general practice curriculum in France takes at least {duree} years from the first year ({duree_adm} "
                      "from admission to the second year), {nfois} the length of a presidential term. Comparison of scale only.",
            "admissions": "Places filled in the second year of French medical studies were divided by {rapport_baisse} between "
                          "1972 and {an_min} ({places_min} places filled), then rose again; {admis_2021_2025} students were "
-                         "admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025."},
+                         "admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025.",
+           "generalistes": "On 1 January 2026, {mg_2026} general practitioners were practising in France, against {mg_2012} "
+                           "on 1 January 2012 ({mg_var_pct}%), while all practising doctors went from {med_2012} to {med_2026} "
+                           "(+{med_hausse_pct}%)."},
 }
 
 
@@ -1201,7 +1659,7 @@ def fiches(figs: dict, A: dict, A_en: dict) -> dict:
     res = {}
     for lang, suf, AA in (("fr", "", A), ("en", "-en", A_en)):
         out = []
-        for ident in ("cursus", "admissions"):
+        for ident in ("cursus", "admissions", "generalistes"):
             fichier = "delais-" + ident + suf
             svg = figs[fichier + ".svg"]
             titre = html.unescape(re.search(r"<title[^>]*>(.*?)</title>", svg).group(1))
@@ -1223,9 +1681,20 @@ def csv_texte(r: dict) -> str:
     for a, v in sorted(r["ondps"]["admis_medecine"].items()):
         w.writerow(["admis_medecine", a, v, "étudiants", "ONDPS, bilan 2021-2025, figure 1"])
     w.writerow(["medecins_actifs_diplome_etranger", 2012, r["etr12"], "médecins", "DREES RPPS, 1er janvier"])
-    w.writerow(["medecins_actifs_ensemble", 2012, r["tot12"], "médecins", "DREES RPPS, 1er janvier"])
     w.writerow(["medecins_actifs_diplome_etranger", 2026, r["etr26"], "médecins", "DREES RPPS, 1er janvier"])
-    w.writerow(["medecins_actifs_ensemble", 2026, r["tot26"], "médecins", "DREES RPPS, 1er janvier"])
+    # 13/12/2026 : toutes les années 2012-2026, ensemble et médecine générale (2024 reconstitué par la DREES)
+    for k, lib in (("ens", "medecins_actifs_ensemble"), ("mg", "medecins_actifs_medecine_generale")):
+        for a in RPPS_ANS:
+            w.writerow([lib, a, r["rpps"][k][a], "médecins", "DREES RPPS, 1er janvier" + (" (reconstitué)" if a == AN_REC else "")])
+    src_cc = "Cour des comptes, Le troisième cycle des études de médecine (juillet 2026), tableau n° 10"
+    for a in (2017, 2025):
+        ouv, pourv = r["cc"]["tab"]["mg"][a]
+        w.writerow(["postes_internat_medecine_generale_ouverts_cour_des_comptes", a, ouv, "postes", src_cc])
+        w.writerow(["postes_internat_medecine_generale_pourvus_cour_des_comptes", a, pourv, "postes", src_cc])
+    w.writerow(["objectif_national_medecine_seuil_minimal", "2026-2030", ARRETES_ONP["2026"]["min"], "professionnels à former",
+                "arrêté du 16 octobre 2026, art. 2"])
+    w.writerow(["objectif_national_medecine_par_an", "2026-2030", r["obj"]["par_an"], "professionnels à former par an",
+                "arrêté du 16 octobre 2026, annexe I (seuil minimal / 5)"])
     for an, P in sorted(r["postes"].items()):
         src = POSTES[an][3] if an in POSTES else P["_ref"]
         univ = POSTES[an][4] if an in POSTES else P["_univ"]
@@ -1237,6 +1706,22 @@ def csv_texte(r: dict) -> str:
                  ("rapport_cursus_mandat", r["nmax"])):
         w.writerow([k, "", v, "", "texte en vigueur (Légifrance)"])
     return buf.getvalue()
+
+
+def tableaux(r: dict, lang: str) -> dict:
+    """Valeurs de la figure des généralistes, en tableau (13/12/2026) : chaînes déjà formatées, aucune valeur saisie.
+    Servi par un shortcode de page qui lit le bloc `tableaux` (ou `tableaux_en`) de data/promesses_delais.json."""
+    R = r["rpps"]
+    n = fr if lang == "fr" else en
+    if lang == "fr":
+        ent = ["Au 1er janvier", "Médecins actifs", "Indice (2012 = 100)", "Généralistes actifs", "Indice (2012 = 100)"]
+        rec = "%d (reconstitué par la DREES)"
+    else:
+        ent = ["On 1 January", "Practising doctors", "Index (2012 = 100)", "Practising GPs", "Index (2012 = 100)"]
+        rec = "%d (reconstructed by DREES)"
+    lignes = [[(rec % a) if a == AN_REC else str(a), n(R["ens"][a]), n(R["idx_ens"][a], 1), n(R["mg"][a]),
+               n(R["idx_mg"][a], 1)] for a in RPPS_ANS]
+    return {"generalistes": {"entetes": ent, "lignes": lignes}}
 
 
 # ------------------------------------------------------------------ autotest
@@ -1290,6 +1775,34 @@ def _texte(src, avant, apres):
     return f
 
 
+def _cc_mot(avant, apres):
+    """Remplace un mot (unique) de la page du tableau n° 10 de la Cour des comptes."""
+    def f(m):
+        i = [k for k, w in enumerate(m["cc_mots"]) if w[4] == avant]
+        if len(i) != 1:
+            raise Arret("autotest : mot %r trouve %d fois page %d de la Cour des comptes" % (avant, len(i), CC_PAGE_T10))
+        m["cc_mots"][i[0]] = m["cc_mots"][i[0]][:4] + (apres,)
+    return f
+
+
+def _rpps(specialite, an, v):
+    """Remplace un effectif national de l'extrait RPPS (lieu du diplôme : ensemble)."""
+    def f(m):
+        h = m["rpps"][0]
+        for row in m["rpps"][1:]:
+            if row[1] == "00-Ensemble" and row[2] == specialite:
+                row[h.index("effectif_%d" % an)] = v
+                return
+        raise Arret("autotest : ligne RPPS %s introuvable" % specialite)
+    return f
+
+
+def _onp(**k):
+    def f(m):
+        m["onp"]["2026"].update(k)
+    return f
+
+
 MUTATIONS = [  # (nom, mutation, garde qui DOIT arrêter)
     ("« quatre années » altere (rapport non entier)", _texte("L632-2", "d'une durée de quatre années", "d'une durée de trois années"), "D3"),
     ("admis 2023 altere", _ondps("2023", 10982, "admis_medecine"), "D6"),
@@ -1328,6 +1841,32 @@ MUTATIONS = [  # (nom, mutation, garde qui DOIT arrêter)
      _page("fr", "Un interne de médecine générale obtient son diplôme au plus tôt {del.pg_internat} ans après son entrée en internat."), "Q2"),
     ("duree de l'internat sans la cohorte de la reforme (EN)",
      _page("en", "A general-practice resident obtains the diploma at the earliest {del.pg_internat} years after entering residency."), "Q2"),
+    # 13/12/2026 (relecture R1 du lot promesses-d, § 7) : une mutation par garde nouvelle, chacune sur SA garde
+    ("PDF de la Cour des comptes altere (empreinte)", lambda m: m["textes"]["cc"].__setitem__("sha", "0" * 64), "CC0"),
+    ("Cour : postes ouverts 2025 de medecine generale != arrete relu (3 593 -> 3 594)", _cc_mot("593", "594"), "CC2"),
+    ("citation des postes vacants alteree (43 -> 44)", _texte("cc", "(43 postes en 2025", "(44 postes en 2025"), "CC1"),
+    ("Cour, tableau n° 7 : postes des anciennes epreuves 2024 alteres dans la note (692 -> 693)",
+     _texte("cc", "(692 postes ouverts", "(693 postes ouverts"), "CC4"),
+    ("Cour, tableau n° 7 : nouvelles epreuves 2024 != arrete relu (note et tableau releves ensemble, 7 974 -> 7 975)",
+     lambda m: (_texte("cc", "(7 974 postes ouverts", "(7 975 postes ouverts")(m),
+                _texte("cc", "9 485 8 666 8 919", "9 485 8 667 8 919")(m)), "CC5"),
+    ("postes des anciennes epreuves appeles pourvus",
+     _page("fr", "En 2024, {del.cc_ouv_anc_2024} postes des anciennes épreuves ont été pourvus."), "Q2"),
+    ("citation de la Cour alteree (surnombre : bas -> haut de classement)",
+     _texte("cc", "y compris ceux en bas de classement", "y compris ceux en haut de classement"), "D1 bis"),
+    ("« moins de 1 % » de postes vacants ecrit en clair",
+     _page("fr", "En 2025, moins de 1&nbsp;% des postes de médecine générale sont restés non pourvus."), "CC3"),
+    ("postes ouverts de la Cour appeles pourvus", _page("fr", "En 2025, {del.cc_ouv_2025} postes de médecine générale ont été pourvus."), "Q2"),
+    ("effectif RPPS absent (generalistes 2019)", _rpps("1-Médecine générale", 2019, ""), "R1"),
+    ("note du Lisez-moi sur 2024 retiree de l'extrait", lambda m: m.__setitem__("rpps_note", ""), "R1"),
+    ("generalistes actifs 2026 au-dessus de 2012", _rpps("1-Médecine générale", 2026, "101500"), "R2"),
+    ("ensemble des medecins actifs sans hausse (2026 = 2012)", _rpps("0-Ensemble", 2026, "215930"), "R3"),
+    ("seuil 2026-2030 non divisible par cinq", _onp(min=61231), "O1"),
+    ("objectif par an sous les admis de 2025", _onp(min=50000, annualise=10000), "O2"),
+    ("part de la medecine generale 2025-2026 au-dessus de 2024-2025 (CHU et total releves ensemble)",
+     _poste("2025", "mg", 20, total_aussi=True), "P7"),
+    ("intitule de l'annexe II (CESP) altere dans l'arrete de 2026",
+     _texte("postes_2026", "AYANT SIGNÉ UN CONTRAT D'ENGAGEMENT DE SERVICE PUBLIC", "AYANT SIGNÉ UN CONTRAT"), "P8"),
 ]
 
 
@@ -1378,6 +1917,8 @@ def _main() -> int:
         figs["delais-admissions%s.svg" % suf] = fig_admissions(r, AA)
         figs["delais-cursus%s-m.svg" % suf] = fig_cursus_m(r, AA, figs["delais-cursus%s.svg" % suf])
         figs["delais-admissions%s-m.svg" % suf] = fig_admissions_m(r, AA, figs["delais-admissions%s.svg" % suf])
+        figs["delais-generalistes%s.svg" % suf] = fig_generalistes(r, AA)
+        figs["delais-generalistes%s-m.svg" % suf] = fig_generalistes_m(r, AA, figs["delais-generalistes%s.svg" % suf])
     LANG = "fr"
     nv = parite_mobile(figs)
     try:  # témoin positif de la parité (organe commun, 06/11/2026)
@@ -1386,7 +1927,7 @@ def _main() -> int:
         raise Arret(str(e))
     fi = fiches(figs, A, A_en)
     n = prose({"fiches " + l: "\n".join(f["titre"] + "\n" + f["montre"] for f in v) for l, v in fi.items()}, r["an_reforme"], S.get("passee", False),
-              preuve_debut(S))
+              preuve_debut(S), moins_1_faux(r))
     g.append("parite des %d figures telephone (%d valeurs dessinees) ; Q1-Q2 sur les fiches Reutiliser"
              % (len([k for k in figs if k.endswith("-m.svg")]), nv))
     if "--check" in sys.argv[1:]:
@@ -1398,8 +1939,11 @@ def _main() -> int:
     csvt = csv_texte(r)
     T_ = S["textes"]
     payload = {
-        "releve_le": "2026-11-06",
-        "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Légifrance (DILA), DREES, ONDPS, Bulletin officiel santé",
+        # 13/12/2026 : données nouvelles (Cour des comptes, généralistes actifs 2012-2026, objectif par an) : le relevé
+        # avance avec elles (règle « releve_le ne bouge qu'avec une donnée », CLAUDE.md du site)
+        "releve_le": "2026-12-13",
+        "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Légifrance (DILA), DREES, ONDPS, Bulletin officiel santé, "
+                    "Cour des comptes",
         "meta": {"page": "https://" + PAGE_URL, "protocole": "fiches de preuve v2, volet Délais, E1 à E3 ; refonte du 12/10/2026",
                  "textes": {k: {"id": v["id"], "sha256": v["sha"]} for k, v in T_.items()},
                  "definitions": {
@@ -1430,18 +1974,48 @@ def _main() -> int:
                                                 "postes pourvus ; lus par position dans les extraits du JO authentifiés, "
                                                 "somme des 28 CHU égale au total publié",
                      "debut_consolidation": "date PRÉVUE par l'instruction du 21 mai 2026 (document non opposable), non "
-                                            "constatée au relevé"},
+                                            "constatée au relevé",
+                     # 13/12/2026
+                     "postes_pourvus_cour_des_comptes": "postes d'internat de médecine générale ouverts, et pourvus à "
+                                                        "l'issue de la procédure d'affectation, en 2017 et en 2025 : Cour des "
+                                                        "comptes, tableau n° 10, p. 65, « d'après les arrêtés d'ouverture et "
+                                                        "données ONDPS », lu par position ; postes ouverts de 2025 égaux à "
+                                                        "ceux de l'arrêté du 30 juillet 2025, annexes I et II (CESP "
+                                                        "compris) ; un poste vacant est un poste ouvert non choisi, et la "
+                                                        "procédure ouvre à dessein plus de postes que de candidats (p. 62)",
+                     "generalistes_actifs": "médecins enregistrés à l'Ordre, actifs au 1er janvier, de spécialité agrégée "
+                                            "« 1-Médecine générale » (DREES, RPPS, onglet « Effectifs par lieu diplome », "
+                                            "ligne nationale) : un effectif présent, non un flux ; 2024 reconstitué par la "
+                                            "DREES (extraction au 30 septembre " + str(AN_REC) + ") ; indice = effectif / effectif de 2012 × 100",
+                     "objectif_par_an": "seuil minimal de l'objectif national pluriannuel 2026-2030 pour la médecine "
+                                        "(arrêté du 16 octobre 2026) divisé par les cinq années de la période ; l'annexe I "
+                                        "de l'arrêté imprime la même valeur annualisée ; un nombre de professionnels à "
+                                        "former, comparé aux étudiants admis en 2025 (ONDPS)",
+                     "part_medecine_generale": "postes de médecine générale / postes de toutes spécialités, annexes I et II "
+                                               "des arrêtés (2023-2024 : arrêté du 31 juillet 2023 modifié)"},
                  "ecart_documente": {"2016-2020": "la somme des valeurs DREES dépasse de %d le total imprimé par l'ONDPS ; "
                                                   "non expliqué (la valeur 2020 de la DREES porte un astérisque sans légende "
                                                   "trouvée) ; publié, non corrigé" % r["ecarts"]["2016-2020"]}},
         "gardes": g,
-        "calcul": {k: v for k, v in r.items() if k not in ("dd76", "ondps", "lois631", "versions631", "postes")},
+        "calcul": dict({k: v for k, v in r.items() if k not in ("dd76", "ondps", "lois631", "versions631", "postes", "cc",
+                                                                   "rpps", "obj")},
+                       cc_vacants=r["cc"]["vac"], cc_part_vacants_mg=(r["cc"]["part_mg_2017"], r["cc"]["part_mg_2025"]),
+                       cc_part_non_pourvus_toutes_2025=r["cc"]["part_np_tot_2025"], objectif_par_an=r["obj"],
+                       cc_postes_anciennes_epreuves_2024={"ouverts": r["cc"]["anc_2024"][0], "pourvus": r["cc"]["anc_2024"][1]},
+                       generalistes_variation_pct=r["rpps"]["var_mg"], medecins_hausse_pct=r["rpps"]["hausse_ens"]),
         "series": {"places_pourvues": r["dd76"], "admis_2021_2025": r["ondps"]["admis_medecine"],
                    "postes_internat_ouverts": {(POSTES[a][4] if a in POSTES else P["_univ"]): {k: v for k, v in P.items()
                                                                                      if k != "part" and not k.startswith("_")}
-                                               for a, P in sorted(r["postes"].items())}},
+                                               for a, P in sorted(r["postes"].items())},
+                   "medecins_actifs_rpps": {"ensemble": r["rpps"]["ens"], "medecine_generale": r["rpps"]["mg"]},
+                   "postes_medecine_generale_cour_des_comptes": {
+                       str(a): {"ouverts": v[0], "pourvus": v[1]} for a, v in sorted(r["cc"]["tab"]["mg"].items())},
+                   "postes_toutes_specialites_cour_des_comptes": {
+                       str(a): {"ouverts": v[0], "pourvus": v[1]} for a, v in sorted(r["cc"]["tab"]["tot"].items())}},
         "affichage": A,
         "affichage_en": A_en,
+        "tableaux": tableaux(r, "fr"),
+        "tableaux_en": tableaux(r, "en"),
     }
     txt_json = json.dumps(payload, ensure_ascii=False, indent=1, default=str)
     if (OUT_DATA.exists() and OUT_DATA.read_text(encoding="utf-8") == txt_json and OUT_CSV.exists()

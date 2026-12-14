@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 756" role="img" font-variant-numeric="tabular-nums" aria-labelledby="dam-t dam-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 828" role="img" font-variant-numeric="tabular-nums" aria-labelledby="dam-t dam-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <title id="dam-t">Students admitted into the medical curriculum in France, 1972-2025</title><desc id="dam-d">Annual bars of students admitted to the second year of the first cycle: 8,588 places filled in 1972, a minimum of 3,500 in 1993, 9,361 in 2020; then from 10,806 to 11,310 admissions a year from 2021 to 2025 (11,133 in 2025).</desc>
-<rect width="300" height="756" fill="#ffffff"/>
+<rect width="300" height="828" fill="#ffffff"/>
 <text x="0.0" y="20.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">Students admitted into the</text>
 <text x="0.0" y="42.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">medical curriculum in France,</text>
 <text x="0.0" y="64.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">1972-2025</text>
@@ -73,27 +73,36 @@
 <text x="50.0" y="400.0" font-size="13.5" fill="#6f6c66" text-anchor="start">1972</text>
 <text x="180.9" y="400.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">2000</text>
 <text x="298.0" y="400.0" font-size="13.5" fill="#6f6c66" text-anchor="end">2025</text>
-<text class="val" x="50.0" y="245.2" font-size="15" fill="#0A0A0E" text-anchor="start" font-weight="600">8,588</text>
+<line x1="52.3" y1="237.2" x2="52.3" y2="252.2" stroke="#52514e"/>
+<text class="val" x="50.0" y="234.2" font-size="15" fill="#0A0A0E" text-anchor="start" font-weight="600">1972: 8,588</text>
 <text class="val" x="148.7" y="312.5" font-size="15" fill="#0A0A0E" text-anchor="middle" font-weight="600">3,500</text>
-<line x1="295.7" y1="203.0" x2="295.7" y2="214.0" stroke="#52514e"/>
-<text class="val" x="298.0" y="200.0" font-size="15" fill="#0A0A0E" text-anchor="end" font-weight="600">2025: 11,133</text>
+<line x1="295.7" y1="199.0" x2="295.7" y2="214.0" stroke="#52514e"/>
+<text class="val" x="298.0" y="196.0" font-size="15" fill="#0A0A0E" text-anchor="end" font-weight="600">2025: 11,133</text>
 <text class="val" x="0.0" y="427.0" font-size="13.5" fill="#52514e" text-anchor="start">1993: 3,500 (lowest)</text>
-<text class="val" x="0.0" y="446.0" font-size="13.5" fill="#52514e" text-anchor="start">- - 2010-2011: alternative routes included</text>
-<text class="val" x="0.0" y="465.0" font-size="13.5" fill="#52514e" text-anchor="start">- - 2021: end of the numerus clausus</text>
-<line x1="0" y1="479.0" x2="300" y2="479.0" stroke="#e1e0d9"/>
-<text class="pied-source" x="0.0" y="500.0" font-size="13.5" fill="#52514e" text-anchor="start">DREES, Dossier no. 76 (2021), chart 8,</text>
-<text class="pied-source" x="0.0" y="517.0" font-size="13.5" fill="#52514e" text-anchor="start">source ONDPS (1972-2020); ONDPS,</text>
-<text class="pied-source" x="0.0" y="534.0" font-size="13.5" fill="#52514e" text-anchor="start">2021-2025 report (admissions)</text>
-<text class="pied-note" x="0.0" y="555.0" font-size="13.5" fill="#52514e" text-anchor="start">Admissions to the second year of the</text>
-<text class="pied-note" x="0.0" y="572.0" font-size="13.5" fill="#52514e" text-anchor="start">first cycle, or directly to the third</text>
-<text class="pied-note" x="0.0" y="589.0" font-size="13.5" fill="#52514e" text-anchor="start">for some alternative-entry routes.</text>
-<text class="pied-note" x="0.0" y="606.0" font-size="13.5" fill="#52514e" text-anchor="start">Until 2020, places filled under the</text>
-<text class="pied-note" x="0.0" y="623.0" font-size="13.5" fill="#52514e" text-anchor="start">numerus clausus, widened to</text>
-<text class="pied-note" x="0.0" y="640.0" font-size="13.5" fill="#52514e" text-anchor="start">alternative-entry routes and</text>
-<text class="pied-note" x="0.0" y="657.0" font-size="13.5" fill="#52514e" text-anchor="start">reorientation entries from 2010-2011;</text>
-<text class="pied-note" x="0.0" y="674.0" font-size="13.5" fill="#52514e" text-anchor="start">since 2021, students admitted. Each</text>
-<text class="pied-note" x="0.0" y="691.0" font-size="13.5" fill="#52514e" text-anchor="start">bar at the year published by the</text>
-<text class="pied-note" x="0.0" y="708.0" font-size="13.5" fill="#52514e" text-anchor="start">source, no shift.</text>
-<text class="pied-licence" x="0.0" y="729.0" font-size="13.5" fill="#6f6c66" text-anchor="start">Compiled by Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0.0" y="746.0" font-size="13.5" fill="#6f6c66" text-anchor="start">· stephane-lalut.com</text>
+<line x1="0" y1="441.0" x2="16" y2="441.0" stroke="#52514e" stroke-dasharray="3 3"/>
+<text class="val" x="22.0" y="446.0" font-size="13.5" fill="#52514e" text-anchor="start">2010 and 2011: scope widened</text>
+<line x1="0" y1="460.0" x2="16" y2="460.0" stroke="#52514e" stroke-dasharray="3 3"/>
+<text class="val" x="22.0" y="465.0" font-size="13.5" fill="#52514e" text-anchor="start">2021: end of the numerus clausus</text>
+<rect x="0" y="474.0" width="14" height="11" fill="#184f95"/>
+<text x="22.0" y="484.0" font-size="13.5" fill="#52514e" text-anchor="start">places filled (DREES)</text>
+<rect x="0" y="493.0" width="14" height="11" fill="#7fa3cf"/>
+<text x="22.0" y="503.0" font-size="13.5" fill="#52514e" text-anchor="start">admitted (ONDPS)</text>
+<line x1="0" y1="517.0" x2="300" y2="517.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0.0" y="538.0" font-size="13.5" fill="#52514e" text-anchor="start">DREES, Dossier no. 76 (2021), chart 8,</text>
+<text class="pied-source" x="0.0" y="555.0" font-size="13.5" fill="#52514e" text-anchor="start">source ONDPS (1972-2020); ONDPS,</text>
+<text class="pied-source" x="0.0" y="572.0" font-size="13.5" fill="#52514e" text-anchor="start">2021-2025 report (admissions)</text>
+<text class="pied-note" x="0.0" y="593.0" font-size="13.5" fill="#52514e" text-anchor="start">Admissions to the second year of the</text>
+<text class="pied-note" x="0.0" y="610.0" font-size="13.5" fill="#52514e" text-anchor="start">first cycle, or directly to the third</text>
+<text class="pied-note" x="0.0" y="627.0" font-size="13.5" fill="#52514e" text-anchor="start">for some alternative-entry routes.</text>
+<text class="pied-note" x="0.0" y="644.0" font-size="13.5" fill="#52514e" text-anchor="start">Until 2020, places filled under the</text>
+<text class="pied-note" x="0.0" y="661.0" font-size="13.5" fill="#52514e" text-anchor="start">numerus clausus, widened to the</text>
+<text class="pied-note" x="0.0" y="678.0" font-size="13.5" fill="#52514e" text-anchor="start">supplementary numerus clausus,</text>
+<text class="pied-note" x="0.0" y="695.0" font-size="13.5" fill="#52514e" text-anchor="start">alternative-entry routes and</text>
+<text class="pied-note" x="0.0" y="712.0" font-size="13.5" fill="#52514e" text-anchor="start">reorientation entries from 2011</text>
+<text class="pied-note" x="0.0" y="729.0" font-size="13.5" fill="#52514e" text-anchor="start">(partly from 2010); since 2021,</text>
+<text class="pied-note" x="0.0" y="746.0" font-size="13.5" fill="#52514e" text-anchor="start">students admitted. Each bar at the</text>
+<text class="pied-note" x="0.0" y="763.0" font-size="13.5" fill="#52514e" text-anchor="start">year published by the source, no</text>
+<text class="pied-note" x="0.0" y="780.0" font-size="13.5" fill="#52514e" text-anchor="start">shift.</text>
+<text class="pied-licence" x="0.0" y="801.0" font-size="13.5" fill="#6f6c66" text-anchor="start">Compiled by Stéphane Lalut,</text>
+<text class="pied-licence" x="0.0" y="818.0" font-size="13.5" fill="#6f6c66" text-anchor="start">CC BY 4.0 · stephane-lalut.com</text>
 </svg>

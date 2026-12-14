@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 731" role="img" font-variant-numeric="tabular-nums" aria-labelledby="dgm-t dgm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="dgm-t">Les généralistes actifs, 2012-2026 : un effectif qui n&#x27;a pas augmenté</title><desc id="dgm-d">Deux courbes en indice, base 100 au 1er janvier 2012, jusqu&#x27;au 1er janvier 2026. L&#x27;ensemble des médecins actifs passe de 215 930 à 242 185 (indice 112,2) ; les généralistes actifs, de 101 435 à 100 974 (indice 99,5) ; leur valeur la plus basse, 99 009 en 2024, est celle d&#x27;une année que la DREES a reconstituée, marquée d&#x27;un cercle vide.</desc>
+<rect width="300" height="731" fill="#ffffff"/>
+<text x="0.0" y="20.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">Les généralistes actifs,</text>
+<text x="0.0" y="42.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">2012-2026 : un effectif qui</text>
+<text x="0.0" y="64.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">n&#x27;a pas augmenté</text>
+<text x="0.0" y="104.0" font-size="13.5" fill="#52514e" text-anchor="start">indice 100 au 1er janvier 2012 ;</text>
+<text x="0.0" y="122.0" font-size="13.5" fill="#52514e" text-anchor="start">médecins actifs inscrits au RPPS</text>
+<line x1="34" y1="318.0" x2="294" y2="318.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="323.0" font-size="13.5" fill="#6f6c66" text-anchor="end">95</text>
+<line x1="34" y1="278.0" x2="294" y2="278.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="283.0" font-size="13.5" fill="#6f6c66" text-anchor="end">100</text>
+<line x1="34" y1="238.0" x2="294" y2="238.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="243.0" font-size="13.5" fill="#6f6c66" text-anchor="end">105</text>
+<line x1="34" y1="198.0" x2="294" y2="198.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="203.0" font-size="13.5" fill="#6f6c66" text-anchor="end">110</text>
+<line x1="34" y1="158.0" x2="294" y2="158.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="163.0" font-size="13.5" fill="#6f6c66" text-anchor="end">115</text>
+<polyline points="34.0,278.0 52.6,271.8 71.1,264.5 89.7,259.2 108.3,253.8 126.9,249.1 145.4,244.2 164.0,244.2 182.6,235.9 201.1,233.5 219.7,230.1 238.3,225.3 256.9,213.2 275.4,199.1 294.0,180.7" fill="none" stroke="#8a8f98" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="294.0" cy="180.7" r="3" fill="#8a8f98"/>
+<circle cx="256.9" cy="213.2" r="3" fill="#ffffff" stroke="#8a8f98" stroke-width="1.6"/>
+<polyline points="34.0,278.0 52.6,278.4 71.1,274.3 89.7,274.1 108.3,275.1 126.9,275.5 145.4,274.0 164.0,278.4 182.6,278.6 201.1,284.4 219.7,289.8 238.3,293.6 256.9,297.1 275.4,289.2 294.0,281.6" fill="none" stroke="#184f95" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="294.0" cy="281.6" r="3" fill="#184f95"/>
+<circle cx="256.9" cy="297.1" r="3" fill="#ffffff" stroke="#184f95" stroke-width="1.6"/>
+<text class="val" x="294.0" y="171.7" font-size="15" fill="#6f6c66" text-anchor="end" font-weight="600">112,2</text>
+<text class="val" x="294.0" y="272.6" font-size="15" fill="#184f95" text-anchor="end" font-weight="600">99,5</text>
+<text x="34.0" y="336.0" font-size="13.5" fill="#6f6c66" text-anchor="start">2012</text>
+<text x="182.6" y="336.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">2020</text>
+<text x="294.0" y="336.0" font-size="13.5" fill="#6f6c66" text-anchor="end">2026</text>
+<line x1="0" y1="362.0" x2="14" y2="362.0" stroke="#6f6c66" stroke-width="3"/>
+<text class="val" x="20.0" y="367.0" font-size="13.5" fill="#6f6c66" text-anchor="start">Tous les médecins actifs :</text>
+<text class="val" x="20.0" y="386.0" font-size="13.5" fill="#6f6c66" text-anchor="start">215 930 en 2012, 242 185 en 2026</text>
+<text class="val" x="20.0" y="405.0" font-size="13.5" fill="#6f6c66" text-anchor="start">(indice 112,2)</text>
+<line x1="0" y1="427.0" x2="14" y2="427.0" stroke="#184f95" stroke-width="3"/>
+<text class="val" x="20.0" y="432.0" font-size="13.5" fill="#184f95" text-anchor="start">Généralistes actifs : 101 435 en</text>
+<text class="val" x="20.0" y="451.0" font-size="13.5" fill="#184f95" text-anchor="start">2012, 100 974 en 2026</text>
+<text class="val" x="20.0" y="470.0" font-size="13.5" fill="#184f95" text-anchor="start">(indice 99,5)</text>
+<line x1="0" y1="488.0" x2="300" y2="488.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0.0" y="509.0" font-size="13.5" fill="#52514e" text-anchor="start">DREES, démographie des professionnels</text>
+<text class="pied-source" x="0.0" y="526.0" font-size="13.5" fill="#52514e" text-anchor="start">de santé, RPPS (publication du</text>
+<text class="pied-source" x="0.0" y="543.0" font-size="13.5" fill="#52514e" text-anchor="start">2 juillet 2026)</text>
+<text class="pied-note" x="0.0" y="564.0" font-size="13.5" fill="#52514e" text-anchor="start">Un effectif présent, non un flux : il</text>
+<text class="pied-note" x="0.0" y="581.0" font-size="13.5" fill="#52514e" text-anchor="start">dépend des entrées, des départs et des</text>
+<text class="pied-note" x="0.0" y="598.0" font-size="13.5" fill="#52514e" text-anchor="start">choix de spécialité ; il ne permet</text>
+<text class="pied-note" x="0.0" y="615.0" font-size="13.5" fill="#52514e" text-anchor="start">pas, à lui seul, d’identifier les</text>
+<text class="pied-note" x="0.0" y="632.0" font-size="13.5" fill="#52514e" text-anchor="start">causes de son évolution. Cercle vide :</text>
+<text class="pied-note" x="0.0" y="649.0" font-size="13.5" fill="#52514e" text-anchor="start">effectifs de 2024, reconstitués par la</text>
+<text class="pied-note" x="0.0" y="666.0" font-size="13.5" fill="#52514e" text-anchor="start">DREES (extraction du répertoire au</text>
+<text class="pied-note" x="0.0" y="683.0" font-size="13.5" fill="#52514e" text-anchor="start">30 septembre 2024).</text>
+<text class="pied-licence" x="0.0" y="704.0" font-size="13.5" fill="#6f6c66" text-anchor="start">Compilation Stéphane Lalut,</text>
+<text class="pied-licence" x="0.0" y="721.0" font-size="13.5" fill="#6f6c66" text-anchor="start">CC BY 4.0 · stephane-lalut.com</text>
+</svg>

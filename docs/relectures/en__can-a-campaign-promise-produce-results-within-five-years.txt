@@ -1,36 +1,40 @@
-# relu le 2026-11-30 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/ ; empreinte cfa3b185bdedb2ed (344 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/ ; empreinte 5cbc3734c072312f (424 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can a campaign promise produce results within five years?
+By Stéphane Lalut, economist and independent researcher.
 Can a president who wants more doctors trained in France improve access to care before the end of the term?
 For students who begin their general practice residency from the 2023 academic year onwards, training takes at least ten years from the first year of medical studies, twice the length of a presidential term: an increase in admissions at the start of medical studies therefore cannot produce new qualified general practitioners within the same term.
-Effects on care remain possible before graduation, because from the second cycle onwards, even before residency, students take part in hospital and outpatient activity, under the responsibility of doctors.
-But this participation does not by itself establish better access to care, and the training timetable cannot date such an improvement.
-And the number of students admitted does not depend on a single signature: the State sets national training targets, and universities determine their intake capacities.
-The State does, however, have another lever during the term: each year, ministers set the number of residency posts in each specialty, for students already engaged in their training.
-But an open post is not necessarily a filled one.
-Page updated 26 November 2026
+Effects on care remain possible before graduation, because from the second cycle onwards (the three years just before residency), students take part in care, in hospital as well as in private practices, under the responsibility of doctors; this participation does not by itself establish better access to care.
+And the number of students admitted does not depend on a single signature: the State sets national training targets, and universities their intake capacities.
+The State also has a faster lever: the number of residency posts in each specialty, which ministers set each year for students already engaged in their training.
+Page updated 14 December 2026
 Presidential promises
 ↓ Charts, data and citations to reuseReuse this page
+What can a decision to train more doctors change before the end of a term?
 Suppose a decision is taken today to train more doctors.
 When will patients see the effects?
-French general practice makes it possible to separate precisely what the texts allow us to date from what the data do not yet allow us to measure.
+French general practice clearly separates what the texts date from what the data do not yet measure.
 Three clocks can be read there.
 The clock of the texts sets the length of the curriculum; the clock of capacity, how many students follow it; the clock of the effect says when patients see the difference, and no series here measures it.
-The Constitution is quoted in the English translation published by the Conseil constitutionnel; other French texts in French, followed by our translation.
+The Constitution is quoted in the English translation published by the Constitutional Council (Conseil constitutionnel); other French texts are quoted in French, followed by our translation.
+One lever can act within the term: the residency post.
+In general practice, these posts were almost all filled in 2025: 3,550 of the 3,593 posts opened, according to the Court of Audit (Cour des comptes).
+The number of practising general practitioners moves slowly: 100,974 on 1 January 2026, against 101,435 in 2012, while the number of practising doctors as a whole rose by 12%.
+Direct links: the length of the curriculum · who decides the number of students · admissions · when patients will see the difference
 How long does it take to train a general practitioner?
 The curriculum has three cycles: six semesters of first cycle, six of second cycle, then residency.
-In general practice, residency lasts four years for students who started it from the 2023 academic year; this fourth year was created by a law of 23 December 2022.
+In general practice, residency lasts four years for students who started it from the 2023 academic year; the fourth year was added by a law of 23 December 2022.
 The presidential term lasts five years.
-Minimum durations set by the rules in force, with no repeated year, interruption or alternative-entry route.
+Minimum durations set by the rules in force, with no repeated year, interruption or alternative-entry route (a route of admission for candidates coming from other courses).
 Comparison of scale only: it measures neither the effect of a policy nor the date on which its first effects can appear.
 The finding in one sentence.
 For students who entered residency from the 2023 academic year onwards, the standard training pathway to become a general practitioner in France takes at least ten years from the first year, twice the length of a presidential term.
 DownloadCiteData
 This is the length of a training programme, not the time a public policy takes to produce its effects.
 For the ordinary route, from admission to the second year of the first cycle, at least nine years of training remain.
-Some alternative-entry routes, open to candidates coming from other courses, allow direct admission to the third year; the aggregated series presented here do not allow their number to be isolated.
+Some alternative-entry routes allow direct admission to the third year; the aggregated series presented here do not allow their number to be isolated.
 For the national observatory of the demography of the health professions (ONDPS), the targets set in 2021 likewise concern “des professionnels en exercice 9 à 11 ans plus tard selon la durée de la formation” [our translation: “professionals in practice 9 to 11 years later depending on the length of the training”].
-And residents provide care well before the end of the curriculum.
+Residents, for their part, provide care well before the end of the curriculum (see below).
 The texts that set these durations, quoted word for word
 First cycle (order of 8 April 2013, art.
 1): “Le diplôme de formation générale en sciences médicales sanctionne le premier cycle; il comprend six semestres de formation” [our translation: “The general training diploma in medical sciences concludes the first cycle; it comprises six semesters of training”].
@@ -41,64 +45,69 @@ Application (Law no.
 2022-1616 of 23 December 2022 on the financing of social security for 2023, art.
 37, II): “La durée du troisième cycle des études de médecine pour la spécialité de médecine générale mentionnée au 2° du I s’applique aux étudiants qui commencent ce troisième cycle à la rentrée de l’année universitaire 2023.” [our translation: “The duration of the third cycle of medical studies for the specialty of general practice mentioned in 2° of I applies to students who begin this third cycle at the start of the 2023 academic year.”]
 Term (Constitution, art.
-6, English translation published by the Conseil constitutionnel): “The President of the Republic shall be elected for a term of five years by direct universal suffrage.”
+6, English translation published by the Constitutional Council): “The President of the Republic shall be elected for a term of five years by direct universal suffrage.”
 Who decides how many students are admitted?
 No single signature sets this number.
 The Education Code (art.
 L631-1) divides the decision between three tiers, each acting on a different count; two of these numbers are set for several years, the third every year.
-The State sets national multi-year targets: a number of professionals to be trained, for five years (2021-2025, then 2026-2030).
+The State sets national multi-year targets: a number of professionals to be trained, for five years (2021-2025, then 2026-2030), broken down university by university in the annex to the ministerial order that sets them.
 Each university sets its multi-year admission targets: a number of students to admit to the first year of the second cycle.
 It does so on the binding opinion of the regional health agency and, since 29 June 2025, of the territorial health councils.
-Each university, again, votes its intake capacities every year: places in the second and third years of the first cycle.
-Three numbers, three objects.
-The State’s national target counts professionals to be trained; the intake capacity voted by the university counts places; admissions, recorded by the ONDPS, count the students who took those places.
+Each university, again, votes on its intake capacities every year: places in the second and third years of the first cycle.
+Three numbers not to be confused.
+The State’s national target counts professionals to be trained; the intake capacity voted on by the university counts places; admissions, an observation rather than a decision, recorded by the ONDPS, count the students who took those places.
 None of them counts qualified doctors, let alone consultations.
 This division dates from 1 September 2020.
 Before that, the ministers for health and higher education themselves set, every year, the number of students allowed to continue after the first year: this was the numerus clausus.
 Article L631-1 in its own words, and its versions since 2004
-The text in force gives places to the universities: “Les capacités d’accueil des formations en deuxième et troisième années de premier cycle sont déterminées annuellement par les universités.” [our translation: “The intake capacities of the courses in the second and third years of the first cycle are determined annually by the universities.”] The State’s targets frame those of the universities: “Les objectifs pluriannuels d’admission en première année du deuxième cycle sont définis au regard d’objectifs nationaux pluriannuels relatifs au nombre de professionnels à former établis par l’Etat” [our translation: “The multi-year objectives for admission to the first year of the second cycle are defined in the light of national multi-year objectives on the number of professionals to be trained set by the State”].
+The text in force leaves the places to the universities to determine: “Les capacités d’accueil des formations en deuxième et troisième années de premier cycle sont déterminées annuellement par les universités.” [our translation: “The intake capacities of the courses in the second and third years of the first cycle are determined annually by the universities.”] The State’s targets frame those of the universities: “Les objectifs pluriannuels d’admission en première année du deuxième cycle sont définis au regard d’objectifs nationaux pluriannuels relatifs au nombre de professionnels à former établis par l’Etat” [our translation: “The multi-year objectives for admission to the first year of the second cycle are defined in the light of national multi-year objectives on the number of professionals to be trained set by the State”].
 Candidates sit examinations for these places.
-The numerus clausus mechanism (the expression is not in the text) appeared in the versions of L631-1 in force from 2004 to 2020.
+The numerus clausus mechanism (the expression is not in the text) appeared in the versions of Article L631-1 in force from 2004 to 2020.
 The version that entered into force on 1 September 2020 (Law no.
-2019-774 of 24 July 2019) gives capacities to the universities, within the State’s targets; common usage calls this regime “numerus apertus”, a term the law does not use.
+2019-774 of 24 July 2019) makes the universities responsible for capacities, within the State’s targets; common usage calls this regime “numerus apertus”, a term the law does not use.
 Since 29 December 2023 (Law no.
-2023-1268 of 27 December 2023), the universities’ targets are those “qui tiennent compte des besoins de santé du territoire en priorité, puis des capacités de formation” [our translation: “which take into account the health needs of the territory as a priority, then training capacities”], whereas the 2020 version listed both without order.
+2023-1268 of 27 December 2023), the universities’ targets are those “qui tiennent compte des besoins de santé du territoire en priorité, puis des capacités de formation” [our translation: “which take into account the health needs of the territory as a priority, then training capacities”], whereas the 2020 version listed both without an order of priority.
 Since 29 June 2025 (Law no.
 2025-580 of 27 June 2025), the binding opinion of the territorial health councils is added to that of the regional health agency.
 From 2004 to 2010: “Le nombre des étudiants admis ainsi que les modalités de leur admission, à la fin de la première année du premier cycle, à poursuivre des études médicales, odontologiques, de sage-femme ou pharmaceutiques sont fixés, chaque année” [our translation: “The number of students admitted, and the terms of their admission, at the end of the first year of the first cycle, to continue medical, dental, midwifery or pharmaceutical studies are set each year”], by the two ministers.
 From 2010 to 2020: “Les ministres chargés de l’enseignement supérieur et de la santé déterminent par voie réglementaire” [our translation: “The ministers responsible for higher education and health determine by regulation”], among other things “Le nombre des étudiants admis dans chacune des filières à l’issue de la première année des études de santé” [our translation: “The number of students admitted to each course at the end of the first year of health studies”].
 From 1 September 2020 to 29 December 2023: “Ces objectifs pluriannuels, qui tiennent compte des capacités de formation et des besoins de santé du territoire, sont arrêtés par l’université sur avis conforme de l’agence régionale de santé ou des agences régionales de santé concernées.” [our translation: “These multi-year objectives, which take into account training capacities and the health needs of the territory, are set by the university on the binding opinion of the regional health agency or agencies concerned.”]
 Since 29 June 2025: “Ces objectifs pluriannuels, qui tiennent compte des besoins de santé du territoire en priorité, puis des capacités de formation, sont arrêtés par l’université sur avis conforme des conseils territoriaux de santé concernés et de l’agence régionale de santé ou des agences régionales de santé concernées.” [our translation: “These multi-year objectives, which take into account the health needs of the territory as a priority, then training capacities, are set by the university on the binding opinion of the territorial health councils concerned and of the regional health agency or agencies concerned.”]
-What followed this division, the ONDPS measures.
+The ONDPS measures what followed this division.
 For 2021-2025, the national target set by the State was 51,505 doctors to be trained, between a minimum of 48,850 and a maximum of 54,160 (order of 13 September 2021).
 Universities admitted 55,078 students over these five years, to the second year of the first cycle or, through an alternative-entry route, to the third.
-In 2025, they admitted 11,133 for 11,277 places of intake capacity.
-The ONDPS concludes: “Les capacités d’accueil ont été quasiment saturées sur la période.” [our translation: “Intake capacities were almost saturated over the period.”] It also reports a forecast by the medical schools, not an observation of the new academic year: “Pour la rentrée 2026, les UFR n’anticipent pas d’augmentation de capacités d’accueil (0% d’augmentation).” [our translation: “For the 2026 academic year, the medical schools do not anticipate any increase in intake capacities (0% increase).”] For 2026-2030, the order of 16 October 2026, published in the Journal officiel of 20 October, sets for medicine a minimum of 61,230 professionals to be trained, with no maximum; on 3 July 2025 the ministers had launched the “travaux préparatoires à la conférence nationale qui devra proposer les objectifs nationaux pluriannuels” [our translation: “preparatory work for the national conference that is to propose the national multi-year objectives”] (ONDPS).
-Raising the national target, which the ministers set by order on the proposal of a national conference, is one of the State’s levers.
+In 2025, they admitted 11,133 for an intake capacity of 11,277 places.
+The ONDPS concludes: “Les capacités d’accueil ont été quasiment saturées sur la période.” [our translation: “Intake capacities were almost saturated over the period.”] It also reports a forecast by the medical schools, not an observation of the new academic year: “Pour la rentrée 2026, les UFR n’anticipent pas d’augmentation de capacités d’accueil (0% d’augmentation).” [our translation: “For the 2026 academic year, the medical schools do not anticipate any increase in intake capacities (0% increase).”] For 2026-2030, the order of 16 October 2026, published in the Journal officiel (France’s official gazette) of 20 October, sets for medicine a minimum threshold of 61,230 professionals to be trained, with no maximum, that is 12,246 a year on average, about 10% more than the 11,133 students admitted in 2025, whereas the medical schools expected no increase in their capacity for the 2026 academic year; this threshold applies over five years, not to each year.
+On 3 July 2025 the ministers had launched the “travaux préparatoires à la conférence nationale qui devra proposer les objectifs nationaux pluriannuels” [our translation: “preparatory work for the national conference that is to propose the national multi-year objectives”] (ONDPS).
+Raising the national target is one of the State’s levers.
+The ministers set it by order on the proposal of a national conference (on its mere opinion from 1 September 2027, under a decree of 23 October 2026).
 But actually increasing admissions also requires suitable university capacities, possibly additional resources and, depending on the decisions envisaged, a change in the legal framework.
-Places, for their part, are voted university by university; at the national level, admissions almost filled them from 2021 to 2025.
+Places, for their part, are voted on university by university; at the national level, admissions almost filled them from 2021 to 2025.
 A second lever can act within the term: residency posts.
 Each year, an order of the ministers responsible for health and higher education sets, specialty by specialty, the number of posts open to students entering residency.
-In general practice, the order for 2023-2024, the last year of the national ranking examinations (the national competition that allocated students to residency posts), opened 3,856 posts; the first year of the reform of access to residency opened 3,221 (2024-2025), a low year, then 3,593 (2025-2026) and 4,070 (2026-2027).
-The rise therefore depends on the starting point: 849 more open posts (+26.4%) since the low of 2024-2025, 214 (+5.5%) since 2023-2024, and the two access regimes do not compare like for like.
-Across all specialties, the number of open posts went from 9,485 in 2023-2024 to 7,974 in 2024-2025, then to 10,260 in 2026-2027: the share of general practice does not grow (40.7% of posts in 2023-2024, 39.7% in 2026-2027).
+In general practice, the order for 2023-2024, the last year of the national ranking examinations (the national competition that allocated students to residency posts), opened 3,856 posts; the order for the first year of the reform of access to residency opened 3,221 (2024-2025), a low year; the next two opened 3,593 (2025-2026) and 4,070 (2026-2027).
+These numbers include the posts reserved for students who signed a public service commitment contract (contrat d’engagement de service public), which pays a monthly allowance during studies in return for a commitment to practise later in an area short of doctors: 312 in general practice in 2026-2027.
+The rise therefore depends on the starting point: 849 more open posts (+26.4%) since the low of 2024-2025 (counted without the posts opened that year under the former examinations, which the Court of Audit does not break down by specialty), 214 (+5.5%) since 2023-2024, and the two access regimes do not compare like for like.
+Across all specialties, the number of open posts went from 9,485 in 2023-2024 to 7,974 in 2024-2025 (plus 692 posts opened the same year under the former national ranking examinations, according to the Court of Audit), 8,919 in 2025-2026, then 10,260 in 2026-2027: the share of general practice went from 40.7% to 40.4% (in 2024-2025, without the posts of the former examinations), 40.3% then 39.7%.
 This lever can act sooner than an increase in admissions: for students who entered residency from the 2023 academic year onwards, a general-practice resident can qualify no earlier than four years after entering residency.
 A student admitted to the second year and subject to the same rules can qualify no earlier than nine years after admission.
-But these orders count open posts, not filled ones: no official source read for this page says how many remain vacant.
+These orders count open posts.
+The Court of Audit gives the number filled in general practice: 3,550 of the 3,593 posts opened in 2025, 3,099 of the 3,306 in 2017; 43 remained vacant in 2025, that is 1.2% of the specialty’s posts, against 207 in 2017 (6.3%).
+The procedure deliberately opens more posts than there are candidates, as the Court of Audit writes: “L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement.” [our translation: “Opening more posts than there are candidates is intended to leave a margin of choice to all candidates, including those at the bottom of the ranking.”] A filled post is a post chosen at allocation; later withdrawals are not counted, and these numbers say nothing about 2026.
 Can the State impose more places?
 Within the legal framework currently in force, it sets the target, not the places.
 This concerns admissions at the start of medical studies, whose intake capacities the universities determine; residency posts, by contrast, are set each year by ministerial order.
 Since 29 June 2025, if the regional health agency and the territorial health councils consider that a university’s capacities do not match the targets it set itself, “cette dernière peut être appelée à mettre en œuvre des mesures visant à accroître ses capacités d’accueil” [our translation: “the latter may be called upon to implement measures to increase its intake capacities”]: the law says “may”, not “must”.
-It leaves to a decree the terms of such an increase, “en particulier en matière de moyens financiers et humains dégagés notamment par l’Etat” [our translation: “in particular as regards the financial and human resources made available, notably by the State”].
+It leaves to a decree the terms of such an increase and of informing the territorial councils and the agency of the measures taken or planned, “en particulier en matière de moyens financiers et humains dégagés notamment par l’Etat” [our translation: “in particular as regards the financial and human resources made available, notably by the State”]; as of 13 December 2026, that decree has not been published, and the Government’s schedule (its list of the implementing texts a law requires, with their planned publication dates) describes its publication as “possible” (éventuelle).
 The word “may” alone does not establish the absence of any obligation: one could arise from other texts or from these implementing arrangements.
 What limits the number of places?
-The ONDPS does not say, and this page does not know whether this limit lies in training placements, in supervising staff or in university budgets.
+The ONDPS does not say, and the sources read here do not establish whether this limit lies in training placements, in supervising staff or in university budgets.
 National saturation says nothing about each university’s margins, nor about the resources that would allow its capacities to grow.
 How many students are admitted into the medical curriculum?
 Being admitted into the medical curriculum, in the sense of every series on this page, means obtaining a place in the second year of the first cycle, after a first year of study or through an alternative-entry route, or in the third year through an alternative-entry route.
 The ONDPS does not say how many of those admitted enter the third year directly.
 The first year is not counted.
-Places filled under the numerus clausus from 1972 to 2020 (DREES, source ONDPS), then students admitted from 2021 to 2025 (ONDPS), to the second year of the first cycle (the third for some alternative-entry routes), each at the year published by the source.
+Places filled under the numerus clausus from 1972 to 2020 (DREES, the health ministry’s statistical service; source ONDPS), then students admitted from 2021 to 2025 (ONDPS), to the second year of the first cycle (the third for some alternative-entry routes), each at the year published by the source.
 No value is shifted to an assumed year of practice.
 DownloadCiteData
 Do not mechanically shift these bars to infer a year of practice: the rules on duration have changed, students provide care before the end of the curriculum, and this series does not follow students individually until they practise.
@@ -106,63 +115,94 @@ Places filled under the numerus clausus fell by a factor of 2.5 between 1972 and
 There were 8,588 places filled in 1972, 3,500 in 1993.
 According to the ONDPS, admissions in 2021-2025 exceed by 27% the total numerus clausus of 2016-2020, alternative-entry routes included.
 Two breaks can be seen in the figure.
-From 2011 (partly from 2010), the DREES series adds to the main numerus clausus the alternative-entry routes (passerelles) and reorientation entries (droit au remords).
-In 2021, the numerus clausus disappears and the numbers come from the ONDPS, which records admissions with the universities: this step is not a jump in one and the same measure.
+From 2011 (partly from 2010), the DREES series adds to the main numerus clausus the supplementary numerus clausus, the alternative-entry routes (passerelles) and reorientation entries (droit au remords).
+In 2021, the numerus clausus disappears and the numbers come from the ONDPS, which collects admissions data from the universities: this step is not a jump in one and the same measure.
 Do students provide care before the end of the curriculum?
-Yes, from the second cycle onwards (the stage of medical studies that precedes residency): from the first year of the second cycle until their appointment as residents, hospital medical students take part in hospital and outpatient activity, and their placements are carried out under the responsibility of doctors (Public Health Code, art.
-R.
-6153-46 and R.
-6153-51).
+Yes, from the second cycle onwards (the stage of medical studies that precedes residency): from the first year of the second cycle until their appointment as residents, hospital medical students take part in hospital and outpatient activity, and their hospital placements are carried out under the responsibility of doctors (Public Health Code, art.
+R6153-46 and R6153-51).
 Residency goes further: in the first year, residents do their placements in hospital and in ambulatory care, “toujours sous supervision étroite” [our translation: “always under close supervision”] (interministerial instruction of 21 May 2026); in the third year, they already do an ambulatory primary-care placement under supervised autonomy (same instruction).
-The last year of general practice goes further.
-“La dernière année du diplôme d’études spécialisées de médecine générale est effectuée en stage, sous un régime d’autonomie supervisée” [our translation: “The last year of the diploma of specialised studies in general practice is carried out as an internship, under a regime of supervised autonomy”], in ambulatory practice alongside general practitioners, and as a priority in areas where the supply of care is insufficient or access to care difficult (Education Code, art.
-L632-2); a hospital placement is possible in that year only exceptionally.
+The last year of general practice goes further still.
+“La dernière année du diplôme d’études spécialisées de médecine générale est effectuée en stage, sous un régime d’autonomie supervisée” [our translation: “The last year of the diploma of specialised studies in general practice is carried out as a placement, under a regime of supervised autonomy”], in ambulatory practice alongside general practitioners, and as a priority in areas where the supply of care is insufficient or access to care difficult (Education Code, art.
+L632-2); a placement outside ambulatory practice, in hospital or elsewhere, is possible in that year only exceptionally.
 During this last year, the general practice resident works as a docteur junior, a resident in the final, supervised phase of training.
-“Les actes réalisés sous ce régime le sont par le docteur junior seul.” [our translation: “The acts performed under this regime are performed by the docteur junior alone.”] A practitioner can be called on at any time, and the act remains under that practitioner’s responsibility: alone for the act, then, but never without recourse.
+“Les actes réalisés sous ce régime le sont par le docteur junior seul.” [our translation: “The acts performed under this regime are performed by the docteur junior alone.”] A practitioner can be called on at any time, and the docteur junior works by delegation and under the responsibility of the practitioner to whom they report: alone for the act, then, but never without recourse.
 The texts organise this care; they do not measure its share of all care.
 Supervised participation does not by itself prove a net increase in the capacity to provide care, nor better access to care.
 The texts on residency and the docteur junior, quoted word for word
-The first year of residency (instruction of 21 May 2026): “L’étudiant de troisième cycle, exerçant sous le statut d’interne, effectue des stages qui se déroulent en milieu hospitalier et en milieu ambulatoire, afin de découvrir la prise en charge globale du patient et de commencer à développer une autonomie progressive, toujours sous supervision étroite.” [our translation: “The third-cycle student, working with the status of intern, carries out internships in hospital and in ambulatory settings, in order to discover the overall care of the patient and to begin to develop progressive autonomy, always under close supervision.”]
+The first year of residency (instruction of 21 May 2026): “L’étudiant de troisième cycle, exerçant sous le statut d’interne, effectue des stages qui se déroulent en milieu hospitalier et en milieu ambulatoire, afin de découvrir la prise en charge globale du patient et de commencer à développer une autonomie progressive, toujours sous supervision étroite.” [our translation: “The third-cycle student, working with the status of resident (interne), carries out placements in hospital and in ambulatory settings, in order to learn comprehensive patient care and to begin to develop progressive autonomy, always under close supervision.”]
 The last year (Education Code, art.
-L632-2): “La dernière année du diplôme d’études spécialisées de médecine générale est effectuée en stage, sous un régime d’autonomie supervisée”, by approved practitioners, “dans des lieux agréés en pratique ambulatoire dans lesquels exercent un ou plusieurs médecins généralistes et en priorité dans les zones mentionnées au 1° de l’article L.
+L632-2): “La dernière année du diplôme d’études spécialisées de médecine générale est effectuée en stage, sous un régime d’autonomie supervisée” [translated above], by approved practitioners, “dans des lieux agréés en pratique ambulatoire dans lesquels exercent un ou plusieurs médecins généralistes et en priorité dans les zones mentionnées au 1° de l’article L.
 1434-4 du code de la santé publique” [our translation: “in approved places of ambulatory practice where one or more general practitioners work, and as a priority in the areas mentioned in 1° of article L.
 1434-4 of the Public Health Code”].
-The exception: “A titre exceptionnel et par dérogation au premier alinéa du présent II, un stage peut être réalisé en milieu hospitalier ou extrahospitalier au cours de la dernière année du diplôme d’études spécialisées de médecine générale.” [our translation: “Exceptionally and by derogation from the first paragraph of this II, an internship may be carried out in a hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.”]
+The exception: “A titre exceptionnel et par dérogation au premier alinéa du présent II, un stage peut être réalisé en milieu hospitalier ou extrahospitalier au cours de la dernière année du diplôme d’études spécialisées de médecine générale.” [our translation: “Exceptionally and by derogation from the first paragraph of this II, a placement may be carried out in a hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.”]
 The areas (Public Health Code, art.
-L1434-4): “Les zones caractérisées par une offre de soins insuffisante ou par des difficultés dans l’accès aux soins” [our translation: “The areas characterised by an insufficient supply of care or by difficulties in access to care”]
+L1434-4): “Les zones caractérisées par une offre de soins insuffisante ou par des difficultés dans l’accès aux soins” [our translation: “The areas characterised by an insufficient supply of care or by difficulties in access to care”].
 The docteur junior (Public Health Code, art.
-R6153-1-2): “Les actes réalisés sous ce régime le sont par le docteur junior seul.” “La supervision est assurée par un praticien auquel le docteur junior peut avoir recours à tout moment de son exercice, conformément aux tableaux de service.” [our translation: “Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of his practice, in accordance with the duty rosters.”] “Le docteur junior exerce ses fonctions par délégation et sous la responsabilité du praticien dont il relève.” [our translation: “The docteur junior exercises his functions by delegation and under the responsibility of the practitioner he reports to.”]
+R6153-1-2): “Les actes réalisés sous ce régime le sont par le docteur junior seul.” [translated above] “La supervision est assurée par un praticien auquel le docteur junior peut avoir recours à tout moment de son exercice, conformément aux tableaux de service.” [our translation: “Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of their practice, in accordance with the duty rosters.”] “Le docteur junior exerce ses fonctions par délégation et sous la responsabilité du praticien dont il relève.” [our translation: “The docteur junior exercises their functions by delegation and under the responsibility of the practitioner they report to.”]
 How long does a reform of the curriculum take to apply?
-The fourth year of general practice makes it possible to check this with exact dates, without projection.
+The fourth year of general practice makes it possible to answer this with exact dates, without projection.
 23 December 2022: the law on the financing of social security for 2023 creates this year (art.
 37), for students who enter residency at the start of the 2023 academic year.
 2 November 2026: the date planned by the instruction of 21 May 2026 for these residents to enter their fourth year, as docteurs juniors, “principalement en médecine ambulatoire” [our translation: “mainly in ambulatory medicine”].
-In autumn 2027 at the earliest: end of that year, since “À l’issue de cette quatrième année, la formation est validée par l’obtention du DES de médecine générale.” [our translation: “At the end of this fourth year, the training is validated by obtaining the DES in general practice.”]
+In autumn 2027 at the earliest: end of that year, since “À l’issue de cette quatrième année, la formation est validée par l’obtention du DES de médecine générale.” [our translation: “At the end of this fourth year, the training is validated by obtaining the DES [diploma of specialised studies] in general practice.”]
 The fourth year created by the law of 23 December 2022 was scheduled to open for the first cohort concerned on 2 November 2026, the date planned by the instruction of 21 May 2026, with these residents entering their last year with the status of docteur junior.
 This cohort’s diploma can be obtained in autumn 2027 at the earliest.
 This timetable establishes when the reform applies and when the new curriculum can be completed.
 It demonstrates neither additional consultations nor improved access to care.
 This reform must be distinguished from the decision to increase admissions, whose effects on the number of qualified doctors follow another chronology.
-Nor is the time a reform takes to apply the same thing as its effect on time: its fourth year opens less than four years after the law, and it lengthens by one year the time needed to train a general practitioner.
-This timetable is that of an implementing text.
-On 4 November 2026, the regional health agency of Provence-Alpes-Côte d’Azur recorded the arrival of its first docteurs juniors in general practice at their placements; other agencies still announced it in the future tense, and no national source read by 17 November 2026 gives their number.
+Nor is the time a reform takes to apply the same thing as its effect on training times: the fourth year it creates opens less than four years after the law, and it lengthens by one year the time needed to train a general practitioner.
+The opening date of this fourth year is the one planned by an implementing text.
+On 4 November 2026, the regional health agency of Provence-Alpes-Côte d’Azur recorded the arrival of its first docteurs juniors in general practice at their placements; as of 13 December 2026, no official national statistic gives their actual number.
 When will patients see the difference?
 No series on this page answers that.
-The statistical service of the French health ministry (DREES) wrote in 2021 that “ce levier ne peut affecter la situation démographique qu’avec un délai équivalent à la durée des études concernées”: “il faut ainsi compter de cinq à dix ans (respectivement pour le cas des sages-femmes et des médecins) pour qu’une politique axée sur ce levier ne commence à produire ses effets” [our translation: “this lever can only affect the demographic situation with a delay equivalent to the length of the studies concerned: it therefore takes five to ten years (respectively for midwives and doctors) for a policy based on this lever to begin to produce its effects”] (Les Dossiers de la DREES No.
+The statistical service of the French health ministry (DREES) wrote in 2021, about training capacities, that “ce levier ne peut affecter la situation démographique qu’avec un délai équivalent à la durée des études concernées”: “il faut ainsi compter de cinq à dix ans (respectivement pour le cas des sages-femmes et des médecins) pour qu’une politique axée sur ce levier ne commence à produire ses effets” [our translation: “this lever can only affect the demographic situation with a delay equivalent to the length of the studies concerned: it therefore takes five to ten years (respectively for midwives and doctors) for a policy based on this lever to begin to produce its effects”] (Les Dossiers de la DREES no.
 76).
-Its object is the number of doctors, the “demographic situation”, not care: this delay and the care given by residents do not contradict each other, they concern two different objects.
-The number of practising doctors also depends on departures, choices of specialty, places of practice and doctors who qualified abroad, a stock present at a given date and not a flow of arrivals: on 1 January 2026, according to the DREES, 11.3% of practising doctors had obtained their diploma abroad, against 6.6% in 2012.
+This delay concerns the number of doctors, the “demographic situation”, not care: it therefore does not contradict what has been said about the care residents provide.
+The number of practising doctors also depends on departures, choices of specialty and doctors who qualified abroad, who are counted as a stock present at a given date, not as a flow of arrivals: on 1 January 2026, according to the DREES, 11.3% of practising doctors had obtained their diploma abroad, against 6.6% in 2012.
 That is 27,464 doctors out of 242,185.
-The place of the diploma does not indicate nationality, and this comparison does not measure any compensation of French training capacity.
-This page does not describe the other clocks a promise meets, such as training police officers or the length of schooling, for lack of having read their texts.
+The place of the diploma does not indicate nationality, and this figure does not measure any offsetting of French training capacity.
+The number of doctors a patient finds nearby also depends on where doctors set up practice.
+Practising doctors registered in the shared directory of health professionals (RPPS), all doctors and general practice, on 1 January of each year, index 100 in 2012 (DREES, published 2 July 2026).
+A stock, not a flow.
+DownloadCiteData
+The same DREES publication shows that the number of practising general practitioners has not increased: 100,974 on 1 January 2026, against 101,435 in 2012 (−0.5%), while the number of practising doctors as a whole rose by 12% (215,930, then 242,185).
+This stock depends on entries, departures and choices of specialty: it does not by itself identify the causes of its change.
+This page does not describe the other clocks a promise meets, such as training law enforcement officers or the length of schooling, since their texts have not been read.
 One case shows that a clock can outlast the term of office; it does not say how many do.
+Tested against the research literature: how long a decision on admissions takes, and what limits it
+What we observe.
+The lengths of the curriculum written in the texts, admissions, residency posts opened and filled, and the number of practising doctors.
+The page does not measure access to care.
+What other studies add.
+For the number of doctors, the horizon is counted in decades: in the DREES projections, admitting 20% fewer students each year from 2021 would remove 1,900 practising doctors in 2030, then 16,600 in 2040, assuming unchanged behaviour (Anguis et al., 2021).
+Training more does not decide where doctors will practise.
+In the residency cohorts of 2004 to 2007, a one-point rise in the share of residents allocated to a university is associated, on average, with a 0.4-point rise in the share of self-employed general practitioners from these cohorts practising in that university’s area twelve years later (Silhol, 2024).
+What limits places is tracked by no national indicator, but constraints are named: training placements, a number of tenured medical teachers that stayed at about 5,500 from 2017 to 2023, supervisors for the fourth year hard to recruit (Court of Audit, 2024 and 2026).
+What weakens this reading.
+Students and residents provide care before graduating, and it counts: in Spanish hospitals from 1997 to 2009, a resident produced, net of the supervision they required, about 37% of what a consultant produced (Pérez-Villadóniga et al., 2022).
+The length of the curriculum alone therefore does not measure the delay before any effect on care.
+What remains open.
+No French study read, as of 13 December 2026, measures what one more resident or docteur junior adds to access to care, nor which of the named constraints limits places most.
+References read
+Anguis, M., Bergeat, M., Pisarik, J., Vergier, N. and Chaput, H., Quelle démographie récente et à venir pour les professions médicales et pharmaceutique?, Les Dossiers de la DREES no.
+76, March 2021 (in French).
+Silhol, J., “La répartition géographique des internes en médecine générale: un outil de régulation des lieux d’installation ?”, Economie et Statistique / Economics and Statistics, no.
+542, 2024, pp.
+17-36.
+Cour des comptes, L’accès aux études de santé.
+Quatre ans après la réforme, une simplification indispensable, December 2024; Le troisième cycle des études de médecine, 2026 (reports to the Senate social affairs committee, in French).
+Pérez-Villadóniga, M.
+J., Rodríguez-Álvarez, A. and Roibás, D., “The contribution of resident physicians to hospital productivity”, The European Journal of Health Economics, 23, 2022, pp.
+301-312.
+Literature review checked on 13 December 2026: each reference was read in the version indicated, in the sections on which what is said of it rests.
 How should a promise that depends on training be judged?
 Three questions separate what such a promise can change during the term from what it can only set in motion.
 The clock of the texts: what length of training does the law impose, and since when?
 Here, at least ten years from the first year (for students who entered residency from the 2023 academic year onwards).
 The clock of capacity: who decides the number of places, and are they already filled?
 Here, each university, every year, within a State target; according to the ONDPS, intake capacities were almost saturated from 2021 to 2025.
-Residency posts follow a different mechanism: their number is set each year by ministerial order, and the number of open posts does not by itself tell how many are filled.
+Residency posts follow a different mechanism: their number is set each year by ministerial order, and in general practice they were almost all filled in 2025 (3,550 of the 3,593 posts opened, according to the Court of Audit).
+Since an open post is not necessarily a filled one, it is the number of filled posts that a promise should be asked about.
 The clock of the effect: what effects can emerge before graduation, and which of them can the data measure?
 Here, students take part in hospital and outpatient activity from the second cycle onwards, then during residency: an increase in admissions can therefore translate into additional participation in care before graduation, as the additional students admitted reach these stages of training.
 The data presented here establish neither a net increase in the capacity to provide care nor its effect on access to care, which depends on factors that none of these series measures.
@@ -175,42 +215,47 @@ How long does it take to train a general practitioner in France?
 Under the rules applying to students who enter residency (the third cycle) from the 2023 academic year onwards, at least ten years from the first year: six semesters of first cycle, six semesters of second cycle (order of 8 April 2013), then a general practice residency of four years (Education Code, art.
 L632-2).
 From admission to the second year, at least nine years remain.
-These are minimum durations, with no repeated year, interruption or alternative-entry route; residents provide care during these years, under supervision.
+These are minimum durations, with no repeated year, interruption or alternative-entry route; students take part in care from the second cycle onwards, then as residents, under supervision.
 Who decides how many students study medicine in France?
 Since 1 September 2020, three tiers (Education Code, art.
 L631-1): the State sets national multi-year targets for the number of professionals to be trained; each university sets its targets for admission to the second cycle, on the binding opinion of the regional health agency and, since 29 June 2025, of the territorial health councils; each university also sets, every year, its intake capacities in the second and third years of the first cycle.
 Before that, the ministers for health and higher education set this number themselves every year: this was the numerus clausus.
 How many students are admitted into the French medical curriculum?
-11,133 in 2025, admitted to the second year of the first cycle (or the third, through an alternative-entry route) for 11,277 places of intake capacity, according to the ONDPS; 55,078 from 2021 to 2025.
+11,133 in 2025, admitted to the second year of the first cycle (or the third, through an alternative-entry route) for an intake capacity of 11,277 places, according to the ONDPS; 55,078 from 2021 to 2025.
 The first year of study is not counted.
-Places filled under the numerus clausus had been divided by 2.5 between 1972 (8,588) and 1993 (3,500), before rising again; the scope widened in 2010-2011 to alternative-entry routes (passerelles) and reorientation entries (droit au remords), and the numerus clausus ended after the 2020 intake.
+Places filled under the numerus clausus had been divided by 2.5 between 1972 (8,588) and 1993 (3,500), before rising again; the scope widened from 2011 (partly from 2010) to the supplementary numerus clausus, alternative-entry routes (passerelles) and reorientation entries (droit au remords), and the numerus clausus set all admissions to the second year for the last time in 2020; in 2021, the first year of the reform still admitted the last cohort of students who had stayed in the former common first year of health studies (PACES), alongside those who entered the first year in 2020 under the new regime, according to the Court of Audit.
 Sources
-Texts, read on Légifrance (API) and in DILA’s Journal officiel data (in French): order of 8 April 2013 on the regime of studies for the first and second cycles of medical studies, art.
+Texts, read on Légifrance, the official legal database (API), and in the Journal officiel data published by DILA, the legal and administrative information directorate (in French): order of 8 April 2013 on the regime of studies for the first and second cycles of medical studies, art.
 1; Education Code, art.
 L631-1 (version in force and versions that entered into force in 2004, 2010, 2020 and 2023) and L632-2; Law no.
 2022-1616 of 23 December 2022 on the financing of social security for 2023, art.
 37; Public Health Code, art.
-R6153-1-2 and L1434-4; Constitution, art.
-6, quoted in the English translation published by the Conseil constitutionnel; orders of 13 September 2021 and 16 October 2026 setting the national multi-year targets.
+R6153-1-2, R6153-46, R6153-51 and L1434-4; Constitution, art.
+6, quoted in the English translation published by the Constitutional Council; orders of 13 September 2021 and 16 October 2026 setting the national multi-year targets; decree of 23 October 2026 (opinion of the national conference).
 Regional health agency of Provence-Alpes-Côte d’Azur, press release of 4 November 2026.
 Interministerial instruction no.
 DGOS/RH2/DGESIP/2026/44 of 21 May 2026 on the implementation of the fourth year of the diploma of specialised studies in general practice (Bulletin officiel of the health ministry), an implementing text without binding force (in French).
 DREES, Quelle démographie récente et à venir pour les professions médicales et pharmaceutique? [What recent and future demography for the medical and pharmaceutical professions?], Les Dossiers de la DREES no.
 76, March 2021, chart 8 (source ONDPS); demography of health professionals, RPPS, published 2 July 2026 (in French).
 Orders setting the number of third-cycle medical students who may be assigned, by specialty and by territorial subdivision, extracts of the authenticated electronic Journal officiel (Légifrance, in French): orders of 31 July 2023 (with its amending orders of 23 August and 14 September 2023; academic year 2023-2024), 7 July 2024 (2024-2025), 30 July 2025 (2025-2026) and 4 August 2026 (2026-2027), annexes I and II.
+Court of Audit (Cour des comptes), Le troisième cycle des études de médecine, report to the Senate social affairs committee, 2026, pp.
+62 (table no.
+7) and 65 (table no.
+10); L’accès aux études de santé.
+Quatre ans après la réforme, une simplification indispensable, report to the Senate social affairs committee, December 2024 (in French).
 ONDPS, review of the national multi-year targets 2021-2025 for the training of doctors, midwives, dentists and pharmacists, note of 19 December 2025 (in French).
 Download the data (CC BY 4.0 licence): CSV, long format; JSON, with definitions and the record of the checks (field names and some labels in French).
-The version of this dataset of 12 October 2026, revision included, is archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23212664; the additions and corrections made since (bounds of the national target, internship posts) are not yet included.
+The 12 October 2026 version of this dataset, which includes the page’s revision, is archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23307900 (all versions: doi:10.5281/zenodo.23212664); the additions and corrections made since (2026-2030 national targets and bounds of the 2021-2025 ones, residency posts, posts filled according to the Court of Audit, practising doctors from 2012 to 2026) are not yet included.
 How these figures were checked, and the gap that remains
-The figures, quotations, checks and charts are produced by a single script.
+The figures drawn from the texts and series, the quotations, checks and charts are produced by a single script; those cited in the “Tested against the research literature” block come from the literature.
 Durations and quotations are read in the archived texts, the DREES series in its file, and the dates of the fourth-year timetable in the law and in the instruction.
-The admissions from 2021 to 2025 and the five-year totals, published as an image by the ONDPS, are transcribed: the script checks the sum of the annual admissions against the printed total (an error in one year offset by another would go unnoticed), finds that total, the 2025 admissions and capacity and the national target in the text of the document, compares the totals from 2001 to 2015 with the DREES series, and checks that the 2016-2020 total, read twice on the image, gives back the increase and the annual average that the text prints.
-Residency posts for 2024 to 2026 are read in the orders from the position of the cells; those for 2023, published as images, were read by eye; for each annex, the script checks that the sum of the twenty-eight university hospitals equals the published total.
+The admissions from 2021 to 2025 and the five-year totals, published as an image by the ONDPS, are transcribed: the script checks the sum of the annual admissions against the printed total (an error in one year offset by another would go unnoticed), finds that total, the 2025 admissions and capacity and the national target in the text of the document, compares the totals from 2001 to 2015 with the DREES series, and checks that the 2016-2020 total, read twice on the image, reproduces the increase and the annual average that the text prints.
+Residency posts for 2024 to 2026 are read in the orders from the position of the cells; those for 2023, published as images, were read by eye; for each annex, the script checks that the sum of the posts of the twenty-eight university hospitals equals the published total.
 It stops if a piece of data no longer meets the conditions on which the main sentences depend.
-The level of admission of those admitted in 2021-2025.
+The year of the curriculum that those admitted in 2021-2025 enter.
 The law provides that candidates “peuvent être admis en deuxième ou en troisième année du premier cycle” [our translation: “may be admitted to the second or third year of the first cycle”] (Education Code, art.
 L631-1).
-The ONDPS counts intake capacities as places offered “à partir de la 2ème ou 3ème année du 1er cycle” [our translation: “from the 2nd or 3rd year of the 1st cycle”] and specifies that “l’ONP comprend les admis de passerelles” [our translation: “the ONP includes those admitted through alternative-entry routes”].
+The ONDPS counts intake capacities as places offered “à partir de la 2ème ou 3ème année du 1er cycle” [our translation: “from the 2nd or 3rd year of the 1st cycle”] and specifies that “l’ONP comprend les admis de passerelles” [our translation: “the ONP [national multi-year target] includes those admitted through alternative-entry routes”].
 It compares those admitted with the total numerus clausus of 2016-2020, which includes alternative-entry routes.
 It does not publish the share of those admitted to the third year.
 The 27% increase.
@@ -220,7 +265,7 @@ The ONDPS thus compares students admitted with places, treating the numerus clau
 The gap between the two sources.
 The DREES series matches exactly the five-year totals published by the ONDPS for 2001-2005, 2006-2010 and 2011-2015.
 For 2016-2020, the sum of the DREES values exceeds the ONDPS total by 101 places, about 0.2% of that total.
-That total, read twice on the image, is the only one of the two that gives back the 27% increase printed by the ONDPS (the DREES sum would give 26%): the gap is not a reading error.
+That total, read twice on the image, is the only one of the two that reproduces the 27% increase printed by the ONDPS (the DREES sum would give 26%): the gap is not a reading error.
 The DREES value for 2020 carries an asterisk whose legend was not found.
 The gap is published, not corrected.
 Reusing this page
@@ -245,27 +290,35 @@ Students admitted into the medical curriculum in France, 1972-2025
 Places filled in the second year of French medical studies were divided by 2.5 between 1972 and 1993 (3,500 places filled), then rose again; 55,078 students were admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025.
 Interpretive caveat.
 Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes.
-Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted.
+Until 2020, places filled under the numerus clausus, widened to the supplementary numerus clausus, alternative-entry routes and reorientation entries from 2011 (partly from 2010); since 2021, students admitted.
 Each bar at the year published by the source, no shift.
 DREES, Dossier no.
 76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)
 Download PNG
 SVG
+Practising general practitioners in France, 2012-2026: a headcount that has not increased
+On 1 January 2026, 100,974 general practitioners were practising in France, against 101,435 on 1 January 2012 (−0.5%), while all practising doctors went from 215,930 to 242,185 (+12%).
+Interpretive caveat.
+A headcount at a given date, not a flow: it depends on entries, departures and choices of specialty; it does not by itself identify the causes of its change.
+Open circle: 2024 headcounts, reconstructed by DREES (register extracted on 30 September 2024).
+DREES, demography of health professionals, RPPS (published 2 July 2026)
+Download PNG
+SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Can a campaign promise produce results within five years?” Légifrance, Conseil constitutionnel, Bulletin officiel, DREES and ONDPS data, retrieved 17 November 2026 (texts read on Légifrance on 5, 6, 11 and 12 October 2026; instruction of 21 May 2026; DREES, 2 July 2026; ONDPS, 19 December 2025; orders setting the national targets of 13 September 2021 and 16 October 2026; orders on residency posts, Journal officiel 2023 to 2026, those of 2023 read on 7 November 2026; regional health agency of Provence-Alpes-Côte d’Azur, press release of 4 November 2026, read on 17 November 2026). https://stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/
+“Can a campaign promise produce results within five years?” Légifrance, Constitutional Council, Bulletin officiel, DREES, ONDPS and Court of Audit data, retrieved 13 December 2026 (texts read on Légifrance on 5, 6, 11 and 12 October 2026; instruction of 21 May 2026; DREES, 2 July 2026, file re-read on 13 December 2026; ONDPS, 19 December 2025; orders setting the national targets of 13 September 2021 and 16 October 2026; orders on residency posts, Journal officiel 2023 to 2026, those of 2023 read on 7 November 2026; regional health agency of Provence-Alpes-Côte d’Azur, press release of 4 November 2026, read on 17 November 2026; Cour des comptes, Le troisième cycle des études de médecine, July 2026, read on 13 December 2026). https://stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/
 Copy citation
 In three sentences
 Under the rules applying to students who entered residency from the 2023 academic year, training a general practitioner in France takes at least ten years from the first year, twice the length of a presidential term; comparison of scale only.
-The number of students admitted to the second year is decided on three tiers: the State’s target, then the targets that each university sets on the binding opinion of the regional health agency and, since 29 June 2025, of the territorial health councils, and the capacities it votes.
+The number of medical students is decided at three tiers: the State’s target, then the targets that each university sets on the binding opinion of the regional health agency and, since 29 June 2025, of the territorial health councils, and the capacities it votes on.
 Places filled fell by a factor of 2.5 between 1972 and 1993, before rising again; 55,078 students were admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025.
 Copy summary
 The data
-The lengths of the general practice curriculum and of the term read in the texts, the places filled under the numerus clausus from 1972 to 2020, the students admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025 and the practising doctors who qualified abroad; the same content exists as CSV, in long format, readable in a spreadsheet.
+The lengths of the general practice curriculum and of the term read in the texts, the places filled under the numerus clausus from 1972 to 2020, the students admitted to the second year (or the third, through an alternative-entry route) from 2021 to 2025, the residency posts opened from 2023-2024 to 2026-2027, in general practice (including those of public service commitment contract signatories) and across all specialties, the general-practice residency posts opened and filled in 2017 and 2025 according to the Court of Audit, the 2026-2030 national target (minimum and value per year), all practising doctors and practising general practitioners from 2012 to 2026, and the practising doctors who qualified abroad in 2012 and 2026; these series also exist as CSV, in long format, readable in a spreadsheet, and the JSON adds the definitions and the record of the checks.
 Download JSON CSV
 Data and charts CC BY 4.0 — free reuse, including commercial, with attribution.
 Text under copyright — short quotations permitted, full reproduction on request.
-The raw series belong to their producers (Légifrance, Conseil constitutionnel, Bulletin officiel, DREES and ONDPS), under their own terms.
+The raw series belong to their producers (Légifrance, Constitutional Council, Bulletin officiel, DREES, ONDPS and Court of Audit), under their own terms.
 All resources: data, explainers and reference material →
 Share
 WhatsApp
@@ -278,10 +331,13 @@ Two bars on the same scale, in years.
 Above, the general practice curriculum: first cycle, second cycle, then a single block of general practice residency whose last year, darker, is spent under supervised autonomy; a bracket marks the duration counted from admission to the second year.
 Below, a presidential term, on the same scale.
 The values are in the text that follows.
-Annual bars of students admitted to the second year of the French medical curriculum, from 1972 to 2025: a fall to a minimum in the early 1990s, then a rise; two dotted lines mark the widening of scope in 2010-2011 and the end of the numerus clausus in 2021.
+Annual bars of students admitted to the second year of the French medical curriculum, from 1972 to 2025: a fall to a minimum in the early 1990s, then a rise; two dotted lines mark the widening of scope in 2010 and 2011 and the end of the numerus clausus in 2021; the bars for places filled, up to 2020, are darker than those for students admitted.
+The values are in the text that follows.
+Two index lines, base 100 on 1 January 2012: the one for all practising doctors rises until 2026; the one for practising general practitioners stays close to its starting level and ends slightly below it; 2024, a year reconstructed by the DREES, is marked with an open circle on both lines.
 The values are in the text that follows.
 Training a general practitioner in France, and the length of a presidential term
 Students admitted into the medical curriculum in France, 1972-2025
+Practising general practitioners in France, 2012-2026: a headcount that has not increased
 Training a general practitioner in France, and the length of a presidential term
 General practice
 1st
@@ -325,21 +381,45 @@ Effects on care remain possible before graduation: from the second cycle onwards
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/
 Students admitted into the medical curriculum in France, 1972-2025
 admissions to the second year of the first cycle, or directly to the third year through an alternative-entry route
-1993: 3,500 (lowest) - - 2010-2011: alternative routes included - - 2021: end of the numerus clausus
+1993: 3,500 (lowest)
+2010 and 2011: scope widened
+2021: end of the numerus clausus
+places filled (DREES)
+admitted (ONDPS)
 DREES, Dossier no.
 76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)
 Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes.
-Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted.
+Until 2020, places filled under the numerus clausus, widened to the supplementary numerus clausus, alternative-entry routes and reorientation entries from 2011 (partly from 2010); since 2021, students admitted.
 Each bar at the year published by the source, no shift.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Students admitted into the medical curriculum in France, 1972-2025
 admissions to the second year of the first cycle, or directly to the third year through an alternative-entry route
-2010-2011: alternative routes included
+2010 and 2011: scope widened
 2021: end of the numerus clausus
+places filled (DREES)
+admitted (ONDPS)
 DREES, Dossier no.
 76 (2021), chart 8, source ONDPS (1972-2020); ONDPS, 2021-2025 report (admissions)
 Admissions to the second year of the first cycle, or directly to the third for some alternative-entry routes.
-Until 2020, places filled under the numerus clausus, widened to alternative-entry routes and reorientation entries from 2010-2011; since 2021, students admitted.
+Until 2020, places filled under the numerus clausus, widened to the supplementary numerus clausus, alternative-entry routes and reorientation entries from 2011 (partly from 2010); since 2021, students admitted.
 Each bar at the year published by the source, no shift.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/
-By Stéphane Lalut, economist and independent researcher.
+Practising general practitioners in France, 2012-2026: a headcount that has not increased
+index 100 on 1 January 2012; practising doctors registered in the
+RPPS
+All practising doctors: 215,930 in 2012, 242,185 in 2026 (index 112.2)
+Practising GPs: 101,435 in 2012, 100,974 in 2026 (index 99.5)
+DREES, demography of health professionals, RPPS (published 2 July 2026)
+A headcount at a given date, not a flow: it depends on entries, departures and choices of specialty; it does not by itself identify the causes of its change.
+Open circle: 2024 headcounts, reconstructed by DREES (register extracted on 30 September 2024).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Practising general practitioners in France, 2012-2026: a headcount that has not increased
+index 100 on 1 January 2012; practising doctors registered in the RPPS
+2024: reconstructed
+2012: 215,930 practising doctors, including 101,435 practising GPs
+All practising doctors 242,185; index 112.2
+Practising GPs 100,974; index 99.5
+DREES, demography of health professionals, RPPS (published 2 July 2026)
+A headcount at a given date, not a flow: it depends on entries, departures and choices of specialty; it does not by itself identify the causes of its change.
+Open circle: 2024 headcounts, reconstructed by DREES (register extracted on 30 September 2024).
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/

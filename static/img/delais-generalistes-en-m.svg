@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 752" role="img" font-variant-numeric="tabular-nums" aria-labelledby="dgm-t dgm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="dgm-t">Practising general practitioners in France, 2012-2026: a headcount that has not increased</title><desc id="dgm-d">Two index lines, base 100 on 1 January 2012, up to 1 January 2026. All practising doctors go from 215,930 to 242,185 (index 112.2); practising general practitioners, from 101,435 to 100,974 (index 99.5); their lowest value, 99,009 in 2024, is that of a year reconstructed by DREES, marked with an open circle.</desc>
+<rect width="300" height="752" fill="#ffffff"/>
+<text x="0.0" y="20.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">Practising general</text>
+<text x="0.0" y="42.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">practitioners in France,</text>
+<text x="0.0" y="64.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">2012-2026: a headcount that</text>
+<text x="0.0" y="86.0" font-size="17" fill="#0A0A0E" text-anchor="start" font-weight="600">has not increased</text>
+<text x="0.0" y="126.0" font-size="13.5" fill="#52514e" text-anchor="start">index 100 on 1 January 2012;</text>
+<text x="0.0" y="144.0" font-size="13.5" fill="#52514e" text-anchor="start">practising doctors registered in the</text>
+<text x="0.0" y="162.0" font-size="13.5" fill="#52514e" text-anchor="start">RPPS</text>
+<line x1="34" y1="358.0" x2="294" y2="358.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="363.0" font-size="13.5" fill="#6f6c66" text-anchor="end">95</text>
+<line x1="34" y1="318.0" x2="294" y2="318.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="323.0" font-size="13.5" fill="#6f6c66" text-anchor="end">100</text>
+<line x1="34" y1="278.0" x2="294" y2="278.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="283.0" font-size="13.5" fill="#6f6c66" text-anchor="end">105</text>
+<line x1="34" y1="238.0" x2="294" y2="238.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="243.0" font-size="13.5" fill="#6f6c66" text-anchor="end">110</text>
+<line x1="34" y1="198.0" x2="294" y2="198.0" stroke="#e1e0d9" stroke-width="0.6"/>
+<text x="30.0" y="203.0" font-size="13.5" fill="#6f6c66" text-anchor="end">115</text>
+<polyline points="34.0,318.0 52.6,311.8 71.1,304.5 89.7,299.2 108.3,293.8 126.9,289.1 145.4,284.2 164.0,284.2 182.6,275.9 201.1,273.5 219.7,270.1 238.3,265.3 256.9,253.2 275.4,239.1 294.0,220.7" fill="none" stroke="#8a8f98" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="294.0" cy="220.7" r="3" fill="#8a8f98"/>
+<circle cx="256.9" cy="253.2" r="3" fill="#ffffff" stroke="#8a8f98" stroke-width="1.6"/>
+<polyline points="34.0,318.0 52.6,318.4 71.1,314.3 89.7,314.1 108.3,315.1 126.9,315.5 145.4,314.0 164.0,318.4 182.6,318.6 201.1,324.4 219.7,329.8 238.3,333.6 256.9,337.1 275.4,329.2 294.0,321.6" fill="none" stroke="#184f95" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="294.0" cy="321.6" r="3" fill="#184f95"/>
+<circle cx="256.9" cy="337.1" r="3" fill="#ffffff" stroke="#184f95" stroke-width="1.6"/>
+<text class="val" x="294.0" y="211.7" font-size="15" fill="#6f6c66" text-anchor="end" font-weight="600">112.2</text>
+<text class="val" x="294.0" y="312.6" font-size="15" fill="#184f95" text-anchor="end" font-weight="600">99.5</text>
+<text x="34.0" y="376.0" font-size="13.5" fill="#6f6c66" text-anchor="start">2012</text>
+<text x="182.6" y="376.0" font-size="13.5" fill="#6f6c66" text-anchor="middle">2020</text>
+<text x="294.0" y="376.0" font-size="13.5" fill="#6f6c66" text-anchor="end">2026</text>
+<line x1="0" y1="402.0" x2="14" y2="402.0" stroke="#6f6c66" stroke-width="3"/>
+<text class="val" x="20.0" y="407.0" font-size="13.5" fill="#6f6c66" text-anchor="start">All practising doctors: 215,930</text>
+<text class="val" x="20.0" y="426.0" font-size="13.5" fill="#6f6c66" text-anchor="start">in 2012, 242,185 in 2026</text>
+<text class="val" x="20.0" y="445.0" font-size="13.5" fill="#6f6c66" text-anchor="start">(index 112.2)</text>
+<line x1="0" y1="467.0" x2="14" y2="467.0" stroke="#184f95" stroke-width="3"/>
+<text class="val" x="20.0" y="472.0" font-size="13.5" fill="#184f95" text-anchor="start">Practising GPs: 101,435 in 2012,</text>
+<text class="val" x="20.0" y="491.0" font-size="13.5" fill="#184f95" text-anchor="start">100,974 in 2026 (index 99.5)</text>
+<line x1="0" y1="509.0" x2="300" y2="509.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0.0" y="530.0" font-size="13.5" fill="#52514e" text-anchor="start">DREES, demography of health</text>
+<text class="pied-source" x="0.0" y="547.0" font-size="13.5" fill="#52514e" text-anchor="start">professionals, RPPS (published</text>
+<text class="pied-source" x="0.0" y="564.0" font-size="13.5" fill="#52514e" text-anchor="start">2 July 2026)</text>
+<text class="pied-note" x="0.0" y="585.0" font-size="13.5" fill="#52514e" text-anchor="start">A headcount at a given date, not a</text>
+<text class="pied-note" x="0.0" y="602.0" font-size="13.5" fill="#52514e" text-anchor="start">flow: it depends on entries,</text>
+<text class="pied-note" x="0.0" y="619.0" font-size="13.5" fill="#52514e" text-anchor="start">departures and choices of specialty;</text>
+<text class="pied-note" x="0.0" y="636.0" font-size="13.5" fill="#52514e" text-anchor="start">it does not by itself identify the</text>
+<text class="pied-note" x="0.0" y="653.0" font-size="13.5" fill="#52514e" text-anchor="start">causes of its change. Open circle:</text>
+<text class="pied-note" x="0.0" y="670.0" font-size="13.5" fill="#52514e" text-anchor="start">2024 headcounts, reconstructed by</text>
+<text class="pied-note" x="0.0" y="687.0" font-size="13.5" fill="#52514e" text-anchor="start">DREES (register extracted on</text>
+<text class="pied-note" x="0.0" y="704.0" font-size="13.5" fill="#52514e" text-anchor="start">30 September 2024).</text>
+<text class="pied-licence" x="0.0" y="725.0" font-size="13.5" fill="#6f6c66" text-anchor="start">Compiled by Stéphane Lalut,</text>
+<text class="pied-licence" x="0.0" y="742.0" font-size="13.5" fill="#6f6c66" text-anchor="start">CC BY 4.0 · stephane-lalut.com</text>
+</svg>

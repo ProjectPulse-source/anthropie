@@ -5,8 +5,8 @@
   "budget-2027-votre-commune/_index.md": "2026-12-05",
   "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.en.md": "2026-12-13",
   "ce-que-la-france-peut-decider-dans-l-union-europeenne/_index.md": "2026-12-13",
-  "comment-savoir-si-une-promesse-est-tenue/_index.en.md": "2026-11-18",
-  "comment-savoir-si-une-promesse-est-tenue/_index.md": "2026-11-18",
+  "comment-savoir-si-une-promesse-est-tenue/_index.en.md": "2026-12-14",
+  "comment-savoir-si-une-promesse-est-tenue/_index.md": "2026-12-14",
   "cout-de-la-dette-publique/_index.en.md": "2026-11-18",
   "cout-de-la-dette-publique/_index.md": "2026-11-18",
   "data-centers-puissance-reservee/_index.en.md": "2026-11-04",
@@ -185,12 +185,16 @@
   "comment-savoir-si-une-promesse-est-tenue/_index.en.md": [
    "2026-11-06",
    "2026-11-18",
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-13",
+   "2026-12-14"
   ],
   "comment-savoir-si-une-promesse-est-tenue/_index.md": [
    "2026-11-06",
    "2026-11-18",
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-13",
+   "2026-12-14"
   ],
   "communs-negatifs/_index.en.md": [
    "2026-07-26",
@@ -501,14 +505,16 @@
    "2026-11-05",
    "2026-11-18",
    "2026-11-19",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "que-peut-faire-un-president-promesse-par-promesse/_index.md": [
    "2026-11-04",
    "2026-11-05",
    "2026-11-18",
    "2026-11-19",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "quest-ce-que-lanthropie/_index.en.md": [
    "2026-04-03",
@@ -606,12 +612,16 @@
   "une-loi-votee-s-applique-t-elle-tout-de-suite/_index.en.md": [
    "2026-11-05",
    "2026-11-06",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-13",
+   "2026-12-14"
   ],
   "une-loi-votee-s-applique-t-elle-tout-de-suite/_index.md": [
    "2026-11-05",
    "2026-11-06",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-13",
+   "2026-12-14"
   ],
   "une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/_index.en.md": [
    "2026-11-05",
@@ -619,7 +629,9 @@
    "2026-11-07",
    "2026-11-18",
    "2026-11-25",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-13",
+   "2026-12-14"
   ],
   "une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/_index.md": [
    "2026-11-05",
@@ -627,7 +639,9 @@
    "2026-11-07",
    "2026-11-18",
    "2026-11-25",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-13",
+   "2026-12-14"
   ]
  }
 }

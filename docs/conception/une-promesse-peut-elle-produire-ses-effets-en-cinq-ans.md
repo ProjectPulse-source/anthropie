@@ -44,6 +44,8 @@ conformes aux textes) et l. 40-63 (L631-1 et ses versions, conformes) ; lot `cor
 art. R. 6153-46, relu le 24/11), `JUGE\CONCLUSIONS_INTERDITES_N08.md` (faits établis ; R. 6153-51 relu le 25/11) ; postes
 d'internat : arrêtés annuels archivés par le générateur (garde P1).
 
+Relecture du 13/12/2026 (lot promesses-d) : la Cour des comptes (octobre 2026, p. 65) donne les postes d'internat de médecine générale non pourvus (43 en 2025, 207 en 2017), que la page disait introuvables (lu par la session ; `LITTERATURE_delais.md`) ; le même fichier RPPS que la page lit compte 100 974 généralistes actifs au 1er janvier 2026, contre 101 435 en 2012 (`_R1`, § 7, point 5) ; le seuil minimal de 2026-2030 dépasse de 10 % les admis de 2025 (`_R1`, § 7, point 3).
+
 ### Mécanisme explicatif
 
 La durée du cursus est une somme de durées écrites dans les textes. La participation aux soins commence avant le diplôme et
@@ -75,6 +77,14 @@ comparaison au mandat est une comparaison d'échelle, non un effet.
 
 Aucune série ne mesure quand les patients voient la différence, ni la part des soins assurée par les étudiants et les
 internes ; les postes d'internat publiés sont des postes ouverts, non pourvus ; l'effectif des premiers docteurs juniors n'est publié par aucune source nationale lue au 17/11/2026.
+
+### Objection la plus forte
+
+D'autres leviers que la formation agissent plus vite : médecins diplômés à l'étranger, délégation de tâches, installation des jeunes médecins. Test : la page porte sur la formation et le dit ; les diplômés à l'étranger y sont comptés en stock ; la recherche mesure l'effet du lieu d'internat sur l'installation, douze ans plus tard (`LITTERATURE_delais.md`). Sort : l'objection élargit la question, elle ne renverse pas la réponse sur la formation. Qu'affirmons-nous de trop ? L'objectif dit « national » alors qu'il est fixé par université (`_R1`, P2-1) ; P2-4, P2-6 à P2-8. Que savons-nous que nous n'avons pas encore dit ? Les postes pourvus, le stock de généralistes, l'objectif contre les admissions, le décret non paru, le décret du 23/10/2026 : dits.
+
+### Formats relus isolément
+
+Chapô ; encadré d'ouverture ; figure des généralistes actifs et sa phrase ; réponses de FAQ ; bloc à réutiliser ; textes des figures et cartes de partage : relus seuls le 13/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -121,3 +131,4 @@ généraliste », « numerus clausus »), citations par les moteurs génératifs
   dispositif ; sa mise en œuvre ne prouve pas que la promesse est tenue). FR et EN. Premier écran retesté conforme
   (`JUGE\PREMIER_ECRAN_L_M_2611_RESULTATS.md` du lot). Refonte de la figure du cursus écartée comme secondaire : elle
   montre déjà l'internat de quatre ans à côté du mandat de cinq ans, à la même échelle.
+- Lot promesses-d (13/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-d\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.

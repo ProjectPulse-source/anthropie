@@ -1,5 +1,28 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-14 — Promesses, seconde passe (lot `promesses-d`) : « Neuf promesses », « Mesurer », « Appliquer », « Délais » refondus et publiés (FR et EN)
+
+- **Méthode** : `/reprise-ressource` (méthode § R2, niveau du pilote Europe). Relecture des sources et des citations à la pièce
+  (136 attributions), lettre de la page contrôlée, deux relectures phrase à phrase FR et EN, figures contrôlées jusqu'à zéro
+  défaut nouveau, juge interne à l'aveugle, premier écran testé, **jugement externe à l'aveugle** (dossier avant/après de 191
+  pages) : version proposée retenue sur les quatre pages, 0 P0, P1 D-01 à D-10 corrigés et arbitrés par écrit. Dossier :
+  `D:\PRO\06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-d\` (`LOT.md`, `RAPPORT.md`, `EXTERNE\ARBITRAGE.md`).
+- **Neuf promesses** : faits relus au 13/12 (Sénat, Depp, Insee, Eurostat 2025, règlement (UE) 2026/2280) ; confrontation à la
+  recherche (Thomson et al., Brouard et al.) ; immigration dite aux catégories d'Eurostat ; 49.3 attribué au Premier ministre ;
+  annexe III de la directive 2006/112/CE. Le correctif du 13/12 (`0729dadb`) reste au journal.
+- **Mesurer** : séries de la catégorie A corrigées du décret « sanctions » (champ réduit dit, écart non attribué au décret) ;
+  délibéré de l'ASP du 02/07/2026 et rétropolation après 2027 ; indicateur du BIT recommandé par le Cnis (2008) ; Allemagne et
+  Royaume-Uni ; évaluation Dares-IPP (effet net non significatif).
+- **Appliquer** : délai des mesures mesuré sur le baromètre de l'Assemblée nationale (1 619 des 4 952 mesures, 33 %, dans les six
+  mois, délai jusqu'au référencement de l'acte ; médiane de 238 jours sur 4 400 ; règles qui retrouvent les 30 % et 8 mois et
+  18 jours du producteur) ; délai moyen du Sénat confronté ; segment de même définition 2015-2016 à 2023-2024 (garde A12,
+  citations de calendrier gardées par A7) ; garde E4j ; figure `appliquer-delai` ; carte de partage datée par le jeu.
+- **Délais** : postes d'internat ouverts et pourvus (Cour des comptes, 3 550 / 3 593 en 2025) ; généralistes actifs (RPPS) ;
+  objectif 2026-2030 donné comme moyenne d'un seuil quinquennal ; Silhol (association moyenne) ; étude espagnole.
+- **Contrôles** : générateurs `--check` (27, 14 et 19 gardes) et autotests de mutation ; `outils\chaine_ressource.py` sur les
+  huit adresses à 0 (check-all, build CI, typo, liens, rendu, dates, balisage, relecture attestée, recette 320-1 440 px),
+  instantanés refaits ; premier écran au téléphone testé. `static/llms.txt` : sans objet (aucun fait des quatre pages).
+
 ## 2026-12-13 (nuit) — « Neuf promesses » : correctif minimal de deux faits périmés (FR et EN)
 
 - **Page** `/que-peut-faire-un-president-promesse-par-promesse/` : (1) « Salaires » disait que le dernier coup de pouce au

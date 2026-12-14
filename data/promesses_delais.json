@@ -1,6 +1,6 @@
 {
- "releve_le": "2026-11-06",
- "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Légifrance (DILA), DREES, ONDPS, Bulletin officiel santé",
+ "releve_le": "2026-12-13",
+ "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Légifrance (DILA), DREES, ONDPS, Bulletin officiel santé, Cour des comptes",
  "meta": {
   "page": "https://stephane-lalut.com/une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/",
   "protocole": "fiches de preuve v2, volet Délais, E1 à E3 ; refonte du 12/10/2026",
@@ -72,6 +72,10 @@
    "postes_2026": {
     "id": "arrêté du 4 août 2026, JORF n° 0181 du 5 août 2026, texte 15 (JORFTEXT000054618874)",
     "sha256": "d067350756f90ceec9e35b62381e371e0594a700280fa7dd0991e678edf0749b"
+   },
+   "cc": {
+    "id": "Cour des comptes, Le troisième cycle des études de médecine, communication à la commission des affaires sociales du Sénat, juillet 2026 (pied de page : octobre 2026), https://vie-publique.fr/files/rapport/pdf/305088.pdf",
+    "sha256": "aaf55994b01ef0b8eabe5b3eec79bd1d3ab462a59ea8fe3b32ba77bc76f6753a"
    }
   },
   "definitions": {
@@ -84,7 +88,11 @@
    "total_2016_2020": "somme sur 5 ans du numerus clausus total, passerelles comprises (ONDPS, note 6) ; lu sur l'image de la figure 2, relu le 12/10/2026, contrôlé par la hausse de 27 % et la moyenne annuelle de 8 700 places imprimées dans le texte",
    "diplome_etranger": "médecins actifs au 1er janvier dont le diplôme a été obtenu à l'étranger : un stock, pas un flux d'arrivées ; le lieu du diplôme ne dit pas la nationalité",
    "postes_internat_ouverts": "postes OUVERTS par les arrêtés annuels aux étudiants qui entrent en troisième cycle (internat), par spécialité : annexe I hors contrat d'engagement de service public (CESP), annexe II CESP ; ce ne sont pas des postes pourvus ; lus par position dans les extraits du JO authentifiés, somme des 28 CHU égale au total publié",
-   "debut_consolidation": "date PRÉVUE par l'instruction du 21 mai 2026 (document non opposable), non constatée au relevé"
+   "debut_consolidation": "date PRÉVUE par l'instruction du 21 mai 2026 (document non opposable), non constatée au relevé",
+   "postes_pourvus_cour_des_comptes": "postes d'internat de médecine générale ouverts, et pourvus à l'issue de la procédure d'affectation, en 2017 et en 2025 : Cour des comptes, tableau n° 10, p. 65, « d'après les arrêtés d'ouverture et données ONDPS », lu par position ; postes ouverts de 2025 égaux à ceux de l'arrêté du 30 juillet 2025, annexes I et II (CESP compris) ; un poste vacant est un poste ouvert non choisi, et la procédure ouvre à dessein plus de postes que de candidats (p. 62)",
+   "generalistes_actifs": "médecins enregistrés à l'Ordre, actifs au 1er janvier, de spécialité agrégée « 1-Médecine générale » (DREES, RPPS, onglet « Effectifs par lieu diplome », ligne nationale) : un effectif présent, non un flux ; 2024 reconstitué par la DREES (extraction au 30 septembre 2024) ; indice = effectif / effectif de 2012 × 100",
+   "objectif_par_an": "seuil minimal de l'objectif national pluriannuel 2026-2030 pour la médecine (arrêté du 16 octobre 2026) divisé par les cinq années de la période ; l'annexe I de l'arrêté imprime la même valeur annualisée ; un nombre de professionnels à former, comparé aux étudiants admis en 2025 (ONDPS)",
+   "part_medecine_generale": "postes de médecine générale / postes de toutes spécialités, annexes I et II des arrêtés (2023-2024 : arrêté du 31 juillet 2023 modifié)"
   },
   "ecart_documente": {
    "2016-2020": "la somme des valeurs DREES dépasse de 101 le total imprimé par l'ONDPS ; non expliqué (la valeur 2020 de la DREES porte un astérisque sans légende trouvée) ; publié, non corrigé"
@@ -102,9 +110,14 @@
   "D7 : diplome a l'etranger 6.6 % (2012) -> 11.3 % (2026), stock",
   "P0-P3 : postes d'internat 2024/2025/2026, 28 CHU par annexe, somme = total publie ; medecine generale 3221 -> 3593 -> 4070 ; part 40.4 -> 39.7 %",
   "P5 : postes d'internat 2023-2024 (images du JO lues, 28 CHU par annexe, sommes = totaux imprimes ; modificatifs du 23/08 et du 14/09/2023 appliques) : medecine generale 3856, total 9485",
-  "Q1-Q2, T2-T4 : pages FR et EN avec front matter, carte, libelles des figures",
-  "D1 bis : 36 citations des textes retrouvees mot pour mot ; D1 ter : 35 traductions, nombres controles",
-  "parite des 4 figures telephone (16 valeurs dessinees) ; Q1-Q2 sur les fiches Reutiliser"
+  "P7-P8 : part de la medecine generale 40.7 -> 40.4 -> 40.3 -> 39.7, strictement decroissante ; annexe II = postes CESP (intitule lu, 2024/2025/2026)",
+  "CC4-CC5 : tableau n° 7 (note), 2024 : 692 postes ouverts (anciennes epreuves) + 7974 (nouvelles) = 8666 = tableau ; nouvelles epreuves = arrete 2024-2025 relu (7974)",
+  "CC0-CC2 : Cour des comptes, tableau n° 10 lu par position (medecine generale 2017 3306/3099, 2025 3593/3550 ; total 2025 8919/8738) ; vacants cites 207 et 43 = ouverts - pourvus ; 2025 = arrete relu (medecine generale 3593, total 8919)",
+  "R1-R3 : DREES RPPS 2012-2026, 2 x 15 effectifs entiers ; generalistes 101435 -> 100974 (-0.45 %), ensemble 215930 -> 242185 (+12.16 %)",
+  "O1-O2 : objectif 2026-2030 61230 / 5 ans = 12246 par an (= annexe I) ; admis 2025 11133 ; ecart +10.00 %",
+  "Q1-Q2, T2-T4, CC3 : pages FR et EN avec front matter, carte, libelles des figures",
+  "D1 bis : 38 citations des textes retrouvees mot pour mot ; D1 ter : 37 traductions, nombres controles",
+  "parite des 6 figures telephone (28 valeurs dessinees) ; Q1-Q2 sur les fiches Reutiliser"
  ],
  "calcul": {
   "s1": 6,
@@ -130,7 +143,27 @@
   "an_reforme": 2023,
   "loi": "2022-12-23",
   "debut": "2026-11-02",
-  "fin": "2027-11-01"
+  "fin": "2027-11-01",
+  "cc_vacants": {
+   "2025": 43,
+   "2017": 207
+  },
+  "cc_part_vacants_mg": [
+   6.261343012704174,
+   1.1967715001391594
+  ],
+  "cc_part_non_pourvus_toutes_2025": 2.029375490525844,
+  "objectif_par_an": {
+   "par_an": 12246,
+   "ans": 5,
+   "ecart": 9.99730530854217
+  },
+  "cc_postes_anciennes_epreuves_2024": {
+   "ouverts": 692,
+   "pourvus": 641
+  },
+  "generalistes_variation_pct": -0.45447823729481973,
+  "medecins_hausse_pct": 12.159033019960175
  },
  "series": {
   "places_pourvues": {
@@ -224,6 +257,62 @@
     "mg": 4070,
     "tot": 10260
    }
+  },
+  "medecins_actifs_rpps": {
+   "ensemble": {
+    "2012": 215930,
+    "2013": 217598,
+    "2014": 219566,
+    "2015": 221001,
+    "2016": 222453,
+    "2017": 223739,
+    "2018": 225046,
+    "2019": 225064,
+    "2020": 227298,
+    "2021": 227946,
+    "2022": 228858,
+    "2023": 230143,
+    "2024": 233416,
+    "2025": 237214,
+    "2026": 242185
+   },
+   "medecine_generale": {
+    "2012": 101435,
+    "2013": 101385,
+    "2014": 101904,
+    "2015": 101935,
+    "2016": 101799,
+    "2017": 101755,
+    "2018": 101939,
+    "2019": 101381,
+    "2020": 101355,
+    "2021": 100621,
+    "2022": 99941,
+    "2023": 99457,
+    "2024": 99009,
+    "2025": 100019,
+    "2026": 100974
+   }
+  },
+  "postes_medecine_generale_cour_des_comptes": {
+   "2017": {
+    "ouverts": 3306,
+    "pourvus": 3099
+   },
+   "2025": {
+    "ouverts": 3593,
+    "pourvus": 3550
+   }
+  },
+  "postes_toutes_specialites_cour_des_comptes": {
+   "2017": {
+    "ouverts": 8281,
+    "pourvus": 7978
+   },
+   "2025": {
+    "ouverts": 8919,
+    "pourvus": 8738
+   }
   }
  },
  "affichage": {
@@ -290,7 +379,30 @@
   "etr_p26": "11,3",
   "etr_26": "27 464",
   "tot_26": "242 185",
-  "releve_le": "17/11/2026 (textes lus sur Légifrance les 05, 06, 11 et 12/10/2026 ; instruction du 21 mai 2026 ; DREES, 2 juillet 2026 ; ONDPS, 19 décembre 2025 ; arrêtés des objectifs nationaux du 13 septembre 2021 et du 16 octobre 2026 ; arrêtés de postes d'internat, JO de 2023 à 2026, ceux de 2023 lus le 07/11/2026 ; ARS Provence-Alpes-Côte d'Azur, communiqué du 4 novembre 2026, lu le 17/11/2026)",
+  "cc_ouv_2017": "3 306",
+  "cc_pourv_2017": "3 099",
+  "cc_ouv_2025": "3 593",
+  "cc_pourv_2025": "3 550",
+  "cc_vac_2017": "207",
+  "cc_vac_2025": "43",
+  "cc_ouv_anc_2024": "692",
+  "cc_vac_pct_2017": "6,3",
+  "cc_vac_pct_2025": "1,2",
+  "obj_an": "12 246",
+  "obj_vs_admis_pct": "10",
+  "postes_tot_2526": "8 919",
+  "mg_part_2425": "40,4",
+  "mg_part_2526": "40,3",
+  "mg_part_2627": "39,7",
+  "mg_part_2324": "40,7",
+  "postes_cesp_mg_2627": "312",
+  "mg_2012": "101 435",
+  "mg_2026": "100 974",
+  "med_2012": "215 930",
+  "med_2026": "242 185",
+  "med_hausse_pct": "12",
+  "mg_var_pct": "−0,5",
+  "releve_le": "13/12/2026 (textes lus sur Légifrance les 05, 06, 11 et 12/10/2026 ; instruction du 21 mai 2026 ; DREES, 2 juillet 2026, fichier relu le 13/12/2026 ; ONDPS, 19 décembre 2025 ; arrêtés des objectifs nationaux du 13 septembre 2021 et du 16 octobre 2026 ; arrêtés de postes d'internat, JO de 2023 à 2026, ceux de 2023 lus le 07/11/2026 ; ARS Provence-Alpes-Côte d'Azur, communiqué du 4 novembre 2026, lu le 17/11/2026 ; Cour des comptes, Le troisième cycle des études de médecine, juillet 2026, lu le 13/12/2026)",
   "cit_cycle1": "Le diplôme de formation générale en sciences médicales sanctionne le premier cycle ; il comprend six semestres de formation",
   "cit_cycle2": "Le diplôme de formation approfondie en sciences médicales, défini au présent arrêté, sanctionne le deuxième cycle ; il comprend six semestres de formation",
   "cit_mg": "qui, pour la spécialité de médecine générale, est d'une durée de quatre années",
@@ -327,17 +439,19 @@
   "cit_631_pass": "peuvent être admis en deuxième ou en troisième année du premier cycle",
   "cit_ondps_cae1": "à partir de la 2ème ou 3ème année du 1er cycle",
   "cit_ondps_onp_pass": "l'ONP comprend les admis de passerelles",
+  "cit_cc_vacants": "le nombre de postes ouverts non pourvus a fortement diminué (43 postes en 2025, soit moins de 1 % des postes, contre 207 postes vacants en 2017)",
+  "cit_cc_surnombre": "L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement.",
   "cit_cycle1_tr": "The general training diploma in medical sciences concludes the first cycle; it comprises six semesters of training",
   "cit_cycle2_tr": "The advanced training diploma in medical sciences, defined in this order, concludes the second cycle; it comprises six semesters of training",
   "cit_mg_tr": "which, for the specialty of general practice, lasts four years",
   "cit_37_tr": "The duration of the third cycle of medical studies for the specialty of general practice mentioned in 2° of I applies to students who begin this third cycle at the start of the 2023 academic year.",
-  "cit_supervision_tr": "The last year of the diploma of specialised studies in general practice is carried out as an internship, under a regime of supervised autonomy",
+  "cit_supervision_tr": "The last year of the diploma of specialised studies in general practice is carried out as a placement, under a regime of supervised autonomy",
   "cit_ambu_tr": "in approved places of ambulatory practice where one or more general practitioners work, and as a priority in the areas mentioned in 1° of article L. 1434-4 of the Public Health Code",
-  "cit_derog_tr": "Exceptionally and by derogation from the first paragraph of this II, an internship may be carried out in a hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.",
+  "cit_derog_tr": "Exceptionally and by derogation from the first paragraph of this II, a placement may be carried out in a hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.",
   "cit_zones_tr": "The areas characterised by an insufficient supply of care or by difficulties in access to care",
   "cit_dj1_tr": "The acts performed under this regime are performed by the docteur junior alone.",
-  "cit_dj3_tr": "Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of his practice, in accordance with the duty rosters.",
-  "cit_dj2_tr": "The docteur junior exercises his functions by delegation and under the responsibility of the practitioner he reports to.",
+  "cit_dj3_tr": "Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of their practice, in accordance with the duty rosters.",
+  "cit_dj2_tr": "The docteur junior exercises their functions by delegation and under the responsibility of the practitioner they report to.",
   "cit_dd76_objet_tr": "this lever can only affect the demographic situation with a delay equivalent to the length of the studies concerned",
   "cit_dd76_tr": "it therefore takes five to ten years (respectively for midwives and doctors) for a policy based on this lever to begin to produce its effects",
   "cit_631_cap_tr": "The intake capacities of the courses in the second and third years of the first cycle are determined annually by the universities.",
@@ -354,14 +468,16 @@
   "cit_ondps_9_11_tr": "professionals in practice 9 to 11 years later depending on the length of the training",
   "cit_ondps_nc_tr": "This is the sum over 5 years (2016-2020) of the numbers of the total numerus clausus, which includes the alternative-entry routes.",
   "cit_ondps_2630_tr": "preparatory work for the national conference that is to propose the national multi-year objectives",
-  "cit_instr_interne_tr": "The third-cycle student, working with the status of intern, carries out internships in hospital and in ambulatory settings, in order to discover the overall care of the patient and to begin to develop progressive autonomy, always under close supervision.",
+  "cit_instr_interne_tr": "The third-cycle student, working with the status of resident (interne), carries out placements in hospital and in ambulatory settings, in order to learn comprehensive patient care and to begin to develop progressive autonomy, always under close supervision.",
   "cit_instr_amb_tr": "mainly in ambulatory medicine",
-  "cit_instr_diplome_tr": "At the end of this fourth year, the training is validated by obtaining the DES in general practice.",
+  "cit_instr_diplome_tr": "At the end of this fourth year, the training is validated by obtaining the DES [diploma of specialised studies] in general practice.",
   "cit_instr_sup_tr": "always under close supervision",
   "cit_631_moyens_tr": "in particular as regards the financial and human resources made available, notably by the State",
   "cit_631_pass_tr": "may be admitted to the second or third year of the first cycle",
   "cit_ondps_cae1_tr": "from the 2nd or 3rd year of the 1st cycle",
-  "cit_ondps_onp_pass_tr": "the ONP includes those admitted through alternative-entry routes",
+  "cit_ondps_onp_pass_tr": "the ONP [national multi-year target] includes those admitted through alternative-entry routes",
+  "cit_cc_vacants_tr": "the number of open posts left unfilled has fallen sharply (43 posts in 2025, i.e. less than 1% of posts, compared with 207 vacant posts in 2017)",
+  "cit_cc_surnombre_tr": "Opening more posts than there are candidates is intended to leave a margin of choice to all candidates, including those at the bottom of the ranking.",
   "cit_art6a_en": "The President of the Republic shall be elected for a term of five years by direct universal suffrage."
  },
  "affichage_en": {
@@ -428,7 +544,30 @@
   "etr_p26": "11.3",
   "etr_26": "27,464",
   "tot_26": "242,185",
-  "releve_le": "17 November 2026 (texts read on Légifrance on 5, 6, 11 and 12 October 2026; instruction of 21 May 2026; DREES, 2 July 2026; ONDPS, 19 December 2025; orders setting the national targets of 13 September 2021 and 16 October 2026; orders on residency posts, Journal officiel 2023 to 2026, those of 2023 read on 7 November 2026; regional health agency of Provence-Alpes-Côte d'Azur, press release of 4 November 2026, read on 17 November 2026)",
+  "cc_ouv_2017": "3,306",
+  "cc_pourv_2017": "3,099",
+  "cc_ouv_2025": "3,593",
+  "cc_pourv_2025": "3,550",
+  "cc_vac_2017": "207",
+  "cc_vac_2025": "43",
+  "cc_ouv_anc_2024": "692",
+  "cc_vac_pct_2017": "6.3",
+  "cc_vac_pct_2025": "1.2",
+  "obj_an": "12,246",
+  "obj_vs_admis_pct": "10",
+  "postes_tot_2526": "8,919",
+  "mg_part_2425": "40.4",
+  "mg_part_2526": "40.3",
+  "mg_part_2627": "39.7",
+  "mg_part_2324": "40.7",
+  "postes_cesp_mg_2627": "312",
+  "mg_2012": "101,435",
+  "mg_2026": "100,974",
+  "med_2012": "215,930",
+  "med_2026": "242,185",
+  "med_hausse_pct": "12",
+  "mg_var_pct": "−0.5",
+  "releve_le": "13 December 2026 (texts read on Légifrance on 5, 6, 11 and 12 October 2026; instruction of 21 May 2026; DREES, 2 July 2026, file re-read on 13 December 2026; ONDPS, 19 December 2025; orders setting the national targets of 13 September 2021 and 16 October 2026; orders on residency posts, Journal officiel 2023 to 2026, those of 2023 read on 7 November 2026; regional health agency of Provence-Alpes-Côte d'Azur, press release of 4 November 2026, read on 17 November 2026; Cour des comptes, Le troisième cycle des études de médecine, July 2026, read on 13 December 2026)",
   "cit_cycle1": "Le diplôme de formation générale en sciences médicales sanctionne le premier cycle ; il comprend six semestres de formation",
   "cit_cycle2": "Le diplôme de formation approfondie en sciences médicales, défini au présent arrêté, sanctionne le deuxième cycle ; il comprend six semestres de formation",
   "cit_mg": "qui, pour la spécialité de médecine générale, est d'une durée de quatre années",
@@ -465,17 +604,19 @@
   "cit_631_pass": "peuvent être admis en deuxième ou en troisième année du premier cycle",
   "cit_ondps_cae1": "à partir de la 2ème ou 3ème année du 1er cycle",
   "cit_ondps_onp_pass": "l'ONP comprend les admis de passerelles",
+  "cit_cc_vacants": "le nombre de postes ouverts non pourvus a fortement diminué (43 postes en 2025, soit moins de 1 % des postes, contre 207 postes vacants en 2017)",
+  "cit_cc_surnombre": "L’ouverture d’un nombre de postes supérieur au nombre de candidats a pour objectif de laisser une marge de choix à tous les candidats, y compris ceux en bas de classement.",
   "cit_cycle1_tr": "The general training diploma in medical sciences concludes the first cycle; it comprises six semesters of training",
   "cit_cycle2_tr": "The advanced training diploma in medical sciences, defined in this order, concludes the second cycle; it comprises six semesters of training",
   "cit_mg_tr": "which, for the specialty of general practice, lasts four years",
   "cit_37_tr": "The duration of the third cycle of medical studies for the specialty of general practice mentioned in 2° of I applies to students who begin this third cycle at the start of the 2023 academic year.",
-  "cit_supervision_tr": "The last year of the diploma of specialised studies in general practice is carried out as an internship, under a regime of supervised autonomy",
+  "cit_supervision_tr": "The last year of the diploma of specialised studies in general practice is carried out as a placement, under a regime of supervised autonomy",
   "cit_ambu_tr": "in approved places of ambulatory practice where one or more general practitioners work, and as a priority in the areas mentioned in 1° of article L. 1434-4 of the Public Health Code",
-  "cit_derog_tr": "Exceptionally and by derogation from the first paragraph of this II, an internship may be carried out in a hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.",
+  "cit_derog_tr": "Exceptionally and by derogation from the first paragraph of this II, a placement may be carried out in a hospital or non-hospital setting during the last year of the diploma of specialised studies in general practice.",
   "cit_zones_tr": "The areas characterised by an insufficient supply of care or by difficulties in access to care",
   "cit_dj1_tr": "The acts performed under this regime are performed by the docteur junior alone.",
-  "cit_dj3_tr": "Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of his practice, in accordance with the duty rosters.",
-  "cit_dj2_tr": "The docteur junior exercises his functions by delegation and under the responsibility of the practitioner he reports to.",
+  "cit_dj3_tr": "Supervision is provided by a practitioner whom the docteur junior can call on at any time in the course of their practice, in accordance with the duty rosters.",
+  "cit_dj2_tr": "The docteur junior exercises their functions by delegation and under the responsibility of the practitioner they report to.",
   "cit_dd76_objet_tr": "this lever can only affect the demographic situation with a delay equivalent to the length of the studies concerned",
   "cit_dd76_tr": "it therefore takes five to ten years (respectively for midwives and doctors) for a policy based on this lever to begin to produce its effects",
   "cit_631_cap_tr": "The intake capacities of the courses in the second and third years of the first cycle are determined annually by the universities.",
@@ -492,14 +633,252 @@
   "cit_ondps_9_11_tr": "professionals in practice 9 to 11 years later depending on the length of the training",
   "cit_ondps_nc_tr": "This is the sum over 5 years (2016-2020) of the numbers of the total numerus clausus, which includes the alternative-entry routes.",
   "cit_ondps_2630_tr": "preparatory work for the national conference that is to propose the national multi-year objectives",
-  "cit_instr_interne_tr": "The third-cycle student, working with the status of intern, carries out internships in hospital and in ambulatory settings, in order to discover the overall care of the patient and to begin to develop progressive autonomy, always under close supervision.",
+  "cit_instr_interne_tr": "The third-cycle student, working with the status of resident (interne), carries out placements in hospital and in ambulatory settings, in order to learn comprehensive patient care and to begin to develop progressive autonomy, always under close supervision.",
   "cit_instr_amb_tr": "mainly in ambulatory medicine",
-  "cit_instr_diplome_tr": "At the end of this fourth year, the training is validated by obtaining the DES in general practice.",
+  "cit_instr_diplome_tr": "At the end of this fourth year, the training is validated by obtaining the DES [diploma of specialised studies] in general practice.",
   "cit_instr_sup_tr": "always under close supervision",
   "cit_631_moyens_tr": "in particular as regards the financial and human resources made available, notably by the State",
   "cit_631_pass_tr": "may be admitted to the second or third year of the first cycle",
   "cit_ondps_cae1_tr": "from the 2nd or 3rd year of the 1st cycle",
-  "cit_ondps_onp_pass_tr": "the ONP includes those admitted through alternative-entry routes",
+  "cit_ondps_onp_pass_tr": "the ONP [national multi-year target] includes those admitted through alternative-entry routes",
+  "cit_cc_vacants_tr": "the number of open posts left unfilled has fallen sharply (43 posts in 2025, i.e. less than 1% of posts, compared with 207 vacant posts in 2017)",
+  "cit_cc_surnombre_tr": "Opening more posts than there are candidates is intended to leave a margin of choice to all candidates, including those at the bottom of the ranking.",
   "cit_art6a_en": "The President of the Republic shall be elected for a term of five years by direct universal suffrage."
+ },
+ "tableaux": {
+  "generalistes": {
+   "entetes": [
+    "Au 1er janvier",
+    "Médecins actifs",
+    "Indice (2012 = 100)",
+    "Généralistes actifs",
+    "Indice (2012 = 100)"
+   ],
+   "lignes": [
+    [
+     "2012",
+     "215 930",
+     "100,0",
+     "101 435",
+     "100,0"
+    ],
+    [
+     "2013",
+     "217 598",
+     "100,8",
+     "101 385",
+     "100,0"
+    ],
+    [
+     "2014",
+     "219 566",
+     "101,7",
+     "101 904",
+     "100,5"
+    ],
+    [
+     "2015",
+     "221 001",
+     "102,3",
+     "101 935",
+     "100,5"
+    ],
+    [
+     "2016",
+     "222 453",
+     "103,0",
+     "101 799",
+     "100,4"
+    ],
+    [
+     "2017",
+     "223 739",
+     "103,6",
+     "101 755",
+     "100,3"
+    ],
+    [
+     "2018",
+     "225 046",
+     "104,2",
+     "101 939",
+     "100,5"
+    ],
+    [
+     "2019",
+     "225 064",
+     "104,2",
+     "101 381",
+     "99,9"
+    ],
+    [
+     "2020",
+     "227 298",
+     "105,3",
+     "101 355",
+     "99,9"
+    ],
+    [
+     "2021",
+     "227 946",
+     "105,6",
+     "100 621",
+     "99,2"
+    ],
+    [
+     "2022",
+     "228 858",
+     "106,0",
+     "99 941",
+     "98,5"
+    ],
+    [
+     "2023",
+     "230 143",
+     "106,6",
+     "99 457",
+     "98,0"
+    ],
+    [
+     "2024 (reconstitué par la DREES)",
+     "233 416",
+     "108,1",
+     "99 009",
+     "97,6"
+    ],
+    [
+     "2025",
+     "237 214",
+     "109,9",
+     "100 019",
+     "98,6"
+    ],
+    [
+     "2026",
+     "242 185",
+     "112,2",
+     "100 974",
+     "99,5"
+    ]
+   ]
+  }
+ },
+ "tableaux_en": {
+  "generalistes": {
+   "entetes": [
+    "On 1 January",
+    "Practising doctors",
+    "Index (2012 = 100)",
+    "Practising GPs",
+    "Index (2012 = 100)"
+   ],
+   "lignes": [
+    [
+     "2012",
+     "215,930",
+     "100.0",
+     "101,435",
+     "100.0"
+    ],
+    [
+     "2013",
+     "217,598",
+     "100.8",
+     "101,385",
+     "100.0"
+    ],
+    [
+     "2014",
+     "219,566",
+     "101.7",
+     "101,904",
+     "100.5"
+    ],
+    [
+     "2015",
+     "221,001",
+     "102.3",
+     "101,935",
+     "100.5"
+    ],
+    [
+     "2016",
+     "222,453",
+     "103.0",
+     "101,799",
+     "100.4"
+    ],
+    [
+     "2017",
+     "223,739",
+     "103.6",
+     "101,755",
+     "100.3"
+    ],
+    [
+     "2018",
+     "225,046",
+     "104.2",
+     "101,939",
+     "100.5"
+    ],
+    [
+     "2019",
+     "225,064",
+     "104.2",
+     "101,381",
+     "99.9"
+    ],
+    [
+     "2020",
+     "227,298",
+     "105.3",
+     "101,355",
+     "99.9"
+    ],
+    [
+     "2021",
+     "227,946",
+     "105.6",
+     "100,621",
+     "99.2"
+    ],
+    [
+     "2022",
+     "228,858",
+     "106.0",
+     "99,941",
+     "98.5"
+    ],
+    [
+     "2023",
+     "230,143",
+     "106.6",
+     "99,457",
+     "98.0"
+    ],
+    [
+     "2024 (reconstructed by DREES)",
+     "233,416",
+     "108.1",
+     "99,009",
+     "97.6"
+    ],
+    [
+     "2025",
+     "237,214",
+     "109.9",
+     "100,019",
+     "98.6"
+    ],
+    [
+     "2026",
+     "242,185",
+     "112.2",
+     "100,974",
+     "99.5"
+    ]
+   ]
+  }
  }
 }
