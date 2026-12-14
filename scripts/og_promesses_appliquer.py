@@ -20,6 +20,9 @@ ORANGE = (235, 104, 52)
 GRIS_CLAIR = (201, 197, 192)
 
 
+RELEVE = {}  # date du relevé, lue dans data/promesses_appliquer.json par main()
+
+
 def barres(d, m: dict, lang: str = "fr") -> None:
     x0, x1, y = 780, 1126, 96
     vmax = 1000
@@ -34,8 +37,8 @@ def barres(d, m: dict, lang: str = "fr") -> None:
                 d.rectangle([X(a), y, X(a + v) - 1, y + 28], fill=col)
             a += v
         y += 40
-    d.text((x0 - 96, y + 6), "measures by session of the law; status at 5 October 2026" if lang == "en"
-           else "mesures par session de la loi ; état au 05/10/2026", font=fa, fill=og.URL_GREY)
+    d.text((x0 - 96, y + 6), "measures by session of the law; status at %s" % RELEVE["en"] if lang == "en"
+           else "mesures par session de la loi ; état au %s" % RELEVE["fr"], font=fa, fill=og.URL_GREY)
 
 
 def main() -> int:
@@ -44,19 +47,20 @@ def main() -> int:
         og.fail("jeu absent : %s — lancer scripts/update_promesses_appliquer.py d'abord" % f)
     j = json.loads(f.read_text(encoding="utf-8"))
     A, m = j["affichage"], j["calcul"]["mesures"]
+    RELEVE["fr"], RELEVE["en"] = A["releve"], j["affichage_en"]["releve"]  # date lue dans le jeu
     if not int(A["A"].replace(" ", "")) > 0:
         og.fail("carte : plus aucune mesure en attente, le titre serait faux")
     E = j["affichage_en"]
     og.carte("og-appliquer-promesse-en.jpg",
              ["%s measures" % E["A"], "still pending"],
-             "French laws passed from October 2017 to September 2025.",
+             "French laws promulgated from October 2017 to September 2025.",
              "Barometer of the application of laws (National Assembly, LexImpact, DILA) · CC BY 4.0",
              "stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/",
              lambda d: barres(d, m, "en"),
              [(BLEU, "Published: %s" % E["P"]), (ORANGE, "Pending: %s" % E["A"]), (GRIS_CLAIR, "Not applicable: %s" % E["S"])])
     og.carte("og-appliquer-promesse.jpg",
              ["%s mesures" % A["A"], "encore attendues"],
-             "Lois votées d'octobre 2017 à septembre 2025.",
+             "Lois promulguées d'octobre 2017 à septembre 2025.",
              "Baromètre de l'application des lois (AN, LexImpact, DILA) · CC BY 4.0",
              "stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/",
              lambda d: barres(d, m),

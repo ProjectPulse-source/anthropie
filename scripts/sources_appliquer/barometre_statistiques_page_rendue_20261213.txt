@@ -1,0 +1,17 @@
+# source: https://barometre.assemblee-nationale.fr/statistiques ; lu par navigateur (Chrome, texte rendu) le 13/12/2026 vers 17 h 10 ;
+# période sélectionnée par défaut : « 2002 (Début 12e législature) — Aujourd'hui », toutes commissions, toutes lois ; extraits verbatim
+
+Taux moyen d'application des lois 90 % ; Taux d'application des mesures 88 % ; Délai médian d'application 8 mois et 18 jours
+2 073 lois promulguées ; 1 192 lois d'application directe (appliquées) : 58 % ; 431 lois totalement appliquées : 21 % ; 307 lois partiellement appliquées : 15 % ; 50 lois non appliquées : 2 % ; 93 lois dont l'échéancier n'a pas été publié : 4 %
+14 569 mesures ; 12 825 mesures appliquées (88 % ) ; 1 744 mesures non appliquées (12 % )
+Délais d'application des mesures : 30 % des mesures appliquées dans un délai de 6 mois*
+* Selon la circulaire du 27 décembre 2022 sur l'application des lois, les mesures réglementaires nécessaires à la pleine application d'une loi doivent être élaborées et publiées dans un délai de six mois après la publication de la loi (sauf en cas de mesure avec entrée en vigueur différée).
+Délai maximal : 10 ans, 3 mois et 19 jours ; Délai médian : 8 mois et 18 jours ; Délai minimal : 0 jour
+
+# Témoin de la session (13/12/2026, scratchpad\delais_full.py, sur barometre_application_mesures_assemblee_20261213.csv,
+# SHA-256 85add915…d5c3, téléchargé le 13/12/2026 à 16 h 57) : états appliqué 12 825, en attente 1 744, sans objet 709 ;
+# 12 825 + 1 744 = 14 569 = « mesures » du producteur (les « sans objet » hors du dénominateur) ; mesures appliquées dont le
+# délai est au plus 182 j : 4 345 (29,8 % de 14 569) ; au plus 183 j : 4 409 (30,3 %) -> « 30 % » retrouvé ; médiane des
+# délais des 12 815 mesures appliquées qui en portent un : 258 jours (≈ 8 mois et 15 à 18 jours selon le compte des mois)
+# -> « 8 mois et 18 jours » retrouvé à la convention de mois près. Le « 30 % des mesures appliquées » du producteur se lit
+# donc « 30 % des mesures à prendre (appliquées ou en attente) ont été appliquées dans les six mois ».

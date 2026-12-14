@@ -1,17 +1,22 @@
-# relu le 2026-11-18 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte 550b350b485d784d (745 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte 604c9f3c2c3f9387 (961 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une loi votée s’applique-t-elle tout de suite ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Pas du seul fait du vote.
 Une fois la loi promulguée et publiée, celles de ses dispositions dont l’exécution nécessite des décrets ou des arrêtés attendent ces mesures.
-Au 05/10/2026, selon le baromètre de l’application des lois, 130 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions (lois qui autorisent la ratification ou l’approbation d’un accord international, ou l’adhésion à un tel accord), attendaient encore au moins une mesure ; 124 les avaient toutes reçues et 144 étaient classées sans mesure à prendre.
-Une mesure en attente n’est pas forcément en retard, mais le Gouvernement n’est pas libre d’attendre indéfiniment : le Conseil d’État exige qu’il agisse « dans un délai raisonnable », et le refus de prendre une mesure due peut être porté devant le juge administratif, qui peut l’annuler et ordonner de la prendre.
-Page mise à jour le 18 novembre 2026
+Au 13/12/2026, selon le baromètre de l’application des lois, publié par l’Assemblée nationale, 129 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions (lois qui autorisent la ratification ou l’approbation d’un accord international, ou l’adhésion à un tel accord), attendaient encore au moins une mesure ; et sur les 4 952 mesures que les 399 lois appelaient, 1 619, soit 33 %, avaient paru dans les six mois que le Gouvernement se fixe.
+Une mesure en attente n’est pas forcément en retard, mais le Gouvernement n’est pas libre d’attendre indéfiniment : le Conseil d’État exige qu’il agisse « dans un délai raisonnable », et le refus de prendre une mesure due peut être porté devant le juge administratif, qui peut annuler ce refus et ordonner de prendre la mesure.
+Page mise à jour le 14 décembre 2026
 Promesses présidentielles
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
+Combien de temps une loi votée attend-elle ses décrets ?
 Une promesse qui passe par la loi ne s’arrête pas au vote.
 Entre l’adoption et l’application, la loi franchit plusieurs étapes, et certaines de ses dispositions attendent ensuite des décrets ou des arrêtés.
-Cette page suit ces étapes, compte les lois et les mesures qui attendent encore pour les lois promulguées d’octobre 2017 à septembre 2025, dit ce que le juge exige du Gouvernement, et explique pourquoi les taux d’application publiés ne disent pas tous la même chose.
-Les comptes de lois et de mesures sont recalculés loi par loi à partir des sources publiques ; les taux publiés par le Sénat et par le Gouvernement, transcrits de leurs rapports, sont relus par le script dans les documents archivés.
+Cette page suit ces étapes, compte, pour les lois promulguées d’octobre 2017 à septembre 2025 (par session, selon le compte du Sénat : du 1er octobre au 30 septembre), celles qui attendent encore et les mesures attendues, expose ce que le juge exige du Gouvernement, et explique pourquoi les taux d’application publiés ne disent pas tous la même chose.
+Les comptes de lois et de mesures sont recalculés loi par loi à partir des fichiers que publie le baromètre ; les taux publiés par le Sénat et par le Gouvernement, transcrits de leurs rapports, sont relus, par le programme qui produit cette page, dans les documents archivés.
+Les 4 952 mesures comptées ne comprennent pas les 451 indiquées « sans objet » au 13/12/2026, que le producteur du baromètre met lui aussi à part.
+Le délai que publie le baromètre court de la loi au référencement de l’acte dans l’échéancier (la liste, tenue par le Gouvernement, des mesures qu’appelle la loi), qui suit d’environ une semaine la parution de l’acte : les mesures comptées dans les six mois, 33 %, avaient donc toutes paru dans ce délai, et la moitié des mesures prises avaient attendu plus de sept mois.
+Accès directs : les étapes du vote à l’application · le délai des mesures · ce que le juge exige · les taux publiés
 Du vote à l’application : par quelles étapes passe une loi ?
 Du vote d’une loi à son application, cinq étapes se succèdent, vote compris, et chacune a son acteur.
 Le vote.
@@ -19,7 +24,7 @@ Le Parlement adopte définitivement le texte.
 La promulgation.
 Le Président de la République promulgue la loi dans les quinze jours qui suivent sa transmission au Gouvernement, et peut, dans ce délai, demander au Parlement une nouvelle délibération (Constitution, art.
 10).
-Le Conseil constitutionnel s’intercale ici : il examine obligatoirement les lois organiques avant leur promulgation, les autres lois peuvent lui être déférées, et sa saisine suspend le délai de promulgation (art.
+Le Conseil constitutionnel s’intercale ici : il examine obligatoirement les lois organiques (celles que la Constitution prévoit pour en préciser certaines dispositions) avant leur promulgation ; les autres lois peuvent lui être déférées, et sa saisine suspend le délai de promulgation (art.
 61).
 La publication et l’entrée en vigueur.
 Publiée au Journal officiel, la loi entre en vigueur à la date qu’elle fixe ou, à défaut, le lendemain de sa publication (code civil, art.
@@ -34,8 +39,8 @@ Le Président de la République signe les décrets délibérés en Conseil des m
 22).
 La loi peut aussi prévoir des arrêtés, et un décret peut lui-même renvoyer à un arrêté d’un ministre.
 La mise en œuvre.
-Restent les services, les budgets et les collectivités qui appliquent la règle.
-Cette étape échappe aux données de cette page : un décret publié n’est pas un résultat obtenu.
+Restent les services et les collectivités qui appliquent la règle, et les budgets qui la financent.
+Elle échappe aux données de la page : un décret publié n’est pas un résultat obtenu.
 La page ne dit pas non plus si les crédits nécessaires ont été ouverts, ni ce que font les collectivités chargées d’appliquer certaines lois : aucune source n’a été lue sur ces deux points.
 Les articles de la Constitution, mot pour mot
 Article 10. « Le Président de la République promulgue les lois dans les quinze jours qui suivent la transmission au Gouvernement de la loi définitivement adoptée. » « Il peut, avant l’expiration de ce délai, demander au Parlement une nouvelle délibération de la loi ou de certains de ses articles.
@@ -43,19 +48,19 @@ Cette nouvelle délibération ne peut être refusée. »
 Article 61.
 Les lois organiques sont soumises au Conseil constitutionnel avant leur promulgation (al.
 1).
-Pour les autres, l’alinéa 2 dispose : « les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l’Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs. » Dans ces cas, « la saisine du Conseil constitutionnel suspend le délai de promulgation. »
-Article 21, du Premier ministre : « Il assure l’exécution des lois. » Sous réserve de l’article 13, « il exerce le pouvoir réglementaire ».
+Pour les autres, l’alinéa 2 dispose : « les lois peuvent être déférées au Conseil constitutionnel, avant leur promulgation, par le Président de la République, le Premier ministre, le Président de l’Assemblée nationale, le Président du Sénat ou soixante députés ou soixante sénateurs. » Dans tous ces cas (al.
+4), « la saisine du Conseil constitutionnel suspend le délai de promulgation. »
+Article 21, sur le Premier ministre : « Il assure l’exécution des lois. » Sous réserve de l’article 13, « il exerce le pouvoir réglementaire ».
 Article 13. « Le Président de la République signe les ordonnances et les décrets délibérés en Conseil des ministres. »
 Article 22. « Les actes du Premier ministre sont contresignés, le cas échéant, par les ministres chargés de leur exécution. »
 Le code civil ne vise pas toute disposition qui annonce un décret : il vise celles « dont l’exécution nécessite » des mesures.
-Une loi peut renvoyer à un décret pour une disposition qui s’applique déjà sans lui.
-En cas de litige, c’est le juge qui en décide, disposition par disposition.
+Qu’une loi annonce un décret ne suffit donc pas à en différer l’application : en cas de litige, c’est le juge qui dit, disposition par disposition, si cette application en dépend.
 En 2021, à propos des bâtiments d’élevage de poules pondeuses en cages, le Conseil d’État a ainsi jugé que « ces dispositions ne sont pas suffisamment précises pour permettre leur entrée en vigueur en l’absence du décret d’application dont elles prévoient d’ailleurs l’intervention » (CE, 27 mai 2021, n° 441660).
 Combien de lois attendent encore une mesure ?
-Lois promulguées de chaque session (du 1er octobre au 30 septembre), hors conventions, et leur statut administratif à la date du relevé (05/10/2026), selon le baromètre de l’application des lois.
+Lois promulguées de chaque session (du 1er octobre au 30 septembre), hors conventions, et leur statut administratif à la date du relevé (13/12/2026), selon le baromètre de l’application des lois.
 Une mesure « en attente » n’est pas forcément en retard.
 Le résultat en une phrase.
-Au 05/10/2026, selon le baromètre, 130 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente » ; 124 avaient reçu toutes leurs mesures, 144 étaient classées sans mesure à prendre, et une n’avait pas d’échéancier.
+Au 13/12/2026, selon le baromètre, 129 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente » ; 125 avaient reçu toutes leurs mesures, 144 étaient classées « sans mesure à prendre », et une n’avait pas d’échéancier.
 TéléchargerCiterDonnées
 Les valeurs de la figure en tableau
 Session
@@ -102,8 +107,8 @@ Sans échéancier
 0
 2023-2024
 51
-21
-9
+20
+10
 21
 0
 2024-2025
@@ -114,40 +119,40 @@ Sans échéancier
 1
 Total
 399
-130
-124
+129
+125
 144
 1
 Rapporté aux lois classées avec des mesures à prendre.
-À la date du relevé, le baromètre classe 144 des 399 lois promulguées sans mesure à prendre.
-Parmi les autres, 254 ont un échéancier (la liste, tenue par le Gouvernement, des mesures qu’appelle la loi, avec, le cas échéant, leur date prévue) qui comporte au moins une mesure à prendre, encore en attente ou déjà prise, et une n’a pas d’échéancier.
-Les 130 lois en attente forment 51 % de ces 254 lois, environ une sur deux.
+À la date du relevé, le baromètre classe « sans mesure à prendre » 144 des 399 lois promulguées.
+Parmi les autres, 254 ont un échéancier qui comporte au moins une mesure à prendre, encore en attente ou déjà prise, et une n’a pas d’échéancier.
+Les 129 lois en attente forment 51 % de ces 254 lois, environ une sur deux.
 La loi sans échéancier n’est comptée ni d’un côté ni de l’autre.
 Les deux parts sont exactes : l’une rapporte les lois en attente à toutes les lois promulguées, l’autre aux seules lois que le baromètre classe avec au moins une mesure à prendre.
-Une catégorie du baromètre n’est pas un besoin initial.
-Le baromètre classe « sans mesure à prendre » une loi dont toutes les mesures sont indiquées « sans objet » à la date du relevé : c’est un statut courant, pas la preuve que la loi ne prévoyait aucune mesure.
-La loi n° 2025-138 sur la sclérose latérale amyotrophique en est le contre-exemple : classée sans mesure à prendre, elle prévoyait un arrêté, pris depuis, dont l’observation du baromètre donne la référence (« Arrêté du 5 février 2026 » ; voir la section suivante).
-Le rapport de 130 à 254 compare donc deux catégories du baromètre ; il ne dit pas quelle part des lois qui prévoyaient une mesure en attend encore.
+Une catégorie du baromètre ne dit pas ce que la loi prévoyait.
+Le baromètre classe « sans mesure à prendre » une loi dont l’échéancier n’inscrit aucune mesure (137 des 144 lois de ce statut), ou dont toutes les mesures sont indiquées « sans objet » à la date du relevé (sept) : c’est un statut actuel, pas la preuve que la loi ne prévoyait aucune mesure.
+La loi n° 2025-138 sur la sclérose latérale amyotrophique le montre : classée « sans mesure à prendre », elle prévoyait un arrêté, dont l’« observation » du baromètre (le commentaire que porte l’échéancier pour chaque mesure) donne la référence (« Arrêté du 5 février 2026 » ; voir la section suivante) ; le Sénat écrit de cet arrêté : « Il constitue une première étape importante, mais limitée aux patients atteints de SLA.
+S’agissant des autres maladies neuro-évolutives graves visées par la loi, les dispositions restent inapplicables dans l’attente d’un arrêté complet, dont la publication est attendue courant 2026. » Le rapport de 129 à 254 compare donc deux catégories du baromètre ; il ne dit pas quelle part des lois qui prévoyaient une mesure en attend encore.
 Ce que ces deux parts ne disent pas.
-Elles ne disent ni que ces 130 lois étaient entièrement inapplicables, ni que chacune de leurs mesures en attente était en retard.
+Elles ne disent ni que ces 129 lois étaient entièrement inapplicables, ni que chacune de leurs mesures en attente était en retard.
 Une loi peut s’appliquer pour l’essentiel en attendant un décret sur un point, et la loi elle-même peut différer une mesure.
-La date prévue manque pour 525 des 567 mesures en attente : faute de date, la page ne dit pas si une mesure est en retard.
-L’ancienneté ne règle pas tout : pour la session 2017-2018, la plus ancienne, 8 lois sur 41 attendent encore au moins une mesure.
+La date prévue manque pour 508 des 547 mesures en attente : faute de date, la page ne dit pas si une mesure est en retard.
+L’ancienneté ne règle pas tout : pour la session 2017-2018, la plus ancienne, 8 lois sur 41 attendaient encore au moins une mesure.
 De quels textes s’agit-il ?
 Le baromètre indique, pour chaque loi, la commission de l’Assemblée nationale saisie au fond.
-Les 130 lois en attente relèvent surtout de quatre commissions : celles des lois (34 lois), des affaires sociales (33), des affaires économiques (22) et des finances (16).
-Avec 198 des 567 mesures en attente, la commission des affaires sociales en porte la plus grande part.
+Les 129 lois en attente relèvent surtout de quatre commissions : celles des lois (33 lois), des affaires sociales (33), des affaires économiques (22) et des finances (16).
+Avec 190 des 547 mesures en attente, les lois examinées par la commission des affaires sociales en portent la plus grande part.
 La commission saisie indique le domaine du texte, non le ministère chargé de prendre les mesures.
 Le témoin du Sénat.
 Le Sénat compte, lui, les lois « entièrement applicables » : celles d’application directe et celles qui ont reçu toutes les mesures prévues.
-Pour la session 2024-2025, il écrit : « Au 31 mars 2026, 36 lois (soit 64 %) adoptées au cours de la session 2024-25 sur 56 étaient entièrement applicables. » Il précise : « Plus précisément, 22 d’entre elles (soit 39 %) étaient d’application directe et 14 (soit 25 %) avaient fait l’objet de l’intégralité des mesures d’application prévues. » Le baromètre compte lui aussi 56 lois pour cette session.
-Au 05/10/2026, ces deux mêmes catégories y réunissent 34 lois : 20 sans mesure à prendre et 14 dont toutes les mesures sont prises.
+Pour la session 2024-2025, il écrit : « Au 31 mars 2026, 36 lois (soit 64 %) adoptées au cours de la session 2024-25 sur 56 étaient entièrement applicables. » Il ajoute : « Plus précisément, 22 d’entre elles (soit 39 %) étaient d’application directe et 14 (soit 25 %) avaient fait l’objet de l’intégralité des mesures d’application prévues. » Le baromètre compte lui aussi 56 lois pour cette session.
+Au 13/12/2026, les deux catégories correspondantes y réunissent 34 lois : 20 sans mesure à prendre et 14 dont toutes les mesures sont prises.
 Ce sont deux constats, à deux dates, par deux producteurs qui ne classent pas les lois de la même façon : ils ne s’additionnent ni ne se confirment.
-Les lois d’application directe sont rapprochées loi par loi, plus bas, à partir de la liste du Sénat ; les lois dont toutes les mesures sont prises ne le sont pas ici, et rien n’établit que ce soient les mêmes de part et d’autre.
+Les lois d’application directe des deux sources sont comparées loi par loi plus bas, à partir de la liste du Sénat ; les lois dont toutes les mesures sont prises ne le sont pas ici, et rien n’établit que ce soient les mêmes de part et d’autre.
 Combien de mesures d’application attendent encore ?
 Une loi attend des mesures ; c’est en mesures que le baromètre suit l’application.
-Mesures d’application recensées par le baromètre de l’application des lois pour les lois promulguées de chaque session, hors conventions, et leur état au 05/10/2026.
-C’est un état à une date : ni un taux historique, ni une mesure d’efficacité.
+Mesures d’application recensées par le baromètre de l’application des lois pour les lois promulguées de chaque session, hors conventions, et leur état au 13/12/2026.
+C’est un état à une date : ni un taux historique, ni un indicateur d’efficacité.
 TéléchargerCiterDonnées
 Les valeurs de la figure en tableau
 Session de la loi
@@ -165,8 +170,8 @@ Statut incomplet
 2018-2019
 933
 822
-47
-64
+46
+65
 0
 2019-2020
 680
@@ -176,8 +181,8 @@ Statut incomplet
 0
 2020-2021
 777
-646
-90
+647
+89
 41
 0
 2021-2022
@@ -187,60 +192,179 @@ Statut incomplet
 57
 4
 2022-2023
-549
-421
-62
+550
+424
+60
 65
 1
 2023-2024
-730
-601
-93
+731
+607
+88
 36
 0
 2024-2025
-521
-289
-119
-113
+524
+301
+108
+115
 0
 Total
-5 398
-4 378
-567
-448
+5 403
+4 400
+547
+451
 5
-Au 05/10/2026, sur les 5 398 mesures recensées pour ces lois, 4 378 ont un acte publié identifié, 567 sont en attente, 448 sont indiquées « sans objet » et 5 ont un statut incomplet (« appliqué » sans acte identifié).
-Pour les lois de 2017-2018, 18 mesures sur 556 restent en attente ; pour celles de 2024-2025, 119 sur 521.
+Au 13/12/2026, sur les 5 403 mesures recensées pour ces lois, 4 400 ont un acte publié identifié, 547 sont en attente, 451 sont indiquées « sans objet » et 5 ont un statut incomplet (« appliqué » sans acte identifié).
+Pour les lois de 2017-2018, 18 mesures sur 556 restent en attente ; pour celles de 2024-2025, 108 sur 524.
 « En attente » n’est pas « en retard ».
-116 des 567 mesures en attente portent, dans leur objet ou leur observation, la mention « différé » ou « différée », dont 6 pour les lois de 2018-2019 et 14 pour celles de 2019-2020 ; la mention ne dit pas si la date différée est passée.
-La date prévue manque pour 525 des 567 mesures en attente : le retard par rapport à la date prévue ne se calcule donc pas, et la page ne publie aucun délai.
+Parmi les 547 mesures en attente, 113 portent, dans leur objet ou leur observation, la mention « différé » ou « différée », dont 6 pour les lois de 2018-2019 et 14 pour celles de 2019-2020 ; la mention ne dit pas si la date différée est passée.
+La date prévue manque pour 508 des 547 mesures en attente : le retard par rapport à la date prévue ne se calcule donc pas ; le délai écoulé depuis la loi, lui, se mesure (section suivante).
 « Sans objet » est une étiquette, pas une preuve.
-Le producteur range 448 mesures sous cette étiquette et en donne le motif en observation.
-Triées par règles écrites, ces observations disent le plus souvent que la mesure est déjà appliquée par un texte existant (153), que sa base légale a été abrogée, réécrite ou privée de son renvoi à un décret (96), ou qu’aucune mesure n’est nécessaire (41) ; 16 portent sur des mesures éventuelles non utilisées, quatre disent qu’un décret n’a pas été pris, et 43 restent indéterminées, faute de relever d’une seule règle.
-Ce tri reprend ce qu’écrit le producteur ; il ne reclasse aucune mesure.
-Restent, parmi les 448 observations « sans objet », les 95 qui commencent par la référence d’un arrêté ou d’un décret.
-Pour les lois de 2024-2025, elles sont 91.
-Les trois observations qui commencent par « Décret non pris », sans référence d’acte, n’y sont pas comptées.
-Pour la loi n° 2025-138, l’observation porte « Arrêté du 5 février 2026 », et le bilan du Gouvernement au 30 juin 2026 compte encore sa mesure comme en attente, alors que cet arrêté lui est antérieur : entre le 30 juin et le 5 octobre, c’est le classement de la même mesure qui a changé, dans les échéanciers que tient le Secrétariat général du Gouvernement lui-même.
+Le baromètre range 451 mesures sous cette étiquette, qu’il déduit de l’observation que porte l’échéancier pour chaque mesure ; c’est cette observation qui en donne le motif.
+Triées selon des règles écrites, ces observations disent le plus souvent que la mesure est déjà appliquée par un texte existant (153), que sa base légale a été abrogée, réécrite ou privée de son renvoi à un décret (97), ou qu’aucune mesure n’est nécessaire (41) ; 16 portent sur des mesures éventuelles (que la loi permet de prendre sans l’imposer) non utilisées, quatre disent qu’un décret n’a pas été pris, et 43 restent indéterminées, faute de relever d’une règle et d’une seule.
+Ce tri reprend ce que disent les observations ; il ne reclasse aucune mesure.
+Restent, parmi les 451 observations « sans objet », 97 autres : celles qui commencent par la référence d’un arrêté ou d’un décret.
+Pour les lois de 2024-2025, elles sont 93.
+Les trois observations qui commencent par « Décret non pris », sans référence d’acte, n’y sont pas comptées : elles figurent parmi les quatre qui disent qu’un décret n’a pas été pris.
+Pour la loi n° 2025-138, l’observation porte « Arrêté du 5 février 2026 », et le bilan du Gouvernement au 30 juin 2026 compte encore sa mesure comme en attente, alors que cet arrêté lui est antérieur.
+Le Sénat tient cet arrêté pour une « première étape » (voir plus haut) : trois sources classent la même mesure de trois façons, à trois dates.
 Ce qui a été vérifié, et comment
-Les mesures sont celles du baromètre de l’application des lois, publié par l’Assemblée nationale et sa cellule LexImpact à partir des échéanciers que tient le Secrétariat général du Gouvernement et que publie la direction de l’information légale et administrative (DILA), dans sa version du 05/10/2026.
+Les mesures sont celles du baromètre de l’application des lois, dans sa version du 13/12/2026, publié par l’Assemblée nationale et sa cellule LexImpact à partir des échéanciers que tient le Secrétariat général du Gouvernement (SGG) et que publie la direction de l’information légale et administrative (DILA).
 Une mesure compte comme publiée si son état est « appliqué » et qu’un acte est identifié ; « appliqué » sans acte identifié donne un statut incomplet.
-Le script vérifie que chaque mesure entre dans une et une seule catégorie, session par session, et que le fichier des lois du même producteur donne, loi par loi, le même nombre de mesures appliquées et à appliquer ; il vérifie aussi que chaque loi relève d’un et d’un seul des quatre statuts.
+Le programme vérifie que chaque mesure entre dans une et une seule catégorie, session par session, et que le fichier des lois du même producteur donne, loi par loi, le même nombre de mesures appliquées et à appliquer que le fichier des mesures ; il vérifie aussi que chaque loi relève d’un et d’un seul des quatre statuts.
 Un second programme, écrit séparément, a recompté les catégories de mesures à partir du fichier brut : les nombres concordent.
-Les règles du tri des observations « sans objet » sont publiées dans le jeu de données ; une observation qui relève de zéro ou de plusieurs règles est indéterminée.
-Une observation compte comme portant la référence d’un acte si elle commence par « Arrêté du », « Décret du » ou « Décret n° » ; celles qui commencent par le mot sans référence sont listées dans le jeu de données, avec leur motif.
-Le baromètre ne publie que l’état courant ; il en tire, pour les lois promulguées depuis 2002, des indicateurs de délai (part des mesures appliquées dans un délai de six mois, délai médian d’application).
-Les données ouvertes de la DILA, elles, ne gardent pas l’historique des échéanciers : seuls le dernier export complet et ses mises à jour restent en ligne.
-L’état de chaque mesure six mois après sa loi, y compris pour celles qui ont changé de statut depuis, ne se reconstitue donc pas, et la page ne publie aucun taux à six mois par session.
+Les règles du tri des observations « sans objet » sont publiées dans le jeu de données ; une observation qui ne relève d’aucune règle, ou de plusieurs, est indéterminée.
+Une observation compte comme portant la référence d’un acte si elle commence par « Arrêté du », « Décret du » ou « Décret n° » ; celles qui commencent par « Arrêté » ou « Décret » sans référence sont listées dans le jeu de données, avec leur motif.
+Le baromètre ne publie que l’état courant, et les données ouvertes de la DILA ne gardent pas l’historique des échéanciers : seuls le dernier export complet et ses mises à jour restent en ligne.
+Le délai de chaque mesure parue figure pourtant dans le fichier : la page en tire la part des mesures parues dans les six mois, sur l’état au 13/12/2026, avec les règles qui retrouvent les indicateurs que le producteur publie pour les lois promulguées depuis 2002.
+Ce qui ne se reconstitue pas, c’est l’état, six mois après la loi, d’une mesure aujourd’hui « sans objet » : ces mesures sont hors du compte, comme chez le producteur.
+Combien de temps les mesures mettent-elles à paraître ?
+Le Gouvernement s’est fixé un délai : lorsque la loi ne prévoit pas une entrée en vigueur différée, les mesures réglementaires nécessaires à son application « sont élaborées et publiées dans un délai de six mois suivant la publication de la loi » (circulaire de la Première ministre du 27 décembre 2022 relative à l’application des lois).
+Le baromètre donne, pour chaque mesure prise, le délai qui la sépare de la loi.
+Mesures que les lois promulguées de chaque session, hors conventions, appelaient, appliquées ou encore en attente au 13/12/2026, selon le délai que publie le baromètre de l’application des lois, de la loi au référencement de l’acte.
+Les mesures « sans objet » sont hors du compte, comme chez le producteur.
+TéléchargerCiterDonnées
+Les valeurs de la figure en tableau
+Session de la loi
+Mesures à prendre (appliquées ou en attente)
+Parues dans les six mois
+De six mois à un an
+D’un à deux ans
+Après plus de deux ans
+Appliquées, délai non publié
+Encore en attente
+Délai médian des mesures parues (jours)
+2017-2018
+538
+326 (61 %)
+122 (23 %)
+57 (11 %)
+15 (3 %)
+0 (0 %)
+18 (3 %)
+153
+2018-2019
+868
+346 (40 %)
+292 (34 %)
+104 (12 %)
+80 (9 %)
+0 (0 %)
+46 (5 %)
+197
+2019-2020
+626
+139 (22 %)
+173 (28 %)
+202 (32 %)
+49 (8 %)
+0 (0 %)
+63 (10 %)
+339
+2020-2021
+736
+204 (28 %)
+274 (37 %)
+119 (16 %)
+50 (7 %)
+0 (0 %)
+89 (12 %)
+247
+2021-2022
+595
+210 (35 %)
+159 (27 %)
+124 (21 %)
+23 (4 %)
+4 (1 %)
+75 (13 %)
+231
+2022-2023
+485
+173 (36 %)
+110 (23 %)
+95 (20 %)
+46 (9 %)
+1 (0 %)
+60 (12 %)
+236
+2023-2024
+695
+120 (17 %)
+212 (31 %)
+246 (35 %)
+29 (4 %)
+0 (0 %)
+88 (13 %)
+342
+2024-2025
+409
+101 (25 %)
+148 (36 %)
+52 (13 %)
+0 (0 %)
+0 (0 %)
+108 (26 %)
+276
+Total
+4 952
+1 619 (33 %)
+1 490 (30 %)
+999 (20 %)
+292 (6 %)
+5 (0 %)
+547 (11 %)
+238
+Sur les 4 952 mesures que ces lois appelaient, appliquées ou encore en attente au 13/12/2026, 1 619 ont paru dans les six mois, soit 33 % : environ une sur trois.
+Dans sept sessions sur huit, moins de la moitié ont paru dans ce délai ; seule exception, 2017-2018 (61 %).
+Un an après la loi, 63 % avaient paru ; deux ans après, 83 %.
+La moitié des mesures prises ont attendu plus de sept mois (238 jours en médiane, sur les 4 400 mesures prises dont le délai est publié).
+Ce que ce délai compte, et ce qu’il ne compte pas.
+C’est le délai que publie le producteur, de la loi au référencement de l’acte dans l’échéancier, qui suit d’environ une semaine la publication de l’acte.
+Les mesures à entrée en vigueur différée, que la circulaire excepte, ne sont pas mises à part : 113 des 547 mesures encore en attente portent cette mention et comptent comme non parues.
+Ces deux conventions, compter les mesures différées et arrêter le délai au référencement de l’acte, tirent la part vers le bas au regard de la règle que se fixe le Gouvernement ; cette part n’est pas pour autant le taux de respect de la règle.
+Les mesures retirées de l’échéancier ou devenues « sans objet » en cours de route sortent du compte, dans un sens que le baromètre ne permet pas de connaître.
+Les sessions récentes ont moins de recul : une mesure de 2024-2025 qui paraîtra plus tard n’est pas encore comptée, et le délai médian n’y porte que sur les mesures déjà parues.
+Si l’on compte six mois et une semaine, pour tenir compte du délai de référencement, la part des mesures parues dans ce délai passe à 35 %.
+Le Sénat publie un autre délai, plus court.
+Il donne, pour chaque session, un délai moyen de publication des mesures, de 4 mois et 11 jours pour 2017-2018 à 7 mois et 24 jours pour 2023-2024 ; pour 2024-2025, « Le délai moyen global de publication des mesures réglementaires d’application des lois a diminué d’un peu plus d’un mois, en s’établissant pour la session 2024-2025 à 6 mois et 21 jours ».
+Calculée de même, la moyenne du baromètre est plus longue : 214 jours pour 2017-2018, 256 jours pour 2024-2025.
+Le Sénat arrête ses comptes au 31 mars qui suit la session, quand le baromètre compte les mesures prises jusqu’au relevé, parfois des années plus tard : les mesures les plus tardives n’entrent que dans le second compte, ce qui allonge les délais du baromètre.
+Le Sénat compte aussi les arrêtés, que le Gouvernement ne suit que depuis 2024 : les deux délais ne mesurent pas la même chose et ne se contredisent pas.
+La session 2025-2026 n’entre pas dans ces comptes.
+Close le 30 septembre 2026, elle compte 55 lois hors conventions ; au 13/12/2026, 33 attendaient encore au moins une mesure, et 437 des 642 mesures de la session étaient en attente.
+Parmi les lois de la session, 21 avaient moins de six mois : leur délai n’est pas encore mesurable.
+Les mêmes règles retrouvent les chiffres du producteur.
+Appliquées à toutes les lois que le baromètre suit depuis 2002, elles donnent, sur 14 569 mesures, 30 % parues dans les six mois et un délai médian de 8 mois et 18 jours, les deux valeurs que le baromètre publie.
 Une loi peut-elle s’appliquer sans aucun décret ?
 Oui.
 Le baromètre et le Sénat, dans ses rapports annuels, classent chacun des lois « d’application directe », mais pas toujours les mêmes.
-Le baromètre classe ainsi une loi dont l’échéancier ne comporte aucune mesure autre que « sans objet » ; le Sénat applique ses propres règles.
+Le baromètre classe ainsi, sous son statut « sans mesure à prendre », une loi dont l’échéancier ne comporte aucune mesure autre que « sans objet » ; le Sénat applique ses propres règles.
 Rapprochées loi par loi sur les 399 lois promulguées de 2017-2018 à 2024-2025, hors 154 conventions internationales, les deux sources retiennent exactement le même champ, mais classent différemment 24 lois.
 Lois promulguées de chaque session, hors conventions.
 En bleu, les lois d’application directe pour les deux sources ; en gris foncé, celles qu’elles classent différemment ; le trait noir marque la moitié des lois de la session.
-Pour 2024-2025, le Sénat publie 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport : l’écart est compté en gris foncé.
+Pour 2024-2025, le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport : l’écart figure en gris foncé.
 TéléchargerCiterDonnées
 Les valeurs de la figure en tableau
 Session
@@ -293,24 +417,23 @@ En 2018-2019, le baromètre en compte 25 sur 49, plus de la moitié, quand le S�
 L’écart de 2024-2025 se lit dans un même rapport du Sénat.
 Sa synthèse écrit : « Plus précisément, 22 d’entre elles (soit 39 %) étaient d’application directe » ; une autre page indique que « le nombre de lois promulguées lors de la session 2024-2025 s’établit à 56, dont 24 d’application directe ».
 Le baromètre en compte 20.
-L’écart entre 20 et 22 s’explique loi par loi par des règles de classement différentes ; celui entre 22 et 24 ne s’explique pas, faute de liste nominative.
+L’écart entre 20 et 22 s’explique, loi par loi, par la différence des règles de classement ; celui entre 22 et 24 ne s’explique pas, faute de liste nominative.
 Pourquoi les deux sources divergent sur 24 lois
 Le Sénat classe les lois dans les annexes de ses rapports.
 Plusieurs règles expliquent une partie des écarts avec le baromètre : le Sénat écarte, certaines années, les mesures dont la loi laisse la prise facultative ; le baromètre classe « directe » une loi dont toutes les mesures sont aujourd’hui indiquées sans objet ; il classe « non directe » une loi sans échéancier.
-Appliquées ensemble, ces règles font disparaître une partie des écarts et en font apparaître d’autres : elles ne sont pas appliquées uniformément d’une année à l’autre.
+Appliquées ensemble, ces règles font disparaître une partie des écarts et en font apparaître d’autres : elles ne valent pas uniformément d’une année à l’autre.
 Toutes les lois en écart sont comptées comme incertaines, même quand une règle les explique ; d’où les bornes du tableau.
-Des défauts des annexes du Sénat, comme un numéro de loi erroné ou un effectif annoncé qui ne correspond pas à la liste qui le suit, ont été corrigés par le titre et la date de la loi ; le registre loi par loi les signale.
+Des défauts des annexes du Sénat, comme un numéro de loi erroné ou un effectif annoncé qui ne correspond pas à la liste qui le suit, ont été corrigés à l’aide du titre et de la date de la loi ; le registre loi par loi du jeu de données les signale.
 Le Gouvernement a-t-il un délai pour prendre les décrets ?
 Les articles 13 et 21 de la Constitution ne fixent aucun délai.
-Le Gouvernement s’en donne un, de six mois, selon le Sénat (voir la série plus bas).
-Le juge, lui, pose une obligation : « L’exercice du pouvoir réglementaire comporte non seulement le droit mais aussi l’obligation de prendre dans un délai raisonnable les mesures qu’implique nécessairement l’application de la loi, hors le cas où le respect d’engagements internationaux de la France y ferait obstacle. » (Conseil d’État, 27 mai 2021, n° 441660 ; la même formule figure dans ses décisions du 29 juin 2011 et du 21 janvier 2021).
-Elle vaut aussi pour l’arrêté auquel un décret d’application renvoie certaines mesures (CE, 21 janvier 2021, n° 429956).
+Le Gouvernement s’en donne un : sauf entrée en vigueur différée, six mois après la publication de la loi (circulaire du 27 décembre 2022 relative à l’application des lois) ; une mesure sur trois a paru dans ce délai (voir plus haut).
+Le juge, lui, pose une obligation (Conseil d’État, 27 mai 2021, n° 441660 ; la même formule figure dans ses décisions du 29 juin 2011 et du 21 janvier 2021) : « L’exercice du pouvoir réglementaire comporte non seulement le droit mais aussi l’obligation de prendre dans un délai raisonnable les mesures qu’implique nécessairement l’application de la loi, hors le cas où le respect d’engagements internationaux de la France y ferait obstacle. » Elle vaut aussi pour l’arrêté auquel un décret d’application renvoie certaines mesures (CE, 21 janvier 2021, n° 429956).
 Le délai raisonnable ne se chiffre pas une fois pour toutes : il s’apprécie « eu égard à la nature des mesures à prendre » (CE, 27 juillet 2005, n° 261694).
 Les durées jugées excessives dans une affaire ne font donc pas une règle.
-Le refus de prendre une mesure due peut être porté devant le juge administratif, qui peut l’annuler et ordonner de la prendre : en mai 2021, le Conseil d’État a enjoint au Premier ministre de prendre un décret, et en janvier 2021, il a ordonné au garde des sceaux de prendre un arrêté, chaque fois dans un délai qu’il a fixé.
+Le refus de prendre une mesure due peut être porté devant le juge administratif, qui peut annuler ce refus et ordonner de prendre la mesure : en janvier 2021, le Conseil d’État a ordonné au garde des Sceaux de prendre un arrêté, et en mai 2021, il a enjoint au Premier ministre de prendre un décret, chaque fois dans un délai qu’il a fixé ; il a assorti l’injonction de mai d’une astreinte : « Une astreinte de 200 euros par jour est prononcée à l’encontre de l’Etat s’il n’est pas justifié de l’exécution de la présente décision dans le délai mentionné à l’article 2 ».
 Le retard peut aussi engager la responsabilité de l’État et ouvrir droit à réparation (CE, 27 juillet 2005).
 Une mesure prévue n’est pas toujours due.
-En 2011, à propos d’un arrêté prévu par un décret et qui n’avait pas été pris, le Conseil d’État a jugé que le ministre n’était pas tenu de le prendre : l’article qui prévoyait cet arrêté fixait déjà de façon exhaustive le contenu du dossier en cause, et ne lui renvoyait que le modèle de ce dossier (CE, 29 juin 2011, n° 343188).
+En 2011, à propos d’un arrêté prévu par un décret et qui n’avait pas été pris, le Conseil d’État a jugé que le ministre n’était pas tenu de le prendre : l’article qui prévoyait cet arrêté fixait déjà de façon exhaustive le contenu du dossier en cause, et ne renvoyait à l’arrêté que le modèle de ce dossier (CE, 29 juin 2011, n° 343188).
 Les décisions du Conseil d’État, mot pour mot
 Arrêtés pris sur renvoi d’un décret (CE, 21 janvier 2021, n° 429956) : « Lorsqu’un décret pris pour l’application d’une loi renvoie lui-même à un arrêté la détermination de certaines mesures nécessaires à cette application, cet arrêté doit également intervenir dans un délai raisonnable. »
 Injonctions.
@@ -319,48 +442,51 @@ Réparation (CE, 27 juillet 2005, n° 261694) : « les préjudices qui résulten
 Une mesure prévue qui n’était pas due (CE, 29 juin 2011, n° 343188).
 Le Conseil d’État relève que « l’article R.
 1243-4 fixe de façon exhaustive et précise le contenu du dossier de demande d’autorisation », et en conclut que « le ministre chargé de la santé n’était pas tenu de prendre l’arrêté prévu par ce dernier article ».
-L’injonction peut être assortie d’une astreinte.
-Le 27 septembre 2023, le Conseil d’État a enjoint à la Première ministre de prendre le décret prévu par l’article 477-1 du code civil, issu de la loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement, et a décidé : « Une astreinte de deux cent euros par jour est prononcée à l’encontre de l’Etat », si l’exécution n’est pas justifiée dans le délai fixé (n° 471646).
+Une autre injonction sous astreinte.
+Le 27 septembre 2023, le Conseil d’État a enjoint à la Première ministre de prendre le décret prévu par l’article 477-1 du code civil, issu de la loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement, et a décidé : « Une astreinte de deux cent [sic] euros par jour est prononcée à l’encontre de l’Etat », si l’exécution n’est pas justifiée dans le délai fixé (n° 471646).
 Ce que ces décisions ne disent pas.
-Elles posent une règle et tranchent des cas ; elles ne disent ni combien de refus sont portés devant le juge, ni ce que deviennent les injonctions, et aucune donnée lue ici ne le mesure.
+Elles posent une règle et tranchent des cas ; elles ne disent pas combien de refus sont portés devant le juge, et aucune donnée lue ici ne le mesure.
+Pour les deux décrets dont la page cite l’injonction, la suite se lit au Journal officiel : celui de mai 2021 a été pris le 14 décembre 2021 (décret n° 2021-1647), celui de septembre 2023 le 16 novembre 2024 (décret n° 2024-1032).
+Deux cas ne mesurent pas ce que deviennent les injonctions en général.
 Le statut « en attente » du baromètre ne dit pas non plus si une mesure est due, ni si le délai raisonnable est dépassé.
 Pourquoi le Sénat et le Gouvernement publient-ils des taux différents ?
 Parce que leurs conventions de calcul ont différé et diffèrent encore en partie, et que le Sénat et le Gouvernement n’apprécient pas toujours de la même façon si une loi est effectivement appliquée.
 L’écart a une histoire.
 En 2012-2013, des taux qui coïncident.
 Le Sénat écrit que, « pour les lois promulguées durant l’année parlementaire 2012-2013, le taux d’application des lois s’élève à 90 % (si on compte en nombre de lois) ou à environ 64 % (si on compte en nombre de mesures), pourcentages calculés à partir de la base statistique du Sénat et qui recoupent parfaitement ceux calculés par les services du Gouvernement ».
-Cette année-là, le taux changeait selon qu’on comptait des lois ou des mesures, non selon le producteur.
+Cette coïncidence suivait un ajustement : le même rapport donne un « Taux brut (avant ajustement) de mise en application 56 % », puis précise : « Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement ».
 En 2017-2019, un écart et ses raisons.
 Pour 2017-2018, une fois les mesures différées écartées, les taux du Sénat et du Gouvernement se rapprochent, 86 % pour le Sénat et 85 % pour le Gouvernement ; les arrêtés, que seul le Sénat comptait, restent une différence de champ.
 Pour 2018-2019, le Sénat publie 72 % et rapporte que le Gouvernement parvient à 82,4 %.
-En 2020, il donnait lui-même deux raisons techniques à l’écart, les arrêtés et les mesures différées, et un troisième motif, qu’il qualifiait de raisons politiques, notamment quand il juge qu’un décret pris ne respecte pas la volonté du législateur : la mesure attendue compte alors pour lui comme non prise.
+En 2020, il donnait lui-même deux raisons techniques à l’écart, les arrêtés et les mesures différées, et un troisième motif, d’ordre politique, notamment quand il jugeait qu’un décret pris ne respectait pas la volonté du législateur : la mesure attendue comptait alors pour lui comme non prise.
 Un taux peut ainsi intégrer une appréciation, et non seulement un comptage.
+Le Sénat signalait aussi les mesures éventuelles : « Il faut également y ajouter 37 mesures éventuelles, pour lesquelles l’adoption d’une mesure d’application est une faculté offerte par le législateur et non une obligation. »
 Ce qu’écrivaient le Sénat et le Gouvernement en 2019 et 2020, mot pour mot
 Pour 2017-2018, le Sénat écrit : « Il atteint désormais 78 % - 86 % si on exclut les mesures dont l’entrée en vigueur est différée ».
 Le Secrétariat général du Gouvernement, entendu par le Sénat, déclare : « Au 31 mars 2019, ces 28 lois appelaient 461 mesures réglementaires d’application et nous en avons pris 393, soit un taux d’application de 85 % ».
 Pour 2018-2019, le Sénat écrit : « Le taux global d’application des lois calculé par le Sénat est de 72 % » et ajoute que « les services du Secrétariat général du Gouvernement parviennent pour leur part à un taux global de 82,4 % ».
 En 2020, il en donnait les raisons : « Le taux calculé par le Sénat peut diverger de celui calculé par le Gouvernement pour des raisons techniques, qui sont de deux ordres. » D’une part, « le Sénat effectue un contrôle global des mesures d’application des lois, en incluant les arrêtés dont la publication est prévue par la loi.
-Ce n’est pas le cas du secrétariat général du Gouvernement. » D’autre part, « le Sénat intègre dans son taux les mesures attendues pour des articles dont l’entrée en vigueur est différée, à la différence du Gouvernement. » Il mentionne aussi un troisième motif : « Il peut également diverger pour des raisons politiques, notamment lorsque le Sénat considère qu’un décret pris ne respecte pas la volonté du législateur, et donc que la mesure attendue n’est pas prise. »
+Ce n’est pas le cas du secrétariat général du Gouvernement. » D’autre part, « le Sénat intègre dans son taux les mesures attendues pour des articles dont l’entrée en vigueur est différée, à la différence du Gouvernement. » Il mentionnait aussi un troisième motif : « Il peut également diverger pour des raisons politiques, notamment lorsque le Sénat considère qu’un décret pris ne respecte pas la volonté du législateur, et donc que la mesure attendue n’est pas prise. »
 Depuis 2024, des méthodes rapprochées.
-Le rapport du Sénat de 2026 l’écrit : « Depuis le 1er janvier 2024, le SGG contrôle la parution des arrêtés sous réserve qu’ils aient été expressément prévus par une disposition législative. » Pour le Sénat lui-même, « il a été décidé, pour la session 2024-2025, de ne plus prendre en compte les mesures différées au-delà du 31 mars 2026 ».
+Le rapport du Sénat de 2026 le constate : « Depuis le 1er janvier 2024, le SGG contrôle la parution des arrêtés sous réserve qu’ils aient été expressément prévus par une disposition législative. » Pour le Sénat lui-même, « il a été décidé, pour la session 2024-2025, de ne plus prendre en compte les mesures différées au-delà du 31 mars 2026 ».
 Il ajoute : « En dépit de la convergence des méthodes, certaines divergences demeurent quant à l’appréciation de l’effectivité de l’application de certaines lois entre le Sénat et le SGG. »
 Les taux publiés aujourd’hui.
 Le bilan semestriel du Gouvernement au 30 juin 2026 couvre deux législatures.
-Pour la XVIe, son texte « fait apparaître le taux d’application au 31 décembre 2025 des lois qui, parmi celles votées entre le 1er juillet 2022 et le 9 juin 2024, appellent des décrets d’application. » Cette date est celle du bilan précédent, alors que les chiffres ont changé depuis (1 088 mesures et 87 % au 31 décembre 2025) : le bilan donne un taux de 91 %, sur 1 086 mesures.
+Pour la XVIe, son texte « fait apparaître le taux d’application au 31 décembre 2025 des lois qui, parmi celles votées entre le 1er juillet 2022 et le 9 juin 2024, appellent des décrets d’application. » Cette date est celle du bilan précédent, qui donnait 87 % sur 1 088 mesures au 31 décembre 2025 ; le bilan au 30 juin 2026 donne 91 %, sur 1 086 mesures.
 Pour la XVIIe, son texte « fait apparaître le taux d’application au 30 juin 2026 des lois qui, parmi celles promulguées entre le 18 juillet 2024 et le 31 décembre 2025, appellent des décrets ou des arrêtés d’application. » Il donne 67 %, sur 518 mesures.
 Le Sénat publie 66 % pour la session 2024-2025.
-Ces trois taux ne portent ni sur les mêmes lois, ni sur les mêmes mesures, ni à la même date : le tableau ci-dessous les range par définition, il ne les classe pas.
-Un taux d’application n’est interprétable qu’avec son périmètre, sa date d’arrêté et ses règles de comptage.
+Ces trois taux ne portent ni sur les mêmes lois, ni sur les mêmes mesures, ni à la même date : le tableau ci-dessous les range par définition, il ne les hiérarchise pas.
+Un taux d’application n’est interprétable qu’avec son périmètre, sa date d’arrêt des comptes et ses règles de comptage.
 La définition de chaque taux
 Producteur et document
 Lois couvertes
 Mesures comptées
-Données arrêtées au
+Comptes arrêtés au
 Taux publié
 Secrétariat général du Gouvernement, bilan semestriel, XVIe législature
 lois votées du 1er juillet 2022 au 9 juin 2024 qui appellent des décrets d’application
 décrets (1 086 mesures)
-bilan du 30 juin 2026 (le texte de la page dit « au 31 décembre 2025 »)
+bilan du 30 juin 2026 (le texte du bilan dit « au 31 décembre 2025 »)
 91 %
 Secrétariat général du Gouvernement, bilan semestriel, XVIIe législature
 lois promulguées du 18 juillet 2024 au 31 décembre 2025 qui appellent des décrets ou des arrêtés d’application
@@ -368,18 +494,18 @@ décrets ou arrêtés (518 mesures)
 30 juin 2026
 67 %
 Sénat, rapport sur la session 2024-2025
-lois de la session 2024-2025 (1er octobre au 30 septembre)
+lois de la session 2024-2025 (du 1er octobre au 30 septembre)
 mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026
 31 mars 2026
 66 %
 Le taux d’application des lois a-t-il progressé depuis 2002 ?
 La série du Sénat ne permet pas de le dire d’un bout à l’autre.
-Le corpus fait apparaître six définitions successives depuis 2002-2003, qui diffèrent par la date d’arrêté, le champ des lois et le traitement des mesures différées et éventuelles : les segments ne se lisent pas comme une seule série.
-Le Sénat lit pourtant une tendance à travers ses propres ruptures : « le Sénat assiste depuis 2018 à une réduction globale et constante du taux d’application moyen des lois qu’il adopte ».
+Les rapports du Sénat font apparaître six définitions successives depuis 2002-2003, qui diffèrent par la date d’arrêt des comptes, le champ des lois et le traitement des arrêtés et des mesures différées et éventuelles : les segments ne se lisent pas comme une seule série.
+Le Sénat lit pourtant une tendance par-delà la rupture de 2024-2025 : « le Sénat assiste depuis 2018 à une réduction globale et constante du taux d’application moyen des lois qu’il adopte ».
 Sa série ne permet de confronter cette lecture que segment par segment : 2024-2025 relève d’une autre définition que les sessions précédentes.
-Sur le segment de même définition, de 2017-2018 à 2023-2024, la série confirme la baisse, de 78 % à 59 %.
-Cette baisse n’est toutefois pas ininterrompue : le taux remonte de 57 % en 2020-2021 à 65 % en 2021-2022.
-Taux d’application des lois publiés par le Sénat, tels que publiés.
+Sur le segment de même définition, de 2015-2016 à 2023-2024, la série monte de 71 % à 78 % en 2017-2018, puis baisse jusqu’à 59 %, ce qui confirme la baisse que lit le Sénat : cette baisse, qu’il date de 2018, part du plus haut point de sa propre série.
+Elle n’est toutefois pas ininterrompue : le taux remonte de 57 % en 2020-2021 à 65 % en 2021-2022.
+Taux d’application des lois du Sénat, tels que publiés.
 Les segments correspondent à des définitions différentes : ne pas les relier.
 Le cercle vide marque la valeur de 2019-2020 donnée par le rapport suivant.
 TéléchargerCiterDonnées
@@ -426,77 +552,100 @@ r11-323
 r12-654
 2012-2013
 64 %
-lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant
+lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)
 r13-623
 2013-2014
 55 %
-lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant
+lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)
 r14-495
 2014-2015
 62 %
-lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant
+lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)
 r15-650
 2015-2016
 71 %
-lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r16-677
 2016-2017
 73 %
-lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r17-510
 2017-2018
 78 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r18-542
 2018-2019
 72 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r19-523
 2019-2020
 62 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r20-645
 2019-2020
 60 % (rapport suivant ; variante non établie)
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r21-658
 2020-2021
 57 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r21-658
 2021-2022
 65 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r22-636
 2022-2023
 64 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r23-624
 2023-2024
 59 %
-même calendrier, mesures différées comprises (un second taux les exclut)
+même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)
 r24-710
 2024-2025
 66 %
 un seul taux, sans mesures éventuelles ni différées au-delà du 31 mars 2026
 r25-802
 Le dernier point du premier segment et le premier point retenu du suivant sont séparés par une rupture de définition : pour ne compter les mesures prises qu’à l’expiration du délai que s’impose le Gouvernement, le Sénat décale alors la période retenue.
-En 2024-2025, il publie un seul taux (« Taux d’application global des lois 66 % (+ 4 points) »), et précise en note : « Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives. » Les mesures éventuelles sont celles que la loi permet de prendre sans l’imposer.
+Pour 2024-2025, il publie un seul taux (« Taux d’application global des lois 66 % (+ 4 points) »), sur un volume de mesures bien moindre (« Nombre de mesures d’application prévues 394 (- 233) », dans le même tableau) ; il place lui-même cette hausse dans un contexte de chute drastique du nombre de mesures prévues.
+Il précise en note : « Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives. »
 Les « + 4 points » ne se lisent pas dans le tableau, qui donne 59 % pour 2023-2024 : le Sénat compare à son taux de 2023-2024 hors mesures différées.
 Le rapport précédent l’indiquait : « Si l’on exclut les mesures dont le législateur a autorisé une entrée en vigueur différée, ce taux d’application s’élève à 62 % ».
 Pour 2019-2020, les rapports donnent deux valeurs, celle du rapport de 2021 et celle du rapport suivant, de 2022, marquée d’un cercle vide sur la figure.
-Révision du chiffre ou autre variante du taux : les documents ne permettent pas de le trancher, et la série garde les deux valeurs.
-La session 2009-2010 n’est pas retenue sur la figure, faute de date d’arrêté établie dans la phrase qui donne son taux.
+Révision du chiffre ou autre variante du taux : les documents ne permettent pas de trancher, et la série garde les deux valeurs.
+La session 2009-2010 n’est pas retenue sur la figure, faute de date d’arrêt des comptes établie dans la phrase qui donne son taux.
 Deux valeurs pour une même session et une rupture de définition sont deux faits distincts : la série les garde l’un et l’autre.
 La rupture de définition et les deux valeurs de 2019-2020, mot pour mot
 La rupture entre les deux premiers segments, selon le Sénat : « cette année, pour la première fois, afin de ne mesurer le nombre de mesures réglementaires prises qu’à l’expiration du délai de six mois que s’impose à lui-même le Gouvernement, la période retenue comprend trois mois de moins pour les lois promulguées retenues et trois mois de plus pour les mesures réglementaires prises. »
 Pour 2019-2020, le rapport de 2021 écrit : « Le taux global d’application des lois mesuré par le Sénat cette année est de 62 % ».
-Le suivant, consacré à 2020-2021, écrit « soit un taux inférieur à celui de l’année précédente (60 %) », puis : « En incluant les mesures d’application prises mais non prévues, ce taux est de 63 % (62 % pour l’année précédente) ».
+Le suivant, consacré à 2020-2021, écrit : « soit un taux inférieur à celui de l’année précédente (60 %) », puis : « En incluant les mesures d’application prises mais non prévues, ce taux est de 63 % (62 % pour l’année précédente) ».
+Confrontation à la recherche : la France n’est pas seule, et le juge n’y suffit pas toujours
+Ce que nous observons.
+Les lois et les mesures qui attendent, en France, au relevé, et le délai de celles qui ont paru.
+La page ne mesure ni les causes d’un retard, ni la mise en œuvre d’une mesure parue.
+Ce qu’apportent les autres travaux.
+La France n’est pas seule à voter des lois qui attendent les actes de l’exécutif : en Italie, la Chambre des députés comptait, au 1er novembre 2026, 592 actes d’application à adopter pour les lois et les actes ayant force de loi adoptés depuis 2018, dont 243 au-delà du délai que fixait la loi ; au Royaume-Uni, la bibliothèque de la Chambre des lords relevait en 2022 que 480 lois votées de 1960 à 2020 avaient au moins une disposition qui n’était pas entièrement en vigueur ; aux États-Unis, une étude relève que les agences fédérales ont tenu, de 1995 à 2014, moins d’une sur deux des échéances de réglementation fixées par le Congrès (Camera dei deputati, 2026 ; Dods, 2022 ; Atherley, 2015).
+Ces comptes n’ont ni le même périmètre ni la même définition, et ne permettent pas de classer les pays.
+Le Sénat attribue une partie des retards français aux consultations obligatoires, aux notifications exigées par l’Union européenne, à des contraintes opérationnelles invoquées par le Gouvernement et à l’articulation avec le droit existant ; il les illustre par des cas, sans en mesurer le poids (Sénat, 2026).
+Ce qui fragilise cette lecture.
+Le recours au juge, voie de droit que la page présente, n’achève pas toujours l’attente : selon le délégué du Conseil d’État à l’exécution des décisions de justice, un décret dont l’adoption avait été enjointe en 2017 n’était toujours pas pris en 2021, après que l’astreinte eut été liquidée (chiffrée et mise en paiement) à trois reprises (Trouilly, 2021).
+Une loi peut aussi attendre parce que le gouvernement y renonce sans le dire : en Angleterre, une réforme du financement de la dépendance votée en 2014 puis en 2022 n’est jamais entrée en vigueur, ce que deux politistes analysent comme un abandon délibéré (Needham et Burn, 2025) ; ce cas unique ne dit rien de la fréquence de tels abandons en France.
+Ce qui reste ouvert.
+Aucune étude lue ne pèse, pour la France, les causes des retards, ni ne mesure ce que deviennent les injonctions en général.
+Références lues
+Sénat, Bilan annuel de l’application des lois au 31 mars 2026, rapport d’information n° 802 (2025-2026), partie I.B.1.
+Trouilly, P., « L’exécution des décisions du juge administratif : état des lieux et évolutions récentes », 2021.
+Camera dei deputati, I provvedimenti attuativi delle leggi, suivi au 1er novembre 2026.
+Dods, H., « “Law but not law” », In Focus, House of Lords Library, 2022.
+Needham, C. et Burn, E., « ‘Law but not law’: explaining unenacted policy as a type of policy failure », Policy & Politics, 53(2), 2025, p.
+273-295.
+Atherley, S., Federal Agency Compliance with Congressional Regulatory Deadlines, R Street Policy Study n° 39, 2015.
+Revue de littérature vérifiée le 13 décembre 2026 : chaque référence a été lue dans la version indiquée, aux sections qui fondent ce qui en est dit.
 Ce que cette page ne dit pas
 Elle ne dit pas si une loi produit l’effet que visait la promesse.
 Elle ne mesure pas la qualité des décrets, ni leur conformité à la volonté du législateur, que le Sénat apprécie lui-même.
-Elle ne publie aucun délai par session : les délais du baromètre se calculent sur l’état courant des mesures, et celui de chaque mesure six mois après sa loi ne se reconstitue pas.
-Elle met côte à côte les taux du Sénat et du Gouvernement avec leurs définitions, sans les classer, et ne relie pas deux segments de la série du Sénat.
+Elle ne dit pas si une mesure parue tard était en retard sur sa date prévue, que l’échéancier ne donne que pour 247 des 4 400 mesures parues, ni pourquoi une mesure tarde.
+Elle met côte à côte les taux du Sénat et du Gouvernement avec leurs définitions, sans les hiérarchiser, et ne relie pas deux segments de la série du Sénat.
 Après le vote
 Un président peut-il tenir ses promesses ?
 Ce qu’il peut vraiment décider — et ce qui lui échappe
@@ -514,58 +663,63 @@ En principe, elle entre en vigueur à la date qu’elle fixe ou, à défaut, le 
 1er).
 Le même article ajoute : « Toutefois, l’entrée en vigueur de celles de leurs dispositions dont l’exécution nécessite des mesures d’application est reportée à la date d’entrée en vigueur de ces mesures. » Une loi peut donc être en vigueur pour une part et attendre ses décrets ou ses arrêtés pour une autre.
 Combien de lois attendent encore une mesure d’application ?
-Au 05/10/2026, selon le baromètre de l’application des lois, 130 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente » ; 124 avaient reçu toutes leurs mesures, 144 étaient classées sans mesure à prendre et une n’avait pas d’échéancier.
-Sur les 5 398 mesures recensées pour ces lois, 567 étaient en attente.
+Au 13/12/2026, selon le baromètre de l’application des lois, 129 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente » ; 125 avaient reçu toutes leurs mesures, 144 étaient classées sans mesure à prendre et une n’avait pas d’échéancier.
+Sur les 5 403 mesures recensées pour ces lois, 547 étaient en attente.
 Une mesure en attente n’est pas forcément en retard.
+Combien de temps faut-il pour que les décrets d’application paraissent ?
+Le Gouvernement s’est fixé un délai de six mois après la publication de la loi, sauf entrée en vigueur différée (circulaire du 27 décembre 2022).
+Au 13/12/2026, sur les mesures que les lois promulguées d’octobre 2017 à septembre 2025, hors conventions, appelaient, 33 % avaient paru dans ce délai et 63 % dans l’année, selon le délai publié par le baromètre de l’application des lois, mesuré jusqu’au référencement de l’acte dans l’échéancier, environ une semaine après sa parution ; la moitié des mesures prises avaient attendu plus de sept mois.
+Les mesures à entrée en vigueur différée ne sont pas mises à part : 113 des 547 mesures encore en attente portent la mention « différé » ou « différée » et comptent comme non parues ; la part à six mois n’est donc pas le taux de respect de la circulaire.
 Quel est le taux d’application des lois ?
 Il dépend des conventions de calcul, et de la façon d’apprécier si une loi est effectivement appliquée, qui diffère parfois entre le Sénat et le Gouvernement.
-Dans son bilan au 30 juin 2026, le Secrétariat général du Gouvernement publie 91 % pour les lois de la XVIe législature, décrets seuls, et 67 % pour celles de la XVIIe, décrets ou arrêtés ; le Sénat publie 66 % pour la session 2024-2025, au 31 mars 2026.
+Dans son bilan au 30 juin 2026, le Secrétariat général du Gouvernement publie 91 % pour les lois de la XVIe législature, décrets seuls (un taux que son texte date encore du 31 décembre 2025), et 67 % pour celles de la XVIIe, décrets ou arrêtés ; le Sénat publie 66 % pour la session 2024-2025, au 31 mars 2026.
 Ces taux ne portent ni sur les mêmes lois, ni sur les mêmes mesures, ni à la même date : ils ne se classent pas.
 Une loi sur deux n’est-elle pas appliquée ?
-Au 05/10/2026, selon le baromètre, 130 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente ».
+Au 13/12/2026, selon le baromètre, 129 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente ».
 Rapportées aux 254 lois dont l’échéancier comportait au moins une mesure à prendre, en attente ou prise, elles en forment 51 %, environ une sur deux : c’est un rapport entre deux catégories du baromètre à la date du relevé, non la part des lois en attente parmi celles qui prévoyaient une mesure.
-Cela ne signifie ni que ces lois étaient entièrement inapplicables, ni que chacune de ces mesures était en retard.
+Cela ne signifie ni que ces lois étaient entièrement inapplicables, ni que chacune de leurs mesures en attente était en retard.
 Une formule comme « une loi sur deux » peut venir de ce second compte, d’un taux par mesure, d’une seule session ou d’une autre date : avant de la reprendre, il faut savoir ce qu’elle compte, à quelle date et sur quelles lois.
 Sources
-Baromètre de l’application des lois, Assemblée nationale et LexImpact, à partir des échéanciers que tient le Secrétariat général du Gouvernement et que publie la DILA : fichiers des lois et des mesures, version du 05/10/2026.
+Baromètre de l’application des lois, Assemblée nationale et LexImpact, à partir des échéanciers que tient le Secrétariat général du Gouvernement et que publie la DILA : fichiers des lois et des mesures, version du 13/12/2026.
 Sénat, rapports annuels sur l’application des lois de 2012 à 2026, synthèses et communiqués de 2003 à 2011 ; le document et la page de chaque valeur et de chaque citation sont donnés dans le jeu de données.
 Secrétariat général du Gouvernement, bilan semestriel de l’application des lois au 30 juin 2026, lu sur Légifrance par navigateur le 5 novembre 2026.
 Conseil d’État, décisions du 27 juillet 2005 (n° 261694), du 29 juin 2011 (n° 343188), du 21 janvier 2021 (n° 429956), du 27 mai 2021 (n° 441660) et du 27 septembre 2023 (n° 471646), lues sur ArianeWeb.
 Constitution, art.
 10, 13, 21, 22 et 61, et code civil, art.
 1er, lus sur Légifrance (API).
-Les chiffres, les citations, les contrôles et les figures sont produits par un script unique, qui s’arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases.
-Chaque citation est vérifiée mot pour mot dans le document archivé dont elle est tirée : pages des rapports du Sénat, articles de la Constitution et du code civil, décisions du Conseil d’État ; pour le bilan du Secrétariat général du Gouvernement, que Légifrance refuse aux scripts, dans un relevé de la page lue par navigateur, dont l’empreinte est celle que le navigateur a calculée.
+Les chiffres des comptes, des séries et des tableaux, les citations, les contrôles et les figures sont produits par un script unique, qui s’arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases.
+Chaque citation est vérifiée mot pour mot dans le document archivé dont elle est tirée : pages des rapports du Sénat, articles de la Constitution et du code civil, décisions du Conseil d’État ; pour le bilan du Secrétariat général du Gouvernement, que Légifrance refuse aux scripts, dans un relevé de la page lue par navigateur, dont l’empreinte numérique (un code qui change si un seul caractère du texte change) est celle que le navigateur a calculée.
 Les comptes de lois et de mesures sont recalculés à partir des fichiers du baromètre ; les taux du Sénat, transcrits dans le script, sont relus dans les pages archivées de ses rapports ; le tri des observations « sans objet » suit des règles écrites dans le script.
 Télécharger les données (licence CC BY 4.0) : CSV, en format long ; JSON, avec les définitions, les règles du tri et le compte rendu des contrôles.
-La version de ce jeu du 12 octobre 2026 est archivée sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer : doi:10.5281/zenodo.23212664 ; elle porte le bilan du Gouvernement au 31 décembre 2025, et les ajouts et corrections faits depuis (bilan au 30 juin 2026, répartition par commission, astreinte) n’y figurent pas encore.
+La version du 12 octobre 2026 de ce jeu de données est archivée sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer : doi:10.5281/zenodo.23307900 (toutes versions : doi:10.5281/zenodo.23212664) ; elle porte le bilan du Gouvernement au 31 décembre 2025, et les ajouts et corrections faits depuis (bilan au 30 juin 2026, répartition par commission, astreinte) n’y figurent pas encore.
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
 Les lois promulguées d’octobre 2017 à septembre 2025 attendent-elles encore une mesure ?
-Au 05/10/2026, selon le baromètre, 130 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente » ; 124 avaient reçu toutes leurs mesures, 144 étaient classées sans mesure à prendre et une n’avait pas d’échéancier.
+Au 13/12/2026, selon le baromètre, 129 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, comportaient encore au moins une mesure classée « en attente » ; 125 avaient reçu toutes leurs mesures, 144 étaient classées sans mesure à prendre et une n’avait pas d’échéancier.
 Précaution d’interprétation.
 Lois promulguées par session (1er oct.-30 sept.), hors conventions.
 Statuts tirés des étiquettes du baromètre : « en attente » ne veut pas dire « en retard » ; « sans mesure à prendre » dépend de l’étiquette « sans objet » et ne prouve pas que la loi ne prévoyait aucune mesure.
-Baromètre de l’application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 05/10/2026
+Baromètre de l’application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
 Télécharger en PNG
 SVG
 Les mesures d’application des lois, par session de la loi
-Au 05/10/2026, sur les 5 398 mesures d’application recensées par le baromètre pour les lois promulguées d’octobre 2017 à septembre 2025, 4 378 ont un acte publié identifié, 567 sont en attente, 448 sont indiquées sans objet et 5 ont un statut incomplet.
+Au 13/12/2026, sur les 5 403 mesures d’application recensées par le baromètre pour les lois promulguées d’octobre 2017 à septembre 2025, 4 400 ont un acte publié identifié, 547 sont en attente, 451 sont indiquées sans objet et 5 ont un statut incomplet.
 Précaution d’interprétation.
 Mesures des lois promulguées par session (1er oct.-30 sept.), hors conventions.
-État à la date du relevé : ni un taux historique, ni une efficacité.
-Baromètre de l’application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 05/10/2026
+État à la date du relevé : ni un taux historique, ni un indicateur d’efficacité.
+Statut incomplet : 5 mesures, à peine visibles.
+Depuis le 1er janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
+Baromètre de l’application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
 Télécharger en PNG
 SVG
 Les lois classées d’application directe, selon deux sources
 Les lois d’application directe restent sous la moitié dans sept sessions sur huit, quelle que soit la source ; en 2018-2019, le baromètre en compte 25 sur 49.
 Les deux sources classent différemment 24 des 399 lois.
 Précaution d’interprétation.
-Gris : lois que le baromètre et le Sénat classent différemment.
-2024-2025 : le Sénat publie 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
-Trait noir : la moitié des lois.
-Baromètre de l’application des lois (état au 05/10/2026) ; rapports annuels du Sénat sur l’application des lois
+Gris foncé : lois que le baromètre et le Sénat classent différemment.
+2024-2025 : le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris foncé.
+Baromètre de l’application des lois (état au 13/12/2026) ; rapports annuels du Sénat sur l’application des lois
 Télécharger en PNG
 SVG
 Le taux d’application des lois publié par le Sénat, 2002-2003 à 2024-2025
@@ -573,15 +727,26 @@ Le taux publié par le Sénat repose sur six définitions successives depuis 200
 Précaution d’interprétation.
 Six définitions successives : ne pas relier les segments.
 Deux valeurs pour une session et une rupture de définition sont deux faits distincts.
-2009-2010 non représentée : date d’arrêté du taux non établie.
+2009-2010 non représentée : date d’arrêt des comptes du taux non établie.
 Sénat, bilans annuels de l’application des lois, 2003-2026 (taux tels que publiés, page citée dans le tableau)
 Télécharger en PNG
 SVG
+Combien de temps les mesures d’application ont-elles mis à paraître ?
+Au 13/12/2026, selon le délai que le baromètre publie pour chaque mesure, 1 619 des 4 952 mesures à prendre (appliquées ou en attente) des lois promulguées d’octobre 2017 à septembre 2025, hors conventions, avaient paru dans les six mois suivant la loi (33 %) ; moins de la moitié dans sept sessions sur huit, la seule exception étant 2017-2018 (61 %).
+Précaution d’interprétation.
+Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Six mois : délai que la circulaire du 27 décembre 2022 fixe au Gouvernement, sauf entrée en vigueur différée ; les mesures différées ne sont pas mises à part ici.
+Mesures « sans objet » hors du compte, comme chez le producteur ; délai non publié : 5 mesures « appliquées » sans acte identifié, comptées comme chez le producteur, à peine visibles.
+Recul inégal : une mesure encore en attente peut paraître plus tard, et les sessions récentes, 2024-2025 surtout, ont moins de recul ; leur répartition au-delà d’un an n’est pas définitive.
+Arrêtés prévus par la loi suivis par le Gouvernement depuis 2024 seulement : les sessions ne se comparent pas terme à terme.
+Baromètre de l’application des lois (délai publié par mesure, de la loi au référencement de l’acte dans l’échéancier)
+Télécharger en PNG
+SVG
 Citer cette page
-Lalut, Stéphane (2026). « Une loi votée s’applique-t-elle tout de suite ? » Données Assemblée nationale et LexImpact (échéanciers du Gouvernement publiés par la DILA), Sénat, Secrétariat général du Gouvernement, Conseil d’État, Légifrance, relevé du 05/10/2026 (baromètre de l’application des lois) ; rapports du Sénat lus les 06 et 12/10/2026 ; bilan du SGG au 30/06/2026, page lue le 05/11/2026 ; décisions du Conseil d’État lues les 12/10 et 06/11/2026. https://stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
+Lalut, Stéphane (2026). « Une loi votée s’applique-t-elle tout de suite ? » Données Assemblée nationale et LexImpact (échéanciers du Gouvernement publiés par la DILA), Sénat, Secrétariat général du Gouvernement, Conseil d’État, Légifrance, relevé du 13/12/2026 (baromètre de l’application des lois) ; rapports du Sénat lus les 06/10, 12/10 et 13/12/2026 ; bilan du SGG au 30/06/2026, page lue le 05/11/2026 ; décisions du Conseil d’État lues les 12/10 et 06/11/2026. https://stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Copier la citation
 En trois phrases
-Au 05/10/2026, selon le baromètre de l’application des lois, 130 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, attendaient encore au moins une mesure ; 124 les avaient toutes reçues et 144 étaient classées sans mesure à prendre.
+Au 13/12/2026, selon le baromètre de l’application des lois, publié par l’Assemblée nationale, 129 des 399 lois promulguées d’octobre 2017 à septembre 2025, hors conventions, attendaient encore au moins une mesure ; 125 les avaient toutes reçues, 144 étaient classées « sans mesure à prendre » et une n’avait pas d’échéancier.
 Une mesure en attente n’est pas forcément en retard, mais le Conseil d’État exige que les mesures qu’implique nécessairement l’application de la loi soient prises dans un délai raisonnable, hors le cas où des engagements internationaux de la France s’y opposent.
 Les taux d’application du Sénat et du Gouvernement reposent sur des conventions de calcul différentes, et la série du Sénat sur six définitions successives depuis 2002-2003.
 Copier le résumé
@@ -599,16 +764,15 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : prose corrigée par la relecture des alt, title et textes des figures, relue ; 3 phrase(s)
-Pour 2024-2025, le Sénat compte 22 lois d’application directe dans sa synthèse et 24 ailleurs dans le même rapport : l’écart figure en gris foncé.
-État à la date du relevé : ni un taux historique, ni une mesure d'efficacité.
-2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 141 phrase(s)
 Barres horizontales, une par session de 2017-2018 à 2024-2025 : lois qui attendent au moins une mesure, lois qui ont reçu toutes leurs mesures, lois classées sans mesure à prendre, une loi sans échéancier.
 Chaque session compte des lois qui attendent encore, y compris la plus ancienne.
 Les valeurs sont dans le tableau sous la figure.
 Barres horizontales, une par session de la loi, de 2017-2018 à 2024-2025 : mesures avec un acte publié identifié, en attente, indiquées sans objet, au statut incomplet.
 Une partie en attente subsiste dans chaque session, y compris la plus ancienne.
+Les valeurs sont dans le tableau sous la figure.
+Barres horizontales empilées, une par session de 2017-2018 à 2024-2025 : part des mesures à prendre parues dans les six mois, de six mois à un an, d'un à deux ans, après plus de deux ans, sans délai publié, et encore en attente.
+Un trait marque la moitié.
+Seule la session 2017-2018 atteint la moitié dans les six mois.
 Les valeurs sont dans le tableau sous la figure.
 Barres horizontales, une par session : lois d'application directe pour les deux sources, lois classées différemment, lois qu'aucune des deux sources ne classe d'application directe ; un trait marque la moitié des lois de chaque session.
 En 2018-2019, les lois d'application directe et celles au classement divergent dépassent ensemble la moitié.
@@ -621,8 +785,9 @@ Les lois promulguées d'octobre 2017 à septembre 2025 attendent-elles encore un
 Les mesures d'application des lois, par session de la loi
 Les lois classées d'application directe, selon deux sources
 Le taux d'application des lois publié par le Sénat, 2002-2003 à 2024-2025
+Combien de temps les mesures d'application ont-elles mis à paraître ?
 Les lois promulguées d'octobre 2017 à septembre 2025 attendent-elles encore une mesure ?
-nombre de lois par session ; statuts administratifs à la date du relevé (05/10/2026)
+nombre de lois par session ; statuts administratifs à la date du relevé (13/12/2026)
 au moins une mesure en attente
 toutes mesures prises
 sans mesure à prendre
@@ -633,14 +798,14 @@ sans échéancier
 21 en attente sur 51 lois
 18 en attente sur 64 lois
 15 en attente sur 44 lois
-21 en attente sur 51 lois
+20 en attente sur 51 lois
 21 en attente sur 56 lois
-Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 05/10/2026
+Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
 Lois promulguées par session (1er oct.-30 sept.), hors conventions.
 Statuts tirés des étiquettes du baromètre : « en attente » ne veut pas dire « en retard » ; « sans mesure à prendre » dépend de l'étiquette « sans objet » et ne prouve pas que la loi ne prévoyait aucune mesure.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les lois promulguées d'octobre 2017 à septembre 2025 attendent-elles encore une mesure ?
-nombre de lois par session ; statuts administratifs à la date du relevé (05/10/2026)
+nombre de lois par session ; statuts administratifs à la date du relevé (13/12/2026)
 au moins une mesure en attente
 toutes mesures prises
 sans mesure à prendre
@@ -651,47 +816,99 @@ sans échéancier
 21 en attente sur 51 lois
 18 en attente sur 64 lois
 15 en attente sur 44 lois
-21 en attente sur 51 lois
+20 en attente sur 51 lois
 21 en attente sur 56 lois
-Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 05/10/2026
+Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
 Lois promulguées par session (1er oct.-30 sept.), hors conventions.
 Statuts tirés des étiquettes du baromètre : « en attente » ne veut pas dire « en retard » ; « sans mesure à prendre » dépend de l'étiquette « sans objet » et ne prouve pas que la loi ne prévoyait aucune mesure.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Les mesures d'application des lois, par session de la loi
-nombre de mesures recensées et leur état au 05/10/2026
+nombre de mesures recensées et leur état au 13/12/2026
 acte publié identifié
 en attente
 indiquées sans objet
 statut incomplet
 18 en attente sur 556 mesures
-47 en attente sur 933 mesures
+46 en attente sur 933 mesures
 63 en attente sur 680 mesures
-90 en attente sur 777 mesures
+89 en attente sur 777 mesures
 75 en attente sur 652 mesures
-62 en attente sur 549 mesures
-93 en attente sur 730 mesures
-119 en attente sur 521 mesures
-Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 05/10/2026
+60 en attente sur 550 mesures
+88 en attente sur 731 mesures
+108 en attente sur 524 mesures
+Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
 Mesures des lois promulguées par session (1er oct.-30 sept.), hors conventions.
-État à la date du relevé : ni un taux historique, ni une mesure d'efficacité.
+État à la date du relevé : ni un taux historique, ni un indicateur d'efficacité.
+Statut incomplet : 5 mesures, à peine visibles.
+Depuis le 1er janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les mesures d'application des lois, par session de la loi
-nombre de mesures recensées et leur état au 05/10/2026
+nombre de mesures recensées et leur état au 13/12/2026
 acte publié identifié
 en attente
 indiquées sans objet
 statut incomplet
 18 en attente
-47 en attente
+46 en attente
 63 en attente
-90 en attente
+89 en attente
 75 en attente
-62 en attente
-93 en attente
-119 en attente
-Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 05/10/2026
+60 en attente
+88 en attente
+108 en attente
+Baromètre de l'application des lois (Assemblée nationale, LexImpact ; échéanciers du Gouvernement publiés par la DILA), état au 13/12/2026
 Mesures des lois promulguées par session (1er oct.-30 sept.), hors conventions.
-État à la date du relevé : ni un taux historique, ni une mesure d'efficacité.
+État à la date du relevé : ni un taux historique, ni un indicateur d'efficacité.
+Statut incomplet : 5 mesures, à peine visibles.
+Depuis le 1er janvier 2024, le Gouvernement contrôle aussi la parution des arrêtés prévus par la loi (Sénat) : les sessions ne se comparent pas terme à terme.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
+Combien de temps les mesures d'application ont-elles mis à paraître ?
+part des mesures à prendre des lois de chaque session, selon le délai de parution ; état au 13/12/2026
+dans les six mois
+de six mois à un an
+d'un à deux ans
+plus de deux ans
+délai non publié
+encore en attente
+la moitié des mesures à prendre
+61 % dans les six mois
+40 % dans les six mois
+22 % dans les six mois
+28 % dans les six mois
+35 % dans les six mois
+36 % dans les six mois
+17 % dans les six mois
+25 % dans les six mois
+Baromètre de l'application des lois (délai publié par mesure, de la loi au référencement de l'acte dans l'échéancier)
+Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Six mois : délai que la circulaire du 27 décembre 2022 fixe au Gouvernement, sauf entrée en vigueur différée ; les mesures différées ne sont pas mises à part ici.
+Mesures « sans objet » hors du compte, comme chez le producteur ; délai non publié : 5 mesures « appliquées » sans acte identifié, comptées comme chez le producteur, à peine visibles.
+Recul inégal : une mesure encore en attente peut paraître plus tard, et les sessions récentes, 2024-2025 surtout, ont moins de recul ; leur répartition au-delà d'un an n'est pas définitive.
+Arrêtés prévus par la loi suivis par le Gouvernement depuis 2024 seulement : les sessions ne se comparent pas terme à terme.
+Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Combien de temps les mesures d'application ont-elles mis à paraître ?
+part des mesures à prendre des lois de chaque session, selon le délai de parution ; état au 13/12/2026
+dans les six mois
+de six mois à un an
+d'un à deux ans
+plus de deux ans
+délai non publié
+encore en attente
+la moitié des mesures à prendre
+61 % dans les six mois
+40 % dans les six mois
+22 % dans les six mois
+28 % dans les six mois
+35 % dans les six mois
+36 % dans les six mois
+17 % dans les six mois
+25 % dans les six mois
+Baromètre de l'application des lois (délai publié par mesure, de la loi au référencement de l'acte dans l'échéancier)
+Lois promulguées par session (1er oct.-30 sept.), hors conventions.
+Six mois : délai que la circulaire du 27 décembre 2022 fixe au Gouvernement, sauf entrée en vigueur différée ; les mesures différées ne sont pas mises à part ici.
+Mesures « sans objet » hors du compte, comme chez le producteur ; délai non publié : 5 mesures « appliquées » sans acte identifié, comptées comme chez le producteur, à peine visibles.
+Recul inégal : une mesure encore en attente peut paraître plus tard, et les sessions récentes, 2024-2025 surtout, ont moins de recul ; leur répartition au-delà d'un an n'est pas définitive.
+Arrêtés prévus par la loi suivis par le Gouvernement depuis 2024 seulement : les sessions ne se comparent pas terme à terme.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Les lois classées d'application directe, selon deux sources
 nombre de lois promulguées, hors conventions ; trait noir : la moitié des lois de la session
@@ -706,10 +923,9 @@ non directes (les deux sources)
 10 directes, 1 divergente, sur 44
 21 directes, 0 divergente, sur 51
 19 directes, 6 divergentes, sur 56
-Baromètre de l'application des lois (état au 05/10/2026) ; rapports annuels du Sénat sur l'application des lois
-Gris : lois que le baromètre et le Sénat classent différemment.
-2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
-Trait noir : la moitié des lois.
+Baromètre de l'application des lois (état au 13/12/2026) ; rapports annuels du Sénat sur l'application des lois
+Gris foncé : lois que le baromètre et le Sénat classent différemment.
+2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris foncé.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Les lois classées d'application directe, selon deux sources
 nombre de lois promulguées, hors conventions ; trait noir : la moitié des lois de la session
@@ -724,10 +940,9 @@ non directes (les deux sources)
 44 lois
 51 lois
 56 lois
-Baromètre de l'application des lois (état au 05/10/2026) ; rapports annuels du Sénat sur l'application des lois
-Gris : lois que le baromètre et le Sénat classent différemment.
-2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris.
-Trait noir : la moitié des lois.
+Baromètre de l'application des lois (état au 13/12/2026) ; rapports annuels du Sénat sur l'application des lois
+Gris foncé : lois que le baromètre et le Sénat classent différemment.
+2024-2025 : le Sénat compte 22 lois d'application directe dans sa synthèse et 24 ailleurs dans le même rapport ; les 2 de plus, sans liste nominative, sont en gris foncé.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
 Le taux d'application des lois publié par le Sénat, 2002-2003 à 2024-2025
 en % des mesures attendues ; six définitions successives, fonds alternés : un segment ne se compare pas à un autre
@@ -735,7 +950,7 @@ en % des mesures attendues ; six définitions successives, fonds alternés : un 
 Sénat, bilans annuels de l'application des lois, 2003-2026 (taux tels que publiés, page citée dans le tableau)
 Six définitions successives : ne pas relier les segments.
 Deux valeurs pour une session et une rupture de définition sont deux faits distincts.
-2009-2010 non représentée : date d'arrêté du taux non établie.
+2009-2010 non représentée : date d'arrêt des comptes du taux non établie.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Le taux d'application des lois publié par le Sénat, 2002-2003 à 2024-2025
 en % des mesures attendues ; six définitions successives, fonds alternés : un segment ne se compare pas à un autre
@@ -743,6 +958,5 @@ en % des mesures attendues ; six définitions successives, fonds alternés : un 
 Sénat, bilans annuels de l'application des lois, 2003-2026 (taux tels que publiés, page citée dans le tableau)
 Six définitions successives : ne pas relier les segments.
 Deux valeurs pour une session et une rupture de définition sont deux faits distincts.
-2009-2010 non représentée : date d'arrêté du taux non établie.
+2009-2010 non représentée : date d'arrêt des comptes du taux non établie.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
-Par Stéphane Lalut, économiste et chercheur indépendant.

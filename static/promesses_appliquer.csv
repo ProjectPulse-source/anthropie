@@ -1,115 +1,115 @@
 ﻿serie,session,categorie,valeur,unite,source
-lois_statut,2017-2018,attente,8,lois,"barometre, etat au 05/10/2026"
-lois_statut,2017-2018,toutes,21,lois,"barometre, etat au 05/10/2026"
-lois_statut,2017-2018,directe,12,lois,"barometre, etat au 05/10/2026"
-lois_statut,2017-2018,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2018-2019,attente,13,lois,"barometre, etat au 05/10/2026"
-lois_statut,2018-2019,toutes,11,lois,"barometre, etat au 05/10/2026"
-lois_statut,2018-2019,directe,25,lois,"barometre, etat au 05/10/2026"
-lois_statut,2018-2019,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2019-2020,attente,13,lois,"barometre, etat au 05/10/2026"
-lois_statut,2019-2020,toutes,14,lois,"barometre, etat au 05/10/2026"
-lois_statut,2019-2020,directe,16,lois,"barometre, etat au 05/10/2026"
-lois_statut,2019-2020,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2020-2021,attente,21,lois,"barometre, etat au 05/10/2026"
-lois_statut,2020-2021,toutes,11,lois,"barometre, etat au 05/10/2026"
-lois_statut,2020-2021,directe,19,lois,"barometre, etat au 05/10/2026"
-lois_statut,2020-2021,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2021-2022,attente,18,lois,"barometre, etat au 05/10/2026"
-lois_statut,2021-2022,toutes,25,lois,"barometre, etat au 05/10/2026"
-lois_statut,2021-2022,directe,21,lois,"barometre, etat au 05/10/2026"
-lois_statut,2021-2022,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2022-2023,attente,15,lois,"barometre, etat au 05/10/2026"
-lois_statut,2022-2023,toutes,19,lois,"barometre, etat au 05/10/2026"
-lois_statut,2022-2023,directe,10,lois,"barometre, etat au 05/10/2026"
-lois_statut,2022-2023,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2023-2024,attente,21,lois,"barometre, etat au 05/10/2026"
-lois_statut,2023-2024,toutes,9,lois,"barometre, etat au 05/10/2026"
-lois_statut,2023-2024,directe,21,lois,"barometre, etat au 05/10/2026"
-lois_statut,2023-2024,sans_echeancier,0,lois,"barometre, etat au 05/10/2026"
-lois_statut,2024-2025,attente,21,lois,"barometre, etat au 05/10/2026"
-lois_statut,2024-2025,toutes,14,lois,"barometre, etat au 05/10/2026"
-lois_statut,2024-2025,directe,20,lois,"barometre, etat au 05/10/2026"
-lois_statut,2024-2025,sans_echeancier,1,lois,"barometre, etat au 05/10/2026"
-lois,2017-2018,lois_promulguees_hors_conventions,41,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2017-2018,lois_directes_barometre,12,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2017-2018,lois_directes_senat_liste,13,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2017-2018,lois_directes_deux_sources,11,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2017-2018,lois_classement_incertain,3,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2018-2019,lois_promulguees_hors_conventions,49,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2018-2019,lois_directes_barometre,25,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2018-2019,lois_directes_senat_liste,22,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2018-2019,lois_directes_deux_sources,22,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2018-2019,lois_classement_incertain,3,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2019-2020,lois_promulguees_hors_conventions,43,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2019-2020,lois_directes_barometre,16,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2019-2020,lois_directes_senat_liste,15,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2019-2020,lois_directes_deux_sources,15,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2019-2020,lois_classement_incertain,1,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2020-2021,lois_promulguees_hors_conventions,51,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2020-2021,lois_directes_barometre,19,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2020-2021,lois_directes_senat_liste,18,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2020-2021,lois_directes_deux_sources,17,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2020-2021,lois_classement_incertain,3,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2021-2022,lois_promulguees_hors_conventions,64,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2021-2022,lois_directes_barometre,21,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2021-2022,lois_directes_senat_liste,18,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2021-2022,lois_directes_deux_sources,15,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2021-2022,lois_classement_incertain,9,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2022-2023,lois_promulguees_hors_conventions,44,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2022-2023,lois_directes_barometre,10,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2022-2023,lois_directes_senat_liste,11,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2022-2023,lois_directes_deux_sources,10,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2022-2023,lois_classement_incertain,1,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2023-2024,lois_promulguees_hors_conventions,51,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2023-2024,lois_directes_barometre,21,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2023-2024,lois_directes_senat_liste,21,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2023-2024,lois_directes_deux_sources,21,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2023-2024,lois_classement_incertain,0,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2024-2025,lois_promulguees_hors_conventions,56,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2024-2025,lois_directes_barometre,20,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2024-2025,lois_directes_senat_liste,22,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2024-2025,lois_directes_deux_sources,19,lois,barometre 05/10/2026 ; rapports du Senat
-lois,2024-2025,lois_classement_incertain,6,lois,barometre 05/10/2026 ; rapports du Senat
-mesures,2017-2018,acte_publie_identifie,520,mesures,"barometre, etat au 05/10/2026"
-mesures,2017-2018,en_attente,18,mesures,"barometre, etat au 05/10/2026"
-mesures,2017-2018,sans_objet,18,mesures,"barometre, etat au 05/10/2026"
-mesures,2017-2018,statut_incomplet,0,mesures,"barometre, etat au 05/10/2026"
-mesures,2018-2019,acte_publie_identifie,822,mesures,"barometre, etat au 05/10/2026"
-mesures,2018-2019,en_attente,47,mesures,"barometre, etat au 05/10/2026"
-mesures,2018-2019,sans_objet,64,mesures,"barometre, etat au 05/10/2026"
-mesures,2018-2019,statut_incomplet,0,mesures,"barometre, etat au 05/10/2026"
-mesures,2019-2020,acte_publie_identifie,563,mesures,"barometre, etat au 05/10/2026"
-mesures,2019-2020,en_attente,63,mesures,"barometre, etat au 05/10/2026"
-mesures,2019-2020,sans_objet,54,mesures,"barometre, etat au 05/10/2026"
-mesures,2019-2020,statut_incomplet,0,mesures,"barometre, etat au 05/10/2026"
-mesures,2020-2021,acte_publie_identifie,646,mesures,"barometre, etat au 05/10/2026"
-mesures,2020-2021,en_attente,90,mesures,"barometre, etat au 05/10/2026"
-mesures,2020-2021,sans_objet,41,mesures,"barometre, etat au 05/10/2026"
-mesures,2020-2021,statut_incomplet,0,mesures,"barometre, etat au 05/10/2026"
-mesures,2021-2022,acte_publie_identifie,516,mesures,"barometre, etat au 05/10/2026"
-mesures,2021-2022,en_attente,75,mesures,"barometre, etat au 05/10/2026"
-mesures,2021-2022,sans_objet,57,mesures,"barometre, etat au 05/10/2026"
-mesures,2021-2022,statut_incomplet,4,mesures,"barometre, etat au 05/10/2026"
-mesures,2022-2023,acte_publie_identifie,421,mesures,"barometre, etat au 05/10/2026"
-mesures,2022-2023,en_attente,62,mesures,"barometre, etat au 05/10/2026"
-mesures,2022-2023,sans_objet,65,mesures,"barometre, etat au 05/10/2026"
-mesures,2022-2023,statut_incomplet,1,mesures,"barometre, etat au 05/10/2026"
-mesures,2023-2024,acte_publie_identifie,601,mesures,"barometre, etat au 05/10/2026"
-mesures,2023-2024,en_attente,93,mesures,"barometre, etat au 05/10/2026"
-mesures,2023-2024,sans_objet,36,mesures,"barometre, etat au 05/10/2026"
-mesures,2023-2024,statut_incomplet,0,mesures,"barometre, etat au 05/10/2026"
-mesures,2024-2025,acte_publie_identifie,289,mesures,"barometre, etat au 05/10/2026"
-mesures,2024-2025,en_attente,119,mesures,"barometre, etat au 05/10/2026"
-mesures,2024-2025,sans_objet,113,mesures,"barometre, etat au 05/10/2026"
-mesures,2024-2025,statut_incomplet,0,mesures,"barometre, etat au 05/10/2026"
-sans_objet_tri_observation,2017-2025,acte_en_tete,95,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
-sans_objet_tri_observation,2017-2025,deja_appliquee,153,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
-sans_objet_tri_observation,2017-2025,base_legale_modifiee,96,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
-sans_objet_tri_observation,2017-2025,aucune_mesure_necessaire,41,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
-sans_objet_tri_observation,2017-2025,mesure_eventuelle_non_utilisee,16,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
-sans_objet_tri_observation,2017-2025,mesure_non_prise,4,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
-sans_objet_tri_observation,2017-2025,indetermine,43,mesures,"barometre, etat au 05/10/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+lois_statut,2017-2018,attente,8,lois,"barometre, etat au 13/12/2026"
+lois_statut,2017-2018,toutes,21,lois,"barometre, etat au 13/12/2026"
+lois_statut,2017-2018,directe,12,lois,"barometre, etat au 13/12/2026"
+lois_statut,2017-2018,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2018-2019,attente,13,lois,"barometre, etat au 13/12/2026"
+lois_statut,2018-2019,toutes,11,lois,"barometre, etat au 13/12/2026"
+lois_statut,2018-2019,directe,25,lois,"barometre, etat au 13/12/2026"
+lois_statut,2018-2019,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2019-2020,attente,13,lois,"barometre, etat au 13/12/2026"
+lois_statut,2019-2020,toutes,14,lois,"barometre, etat au 13/12/2026"
+lois_statut,2019-2020,directe,16,lois,"barometre, etat au 13/12/2026"
+lois_statut,2019-2020,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2020-2021,attente,21,lois,"barometre, etat au 13/12/2026"
+lois_statut,2020-2021,toutes,11,lois,"barometre, etat au 13/12/2026"
+lois_statut,2020-2021,directe,19,lois,"barometre, etat au 13/12/2026"
+lois_statut,2020-2021,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2021-2022,attente,18,lois,"barometre, etat au 13/12/2026"
+lois_statut,2021-2022,toutes,25,lois,"barometre, etat au 13/12/2026"
+lois_statut,2021-2022,directe,21,lois,"barometre, etat au 13/12/2026"
+lois_statut,2021-2022,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2022-2023,attente,15,lois,"barometre, etat au 13/12/2026"
+lois_statut,2022-2023,toutes,19,lois,"barometre, etat au 13/12/2026"
+lois_statut,2022-2023,directe,10,lois,"barometre, etat au 13/12/2026"
+lois_statut,2022-2023,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2023-2024,attente,20,lois,"barometre, etat au 13/12/2026"
+lois_statut,2023-2024,toutes,10,lois,"barometre, etat au 13/12/2026"
+lois_statut,2023-2024,directe,21,lois,"barometre, etat au 13/12/2026"
+lois_statut,2023-2024,sans_echeancier,0,lois,"barometre, etat au 13/12/2026"
+lois_statut,2024-2025,attente,21,lois,"barometre, etat au 13/12/2026"
+lois_statut,2024-2025,toutes,14,lois,"barometre, etat au 13/12/2026"
+lois_statut,2024-2025,directe,20,lois,"barometre, etat au 13/12/2026"
+lois_statut,2024-2025,sans_echeancier,1,lois,"barometre, etat au 13/12/2026"
+lois,2017-2018,lois_promulguees_hors_conventions,41,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2017-2018,lois_directes_barometre,12,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2017-2018,lois_directes_senat_liste,13,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2017-2018,lois_directes_deux_sources,11,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2017-2018,lois_classement_incertain,3,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2018-2019,lois_promulguees_hors_conventions,49,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2018-2019,lois_directes_barometre,25,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2018-2019,lois_directes_senat_liste,22,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2018-2019,lois_directes_deux_sources,22,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2018-2019,lois_classement_incertain,3,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2019-2020,lois_promulguees_hors_conventions,43,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2019-2020,lois_directes_barometre,16,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2019-2020,lois_directes_senat_liste,15,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2019-2020,lois_directes_deux_sources,15,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2019-2020,lois_classement_incertain,1,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2020-2021,lois_promulguees_hors_conventions,51,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2020-2021,lois_directes_barometre,19,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2020-2021,lois_directes_senat_liste,18,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2020-2021,lois_directes_deux_sources,17,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2020-2021,lois_classement_incertain,3,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2021-2022,lois_promulguees_hors_conventions,64,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2021-2022,lois_directes_barometre,21,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2021-2022,lois_directes_senat_liste,18,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2021-2022,lois_directes_deux_sources,15,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2021-2022,lois_classement_incertain,9,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2022-2023,lois_promulguees_hors_conventions,44,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2022-2023,lois_directes_barometre,10,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2022-2023,lois_directes_senat_liste,11,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2022-2023,lois_directes_deux_sources,10,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2022-2023,lois_classement_incertain,1,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2023-2024,lois_promulguees_hors_conventions,51,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2023-2024,lois_directes_barometre,21,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2023-2024,lois_directes_senat_liste,21,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2023-2024,lois_directes_deux_sources,21,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2023-2024,lois_classement_incertain,0,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2024-2025,lois_promulguees_hors_conventions,56,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2024-2025,lois_directes_barometre,20,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2024-2025,lois_directes_senat_liste,22,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2024-2025,lois_directes_deux_sources,19,lois,barometre 13/12/2026 ; rapports du Senat
+lois,2024-2025,lois_classement_incertain,6,lois,barometre 13/12/2026 ; rapports du Senat
+mesures,2017-2018,acte_publie_identifie,520,mesures,"barometre, etat au 13/12/2026"
+mesures,2017-2018,en_attente,18,mesures,"barometre, etat au 13/12/2026"
+mesures,2017-2018,sans_objet,18,mesures,"barometre, etat au 13/12/2026"
+mesures,2017-2018,statut_incomplet,0,mesures,"barometre, etat au 13/12/2026"
+mesures,2018-2019,acte_publie_identifie,822,mesures,"barometre, etat au 13/12/2026"
+mesures,2018-2019,en_attente,46,mesures,"barometre, etat au 13/12/2026"
+mesures,2018-2019,sans_objet,65,mesures,"barometre, etat au 13/12/2026"
+mesures,2018-2019,statut_incomplet,0,mesures,"barometre, etat au 13/12/2026"
+mesures,2019-2020,acte_publie_identifie,563,mesures,"barometre, etat au 13/12/2026"
+mesures,2019-2020,en_attente,63,mesures,"barometre, etat au 13/12/2026"
+mesures,2019-2020,sans_objet,54,mesures,"barometre, etat au 13/12/2026"
+mesures,2019-2020,statut_incomplet,0,mesures,"barometre, etat au 13/12/2026"
+mesures,2020-2021,acte_publie_identifie,647,mesures,"barometre, etat au 13/12/2026"
+mesures,2020-2021,en_attente,89,mesures,"barometre, etat au 13/12/2026"
+mesures,2020-2021,sans_objet,41,mesures,"barometre, etat au 13/12/2026"
+mesures,2020-2021,statut_incomplet,0,mesures,"barometre, etat au 13/12/2026"
+mesures,2021-2022,acte_publie_identifie,516,mesures,"barometre, etat au 13/12/2026"
+mesures,2021-2022,en_attente,75,mesures,"barometre, etat au 13/12/2026"
+mesures,2021-2022,sans_objet,57,mesures,"barometre, etat au 13/12/2026"
+mesures,2021-2022,statut_incomplet,4,mesures,"barometre, etat au 13/12/2026"
+mesures,2022-2023,acte_publie_identifie,424,mesures,"barometre, etat au 13/12/2026"
+mesures,2022-2023,en_attente,60,mesures,"barometre, etat au 13/12/2026"
+mesures,2022-2023,sans_objet,65,mesures,"barometre, etat au 13/12/2026"
+mesures,2022-2023,statut_incomplet,1,mesures,"barometre, etat au 13/12/2026"
+mesures,2023-2024,acte_publie_identifie,607,mesures,"barometre, etat au 13/12/2026"
+mesures,2023-2024,en_attente,88,mesures,"barometre, etat au 13/12/2026"
+mesures,2023-2024,sans_objet,36,mesures,"barometre, etat au 13/12/2026"
+mesures,2023-2024,statut_incomplet,0,mesures,"barometre, etat au 13/12/2026"
+mesures,2024-2025,acte_publie_identifie,301,mesures,"barometre, etat au 13/12/2026"
+mesures,2024-2025,en_attente,108,mesures,"barometre, etat au 13/12/2026"
+mesures,2024-2025,sans_objet,115,mesures,"barometre, etat au 13/12/2026"
+mesures,2024-2025,statut_incomplet,0,mesures,"barometre, etat au 13/12/2026"
+sans_objet_tri_observation,2017-2025,acte_en_tete,97,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+sans_objet_tri_observation,2017-2025,deja_appliquee,153,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+sans_objet_tri_observation,2017-2025,base_legale_modifiee,97,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+sans_objet_tri_observation,2017-2025,aucune_mesure_necessaire,41,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+sans_objet_tri_observation,2017-2025,mesure_eventuelle_non_utilisee,16,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+sans_objet_tri_observation,2017-2025,mesure_non_prise,4,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
+sans_objet_tri_observation,2017-2025,indetermine,43,mesures,"barometre, etat au 13/12/2026 ; tri par regles ecrites (generateur), pas un reclassement"
 taux_senat,2002-2003,segment_1,9.7,%,"Senat, cp20051201.html p. html"
 taux_senat,2003-2004,segment_1,14.4,%,"Senat, cp20051201.html p. html"
 taux_senat,2004-2005,segment_1,16.4,%,"Senat, cp20051201.html p. html"
@@ -122,8 +122,8 @@ taux_senat,2011-2012,segment_3,66,%,"Senat, r12-654 p. 8"
 taux_senat,2012-2013,segment_4,64,%,"Senat, r13-623 p. 15"
 taux_senat,2013-2014,segment_4,55,%,"Senat, r14-495 p. 5"
 taux_senat,2014-2015,segment_4,62,%,"Senat, r15-650 p. 11"
-taux_senat,2015-2016,segment_4,71,%,"Senat, r16-677 p. 11"
-taux_senat,2016-2017,segment_4,73,%,"Senat, r17-510 p. 18"
+taux_senat,2015-2016,segment_5,71,%,"Senat, r16-677 p. 11"
+taux_senat,2016-2017,segment_5,73,%,"Senat, r17-510 p. 18"
 taux_senat,2017-2018,segment_5,78,%,"Senat, r18-542 p. 5"
 taux_senat,2018-2019,segment_5,72,%,"Senat, r19-523 p. 7"
 taux_senat,2019-2020,segment_5,62,%,"Senat, r20-645 p. 16"
@@ -135,21 +135,127 @@ taux_senat,2024-2025,segment_6,66,%,"Senat, r25-802 p. 7"
 taux_senat,2019-2020,segment_5_rapport_suivant,60,%,"Senat, r21-658 p. 3"
 taux_sgg,"XVIe legislature, decrets",taux_bilan_30-06-2026,91,%,"SGG, bilan semestriel au 30/06/2026"
 taux_sgg,"XVIIe legislature, decrets ou arretes",taux_bilan_30-06-2026,67,%,"SGG, bilan semestriel au 30/06/2026"
-lois_en_attente_par_commission,2017-2025,Commission des lois constitutionnelles,34,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
-mesures_en_attente_par_commission,2017-2025,Commission des lois constitutionnelles,97,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+lois_en_attente_par_commission,2017-2025,Commission des lois constitutionnelles,33,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_en_attente_par_commission,2017-2025,Commission des lois constitutionnelles,93,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission des affaires sociales,33,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
-mesures_en_attente_par_commission,2017-2025,Commission des affaires sociales,198,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_en_attente_par_commission,2017-2025,Commission des affaires sociales,190,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission des affaires économiques,22,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
-mesures_en_attente_par_commission,2017-2025,Commission des affaires économiques,64,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_en_attente_par_commission,2017-2025,Commission des affaires économiques,62,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission des finances,16,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
-mesures_en_attente_par_commission,2017-2025,Commission des finances,95,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_en_attente_par_commission,2017-2025,Commission des finances,91,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission du développement durable,9,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
-mesures_en_attente_par_commission,2017-2025,Commission du développement durable,40,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_en_attente_par_commission,2017-2025,Commission du développement durable,39,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission spéciale,8,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
-mesures_en_attente_par_commission,2017-2025,Commission spéciale,61,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_en_attente_par_commission,2017-2025,Commission spéciale,60,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission des affaires culturelles,6,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 mesures_en_attente_par_commission,2017-2025,Commission des affaires culturelles,10,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission de la défense,1,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 mesures_en_attente_par_commission,2017-2025,Commission de la défense,1,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 lois_en_attente_par_commission,2017-2025,Commission des affaires étrangères,1,lois,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
 mesures_en_attente_par_commission,2017-2025,Commission des affaires étrangères,1,mesures,"Barometre de l'application des lois, commission de l'Assemblee saisie au fond"
+mesures_delai,2017-2018,a_prendre,538,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,parues_6_mois,326,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,parues_6_12_mois,122,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,parues_12_24_mois,57,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,parues_plus_24_mois,15,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,appliquees_delai_non_publie,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,en_attente,18,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,mediane_delai_parues,153,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,moyenne_delai_parues,213.58,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2018,parues_6_mois_et_7_jours,356,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,a_prendre,868,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,parues_6_mois,346,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,parues_6_12_mois,292,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,parues_12_24_mois,104,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,parues_plus_24_mois,80,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,appliquees_delai_non_publie,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,en_attente,46,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,mediane_delai_parues,197,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,moyenne_delai_parues,293.03,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2018-2019,parues_6_mois_et_7_jours,389,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,a_prendre,626,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,parues_6_mois,139,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,parues_6_12_mois,173,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,parues_12_24_mois,202,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,parues_plus_24_mois,49,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,appliquees_delai_non_publie,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,en_attente,63,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,mediane_delai_parues,339,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,moyenne_delai_parues,389.06,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2019-2020,parues_6_mois_et_7_jours,155,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,a_prendre,736,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,parues_6_mois,204,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,parues_6_12_mois,274,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,parues_12_24_mois,119,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,parues_plus_24_mois,50,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,appliquees_delai_non_publie,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,en_attente,89,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,mediane_delai_parues,247,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,moyenne_delai_parues,320.49,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2020-2021,parues_6_mois_et_7_jours,216,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,a_prendre,595,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,parues_6_mois,210,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,parues_6_12_mois,159,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,parues_12_24_mois,124,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,parues_plus_24_mois,23,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,appliquees_delai_non_publie,4,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,en_attente,75,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,mediane_delai_parues,231,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,moyenne_delai_parues,281.02,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2021-2022,parues_6_mois_et_7_jours,215,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,a_prendre,485,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,parues_6_mois,173,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,parues_6_12_mois,110,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,parues_12_24_mois,95,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,parues_plus_24_mois,46,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,appliquees_delai_non_publie,1,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,en_attente,60,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,mediane_delai_parues,236,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,moyenne_delai_parues,318.58,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2022-2023,parues_6_mois_et_7_jours,179,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,a_prendre,695,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,parues_6_mois,120,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,parues_6_12_mois,212,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,parues_12_24_mois,246,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,parues_plus_24_mois,29,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,appliquees_delai_non_publie,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,en_attente,88,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,mediane_delai_parues,342,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,moyenne_delai_parues,355.59,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2023-2024,parues_6_mois_et_7_jours,128,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,a_prendre,409,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,parues_6_mois,101,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,parues_6_12_mois,148,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,parues_12_24_mois,52,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,parues_plus_24_mois,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,appliquees_delai_non_publie,0,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,en_attente,108,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,mediane_delai_parues,276,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,moyenne_delai_parues,256.11,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2024-2025,parues_6_mois_et_7_jours,113,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,a_prendre,4952,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,parues_6_mois,1619,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,parues_6_12_mois,1490,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,parues_12_24_mois,999,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,parues_plus_24_mois,292,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,appliquees_delai_non_publie,5,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,en_attente,547,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,mediane_delai_parues,238,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,moyenne_delai_parues,307.12,jours,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+mesures_delai,2017-2025,parues_6_mois_et_7_jours,1751,mesures,"barometre, delai publie par mesure (de la loi au referencement de l'acte), etat au 13/12/2026 ; mesures a prendre = appliquees (avec ou sans acte identifie) + en attente, comme chez le producteur"
+delai_moyen_senat,2017-2018,publie_mois,4,mois,"Senat, r22-636 p. 36"
+delai_moyen_senat,2017-2018,publie_jours,11,jours,"Senat, r22-636 p. 36"
+delai_moyen_senat,2018-2019,publie_mois,5,mois,"Senat, r22-636 p. 36"
+delai_moyen_senat,2018-2019,publie_jours,12,jours,"Senat, r22-636 p. 36"
+delai_moyen_senat,2019-2020,publie_mois,7,mois,"Senat, r22-636 p. 36"
+delai_moyen_senat,2019-2020,publie_jours,1,jours,"Senat, r22-636 p. 36"
+delai_moyen_senat,2020-2021,publie_mois,6,mois,"Senat, r22-636 p. 36"
+delai_moyen_senat,2020-2021,publie_jours,9,jours,"Senat, r22-636 p. 36"
+delai_moyen_senat,2021-2022,publie_mois,5,mois,"Senat, r22-636 p. 36"
+delai_moyen_senat,2021-2022,publie_jours,20,jours,"Senat, r22-636 p. 36"
+delai_moyen_senat,2022-2023,publie_mois,5,mois,"Senat, r23-624 p. 31"
+delai_moyen_senat,2022-2023,publie_jours,23,jours,"Senat, r23-624 p. 31"
+delai_moyen_senat,2023-2024,publie_mois,7,mois,"Senat, r24-710 p. 48"
+delai_moyen_senat,2023-2024,publie_jours,24,jours,"Senat, r24-710 p. 48"
+delai_moyen_senat,2024-2025,publie_mois,6,mois,"Senat, r25-802 p. 71"
+delai_moyen_senat,2024-2025,publie_jours,21,jours,"Senat, r25-802 p. 71"

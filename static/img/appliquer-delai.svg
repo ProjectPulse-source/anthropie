@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 479" role="img" font-variant-numeric="tabular-nums" aria-labelledby="ad-t ad-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="ad-t">Combien de temps les mesures d&#x27;application ont-elles mis à paraître ?</title><desc id="ad-d">Barres horizontales empilées, une par session de 2017-2018 à 2024-2025, en part des mesures à prendre (appliquées ou en attente) au 13/12/2026 : parues dans les six mois, de six mois à un an, d&#x27;un à deux ans, après plus de deux ans, appliquées sans délai publié, encore en attente ; un trait noir marque la moitié. Par session : 2017-2018 : 538 mesures à prendre, 61 % parues dans les six mois, 3 % encore en attente ; 2018-2019 : 868 mesures à prendre, 40 % parues dans les six mois, 5 % encore en attente ; 2019-2020 : 626 mesures à prendre, 22 % parues dans les six mois, 10 % encore en attente ; 2020-2021 : 736 mesures à prendre, 28 % parues dans les six mois, 12 % encore en attente ; 2021-2022 : 595 mesures à prendre, 35 % parues dans les six mois, 13 % encore en attente ; 2022-2023 : 485 mesures à prendre, 36 % parues dans les six mois, 12 % encore en attente ; 2023-2024 : 695 mesures à prendre, 17 % parues dans les six mois, 13 % encore en attente ; 2024-2025 : 409 mesures à prendre, 25 % parues dans les six mois, 26 % encore en attente. Une seule session atteint la moitié dans les six mois : 2017-2018. Les sessions récentes, 2024-2025 surtout, ont moins de recul. Les valeurs sont dans le tableau sous la figure.</desc>
+<rect width="720" height="479" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="13" fill="#0A0A0E" text-anchor="start" font-weight="600">Combien de temps les mesures d&#x27;application ont-elles mis à paraître ?</text>
+<text x="0.0" y="36.0" font-size="12" fill="#52514e" text-anchor="start">part des mesures à prendre des lois de chaque session, selon le délai de parution ; état au 13/12/2026</text>
+<rect x="0" y="49" width="11" height="11" fill="#184f95"/>
+<text x="16.0" y="58.0" font-size="11" fill="#52514e" text-anchor="start">dans les six mois</text>
+<rect x="149" y="49" width="11" height="11" fill="#2570d0"/>
+<text x="165.9" y="58.0" font-size="11" fill="#52514e" text-anchor="start">de six mois à un an</text>
+<rect x="313" y="49" width="11" height="11" fill="#6497d8"/>
+<text x="329.5" y="58.0" font-size="11" fill="#52514e" text-anchor="start">d&#x27;un à deux ans</text>
+<rect x="0" y="67" width="11" height="11" fill="#8a8781"/>
+<text x="16.0" y="76.0" font-size="11" fill="#52514e" text-anchor="start">plus de deux ans</text>
+<rect x="143" y="67" width="11" height="11" fill="#c9c5c0"/>
+<text x="159.1" y="76.0" font-size="11" fill="#52514e" text-anchor="start">délai non publié</text>
+<rect x="286" y="67" width="11" height="11" fill="#eb6834"/>
+<text x="302.2" y="76.0" font-size="11" fill="#52514e" text-anchor="start">encore en attente</text>
+<line x1="441.2" y1="65" x2="441.2" y2="78" stroke="#0A0A0E" stroke-width="2"/>
+<text x="452.2" y="76.0" font-size="11" fill="#52514e" text-anchor="start">la moitié des mesures à prendre</text>
+<line x1="78.0" y1="90" x2="78.0" y2="320" stroke="#e1e0d9"/>
+<text x="78.0" y="334.0" font-size="11" fill="#6f6c66" text-anchor="middle">0 %</text>
+<line x1="196.5" y1="90" x2="196.5" y2="320" stroke="#e1e0d9"/>
+<text x="196.5" y="334.0" font-size="11" fill="#6f6c66" text-anchor="middle">25 %</text>
+<line x1="315.0" y1="90" x2="315.0" y2="320" stroke="#e1e0d9"/>
+<text x="315.0" y="334.0" font-size="11" fill="#6f6c66" text-anchor="middle">50 %</text>
+<line x1="433.5" y1="90" x2="433.5" y2="320" stroke="#e1e0d9"/>
+<text x="433.5" y="334.0" font-size="11" fill="#6f6c66" text-anchor="middle">75 %</text>
+<line x1="552.0" y1="90" x2="552.0" y2="320" stroke="#e1e0d9"/>
+<text x="552.0" y="334.0" font-size="11" fill="#6f6c66" text-anchor="middle">100 %</text>
+<text x="0.0" y="109.0" font-size="11" fill="#0A0A0E" text-anchor="start">2017-2018</text>
+<rect x="78.0" y="94.0" width="286.2" height="20" fill="#184f95"/>
+<rect x="365.2" y="94.0" width="106.5" height="20" fill="#2570d0"/>
+<rect x="472.7" y="94.0" width="49.2" height="20" fill="#6497d8"/>
+<rect x="522.9" y="94.0" width="12.2" height="20" fill="#8a8781"/>
+<rect x="536.1" y="94.0" width="15.9" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="91.0" x2="315.0" y2="117.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="108.0" font-size="11" fill="#52514e" text-anchor="start">61 % dans les six mois</text>
+<text x="0.0" y="137.0" font-size="11" fill="#0A0A0E" text-anchor="start">2018-2019</text>
+<rect x="78.0" y="122.0" width="187.9" height="20" fill="#184f95"/>
+<rect x="266.9" y="122.0" width="158.5" height="20" fill="#2570d0"/>
+<rect x="426.4" y="122.0" width="55.8" height="20" fill="#6497d8"/>
+<rect x="483.2" y="122.0" width="42.7" height="20" fill="#8a8781"/>
+<rect x="526.9" y="122.0" width="25.1" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="119.0" x2="315.0" y2="145.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="136.0" font-size="11" fill="#52514e" text-anchor="start">40 % dans les six mois</text>
+<text x="0.0" y="165.0" font-size="11" fill="#0A0A0E" text-anchor="start">2019-2020</text>
+<rect x="78.0" y="150.0" width="104.2" height="20" fill="#184f95"/>
+<rect x="183.2" y="150.0" width="130.0" height="20" fill="#2570d0"/>
+<rect x="314.2" y="150.0" width="152.0" height="20" fill="#6497d8"/>
+<rect x="467.2" y="150.0" width="36.1" height="20" fill="#8a8781"/>
+<rect x="504.3" y="150.0" width="47.7" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="147.0" x2="315.0" y2="173.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="164.0" font-size="11" fill="#52514e" text-anchor="start">22 % dans les six mois</text>
+<text x="0.0" y="193.0" font-size="11" fill="#0A0A0E" text-anchor="start">2020-2021</text>
+<rect x="78.0" y="178.0" width="130.4" height="20" fill="#184f95"/>
+<rect x="209.4" y="178.0" width="175.5" height="20" fill="#2570d0"/>
+<rect x="385.8" y="178.0" width="75.6" height="20" fill="#6497d8"/>
+<rect x="462.5" y="178.0" width="31.2" height="20" fill="#8a8781"/>
+<rect x="494.7" y="178.0" width="57.3" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="175.0" x2="315.0" y2="201.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="192.0" font-size="11" fill="#52514e" text-anchor="start">28 % dans les six mois</text>
+<text x="0.0" y="221.0" font-size="11" fill="#0A0A0E" text-anchor="start">2021-2022</text>
+<rect x="78.0" y="206.0" width="166.3" height="20" fill="#184f95"/>
+<rect x="245.3" y="206.0" width="125.7" height="20" fill="#2570d0"/>
+<rect x="372.0" y="206.0" width="97.8" height="20" fill="#6497d8"/>
+<rect x="470.7" y="206.0" width="17.3" height="20" fill="#8a8781"/>
+<rect x="489.1" y="206.0" width="2.2" height="20" fill="#c9c5c0"/>
+<rect x="492.3" y="206.0" width="59.7" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="203.0" x2="315.0" y2="229.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="220.0" font-size="11" fill="#52514e" text-anchor="start">35 % dans les six mois</text>
+<text x="0.0" y="249.0" font-size="11" fill="#0A0A0E" text-anchor="start">2022-2023</text>
+<rect x="78.0" y="234.0" width="168.1" height="20" fill="#184f95"/>
+<rect x="247.1" y="234.0" width="106.5" height="20" fill="#2570d0"/>
+<rect x="354.6" y="234.0" width="91.8" height="20" fill="#6497d8"/>
+<rect x="447.4" y="234.0" width="44.0" height="20" fill="#8a8781"/>
+<rect x="492.4" y="234.0" width="1.0" height="20" fill="#c9c5c0"/>
+<rect x="493.4" y="234.0" width="58.6" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="231.0" x2="315.0" y2="257.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="248.0" font-size="11" fill="#52514e" text-anchor="start">36 % dans les six mois</text>
+<text x="0.0" y="277.0" font-size="11" fill="#0A0A0E" text-anchor="start">2023-2024</text>
+<rect x="78.0" y="262.0" width="80.8" height="20" fill="#184f95"/>
+<rect x="159.8" y="262.0" width="143.6" height="20" fill="#2570d0"/>
+<rect x="304.4" y="262.0" width="166.8" height="20" fill="#6497d8"/>
+<rect x="472.2" y="262.0" width="18.8" height="20" fill="#8a8781"/>
+<rect x="492.0" y="262.0" width="60.0" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="259.0" x2="315.0" y2="285.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="276.0" font-size="11" fill="#52514e" text-anchor="start">17 % dans les six mois</text>
+<text x="0.0" y="305.0" font-size="11" fill="#0A0A0E" text-anchor="start">2024-2025</text>
+<rect x="78.0" y="290.0" width="116.1" height="20" fill="#184f95"/>
+<rect x="195.1" y="290.0" width="170.5" height="20" fill="#2570d0"/>
+<rect x="366.6" y="290.0" width="59.3" height="20" fill="#6497d8"/>
+<rect x="426.8" y="290.0" width="125.2" height="20" fill="#eb6834"/>
+<line x1="315.0" y1="287.0" x2="315.0" y2="313.0" stroke="#0A0A0E" stroke-width="2"/>
+<text x="558.0" y="304.0" font-size="11" fill="#52514e" text-anchor="start">25 % dans les six mois</text>
+<line x1="0" y1="344.0" x2="720" y2="344.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0" y="359.0" font-size="11" fill="#52514e">Baromètre de l'application des lois (délai publié par mesure, de la loi au référencement de l'acte dans l'échéancier)</text>
+<text class="pied-note" x="0" y="373.0" font-size="11" fill="#52514e">Lois promulguées par session (1er oct.-30 sept.), hors conventions. Six mois : délai que la circulaire du</text>
+<text class="pied-note" x="0" y="387.0" font-size="11" fill="#52514e">27 décembre 2022 fixe au Gouvernement, sauf entrée en vigueur différée ; les mesures différées ne sont pas mises à</text>
+<text class="pied-note" x="0" y="401.0" font-size="11" fill="#52514e">part ici. Mesures « sans objet » hors du compte, comme chez le producteur ; délai non publié : 5 mesures</text>
+<text class="pied-note" x="0" y="415.0" font-size="11" fill="#52514e">« appliquées » sans acte identifié, comptées comme chez le producteur, à peine visibles. Recul inégal : une mesure</text>
+<text class="pied-note" x="0" y="429.0" font-size="11" fill="#52514e">encore en attente peut paraître plus tard, et les sessions récentes, 2024-2025 surtout, ont moins de recul ; leur</text>
+<text class="pied-note" x="0" y="443.0" font-size="11" fill="#52514e">répartition au-delà d'un an n'est pas définitive. Arrêtés prévus par la loi suivis par le Gouvernement depuis 2024</text>
+<text class="pied-note" x="0" y="457.0" font-size="11" fill="#52514e">seulement : les sessions ne se comparent pas terme à terme.</text>
+<text class="pied-licence" x="0" y="471.0" font-size="11" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/</text>
+</svg>

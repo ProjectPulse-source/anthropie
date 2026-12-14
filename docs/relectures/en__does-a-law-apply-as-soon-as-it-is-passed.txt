@@ -1,29 +1,34 @@
-# relu le 2026-11-30 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte d6163b63d6f40085 (768 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/does-a-law-apply-as-soon-as-it-is-passed/ ; empreinte b5838ae8a0f53ce0 (991 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Does a French law apply as soon as it is passed?
+By Stéphane Lalut, economist and independent researcher.
 Not by the vote alone.
 Once the law has been promulgated and published, those of its provisions whose implementation requires decrees or ministerial orders wait for these measures.
-On 5 October 2026, according to the barometer of the application of laws, 130 of the 399 laws promulgated from October 2017 to September 2025, excluding treaties (laws authorising the ratification or approval of an international agreement, or accession to one), were still waiting for at least one measure; 124 had received all of them and 144 were classified as having no measure to take.
-A pending measure is not necessarily late, but the Government is not free to wait indefinitely: the Conseil d’État requires it to act within a reasonable time, and a refusal to adopt a measure that is due can be brought before the administrative courts, which can annul it and order the measure to be adopted.
-Page updated 18 November 2026
+On 13 December 2026, according to the barometer of the application of laws, published by the National Assembly, 129 of the 399 laws promulgated from October 2017 to September 2025, excluding treaties (laws authorising the ratification or approval of an international agreement, or accession to one), were still waiting for at least one measure; and of the 4,952 measures that the 399 laws called for, 1,619, that is 33%, had been published within the six months the Government sets itself.
+A pending measure is not necessarily late, but the Government is not free to wait indefinitely: the Conseil d’État (CE), the highest administrative court, requires it to act within a reasonable time, and a refusal to adopt a measure that is due can be brought before the administrative courts, which can annul the refusal and order the measure to be adopted.
+Page updated 14 December 2026
 Presidential promises
 ↓ Charts, data and citations to reuseReuse this page
+How long does a law that has been passed wait for its decrees?
 A promise that goes through the law does not stop at the vote.
 Between adoption and application, a French law goes through several steps, and some of its provisions then wait for decrees or ministerial orders (arrêtés).
-This page follows these steps, counts the laws and the measures still pending for the laws promulgated from October 2017 to September 2025 (by session as the Senate counts it: laws promulgated from 1 October to 30 September), sets out what the courts require of the Government, and explains why the published implementation rates do not all say the same thing.
-Counts of laws and measures are recalculated law by law from public sources; the rates published by the Senate and by the Government, transcribed from their reports, are reread by the script in the archived documents.
-The Constitution is quoted in the English translation published by the Conseil constitutionnel; other French texts in French, followed by our translation.
+This page follows these steps, counts the laws and the measures still pending for the laws promulgated from October 2017 to September 2025 (by session, as the Senate counts it: laws promulgated from 1 October to 30 September), sets out what the courts require of the Government, and explains why the published implementation rates do not all say the same thing.
+Counts of laws and measures are recalculated law by law from the files the barometer publishes; the rates published by the Senate and by the Government, transcribed from their reports, are checked, by the program that produces this page, against the archived documents.
+The Constitution is quoted in the English translation published by the Constitutional Council (Conseil constitutionnel); other French texts are quoted in French, followed by our translation.
+The 4,952 measures counted on this page exclude the 451 classified as “not applicable” on 13 December 2026, which the barometer’s producer also sets aside.
+The time the barometer publishes runs from the law to the listing of the instrument in the schedule (the list, kept by the Government, of the measures the law calls for), which follows the publication of the instrument by about a week: the measures counted within six months, 33%, had therefore all been published within that time, and half of the measures adopted had waited more than seven months.
+Direct links: the steps from vote to application · how long measures take · what the courts require · the published rates
 From the vote to application: what steps does a law go through?
 From the vote on a law to its application, five steps follow one another, the vote included, and each has its own actor.
 The vote.
 Parliament gives the text its final adoption.
 Promulgation.
-The President of the Republic promulgates the law within fifteen days of its final passage and transmission to the Government, and may, within that time, ask Parliament to reopen debate on it (Constitution, art.
+The President of the Republic promulgates the law within fifteen days of its transmission to the Government once finally passed, and may, within that time, ask Parliament to reopen debate on it (Constitution, art.
 10).
-The Constitutional Council steps in here: it must review Institutional Acts before their promulgation, other laws may be referred to it, and a referral suspends the time allotted for promulgation (art.
+The Constitutional Council steps in here: it must review Institutional Acts (lois organiques, which the Constitution provides for to flesh out some of its provisions) before their promulgation, other laws may be referred to it, and a referral suspends the time allotted for promulgation (art.
 61).
 Publication and entry into force.
-Once published in the Journal officiel, the law enters into force on the date it sets or, failing that, the day after its publication (Civil Code, art.
+Once published in the Journal officiel, France’s official gazette, the law enters into force on the date it sets or, failing that, the day after its publication (Civil Code, art.
 1, para.
 1).
 The same paragraph adds: “Toutefois, l’entrée en vigueur de celles de leurs dispositions dont l’exécution nécessite des mesures d’application est reportée à la date d’entrée en vigueur de ces mesures.” [our translation: “However, provisions whose implementation requires implementing measures do not enter into force until those measures themselves enter into force.”] The next paragraph opens a faster route: “En cas d’urgence, entrent en vigueur dès leur publication les lois dont le décret de promulgation le prescrit” [our translation: “In case of urgency, laws whose promulgation decree so prescribes enter into force on their publication”].
@@ -35,7 +40,7 @@ The President of the Republic signs the decrees deliberated upon in the Council 
 22).
 The law may also provide for ministerial orders, and a decree may itself refer matters to an order of a minister.
 Implementation on the ground.
-Then come the departments, budgets and local authorities that apply the rule.
+Then come the government services and local authorities that apply the rule, and the budgets that fund it.
 This step lies beyond the data on this page: a published decree is not a result achieved.
 Nor does the page say whether the necessary funds were made available, or what the local authorities responsible for applying certain laws do: no source was read on these two points.
 The articles of the Constitution, word for word
@@ -45,22 +50,22 @@ Such reopening of debate shall not be refused.”
 Article 61.
 Institutional Acts are referred to the Constitutional Council before their promulgation (para.
 1).
-For the others, paragraph 2 provides: “Acts of Parliament may be referred to the Constitutional Council, before their promulgation, by the President of the Republic, the Prime Minister, the President of the National Assembly, the President of the Senate, sixty Members of the National Assembly or sixty Senators.” In these cases, “referral to the Constitutional Council shall suspend the time allotted for promulgation.”
+For the others, paragraph 2 provides: “Acts of Parliament may be referred to the Constitutional Council, before their promulgation, by the President of the Republic, the Prime Minister, the President of the National Assembly, the President of the Senate, sixty Members of the National Assembly or sixty Senators.” In all these cases (para.
+4), “referral to the Constitutional Council shall suspend the time allotted for promulgation.”
 Article 21, on the Prime Minister: “He shall ensure the implementation of legislation.” Subject to article 13, “he shall have power to make regulations”.
 Article 13.
 “The President of the Republic shall sign the Ordinances and Decrees deliberated upon in the Council of Ministers.”
 Article 22.
 “Instruments of the Prime Minister shall be countersigned, where required, by the ministers responsible for their implementation.”
 The Civil Code does not cover every provision that announces a decree: it covers those whose implementation “requires” measures (“dont l’exécution nécessite”).
-A law may refer to a decree for a provision that already applies without it.
-In case of dispute, the court decides, provision by provision.
+That a law announces a decree is therefore not enough to defer its application: in case of dispute, the court decides, provision by provision, whether the provision’s application depends on the decree.
 In 2021, on buildings for caged laying hens, the Conseil d’État thus held that “ces dispositions ne sont pas suffisamment précises pour permettre leur entrée en vigueur en l’absence du décret d’application dont elles prévoient d’ailleurs l’intervention” [our translation: “these provisions are not precise enough to allow their entry into force in the absence of the implementing decree, whose adoption they moreover provide for”] (CE, 27 May 2021, no.
 441660).
 How many laws are still waiting for a measure?
-Laws promulgated in each session, excluding treaties, and their administrative status as at 5 October 2026, according to the barometer of the application of laws.
+Laws promulgated in each session, excluding treaties, and their administrative status as at 13 December 2026, according to the barometer of the application of laws.
 A “pending” measure is not necessarily late.
 The finding in one sentence.
-On 5 October 2026, according to the barometer, 130 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 124 had received all their measures, 144 were classified as having no measure to take, and one had no schedule.
+On 13 December 2026, according to the barometer, 129 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 125 had received all their measures, 144 were classified as having “no measure to take”, and one had no schedule.
 DownloadCiteData
 The figure’s values in a table
 Session
@@ -107,8 +112,8 @@ No schedule
 0
 2023-2024
 51
-21
-9
+20
+10
 21
 0
 2024-2025
@@ -119,41 +124,42 @@ No schedule
 1
 Total
 399
-130
-124
+129
+125
 144
 1
 Measured against the laws classified with measures to take.
-At the reading date, the barometer classifies 144 of the 399 laws promulgated as having no measure to take.
-Of the others, 254 have a schedule (the list, kept by the Government, of the measures the law calls for, with their planned date where there is one) that contains at least one measure to take, still pending or already taken, and one has no schedule.
-Among these 254 laws, the 130 pending laws make up 51%, about one in two.
+At the date of its reading, the barometer classifies 144 of the 399 laws promulgated as having “no measure to take”.
+Of the others, 254 have a schedule that contains at least one measure to take, still pending or already taken, and one has no schedule.
+Among these 254 laws, the 129 pending laws make up 51%, about one in two.
 The law with no schedule is counted on neither side.
 Both shares are accurate: one sets the pending laws against all the laws promulgated, the other against only the laws that the barometer classifies with at least one measure to take.
-A category of the barometer is not an initial need.
-The barometer classifies a law as having “no measure to take” when all its measures are classified as “not applicable” (sans objet) at the reading date: it is a current status, not proof that the law provided for no measure.
+A category of the barometer does not say what the law provided for.
+The barometer classifies a law as having “no measure to take” when its schedule lists no measure (137 of the 144 laws with that status), or when all its measures are classified as “not applicable” (sans objet) at the date of the barometer reading (seven): it is a current status, not proof that the law provided for no measure.
 Law no.
-2025-138 on amyotrophic lateral sclerosis is the counter-example: classified as having no measure to take, it provided for a ministerial order, since adopted, whose reference is given in the barometer’s observation (“Arrêté du 5 février 2026”; see the next section).
-The ratio of 130 to 254 therefore compares two categories of the barometer; it does not say what share of the laws that provided for a measure are still waiting for one.
+2025-138 on amyotrophic lateral sclerosis shows this: classified as having “no measure to take”, it provided for a ministerial order, whose reference is given in the barometer’s “observation”, the comment the schedule carries for each measure (“Arrêté du 5 février 2026”, the reference of a ministerial order; see the next section); the Senate writes of that order: “Il constitue une première étape importante, mais limitée aux patients atteints de SLA.
+S’agissant des autres maladies neuro-évolutives graves visées par la loi, les dispositions restent inapplicables dans l’attente d’un arrêté complet, dont la publication est attendue courant 2026.” [our translation: “It is an important first step, but limited to patients suffering from ALS.
+As regards the other serious neuro-progressive diseases covered by the law, the provisions remain inapplicable pending a complete order, whose publication is expected in the course of 2026.”] The ratio of 129 to 254 therefore compares two categories of the barometer; it does not say what share of the laws that provided for a measure are still waiting for one.
 What these two shares do not say.
-They say neither that these 130 laws were wholly inapplicable, nor that each of their pending measures was late.
+They say neither that these 129 laws were wholly inapplicable, nor that each of their pending measures was late.
 A law may apply for the most part while waiting for a decree on one point, and the law itself may defer a measure.
-The planned date is missing for 525 of the 567 pending measures: without a date, the page cannot say whether a measure is late.
-Age does not settle everything: for the 2017-2018 session, the oldest, 8 laws out of 41 are still waiting for at least one measure.
+The planned date is missing for 508 of the 547 pending measures: without a date, the page cannot say whether a measure is late.
+Age does not settle everything: for the 2017-2018 session, the oldest, 8 laws out of 41 were still waiting for at least one measure.
 Which texts are these?
-For each law, the barometer gives the National Assembly committee to which it was referred.
-The 130 pending laws come mainly from four committees: Law (34 laws), Social Affairs (33), Economic Affairs (22) and Finance (16).
-With 198 of the 567 pending measures, the Social Affairs Committee accounts for the largest share.
+For each law, the barometer gives the lead National Assembly committee (saisie au fond) to which it was referred.
+The 129 pending laws come mainly from four committees: those on Law (33 laws), Social Affairs (33), Economic Affairs (22) and Finance (16).
+With 190 of the 547 pending measures, the laws referred to the Social Affairs Committee account for the largest share.
 The committee indicates the field of the law, not the ministry responsible for issuing the measures.
 The Senate as a check.
 The Senate, for its part, counts “fully applicable” laws: those directly applicable and those that have received all the planned measures.
-For the 2024-2025 session, it writes: “Au 31 mars 2026, 36 lois (soit 64%) adoptées au cours de la session 2024-25 sur 56 étaient entièrement applicables.” [our translation: “As at 31 March 2026, 36 laws (64%) adopted during the 2024-25 session out of 56 were fully applicable.”] It adds: “Plus précisément, 22 d’entre elles (soit 39%) étaient d’application directe et 14 (soit 25%) avaient fait l’objet de l’intégralité des mesures d’application prévues.” [our translation: “More precisely, 22 of them (39%) were directly applicable and 14 (25%) had received all the planned implementing measures.”] The barometer also counts 56 laws for this session.
-On 5 October 2026, these same two categories cover 34 of them: 20 with no measure to take and 14 whose measures have all been taken.
+For the 2024-2025 session, it writes: “Au 31 mars 2026, 36 lois (soit 64%) adoptées au cours de la session 2024-25 sur 56 étaient entièrement applicables.” [our translation: “As at 31 March 2026, 36 of the 56 laws adopted during the 2024-25 session (64%) were fully applicable.”] It adds: “Plus précisément, 22 d’entre elles (soit 39%) étaient d’application directe et 14 (soit 25%) avaient fait l’objet de l’intégralité des mesures d’application prévues.” [our translation: “More precisely, 22 of them (39%) were directly applicable and 14 (25%) had received all the planned implementing measures.”] The barometer also counts 56 laws for this session.
+On 13 December 2026, the two corresponding categories cover 34 of them: 20 with no measure to take and 14 whose measures have all been taken.
 These are two findings, on two dates, by two producers that do not classify laws in the same way: they neither add up nor confirm each other.
 The directly applicable laws are matched law by law below, from the Senate’s list; laws whose measures have all been taken are not matched here, and nothing establishes that they are the same laws on each side.
 How many implementing measures are still pending?
 A law waits for measures; it is in measures that the barometer tracks application.
-Implementing measures listed by the barometer of the application of laws for the laws promulgated in each session, excluding treaties, and their status on 5 October 2026.
-It is a status at a date: neither a historical rate nor a measure of efficiency.
+Implementing measures listed by the barometer of the application of laws for the laws promulgated in each session, excluding treaties, and their status on 13 December 2026.
+It is a status at a date: neither a historical rate nor an indicator of effectiveness.
 DownloadCiteData
 The figure’s values in a table
 Session of the law
@@ -171,8 +177,8 @@ Incomplete status
 2018-2019
 933
 822
-47
-64
+46
+65
 0
 2019-2020
 680
@@ -182,8 +188,8 @@ Incomplete status
 0
 2020-2021
 777
-646
-90
+647
+89
 41
 0
 2021-2022
@@ -193,57 +199,176 @@ Incomplete status
 57
 4
 2022-2023
-549
-421
-62
+550
+424
+60
 65
 1
 2023-2024
-730
-601
-93
+731
+607
+88
 36
 0
 2024-2025
-521
-289
-119
-113
+524
+301
+108
+115
 0
 Total
-5,398
-4,378
-567
-448
+5,403
+4,400
+547
+451
 5
-On 5 October 2026, of the 5,398 measures listed for these laws, 4,378 have an identified published instrument, 567 are pending, 448 are classified as “not applicable” (sans objet) and 5 have an incomplete status (“applied” with no identified instrument).
-For the laws of 2017-2018, 18 measures out of 556 remain pending; for those of 2024-2025, 119 out of 521.
+On 13 December 2026, of the 5,403 measures listed for these laws, 4,400 have an identified published instrument, 547 are pending, 451 are classified as “not applicable” (sans objet) and 5 have an incomplete status (“applied” with no identified instrument).
+For the laws of 2017-2018, 18 measures out of 556 remain pending; for those of 2024-2025, 108 out of 524.
 “Pending” does not mean “late”.
-116 of the 567 pending measures carry, in their subject or their observation, the word “différé” or “différée” (deferred), 6 of them for the laws of 2018-2019 and 14 for those of 2019-2020; the word does not say whether the deferred date has passed.
-The planned date is missing for 525 of the 567 pending measures: whether a measure is late against its planned date therefore cannot be calculated, and the page publishes no time frame.
+Of the 547 pending measures, 113 carry, in their subject or their observation, the word “différé” or “différée” (deferred), 6 of them for the laws of 2018-2019 and 14 for those of 2019-2020; the word does not say whether the deferred date has passed.
+The planned date is missing for 508 of the 547 pending measures: whether a measure is late against its planned date therefore cannot be calculated; the time elapsed since the law, however, can be measured (next section).
 “Not applicable” is a label, not a proof.
-The producer files 448 measures under this label and gives the reason in an observation.
-Sorted by written rules, these observations most often say that the measure is already implemented by an existing text (153), that its legal basis was repealed, rewritten or stripped of its reference to a decree (96), or that no measure is needed (41); 16 concern optional measures that were not used, four say that a decree was not adopted, and 43 remain undetermined, since they do not fall under a single rule.
-This sorting repeats what the producer writes; it reclassifies no measure.
-Of the 448 “not applicable” observations, there remain the 95 that begin with the reference of an order or a decree.
-For the laws of 2024-2025, they number 91.
-The three observations that begin with “Décret non pris” (decree not adopted), with no reference to an instrument, are not counted among them.
+The barometer files 451 measures under this label, which it derives from the observation the schedule carries for each measure; that observation gives the reason.
+Sorted by written rules, these observations most often say that the measure is already implemented by an existing text (153), that its legal basis was repealed, rewritten or stripped of its reference to a decree (97), or that no measure is needed (41); 16 concern optional measures (mesures éventuelles: those the law allows without requiring them) that were not used, four say that a decree was not adopted, and 43 remain undetermined, since each falls under none or several of the rules.
+This sorting repeats what the observations say; it reclassifies no measure.
+Of the 451 “not applicable” observations, there remain 97 others: those that begin with the reference of an order or a decree.
+For the laws of 2024-2025, they number 93.
+The three observations that begin with “Décret non pris” (decree not adopted), with no reference to an instrument, are not counted among them: they are among the four that say that a decree was not adopted.
 For law no.
-2025-138, the observation reads “Arrêté du 5 février 2026” (an arrêté is a ministerial order), and the Government’s report at 30 June 2026 still counts its measure as pending, although that order predates it: between 30 June and 5 October, what changed is the classification of the same measure, in the schedules that the General Secretariat of the Government itself keeps.
+2025-138, the observation reads “Arrêté du 5 février 2026” (an arrêté is a ministerial order), and the Government’s report at 30 June 2026 still counts its measure as pending, although that order predates the report.
+The Senate regards the order as a “first step” (see above): three sources classify the same measure in three ways, at three dates.
 What was checked, and how
-The measures are those of the barometer of the application of laws, published by the National Assembly and its LexImpact unit from the implementation schedules kept by the General Secretariat of the Government and published by the DILA (the legal and administrative information directorate), in its version of 5 October 2026.
+The measures are those of the barometer of the application of laws, in its version of 13 December 2026, published by the National Assembly and its LexImpact unit from the implementation schedules kept by the General Secretariat of the Government (SGG) and published by DILA (the legal and administrative information directorate).
 A measure counts as published if its status is “applied” and an instrument is identified; “applied” without an identified instrument gives an incomplete status.
-The script checks that each measure falls into one and only one category, session by session, and that the same producer’s file of laws gives, law by law, the same number of measures applied and to be applied; it also checks that each law falls under one and only one of the four statuses.
+The program checks that each measure falls into one and only one category, session by session, and that the same producer’s file of laws gives, law by law, the same number of measures applied and to be applied as the file of measures; it also checks that each law falls under one and only one of the four statuses.
 A second program, written separately, recounted the categories of measures from the raw file: the numbers match.
 The rules used to sort the “not applicable” observations are published in the dataset; an observation that falls under none or several of the rules is undetermined.
-An observation counts as carrying the reference of an instrument if it begins with “Arrêté du”, “Décret du” or “Décret n°”; those that begin with the word but no reference are listed in the dataset, with their reason.
-The barometer only publishes the current status; from it, it derives time indicators for the laws promulgated since 2002 (share of measures applied within six months, median time to application).
-DILA’s open data, for their part, do not keep the history of the schedules: only the latest full export and its updates remain online.
-The status of each measure six months after its law, including those whose status has changed since, therefore cannot be reconstructed, and the page publishes no six-month rate by session.
+An observation counts as carrying the reference of an instrument if it begins with “Arrêté du”, “Décret du” or “Décret n°”; those that begin with “Arrêté” or “Décret” but no reference are listed in the dataset, with their reason.
+The barometer only publishes the current status, and DILA’s open data do not keep the history of the schedules: only the latest full export and its updates remain online.
+The publication time of each published measure is nonetheless in the file: the page derives from it the share of measures published within six months, on the status at 13 December 2026, with rules that reproduce the indicators the producer publishes for the laws promulgated since 2002.
+What cannot be reconstructed is the status, six months after the law, of a measure now classified as “not applicable”: those measures are left out of the count, as the producer does.
+How long do implementing measures take to be published?
+The Government has set itself a deadline: where the law does not provide for a deferred entry into force, the regulatory measures needed to apply it “sont élaborées et publiées dans un délai de six mois suivant la publication de la loi” [our translation: “are drawn up and published within six months following the publication of the law”] (Prime Minister’s circular of 27 December 2022 on the application of laws).
+The barometer gives, for each measure adopted, the time that separates it from the law.
+Measures called for by the laws promulgated in each session, excluding treaties, applied or still pending on 13 December 2026, broken down by the time reported by the barometer of the application of laws (from the law to the listing of the instrument in the schedule).
+Measures classified as “not applicable” are left out of the count, as the producer does.
+DownloadCiteData
+The figure’s values in a table
+Session of the law
+Measures to be taken (applied or pending)
+Published within six months
+Six months to one year
+One to two years
+More than two years
+Applied, time not published
+Still pending
+Median time to publication, published measures (days)
+2017-2018
+538
+326 (61%)
+122 (23%)
+57 (11%)
+15 (3%)
+0 (0%)
+18 (3%)
+153
+2018-2019
+868
+346 (40%)
+292 (34%)
+104 (12%)
+80 (9%)
+0 (0%)
+46 (5%)
+197
+2019-2020
+626
+139 (22%)
+173 (28%)
+202 (32%)
+49 (8%)
+0 (0%)
+63 (10%)
+339
+2020-2021
+736
+204 (28%)
+274 (37%)
+119 (16%)
+50 (7%)
+0 (0%)
+89 (12%)
+247
+2021-2022
+595
+210 (35%)
+159 (27%)
+124 (21%)
+23 (4%)
+4 (1%)
+75 (13%)
+231
+2022-2023
+485
+173 (36%)
+110 (23%)
+95 (20%)
+46 (9%)
+1 (0%)
+60 (12%)
+236
+2023-2024
+695
+120 (17%)
+212 (31%)
+246 (35%)
+29 (4%)
+0 (0%)
+88 (13%)
+342
+2024-2025
+409
+101 (25%)
+148 (36%)
+52 (13%)
+0 (0%)
+0 (0%)
+108 (26%)
+276
+Total
+4,952
+1,619 (33%)
+1,490 (30%)
+999 (20%)
+292 (6%)
+5 (0%)
+547 (11%)
+238
+Of the 4,952 measures these laws called for, applied or still pending on 13 December 2026, 1,619 were published within six months, that is 33%: about one in three.
+In seven sessions out of eight, less than half were published within that time; the only exception is 2017-2018 (61%).
+One year after the law, 63% had been published; two years after, 83%.
+Half of the measures adopted waited more than seven months (a median of 238 days, calculated on the 4,400 measures adopted whose time is published).
+What this time counts, and what it does not.
+It is the time the producer publishes, from the law to the listing of the instrument in the schedule, which follows the publication of the instrument by about a week.
+Measures with a deferred entry into force, which the circular exempts, are not set apart: 113 of the 547 measures still pending carry the word “deferred” and count as not published.
+These two conventions, counting deferred measures and stopping the clock when the instrument is listed, pull the share down relative to the rule the Government sets itself; even so, the share is not the rate of compliance with that rule.
+Measures removed from the schedule or reclassified as “not applicable” along the way drop out of the count, in a direction the barometer does not allow us to know.
+For recent sessions, less time has elapsed: a 2024-2025 measure that will be published later is not yet counted, and the median there covers only the measures already published.
+If one counts six months and one week, to allow for listing, the share of measures published within that time rises to 35%.
+The Senate publishes another, shorter time.
+It gives, for each session, an average time to publish the measures, from 4 months and 11 days for 2017-2018 to 7 months and 24 days for 2023-2024; for 2024-2025, “Le délai moyen global de publication des mesures réglementaires d’application des lois a diminué d’un peu plus d’un mois, en s’établissant pour la session 2024-2025 à 6 mois et 21 jours” [our translation: “The overall average time taken to publish the regulatory implementing measures of laws has fallen by a little over a month, standing for the 2024-2025 session at 6 months and 21 days”].
+Calculated in the same way, the barometer’s average is longer: 214 days for 2017-2018, 256 days for 2024-2025.
+The Senate closes its count on the 31 March following the session, whereas the barometer counts the measures adopted up to the date of its reading, sometimes years later: the latest measures enter only the second count, which lengthens the barometer’s times.
+The Senate also counts ministerial orders, which the Government has monitored only since 2024: the two times do not measure the same thing and do not contradict each other.
+The 2025-2026 session is not included in these counts.
+Closed on 30 September 2026, it has 55 laws excluding treaties; on 13 December 2026, 33 were still waiting for at least one measure, and 437 of the session’s 642 measures were pending.
+Of the session’s laws, 21 were less than six months old: their time to publication cannot yet be measured.
+The same rules reproduce the producer’s figures.
+Applied to all the laws the barometer has tracked since 2002, they give, out of 14,569 measures, 30% published within six months and a median time of 8 months and 18 days, the two values the barometer publishes.
 Can a law apply without any decree?
 Yes.
 The barometer and the Senate, in its annual reports, each classify laws as directly applicable, but not always the same ones.
-The barometer classifies a law this way when its schedule contains no measure other than “not applicable”; the Senate applies its own rules.
+The barometer classifies a law this way, under its “no measure to take” status, when its schedule contains no measure other than “not applicable”; the Senate applies its own rules.
 Matched law by law over the 399 laws promulgated from 2017-2018 to 2024-2025, excluding 154 international treaties, the two sources keep exactly the same scope, but classify 24 laws differently.
 Laws promulgated in each session, excluding treaties.
 In blue, laws directly applicable for both sources; in dark grey, those they classify differently; the black line shows half of the session’s laws.
@@ -300,27 +425,26 @@ In 2018-2019, the barometer counts 25 out of 49, more than half, while the Senat
 The 2024-2025 gap can be read within a single Senate report.
 Its summary says: “Plus précisément, 22 d’entre elles (soit 39%) étaient d’application directe” [our translation: “More precisely, 22 of them (39%) were directly applicable”]; another page states that “le nombre de lois promulguées lors de la session 2024-2025 s’établit à 56, dont 24 d’application directe” [our translation: “the number of laws promulgated during the 2024-2025 session stands at 56, of which 24 directly applicable”].
 The barometer counts 20.
-The gap between 20 and 22 is explained law by law by different classification rules; the one between 22 and 24 is not, for lack of a list of names.
+The gap between 20 and 22 is explained law by law by different classification rules; the one between 22 and 24 is not, for lack of a list naming the laws.
 Why the two sources diverge on 24 laws
 The Senate classifies laws in the annexes to its reports.
 Several rules explain part of the gaps with the barometer: in some years, the Senate leaves out the measures that the law makes optional; the barometer classifies as “directly applicable” a law all of whose measures are now classified as “not applicable”; it classifies as “not directly applicable” a law with no schedule.
-Applied together, these rules remove some gaps and create others: they are not applied uniformly from one year to the next.
+Applied together, these rules remove some gaps and create others: they do not hold uniformly from one year to the next.
 All the laws in a gap are counted as uncertain, even when a rule explains them; hence the bounds in the table.
-Defects in the Senate’s annexes, such as a wrong law number or an announced count that does not match the list that follows, were corrected using the title and date of the law; the law-by-law register flags them.
+Defects in the Senate’s annexes, such as a wrong law number or an announced count that does not match the list that follows, were corrected using the title and date of the law; the dataset’s law-by-law register flags them.
 Does the Government have a deadline to adopt the decrees?
 Articles 13 and 21 of the Constitution set no deadline.
-The Government sets itself a six-month deadline, according to the Senate (see the series below).
-The courts, for their part, impose an obligation: “L’exercice du pouvoir réglementaire comporte non seulement le droit mais aussi l’obligation de prendre dans un délai raisonnable les mesures qu’implique nécessairement l’application de la loi, hors le cas où le respect d’engagements internationaux de la France y ferait obstacle.” [our translation: “The exercise of regulatory power entails not only the right but also the obligation to take, within a reasonable time, the measures that the application of the law necessarily implies, except where compliance with France’s international commitments would prevent it.”] (Conseil d’État, 27 May 2021, no.
-441660; the same wording appears in its decisions of 29 June 2011 and 21 January 2021).
-It also applies to the ministerial order to which an implementing decree refers certain measures (CE, 21 January 2021, no.
+The Government sets itself one: unless entry into force is deferred, six months after the publication of the law (circular of 27 December 2022 on the application of laws); one measure in three was published within that time (see above).
+The courts, for their part, impose an obligation (Conseil d’État, 27 May 2021, no.
+441660; the same wording appears in its decisions of 29 June 2011 and 21 January 2021): “L’exercice du pouvoir réglementaire comporte non seulement le droit mais aussi l’obligation de prendre dans un délai raisonnable les mesures qu’implique nécessairement l’application de la loi, hors le cas où le respect d’engagements internationaux de la France y ferait obstacle.” [our translation: “The exercise of regulatory power entails not only the right but also the obligation to take, within a reasonable time, the measures that the application of the law necessarily implies, except where compliance with France’s international commitments would prevent it.”] This obligation also applies to the ministerial order to which an implementing decree refers certain measures (CE, 21 January 2021, no.
 429956).
 The reasonable time is not set once and for all: it is assessed “eu égard à la nature des mesures à prendre” [our translation: “having regard to the nature of the measures to be taken”] (CE, 27 July 2005, no.
 261694).
 Periods held excessive in one case do not therefore make a rule.
-A refusal to adopt a measure that is due can be brought before the administrative courts, which can annul it and order the measure to be adopted: in May 2021, the Conseil d’État ordered the Prime Minister to adopt a decree, and in January 2021 it ordered the Minister of Justice to adopt an order, each time within a period it set.
+A refusal to adopt a measure that is due can be brought before the administrative courts, which can annul the refusal and order the measure to be adopted: in January 2021, the Conseil d’État ordered the Minister of Justice to adopt an order, and in May 2021 it ordered the Prime Minister to adopt a decree, each time within a period it set; it attached a penalty payment to the May injunction: “Une astreinte de 200 euros par jour est prononcée à l’encontre de l’Etat s’il n’est pas justifié de l’exécution de la présente décision dans le délai mentionné à l’article 2” [our translation: “A penalty payment of 200 euros per day is imposed on the State if it is not shown that this decision has been executed within the time limit mentioned in article 2”].
 The delay may also make the State liable and give rise to compensation (CE, 27 July 2005).
 A planned measure is not always due.
-In 2011, about an order provided for by a decree that had not been adopted, the Conseil d’État held that the minister was not bound to adopt it: the article that provided for this order already set out exhaustively the content of the file in question, and referred to the order only the model of that file (CE, 29 June 2011, no.
+In 2011, concerning an order that a decree provided for but that had not been adopted, the Conseil d’État held that the minister was not bound to adopt it: the article that provided for this order already set out exhaustively the content of the file in question, and referred to the order only the model of that file (CE, 29 June 2011, no.
 343188).
 The Conseil d’État’s decisions, word for word
 Orders adopted on referral from a decree (CE, 21 January 2021, no.
@@ -336,40 +460,45 @@ A planned measure that was not due (CE, 29 June 2011, no.
 The Conseil d’État notes that “l’article R.
 1243-4 fixe de façon exhaustive et précise le contenu du dossier de demande d’autorisation” [our translation: “article R.
 1243-4 sets out exhaustively and precisely the content of the authorisation application file”], and concludes that “le ministre chargé de la santé n’était pas tenu de prendre l’arrêté prévu par ce dernier article” [our translation: “the minister responsible for health was not bound to adopt the order provided for by that article”].
-The order may come with a penalty payment.
+Another injunction with a penalty payment.
 On 27 September 2023, the Conseil d’État ordered the Prime Minister to adopt the decree provided for by article 477-1 of the Civil Code, which stems from the “loi n° 2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement” [our translation: “Law no.
-2015-1776 of 28 December 2015 on the adaptation of society to ageing”], and decided: “Une astreinte de deux cent euros par jour est prononcée à l’encontre de l’Etat” [our translation: “A penalty payment of two hundred euros per day is imposed on the State”], if compliance within the set time limit is not shown (no.
+2015-1776 of 28 December 2015 on the adaptation of society to ageing”], and decided: “Une astreinte de deux cent [sic] euros par jour est prononcée à l’encontre de l’Etat” [our translation: “A penalty payment of two hundred euros per day is imposed on the State”], if compliance within the set time limit is not shown (no.
 471646).
 What these decisions do not say.
-They lay down a rule and settle cases; they say neither how many refusals are brought before the courts nor what becomes of the orders issued, and no data read here measures it.
+They lay down a rule and settle cases; they do not say how many refusals are brought before the courts, and no data read here measures it.
+For the two court-ordered decrees cited on this page, what followed can be read in the Journal officiel: the one ordered in May 2021 was adopted on 14 December 2021 (decree no.
+2021-1647), the one ordered in September 2023 on 16 November 2024 (decree no.
+2024-1032).
+Two cases do not measure what becomes of court orders in general.
 Nor does the barometer’s “pending” status say whether a measure is due, or whether the reasonable time has been exceeded.
 Why do the French Senate and Government publish different rates?
 Because their counting conventions have differed and still differ in part, and because the Senate and the Government do not always assess in the same way whether a law is effectively applied.
 The gap has a history.
 In 2012-2013, rates that matched.
 The Senate writes that, “pour les lois promulguées durant l’année parlementaire 2012-2013, le taux d’application des lois s’élève à 90% (si on compte en nombre de lois) ou à environ 64% (si on compte en nombre de mesures), pourcentages calculés à partir de la base statistique du Sénat et qui recoupent parfaitement ceux calculés par les services du Gouvernement” [our translation: “for the laws promulgated during the 2012-2013 parliamentary year, the implementation rate of laws stands at 90% (counting by number of laws) or about 64% (counting by number of measures), percentages calculated from the Senate’s statistical database and which match exactly those calculated by the Government’s departments”].
-That year, the rate changed depending on whether laws or measures were counted, not on who produced it.
+That coincidence followed an adjustment: the same report gives a “Taux brut (avant ajustement) de mise en application 56%” [our translation: “Raw rate (before adjustment) of implementation 56%”], then states: “Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement” [our translation: “After adjustment, the Senate’s statistics fully match those of the General Secretariat of the Government”].
 In 2017-2019, a gap and its reasons.
 For 2017-2018, once deferred measures are set aside, the Senate’s and the Government’s rates come closer, 86% for the Senate and 85% for the Government; ministerial orders, which only the Senate counted, remain a difference of scope.
 For 2018-2019, the Senate publishes 72% and reports that the Government reaches 82.4%.
-In 2020, the Senate itself gave two technical reasons for the gap, ministerial orders and deferred measures, and a third ground, which it called political reasons, in particular when it considers that a decree adopted does not respect the legislature’s intent: the expected measure then counts for it as not taken.
+In 2020, the Senate itself gave two technical reasons for the gap, ministerial orders and deferred measures, and a third ground, of a political nature, in particular when it considered that a decree adopted did not respect the legislature’s intent: the Senate then counted the expected measure as not taken.
 A rate can thus include a judgement, and not only a count.
+The Senate also pointed to optional measures: “Il faut également y ajouter 37 mesures éventuelles, pour lesquelles l’adoption d’une mesure d’application est une faculté offerte par le législateur et non une obligation.” [our translation: “To this must also be added 37 optional measures, for which the adoption of an implementing measure is an option offered by the legislature and not an obligation.”]
 What the Senate and the Government wrote in 2019 and 2020, word for word
 For 2017-2018, the Senate writes: “Il atteint désormais 78% - 86% si on exclut les mesures dont l’entrée en vigueur est différée” [our translation: “It now stands at 78% - 86% if measures whose entry into force is deferred are excluded”].
 The General Secretariat of the Government, heard by the Senate, states: “Au 31 mars 2019, ces 28 lois appelaient 461 mesures réglementaires d’application et nous en avons pris 393, soit un taux d’application de 85%” [our translation: “On 31 March 2019, these 28 laws called for 461 implementing regulations and we adopted 393 of them, an implementation rate of 85%”].
 For 2018-2019, the Senate writes: “Le taux global d’application des lois calculé par le Sénat est de 72%” [our translation: “The overall implementation rate of laws calculated by the Senate is 72%”] and adds that “les services du Secrétariat général du Gouvernement parviennent pour leur part à un taux global de 82,4%” [our translation: “the departments of the General Secretariat of the Government arrive for their part at an overall rate of 82.4%”].
 In 2020, it gave the reasons: “Le taux calculé par le Sénat peut diverger de celui calculé par le Gouvernement pour des raisons techniques, qui sont de deux ordres.” [our translation: “The rate calculated by the Senate may differ from the one calculated by the Government for technical reasons, of two kinds.”] First, “le Sénat effectue un contrôle global des mesures d’application des lois, en incluant les arrêtés dont la publication est prévue par la loi.
 Ce n’est pas le cas du secrétariat général du Gouvernement.” [our translation: “the Senate carries out a comprehensive check of the implementing measures of laws, including the ministerial orders (arrêtés) whose publication is provided for by the law.
-This is not the case of the General Secretariat of the Government.”] Second, “le Sénat intègre dans son taux les mesures attendues pour des articles dont l’entrée en vigueur est différée, à la différence du Gouvernement.” [our translation: “the Senate includes in its rate the measures expected for articles whose entry into force is deferred, unlike the Government.”] It also mentions a third ground: “Il peut également diverger pour des raisons politiques, notamment lorsque le Sénat considère qu’un décret pris ne respecte pas la volonté du législateur, et donc que la mesure attendue n’est pas prise.” [our translation: “It may also differ for political reasons, in particular when the Senate considers that a decree adopted does not respect the legislature’s intent, and therefore that the expected measure has not been taken.”]
+This is not the case for the General Secretariat of the Government.”] Second, “le Sénat intègre dans son taux les mesures attendues pour des articles dont l’entrée en vigueur est différée, à la différence du Gouvernement.” [our translation: “the Senate includes in its rate the measures expected for articles whose entry into force is deferred, unlike the Government.”] It also mentioned a third ground: “Il peut également diverger pour des raisons politiques, notamment lorsque le Sénat considère qu’un décret pris ne respecte pas la volonté du législateur, et donc que la mesure attendue n’est pas prise.” [our translation: “It may also differ for political reasons, in particular when the Senate considers that a decree adopted does not respect the legislature’s intent, and therefore that the expected measure has not been taken.”]
 Since 2024, methods brought closer.
-The Senate’s 2026 report says so: “Depuis le 1er janvier 2024, le SGG contrôle la parution des arrêtés sous réserve qu’ils aient été expressément prévus par une disposition législative.” [our translation: “Since 1 January 2024, the SGG has checked the publication of ministerial orders provided that they were expressly provided for by a legislative provision.”] For the Senate itself, “il a été décidé, pour la session 2024-2025, de ne plus prendre en compte les mesures différées au-delà du 31 mars 2026” [our translation: “it was decided, for the 2024-2025 session, no longer to take into account measures deferred beyond 31 March 2026”].
+The Senate’s 2026 report says so: “Depuis le 1er janvier 2024, le SGG contrôle la parution des arrêtés sous réserve qu’ils aient été expressément prévus par une disposition législative.” [our translation: “Since 1 January 2024, the SGG has checked the publication of ministerial orders on condition that they were expressly provided for by a legislative provision.”] For the Senate itself, “il a été décidé, pour la session 2024-2025, de ne plus prendre en compte les mesures différées au-delà du 31 mars 2026” [our translation: “it was decided, for the 2024-2025 session, no longer to take into account measures deferred beyond 31 March 2026”].
 It adds: “En dépit de la convergence des méthodes, certaines divergences demeurent quant à l’appréciation de l’effectivité de l’application de certaines lois entre le Sénat et le SGG.” [our translation: “Despite the convergence of methods, some divergences remain between the Senate and the SGG as to the assessment of whether certain laws are effectively applied.”]
 The rates published today.
-The Government’s half-yearly report at 30 June 2026 covers two legislatures.
-For the 16th, its text “fait apparaître le taux d’application au 31 décembre 2025 des lois qui, parmi celles votées entre le 1er juillet 2022 et le 9 juin 2024, appellent des décrets d’application.” [our translation: “shows the implementation rate at 31 December 2025 of the laws which, among those passed between 1 July 2022 and 9 June 2024, call for implementing decrees.”] That date is the one of the previous report, although the figures have changed since (1,088 measures and 87% at 31 December 2025): the report gives a rate of 91%, over 1,086 measures.
+The Government’s half-yearly report at 30 June 2026 covers two parliamentary terms (legislatures).
+For the 16th, its text “fait apparaître le taux d’application au 31 décembre 2025 des lois qui, parmi celles votées entre le 1er juillet 2022 et le 9 juin 2024, appellent des décrets d’application.” [our translation: “shows the implementation rate at 31 December 2025 of the laws which, among those passed between 1 July 2022 and 9 June 2024, call for implementing decrees.”] That date is the one of the previous report, which gave 87% over 1,088 measures at 31 December 2025; the report at 30 June 2026 gives 91%, over 1,086 measures.
 For the 17th legislature, its text “fait apparaître le taux d’application au 30 juin 2026 des lois qui, parmi celles promulguées entre le 18 juillet 2024 et le 31 décembre 2025, appellent des décrets ou des arrêtés d’application.” [our translation: “shows the implementation rate at 30 June 2026 of the laws which, among those promulgated between 18 July 2024 and 31 December 2025, call for implementing decrees or orders.”] It gives 67%, over 518 measures.
 The Senate publishes 66% for the 2024-2025 session.
-These three rates cover neither the same laws, nor the same measures, nor the same date: the table below sets them out by definition, it does not rank them.
+These three rates cover neither the same laws, nor the same measures, nor the same date: the table below sets them out by definition; it does not rank them.
 An implementation rate can only be interpreted with its scope, its cut-off date and its counting rules.
 The definition of each rate
 Producer and document
@@ -380,7 +509,7 @@ Published rate
 General Secretariat of the Government, half-yearly report, 16th legislature
 laws passed from 1 July 2022 to 9 June 2024 that call for implementing decrees
 decrees (1,086 measures)
-report of 30 June 2026 (the page text says “at 31 December 2025”)
+report of 30 June 2026 (the report’s text says “at 31 December 2025”)
 91%
 General Secretariat of the Government, half-yearly report, 17th legislature
 laws promulgated from 18 July 2024 to 31 December 2025 that call for implementing decrees or orders
@@ -388,17 +517,17 @@ decrees or orders (518 measures)
 30 June 2026
 67%
 Senate, report on the 2024-2025 session
-laws of the 2024-2025 session (1 October to 30 September)
+laws of the 2024-2025 session (from 1 October to 30 September)
 planned measures, excluding optional measures and measures deferred beyond 31 March 2026
 31 March 2026
 66%
 Has the implementation rate of laws risen since 2002?
 The Senate’s series does not allow us to say so from end to end.
-The corpus shows six successive definitions since 2002-2003, which differ in cut-off date, scope of laws and treatment of deferred and optional measures: the segments do not read as a single series.
-The Senate nevertheless reads a trend across its own breaks: “le Sénat assiste depuis 2018 à une réduction globale et constante du taux d’application moyen des lois qu’il adopte” [our translation: “since 2018 the Senate has witnessed an overall and steady decline in the average implementation rate of the laws it adopts”].
+The Senate’s reports show six successive definitions since 2002-2003, which differ in cut-off date, scope of laws and treatment of ministerial orders and of deferred and optional measures: the segments do not read as a single series.
+The Senate nevertheless reads a trend beyond the 2024-2025 break: “le Sénat assiste depuis 2018 à une réduction globale et constante du taux d’application moyen des lois qu’il adopte” [our translation: “since 2018 the Senate has witnessed an overall and steady decline in the average implementation rate of the laws it adopts”].
 Its series only allows this reading to be tested segment by segment: 2024-2025 falls under a different definition from the previous sessions.
-Over the segment where the definition stays the same, from 2017-2018 to 2023-2024, the series confirms the decline, from 78% to 59%.
-This decline is not uninterrupted, however: the rate rises from 57% in 2020-2021 to 65% in 2021-2022.
+Over the segment where the definition stays the same, from 2015-2016 to 2023-2024, the series rises from 71% to 78% in 2017-2018, then falls to 59%, which confirms the decline the Senate reads: this decline, which it dates from 2018, starts from the highest point of its own series.
+It is not uninterrupted, however: the rate rises from 57% in 2020-2021 to 65% in 2021-2022.
 Implementation rates of laws, as published by the French Senate.
 The segments correspond to different definitions: do not join them.
 The open circle marks the 2019-2020 figure given by the next year’s report.
@@ -442,66 +571,67 @@ period shifted by three months to wait for the Government’s six-month deadline
 r11-323
 2011-2012
 66%
-'new bounds’: laws of 14 July 2011 to 30 September 2012
+‘new bounds’: laws from 14 July 2011 to 30 September 2012
 r12-654
 2012-2013
 64%
-laws of 1 October to 30 September, cut-off on the following 31 March
+laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)
 r13-623
 2013-2014
 55%
-laws of 1 October to 30 September, cut-off on the following 31 March
+laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)
 r14-495
 2014-2015
 62%
-laws of 1 October to 30 September, cut-off on the following 31 March
+laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)
 r15-650
 2015-2016
 71%
-laws of 1 October to 30 September, cut-off on the following 31 March
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r16-677
 2016-2017
 73%
-laws of 1 October to 30 September, cut-off on the following 31 March
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r17-510
 2017-2018
 78%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r18-542
 2018-2019
 72%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r19-523
 2019-2020
 62%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r20-645
 2019-2020
 60% (next year’s report; variant not established)
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r21-658
 2020-2021
 57%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r21-658
 2021-2022
 65%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r22-636
 2022-2023
 64%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r23-624
 2023-2024
 59%
-same calendar, deferred measures included (a second rate excludes them)
+same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)
 r24-710
 2024-2025
 66%
 a single rate, excluding optional measures and measures deferred beyond 31 March 2026
 r25-802
 The last point of the first segment and the first point kept from the next are separated by a change of definition: in order to count the measures taken only once the time limit the Government sets itself has expired, the Senate then shifts the period it uses.
-In 2024-2025, it publishes a single rate (“Taux d’application global des lois 66% (+ 4 points)” [our translation: “Overall implementation rate of laws 66% (+ 4 points)”]), and specifies in a note: “Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives.” [our translation: “The data taken into account are those of the measures provided for by the legislative provisions, excluding optional measures and measures deferred beyond 31 March 2026.”] Optional measures (mesures éventuelles) are those the law allows without requiring them.
+For 2024-2025, it publishes a single rate (“Taux d’application global des lois 66% (+ 4 points)” [our translation: “Overall implementation rate of laws 66% (+ 4 points)”]), on a much smaller volume of measures (“Nombre de mesures d’application prévues 394 (- 233)” [our translation: “Number of implementing measures provided for 394 (- 233)”], in the same table); it itself places this rise in a context of a drastic fall in the number of measures provided for.
+It specifies in a note: “Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives.” [our translation: “The data taken into account are those of the measures provided for by the legislative provisions, excluding optional measures and measures deferred beyond 31 March 2026.”]
 The “+ 4 points” cannot be read in the table, which gives 59% for 2023-2024: the Senate compares with its 2023-2024 rate excluding deferred measures.
 The previous report said so: “Si l’on exclut les mesures dont le législateur a autorisé une entrée en vigueur différée, ce taux d’application s’élève à 62%” [our translation: “If measures whose deferred entry into force the legislature has authorised are excluded, this implementation rate stands at 62%”].
 For 2019-2020, the reports give two values, that of the 2021 report and that of the following one, from 2022, marked with an open circle in the figure.
@@ -511,79 +641,107 @@ Two values for the same session and a change of definition are two distinct fact
 The change of definition and the two 2019-2020 values, word for word
 The break between the first two segments, according to the Senate: “cette année, pour la première fois, afin de ne mesurer le nombre de mesures réglementaires prises qu’à l’expiration du délai de six mois que s’impose à lui-même le Gouvernement, la période retenue comprend trois mois de moins pour les lois promulguées retenues et trois mois de plus pour les mesures réglementaires prises.” [our translation: “this year, for the first time, in order to measure the number of regulations adopted only at the end of the six-month period the Government sets itself, the period used includes three months fewer for the laws promulgated and three months more for the regulations adopted.”]
 For 2019-2020, the 2021 report says: “Le taux global d’application des lois mesuré par le Sénat cette année est de 62%” [our translation: “The overall implementation rate of laws measured by the Senate this year is 62%”].
-The next one, on 2020-2021, writes “soit un taux inférieur à celui de l’année précédente (60%)” [our translation: “a lower rate than that of the previous year (60%)”], then: “En incluant les mesures d’application prises mais non prévues, ce taux est de 63% (62% pour l’année précédente)” [our translation: “Including implementing measures adopted but not planned, this rate is 63% (62% for the previous year)”].
+The next one, on 2020-2021, writes: “soit un taux inférieur à celui de l’année précédente (60%)” [our translation: “a lower rate than that of the previous year (60%)”], then: “En incluant les mesures d’application prises mais non prévues, ce taux est de 63% (62% pour l’année précédente)” [our translation: “Including implementing measures adopted but not planned, this rate is 63% (62% for the previous year)”].
+Tested against the research literature: France is not alone, and the courts are not always enough
+What we observe.
+The laws and measures still pending in France at the date of the barometer reading, and the time taken by those published.
+The page measures neither the causes of a delay nor the implementation of a published measure.
+What other studies add.
+France is not alone in passing laws that wait for acts of the executive: in Italy, on 1 November 2026, the Chamber of Deputies counted 592 implementing acts still to be adopted for the laws and acts having the force of law adopted since 2018, 243 of them past the deadline set by the law; in the United Kingdom, the House of Lords Library found, in 2022, 480 Acts passed from 1960 to 2020 with at least one provision not fully in force; in the United States, a study finds that federal agencies met fewer than half of the regulatory deadlines set by Congress from 1995 to 2014 (Camera dei deputati, 2026; Dods, 2022; Atherley, 2015).
+These counts have neither the same scope nor the same definition, and do not allow countries to be ranked.
+The French Senate attributes part of the French delays to mandatory consultations, notifications required by the European Union, operational constraints invoked by the Government and the fit with existing law; it illustrates them with cases, without measuring their weight (Senate, 2026).
+What weakens this reading.
+Recourse to the courts, the legal remedy the page presents, does not always end the wait: according to the Conseil d’État’s delegate for the enforcement of judgments, a decree ordered in 2017 had still not been adopted in 2021, after the penalty payment had been liquidated (its amount fixed and ordered paid) three times (Trouilly, 2021).
+A law can also wait because the government gives it up without saying so: in England, a reform of social care funding passed in 2014 and again in 2022 never came into force, which two political scientists analyse as a deliberate abandonment (Needham and Burn, 2025); this single case says nothing about how often such abandonments occur in France.
+What remains open.
+No study read weighs, for France, the causes of delays, or measures what becomes of court orders in general.
+References read
+Sénat, Bilan annuel de l’application des lois au 31 mars 2026, information report no.
+802 (2025-2026), part I.B.1 (in French).
+Trouilly, P., “L’exécution des décisions du juge administratif: état des lieux et évolutions récentes”, 2021 (in French).
+Camera dei deputati, I provvedimenti attuativi delle leggi, monitoring at 1 November 2026 (in Italian).
+Dods, H., “‘Law but not law’”, In Focus, House of Lords Library, 2022.
+Needham, C. and Burn, E., “‘Law but not law’: explaining unenacted policy as a type of policy failure”, Policy & Politics, 53(2), 2025, pp.
+273-295.
+Atherley, S., Federal Agency Compliance with Congressional Regulatory Deadlines, R Street Policy Study no.
+39, 2015.
+Literature review checked on 13 December 2026: each reference was read in the version indicated, in the sections on which what is said of it rests.
 What this page does not say
 It does not say whether a law produces the effect the promise aimed at.
-It does not measure the quality of decrees, nor whether they reflect the legislature’s intent, which the Senate assesses itself.
-It publishes no time frame by session: the barometer’s times are computed on the current status of measures, and the status of each measure six months after its law cannot be reconstructed.
+It does not measure the quality of decrees, nor whether they comply with the legislature’s intent, which the Senate assesses itself.
+It does not say whether a measure published long after its law was late against its planned date, which the schedule gives for only 247 of the 4,400 published measures, nor why a measure is delayed.
 It sets the Senate’s and the Government’s rates side by side with their definitions, without ranking them, and does not join two segments of the Senate’s series.
 After the vote Un président peut-il tenir ses promesses?, the author’s book, in French: contents, excerpts and reviews →
 Frequently asked questions
 Does a French law apply as soon as it is published in the Journal officiel?
 In principle, it enters into force on the date it sets or, failing that, the day after its publication; in case of urgency, on its publication if the promulgation decree so prescribes (Civil Code, art.
 1).
-But provisions whose implementation requires implementing measures do not enter into force until those measures do (our translation).
-A law can therefore be in force in part and wait for its decrees or orders in another part.
+The same article adds: “Toutefois, l’entrée en vigueur de celles de leurs dispositions dont l’exécution nécessite des mesures d’application est reportée à la date d’entrée en vigueur de ces mesures.” [our translation: “However, provisions whose implementation requires implementing measures do not enter into force until those measures themselves enter into force.”] A law can therefore be in force in part and wait for its decrees or orders in another part.
 How many French laws are still waiting for an implementing measure?
-On 5 October 2026, according to the barometer of the application of laws, 130 of the 399 laws promulgated from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 124 had received all their measures, 144 were classified as having no measure to take and one had no schedule.
-Of the 5,398 measures listed for these laws, 567 were pending.
+On 13 December 2026, according to the barometer of the application of laws, 129 of the 399 laws promulgated from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 125 had received all their measures, 144 were classified as having no measure to take and one had no schedule.
+Of the 5,403 measures listed for these laws, 547 were pending.
 A pending measure is not necessarily late.
+How long does it take for implementing decrees to be published?
+The Government has set itself a deadline of six months after the publication of the law, unless entry into force is deferred (circular of 27 December 2022).
+On 13 December 2026, of the measures called for by the laws promulgated from October 2017 to September 2025, excluding treaties, 33% had been published within that time and 63% within a year, according to the time published by the barometer of the application of laws, measured until the instrument is listed in the Government’s schedule, about a week after its publication; half of the measures adopted had waited more than seven months.
+Measures with a deferred entry into force are not set apart: 113 of the 547 measures still pending carry the word “deferred” and count as not published; the six-month share is therefore not the rate of compliance with the circular.
 What is the implementation rate of laws in France?
 It depends on counting conventions, and on how one assesses whether a law is effectively applied, which sometimes differs between the Senate and the Government.
-In its report at 30 June 2026, the General Secretariat of the Government publishes 91% for the laws of the 16th legislature, decrees only, and 67% for those of the 17th, decrees or orders; the Senate publishes 66% for the 2024-2025 session, at 31 March 2026.
+In its report at 30 June 2026, the General Secretariat of the Government publishes 91% for the laws of the 16th legislature, decrees only (a rate its text still dates to 31 December 2025), and 67% for those of the 17th, decrees or orders; the Senate publishes 66% for the 2024-2025 session, at 31 March 2026.
 These rates cover neither the same laws, nor the same measures, nor the same date: they cannot be ranked.
 Is one law in two left unapplied?
-On 5 October 2026, according to the barometer, 130 of the 399 laws promulgated from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending.
-Measured against the 254 laws whose schedule contained at least one measure to take, pending or taken, they make up 51%, about one in two: this is a ratio between two categories of the barometer at the reading date, not the share of pending laws among those that provided for a measure.
-This means neither that these laws were wholly inapplicable, nor that each of these measures was late.
+On 13 December 2026, according to the barometer, 129 of the 399 laws promulgated from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending.
+Measured against the 254 laws whose schedule contained at least one measure to take, pending or taken, they make up 51%, about one in two: this is a ratio between two categories of the barometer at the date of its reading, not the share of pending laws among those that provided for a measure.
+This means neither that these laws were wholly inapplicable, nor that each of their pending measures was late.
 A phrase like “one law in two” may come from this second count, from a rate per measure, from a single session or from another date: before repeating it, one must know what it counts, on what date and for which laws.
 Sources
-Barometer of the application of laws, National Assembly and LexImpact, from the implementation schedules kept by the General Secretariat of the Government and published by DILA: files of laws and of measures, version of 5 October 2026.
+Barometer of the application of laws, National Assembly and LexImpact, from the implementation schedules kept by the General Secretariat of the Government and published by DILA: files of laws and of measures, version of 13 December 2026.
 French Senate, annual reports on the application of laws from 2012 to 2026, summaries and press releases from 2003 to 2011 (in French); the document and page of each value and each quotation are given in the dataset.
-General Secretariat of the Government, half-yearly report on the application of laws at 30 June 2026, read on Légifrance through a browser on 5 November 2026 (in French).
+General Secretariat of the Government, half-yearly report on the application of laws at 30 June 2026, read on Légifrance, the French government’s legal database, through a browser on 5 November 2026 (in French).
 Conseil d’État, decisions of 27 July 2005 (no.
 261694), 29 June 2011 (no.
 343188), 21 January 2021 (no.
 429956), 27 May 2021 (no.
 441660) and 27 September 2023 (no.
-471646), read on ArianeWeb (in French).
+471646), read on ArianeWeb, the Conseil d’État’s case-law database (in French).
 Constitution, arts.
-10, 13, 21, 22 and 61, quoted in the English translation published by the Conseil constitutionnel; Civil Code, art.
+10, 13, 21, 22 and 61, quoted in the English translation published by the Constitutional Council; Civil Code, art.
 1, read on Légifrance (API).
-The figures, quotations, checks and charts are produced by a single script, which stops if a piece of data no longer meets the conditions on which the main sentences rest.
-Each quotation is checked word for word in the archived document it comes from: pages of the Senate’s reports, articles of the Constitution and of the Civil Code, decisions of the Conseil d’État; for the report of the General Secretariat of the Government, which Légifrance refuses to scripts, in an extract of the page read through a browser, whose fingerprint is the one the browser computed.
+The numbers of the counts, series and tables, the quotations, checks and charts are produced by a single script, which stops if a piece of data no longer meets the conditions on which the main sentences rest.
+Each quotation is checked word for word in the archived document it comes from: pages of the Senate’s reports, articles of the Constitution and of the Civil Code, decisions of the Conseil d’État; for the report of the General Secretariat of the Government, which Légifrance does not serve to scripts, in an extract of the page read through a browser, whose fingerprint (a code that changes if a single character of the text changes) is the one the browser computed.
 Counts of laws and measures are recalculated from the barometer’s files; the Senate’s rates, transcribed in the script, are reread in the archived pages of its reports; the sorting of the “not applicable” observations follows rules written in the script.
 Download the data (CC BY 4.0 licence): CSV, long format; JSON, with definitions, the sorting rules and the record of the checks (field names and some labels in French).
-The version of this dataset of 12 October 2026 is archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23212664; it carries the Government’s report at 31 December 2025, and the additions and corrections made since (report at 30 June 2026, breakdown by committee, penalty payment) are not yet included.
+The 12 October 2026 version of this dataset is archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: doi:10.5281/zenodo.23307900 (all versions: doi:10.5281/zenodo.23212664); it carries the Government’s report at 31 December 2025, and the additions and corrections made since (report at 30 June 2026, breakdown by committee, penalty payment) are not yet included.
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
 Laws promulgated in France from Oct.
 2017 to Sept.
 2025: still waiting for a measure?
-On 5 October 2026, according to the barometer, 130 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 124 had received all their measures, 144 were classified as having no measure to take and one had no schedule.
+On 13 December 2026, according to the barometer, 129 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, still had at least one measure classified as pending; 125 had received all their measures, 144 were classified as having no measure to take and one had no schedule.
 Interpretive caveat.
 Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
 Statuses from the barometer’s labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
-Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 13 December 2026
 Download PNG
 SVG
 Implementing measures of French laws, by session of the law
-On 5 October 2026, of the 5,398 implementing measures listed by the barometer for the laws promulgated in France from October 2017 to September 2025, 4,378 have an identified published instrument, 567 are pending, 448 are classified as “not applicable” (sans objet) and 5 have an incomplete status.
+On 13 December 2026, of the 5,403 implementing measures listed by the barometer for the laws promulgated in France from October 2017 to September 2025, 4,400 have an identified published instrument, 547 are pending, 451 are classified as “not applicable” (sans objet) and 5 have an incomplete status.
 Interpretive caveat.
 Measures of the laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
-Status at the reading date: neither a historical rate nor a measure of efficiency.
-Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Status at the date of the barometer reading: neither a historical rate nor an indicator of effectiveness.
+Incomplete status: 5 measures, barely visible.
+Since 1 January 2024, the Government has also monitored the publication of ministerial orders provided for by law (Senate): sessions cannot be compared like for like.
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 13 December 2026
 Download PNG
 SVG
-Laws classified as directly applicable by two sources
+Laws classified as directly applicable, according to two sources
 Directly applicable laws stay below half in seven sessions out of eight, whatever the source; in 2018-2019, the barometer counts 25 out of 49.
 The two sources classify 24 of the 399 laws differently.
 Interpretive caveat.
-Grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
-Black line: half of the laws.
-Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws
+Dark grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in dark grey.
+Barometer of the application of laws (status at 13 December 2026); Senate annual reports on the application of laws
 Download PNG
 SVG
 The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
@@ -595,12 +753,23 @@ Two values for one session and a change of definition are two distinct facts.
 French Senate, annual reports on the application of laws, 2003-2026 (rates as published, page cited in the table)
 Download PNG
 SVG
+How long did the implementing measures of French laws take to be published?
+On 13 December 2026, according to the time to publication that the barometer publishes for each measure, 1,619 of the 4,952 measures to be taken (applied or pending) for the laws promulgated in France from October 2017 to September 2025, excluding treaties, had been published within six months of the law (33%); fewer than half in seven sessions out of eight, the only exception being 2017-2018 (61%).
+Interpretive caveat.
+Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Six months: the time limit that the circular of 27 December 2022 sets for the Government, except for deferred entry into force; deferred measures are not set apart here.
+Measures classified “not applicable” (sans objet) are left out of the count, as the producer does; time not published: 5 measures “applied” with no identified instrument, counted as the producer does, barely visible.
+Unequal elapsed time: a measure still pending may be published later, and less time has elapsed for recent sessions, 2024-2025 above all; their breakdown beyond one year is not final.
+Ministerial orders provided for by law monitored by the Government only since 2024: sessions cannot be compared like for like.
+Barometer of the application of laws (time published for each measure, from the law to the listing of the instrument in the implementation schedule)
+Download PNG
+SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Does a French law apply as soon as it is passed?” National Assembly and LexImpact (Government implementation schedules published by DILA), French Senate, General Secretariat of the Government, Conseil d’État, Légifrance data, retrieved 5 October 2026 (barometer of the application of laws); Senate reports read on 6 and 12 October 2026; General Secretariat of the Government report at 30 June 2026, page read on 5 November 2026; Conseil d’État decisions read on 12 October and 6 November 2026. https://stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
+“Does a French law apply as soon as it is passed?” National Assembly and LexImpact (Government implementation schedules published by DILA), French Senate, General Secretariat of the Government, Conseil d’État, Légifrance data, retrieved 13 December 2026 (barometer of the application of laws); Senate reports read on 6 and 12 October and 13 December 2026; General Secretariat of the Government report at 30 June 2026, page read on 5 November 2026; Conseil d’État decisions read on 12 October and 6 November 2026. https://stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
 Copy citation
 In three sentences
-On 5 October 2026, according to the barometer of the application of laws, 130 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, were still waiting for at least one measure; 124 had received all of them and 144 were classified as having no measure to take.
+On 13 December 2026, according to the barometer of the application of laws, published by the National Assembly, 129 of the 399 laws promulgated in France from October 2017 to September 2025, excluding treaties, were still waiting for at least one measure; 125 had received all of them, 144 were classified as having “no measure to take” and one had no schedule.
 A pending measure is not necessarily late, but the Conseil d’État requires the measures that the application of the law necessarily implies to be taken within a reasonable time, except where France’s international commitments stand in the way.
 The implementation rates of the Senate and the Government rest on different counting conventions, and the Senate’s series on six successive definitions since 2002-2003.
 Copy summary
@@ -624,7 +793,11 @@ The values are in the table below the figure.
 Horizontal bars, one per session of the law, from 2017-2018 to 2024-2025: measures with an identified published instrument, pending, classified as “not applicable”, with an incomplete status.
 A pending share remains in every session, including the oldest.
 The values are in the table below the figure.
-Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently, laws that neither source classifies as directly applicable; a mark shows half of each session's laws.
+Stacked horizontal bars, one per session from 2017-2018 to 2024-2025: share of the measures to be taken published within six months, from six months to a year, from one to two years, after more than two years, with no time published, and still pending.
+A line marks the halfway point.
+Only the 2017-2018 session reaches half within six months.
+The values are in the table below the figure.
+Horizontal bars, one per session: laws directly applicable for both sources, laws classified differently, laws that neither source classifies as directly applicable; a mark shows half of each session’s laws.
 In 2018-2019, directly applicable and divergent laws together exceed half.
 The values are in the table below the figure.
 Points by session from 2002-2003 to 2024-2025, grouped in segments separated by changes of definition.
@@ -634,12 +807,13 @@ Laws promulgated in France from Oct.
 2017 to Sept.
 2025: still waiting for a measure?
 Implementing measures of French laws, by session of the law
-Laws classified as directly applicable by two sources
+Laws classified as directly applicable, according to two sources
 The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
+How long did the implementing measures of French laws take to be published?
 Laws promulgated in France from Oct.
 2017 to Sept.
 2025: still waiting for a measure?
-number of laws per session; administrative statuses as at 5 October 2026
+number of laws per session; administrative statuses as at 13 December 2026
 at least one measure pending
 all measures taken
 no measure to take
@@ -650,16 +824,16 @@ no schedule
 21 pending out of 51 laws
 18 pending out of 64 laws
 15 pending out of 44 laws
-21 pending out of 51 laws
+20 pending out of 51 laws
 21 pending out of 56 laws
-Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 13 December 2026
 Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
-Statuses from the barometer's labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
+Statuses from the barometer’s labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Laws promulgated in France from Oct.
 2017 to Sept.
 2025: still waiting for a measure?
-number of laws per session; administrative statuses as at 5 October 2026
+number of laws per session; administrative statuses as at 13 December 2026
 at least one measure pending
 all measures taken
 no measure to take
@@ -670,54 +844,106 @@ no schedule
 21 pending out of 51 laws
 18 pending out of 64 laws
 15 pending out of 44 laws
-21 pending out of 51 laws
+20 pending out of 51 laws
 21 pending out of 56 laws
-Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 13 December 2026
 Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
-Statuses from the barometer's labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
+Statuses from the barometer’s labels: “pending” does not mean “late”; “no measure to take” depends on the “not applicable” label and does not prove that the law provided for no measure.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
 Implementing measures of
 French laws, by session of the law
-number of measures listed and their status at 5 October 2026
+number of measures listed and their status at 13 December 2026
 identified published instrument
 pending
 classified as “not applicable”
 incomplete status
 18 pending out of 556 measures
-47 pending out of 933 measures
+46 pending out of 933 measures
 63 pending out of 680 measures
-90 pending out of 777 measures
+89 pending out of 777 measures
 75 pending out of 652 measures
-62 pending out of 549 measures
-93 pending out of 730 measures
-119 pending out of 521 measures
-Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+60 pending out of 550 measures
+88 pending out of 731 measures
+108 pending out of 524 measures
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 13 December 2026
 Measures of the laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
-Status at the reading date: neither a historical rate nor a measure of efficiency.
+Status at the date of the barometer reading: neither a historical rate nor an indicator of effectiveness.
+Incomplete status: 5 measures, barely visible.
+Since 1 January 2024, the Government has also monitored the publication of ministerial orders provided for by law (Senate): sessions cannot be compared like for like.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Implementing measures of French laws, by session of the law
-number of measures listed and their status at 5 October 2026
+number of measures listed and their status at 13 December 2026
 identified published instrument
 pending
 classified as “not applicable”
 incomplete status
 18 pending
-47 pending
+46 pending
 63 pending
-90 pending
+89 pending
 75 pending
-62 pending
-93 pending
-119 pending
-Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 5 October 2026
+60 pending
+88 pending
+108 pending
+Barometer of the application of laws (National Assembly, LexImpact; Government implementation schedules published by DILA), status at 13 December 2026
 Measures of the laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
-Status at the reading date: neither a historical rate nor a measure of efficiency.
+Status at the date of the barometer reading: neither a historical rate nor an indicator of effectiveness.
+Incomplete status: 5 measures, barely visible.
+Since 1 January 2024, the Government has also monitored the publication of ministerial orders provided for by law (Senate): sessions cannot be compared like for like.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
-Laws classified as directly applicable by two sources
-number of laws promulgated, excluding treaties; black line: half of the session's laws
+How long did the implementing measures of French laws take to be published?
+share of the measures to be taken for each session’s laws, by time to publication; status at 13 December 2026
+within six months
+six months to one year
+one to two years
+more than two years
+time not published
+still pending
+half of the measures to be taken
+61% within six months
+40% within six months
+22% within six months
+28% within six months
+35% within six months
+36% within six months
+17% within six months
+25% within six months
+Barometer of the application of laws (time published for each measure, from the law to the listing of the instrument in the implementation schedule)
+Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Six months: the time limit that the circular of 27 December 2022 sets for the Government, except for deferred entry into force; deferred measures are not set apart here.
+Measures classified “not applicable” (sans objet) are left out of the count, as the producer does; time not published: 5 measures “applied” with no identified instrument, counted as the producer does, barely visible.
+Unequal elapsed time: a measure still pending may be published later, and less time has elapsed for recent sessions, 2024-2025 above all; their breakdown beyond one year is not final.
+Ministerial orders provided for by law monitored by the Government only since 2024: sessions cannot be compared like for like.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+How long did the implementing measures of French laws take to be published?
+share of the measures to be taken for each session’s laws, by time to publication; status at 13 December 2026
+within six months
+six months to one year
+one to two years
+more than two years
+time not published
+still pending
+half of the measures to be taken
+61% within six months
+40% within six months
+22% within six months
+28% within six months
+35% within six months
+36% within six months
+17% within six months
+25% within six months
+Barometer of the application of laws (time published for each measure, from the law to the listing of the instrument in the implementation schedule)
+Laws promulgated per session (1 Oct.-30 Sept.), excluding treaties.
+Six months: the time limit that the circular of 27 December 2022 sets for the Government, except for deferred entry into force; deferred measures are not set apart here.
+Measures classified “not applicable” (sans objet) are left out of the count, as the producer does; time not published: 5 measures “applied” with no identified instrument, counted as the producer does, barely visible.
+Unequal elapsed time: a measure still pending may be published later, and less time has elapsed for recent sessions, 2024-2025 above all; their breakdown beyond one year is not final.
+Ministerial orders provided for by law monitored by the Government only since 2024: sessions cannot be compared like for like.
+Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
+Laws classified as directly applicable, according to two sources
+number of laws promulgated, excluding treaties; black line: half of the session’s laws
 directly applicable (both sources)
 divergent classification
-not direct for either source
+not directly applicable (both sources)
 11 direct, 3 divergent, out of 41
 22 direct, 3 divergent, out of 49
 15 direct, 1 divergent, out of 43
@@ -726,16 +952,15 @@ not direct for either source
 10 direct, 1 divergent, out of 44
 21 direct, 0 divergent, out of 51
 19 direct, 6 divergent, out of 56
-Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws
-Grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
-Black line: half of the laws.
+Barometer of the application of laws (status at 13 December 2026); Senate annual reports on the application of laws
+Dark grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in dark grey.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
-Laws classified as directly applicable by two sources
-number of laws promulgated, excluding treaties; black line: half of the session's laws
+Laws classified as directly applicable, according to two sources
+number of laws promulgated, excluding treaties; black line: half of the session’s laws
 directly applicable (both sources)
 divergent classification
-not direct for either source
+not directly applicable (both sources)
 41 laws
 49 laws
 43 laws
@@ -744,15 +969,14 @@ not direct for either source
 44 laws
 51 laws
 56 laws
-Barometer of the application of laws (status at 5 October 2026); Senate annual reports on the application of laws
-Grey: laws that the barometer and the Senate classify differently.
-2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in grey.
-Black line: half of the laws.
+Barometer of the application of laws (status at 13 December 2026); Senate annual reports on the application of laws
+Dark grey: laws that the barometer and the Senate classify differently.
+2024-2025: the Senate counts 22 directly applicable laws in its summary and 24 elsewhere in the same report; the 2 extra laws, which it does not name, are in dark grey.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
 The implementation rate of laws as published by the
 French Senate, 2002-2003 to 2024-2025
 in % of expected measures; six successive definitions, alternating backgrounds: segments cannot be compared with one another
-1 to 6: segments; open circle: 2019-2020 according to the next year's report
+1 to 6: segments; open circle: 2019-2020 according to the next year’s report
 French Senate, annual reports on the application of laws, 2003-2026 (rates as published, page cited in the table)
 Six successive definitions: do not join the segments.
 Two values for one session and a change of definition are two distinct facts.
@@ -760,10 +984,9 @@ Two values for one session and a change of definition are two distinct facts.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 The implementation rate of laws as published by the French Senate, 2002-2003 to 2024-2025
 in % of expected measures; six successive definitions, alternating backgrounds: segments cannot be compared with one another
-1 to 6: segments (definitions in the table); open circle: 2019-2020 according to the next year's report
+1 to 6: segments (definitions in the table); open circle: 2019-2020 according to the next year’s report
 French Senate, annual reports on the application of laws, 2003-2026 (rates as published, page cited in the table)
 Six successive definitions: do not join the segments.
 Two values for one session and a change of definition are two distinct facts.
 2009-2010 not shown: cut-off date of the rate not established.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/does-a-law-apply-as-soon-as-it-is-passed/
-By Stéphane Lalut, economist and independent researcher.

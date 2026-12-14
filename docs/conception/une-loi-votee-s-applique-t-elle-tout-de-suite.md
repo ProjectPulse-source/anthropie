@@ -34,6 +34,8 @@ Lignes qui la portent : relecture `SOURCES\une-loi-votee-s-applique-t-elle-tout-
 recomptés par le relecteur sur l'extrait archivé et sur les fichiers complets du producteur, état du 16/11 compatible : 129
 lois, 561 mesures) et l. 118-133, 301-321 (conformes).
 
+Relecture du 13/12/2026 (lot promesses-d) : le fichier du producteur donne le délai de chaque mesure prise ; au relevé du 13/12, une mesure à prendre sur trois a paru dans les six mois que la circulaire du 27/12/2022 fixe au Gouvernement, moins de la moitié dans sept sessions sur huit (`_R1a`, § 10, point 2 ; `_R1b`, § 10, point 3 ; protocole E4, témoin du producteur retrouvé : 30 % et 8 mois et 18 jours sur 2002-2026). La série du Sénat change de définition entre 2014-2015 et 2015-2016 (`_R1b`, P1-1, vérifié dans r13-623 p. 31, r15-650 p. 15, r16-677 p. 16, r17-510 p. 20).
+
 ### Mécanisme explicatif
 
 Le code civil reporte l'entrée en vigueur des dispositions « dont l'exécution nécessite » des mesures d'application ; le
@@ -57,6 +59,14 @@ départage la première par ses deux dénominateurs (399 et 254) ; la seconde ne
 
 Le baromètre ne publie que l'état courant : l'état de chaque mesure six mois après sa loi ne se reconstitue pas ; ses
 indicateurs de délai portent sur l'état courant. Aucune donnée lue ne compte les refus portés devant le juge.
+
+### Objection la plus forte
+
+Le délai du baromètre court jusqu'au référencement de l'acte, environ une semaine après sa publication, et compte comme non parues les mesures à entrée en vigueur différée, que la circulaire excepte : il exagère le retard. Test : part à 189 jours (sensibilité, garde) ; mesures « différé » en attente comptées et dites ; la phrase dit « au moins » et nomme les deux biais. Sort : l'objection borne la mesure, elle ne la renverse pas. Qu'affirmons-nous de trop ? La règle des six mois prêtée au Sénat (`_R1a`, P2-6) ; la frontière des segments du Sénat (`_R1b`, P1-1) ; « pris depuis » pour l'arrêté de la loi n° 2025-138 (`_R1a`, P2-4). Que savons-nous que nous n'avons pas encore dit ? Le délai (E4) ; les injonctions suivies d'un texte ; la comparaison internationale (Italie, Royaume-Uni, États-Unis : `LITTERATURE_appliquer.md`).
+
+### Formats relus isolément
+
+Chapô (réponse établie, puis la part des mesures parues dans les six mois) ; encadré d'ouverture ; figure du délai et sa phrase ; réponses de FAQ ; bloc à réutiliser ; textes des figures et cartes de partage : relus seuls le 13/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -91,3 +101,4 @@ lois »), citations par les moteurs génératifs. Relevés J+30, J+60 : feuille 
 - Figures : inchangées.
 - Recette, juge interne à l'aveugle, premier écran : voir `LOT.md` du lot.
 - Relecture phrase à phrase, instantané, accord de l'auteur : à la publication.
+- Lot promesses-d (13/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-d\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.

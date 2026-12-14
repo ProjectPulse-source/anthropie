@@ -1,14 +1,18 @@
 {
- "releve_le": "2026-11-05",
+ "releve_le": "2026-12-13",
  "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Assemblée nationale et LexImpact (échéanciers du Gouvernement publiés par la DILA), Sénat, Secrétariat général du Gouvernement, Légifrance, Conseil d'État",
  "meta": {
   "page": "https://stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/",
-  "protocole": "fiches de preuve v2, volet Appliquer, E1 à E3 ; phase B de la refonte du 12/10/2026",
-  "dates": "baromètre : version du 05/10/2026 ; rapports du Sénat : pages lues le 06/10/2026 (deux pages ajoutées le 12/10/2026) ; bilan du SGG au 30/06/2026 : page rendue lue le 05/11/2026 ; décisions du Conseil d'État : lues le 12/10/2026 (la n° 471646, le 06/11/2026) ; releve_le = date de la dernière lecture d'une source",
+  "protocole": "fiches de preuve v2, volet Appliquer, E1 à E3 ; phase B de la refonte du 12/10/2026 ; E4 (délai de parution des mesures), protocole du lot promesses-d du 13/12/2026",
+  "dates": "baromètre : version du 13/12/2026 ; rapports du Sénat : pages lues le 06/10/2026 (deux pages ajoutées le 12/10/2026) ; bilan du SGG au 30/06/2026 : page rendue lue le 05/11/2026 ; décisions du Conseil d'État : lues le 12/10/2026 (la n° 471646, le 06/11/2026) ; page de statistiques du baromètre et circulaire du 27/12/2022 : lues le 13/12/2026 ; rapports du Sénat : dix pages ajoutées le 13/12/2026 (segments 4 et 5 de la série, délai moyen de parution, loi n° 2025-138) ; extrait séparé de la session 2025-2026 : même version du baromètre ; releve_le = date de la dernière lecture d'une source",
   "sources": {
    "barometre": [
-    "# source: https://barometre.assemblee-nationale.fr/barometre_application_lois_assemblee.csv ; version du 05/10/2026 ; sha256 5a79d54f9fec5cd7366a2dabb7ccb3d0a444b317f29d36531d9015dcb52692b8 ; 2059 lois au fichier complet ; extrait : lois publiees du 01/10/2017 au 30/09/2025 (553)",
-    "# source: https://barometre.assemblee-nationale.fr/barometre_application_mesures_assemblee.csv ; version du 05/10/2026 ; sha256 8e7d8623335fe9575cebb87e67403d3bc4640e709e616a0208bf2fb4ece3dc76 ; 15134 mesures au fichier complet ; extrait : mesures des lois de l'extrait des lois (5398)"
+    "# source: https://barometre.assemblee-nationale.fr/barometre_application_lois_assemblee.csv ; version du 13/12/2026 ; sha256 4bfa768a53cb4fa2290882c0f7cd45bdb7c6131772bde5593de4cc1eb70889ab ; 2073 lois au fichier complet ; extrait : lois publiees du 01/10/2017 au 30/09/2025 (553)",
+    "# source: https://barometre.assemblee-nationale.fr/barometre_application_mesures_assemblee.csv ; version du 13/12/2026 ; sha256 85add9150442d12952adf94fd06646fdebcb2ab737e023ad63ef40d69471d5c3 ; 15278 mesures au fichier complet ; extrait : mesures des lois de l'extrait des lois (5403)"
+   ],
+   "barometre_2025_2026_hors_champ": [
+    "# source: https://barometre.assemblee-nationale.fr/barometre_application_lois_assemblee.csv ; version du 13/12/2026 ; sha256 4bfa768a53cb4fa2290882c0f7cd45bdb7c6131772bde5593de4cc1eb70889ab ; 2073 lois au fichier complet ; extrait : lois publiees du 01/10/2025 au 30/09/2026 (72)",
+    "# source: https://barometre.assemblee-nationale.fr/barometre_application_mesures_assemblee.csv ; version du 13/12/2026 ; sha256 85add9150442d12952adf94fd06646fdebcb2ab737e023ad63ef40d69471d5c3 ; 15278 mesures au fichier complet ; extrait : mesures des lois de l'extrait des lois (642)"
    ],
    "code_civil_art1": "LEGIARTI000006419280",
    "constitution": {
@@ -30,6 +34,17 @@
     "r24-710|3": "7d11e25d09ec9699177449e1262f50218ee76a6d091d0b44ceb0ca5789c207fc",
     "r25-802|20": "b2cd059c7a1f1904c7a0e1dbbb37f5028559101938f46e12b18a5e494bbc26ba",
     "r25-802|21": "b2cd059c7a1f1904c7a0e1dbbb37f5028559101938f46e12b18a5e494bbc26ba",
+    "r13-623|31": "4e51e34b481cb6b1c8578ed58f4ec016457b78cfe512ac16e7840be2aa0188e9",
+    "r15-650|15": "4a6474420bf61b207c6b536a9758ac281cc46a80e61b8757fb2ee9e51f6124dc",
+    "r16-677|16": "1ba5de8f563f673afed6a32c0b01a0fea49b487b2166a19ed17b827a51104928",
+    "r17-510|20": "1c5f76a5edf08b12842994ff8ad881f08503e1b96fc8c7c4914897d166e4f8d6",
+    "r14-495|14": "81e74614d6162b1eb9d3a211a2b551ac244faca83410b16c41362a86105e0539",
+    "r22-636|36": "1eefa0e5a017a56e7597801f3282d8325e98310a5142cbaac8ed842e591050f3",
+    "r23-624|31": "a87f9eff690f11ab77ca415327096dc408c7eee23116550048f87bc8788fcc72",
+    "r24-710|48": "7d11e25d09ec9699177449e1262f50218ee76a6d091d0b44ceb0ca5789c207fc",
+    "r25-802|71": "b2cd059c7a1f1904c7a0e1dbbb37f5028559101938f46e12b18a5e494bbc26ba",
+    "r25-802|24": "b2cd059c7a1f1904c7a0e1dbbb37f5028559101938f46e12b18a5e494bbc26ba",
+    "r25-802|25": "b2cd059c7a1f1904c7a0e1dbbb37f5028559101938f46e12b18a5e494bbc26ba",
     "cp20051201.html|html": "17d2d56799ec0609030d29ca57c5e5fb93790ceea661a72e6fd5eb53e5504d4f",
     "cp20031202a.html|html": "d5a3e8ca790db6461951a6fe6f3cada7e65593a241fe15affc6f5d6b4350ee46",
     "appleg_06-syn|2": "e639e54f5c5ecf8460bbe56dd4f356188081c40358b31b7c998196a249d3011a",
@@ -82,6 +97,27 @@
      "sha256": "4103942bcc98006d7868599021f41458ac9fffd3b119c1ae026494f71b540ffd",
      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-09-27/471646"
     }
+   },
+   "barometre_temoin": {
+    "fichier": "barometre_temoin_producteur.json",
+    "fichier_complet": "barometre_application_mesures_assemblee_20261213.csv",
+    "sha256_fichier_complet": "85add9150442d12952adf94fd06646fdebcb2ab737e023ad63ef40d69471d5c3",
+    "lignes": 15278,
+    "version": "13/12/2026"
+   },
+   "barometre_statistiques": {
+    "url": "https://barometre.assemblee-nationale.fr/statistiques",
+    "fichier": "barometre_statistiques_page_rendue_20261213.txt",
+    "sha256": "3ff211ab4c8e43af6b13ba152e6a66b5b817a6de413b5387a615227f264a3da0",
+    "canal": "page rendue par navigateur le 13/12/2026, extraits verbatim"
+   },
+   "circulaire_2022_12_27": {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046828881",
+    "fichier": "circulaire_2022-12-27_extrait.txt",
+    "sha256": "577965a4c31407671fb0a5912a0f69757b2329389e381afe7f5d56cfe8ec5443",
+    "nor": "PRMX2237634C",
+    "jorf": "n° 0301 du 29/12/2022, texte n° 2",
+    "canal": "page rendue par navigateur le 13/12/2026 (Légifrance refuse les scripts), extraits verbatim"
    }
   },
   "definitions": {
@@ -92,27 +128,47 @@
    "P": "mesure à l'état « appliqué » avec un identifiant d'acte",
    "A": "mesure « en attente d'application »",
    "S": "mesure indiquée « sans objet »",
-   "U_mesures": "mesure « appliquée » sans identifiant d'acte",
+   "U_mesures": "mesure « appliquée » sans identifiant d'acte (et sans délai publié, garde E4a)",
    "sans_objet_avec_acte": "observation « sans objet » qui COMMENCE par la référence d'un acte (« Arrêté du », « Décret du », « Décret n° ») ; les écartés du filtre large sont listés avec leur motif",
-   "tri_observations": "tri de l'observation du producteur par règles écrites (regles_tri) ; zéro ou plusieurs règles = indéterminé ; jamais un reclassement juridique"
+   "tri_observations": "tri de l'observation du producteur par règles écrites (regles_tri) ; zéro ou plusieurs règles = indéterminé ; jamais un reclassement juridique",
+   "delai": "« Délai d'application (en jours) » publié par le producteur pour chaque mesure appliquée : de la loi au référencement de l'acte dans l'échéancier (environ une semaine après sa publication, méthode du producteur)",
+   "mesures_a_prendre": "P + U + A (dénominateur du producteur : ses « mesures » = appliquées + non appliquées) ; les U, appliquées sans acte identifié ni délai publié, comptent au dénominateur, jamais dans une tranche de délai ; « sans objet » hors du compte",
+   "seuils_delai": "dans les six mois : au plus 182 j ; un an : au plus 365 j ; deux ans : au plus 730 j ; un mois = 30.4375 j (365,25 / 12)",
+   "differees": "les mesures à entrée en vigueur différée ne sont pas mises à part : encore en attente, elles comptent comme non parues, alors que la circulaire du 27/12/2022 les excepte du délai de six mois (la part à six mois n'est donc pas le taux de respect de la circulaire) ; parues, elles comptent à leur délai depuis la loi ; les mesures retirées de l'échéancier ou devenues « sans objet » en cours de route sortent du compte, dans un sens inconnu",
+   "sensibilite_delai": "à six mois et 7 jours (semaine de référencement de l'acte, méthode du producteur) : parues_6_mois_et_7_jours ; garde E4h sur le total",
+   "moyenne_delai": "moyenne des délais publiés des mesures parues de la session (calcul.delais), confrontée au délai moyen que publie le Sénat (calcul.delais.senat) : champs différents (le Sénat compte les arrêtés, calcule ce délai sur les mesures prévues par la loi, arrête ses comptes au 31 mars suivant la session et compte jusqu'à la publication ; le baromètre court jusqu'au relevé et jusqu'au référencement de l'acte) : accord ou écart dit, jamais additionné ; la convention de mois du Sénat n'est pas écrite (équivalents à 30 j et à 30.4375 j)",
+   "segments_serie": "segment 4 (2012-2013 à 2014-2015) : taux publiés ajustés sur les conventions de calcul du Gouvernement ; segment 5 (2015-2016 à 2023-2024) : taux bruts de la base du Sénat, arrêtés et mesures différées compris ; pièces dans serie_senat_segments",
+   "session_2025_2026": "lois publiées du 1er octobre 2025 au 30 septembre 2026, HORS du champ de la page (2017-2025) ; mêmes règles ; aucune part à six mois (moins de six mois de recul pour une partie des lois au relevé)"
   },
-  "limites": "état courant seulement : aucun taux à six ou douze mois ne se calcule sans historique daté des échéanciers ; les taux du Sénat et du Gouvernement ne se comparent pas entre eux ni d'un segment de définition à l'autre"
+  "limites": "l'état de chaque mesure à une date passée ne se reconstitue pas sans historique daté des échéanciers ; le délai publié par mesure donne seulement, au jour du relevé, la part des mesures parues dans un délai donné (les mesures encore en attente comptent comme non parues ; les sessions récentes ont moins de recul) ; délai médian des seules mesures parues ; les taux du Sénat et du Gouvernement ne se comparent pas entre eux ni d'un segment de définition à l'autre"
  },
  "gardes": [
   "A1 : Constitution art. 10, 13, 21, 22 et 61 (FR Legifrance, EN Conseil constitutionnel), code civil art. 1 (al. 1 a 3)",
-  "A10 : 5 decisions du Conseil d'Etat (empreintes), 11 citations retrouvees mot pour mot ; formule du delai raisonnable dans 3 decisions",
-  "A7 : 24 citations du Senat, 5 extraits du SGG (releve a l'empreinte du navigateur ; totaux recalcules), 23 valeurs de serie retrouvees mot pour mot",
+  "A10 : 5 decisions du Conseil d'Etat (empreintes), 12 citations retrouvees mot pour mot ; formule du delai raisonnable dans 3 decisions",
+  "E4f : circulaire du 27/12/2022 (empreinte du fichier archive), 2 citations retrouvees mot pour mot",
+  "A7 : 41 citations du Senat, 5 extraits du SGG (releve a l'empreinte du navigateur ; totaux recalcules), 23 valeurs de serie retrouvees mot pour mot",
+  "A12 : 6 definitions, segments contigus ; segment de lecture de 2015-2016 a 2023-2024 : 71, 73, 78, 72, 62, 57, 65, 64, 59 ; maximum unique 78 % en 2017-2018 ; une seule remontee apres lui (2020-2021 -> 2021-2022, 57 -> 65 %)",
   "A2 : 399 lois au champ, 154 conventions ecartees (toutes, et elles seules, autorisent ratification, approbation ou adhesion), registre identique loi par loi",
   "A3 : directes du barometre recalculees = registre ; effectifs du Senat = annonces (2024-2025 : 22 par commissions)",
   "A4 : 2018-2019 : barometre 25/49, seule session au-dessus de la moitie ; 24 lois classees differemment",
-  "A5 : 5398 mesures, N = P + A + S + U ; coherence loi par loi avec le fichier des lois du meme producteur",
-  "A5 bis : « sans objet » commencant par un acte : 98 = 95 references + 3 ecartes a motif nomme ; tri : 448 = 405 classes + 43 indetermines",
+  "A5 : 5403 mesures, N = P + A + S + U ; coherence loi par loi avec le fichier des lois du meme producteur",
+  "A5 bis : « sans objet » commencant par un acte : 100 = 97 references + 3 ecartes a motif nomme ; tri : 451 = 408 classes + 43 indetermines ; les 3 ecartes parmi les 4 « mesure non prise »",
   "A8 : statut des lois : chaque loi dans un seul des quatre statuts, somme = champ par session ; 2024-2025 : 56 lois dans les deux sources",
-  "A8 bis : 130 lois en attente sur 254 classees avec au moins une mesure a prendre, en attente ou prise (51.2 %), « environ une sur deux »",
+  "A8 bis : 129 lois en attente sur 254 classees avec au moins une mesure a prendre, en attente ou prise (50.8 %), « environ une sur deux »",
   "A6 : 2025-138 : 1 mesure(s) « sans objet » portant un arrete au barometre, loi sans mesure a prendre ; en attente au SGG (bilan au 30/06/2026)",
+  "A3 bis : 144 lois sans mesure a prendre = 137 sans aucune mesure inscrite + 7 dont toutes les mesures sont « sans objet »",
   "A9 : « + 4 points » = 66 - 62 (2023-2024 hors mesures differees), et non 66 - 59",
-  "C0-C3 : 130 lois en attente par commission saisie au fond (lois 34, sociales 33, economiques 22, finances 16, developpement 9, speciale 8, culturelles 6, defense 1, etrangeres 1) ; 567 mesures, plus grande part : sociales (198)",
-  "Figures : 8 versions telephone a parite avec la version detaillee (FR et EN) ; temoin : valeur faussee vue"
+  "A2-2526 : session 2025-2026 hors champ : 55 lois hors conventions (17 conventions ecartees, definition tenue dans les deux sens), statuts {'attente': 33, 'directe': 17, 'toutes': 4, 'sans_echeancier': 1}, 642 mesures {'P': 167, 'A': 437, 'S': 38}, coherence loi par loi ; 21 lois de moins de 182 j au 13/12/2026",
+  "C0-C3 : 129 lois en attente par commission saisie au fond (lois 33, sociales 33, economiques 22, finances 16, developpement 9, speciale 8, culturelles 6, defense 1, etrangeres 1) ; 547 mesures, plus grande part : sociales (190)",
+  "E4a : 4400 mesures appliquees avec acte, chacune avec un delai entier publie ; delais lus = P dans chaque session ; 5 appliquees sans acte (U), aucune avec un delai",
+  "E4b : temoin du producteur (fichier complet du 13/12/2026, 15278 mesures, meme empreinte que l'extrait) : nos regles retrouvent 14569 = 12825 appliquees + 1744 en attente (« sans objet » hors du compte, 709), 4345 au plus 182 j = 30 % (publie 30 %), mediane 258 j pour « 8 mois et 18 jours » (261.5 j) ; a 183 j : 30 % aussi (convention dite)",
+  "E4c : 2017-2018 seule session a au moins la moitie dans les six mois (326/538) ; 7 sessions sous la moitie",
+  "E4d : 1619 / 4952 = 32.7 % dans les six mois, « environ une sur trois »",
+  "E4e : mediane 238 j des 4400 mesures prises > 7 mois (213.1 j) ; au moins la moitie au-dela",
+  "E4g : delai moyen du Senat lu et lie a sa session pour 8 sessions ; nos moyennes sur delais entiers : 2017-2018 214 j (Senat 4 mois et 11 jours), 2018-2019 293 j (Senat 5 mois et 12 jours), 2019-2020 389 j (Senat 7 mois et 1 jour), 2020-2021 320 j (Senat 6 mois et 9 jours), 2021-2022 281 j (Senat 5 mois et 20 jours), 2022-2023 319 j (Senat 5 mois et 23 jours), 2023-2024 356 j (Senat 7 mois et 24 jours), 2024-2025 256 j (Senat 6 mois et 21 jours)",
+  "E4h : a 189 j (six mois + 7 j de referencement), 35.4 % contre 32.7 % a 182 j : ecart 2.7 points (< 5)",
+  "E4i : date prevue pour 247 des 4400 mesures parues (5.6 %), « ne … que »",
+  "Figures : 10 versions telephone a parite avec la version detaillee (FR et EN) ; temoin : valeur faussee vue"
  ],
  "calcul": {
   "lois": [
@@ -229,9 +285,9 @@
     "attente": 15
    },
    "2023-2024": {
-    "attente": 21,
+    "attente": 20,
     "directe": 21,
-    "toutes": 9
+    "toutes": 10
    },
    "2024-2025": {
     "directe": 20,
@@ -248,8 +304,8 @@
    },
    "2018-2019": {
     "P": 822,
-    "A": 47,
-    "S": 64
+    "A": 46,
+    "S": 65
    },
    "2019-2020": {
     "P": 563,
@@ -257,8 +313,8 @@
     "S": 54
    },
    "2020-2021": {
-    "P": 646,
-    "A": 90,
+    "P": 647,
+    "A": 89,
     "S": 41
    },
    "2021-2022": {
@@ -268,33 +324,33 @@
     "U": 4
    },
    "2022-2023": {
-    "P": 421,
+    "P": 424,
     "S": 65,
-    "A": 62,
+    "A": 60,
     "U": 1
    },
    "2023-2024": {
-    "P": 601,
+    "P": 607,
     "S": 36,
-    "A": 93
+    "A": 88
    },
    "2024-2025": {
-    "A": 119,
-    "P": 289,
-    "S": 113
+    "A": 108,
+    "P": 301,
+    "S": 115
    }
   },
   "total_mesures": {
-   "P": 4378,
-   "A": 567,
-   "S": 448,
+   "P": 4400,
+   "A": 547,
+   "S": 451,
    "U": 5
   },
   "sans_objet_avec_acte": {
    "2023-2024": 4,
-   "2024-2025": 91
+   "2024-2025": 93
   },
-  "sans_objet_filtre_large": 98,
+  "sans_objet_filtre_large": 100,
   "sans_objet_ecartes": [
    {
     "session": "2020-2021",
@@ -316,13 +372,13 @@
    }
   ],
   "sans_objet_tri": {
-   "base_legale_modifiee": 96,
+   "base_legale_modifiee": 97,
    "aucune_mesure_necessaire": 41,
    "indetermine": 43,
    "deja_appliquee": 153,
    "mesure_eventuelle_non_utilisee": 16,
    "mesure_non_prise": 4,
-   "acte_en_tete": 95
+   "acte_en_tete": 97
   },
   "regles_tri": {
    "acte_en_tete": "\\s*(?:Arr[êe]t[ée] du |D[ée]cret du |D[ée]cret n\\s?°)",
@@ -338,11 +394,12 @@
    "2020-2021": 24,
    "2021-2022": 20,
    "2022-2023": 10,
-   "2023-2024": 21,
+   "2023-2024": 18,
    "2024-2025": 21
   },
   "attente_differe_sans_date_prevue": 75,
-  "attente_sans_date_prevue": 525,
+  "attente_sans_date_prevue": 508,
+  "parues_avec_date_prevue": 247,
   "sgg_bilan_30_06_2026": {
    "sgg16": {
     "mesures": 1086,
@@ -362,6 +419,304 @@
    "taux_2023_2024_hors_differees": 62,
    "points": 4,
    "taux_2023_2024_serie": 59
+  },
+  "delais": {
+   "sessions": {
+    "2017-2018": {
+     "P": 520,
+     "U": 0,
+     "A": 18,
+     "n_delais": 520,
+     "den": 538,
+     "med": 153,
+     "D6": 326,
+     "D12": 448,
+     "D24": 505,
+     "D6s": 356,
+     "moy": 213.58
+    },
+    "2018-2019": {
+     "P": 822,
+     "U": 0,
+     "A": 46,
+     "n_delais": 822,
+     "den": 868,
+     "med": 197,
+     "D6": 346,
+     "D12": 638,
+     "D24": 742,
+     "D6s": 389,
+     "moy": 293.03
+    },
+    "2019-2020": {
+     "P": 563,
+     "U": 0,
+     "A": 63,
+     "n_delais": 563,
+     "den": 626,
+     "med": 339,
+     "D6": 139,
+     "D12": 312,
+     "D24": 514,
+     "D6s": 155,
+     "moy": 389.06
+    },
+    "2020-2021": {
+     "P": 647,
+     "U": 0,
+     "A": 89,
+     "n_delais": 647,
+     "den": 736,
+     "med": 247,
+     "D6": 204,
+     "D12": 478,
+     "D24": 597,
+     "D6s": 216,
+     "moy": 320.49
+    },
+    "2021-2022": {
+     "P": 516,
+     "U": 4,
+     "A": 75,
+     "n_delais": 516,
+     "den": 595,
+     "med": 231,
+     "D6": 210,
+     "D12": 369,
+     "D24": 493,
+     "D6s": 215,
+     "moy": 281.02
+    },
+    "2022-2023": {
+     "P": 424,
+     "U": 1,
+     "A": 60,
+     "n_delais": 424,
+     "den": 485,
+     "med": 236,
+     "D6": 173,
+     "D12": 283,
+     "D24": 378,
+     "D6s": 179,
+     "moy": 318.58
+    },
+    "2023-2024": {
+     "P": 607,
+     "U": 0,
+     "A": 88,
+     "n_delais": 607,
+     "den": 695,
+     "med": 342,
+     "D6": 120,
+     "D12": 332,
+     "D24": 578,
+     "D6s": 128,
+     "moy": 355.59
+    },
+    "2024-2025": {
+     "P": 301,
+     "U": 0,
+     "A": 108,
+     "n_delais": 301,
+     "den": 409,
+     "med": 276,
+     "D6": 101,
+     "D12": 249,
+     "D24": 301,
+     "D6s": 113,
+     "moy": 256.11
+    }
+   },
+   "total": {
+    "P": 4400,
+    "U": 5,
+    "A": 547,
+    "n_delais": 4400,
+    "den": 4952,
+    "med": 238,
+    "D6": 1619,
+    "D12": 3109,
+    "D24": 4108,
+    "D6s": 1751,
+    "moy": 307.12
+   },
+   "exception_moitie": "2017-2018",
+   "mois_mediane_entiers": 7,
+   "temoin_producteur": {
+    "N": 14569,
+    "appliquees": 12825,
+    "non_appliquees": 1744,
+    "pct": 30,
+    "mois": 8,
+    "jours": 18,
+    "med_texte": "8 mois et 18 jours",
+    "cible_j": 261.5,
+    "D6": 4345,
+    "med": 258,
+    "den": 14569,
+    "sans_objet": 709,
+    "appliquees_sans_delai": 10,
+    "lignes": 15278,
+    "sha256": "85add9150442d12952adf94fd06646fdebcb2ab737e023ad63ef40d69471d5c3",
+    "pct_183": 30,
+    "D183": 4409
+   },
+   "senat": {
+    "2017-2018": {
+     "texte": "4 mois et 11 jours",
+     "citation": "cit_delai_1719",
+     "document": "r22-636|36",
+     "mois": 4,
+     "jours": 11,
+     "senat_j_mois_30": 131,
+     "senat_j_mois_30_4375": 132.75,
+     "moyenne_barometre_j": 213.58,
+     "n_mesures": 520,
+     "ecart_j": 80.8,
+     "arret_senat": "31/03/2019",
+     "moyenne_avant_arret_senat_j": 136.39,
+     "n_mesures_avant_arret_senat": 402,
+     "ecart_avant_arret_j": 3.6
+    },
+    "2018-2019": {
+     "texte": "5 mois et 12 jours",
+     "citation": "cit_delai_1719",
+     "document": "r22-636|36",
+     "mois": 5,
+     "jours": 12,
+     "senat_j_mois_30": 162,
+     "senat_j_mois_30_4375": 164.19,
+     "moyenne_barometre_j": 293.03,
+     "n_mesures": 822,
+     "ecart_j": 128.8,
+     "arret_senat": "31/03/2020",
+     "moyenne_avant_arret_senat_j": 167.67,
+     "n_mesures_avant_arret_senat": 608,
+     "ecart_avant_arret_j": 3.5
+    },
+    "2019-2020": {
+     "texte": "7 mois et 1 jour",
+     "citation": "cit_delai_1922",
+     "document": "r22-636|36",
+     "mois": 7,
+     "jours": 1,
+     "senat_j_mois_30": 211,
+     "senat_j_mois_30_4375": 214.06,
+     "moyenne_barometre_j": 389.06,
+     "n_mesures": 563,
+     "ecart_j": 175.0,
+     "arret_senat": "31/03/2021",
+     "moyenne_avant_arret_senat_j": 237.89,
+     "n_mesures_avant_arret_senat": 387,
+     "ecart_avant_arret_j": 23.8
+    },
+    "2020-2021": {
+     "texte": "6 mois et 9 jours",
+     "citation": "cit_delai_1922",
+     "document": "r22-636|36",
+     "mois": 6,
+     "jours": 9,
+     "senat_j_mois_30": 189,
+     "senat_j_mois_30_4375": 191.62,
+     "moyenne_barometre_j": 320.49,
+     "n_mesures": 647,
+     "ecart_j": 128.9,
+     "arret_senat": "31/03/2022",
+     "moyenne_avant_arret_senat_j": 189.55,
+     "n_mesures_avant_arret_senat": 412,
+     "ecart_avant_arret_j": -2.1
+    },
+    "2021-2022": {
+     "texte": "5 mois et 20 jours",
+     "citation": "cit_delai_1922",
+     "document": "r22-636|36",
+     "mois": 5,
+     "jours": 20,
+     "senat_j_mois_30": 170,
+     "senat_j_mois_30_4375": 172.19,
+     "moyenne_barometre_j": 281.02,
+     "n_mesures": 516,
+     "ecart_j": 108.8,
+     "arret_senat": "31/03/2023",
+     "moyenne_avant_arret_senat_j": 192.43,
+     "n_mesures_avant_arret_senat": 410,
+     "ecart_avant_arret_j": 20.2
+    },
+    "2022-2023": {
+     "texte": "5 mois et 23 jours",
+     "citation": "cit_delai_2223",
+     "document": "r23-624|31",
+     "mois": 5,
+     "jours": 23,
+     "senat_j_mois_30": 173,
+     "senat_j_mois_30_4375": 175.19,
+     "moyenne_barometre_j": 318.58,
+     "n_mesures": 424,
+     "ecart_j": 143.4,
+     "arret_senat": "31/03/2024",
+     "moyenne_avant_arret_senat_j": 184.96,
+     "n_mesures_avant_arret_senat": 301,
+     "ecart_avant_arret_j": 9.8
+    },
+    "2023-2024": {
+     "texte": "7 mois et 24 jours",
+     "citation": "cit_delai_2324",
+     "document": "r24-710|48",
+     "mois": 7,
+     "jours": 24,
+     "senat_j_mois_30": 234,
+     "senat_j_mois_30_4375": 237.06,
+     "moyenne_barometre_j": 355.59,
+     "n_mesures": 607,
+     "ecart_j": 118.5,
+     "arret_senat": "31/03/2025",
+     "moyenne_avant_arret_senat_j": 234.38,
+     "n_mesures_avant_arret_senat": 398,
+     "ecart_avant_arret_j": -2.7
+    },
+    "2024-2025": {
+     "texte": "6 mois et 21 jours",
+     "citation": "cit_delai_2425",
+     "document": "r25-802|71",
+     "mois": 6,
+     "jours": 21,
+     "senat_j_mois_30": 201,
+     "senat_j_mois_30_4375": 203.62,
+     "moyenne_barometre_j": 256.11,
+     "n_mesures": 301,
+     "ecart_j": 52.5,
+     "arret_senat": "31/03/2026",
+     "moyenne_avant_arret_senat_j": 202.29,
+     "n_mesures_avant_arret_senat": 228,
+     "ecart_avant_arret_j": -1.3
+    }
+   },
+   "seuil_sensibilite_j": 189
+  },
+  "lois_sans_mesure_a_prendre": {
+   "total": 144,
+   "sans_aucune_mesure_inscrite": 137,
+   "mesures_toutes_sans_objet": 7
+  },
+  "session_2025_2026_hors_champ": {
+   "N": 55,
+   "conventions": 17,
+   "statut": {
+    "attente": 33,
+    "directe": 17,
+    "toutes": 4,
+    "sans_echeancier": 1
+   },
+   "mesures": 642,
+   "cl": {
+    "P": 167,
+    "A": 437,
+    "S": 38
+   },
+   "moins6": 21,
+   "moins6_depuis": "2026-06-24",
+   "releve": "13/12/2026",
+   "seuil_j": 182
   }
  },
  "serie_senat": [
@@ -443,7 +798,7 @@
    "document": "r13-623|15",
    "citation": "ou à environ 64 % (si on compte en nombre de mesures)",
    "segment": 4,
-   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant"
+   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)"
   },
   {
    "session": "2013-2014",
@@ -451,7 +806,7 @@
    "document": "r14-495|5",
    "citation": "ce taux s'élève à 55 %",
    "segment": 4,
-   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant"
+   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)"
   },
   {
    "session": "2014-2015",
@@ -459,23 +814,23 @@
    "document": "r15-650|11",
    "citation": "mise en œuvre des mesures législatives) 62 %",
    "segment": 4,
-   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant"
+   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)"
   },
   {
    "session": "2015-2016",
    "valeur": 71,
    "document": "r16-677|11",
    "citation": "mesures législatives) 71 % (+ 9%)",
-   "segment": 4,
-   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant"
+   "segment": 5,
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2016-2017",
    "valeur": 73,
    "document": "r17-510|18",
    "citation": "session parlementaire 2016-2017 73% (+2 points)",
-   "segment": 4,
-   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant"
+   "segment": 5,
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2017-2018",
@@ -483,7 +838,7 @@
    "document": "r18-542|5",
    "citation": "Il atteint désormais 78 % - 86 % si on exclut",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2018-2019",
@@ -491,7 +846,7 @@
    "document": "r19-523|7",
    "citation": "Le taux global d'application des lois calculé par le Sénat est de 72 %",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2019-2020",
@@ -499,7 +854,7 @@
    "document": "r20-645|16",
    "citation": "est de 62 % - en retrait de dix points",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2020-2021",
@@ -507,7 +862,7 @@
    "document": "r21-658|3",
    "citation": "Le taux global d'application des lois calculé par le Sénat est de 57 %",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2021-2022",
@@ -515,7 +870,7 @@
    "document": "r22-636|3",
    "citation": "Le taux global d'application des lois calculé par le Sénat est de 65 %",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2022-2023",
@@ -523,7 +878,7 @@
    "document": "r23-624|3",
    "citation": "Le taux global d'application des lois calculé par le Sénat est de 64 %",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2023-2024",
@@ -531,7 +886,7 @@
    "document": "r24-710|3",
    "citation": "et s'établit à 59 %",
    "segment": 5,
-   "definition": "même calendrier, mesures différées comprises (un second taux les exclut)"
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)"
   },
   {
    "session": "2024-2025",
@@ -542,6 +897,119 @@
    "definition": "un seul taux, sans mesures éventuelles ni différées au-delà du 31 mars 2026"
   }
  ],
+ "serie_senat_segments": {
+  "1": {
+   "definition": "lois de l'année parlementaire, arrêt au 30 septembre de la même année",
+   "definition_en": "laws of the parliamentary year, cut-off on 30 September of the same year",
+   "sessions": [
+    "2002-2003",
+    "2003-2004",
+    "2004-2005",
+    "2005-2006",
+    "2006-2007",
+    "2007-2008",
+    "2008-2009"
+   ],
+   "pieces": []
+  },
+  "2": {
+   "definition": "période décalée de trois mois pour attendre le délai de six mois du Gouvernement, session ordinaire seule",
+   "definition_en": "period shifted by three months to wait for the Government’s six-month deadline, ordinary session only",
+   "sessions": [
+    "2010-2011"
+   ],
+   "pieces": []
+  },
+  "3": {
+   "definition": "« nouvelles bornes » : lois du 14 juillet 2011 au 30 septembre 2012",
+   "definition_en": "‘new bounds’: laws from 14 July 2011 to 30 September 2012",
+   "sessions": [
+    "2011-2012"
+   ],
+   "pieces": []
+  },
+  "4": {
+   "definition": "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)",
+   "definition_en": "laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)",
+   "sessions": [
+    "2012-2013",
+    "2013-2014",
+    "2014-2015"
+   ],
+   "pieces": [
+    {
+     "cle": "cit_1213_brut",
+     "document": "r13-623|31",
+     "citation": "Taux brut (avant ajustement) de mise en application 56 %"
+    },
+    {
+     "cle": "cit_1213_ajuste",
+     "document": "r13-623|31",
+     "citation": "Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement"
+    },
+    {
+     "cle": "cit_1314_ajuste",
+     "document": "r14-495|14",
+     "citation": "Le décompte par mesures, après les ajustements adéquats, tourne cette année aux alentours de 55 %"
+    },
+    {
+     "cle": "cit_1415_ajuste",
+     "document": "r15-650|15",
+     "citation": "Les décomptes par mesures, après les ajustements adéquats"
+    }
+   ]
+  },
+  "5": {
+   "definition": "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
+   "definition_en": "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
+   "sessions": [
+    "2015-2016",
+    "2016-2017",
+    "2017-2018",
+    "2018-2019",
+    "2019-2020",
+    "2020-2021",
+    "2021-2022",
+    "2022-2023",
+    "2023-2024"
+   ],
+   "pieces": [
+    {
+     "cle": "cit_1516_calendrier",
+     "document": "r16-677|11",
+     "citation": "mesures réglementaires parues jusqu'au 31 mars 2017 inclus"
+    },
+    {
+     "cle": "cit_1516_brut",
+     "document": "r16-677|16",
+     "citation": "une fois recentré sur les seules mesures d'application de nature décrétale et après y avoir réintroduit les « décrets spontanés » pris par le Gouvernement, le taux APLEG avoisine lui aussi 78%"
+    },
+    {
+     "cle": "cit_1617_calendrier",
+     "document": "r17-510|18",
+     "citation": "promulguées entre le 1er octobre 2016 et le 30 septembre 2017"
+    },
+    {
+     "cle": "cit_1617_arretes",
+     "document": "r17-510|20",
+     "citation": "les calculs du Sénat intègrent l'ensemble des textes réglementaires, y compris les arrêtés"
+    },
+    {
+     "cle": "cit_senat_1718",
+     "document": "r18-542|5",
+     "citation": "Il atteint désormais 78 % - 86 % si on exclut les mesures dont l'entrée en vigueur est différée"
+    }
+   ]
+  },
+  "6": {
+   "definition": "un seul taux, sans mesures éventuelles ni différées au-delà du 31 mars 2026",
+   "definition_en": "a single rate, excluding optional measures and measures deferred beyond 31 March 2026",
+   "sessions": [
+    "2024-2025"
+   ],
+   "pieces": []
+  }
+ },
  "serie_senat_2019_2020_rapport_suivant": {
   "valeur": 60,
   "document": "r21-658|3",
@@ -610,8 +1078,8 @@
     [
      "2023-2024",
      "51",
-     "21",
-     "9",
+     "20",
+     "10",
      "21",
      "0"
     ],
@@ -626,8 +1094,8 @@
     [
      "Total",
      "399",
-     "130",
-     "124",
+     "129",
+     "125",
      "144",
      "1"
     ]
@@ -722,8 +1190,8 @@
      "2018-2019",
      "933",
      "822",
-     "47",
-     "64",
+     "46",
+     "65",
      "0"
     ],
     [
@@ -737,8 +1205,8 @@
     [
      "2020-2021",
      "777",
-     "646",
-     "90",
+     "647",
+     "89",
      "41",
      "0"
     ],
@@ -752,34 +1220,34 @@
     ],
     [
      "2022-2023",
-     "549",
-     "421",
-     "62",
+     "550",
+     "424",
+     "60",
      "65",
      "1"
     ],
     [
      "2023-2024",
-     "730",
-     "601",
-     "93",
+     "731",
+     "607",
+     "88",
      "36",
      "0"
     ],
     [
      "2024-2025",
-     "521",
-     "289",
-     "119",
-     "113",
+     "524",
+     "301",
+     "108",
+     "115",
      "0"
     ],
     [
      "Total",
-     "5 398",
-     "4 378",
-     "567",
-     "448",
+     "5 403",
+     "4 400",
+     "547",
+     "451",
      "5"
     ]
    ]
@@ -849,79 +1317,79 @@
     [
      "2012-2013",
      "64 %",
-     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant",
+     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)",
      "r13-623"
     ],
     [
      "2013-2014",
      "55 %",
-     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant",
+     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)",
      "r14-495"
     ],
     [
      "2014-2015",
      "62 %",
-     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant",
+     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant, taux ajusté sur les conventions de calcul du Gouvernement (sans mesures différées ni arrêtés en 2012-2013 ; ajustements non détaillés ensuite)",
      "r15-650"
     ],
     [
      "2015-2016",
      "71 %",
-     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r16-677"
     ],
     [
      "2016-2017",
      "73 %",
-     "lois du 1er octobre au 30 septembre, arrêt au 31 mars suivant",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r17-510"
     ],
     [
      "2017-2018",
      "78 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r18-542"
     ],
     [
      "2018-2019",
      "72 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r19-523"
     ],
     [
      "2019-2020",
      "62 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r20-645"
     ],
     [
      "2019-2020",
      "60 % (rapport suivant ; variante non établie)",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r21-658"
     ],
     [
      "2020-2021",
      "57 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r21-658"
     ],
     [
      "2021-2022",
      "65 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r22-636"
     ],
     [
      "2022-2023",
      "64 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r23-624"
     ],
     [
      "2023-2024",
      "59 %",
-     "même calendrier, mesures différées comprises (un second taux les exclut)",
+     "même calendrier, taux brut du Sénat, arrêtés et mesures différées compris (à partir de 2017-2018, un second taux exclut les différées)",
      "r24-710"
     ],
     [
@@ -937,7 +1405,7 @@
     "Producteur et document",
     "Lois couvertes",
     "Mesures comptées",
-    "Données arrêtées au",
+    "Comptes arrêtés au",
     "Taux publié"
    ],
    "lignes": [
@@ -945,7 +1413,7 @@
      "Secrétariat général du Gouvernement, bilan semestriel, XVIe législature",
      "lois votées du 1er juillet 2022 au 9 juin 2024 qui appellent des décrets d'application",
      "décrets (1 086 mesures)",
-     "bilan du 30 juin 2026 (le texte de la page dit « au 31 décembre 2025 »)",
+     "bilan du 30 juin 2026 (le texte du bilan dit « au 31 décembre 2025 »)",
      "91 %"
     ],
     [
@@ -957,10 +1425,124 @@
     ],
     [
      "Sénat, rapport sur la session 2024-2025",
-     "lois de la session 2024-2025 (1er octobre au 30 septembre)",
+     "lois de la session 2024-2025 (du 1er octobre au 30 septembre)",
      "mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026",
      "31 mars 2026",
      "66 %"
+    ]
+   ]
+  },
+  "delai": {
+   "entetes": [
+    "Session de la loi",
+    "Mesures à prendre (appliquées ou en attente)",
+    "Parues dans les six mois",
+    "De six mois à un an",
+    "D'un à deux ans",
+    "Après plus de deux ans",
+    "Appliquées, délai non publié",
+    "Encore en attente",
+    "Délai médian des mesures parues (jours)"
+   ],
+   "lignes": [
+    [
+     "2017-2018",
+     "538",
+     "326 (61 %)",
+     "122 (23 %)",
+     "57 (11 %)",
+     "15 (3 %)",
+     "0 (0 %)",
+     "18 (3 %)",
+     "153"
+    ],
+    [
+     "2018-2019",
+     "868",
+     "346 (40 %)",
+     "292 (34 %)",
+     "104 (12 %)",
+     "80 (9 %)",
+     "0 (0 %)",
+     "46 (5 %)",
+     "197"
+    ],
+    [
+     "2019-2020",
+     "626",
+     "139 (22 %)",
+     "173 (28 %)",
+     "202 (32 %)",
+     "49 (8 %)",
+     "0 (0 %)",
+     "63 (10 %)",
+     "339"
+    ],
+    [
+     "2020-2021",
+     "736",
+     "204 (28 %)",
+     "274 (37 %)",
+     "119 (16 %)",
+     "50 (7 %)",
+     "0 (0 %)",
+     "89 (12 %)",
+     "247"
+    ],
+    [
+     "2021-2022",
+     "595",
+     "210 (35 %)",
+     "159 (27 %)",
+     "124 (21 %)",
+     "23 (4 %)",
+     "4 (1 %)",
+     "75 (13 %)",
+     "231"
+    ],
+    [
+     "2022-2023",
+     "485",
+     "173 (36 %)",
+     "110 (23 %)",
+     "95 (20 %)",
+     "46 (9 %)",
+     "1 (0 %)",
+     "60 (12 %)",
+     "236"
+    ],
+    [
+     "2023-2024",
+     "695",
+     "120 (17 %)",
+     "212 (31 %)",
+     "246 (35 %)",
+     "29 (4 %)",
+     "0 (0 %)",
+     "88 (13 %)",
+     "342"
+    ],
+    [
+     "2024-2025",
+     "409",
+     "101 (25 %)",
+     "148 (36 %)",
+     "52 (13 %)",
+     "0 (0 %)",
+     "0 (0 %)",
+     "108 (26 %)",
+     "276"
+    ],
+    [
+     "Total",
+     "4 952",
+     "1 619 (33 %)",
+     "1 490 (30 %)",
+     "999 (20 %)",
+     "292 (6 %)",
+     "5 (0 %)",
+     "547 (11 %)",
+     "238"
     ]
    ]
   }
@@ -1027,8 +1609,8 @@
     [
      "2023-2024",
      "51",
-     "21",
-     "9",
+     "20",
+     "10",
      "21",
      "0"
     ],
@@ -1043,8 +1625,8 @@
     [
      "Total",
      "399",
-     "130",
-     "124",
+     "129",
+     "125",
      "144",
      "1"
     ]
@@ -1139,8 +1721,8 @@
      "2018-2019",
      "933",
      "822",
-     "47",
-     "64",
+     "46",
+     "65",
      "0"
     ],
     [
@@ -1154,8 +1736,8 @@
     [
      "2020-2021",
      "777",
-     "646",
-     "90",
+     "647",
+     "89",
      "41",
      "0"
     ],
@@ -1169,34 +1751,34 @@
     ],
     [
      "2022-2023",
-     "549",
-     "421",
-     "62",
+     "550",
+     "424",
+     "60",
      "65",
      "1"
     ],
     [
      "2023-2024",
-     "730",
-     "601",
-     "93",
+     "731",
+     "607",
+     "88",
      "36",
      "0"
     ],
     [
      "2024-2025",
-     "521",
-     "289",
-     "119",
-     "113",
+     "524",
+     "301",
+     "108",
+     "115",
      "0"
     ],
     [
      "Total",
-     "5,398",
-     "4,378",
-     "567",
-     "448",
+     "5,403",
+     "4,400",
+     "547",
+     "451",
      "5"
     ]
    ]
@@ -1254,91 +1836,91 @@
     [
      "2010-2011",
      "64%",
-     "period shifted by three months to wait for the Government's six-month deadline, ordinary session only",
+     "period shifted by three months to wait for the Government’s six-month deadline, ordinary session only",
      "r11-323"
     ],
     [
      "2011-2012",
      "66%",
-     "'new bounds': laws of 14 July 2011 to 30 September 2012",
+     "‘new bounds’: laws from 14 July 2011 to 30 September 2012",
      "r12-654"
     ],
     [
      "2012-2013",
      "64%",
-     "laws of 1 October to 30 September, cut-off on the following 31 March",
+     "laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)",
      "r13-623"
     ],
     [
      "2013-2014",
      "55%",
-     "laws of 1 October to 30 September, cut-off on the following 31 March",
+     "laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)",
      "r14-495"
     ],
     [
      "2014-2015",
      "62%",
-     "laws of 1 October to 30 September, cut-off on the following 31 March",
+     "laws from 1 October to 30 September, cut-off on the following 31 March, rate adjusted to the Government’s counting conventions (excluding deferred measures and ministerial orders in 2012-2013; adjustments not detailed afterwards)",
      "r15-650"
     ],
     [
      "2015-2016",
      "71%",
-     "laws of 1 October to 30 September, cut-off on the following 31 March",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r16-677"
     ],
     [
      "2016-2017",
      "73%",
-     "laws of 1 October to 30 September, cut-off on the following 31 March",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r17-510"
     ],
     [
      "2017-2018",
      "78%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r18-542"
     ],
     [
      "2018-2019",
      "72%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r19-523"
     ],
     [
      "2019-2020",
      "62%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r20-645"
     ],
     [
      "2019-2020",
      "60% (next year's report; variant not established)",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r21-658"
     ],
     [
      "2020-2021",
      "57%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r21-658"
     ],
     [
      "2021-2022",
      "65%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r22-636"
     ],
     [
      "2022-2023",
      "64%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r23-624"
     ],
     [
      "2023-2024",
      "59%",
-     "same calendar, deferred measures included (a second rate excludes them)",
+     "same calendar, the Senate’s raw rate, ministerial orders and deferred measures included (from 2017-2018, a second rate excludes deferred measures)",
      "r24-710"
     ],
     [
@@ -1362,7 +1944,7 @@
      "General Secretariat of the Government, half-yearly report, 16th legislature",
      "laws passed from 1 July 2022 to 9 June 2024 that call for implementing decrees",
      "decrees (1,086 measures)",
-     "report of 30 June 2026 (the page text says \"at 31 December 2025\")",
+     "report of 30 June 2026 (the report’s text says “at 31 December 2025”)",
      "91%"
     ],
     [
@@ -1374,48 +1956,211 @@
     ],
     [
      "Senate, report on the 2024-2025 session",
-     "laws of the 2024-2025 session (1 October to 30 September)",
+     "laws of the 2024-2025 session (from 1 October to 30 September)",
      "planned measures, excluding optional measures and measures deferred beyond 31 March 2026",
      "31 March 2026",
      "66%"
     ]
    ]
+  },
+  "delai": {
+   "entetes": [
+    "Session of the law",
+    "Measures to be taken (applied or pending)",
+    "Published within six months",
+    "Six months to one year",
+    "One to two years",
+    "More than two years",
+    "Applied, time not published",
+    "Still pending",
+    "Median time to publication, published measures (days)"
+   ],
+   "lignes": [
+    [
+     "2017-2018",
+     "538",
+     "326 (61%)",
+     "122 (23%)",
+     "57 (11%)",
+     "15 (3%)",
+     "0 (0%)",
+     "18 (3%)",
+     "153"
+    ],
+    [
+     "2018-2019",
+     "868",
+     "346 (40%)",
+     "292 (34%)",
+     "104 (12%)",
+     "80 (9%)",
+     "0 (0%)",
+     "46 (5%)",
+     "197"
+    ],
+    [
+     "2019-2020",
+     "626",
+     "139 (22%)",
+     "173 (28%)",
+     "202 (32%)",
+     "49 (8%)",
+     "0 (0%)",
+     "63 (10%)",
+     "339"
+    ],
+    [
+     "2020-2021",
+     "736",
+     "204 (28%)",
+     "274 (37%)",
+     "119 (16%)",
+     "50 (7%)",
+     "0 (0%)",
+     "89 (12%)",
+     "247"
+    ],
+    [
+     "2021-2022",
+     "595",
+     "210 (35%)",
+     "159 (27%)",
+     "124 (21%)",
+     "23 (4%)",
+     "4 (1%)",
+     "75 (13%)",
+     "231"
+    ],
+    [
+     "2022-2023",
+     "485",
+     "173 (36%)",
+     "110 (23%)",
+     "95 (20%)",
+     "46 (9%)",
+     "1 (0%)",
+     "60 (12%)",
+     "236"
+    ],
+    [
+     "2023-2024",
+     "695",
+     "120 (17%)",
+     "212 (31%)",
+     "246 (35%)",
+     "29 (4%)",
+     "0 (0%)",
+     "88 (13%)",
+     "342"
+    ],
+    [
+     "2024-2025",
+     "409",
+     "101 (25%)",
+     "148 (36%)",
+     "52 (13%)",
+     "0 (0%)",
+     "0 (0%)",
+     "108 (26%)",
+     "276"
+    ],
+    [
+     "Total",
+     "4,952",
+     "1,619 (33%)",
+     "1,490 (30%)",
+     "999 (20%)",
+     "292 (6%)",
+     "5 (0%)",
+     "547 (11%)",
+     "238"
+    ]
+   ]
   }
  },
  "affichage": {
+  "sen_delai_1718": "4 mois et 11 jours",
+  "e4_moy_1718": "214",
+  "sen_delai_1819": "5 mois et 12 jours",
+  "e4_moy_1819": "293",
+  "sen_delai_1920": "7 mois et 1 jour",
+  "e4_moy_1920": "389",
+  "sen_delai_2021": "6 mois et 9 jours",
+  "e4_moy_2021": "320",
+  "sen_delai_2122": "5 mois et 20 jours",
+  "e4_moy_2122": "281",
+  "sen_delai_2223": "5 mois et 23 jours",
+  "e4_moy_2223": "319",
+  "sen_delai_2324": "7 mois et 24 jours",
+  "e4_moy_2324": "356",
+  "sen_delai_2425": "6 mois et 21 jours",
+  "e4_moy_2425": "256",
+  "e4_pct6_189": "35 %",
+  "sen5_seg_debut": "2015-2016",
+  "sen5_seg_fin": "2023-2024",
+  "sen5_seg_debut_val": "71 %",
+  "sen5_max": "78 %",
+  "sen5_max_session": "2017-2018",
+  "s2526_N": "55",
+  "s2526_att": "33",
+  "s2526_mes": "642",
+  "s2526_mes_att": "437",
+  "s2526_mes_app": "167",
+  "s2526_moins6": "21",
+  "L_dir_vide": "137",
+  "L_dir_so": "sept",
+  "e4_d6": "1 619",
+  "e4_den": "4 952",
+  "e4_pct6": "33 %",
+  "e4_pct12": "63 %",
+  "e4_pct24": "83 %",
+  "e4_med_j": "238",
+  "e4_n_delais": "4 400",
+  "e4_med_mois": "sept",
+  "e4_sous_moitie": "sept",
+  "e4_nsessions": "huit",
+  "e4_exc_session": "2017-2018",
+  "e4_exc_pct": "61 %",
+  "e4_1718_pct": "61 %",
+  "e4_2425_pct": "25 %",
+  "e4_2425_d6": "101",
+  "e4_2425_den": "409",
+  "e4_prod_mesures": "14 569",
+  "e4_prod_pct": "30 %",
+  "e4_prod_med": "8 mois et 18 jours",
   "com1": "des lois",
   "com2": "des affaires sociales",
   "com3": "des affaires économiques",
   "com4": "des finances",
-  "com1_n": "34",
+  "com1_n": "33",
   "com2_n": "33",
   "com3_n": "22",
   "com4_n": "16",
   "com_m": "des affaires sociales",
-  "com_m_n": "198",
-  "nmes": "5 398",
-  "P": "4 378",
-  "A": "567",
-  "S": "448",
+  "com_m_n": "190",
+  "nmes": "5 403",
+  "P": "4 400",
+  "A": "547",
+  "S": "451",
   "U": "5",
-  "A_pct": "10,5",
+  "A_pct": "10,1",
   "A_1718": "18",
   "N_1718": "556",
-  "A_2425": "119",
-  "N_2425": "521",
-  "differ_A": "116",
+  "A_2425": "108",
+  "N_2425": "524",
+  "differ_A": "113",
   "differ_1819": "6",
   "differ_1920": "14",
   "differ_sans_date": "75",
-  "A_sans_date": "525",
-  "obs_acte": "95",
-  "obs_acte_2425": "91",
-  "obs_large": "98",
+  "A_sans_date": "508",
+  "obs_acte": "97",
+  "obs_acte_2425": "93",
+  "obs_large": "100",
   "obs_ecartes": "trois",
-  "nS": "448",
+  "nS": "451",
   "tri_deja": "153",
-  "tri_base": "96",
-  "tri_acte": "95",
+  "tri_base": "97",
+  "tri_acte": "97",
   "tri_aucune": "41",
   "tri_event": "16",
   "tri_nonprise": "quatre",
@@ -1433,9 +2178,10 @@
   "s25_publie": "24",
   "s25_N": "56",
   "L_dir": "144",
-  "L_att": "130",
-  "L_tout": "124",
-  "L_se": "un",
+  "L_att": "129",
+  "L_tout": "125",
+  "L_se": "une",
+  "P_date": "247",
   "L_mes": "254",
   "L_att_pct_mes": "51 %",
   "L_att_1718": "8",
@@ -1462,8 +2208,8 @@
   "s2324_hd": "62 %",
   "s2324": "59 %",
   "s2425": "66 %",
-  "releve": "05/10/2026",
-  "releve_le": "05/10/2026 (baromètre de l'application des lois) ; rapports du Sénat lus les 06 et 12/10/2026 ; bilan du SGG au 30/06/2026, page lue le 05/11/2026 ; décisions du Conseil d'État lues les 12/10 et 06/11/2026",
+  "releve": "13/12/2026",
+  "releve_le": "13/12/2026 (baromètre de l'application des lois) ; rapports du Sénat lus les 06/10, 12/10 et 13/12/2026 ; bilan du SGG au 30/06/2026, page lue le 05/11/2026 ; décisions du Conseil d'État lues les 12/10 et 06/11/2026",
   "senat_1819": "72 %",
   "sgg_1819": "82,4 %",
   "cit_sgg_1718": "Au 31 mars 2019, ces 28 lois appelaient 461 mesures réglementaires d'application et nous en avons pris 393, soit un taux d'application de 85 %",
@@ -1484,12 +2230,29 @@
   "cit_802_22": "Plus précisément, 22 d'entre elles (soit 39 %) étaient d'application directe",
   "cit_802_24": "le nombre de lois promulguées lors de la session 2024-2025 s'établit à 56, dont 24 d'application directe",
   "cit_802_66": "Taux d'application global des lois 66 % (+ 4 points)",
+  "cit_802_394": "Nombre de mesures d'application prévues 394 (- 233)",
   "cit_802_note": "Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives.",
   "cit_2324_62": "Si l'on exclut les mesures dont le législateur a autorisé une entrée en vigueur différée, ce taux d'application s'élève à 62 %",
   "cit_2020_62": "Le taux global d'application des lois mesuré par le Sénat cette année est de 62 %",
   "cit_2021_60": "soit un taux inférieur à celui de l'année précédente (60 %)",
   "cit_2021_62": "En incluant les mesures d'application prises mais non prévues, ce taux est de 63 % (62 % pour l'année précédente)",
   "cit_six_mois": "cette année, pour la première fois, afin de ne mesurer le nombre de mesures réglementaires prises qu'à l'expiration du délai de six mois que s'impose à lui-même le Gouvernement, la période retenue comprend trois mois de moins pour les lois promulguées retenues et trois mois de plus pour les mesures réglementaires prises.",
+  "cit_1213_brut": "Taux brut (avant ajustement) de mise en application 56 %",
+  "cit_1213_ajuste": "Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement",
+  "cit_1314_ajuste": "Le décompte par mesures, après les ajustements adéquats, tourne cette année aux alentours de 55 %",
+  "cit_1415_ajuste": "Les décomptes par mesures, après les ajustements adéquats",
+  "cit_1516_brut": "une fois recentré sur les seules mesures d'application de nature décrétale et après y avoir réintroduit les « décrets spontanés » pris par le Gouvernement, le taux APLEG avoisine lui aussi 78%",
+  "cit_1516_calendrier": "mesures réglementaires parues jusqu'au 31 mars 2017 inclus",
+  "cit_1617_calendrier": "promulguées entre le 1er octobre 2016 et le 30 septembre 2017",
+  "cit_1617_arretes": "les calculs du Sénat intègrent l'ensemble des textes réglementaires, y compris les arrêtés",
+  "cit_delai_1719": "Ce délai moyen de 5 mois et 20 jours reste cependant supérieur à celui de 2018-2019, où il s'établissait à 5 mois et 12 jours, et surtout à celui de 2017-2018, où il était de 4 mois et 11 jours",
+  "cit_delai_1922": "Le délai moyen de prise des mesures règlementaires d'application est en amélioration pour 2021-2022 par rapport aux deux sessions précédentes. Ce délai moyen s'établit à 5 mois et 20 jours, contre 6 mois et 9 jours en 2020-2021 et 7 mois et 1 jour en 2019-2020",
+  "cit_delai_2223": "Le délai moyen de prise des mesures règlementaires d'application s'établit pour la session 2022-2023 à 5 mois et 23 jours",
+  "cit_delai_2324": "Le délai moyen de prise des mesures règlementaires d'application des lois a augmenté de plus de deux mois, en s'établissant pour la session 2023-2024 à 7 mois et 24 jours",
+  "cit_delai_2425": "Le délai moyen global de publication des mesures réglementaires d'application des lois a diminué d'un peu plus d'un mois, en s'établissant pour la session 2024-2025 à 6 mois et 21 jours",
+  "cit_802_2025138_arrete": "Arrêté du 5 février 2026 relatif à la liste des pathologies d'évolution rapide et causant des handicaps sévères et irréversibles visée à l'article L. 146-7-1 du code de l'action sociale et des familles",
+  "cit_802_2025138": "Il constitue une première étape importante, mais limitée aux patients atteints de SLA. S'agissant des autres maladies neuro-évolutives graves visées par la loi, les dispositions restent inapplicables dans l'attente d'un arrêté complet, dont la publication est attendue courant 2026.",
+  "cit_eventuelles_37": "Il faut également y ajouter 37 mesures éventuelles, pour lesquelles l'adoption d'une mesure d'application est une faculté offerte par le législateur et non une obligation.",
   "cit_ce_principe": "L'exercice du pouvoir réglementaire comporte non seulement le droit mais aussi l'obligation de prendre dans un délai raisonnable les mesures qu'implique nécessairement l'application de la loi, hors le cas où le respect d'engagements internationaux de la France y ferait obstacle.",
   "cit_ce_arrete": "Lorsqu'un décret pris pour l'application d'une loi renvoie lui-même à un arrêté la détermination de certaines mesures nécessaires à cette application, cet arrêté doit également intervenir dans un délai raisonnable.",
   "cit_ce_precision": "ces dispositions ne sont pas suffisamment précises pour permettre leur entrée en vigueur en l'absence du décret d'application dont elles prévoient d'ailleurs l'intervention",
@@ -1498,9 +2261,12 @@
   "cit_ce_reparation": "les préjudices qui résultent du retard mis à prendre, au-delà d'un délai raisonnable, un décret nécessaire à l'application d'une loi ouvrent droit à réparation",
   "cit_ce_nature": "eu égard à la nature des mesures à prendre",
   "cit_ce_exhaustif": "l'article R. 1243-4 fixe de façon exhaustive et précise le contenu du dossier de demande d'autorisation",
-  "cit_ce_astreinte": "Une astreinte de deux cent euros par jour est prononcée à l'encontre de l'Etat",
+  "cit_ce_astreinte": "Une astreinte de deux cent [sic] euros par jour est prononcée à l'encontre de l'Etat",
   "cit_ce_loi2015": "loi n° 2015-1776 du 28 décembre 2015 relative à l'adaptation de la société au vieillissement",
   "cit_ce_pas_tenu": "le ministre chargé de la santé n'était pas tenu de prendre l'arrêté prévu par ce dernier article",
+  "cit_ce_astreinte_2021": "Une astreinte de 200 euros par jour est prononcée à l'encontre de l'Etat s'il n'est pas justifié de l'exécution de la présente décision dans le délai mentionné à l'article 2",
+  "cit_circ_6mois": "sont élaborées et publiées dans un délai de six mois suivant la publication de la loi",
+  "cit_circ_differee": "lorsque la loi ne prévoit pas une entrée en vigueur différée",
   "cit_cciv": "Toutefois, l'entrée en vigueur de celles de leurs dispositions dont l'exécution nécessite des mesures d'application est reportée à la date d'entrée en vigueur de ces mesures.",
   "cit_cciv_urg": "En cas d'urgence, entrent en vigueur dès leur publication les lois dont le décret de promulgation le prescrit",
   "cit_art10": "Le Président de la République promulgue les lois dans les quinze jours qui suivent la transmission au Gouvernement de la loi définitivement adoptée.",
@@ -1521,19 +2287,20 @@
   "cit_senat_1819_tr": "The overall implementation rate of laws calculated by the Senate is 72%",
   "cit_sgg_1819_tr": "the departments of the General Secretariat of the Government arrive for their part at an overall rate of 82.4%",
   "cit_diverge_tr": "The rate calculated by the Senate may differ from the one calculated by the Government for technical reasons, of two kinds.",
-  "cit_arretes_tr": "the Senate carries out a comprehensive check of the implementing measures of laws, including the ministerial orders (arrêtés) whose publication is provided for by the law. This is not the case of the General Secretariat of the Government.",
+  "cit_arretes_tr": "the Senate carries out a comprehensive check of the implementing measures of laws, including the ministerial orders (arrêtés) whose publication is provided for by the law. This is not the case for the General Secretariat of the Government.",
   "cit_politique_tr": "It may also differ for political reasons, in particular when the Senate considers that a decree adopted does not respect the legislature's intent, and therefore that the expected measure has not been taken.",
   "cit_differees_tr": "the Senate includes in its rate the measures expected for articles whose entry into force is deferred, unlike the Government.",
   "cit_1213_tr": "for the laws promulgated during the 2012-2013 parliamentary year, the implementation rate of laws stands at 90% (counting by number of laws) or about 64% (counting by number of measures), percentages calculated from the Senate's statistical database and which match exactly those calculated by the Government's departments",
-  "cit_802_arretes_tr": "Since 1 January 2024, the SGG has checked the publication of ministerial orders provided that they were expressly provided for by a legislative provision.",
+  "cit_802_arretes_tr": "Since 1 January 2024, the SGG has checked the publication of ministerial orders on condition that they were expressly provided for by a legislative provision.",
   "cit_802_differees_tr": "it was decided, for the 2024-2025 session, no longer to take into account measures deferred beyond 31 March 2026",
   "cit_802_appreciation_tr": "Despite the convergence of methods, some divergences remain between the Senate and the SGG as to the assessment of whether certain laws are effectively applied.",
   "cit_802_baisse_tr": "since 2018 the Senate has witnessed an overall and steady decline in the average implementation rate of the laws it adopts",
-  "cit_802_36_tr": "As at 31 March 2026, 36 laws (64%) adopted during the 2024-25 session out of 56 were fully applicable.",
+  "cit_802_36_tr": "As at 31 March 2026, 36 of the 56 laws adopted during the 2024-25 session (64%) were fully applicable.",
   "cit_802_detail_tr": "More precisely, 22 of them (39%) were directly applicable and 14 (25%) had received all the planned implementing measures.",
   "cit_802_22_tr": "More precisely, 22 of them (39%) were directly applicable",
   "cit_802_24_tr": "the number of laws promulgated during the 2024-2025 session stands at 56, of which 24 directly applicable",
   "cit_802_66_tr": "Overall implementation rate of laws 66% (+ 4 points)",
+  "cit_802_394_tr": "Number of implementing measures provided for 394 (- 233)",
   "cit_802_note_tr": "The data taken into account are those of the measures provided for by the legislative provisions, excluding optional measures and measures deferred beyond 31 March 2026.",
   "cit_2324_62_tr": "If measures whose deferred entry into force the legislature has authorised are excluded, this implementation rate stands at 62%",
   "cit_2020_62_tr": "The overall implementation rate of laws measured by the Senate this year is 62%",
@@ -1552,42 +2319,110 @@
   "cit_ce_reparation_tr": "the losses resulting from the delay in adopting, beyond a reasonable time, a decree necessary for the application of a law give rise to compensation",
   "cit_ce_nature_tr": "having regard to the nature of the measures to be taken",
   "cit_ce_exhaustif_tr": "article R. 1243-4 sets out exhaustively and precisely the content of the authorisation application file",
-  "cit_ce_pas_tenu_tr": "the minister responsible for health was not bound to adopt the order provided for by that article"
+  "cit_ce_pas_tenu_tr": "the minister responsible for health was not bound to adopt the order provided for by that article",
+  "cit_circ_6mois_tr": "are drawn up and published within six months following the publication of the law",
+  "cit_circ_differee_tr": "where the law does not provide for a deferred entry into force",
+  "cit_1213_brut_tr": "Raw rate (before adjustment) of implementation 56%",
+  "cit_1213_ajuste_tr": "After adjustment, the Senate's statistics fully match those of the General Secretariat of the Government",
+  "cit_1314_ajuste_tr": "The count by measure, after the appropriate adjustments, stands this year at around 55%",
+  "cit_1415_ajuste_tr": "The counts by measure, after the appropriate adjustments",
+  "cit_1516_brut_tr": "once refocused on implementing measures of a decree nature alone and after reintroducing the \"spontaneous decrees\" adopted by the Government, the APLEG rate also comes close to 78%",
+  "cit_1516_calendrier_tr": "regulatory measures published up to and including 31 March 2017",
+  "cit_1617_calendrier_tr": "promulgated between 1 October 2016 and 30 September 2017",
+  "cit_1617_arretes_tr": "the Senate's calculations include all regulatory instruments, including ministerial orders (arrêtés)",
+  "cit_delai_1719_tr": "This average time of 5 months and 20 days nevertheless remains longer than that of 2018-2019, when it stood at 5 months and 12 days, and above all that of 2017-2018, when it was 4 months and 11 days",
+  "cit_delai_1922_tr": "The average time taken to adopt regulatory implementing measures has improved for 2021-2022 compared with the two previous sessions. This average time stands at 5 months and 20 days, against 6 months and 9 days in 2020-2021 and 7 months and 1 day in 2019-2020",
+  "cit_delai_2223_tr": "The average time taken to adopt regulatory implementing measures stands for the 2022-2023 session at 5 months and 23 days",
+  "cit_delai_2324_tr": "The average time taken to adopt the regulatory implementing measures of laws has increased by more than two months, standing for the 2023-2024 session at 7 months and 24 days",
+  "cit_delai_2425_tr": "The overall average time taken to publish the regulatory implementing measures of laws has fallen by a little over a month, standing for the 2024-2025 session at 6 months and 21 days",
+  "cit_802_2025138_tr": "It is an important first step, but limited to patients suffering from ALS. As regards the other serious neuro-progressive diseases covered by the law, the provisions remain inapplicable pending a complete order, whose publication is expected in the course of 2026.",
+  "cit_802_2025138_arrete_tr": "Order of 5 February 2026 on the list of rapidly progressing pathologies causing severe and irreversible disabilities referred to in article L. 146-7-1 of the Social Action and Families Code",
+  "cit_ce_astreinte_2021_tr": "A penalty payment of 200 euros per day is imposed on the State if it is not shown that this decision has been executed within the time limit mentioned in article 2",
+  "cit_eventuelles_37_tr": "To this must also be added 37 optional measures, for which the adoption of an implementing measure is an option offered by the legislature and not an obligation."
  },
  "affichage_en": {
+  "sen_delai_1718": "4 months and 11 days",
+  "e4_moy_1718": "214",
+  "sen_delai_1819": "5 months and 12 days",
+  "e4_moy_1819": "293",
+  "sen_delai_1920": "7 months and 1 day",
+  "e4_moy_1920": "389",
+  "sen_delai_2021": "6 months and 9 days",
+  "e4_moy_2021": "320",
+  "sen_delai_2122": "5 months and 20 days",
+  "e4_moy_2122": "281",
+  "sen_delai_2223": "5 months and 23 days",
+  "e4_moy_2223": "319",
+  "sen_delai_2324": "7 months and 24 days",
+  "e4_moy_2324": "356",
+  "sen_delai_2425": "6 months and 21 days",
+  "e4_moy_2425": "256",
+  "e4_pct6_189": "35%",
+  "sen5_seg_debut": "2015-2016",
+  "sen5_seg_fin": "2023-2024",
+  "sen5_seg_debut_val": "71%",
+  "sen5_max": "78%",
+  "sen5_max_session": "2017-2018",
+  "s2526_N": "55",
+  "s2526_att": "33",
+  "s2526_mes": "642",
+  "s2526_mes_att": "437",
+  "s2526_mes_app": "167",
+  "s2526_moins6": "21",
+  "L_dir_vide": "137",
+  "L_dir_so": "seven",
+  "e4_d6": "1,619",
+  "e4_den": "4,952",
+  "e4_pct6": "33%",
+  "e4_pct12": "63%",
+  "e4_pct24": "83%",
+  "e4_med_j": "238",
+  "e4_n_delais": "4,400",
+  "e4_med_mois": "seven",
+  "e4_sous_moitie": "seven",
+  "e4_nsessions": "eight",
+  "e4_exc_session": "2017-2018",
+  "e4_exc_pct": "61%",
+  "e4_1718_pct": "61%",
+  "e4_2425_pct": "25%",
+  "e4_2425_d6": "101",
+  "e4_2425_den": "409",
+  "e4_prod_mesures": "14,569",
+  "e4_prod_pct": "30%",
+  "e4_prod_med": "8 months and 18 days",
   "com1": "Law",
   "com2": "Social Affairs",
   "com3": "Economic Affairs",
   "com4": "Finance",
-  "com1_n": "34",
+  "com1_n": "33",
   "com2_n": "33",
   "com3_n": "22",
   "com4_n": "16",
   "com_m": "Social Affairs",
-  "com_m_n": "198",
-  "nmes": "5,398",
-  "P": "4,378",
-  "A": "567",
-  "S": "448",
+  "com_m_n": "190",
+  "nmes": "5,403",
+  "P": "4,400",
+  "A": "547",
+  "S": "451",
   "U": "5",
-  "A_pct": "10.5",
+  "A_pct": "10.1",
   "A_1718": "18",
   "N_1718": "556",
-  "A_2425": "119",
-  "N_2425": "521",
-  "differ_A": "116",
+  "A_2425": "108",
+  "N_2425": "524",
+  "differ_A": "113",
   "differ_1819": "6",
   "differ_1920": "14",
   "differ_sans_date": "75",
-  "A_sans_date": "525",
-  "obs_acte": "95",
-  "obs_acte_2425": "91",
-  "obs_large": "98",
+  "A_sans_date": "508",
+  "obs_acte": "97",
+  "obs_acte_2425": "93",
+  "obs_large": "100",
   "obs_ecartes": "three",
-  "nS": "448",
+  "nS": "451",
   "tri_deja": "153",
-  "tri_base": "96",
-  "tri_acte": "95",
+  "tri_base": "97",
+  "tri_acte": "97",
   "tri_aucune": "41",
   "tri_event": "16",
   "tri_nonprise": "four",
@@ -1605,9 +2440,10 @@
   "s25_publie": "24",
   "s25_N": "56",
   "L_dir": "144",
-  "L_att": "130",
-  "L_tout": "124",
+  "L_att": "129",
+  "L_tout": "125",
   "L_se": "one",
+  "P_date": "247",
   "L_mes": "254",
   "L_att_pct_mes": "51%",
   "L_att_1718": "8",
@@ -1634,8 +2470,8 @@
   "s2324_hd": "62%",
   "s2324": "59%",
   "s2425": "66%",
-  "releve": "5 October 2026",
-  "releve_le": "5 October 2026 (barometer of the application of laws); Senate reports read on 6 and 12 October 2026; General Secretariat of the Government report at 30 June 2026, page read on 5 November 2026; Conseil d'État decisions read on 12 October and 6 November 2026",
+  "releve": "13 December 2026",
+  "releve_le": "13 December 2026 (barometer of the application of laws); Senate reports read on 6 and 12 October and 13 December 2026; General Secretariat of the Government report at 30 June 2026, page read on 5 November 2026; Conseil d'État decisions read on 12 October and 6 November 2026",
   "senat_1819": "72%",
   "sgg_1819": "82.4%",
   "cit_sgg_1718": "Au 31 mars 2019, ces 28 lois appelaient 461 mesures réglementaires d'application et nous en avons pris 393, soit un taux d'application de 85 %",
@@ -1656,12 +2492,29 @@
   "cit_802_22": "Plus précisément, 22 d'entre elles (soit 39 %) étaient d'application directe",
   "cit_802_24": "le nombre de lois promulguées lors de la session 2024-2025 s'établit à 56, dont 24 d'application directe",
   "cit_802_66": "Taux d'application global des lois 66 % (+ 4 points)",
+  "cit_802_394": "Nombre de mesures d'application prévues 394 (- 233)",
   "cit_802_note": "Les données prises en compte sont celles des mesures prévues, non éventuelles et non différées au-delà du 31 mars 2026, par les dispositions législatives.",
   "cit_2324_62": "Si l'on exclut les mesures dont le législateur a autorisé une entrée en vigueur différée, ce taux d'application s'élève à 62 %",
   "cit_2020_62": "Le taux global d'application des lois mesuré par le Sénat cette année est de 62 %",
   "cit_2021_60": "soit un taux inférieur à celui de l'année précédente (60 %)",
   "cit_2021_62": "En incluant les mesures d'application prises mais non prévues, ce taux est de 63 % (62 % pour l'année précédente)",
   "cit_six_mois": "cette année, pour la première fois, afin de ne mesurer le nombre de mesures réglementaires prises qu'à l'expiration du délai de six mois que s'impose à lui-même le Gouvernement, la période retenue comprend trois mois de moins pour les lois promulguées retenues et trois mois de plus pour les mesures réglementaires prises.",
+  "cit_1213_brut": "Taux brut (avant ajustement) de mise en application 56 %",
+  "cit_1213_ajuste": "Après ajustement, les statistiques du Sénat recoupent pleinement celles du Secrétariat général du Gouvernement",
+  "cit_1314_ajuste": "Le décompte par mesures, après les ajustements adéquats, tourne cette année aux alentours de 55 %",
+  "cit_1415_ajuste": "Les décomptes par mesures, après les ajustements adéquats",
+  "cit_1516_brut": "une fois recentré sur les seules mesures d'application de nature décrétale et après y avoir réintroduit les « décrets spontanés » pris par le Gouvernement, le taux APLEG avoisine lui aussi 78%",
+  "cit_1516_calendrier": "mesures réglementaires parues jusqu'au 31 mars 2017 inclus",
+  "cit_1617_calendrier": "promulguées entre le 1er octobre 2016 et le 30 septembre 2017",
+  "cit_1617_arretes": "les calculs du Sénat intègrent l'ensemble des textes réglementaires, y compris les arrêtés",
+  "cit_delai_1719": "Ce délai moyen de 5 mois et 20 jours reste cependant supérieur à celui de 2018-2019, où il s'établissait à 5 mois et 12 jours, et surtout à celui de 2017-2018, où il était de 4 mois et 11 jours",
+  "cit_delai_1922": "Le délai moyen de prise des mesures règlementaires d'application est en amélioration pour 2021-2022 par rapport aux deux sessions précédentes. Ce délai moyen s'établit à 5 mois et 20 jours, contre 6 mois et 9 jours en 2020-2021 et 7 mois et 1 jour en 2019-2020",
+  "cit_delai_2223": "Le délai moyen de prise des mesures règlementaires d'application s'établit pour la session 2022-2023 à 5 mois et 23 jours",
+  "cit_delai_2324": "Le délai moyen de prise des mesures règlementaires d'application des lois a augmenté de plus de deux mois, en s'établissant pour la session 2023-2024 à 7 mois et 24 jours",
+  "cit_delai_2425": "Le délai moyen global de publication des mesures réglementaires d'application des lois a diminué d'un peu plus d'un mois, en s'établissant pour la session 2024-2025 à 6 mois et 21 jours",
+  "cit_802_2025138_arrete": "Arrêté du 5 février 2026 relatif à la liste des pathologies d'évolution rapide et causant des handicaps sévères et irréversibles visée à l'article L. 146-7-1 du code de l'action sociale et des familles",
+  "cit_802_2025138": "Il constitue une première étape importante, mais limitée aux patients atteints de SLA. S'agissant des autres maladies neuro-évolutives graves visées par la loi, les dispositions restent inapplicables dans l'attente d'un arrêté complet, dont la publication est attendue courant 2026.",
+  "cit_eventuelles_37": "Il faut également y ajouter 37 mesures éventuelles, pour lesquelles l'adoption d'une mesure d'application est une faculté offerte par le législateur et non une obligation.",
   "cit_ce_principe": "L'exercice du pouvoir réglementaire comporte non seulement le droit mais aussi l'obligation de prendre dans un délai raisonnable les mesures qu'implique nécessairement l'application de la loi, hors le cas où le respect d'engagements internationaux de la France y ferait obstacle.",
   "cit_ce_arrete": "Lorsqu'un décret pris pour l'application d'une loi renvoie lui-même à un arrêté la détermination de certaines mesures nécessaires à cette application, cet arrêté doit également intervenir dans un délai raisonnable.",
   "cit_ce_precision": "ces dispositions ne sont pas suffisamment précises pour permettre leur entrée en vigueur en l'absence du décret d'application dont elles prévoient d'ailleurs l'intervention",
@@ -1670,9 +2523,12 @@
   "cit_ce_reparation": "les préjudices qui résultent du retard mis à prendre, au-delà d'un délai raisonnable, un décret nécessaire à l'application d'une loi ouvrent droit à réparation",
   "cit_ce_nature": "eu égard à la nature des mesures à prendre",
   "cit_ce_exhaustif": "l'article R. 1243-4 fixe de façon exhaustive et précise le contenu du dossier de demande d'autorisation",
-  "cit_ce_astreinte": "Une astreinte de deux cent euros par jour est prononcée à l'encontre de l'Etat",
+  "cit_ce_astreinte": "Une astreinte de deux cent [sic] euros par jour est prononcée à l'encontre de l'Etat",
   "cit_ce_loi2015": "loi n° 2015-1776 du 28 décembre 2015 relative à l'adaptation de la société au vieillissement",
   "cit_ce_pas_tenu": "le ministre chargé de la santé n'était pas tenu de prendre l'arrêté prévu par ce dernier article",
+  "cit_ce_astreinte_2021": "Une astreinte de 200 euros par jour est prononcée à l'encontre de l'Etat s'il n'est pas justifié de l'exécution de la présente décision dans le délai mentionné à l'article 2",
+  "cit_circ_6mois": "sont élaborées et publiées dans un délai de six mois suivant la publication de la loi",
+  "cit_circ_differee": "lorsque la loi ne prévoit pas une entrée en vigueur différée",
   "cit_cciv": "Toutefois, l'entrée en vigueur de celles de leurs dispositions dont l'exécution nécessite des mesures d'application est reportée à la date d'entrée en vigueur de ces mesures.",
   "cit_cciv_urg": "En cas d'urgence, entrent en vigueur dès leur publication les lois dont le décret de promulgation le prescrit",
   "cit_sgg16_def": "fait apparaître le taux d'application au 31 décembre 2025 des lois qui, parmi celles votées entre le 1er juillet 2022 et le 9 juin 2024, appellent des décrets d'application.",
@@ -1684,19 +2540,20 @@
   "cit_senat_1819_tr": "The overall implementation rate of laws calculated by the Senate is 72%",
   "cit_sgg_1819_tr": "the departments of the General Secretariat of the Government arrive for their part at an overall rate of 82.4%",
   "cit_diverge_tr": "The rate calculated by the Senate may differ from the one calculated by the Government for technical reasons, of two kinds.",
-  "cit_arretes_tr": "the Senate carries out a comprehensive check of the implementing measures of laws, including the ministerial orders (arrêtés) whose publication is provided for by the law. This is not the case of the General Secretariat of the Government.",
+  "cit_arretes_tr": "the Senate carries out a comprehensive check of the implementing measures of laws, including the ministerial orders (arrêtés) whose publication is provided for by the law. This is not the case for the General Secretariat of the Government.",
   "cit_politique_tr": "It may also differ for political reasons, in particular when the Senate considers that a decree adopted does not respect the legislature's intent, and therefore that the expected measure has not been taken.",
   "cit_differees_tr": "the Senate includes in its rate the measures expected for articles whose entry into force is deferred, unlike the Government.",
   "cit_1213_tr": "for the laws promulgated during the 2012-2013 parliamentary year, the implementation rate of laws stands at 90% (counting by number of laws) or about 64% (counting by number of measures), percentages calculated from the Senate's statistical database and which match exactly those calculated by the Government's departments",
-  "cit_802_arretes_tr": "Since 1 January 2024, the SGG has checked the publication of ministerial orders provided that they were expressly provided for by a legislative provision.",
+  "cit_802_arretes_tr": "Since 1 January 2024, the SGG has checked the publication of ministerial orders on condition that they were expressly provided for by a legislative provision.",
   "cit_802_differees_tr": "it was decided, for the 2024-2025 session, no longer to take into account measures deferred beyond 31 March 2026",
   "cit_802_appreciation_tr": "Despite the convergence of methods, some divergences remain between the Senate and the SGG as to the assessment of whether certain laws are effectively applied.",
   "cit_802_baisse_tr": "since 2018 the Senate has witnessed an overall and steady decline in the average implementation rate of the laws it adopts",
-  "cit_802_36_tr": "As at 31 March 2026, 36 laws (64%) adopted during the 2024-25 session out of 56 were fully applicable.",
+  "cit_802_36_tr": "As at 31 March 2026, 36 of the 56 laws adopted during the 2024-25 session (64%) were fully applicable.",
   "cit_802_detail_tr": "More precisely, 22 of them (39%) were directly applicable and 14 (25%) had received all the planned implementing measures.",
   "cit_802_22_tr": "More precisely, 22 of them (39%) were directly applicable",
   "cit_802_24_tr": "the number of laws promulgated during the 2024-2025 session stands at 56, of which 24 directly applicable",
   "cit_802_66_tr": "Overall implementation rate of laws 66% (+ 4 points)",
+  "cit_802_394_tr": "Number of implementing measures provided for 394 (- 233)",
   "cit_802_note_tr": "The data taken into account are those of the measures provided for by the legislative provisions, excluding optional measures and measures deferred beyond 31 March 2026.",
   "cit_2324_62_tr": "If measures whose deferred entry into force the legislature has authorised are excluded, this implementation rate stands at 62%",
   "cit_2020_62_tr": "The overall implementation rate of laws measured by the Senate this year is 62%",
@@ -1716,6 +2573,25 @@
   "cit_ce_nature_tr": "having regard to the nature of the measures to be taken",
   "cit_ce_exhaustif_tr": "article R. 1243-4 sets out exhaustively and precisely the content of the authorisation application file",
   "cit_ce_pas_tenu_tr": "the minister responsible for health was not bound to adopt the order provided for by that article",
+  "cit_circ_6mois_tr": "are drawn up and published within six months following the publication of the law",
+  "cit_circ_differee_tr": "where the law does not provide for a deferred entry into force",
+  "cit_1213_brut_tr": "Raw rate (before adjustment) of implementation 56%",
+  "cit_1213_ajuste_tr": "After adjustment, the Senate's statistics fully match those of the General Secretariat of the Government",
+  "cit_1314_ajuste_tr": "The count by measure, after the appropriate adjustments, stands this year at around 55%",
+  "cit_1415_ajuste_tr": "The counts by measure, after the appropriate adjustments",
+  "cit_1516_brut_tr": "once refocused on implementing measures of a decree nature alone and after reintroducing the \"spontaneous decrees\" adopted by the Government, the APLEG rate also comes close to 78%",
+  "cit_1516_calendrier_tr": "regulatory measures published up to and including 31 March 2017",
+  "cit_1617_calendrier_tr": "promulgated between 1 October 2016 and 30 September 2017",
+  "cit_1617_arretes_tr": "the Senate's calculations include all regulatory instruments, including ministerial orders (arrêtés)",
+  "cit_delai_1719_tr": "This average time of 5 months and 20 days nevertheless remains longer than that of 2018-2019, when it stood at 5 months and 12 days, and above all that of 2017-2018, when it was 4 months and 11 days",
+  "cit_delai_1922_tr": "The average time taken to adopt regulatory implementing measures has improved for 2021-2022 compared with the two previous sessions. This average time stands at 5 months and 20 days, against 6 months and 9 days in 2020-2021 and 7 months and 1 day in 2019-2020",
+  "cit_delai_2223_tr": "The average time taken to adopt regulatory implementing measures stands for the 2022-2023 session at 5 months and 23 days",
+  "cit_delai_2324_tr": "The average time taken to adopt the regulatory implementing measures of laws has increased by more than two months, standing for the 2023-2024 session at 7 months and 24 days",
+  "cit_delai_2425_tr": "The overall average time taken to publish the regulatory implementing measures of laws has fallen by a little over a month, standing for the 2024-2025 session at 6 months and 21 days",
+  "cit_802_2025138_tr": "It is an important first step, but limited to patients suffering from ALS. As regards the other serious neuro-progressive diseases covered by the law, the provisions remain inapplicable pending a complete order, whose publication is expected in the course of 2026.",
+  "cit_802_2025138_arrete_tr": "Order of 5 February 2026 on the list of rapidly progressing pathologies causing severe and irreversible disabilities referred to in article L. 146-7-1 of the Social Action and Families Code",
+  "cit_ce_astreinte_2021_tr": "A penalty payment of 200 euros per day is imposed on the State if it is not shown that this decision has been executed within the time limit mentioned in article 2",
+  "cit_eventuelles_37_tr": "To this must also be added 37 optional measures, for which the adoption of an implementing measure is an option offered by the legislature and not an obligation.",
   "cit_art10": "The President of the Republic shall promulgate Acts of Parliament within fifteen days following the final passage of an Act and its transmission to the Government.",
   "cit_art10_al2": "He may, before the expiry of this time limit, ask Parliament to reopen debate on the Act or any sections thereof. Such reopening of debate shall not be refused.",
   "cit_art61": "referral to the Constitutional Council shall suspend the time allotted for promulgation.",

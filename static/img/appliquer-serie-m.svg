@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 884" role="img" font-variant-numeric="tabular-nums" aria-labelledby="asm-t asm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<title id="asm-t">Le taux d'application des lois publié par le Sénat, 2002-2003 à 2024-2025</title><desc id="asm-d">Points par session, regroupés en six segments séparés par des ruptures de définition : 2002-2003 : 9,7 % (segment 1); 2003-2004 : 14,4 % (segment 1); 2004-2005 : 16,4 % (segment 1); 2005-2006 : 30 % (segment 1); 2006-2007 : 32,1 % (segment 1); 2007-2008 : 24,6 % (segment 1); 2008-2009 : 27 % (segment 1); 2010-2011 : 64 % (segment 2); 2011-2012 : 66 % (segment 3); 2012-2013 : 64 % (segment 4); 2013-2014 : 55 % (segment 4); 2014-2015 : 62 % (segment 4); 2015-2016 : 71 % (segment 4); 2016-2017 : 73 % (segment 4); 2017-2018 : 78 % (segment 5); 2018-2019 : 72 % (segment 5); 2019-2020 : 62 % (segment 5); 2020-2021 : 57 % (segment 5); 2021-2022 : 65 % (segment 5); 2022-2023 : 64 % (segment 5); 2023-2024 : 59 % (segment 5); 2024-2025 : 66 % (segment 6). Pour 2019-2020, le rapport suivant écrit 60 % (cercle vide). Les valeurs, leur document et leur définition sont dans le tableau sous la figure.</desc>
-<rect width="300" height="884" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 901" role="img" font-variant-numeric="tabular-nums" aria-labelledby="asm-t asm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="asm-t">Le taux d'application des lois publié par le Sénat, 2002-2003 à 2024-2025</title><desc id="asm-d">Points par session, regroupés en six segments séparés par des ruptures de définition : 2002-2003 : 9,7 % (segment 1) ; 2003-2004 : 14,4 % (segment 1) ; 2004-2005 : 16,4 % (segment 1) ; 2005-2006 : 30 % (segment 1) ; 2006-2007 : 32,1 % (segment 1) ; 2007-2008 : 24,6 % (segment 1) ; 2008-2009 : 27 % (segment 1) ; 2010-2011 : 64 % (segment 2) ; 2011-2012 : 66 % (segment 3) ; 2012-2013 : 64 % (segment 4) ; 2013-2014 : 55 % (segment 4) ; 2014-2015 : 62 % (segment 4) ; 2015-2016 : 71 % (segment 5) ; 2016-2017 : 73 % (segment 5) ; 2017-2018 : 78 % (segment 5) ; 2018-2019 : 72 % (segment 5) ; 2019-2020 : 62 % (segment 5) ; 2020-2021 : 57 % (segment 5) ; 2021-2022 : 65 % (segment 5) ; 2022-2023 : 64 % (segment 5) ; 2023-2024 : 59 % (segment 5) ; 2024-2025 : 66 % (segment 6). Pour 2019-2020, le rapport suivant écrit 60 % (cercle vide). Les valeurs, leur document et leur définition sont dans le tableau sous la figure.</desc>
+<rect width="300" height="901" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Le taux d'application des lois</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">publié par le Sénat, 2002-2003</text>
 <text x="0" y="64" font-size="17" font-weight="600" fill="#0A0A0E">à 2024-2025</text>
@@ -65,6 +65,8 @@
 <line x1="84" y1="406.5" x2="214" y2="406.5" stroke="#e1e0d9"/>
 <circle cx="164.6" cy="406.5" r="4" fill="#184f95"/>
 <text x="224" y="411" font-size="13.5" font-weight="600" fill="#52514e">62 %</text>
+<rect x="0" y="416" width="300" height="190" fill="#f3f2ee"/>
+<text x="298" y="430" font-size="13.5" fill="#6f6c66" text-anchor="end">5</text>
 <text x="2" y="430" font-size="13.5" fill="#0A0A0E">2015-2016</text>
 <line x1="84" y1="425.5" x2="214" y2="425.5" stroke="#e1e0d9"/>
 <circle cx="176.3" cy="425.5" r="4" fill="#184f95"/>
@@ -73,8 +75,6 @@
 <line x1="84" y1="444.5" x2="214" y2="444.5" stroke="#e1e0d9"/>
 <circle cx="178.9" cy="444.5" r="4" fill="#184f95"/>
 <text x="224" y="449" font-size="13.5" font-weight="600" fill="#52514e">73 %</text>
-<rect x="0" y="454" width="300" height="152" fill="#f3f2ee"/>
-<text x="298" y="468" font-size="13.5" fill="#6f6c66" text-anchor="end">5</text>
 <text x="2" y="468" font-size="13.5" fill="#0A0A0E">2017-2018</text>
 <line x1="84" y1="463.5" x2="214" y2="463.5" stroke="#e1e0d9"/>
 <circle cx="185.4" cy="463.5" r="4" fill="#184f95"/>
@@ -122,7 +122,8 @@
 <text class="pied-note" x="0" y="785.0" font-size="13.5" fill="#52514e">une session et une rupture de</text>
 <text class="pied-note" x="0" y="802.0" font-size="13.5" fill="#52514e">définition sont deux faits distincts.</text>
 <text class="pied-note" x="0" y="819.0" font-size="13.5" fill="#52514e">2009-2010 non représentée : date</text>
-<text class="pied-note" x="0" y="836.0" font-size="13.5" fill="#52514e">d'arrêté du taux non établie.</text>
-<text class="pied-licence" x="0" y="857.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="874.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+<text class="pied-note" x="0" y="836.0" font-size="13.5" fill="#52514e">d'arrêt des comptes du taux non</text>
+<text class="pied-note" x="0" y="853.0" font-size="13.5" fill="#52514e">établie.</text>
+<text class="pied-licence" x="0" y="874.0" font-size="13.5" fill="#6f6c66">Compilation Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="891.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>
