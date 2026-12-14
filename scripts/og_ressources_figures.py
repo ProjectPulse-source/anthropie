@@ -161,6 +161,13 @@ def eventail(s, cibles, lam=0.55, ouverture=1.15):
     return out
 
 
+def dans_cadre(x, texte, t, g, W=720):
+    """Centre d'un libellé centré, décalé juste assez pour rester à G.MARGE_CADRE des bords de l'image (14/12/2026 : le
+    dernier âge du Registre et la graduation « 40 ans » finissaient à 7 et 8,5 unités du bord)."""
+    m, w = G.MARGE_CADRE, G.largeur(texte, "inter", t, g)
+    return min(max(x, m + w / 2), W - m - w / 2)
+
+
 def departs_etages(s, cibles, r, pas=10.7, lam=0.85):
     """Flèches parties d'un même nœud vers une colonne de cibles : chaque courbe part à l'horizontale, comme le dessin
     d'origine, mais de son propre point du bord du nœud (rayon r), étagé de `pas` en hauteur dans l'ordre des cibles ;
@@ -342,8 +349,11 @@ def points(L, tel, carte):
         xm = x0 + (larg - 1) * pas / 2
         d.texte(xm, haut - 14, str(len(js)), "inter", t, 700, LIB, "middle", etiquette=f"compte {age}")
         if not tel:
-            d.texte(xm, base + 14 + t, f"{M['age']} {age}", "inter", t, 600, GENRE, "middle", etiquette=f"age {age}")
-            d.texte(xm, base + 42 + t, debut[age], "inter", 22, 600, LIB, "middle", etiquette=f"debut {age}")
+            lib_age = f"{M['age']} {age}"
+            d.texte(dans_cadre(xm, lib_age, t, 600), base + 14 + t, lib_age, "inter", t, 600, GENRE, "middle",
+                    etiquette=f"age {age}")
+            d.texte(dans_cadre(xm, debut[age], 22, 600), base + 42 + t, debut[age], "inter", 22, 600, LIB, "middle",
+                    etiquette=f"debut {age}")
     if tel:  # téléphone et carte : le total d'abord (arbitrage définitif), puis la part reliée au livre
         d.texte(24, 44, f"{n} {M['jalons']}", "inter", 40, 700, BLEU, etiquette="total")
         d.el.append(f'<circle cx="34" cy="{300 - 11:.1f}" r="{r + 3}" fill="{BLEU}"/>')
@@ -607,7 +617,7 @@ def frise(L, tel, carte):
         d.el.append(f'<line x1="{x0}" y1="{yax}" x2="{x1}" y2="{yax}" stroke="{PALE}" stroke-width="2"/>')
         for v, lib in FD.TICKS_M:
             d.el.append(f'<line x1="{X(v):.1f}" y1="{yax - 6}" x2="{X(v):.1f}" y2="{yax + 6}" stroke="{PALE}" stroke-width="2"/>')
-            d.texte(X(v), yax + 30, lib, "inter", 22, 500, GENRE, "middle", etiquette=f"tick {lib}")
+            d.texte(dans_cadre(X(v), lib, 22, 500), yax + 30, lib, "inter", 22, 500, GENRE, "middle", etiquette=f"tick {lib}")
         for i, (nom, _) in enumerate(fam):
             y = 24 + i * 40
             d.el.append(f'<line x1="{x0}" y1="{y}" x2="{x1}" y2="{y}" stroke="{SEG}" stroke-width="1.2"/>')
@@ -644,12 +654,19 @@ def grille(L, tel, carte):
             noeud(d, x, y - 11, "case", r=11, nom=f"case {i}")
             d.texte(x + 26, y, auteur, "inter", 32, 600, LIB, etiquette=f"auteur {i}")
     else:
-        xs = [390, 522, 654]
+        # en-têtes alignés sur la fin des lignes (690 : la marge de 30 du texte de gauche), 16 d'écart, chacun centré sur
+        # sa colonne de cases ; jusqu'au 14/12/2026, colonnes fixes et « Introuvable » à 8 unités du bord de l'image
+        xs, droite = [], 690.0
+        for c in reversed(cols):
+            w = G.largeur(c, "inter", 22, 600)
+            xs.insert(0, droite - w / 2)
+            droite -= w + 16
         for x, c in zip(xs, cols):
             d.texte(x, 30, c, "inter", 22, 600, GENRE, "middle", etiquette=f"col {c}")
+        x1 = min(350.0, xs[0] - 30)
         for i, (auteur, incipit) in enumerate(rangs):
             y = 70 + i * 52
-            d.el.append(f'<line x1="350" y1="{y}" x2="690" y2="{y}" stroke="{SEG}" stroke-width="1.2"/>')
+            d.el.append(f'<line x1="{x1:.1f}" y1="{y}" x2="690" y2="{y}" stroke="{SEG}" stroke-width="1.2"/>')
             d.texte(30, y - 2, auteur, "inter", 23, 700, LIB, etiquette=f"auteur {i}")
             d.texte(30, y + 22, G.typo(incipit), "newsreader", 22, 400, ACC, italique=True, etiquette=f"incipit {i}")
             for x in xs:

@@ -106,11 +106,16 @@ def mots(texte: str) -> list[str]:
 
 def couper(texte: str, nom: str, taille: int, graisse: int, max_l: float) -> list[str]:
     """Coupe équilibrée : le moins de lignes possible, puis l'écart le plus faible entre la plus longue et la plus
-    courte (une coupe au plus long laissait « misère » seul sur sa ligne). Un mot plus large que max_l reste entier :
-    le contrôle de cadre le voit."""
+    courte (une coupe au plus long laissait « misère » seul sur sa ligne). Un mot plus large que max_l se coupe à son
+    trait d'union s'il en a un ; sinon il reste entier, et le contrôle de cadre le voit."""
     w = []
-    for m in mots(texte):  # un groupe soudé plus large que la colonne se recoupe en mots
-        w += m.split(SOUDURE) if largeur(m.replace(SOUDURE, " "), nom, taille, graisse) > max_l else [m]
+    for m in mots(texte):  # un groupe soudé plus large que la colonne se recoupe en mots ; un mot plus large que la
+        for x in (m.split(SOUDURE) if largeur(m.replace(SOUDURE, " "), nom, taille, graisse) > max_l else [m]):  # colonne,
+            if "-" in x.strip("-") and largeur(x, nom, taille, graisse) > max_l:  # à son propre trait d'union, sans en
+                bouts = x.split("-")  # ajouter (« Proto- / cuneiform » : 3,8 unités du bord de l'image, 14/12/2026)
+                w += [b + "-" for b in bouts[:-1]] + [bouts[-1]]
+            else:
+                w.append(x)
     L = lambda i, j: largeur(" ".join(w[i:j]).replace(SOUDURE, " "), nom, taille, graisse)
     n = len(w)
     best: dict = {n: (0, 0.0, [])}  # i -> (lignes, coût, coupes)
@@ -151,13 +156,26 @@ ECART_NOEUD, ECART_BRANCHES, ECART_TEXTE, R_BRANCHES = 11.0, 7.0, 8.0, 36.0
 # Entre deux blocs de libellés d'une même colonne, au moins AIR_LIBELLES du corps du libellé : sans cela, l'œil ne voit
 # pas où finit un libellé (« Au nom / du peuple / Foucault / Thatcher », « Pouvoir » au téléphone, contrôle du 14/12/2026).
 AIR_LIBELLES = 0.35
+# Un texte reste à MARGE_CADRE au moins des bords gauche et droit de l'image (4,6 px au téléphone le plus étroit) : le
+# contrôle ne regardait que le bord lui-même, et un mot plus large que sa colonne venait le toucher (« Proto-cuneiform »
+# à 3,8 unités du bord de la vignette téléphone anglaise, « Academic indexing » à 13 px de celui de la carte anglaise).
+MARGE_CADRE = 12.0
 # Exceptions déclarées à cette règle, une par figure, avec leur motif ; jamais une tolérance générale. Annoncée à chaque
 # passage ; signalée « à retirer » le jour où la figure tient sans elle.
-TOLERANCES_AIR = {
+TOLERANCES_AIR = {  # plancher abaissé (part du corps), le meilleur que la figure tienne ; motif ci-dessous
+    ("le-pouvoir-de-machiavel-a-foucault", "telephone"): 0.10,
+    ("comment-lecriture-a-transforme-la-pensee|en", "telephone"): 0.15,
+}
+MOTIFS_TOLERANCES_AIR = {
     ("le-pouvoir-de-machiavel-a-foucault", "telephone"):
         "vignette d'index au téléphone, format fixe 720 x 378 avec la bande des blocs ; quatre repères par côté en 32 px "
         "(12 px à 277 px, le minimum) ; aucune disposition ne sépare « Au nom / du peuple », « Foucault », « Thatcher » "
-        "et « L'attraction / et les / conditions » sans couper le texte ; la figure de la page prend 340 de haut (14/12/2026)",
+        "et « L'attraction / et les / conditions » sans couper le texte : 0,15 corps ne tient dans aucune disposition, 0,10 "
+        "tient ; la figure de la page prend 340 de haut (14/12/2026)",
+    ("comment-lecriture-a-transforme-la-pensee|en", "telephone"):
+        "vignette d'index au téléphone, même format fixe ; « Proto-cuneiform » touchait presque le bord de l'image "
+        "(3,8 unités) : coupé à son trait d'union pour rester à MARGE_CADRE, il ajoute une ligne à la colonne gauche ; "
+        "0,20 corps ne tient dans aucune disposition, 0,15 tient (14/12/2026)",
 }
 
 
@@ -189,7 +207,7 @@ class Dessin:
         yield from self.fautes
         B = self.boites
         for i, a in enumerate(B):
-            if a[1] < 0 or a[2] < 0 or a[3] > W or a[4] > H:
+            if a[1] < MARGE_CADRE or a[2] < 0 or a[3] > W - MARGE_CADRE or a[4] > H:  # à MARGE_CADRE des bords latéraux
                 yield f"hors cadre : {a[0]!r}"
             for b in B[i + 1:]:
                 if a[1] < b[3] and b[1] < a[3] and a[2] < b[4] and b[2] < a[4]:
@@ -448,9 +466,12 @@ def chercher(dessiner, W, H) -> tuple[Dessin, list[str]]:
 
 
 def svg_page(d: Dessin, W, H, version: str, famille: str = "escale-constellation") -> str:
-    """SVG en ligne de la page : fond de la feuille, largeur de la colonne, polices de la page ; deux versions (bureau,
-    téléphone) dans le même document."""
-    return (f'<svg class="{famille}__{version}" viewBox="0 0 {W} {H}" focusable="false">' + DEFS + "".join(d.el) + "</svg>")
+    """SVG en ligne de la page : largeur de la colonne, polices de la page ; deux versions (bureau, téléphone) dans le même
+    document. Fond blanc opaque (règle du site du 11/11/2026, « toute figure a un fond blanc opaque », et direction
+    « Constellation », « fond blanc pur ») : sans lui, les traits du motif de la page (background-anthropie) croisaient
+    nœuds et branches, sur ordinateur (correction du 14/12/2026)."""
+    return (f'<svg class="{famille}__{version}" viewBox="0 0 {W} {H}" focusable="false">' + DEFS
+            + f'<rect width="{W}" height="{H}" fill="#FFFFFF"/>' + "".join(d.el) + "</svg>")
 
 
 def svg(d: Dessin, W, H, cadre=False) -> str:
@@ -933,7 +954,7 @@ def dessin_idees(idee: dict, blocs, courant, telephone=False, page=False) -> tup
     if exception and not err:
         print(f"  exception sans objet, à retirer de TOLERANCES_AIR : {idee['page']}, vignette téléphone")
     elif exception:  # exception déclarée : seule la règle d'air entre libellés est levée, toutes les autres tiennent
-        d, err = chercher(lambda d, reg, reduc: dessiner(d, reg, reduc, air=0.0), 720, 378)
+        d, err = chercher(lambda d, reg, reduc: dessiner(d, reg, reduc, air=exception), 720, 378)
         print(f"  exception déclarée (TOLERANCES_AIR) : {idee['page']}, vignette téléphone, libellés serrés")
     return d, err
 

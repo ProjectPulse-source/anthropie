@@ -932,6 +932,22 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-14 (soir) — Cartes conceptuelles : restes tranchés (fond, bord de l'image, exceptions bornées)
+
+- Vérifié que la règle vaut pour les figures à venir : toute constellation et tout schéma passent par l'un des deux
+  générateurs, dont le contrôle refuse d'écrire une figure en défaut ; leurs témoins s'exécutent à chaque commit (porte
+  des outils, crochet pre-commit : elle a refusé un commit de `og_ressources_figures.py` le 11/12) ; aucun autre schéma
+  à nœuds sur le site (les SVG de `static/img` sont des graphiques de données, sous `check-figures`). 250 escales du
+  livre : 0 image en défaut.
+- Tranchés, sans décision nouvelle de l'auteur : fond blanc opaque des figures en ligne (règle du 11/11/2026 et
+  direction « Constellation ») ; texte à 12 unités au moins des bords latéraux (`MARGE_CADRE`), d'où la coupe à son
+  trait d'union d'un mot trop large (« Proto- / cuneiform ») et trois figures de pages de texte rentrées (grille de
+  littérature recentrée, dernier âge du Registre, graduation « 40 ans ») ; exceptions bornées au meilleur écart tenable
+  (« Pouvoir », 0,10 corps ; « L'écriture » en anglais, 0,15) ; écart de 2 px à la sortie de l'anneau au téléphone le
+  plus étroit, gardé (seul remède : faire partir les branches du bord de l'anneau, ce qui change l'identité).
+- Contrôles : constellations 0 défaut sur 65 (mesure indépendante), `check-all --ci`, build, rendu, dates, liens,
+  balisage à 0.
+
 ### 2026-12-14 — Correction graphique des cartes conceptuelles : arcs, nœuds, branches, libellés
 
 - Défaut signalé par l'auteur sur `/comment-lecriture-a-transforme-la-pensee/` : l'arc vers « Sūtra du Diamant »

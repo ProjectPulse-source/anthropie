@@ -975,9 +975,16 @@ son équilibre visuel et de sa lisibilité aux différentes résolutions. » Ce 
   texte, nœud ou bord ; arc à moins de 8 unités d'un texte (constellations) ; **arc qui frôle un nœud qui n'est pas le
   sien** (11 unités au moins) ; **branches d'un même nœud confondues** (7 unités au moins à 36 de son centre) ;
   **blocs de libellés d'une colonne serrés** (moins de 0,35 corps entre deux blocs : on ne voit plus où finit un
-  libellé). La figure de page au téléphone prend 340 ou 380 de haut si rien ne tient en 300 (« Pouvoir »). Exception
-  déclarée, nominative et motivée, annoncée à chaque passage : `TOLERANCES_AIR` (vignette téléphone de « Pouvoir »,
-  format fixe). Témoins : `--temoin` des deux générateurs.
+  libellé) ; **texte à moins de 12 unités d'un bord latéral de l'image** (`MARGE_CADRE` : un mot plus large que sa
+  colonne venait toucher le bord ; il se coupe désormais à son propre trait d'union, « Proto- / cuneiform », et un
+  libellé centré d'extrémité se rentre de quelques unités, `dans_cadre`). La figure de page au téléphone prend 340 ou
+  380 de haut si rien ne tient en 300 (« Pouvoir »). Exceptions déclarées, nominatives, bornées au meilleur écart
+  tenable et motivées, annoncées à chaque passage : `TOLERANCES_AIR` (vignettes d'index au téléphone, format fixe, de
+  « Pouvoir », 0,10 corps, et de « L'écriture » en anglais, 0,15). Témoins : `--temoin` des deux générateurs, exécutés à
+  chaque commit par la porte des outils (crochet pre-commit, `porte_outils.py`).
+- **Fond blanc opaque aussi pour les figures en ligne** (règle du 11/11/2026, direction « Constellation » : « fond blanc
+  pur ») : la constellation dans la page était transparente, et les traits du motif de fond (`background-anthropie`,
+  au-delà de 768 px) croisaient ses nœuds ; `svg_page` pose désormais le rectangle blanc.
 - **Une exclusion dans un contrôle se limite à l'objet propre.** Le contrôle d'origine écartait tous les nœuds pour ne pas
   compter celui où l'arc aboutit : il ne pouvait pas voir un arc traverser le nœud d'un autre. Cas fondateur : sur
   « L'écriture », l'arc du Sūtra du Diamant traversait le nœud de Platon ; la mesure du 14/12/2026 en a trouvé la classe
