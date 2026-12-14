@@ -15,7 +15,30 @@
     "metadonnees": "https://data.dares.travail-emploi.gouv.fr/api/explore/v2.1/catalog/datasets/dares_defm_stock_france_cvs_trim",
     "mise_a_jour": "2026-10-28"
    },
-   "releve_fige": "2026-11-05 (scripts/sources_mesurer/SHA256SUMS)"
+   "releve_fige": "2026-11-05 (scripts/sources_mesurer/SHA256SUMS)",
+   "pieces": {
+    "asp_delibere_2026-07-02.pdf": {
+     "sha256": "9c405289a57239a4057c8ae915810a14a634dc8b157d6d83a925fa4ad312a2d7",
+     "titre": "Autorité de la statistique publique, Délibéré sur les statistiques du marché du travail, 2 juillet 2026",
+     "url": "https://www.autorite-statistique-publique.fr/wp-content/uploads/2026/07/Delibere-Statistiques-marche-du-travail_2juillet2026.pdf",
+     "statut": "fichier du producteur ; lu par WebFetch le 13/12/2026 (le site refuse un client en ligne de commande)",
+     "fichier": "scripts/sources_mesurer/asp_delibere_2026-07-02.pdf"
+    },
+    "dares_indicateurs_47_2026-10.pdf": {
+     "sha256": "b923f51a4737707dc40723c6d90923077f487bb69910194d9eab64316d27361a",
+     "titre": "Dares Indicateurs n° 47, « Les inscrits à France Travail au 3e trimestre 2026 », octobre 2026",
+     "url": "https://statistiques.francetravail.org/stmt/Handlers/HTFile.ashx?MZD=rW03n6k27DCG2u1p7k5Qyg%3d%3d",
+     "statut": "fichier de la publication (signée Dares et France Travail), servi par statistiques.francetravail.org, site du coproducteur ; le site de la Dares oppose une protection anti-robot, non contournée ; lu le 13/12/2026",
+     "fichier": "scripts/sources_mesurer/dares_indicateurs_47_2026-10.pdf"
+    },
+    "cnis_2008_rapport_emploi_chomage_precarite.pdf": {
+     "sha256": "5cd5d11dd910383f4c2dee3537d0b2c5cfc4d213f0a4aa96165a884d65fa5a7e",
+     "titre": "Conseil national de l'information statistique, Emploi, chômage, précarité. Mieux mesurer pour mieux débattre et mieux agir, rapport du groupe de travail présidé par Jean-Baptiste de Foucauld, juin 2008",
+     "url": "https://solidarites.gouv.fr/sites/solidarite/files/2023-07/CDC_Rapport-textedefmel.pdf",
+     "statut": "fichier du rapport (version sous embargo jusqu'au 11/06/2008), servi par le site du ministère, non par le Cnis ; lu par WebFetch le 13/12/2026 (page de défi opposée à un script, non contournée)",
+     "fichier": "scripts/sources_mesurer/cnis_2008_rapport_emploi_chomage_precarite.pdf"
+    }
+   }
   },
   "definitions": {
    "chomeur_bit": "« une personne âgée de 15 ans ou plus sans emploi, disponible pour en occuper un dans les quinze jours et qui a activement cherché un emploi dans le mois précédent (ou en a trouvé un qui commence dans moins de trois mois) » (Insee, ECRT 2026, dossier 1)",
@@ -62,12 +85,18 @@
    {
     "date": "2025-06",
     "objet": "décret relatif aux sanctions",
-    "touche": "radiations (Dares, Insee)"
+    "touche": "radiations (Dares, Insee) : sorties des catégories A, B, C à la suite d'une radiation, 45 000 en moyenne au 1er trimestre 2025, 4 300 au 3e trimestre 2026 (Dares Indicateurs n° 47)"
+   },
+   {
+    "date": "2025",
+    "objet": "actualisation hybride : publics de la loi sans droit à une indemnisation du chômage par France Travail et accompagnés par un autre organisme, inscrits mais non comptés en fin de mois s'ils ne s'actualisent pas",
+    "touche": "catégories A à E en fin de mois : environ 522 000 personnes au 3e trimestre 2026, pour l'essentiel en A, B, C (Dares Indicateurs n° 47)"
    }
   ]
  },
  "gardes": [
-  "M0 : 11 fichiers lus, empreintes conformes au releve fige",
+  "M0 : 14 fichiers lus, empreintes conformes au releve fige",
+  "M10 : 3 pieces du producteur, empreintes egales a celles relevees le 13/12/2026",
   "M1 : figure 2, moyenne 2024, champ « France hors Mayotte, personnes âgées de 15 à 64 ans, vivant dans un logement ordinaire. »",
   "M2 : effectifs additifs a l'arrondi publie pres",
   "M3 : recoupement partiel (commun 1427, BIT hors A 863, A hors BIT 1466 milliers)",
@@ -76,7 +105,9 @@
   "M6 : series Dares A (1996-T1-2026-T3) et A hors RSA (2018-T1-2026-T3)",
   "M9 : les deux series montent au 1er trimestre 2025 et reculent au 2e (A +261200 / -167700 ; hors RSA +100300 / -74500)",
   "M8 : serie longue 2012-2025 ; ecarts 2012, 2019, 2020, 2021, 2024 et variations 2025 egaux au texte de l'Insee",
-  "M7 : 26 citations et 5 preuves retrouvees mot pour mot ; 3 nombres lus dans les sources ; traductions controlees",
+  "M7 : 34 citations et 10 preuves retrouvees mot pour mot ; 17 nombres lus dans les sources ; traductions controlees",
+  "M11 : series corrigees du decret sanctions inferieures aux publiees (Insee 2.8 < 8.4 ; Dares 0.6 < 2.1) ; radiations 45000 -> 4300",
+  "M12 : Dares Indicateurs n° 47 = CSV de la Dares au 2026-T3 (categorie A 3353400 ; +2.1 % sur un an recalcule)",
   "parite : 6 versions telephone conformes a leur figure detaillee"
  ],
  "calcul": {
@@ -371,6 +402,58 @@
    "2025": 0.9
   }
  },
+ "tableaux": {
+  "sanctions": {
+   "titre": "La catégorie A, série publiée et série sur champ réduit corrigée des seuls effets du décret « sanctions »",
+   "entetes": [
+    "",
+    "Série publiée",
+    "Série corrigée, champ réduit",
+    "Source"
+   ],
+   "lignes": [
+    [
+     "Moyenne 2025, évolution sur un an (Insee)",
+     "+8,4 %",
+     "+2,8 %",
+     "Insee, Emploi, chômage, revenus du travail, édition 2026, Vue d'ensemble ; série corrigée constituée par la Dares et France Travail, catégorie A hors nouveaux publics"
+    ],
+    [
+     "3e trimestre 2026, évolution sur un an (Dares)",
+     "+2,1 %",
+     "+0,6 %",
+     "Dares, Indicateurs n° 47, octobre 2026 ; série corrigée : inscrits hors bénéficiaires du RSA"
+    ]
+   ],
+   "reserve": "Série corrigée des effets du décret relatif aux sanctions, seul correctif que nomment l'Insee et la Dares ; elle n'est corrigée ni du formulaire de fin 2024, ni de l'inscription d'office. Son champ écarte les nouveaux publics selon l'Insee, qui donne son chiffre au conditionnel, les bénéficiaires du RSA selon la Dares ; les deux lignes n'ont ni la même période ni le même champ. Dans chaque ligne, l'écart entre les deux séries mêle le champ et la correction : il ne mesure pas l'effet du décret."
+  }
+ },
+ "tableaux_en": {
+  "sanctions": {
+   "titre": "Category A: published series and reduced-scope series adjusted for the effects of the sanctions decree only",
+   "entetes": [
+    "",
+    "Published series",
+    "Adjusted series, reduced scope",
+    "Source"
+   ],
+   "lignes": [
+    [
+     "2025 average, change over one year (Insee)",
+     "+8.4%",
+     "+2.8%",
+     "Insee, Emploi, chômage, revenus du travail, 2026 edition, overview; adjusted series compiled by the Dares and France Travail, category A excluding the new groups"
+    ],
+    [
+     "Third quarter of 2026, change over one year (Dares)",
+     "+2.1%",
+     "+0.6%",
+     "Dares, Indicateurs No. 47, October 2026; adjusted series: registrants excluding RSA recipients"
+    ]
+   ],
+   "reserve": "Series adjusted for the effects of the decree on sanctions, the only adjustment that Insee and the Dares name; it is adjusted neither for the late-2024 form nor for automatic registration. Its scope excludes the new groups according to Insee, RSA recipients according to the Dares; the two rows cover neither the same period nor the same scope. Insee gives its figure in the conditional. In each row, the gap between the two series mixes scope and adjustment: it does not measure the effect of the decree."
+  }
+ },
  "affichage": {
   "commun": "1,43 million",
   "bit_seul": "863 000",
@@ -408,10 +491,32 @@
   "dares_a_t2_2025": "−167 700",
   "dares_hors_t1_2025": "+100 300",
   "dares_hors_t2_2025": "−74 500",
+  "asp26_cat_g": "630 000",
+  "asp26_fin_transition": "fin de 2027",
+  "asp24_retro_an": "2028",
+  "ve_a_pub_2025": "+8,4 %",
+  "ve_a_corr_2025": "+2,8 %",
+  "di47_pub_1an": "+2,1 %",
+  "di47_corr_1an": "+0,6 %",
+  "di47_corr_1an_n": "15 000",
+  "di47_radiations_avant": "45 000",
+  "di47_radiations_apres": "4 300",
+  "di47_hybride": "522 000",
+  "cnis_date": "juin 2008",
+  "tab_sanctions_titre": "La catégorie A, série publiée et série sur champ réduit corrigée des seuls effets du décret « sanctions »",
+  "tab_sanctions_col_pub": "Série publiée",
+  "tab_sanctions_col_corr": "Série corrigée, champ réduit",
+  "tab_sanctions_col_src": "Source",
+  "tab_sanctions_l1": "Moyenne 2025, évolution sur un an (Insee)",
+  "tab_sanctions_l2": "3e trimestre 2026, évolution sur un an (Dares)",
+  "tab_sanctions_src1": "Insee, Emploi, chômage, revenus du travail, édition 2026, Vue d'ensemble ; série corrigée constituée par la Dares et France Travail, catégorie A hors nouveaux publics",
+  "tab_sanctions_src2": "Dares, Indicateurs n° 47, octobre 2026 ; série corrigée : inscrits hors bénéficiaires du RSA",
+  "tab_sanctions_reserve": "Série corrigée des effets du décret relatif aux sanctions, seul correctif que nomment l'Insee et la Dares ; elle n'est corrigée ni du formulaire de fin 2024, ni de l'inscription d'office. Son champ écarte les nouveaux publics selon l'Insee, qui donne son chiffre au conditionnel, les bénéficiaires du RSA selon la Dares ; les deux lignes n'ont ni la même période ni le même champ. Dans chaque ligne, l'écart entre les deux séries mêle le champ et la correction : il ne mesure pas l'effet du décret.",
   "chomeur_bit": "une personne âgée de 15 ans ou plus sans emploi, disponible pour en occuper un dans les quinze jours et qui a activement cherché un emploi dans le mois précédent (ou en a trouvé un qui commence dans moins de trois mois)",
   "categorie_a": "les personnes sans activité au cours du mois et tenues de rechercher un emploi",
   "cit_dares_ssm": "service statistique ministériel en charge du marché du travail",
   "cit_alea": "l’aléa associé à des données d’enquête",
+  "cit_alea_recul": "dans une moindre mesure, à l’effet “avec ou sans recul” des données de France Travail",
   "cit_insee_titre": "l’écart s’est réduit entre 2021 et 2024 mais demeure élevé",
   "cit_divergent": "les deux indicateurs divergent de nouveau",
   "cit_2019": "des mesures susceptibles d’affecter le comportement d’inscription à France Travail indépendamment de la situation sur le marché du travail",
@@ -434,7 +539,21 @@
   "cit_asp_suspend": "la labellisation de ces séries pour la période restant à courir entre le 1er janvier 2025 et le 20 mai 2026",
   "cit_asp_attente": "dans l’attente d’être à même d’envisager un processus de labellisation des nouvelles séries, lorsque le régime pérenne sera atteint",
   "cit_dares_label": "a suspendu, à partir du 1er janvier 2025, la labellisation des séries statistiques sur les demandeurs d'emploi produites par France Travail et la Dares",
-  "releve_le": "05/11/2026 (séries Dares mises à jour le 28/10/2026, jusqu'au 3e trimestre 2026 ; Insee, édition du 02/07/2026 et Informations rapides n° 270 du 10/11/2026, lues le 17/11/2026)"
+  "cit_asp26_complexite": "l’analyse et l’interprétation de ces statistiques restent extrêmement complexes, et que cette complexité n’est pas en voie de résorption",
+  "cit_asp26_labellisation": "avec l’objectif de pouvoir revenir, en temps voulu, à un processus de labellisation des séries statistiques de demandeurs d’emploi",
+  "cit_asp26_series_corrigees": "corrigées des effets des changements de réglementation intervenus en 2024-2025 s’agissant des sanctions et des modalités d’actualisation",
+  "cit_asp24_retropolation": "celle s’ouvrant en 2028 où, une fois le régime pérenne atteint, la rétropolation des séries intégrant les demandeurs d’emploi et les jeunes des missions locales pourra être entreprise",
+  "cit_ve_sanctions": "deux séries complémentaires corrigées des effets du décret relatif aux sanctions sur le champ des catégories A et A, B, C hors nouveaux publics",
+  "cit_di47_sousestime": "Cela induit une sous-estimation par les séries complémentaires des évolutions en tendance",
+  "cit_cnis_reference": "faire du chômage au sens du BIT, calculé à partir de l’enquête Emploi, l’indicateur de référence de l’évolution conjoncturelle du chômage",
+  "cit_asp26_complexite_tr": "the analysis and interpretation of these statistics remain extremely complex, and that this complexity is not on the way to being resolved",
+  "cit_asp26_labellisation_tr": "with the aim of being able to return, in due course, to a labelling process for the statistical series on jobseekers",
+  "cit_asp26_series_corrigees_tr": "adjusted for the effects of the regulatory changes made in 2024-2025 regarding sanctions and the arrangements for updating",
+  "cit_asp24_retropolation_tr": "the period opening in 2028 in which, once the permanent regime has been reached, the back-calculation of the series including the jobseekers and the young people of the missions locales may be undertaken",
+  "cit_ve_sanctions_tr": "two complementary series adjusted for the effects of the decree on sanctions, covering categories A and A, B, C excluding the new groups",
+  "cit_di47_sousestime_tr": "This leads the complementary series to underestimate trend changes",
+  "cit_cnis_reference_tr": "make ILO unemployment, calculated from the Labour Force Survey, the reference indicator of cyclical changes in unemployment",
+  "releve_le": "05/11/2026 (séries Dares mises à jour le 28/10/2026, jusqu'au 3e trimestre 2026 ; Insee, édition du 02/07/2026 et Informations rapides n° 270 du 10/11/2026, lues le 17/11/2026 ; délibéré de l'Autorité de la statistique publique du 02/07/2026, Dares Indicateurs n° 47 d'octobre 2026 et rapport du Cnis de juin 2008, lus le 13/12/2026)"
  },
  "affichage_en": {
   "commun": "1.43 million",
@@ -473,23 +592,45 @@
   "dares_a_t2_2025": "−167,700",
   "dares_hors_t1_2025": "+100,300",
   "dares_hors_t2_2025": "−74,500",
+  "asp26_cat_g": "630,000",
+  "asp26_fin_transition": "end-2027",
+  "asp24_retro_an": "2028",
+  "ve_a_pub_2025": "+8.4%",
+  "ve_a_corr_2025": "+2.8%",
+  "di47_pub_1an": "+2.1%",
+  "di47_corr_1an": "+0.6%",
+  "di47_corr_1an_n": "15,000",
+  "di47_radiations_avant": "45,000",
+  "di47_radiations_apres": "4,300",
+  "di47_hybride": "522,000",
+  "cnis_date": "June 2008",
+  "tab_sanctions_titre": "Category A: published series and reduced-scope series adjusted for the effects of the sanctions decree only",
+  "tab_sanctions_col_pub": "Published series",
+  "tab_sanctions_col_corr": "Adjusted series, reduced scope",
+  "tab_sanctions_col_src": "Source",
+  "tab_sanctions_l1": "2025 average, change over one year (Insee)",
+  "tab_sanctions_l2": "Third quarter of 2026, change over one year (Dares)",
+  "tab_sanctions_src1": "Insee, Emploi, chômage, revenus du travail, 2026 edition, overview; adjusted series compiled by the Dares and France Travail, category A excluding the new groups",
+  "tab_sanctions_src2": "Dares, Indicateurs No. 47, October 2026; adjusted series: registrants excluding RSA recipients",
+  "tab_sanctions_reserve": "Series adjusted for the effects of the decree on sanctions, the only adjustment that Insee and the Dares name; it is adjusted neither for the late-2024 form nor for automatic registration. Its scope excludes the new groups according to Insee, RSA recipients according to the Dares; the two rows cover neither the same period nor the same scope. Insee gives its figure in the conditional. In each row, the gap between the two series mixes scope and adjustment: it does not measure the effect of the decree.",
   "chomeur_bit": "a person aged 15 or over without a job, available to take one within fifteen days and who has actively looked for a job in the previous month (or has found one starting within three months)",
   "categorie_a": "people who did no work during the month and are required to look for work",
   "cit_dares_ssm": "the ministerial statistical service responsible for the labour market",
   "cit_alea": "the random error associated with survey data",
+  "cit_alea_recul": "to a lesser extent, to the ‘with or without hindsight’ effect of France Travail data",
   "cit_insee_titre": "the gap narrowed between 2021 and 2024 but remains large",
   "cit_divergent": "the two indicators diverge again",
   "cit_2019": "measures likely to affect registration behaviour with France Travail regardless of the situation on the labour market",
   "cit_2021": "back-cast weights were used to correct as far as possible for the impact of these changes",
   "cit_2022": "a lasting downward impact on the number of registrants in category A",
-  "cit_2024": "between October and November 2024, a change in the monthly updating form led to an increase in the number of jobseekers in category A",
+  "cit_2024": "between October and November 2024, a change in the updating form led to an increase in the number of jobseekers in category A",
   "cit_ir192": "the two target groups of the full employment act account for nearly half of the rise in the unemployment rate since end-2024 (+0.44 points out of +0.98 points in total)",
   "cit_ir192_prudence": "these contributions should however be treated with caution, because of survey error and the small share of the populations concerned",
   "cit_ir192_reserve": "these are moreover accounting contributions, which do not make it possible to distinguish the effects of the full employment act from the cyclical effects affecting these groups",
   "cit_ir270": "after seven quarters of implementation of the full employment act, the two target groups of this act account for less than half of the rise in the overall unemployment rate since end-2024 (+0.35 points out of +0.84 points in total)",
   "cit_ir270_prudence": "these contributions should however be treated with caution, because of survey error and the small share of the populations concerned",
   "cit_ir270_reserve": "these are moreover accounting contributions, which do not make it possible to distinguish the effects of the act from the cyclical effects affecting these groups",
-  "cit_unedic": "this law would explain nearly half of the rise in the unemployment rate since end-2024",
+  "cit_unedic": "this law is said to explain nearly half of the rise in the unemployment rate since end-2024",
   "cit_ve_titre": "In 2025, the full employment act has relatively limited effects on labour market indicators in the ILO sense",
   "cit_ve_contrib": "a small upward contribution of RSA recipients to the activity and unemployment rates",
   "cit_ve_recherche": "RSA recipients look for work more often",
@@ -499,6 +640,20 @@
   "cit_asp_suspend": "the label of these series for the period remaining between 1 January 2025 and 20 May 2026",
   "cit_asp_attente": "until it is in a position to consider a labelling process for the new series, once the permanent regime has been reached",
   "cit_dares_label": "suspended, from 1 January 2025, the label of the statistical series on jobseekers produced by France Travail and the Dares",
-  "releve_le": "2026-11-05 (Dares series updated on 2026-10-28, up to the third quarter of 2026; Insee, edition of 2 July 2026 and Informations rapides No. 270 of 10 November 2026, read on 17 November 2026)"
+  "cit_asp26_complexite": "l’analyse et l’interprétation de ces statistiques restent extrêmement complexes, et que cette complexité n’est pas en voie de résorption",
+  "cit_asp26_labellisation": "avec l’objectif de pouvoir revenir, en temps voulu, à un processus de labellisation des séries statistiques de demandeurs d’emploi",
+  "cit_asp26_series_corrigees": "corrigées des effets des changements de réglementation intervenus en 2024-2025 s’agissant des sanctions et des modalités d’actualisation",
+  "cit_asp24_retropolation": "celle s’ouvrant en 2028 où, une fois le régime pérenne atteint, la rétropolation des séries intégrant les demandeurs d’emploi et les jeunes des missions locales pourra être entreprise",
+  "cit_ve_sanctions": "deux séries complémentaires corrigées des effets du décret relatif aux sanctions sur le champ des catégories A et A, B, C hors nouveaux publics",
+  "cit_di47_sousestime": "Cela induit une sous-estimation par les séries complémentaires des évolutions en tendance",
+  "cit_cnis_reference": "faire du chômage au sens du BIT, calculé à partir de l’enquête Emploi, l’indicateur de référence de l’évolution conjoncturelle du chômage",
+  "cit_asp26_complexite_tr": "the analysis and interpretation of these statistics remain extremely complex, and that this complexity is not on the way to being resolved",
+  "cit_asp26_labellisation_tr": "with the aim of being able to return, in due course, to a labelling process for the statistical series on jobseekers",
+  "cit_asp26_series_corrigees_tr": "adjusted for the effects of the regulatory changes made in 2024-2025 regarding sanctions and the arrangements for updating",
+  "cit_asp24_retropolation_tr": "the period opening in 2028 in which, once the permanent regime has been reached, the back-calculation of the series including the jobseekers and the young people of the missions locales may be undertaken",
+  "cit_ve_sanctions_tr": "two complementary series adjusted for the effects of the decree on sanctions, covering categories A and A, B, C excluding the new groups",
+  "cit_di47_sousestime_tr": "This leads the complementary series to underestimate trend changes",
+  "cit_cnis_reference_tr": "make ILO unemployment, calculated from the Labour Force Survey, the reference indicator of cyclical changes in unemployment",
+  "releve_le": "2026-11-05 (Dares series updated on 2026-10-28, up to the third quarter of 2026; Insee, edition of 2 July 2026 and Informations rapides No. 270 of 10 November 2026, read on 17 November 2026; decision of the French Official Statistics Authority of 2 July 2026, Dares Indicateurs No. 47 of October 2026 and Cnis report of June 2008, read on 13 December 2026)"
  }
 }

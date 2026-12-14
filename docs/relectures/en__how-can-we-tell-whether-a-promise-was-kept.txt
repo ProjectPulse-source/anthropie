@@ -1,23 +1,27 @@
-# relu le 2026-11-30 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte f21cac85823b2d91 (384 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte 406c7dad063feb06 (463 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How can we tell whether a promise was kept?
+By Stéphane Lalut, economist and independent researcher.
 Two accurate figures can tell two different stories.
-In 2024, according to Insee, only 49% of category A registrants at France Travail are unemployed in the sense of the International Labour Organization (ILO).
+In 2024, according to Insee, the French statistics institute, only 49% of registrants at France Travail, the public employment service, in category A (no work during the month and required to look for work) are unemployed in the sense of the International Labour Organization (ILO).
 Most of the others are without a job too.
-And the rule for counting registrants changed in 2022, at the end of 2024 and in 2025, sometimes downwards, sometimes upwards.
-To judge a promise on unemployment, four questions: by which indicator, since when, has the rule stayed the same, what share can be attributed.
-Page updated 24 November 2026
+And the rule for counting registrants changed in 2022, at the end of 2024 and in 2025, pushing the count sometimes down, sometimes up: no registrant series consistent over the whole five-year term is announced for the 2027 election.
+The National Council for Statistical Information (Cnis) proposed as early as 2008 to make ILO unemployment, which Insee measures through a survey, the reference indicator of cyclical changes in unemployment; even so, what is observed must be distinguished from what public action has produced.
+Page updated 14 December 2026
 Presidential promises
 ↓ Charts, data and citations to reuseReuse this page
+Which figure will say, in 2027, whether unemployment has fallen?
 When a candidate promises to “bring unemployment down”, we think we know what we will look at five years later: the unemployment figure.
-In France there are at least two, published by different institutions under two definitions, and they do not count quite the same people.
-This page puts to them the four questions that the book asks of any promise of results — by which indicator, since when, has the rule stayed the same, what share can be attributed — and answers each one with the data published by Insee, the French statistics institute, and the Dares.
+In France there are at least two, published by different institutions under two definitions, and they count only partly the same people.
+This page puts to them the four questions that the book asks of any promise of results, and answers each one with the data published by Insee, the French statistics institute, and by the Dares, the labour ministry’s statistical service.
 French texts are quoted in our translation.
+The French Official Statistics Authority, which certifies the quality of public statistics, noted that the back-calculation of the registrant series (rebuilding them for past years on the scope widened by the full employment act) could be undertaken from 2028, once the permanent regime has been reached, at the end of that act’s build-up period, that is, after the 2027 election.
+Direct links: two measures, two populations · the rules that changed · contribution and effect · the four questions
 By which indicator?
 Two measures, two populations
 The first indicator is unemployment in the sense of the International Labour Organization (ILO), measured each quarter by Insee from the Labour Force Survey.
 According to Insee, an unemployed person is “a person aged 15 or over without a job, available to take one within fifteen days and who has actively looked for a job in the previous month (or has found one starting within three months)”.
-The second is the number of registrants in category A at France Travail, the public employment service, taken from its register: category A groups, according to Insee, “people who did no work during the month and are required to look for work”.
+The second is the number of registrants in category A at France Travail, the public employment service, taken from its register: category A covers, according to Insee, “people who did no work during the month and are required to look for work”.
 A survey measures a situation; a register records a step taken (or, since 2025, an automatic registration) and an administrative category, which depend on the registration rules.
 One can actively look for a job without being registered, and be registered without meeting the ILO criteria.
 To measure this gap, Insee, the Dares and France Travail matched the two sources from 2016 to 2024; the figure gives the 2024 average:
@@ -32,7 +36,7 @@ The other 1.23 million are without a job.
 Among them, 727,000 are in the “halo around unemployment”: they want to work, but are not available within two weeks or have not searched actively in the month.
 The remaining 503,000 are inactive, outside that halo.
 These counts are a survey estimate, whose margin is not published
-The matching rests on the respondents of the Labour Force Survey, and Insee attributes to “the random error associated with survey data” the difference between the number of registrants it finds this way and the published number.
+The matching rests on the respondents of the Labour Force Survey, and Insee attributes the difference between the number of registrants it finds this way and the published number to “the random error associated with survey data” and, “to a lesser extent, to the ‘with or without hindsight’ effect of France Travail data”, depending on whether these data take into account information on a given month that becomes known late.
 The thousands shown restate the estimate; they do not give its precision.
 And the people unemployed in the ILO sense who are not registered in category A?
 There are 863,000 of them.
@@ -41,7 +45,7 @@ Since when?
 The starting point changes the reading
 Judging a promise means comparing two dates.
 Over the long run, the two measures published by Insee, as annual averages, do not follow the same path:
-ILO unemployed and category A registrants at France Travail, annual averages published by Insee, 2012-2025, France excluding Mayotte, aged 15-64.
+ILO unemployed and category A registrants at France Travail, annual averages published by Insee, 2012-2025, France excluding Mayotte, aged 15-64 (living in ordinary households, for the Labour Force Survey).
 Markers: rule changes documented by Insee and the Dares.
 DownloadCiteData
 The gap between category A registrants and the ILO unemployed went from 0.3 million in 2012 to 1.5 million in 2020.
@@ -66,24 +70,24 @@ Gap between category A registrants and the ILO unemployed (annual average)
 Annual averages published by Insee (Emploi, chômage, revenus du travail, 2026 edition, dossier 1, figure 1).
 These movements do not stem from the labour market alone: Insee links part of them to registration rules, marked on the figure.
 The 2021 redesign of the survey, also marked, is a separate case: Insee corrected its effect on the series as far as possible with back-cast weights.
-To judge a promise, the starting date is set before looking at the data, never afterwards; that is why the figure cuts out no term of office.
+To judge a promise, one sets the starting date before looking at the data, never afterwards; that is why the figure marks no presidential term.
 Has the rule stayed the same?
 Changes in opposite directions
 No, and not only in 2025.
 For registrants, the counting rule has changed several times since 2022.
-The register is kept by France Travail; the series are produced with the Dares, “the ministerial statistical service responsible for the labour market” according to Insee (that of the labour ministry), which itself dates these breaks, and quantifies several of them, in its publications.
+The register is kept by France Travail; the series are produced with the Dares, “the ministerial statistical service responsible for the labour market” according to Insee (that of the labour ministry); the Dares itself dates these breaks, and quantifies several of them, in its publications.
 Here are the main ones, with their effect on category A as the source describes it:
 Date
 What changes
 Effect on category A, according to the source
 2022
-New monthly updating form, which records hours worked better
+New monthly updating form (the declaration in which registrants report their activity each month), which records hours worked better
 Down: about 105,000 registrants, mostly reclassified into categories B and C (Dares)
 October-November 2024
-Form changed again
+Form changed again, allowing new registrants to be classified in category A even if they worked at the start of the month before registering (Insee)
 Up: about 36,000 registrants (Dares and France Travail)
 January 2025
-Automatic registration of the groups covered by the full employment act (applicants for and recipients of the RSA minimum income, young people followed by the missions locales, disabled people)
+Automatic registration of the groups covered by the full employment act (applicants for and recipients of the RSA minimum income, young people followed by the missions locales (local youth employment services), disabled people)
 Up: the 2025 rise partly results from it (Insee)
 January-March 2025
 Automatic updating of new registrants without entitlement to a France Travail allowance
@@ -93,9 +97,12 @@ Automatic updating restricted to first-time registrations
 Down in the second quarter (Dares)
 June 2025
 New sanctions regime
-Fewer removals from the register (Dares, Insee)
+Fewer removals (removals from the list of registrants): 4,300 exits for removal (categories A, B, C) on average in the third quarter of 2026, against 45,000 on average in the first quarter of 2025 (Dares)
+Since 2025
+“Hybrid” updating: the groups covered by the law without a right to benefits, followed by a body other than France Travail, remain registered without updating
+Not counted at the end of the month in categories A to E when they do not update: about 522,000 people on average in the third quarter of 2026, mostly falling within categories A, B, C (Dares)
 The updating form, by which registrants declare their activity each month, is France Travail’s, according to Insee.
-The Labour Code now leaves the arrangements for this periodic renewal to a joint order of the ministers responsible for employment and solidarity (art.
+The Labour Code now leaves the arrangements for this periodic renewal (the updating) to a joint order of the ministers responsible for employment and solidarity (art.
 L5411-2; in 2022 and 2024, to an order of the minister responsible for employment alone); the documents read do not say who decided the changes to the form in 2022 and 2024.
 Automatic registration comes from the full employment act of 18 December 2023, passed by Parliament.
 On the survey side, the ILO unemployment series was rebuilt after the redesign of the Labour Force Survey in 2021.
@@ -104,21 +111,20 @@ What the sources say, date by date
 The unemployment insurance reform, implemented between November 2019 and December 2021, includes, according to Insee, “measures likely to affect registration behaviour with France Travail regardless of the situation on the labour market”.
 2021.
 The Labour Force Survey is redesigned; for ILO status, “back-cast weights were used to correct as far as possible for the impact of these changes” (Insee).
-The ILO unemployment series is therefore rebuilt as well.
 2022.
-A new monthly updating form, which records hours worked better, has, according to the Dares, “a lasting downward impact on the number of registrants in category A”: it estimates it at about 105,000 fewer registrants in category A between January and November 2022, mostly reclassified into categories B and C.
+A new monthly updating form, which records hours worked better, has, according to the Dares, “a lasting downward impact on the number of registrants in category A”: the Dares puts it at about 105,000 fewer registrants in category A between January and November 2022, mostly reclassified into categories B and C.
 October-November 2024.
-The form changes again, this time upwards: “between October and November 2024, a change in the monthly updating form led to an increase in the number of jobseekers in category A”, by about 36,000 people at national level in the fourth quarter of 2024 (Dares and France Travail, quarterly publication reproduced by the regional labour directorate of Normandy, the Dreets).
+The form changes again, this time with an upward effect: “between October and November 2024, a change in the updating form led to an increase in the number of jobseekers in category A”, by about 36,000 people at national level in the fourth quarter of 2024 (Dares and France Travail, quarterly publication reproduced by the regional labour directorate of Normandy, the Dreets).
 January 2025.
 The full employment act of 18 December 2023 provides for automatic registration.
-According to the Dares, applicants for and recipients of the RSA (minimum income), young people followed by local youth employment services (missions locales) in a youth commitment contract (CEJ) or a contractual support pathway towards employment and autonomy (Pacea), and disabled people followed by Cap emploi, the specialised support network, are now registered systematically; for people already on the RSA, their direction to a support track is gradual.
-Two new categories, F and G, take in people directed to a social pathway and RSA applicants and recipients awaiting orientation.
+According to the Dares, applicants for and recipients of the RSA (minimum income), young people followed by local youth employment services (missions locales) in a youth commitment contract (CEJ) or a contractual support pathway towards employment and autonomy (Pacea), and disabled people followed by Cap emploi, the specialised support network, are now registered systematically; for people already on the RSA, their referral to one of the support tracks, according to their situation, is gradual.
+Two new categories, F and G, take in respectively people referred to a social pathway (rather than to vocational or socio-vocational support) and RSA applicants and recipients awaiting referral.
 January to April 2025.
-From January to March, new registrants without benefit entitlement are updated automatically, and therefore counted in category A until they sign their commitment contract; the rule is restricted in April to first-time registrations.
+From January to March, new registrants without benefit entitlement are updated automatically, and therefore counted in category A until they sign their commitment contract with the body responsible for their support; the rule is restricted in April to first-time registrations.
 In March, an incident wrongly counts 36,000 people in category A, reclassified into category G in April (Dares).
 Since June 2025.
 A decree changes the sanctions regime: a “suspension-remobilisation” now precedes any removal from the register, which reduces the number of removals (Dares, Insee).
-The Dares also publishes a series of category A registrants excluding RSA recipients and young people in programmes (as it defines them, young people on a youth commitment contract, a contractual support pathway towards employment and autonomy known as Pacea, or France Travail’s individualised support for young people known as AIJ), available since 2018.
+The Dares also publishes a series, going back to 2018, of category A registrants excluding RSA recipients and young people in programmes (as it defines them, young people on a youth commitment contract, a contractual support pathway towards employment and autonomy known as Pacea, or France Travail’s individualised support for young people known as AIJ).
 It thus neutralises part of the population changes linked to the law, but neither all the groups concerned (people followed by Cap emploi, for instance, remain in it) nor the changes to the updating rules, nor the new sanctions regime.
 Category A registrants at France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted, with and without RSA recipients and young people in programmes.
 Latest point: third quarter of 2026.
@@ -129,11 +135,34 @@ In the first quarter of 2025, it jumps (+100,300, against +261,200 for the publi
 In the second, it falls back (−74,500, against −167,700).
 These movements are affected by the automatic updating from January to March 2025, which applied to all new registrants without entitlement to a France Travail allowance and whose effect on category A the Dares documents.
 They show that the series excluding RSA recipients and young people in programmes does not escape this break, without allowing its whole movement to be attributed to that mechanism alone.
-And the starting point of the comparison, the fourth quarter of 2024, already carries the form changed in October-November 2024.
+And the starting point of the comparison that follows, the fourth quarter of 2024, already carries the form changed in October-November 2024.
 What share of the rise observed in 2025 comes from that late-2024 form?
 The sources used do not allow it to be isolated: Insee does not provide a breakdown of the gap between the two measures for 2025, and the detailed matching covers 2024.
 Over the whole period, between the fourth quarter of 2024 and the third quarter of 2026, published category A has 224,400 more registrants.
 The series excluding RSA recipients and young people in programmes has 64,200 more.
+The Dares warns that its complementary series (those that exclude the main new groups, such as the series excluding RSA recipients and young people in programmes) underestimate the trend: “This leads the complementary series to underestimate trend changes”.
+Series adjusted for the effects of the sanctions decree alone, on a narrower scope.
+Insee cites “two complementary series adjusted for the effects of the decree on sanctions, covering categories A and A, B, C excluding the new groups”, compiled by the Dares and France Travail.
+Excluding the new groups and adjusted for the effects of that decree alone, category A would change by +2.8% on average in 2025, against +8.4% for the published series, according to Insee.
+According to the Dares, the series excluding RSA recipients adjusted for the same decree changes, in the third quarter of 2026, by +0.6% over one year (+15,000 registrants), against +2.1% for published category A.
+Category A: published series and reduced-scope series adjusted for the effects of the sanctions decree only
+Published series
+Adjusted series, reduced scope
+Source
+2025 average, change over one year (Insee)
++8.4%
++2.8%
+Insee, Emploi, chômage, revenus du travail, 2026 edition, overview; adjusted series compiled by the Dares and France Travail, category A excluding the new groups
+Third quarter of 2026, change over one year (Dares)
++2.1%
++0.6%
+Dares, Indicateurs No.
+47, October 2026; adjusted series: registrants excluding RSA recipients
+Series adjusted for the effects of the decree on sanctions, the only adjustment that Insee and the Dares name; it is adjusted neither for the late-2024 form nor for automatic registration.
+Its scope excludes the new groups according to Insee, RSA recipients according to the Dares; the two rows cover neither the same period nor the same scope.
+Insee gives its figure in the conditional.
+In each row, the gap between the two series mixes scope and adjustment: it does not measure the effect of the decree.
+The French Official Statistics Authority, for its part, describes series “adjusted for the effects of the regulatory changes made in 2024-2025 regarding sanctions and the arrangements for updating”: the publications read do not say which of the two descriptions applies to the figures above.
 The levels of the two series
 Fourth quarter of 2024
 Latest point (third quarter of 2026)
@@ -147,60 +176,96 @@ Excluding RSA recipients and young people in programmes
 2.44 million
 64,200 more
 The cross-tabulation is a 2024 annual average for people aged 15-64 living in ordinary households; the Dares series are averages, over each quarter, of the registrants counted at the end of each month, on a different scope.
-The two series describe two different populations: their gap is not the effect of the reform, and a small gap would not prove a small effect.
-Neither is an intact witness of what would have happened without the law.
+The two series describe two different populations: their gap is not the effect of the full employment act, and a small gap would not prove a small effect.
+Neither is an uncontaminated benchmark of what would have happened without the law.
 These series have not carried a statistical quality label since 1 January 2025.
 On 14 November 2024, the French Official Statistics Authority (Autorité de la statistique publique), which certifies the quality of public statistics, suspended their label for the time it still had to run.
 Its reason: the 2025 changes affect both the number of registrants and their categories, “which will make the previously labelled statistical series on jobseekers difficult to interpret”.
-It asks the Dares and France Travail for clear and educational communication to avoid misinterpretations; its decision does not call the published figures into question; it also wishes the relevance of the distinction between categories B and C to be examined.
+It asks the Dares and France Travail for clear and educational communication to avoid misinterpretations, and wishes the relevance of the distinction between categories B and C to be examined; its decision does not call the published figures into question.
+On 2 July 2026, halfway through a transition period planned to run until end-2027, the Authority found that “the analysis and interpretation of these statistics remain extremely complex, and that this complexity is not on the way to being resolved”, with category G still counting more than 630,000 people at the end of the second quarter of 2026.
 The Authority’s decision, in quotations
 The label of the registrant series “had been renewed and extended on 21 May 2021 for a period of five years”.
 The decision of 14 November 2024 is to suspend “the label of these series for the period remaining between 1 January 2025 and 20 May 2026”.
-The Authority also asks for published monitoring of reclassifications between categories, and has since kept to regular monitoring, “until it is in a position to consider a labelling process for the new series, once the permanent regime has been reached”, and after an opinion of the Label Committee.
-On 28 October 2026, the Dares metadata still state that the Authority “suspended, from 1 January 2025, the label of the statistical series on jobseekers produced by France Travail and the Dares”.
+The Authority also asks for reclassifications between categories to be published regularly, and monitors the system regularly, together with the National Council for Statistical Information (Cnis), “until it is in a position to consider a labelling process for the new series, once the permanent regime has been reached”; that labelling process also requires the prior opinion of the Label Committee.
+It distinguishes the build-up period, until the end of 2027, from “the period opening in 2028 in which, once the permanent regime has been reached, the back-calculation of the series including the jobseekers and the young people of the missions locales may be undertaken”.
+On 2 July 2026, it was continuing this monitoring “with the aim of being able to return, in due course, to a labelling process for the statistical series on jobseekers”.
+As of 28 October 2026, the Dares metadata still state that the Authority “suspended, from 1 January 2025, the label of the statistical series on jobseekers produced by France Travail and the Dares”.
 The stated reason concerns the stability and interpretation of the series while the law is being phased in.
 What share can be attributed?
 Contribution, effect, and what the sources say
-On the ILO measure, Insee quantifies the share of the groups targeted by the law in the rise in unemployment: “after seven quarters of implementation of the full employment act, the two target groups of this act account for less than half of the rise in the overall unemployment rate since end-2024 (+0.35 points out of +0.84 points in total)” (Informations rapides No.
+On the ILO measure, Insee quantifies the share of the groups targeted by the law in the rise in unemployment, as far as the survey can identify them (people living in a household where someone receives the RSA, young people aged 15 to 29 registered with France Travail): “after seven quarters of implementation of the full employment act, the two target groups of this act account for less than half of the rise in the overall unemployment rate since end-2024 (+0.35 points out of +0.84 points in total)” (Informations rapides No.
 270, 10 November 2026).
 Insee attaches two caveats to this figure: “these contributions should however be treated with caution, because of survey error and the small share of the populations concerned”, and “these are moreover accounting contributions, which do not make it possible to distinguish the effects of the act from the cyclical effects affecting these groups”.
 Three months earlier, it wrote that “the two target groups of the full employment act account for nearly half of the rise in the unemployment rate since end-2024 (+0.44 points out of +0.98 points in total)” (No.
 192, 7 August 2026).
-These figures cover France including Mayotte, whereas the cross-tabulation and the Dares series cover France excluding Mayotte.
+These figures cover France including Mayotte, whereas the cross-tabulation and the Dares series exclude Mayotte.
 An accounting contribution is neither an effect of the law nor proof that there was no effect.
 It says what share of the rise is found among these groups; it does not say what caused it, nor what unemployment would have been without the law.
 In its review of 2025, Insee devotes a box to the law, headed “In 2025, the full employment act has relatively limited effects on labour market indicators in the ILO sense”.
 The heading speaks of effects; the figures presented are accounting contributions and changes in rates, not effects estimated against a scenario without the law.
 What the Insee box says
-In this box (Emploi, chômage, revenus du travail, 2026 edition, overview, box 5), Insee describes a mechanism: “RSA recipients look for work more often”; this more frequent search is, according to Insee, an essential component of the rise in their activity rate, and that rise, together with the fall in their employment rate, has as its corollary the rise in their unemployment rate.
+In this box (Emploi, chômage, revenus du travail, 2026 edition, overview, box 5), Insee describes a mechanism: “RSA recipients look for work more often”; this more frequent search is, according to Insee, an essential component of the rise in their activity rate (the share of people in work or unemployed), and that rise, together with the fall in their employment rate (the share of people in work), has as its corollary the rise in their unemployment rate.
 It reports “a small upward contribution of RSA recipients to the activity and unemployment rates”, and recalls the limits of any survey-based measure: “sampling error, which causes some variability, and the difficulty of identifying the groups concerned precisely”.
-Unédic, the joint body that runs unemployment insurance, repeats Insee’s August figure, writing that “this law would explain nearly half of the rise in the unemployment rate since end-2024”, while quoting its caveats: the verb “explain” lends the contribution an explanatory power that the measurement does not establish.
+Unédic, the joint body that runs unemployment insurance, repeats Insee’s August figure, writing that “this law is said to explain nearly half of the rise in the unemployment rate since end-2024”, while quoting Insee’s caveats: the verb “explain” lends the contribution an explanatory power that the measurement does not establish.
 Neither Insee nor Unédic measures what unemployment would have been without the law; saying so either way requires an evaluation that these publications do not yet contain.
+Tested against the research literature: the same gap elsewhere, and what pledge studies count
+What we observe.
+Two measures of unemployment in France, their overlap in 2024 and the rule changes to the register since 2022.
+The page does not measure the effect of any policy.
+What other studies add.
+The gap between register and survey is not peculiar to France.
+In Germany, in 2003-2004, the statistical office and the employment agency found, in a pilot survey in which registration was reported by the respondents, with no matching against the register, 2.5 million people in both measures, 1.3 million ILO unemployed who did not report being registered and 1.9 million registrants who were not ILO unemployed, and they warned against the idea that the latter were “false” unemployed (Hartmann and Riede, 2005).
+A rule can shift a register: in 2005, registering recipients of social assistance there accounted for about 250,000 of the 500,000 additional registrants, according to the employment agency’s research institute (Bach et al., 2005).
+In the United Kingdom, Universal Credit, a benefit that extended the obligation to look for work to more claimants, raised the number of claimants independently of the economy; the statistics office withdrew the series’ accreditation in 2015, and the Department for Work and Pensions rebuilt a series on a constant rule (DWP, 2020).
+In France, the 2008 report of the National Council for Statistical Information (Cnis), which gave rise to categories A to E, already foresaw that registering RSA recipients would raise the number of registrants far more than ILO unemployment.
+On promises of results, the Irish study cited finds very few: less than 2% of the pledges coded in Ireland from 1977 to 2011 (Thomson and Costello, 2016).
+What weakens this reading.
+Only one causal evaluation was found, as of 13 December 2026, of the scheme from which the full employment act derives.
+In the eighteen pilot areas, recipients who received support found work more often, but the evaluation does not detect a statistically significant net effect on employment: according to its authors, these gains are offset by displacement effects, that is, adverse effects on the employment of other RSA recipients in the same employment zone.
+The authors warn that the effects measured in the pilot cannot be mechanically transposed to the act once extended (Dares and Institut des politiques publiques, 2026).
+The page therefore cannot set any measured effect of the act against the movements of the series.
+What remains open.
+The sources read do not isolate the share of the 2025 rise due to the late-2024 form, and none publishes a registrant series adjusted for all the rule changes.
+References read
+Hartmann, M. and Riede, T., “Erwerbslosigkeit nach dem Labour-Force-Konzept – Arbeitslosigkeit nach dem Sozialgesetzbuch: Gemeinsamkeiten und Unterschiede”, Wirtschaft und Statistik, 4/2005, pp.
+303-310 (in German).
+Bach, H.-U., et al., “Der Arbeitsmarkt in den Jahren 2005 und 2006”, IAB-Kurzbericht, No.
+23, 2005 (in German).
+Department for Work and Pensions, “New Alternative Claimant Count statistics: background information and methodology”, 2020.
+Conseil national de l’information statistique, Emploi, chômage, précarité.
+Mieux mesurer pour mieux débattre et mieux agir, report No.
+108, June 2008 (in French).
+Thomson, R. and Costello, R., “Governing together in good and bad economic times: the fulfilment of election pledges in Ireland”, Irish Political Studies, 31(2), 2016 (accepted manuscript).
+Dares and Institut des politiques publiques, Évaluation quantitative de l’accompagnement rénové des bénéficiaires du RSA, IPP report No.
+68, June 2026 (summary, in French).
+Literature review checked on 13 December 2026: each reference was read in the version indicated, in the sections on which what is said of it rests.
 Judging a promise: the four questions
 A promise to reduce unemployment, taken as an example and aimed at no one, is judged with four questions, which are the last four of the book’s grid:
 By which indicator?
 ILO unemployment or category A registrants: in 2024, only 49% of the latter are counted in the former, and one cannot be swapped for the other along the way.
+To track cyclical changes in unemployment, the National Council for Statistical Information (Cnis) proposed in June 2008 to “make ILO unemployment, calculated from the Labour Force Survey, the reference indicator of cyclical changes in unemployment”.
 Against which point of comparison?
 A date and a value stated in advance: the gap between the two measures went from 1.5 million in 2020 to 0.7 million in 2024, so the choice of starting year can change the diagnosis.
 Has the rule that will say whether it was kept stayed the same?
 For registrants, no: the 2022 form (about 105,000 fewer registrants in category A), the late-2024 form (about 36,000 more), automatic registration and automatic updating in 2025; for ILO unemployment, the survey redesigned in 2021.
 A before-and-after comparison names these breaks, or changes indicator.
+The French Official Statistics Authority noted that the back-calculation of the registrant series could be undertaken from 2028, once the permanent regime has been reached: no series consistent over the five-year term is announced for judging a promise in 2027.
 What share of the result can honestly be attributed to whoever made the promise?
 A contribution is not an effect; an observed change is not enough either to establish its cause or to rule it out.
 What this page does not say
-It does not say which of the two measures is the right one: one describes people’s situation, the other their registration.
-It measures the effect of no policy, including the full employment act.
+It does not rank the two measures in the abstract: one describes people’s situation, the other their registration; to track cyclical changes in unemployment, it is the survey that the National Council for Statistical Information proposed to take as the reference.
+It does not measure the effect of any policy, not even that of the full employment act.
 The cross-tabulation is an Insee estimate for the 2024 average: it describes neither 2025 nor 2026, which the matching does not cover.
 Judging a promise to the end Un président peut-il tenir ses promesses?, the author’s book, in French: contents, excerpts and reviews →
 Frequently asked questions
 What is the difference between ILO unemployment and category A registrants in France?
 They are two definitions.
 According to Insee, an unemployed person in the ILO sense is “a person aged 15 or over without a job, available to take one within fifteen days and who has actively looked for a job in the previous month (or has found one starting within three months)” (our translation); this is measured by the Labour Force Survey.
-Category A at France Travail groups, according to Insee, “people who did no work during the month and are required to look for work” (our translation); it is an administrative register.
+Category A at France Travail covers, according to Insee, “people who did no work during the month and are required to look for work” (our translation); it is an administrative register.
 For 2024, Insee estimates that 49% of category A registrants are unemployed in the ILO sense and that 62% of the people unemployed under the ILO definition are registered in category A.
 Why did the number of category A registrants change in 2025?
 For several reasons, including rule changes described by the Dares.
-Since January 2025, the full employment act of 18 December 2023 has provided for the automatic registration of several groups with France Travail; the Dares lists applicants for and recipients of the RSA (minimum income), young people followed by local youth employment services (missions locales) and disabled people followed by Cap emploi (the specialised employment service for disabled people); from January to March 2025, new registrants without entitlement to a France Travail allowance were updated automatically, and therefore counted in category A; in June 2025, the sanctions regime changed.
+Since January 2025, under the full employment act of 18 December 2023, several groups have been registered automatically with France Travail; the Dares lists applicants for and recipients of the RSA (minimum income), young people followed by local youth employment services (missions locales) and disabled people followed by Cap emploi (the specialised employment service for disabled people); from January to March 2025, new registrants without entitlement to a France Travail allowance were updated automatically, and therefore counted in category A; in June 2025, the sanctions regime changed.
 The rule had already changed in 2022 and at the end of 2024, with two versions of the monthly updating form.
 The French Official Statistics Authority suspended the statistical quality label of these series from 1 January 2025.
 How should a promise to reduce unemployment be judged?
@@ -216,16 +281,22 @@ Informations rapides No.
 Dares and France Travail, registrants at France Travail, quarterly stock, France, seasonally and working-day adjusted data, and the dataset’s metadata (updated 28 October 2026): procedural changes of 2022 and 2025, categories F and G, series excluding RSA recipients and young people in programmes.
 October-November 2024 updating form: warning of the fourth-quarter 2024 quarterly publication (regional labour directorate of Normandy, source France Travail-Dares) (in French).
 Autorité de la statistique publique (French Official Statistics Authority), decision of 14 November 2024 on labour market statistics.
-Law no.
+Law No.
 2023-1196 of 18 December 2023 on full employment.
-Unédic, “Comprendre le chômage au sens du BIT” (in French).
-Download the data (CC BY 4.0 licence): CSV, long format; JSON, with definitions, dated breaks and the record of the checks (field names and some labels in French).
-The version of this dataset of 12 October 2026, long series included, is archived on Zenodo with the six others of the same series and their methods note, under a permanent identifier: doi:10.5281/zenodo.23212664; it stops at the second quarter of 2026 for the Dares series, and the later reading and corrections are not yet included.
+Unédic, “Comprendre le chômage au sens du BIT” (in French), 4 September 2026.
+Autorité de la statistique publique, decision of 2 July 2026 on labour market statistics.
+Dares, Dares Indicateurs No.
+47, October 2026.
+Conseil national de l’information statistique, report No.
+108, June 2008.
+Download the data (CC BY 4.0 licence): CSV, a long-format table readable in a spreadsheet; JSON, a structured file for programs, with definitions, dated breaks and the record of the checks (field names and some labels in French).
+The 12 October 2026 version of this dataset, long series included, is archived on Zenodo, an open repository for research data, with the six others of the same series and their methods note, under a permanent identifier: doi:10.5281/zenodo.23307900 (all versions: doi:10.5281/zenodo.23212664); it stops at the second quarter of 2026 for the Dares series, and later readings and corrections are not yet included.
 How these figures were checked
-The counts of the cross-tabulation come from the spreadsheet published by Insee; a second extraction, written separately from the published PDF document, finds the same 35 values (24 cells and 11 totals), the same year and the same scope, and the three sets restated by subtraction equal those Insee prints in another table of the same file.
-The gaps of the long series that Insee writes in the text of the file (2012, 2019, 2020, 2021, 2024, and the 2025 changes) are those of the page; those of the other years are differences between rounded published values.
+The counts of the cross-tabulation come from the spreadsheet published by Insee; a second extraction, written separately from the published PDF document, finds the same 35 values (24 cells and 11 totals), the same year and the same scope, and the three sets restated by subtraction equal those Insee prints in another table of the same dossier.
+The gaps of the long series that Insee writes in the text of the dossier (2012, 2019, 2020, 2021, 2024, and the 2025 changes) are those of the page; those of the other years are differences between rounded published values.
 These checks verify that the page restates exactly what is published; they do not redo the matching, whose individual data are not public.
-The figures, quoted passages, checks and charts are produced by a single script, which rereads the files published by Insee, the Dares, the French Official Statistics Authority, Unédic and the regional labour directorate of Normandy, archived between 6 October and 17 November 2026 (Dares series and metadata, and the Insee spreadsheet, reread on 5 November 2026), and stops if a reread figure no longer meets the conditions on which the main sentences rest; the French original of each quoted passage and each number in the timeline is found word for word in these files, and only the dates of the timeline are written into the text.
+The figures of the series and tables, quoted passages, checks and charts are produced by a single script, which rereads the files published by Insee, the Dares, the French Official Statistics Authority, the National Council for Statistical Information, Unédic and the regional labour directorate of Normandy, archived between 5 October and 13 December 2026 (Dares series and metadata, and the Insee spreadsheet, reread on 5 November 2026), and stops if a reread figure no longer meets the conditions on which the main sentences rest; the French original of each quoted passage and each number in the timeline is found word for word in these files, and, in the timeline, only the dates are typed by hand.
+The numbers in the “Tested against the research literature” block come from the works it lists, read on the date it gives.
 The English translations of the quotations are editorial renderings, not verbatim extracts from those documents.
 The Dares data are those of the 28 October 2026 update; a later release enters only after a new reading.
 Reusing this page
@@ -239,28 +310,29 @@ Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1 (i
 Download PNG
 SVG
 Category A registrants: published series and series excluding RSA recipients and young people in programmes
-Both series of category A registrants carry the rule changes: monthly updating form in 2022, automatic registration and automatic updating in 2025.
-They describe two populations, and the gap between them does not measure the effect of the reform.
+Both series of category A registrants carry rule changes: monthly updating form in 2022 and in late 2024, automatic updating and the decree on sanctions in 2025; the published series also carries automatic registration; the second series excludes from it RSA recipients and young people in programmes, but not all the groups covered by the act (people followed by Cap emploi remain in it).
+They describe two populations, and the gap between them does not measure the effect of the full employment act.
 Interpretive caveat.
 Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail’s individualised support for young people (AIJ), according to the Dares.
 RSA: minimum income benefit.
 Scope and period differ from those of the 2024 cross-tabulation figure.
-Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France’s official statistics authority).
+Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by the French Official Statistics Authority).
 Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)
 Download PNG
 SVG
 ILO unemployment and category A registrants in France, 2012-2025
-From 2012 to 2025, the gap between category A registrants and the ILO unemployed goes from 0.3 million in 2012 to 1.1 million in 2019, 1.2 million in 2021 and 0.7 million in 2024, according to the annual averages published by Insee; registration rules and the survey changed in the meantime.
+The gap between category A registrants and the ILO unemployed goes from 0.3 million in 2012 to 1.1 million in 2019 and 1.5 million in 2020, falls back to 0.7 million in 2024 and rises to 0.9 million in 2025, according to the annual averages published by Insee; registration rules and the survey changed in the meantime.
 Interpretive caveat.
-Published annual averages, in millions, France excluding Mayotte, aged 15-64.
+Published annual averages, in millions, France excluding Mayotte, aged 15-64 (living in ordinary households, for the Labour Force Survey).
 Markers: Insee (1, 2) and Dares (3, 4).
-Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, STMT)
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, labour market statistics or STMT)
 Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
 “How can we tell whether a promise was kept?” Insee and Dares data, retrieved 2026-11-05 (Dares series updated on 2026-10-28, up to the third quarter of 2026; Insee, edition of 2 July 2026 and Informations rapides No.
-270 of 10 November 2026, read on 17 November 2026). https://stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
+270 of 10 November 2026, read on 17 November 2026; decision of the French Official Statistics Authority of 2 July 2026, Dares Indicateurs No.
+47 of October 2026 and Cnis report of June 2008, read on 13 December 2026). https://stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
 Copy citation
 In three sentences
 To judge a promise on unemployment in France, one must first choose its figure: in 2024, according to the Insee estimate, only 49% of category A registrants are unemployed in the ILO sense, and most of the others are without a job.
@@ -287,7 +359,7 @@ Two lines from 2012 to 2025, in millions of people: category A registrants, abov
 The gap between them widens until 2020, narrows until 2024 and widens again in 2025.
 Four numbered markers show rule changes: unemployment insurance reform from 2019 to 2021, Labour Force Survey redesigned in 2021, monthly updating form in 2022, form of late 2024 and full employment act in 2025.
 Two panels on the same scale, from 2018 to 2026: one for published category A, the other for the series excluding RSA recipients and young people in programmes.
-A grey band marks 2022, the year of the new monthly updating form; a dotted line marks 1 January 2025.
+A grey band marks 2022, the year of the new monthly updating form, and a narrow band the fourth quarter of 2024, which carries the form changed in October-November 2024; a dotted line marks 1 January 2025.
 Both series rise in the first quarter of 2025 and fall back in the second.
 ILO-defined unemployment and category A registration in France, 2024
 Category A registrants: published series and series excluding RSA recipients and young people in programmes
@@ -315,11 +387,12 @@ Insee estimate, 2024 average, France excluding Mayotte, aged 15-64, ordinary hou
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
 ILO unemployment and category
 A registrants in France, 2012-2025
+Millions of people, annual averages
 Category A registrants
 Unemployed (ILO)
 1 Unemployment insurance, 2019-2021 (registration) 2 Labour Force Survey redesigned, 2021 (ILO) 3 Monthly updating form, 2022 (A) 4 Form in late 2024, law in 2025 (A)
-Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, STMT)
-Published annual averages, in millions, France excluding Mayotte, aged 15-64.
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, labour market statistics or STMT)
+Published annual averages, in millions, France excluding Mayotte, aged 15-64 (living in ordinary households, for the Labour Force Survey).
 Markers: Insee (1, 2) and Dares (3, 4).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 ILO unemployment and category A registrants in France, 2012-2025
@@ -330,8 +403,8 @@ Unemployed (ILO)
 2 Labour Force Survey redesigned, 2021 (ILO)
 3 Monthly updating form, 2022 (A)
 4 Form in late 2024, law in 2025 (A)
-Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, STMT)
-Published annual averages, in millions, France excluding Mayotte, aged 15-64.
+Insee Références, Emploi, chômage, revenus du travail, 2026 ed., dossier 1, figure 1 (Insee, Labour Force Survey, long series; Dares-France Travail, labour market statistics or STMT)
+Published annual averages, in millions, France excluding Mayotte, aged 15-64 (living in ordinary households, for the Labour Force Survey).
 Markers: Insee (1, 2) and Dares (3, 4).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
 Category A registrants: published series and series excluding RSA recipients and young people in programmes
@@ -342,6 +415,7 @@ Published category A
 3.4m
 3.8m
 4.2m
+late 2024
 third quarter of 2026: 3.4m
 Excluding RSA recipients and young people in programmes
 2.2m
@@ -350,15 +424,18 @@ Excluding RSA recipients and young people in programmes
 3.4m
 3.8m
 4.2m
+late 2024
 third quarter of 2026: 2.4m
-Band: new monthly updating form, 2022; dotted line: full employment act, 1 January 2025.
-Both series jump in the first quarter of 2025 and fall back in the second (affected by the automatic updating of
-January to March 2025); their gap does not measure the effect of the reform.
+Bands: new monthly updating form, 2022; form changed,
+October-November 2024.
+Vertical dotted line: full employment act, 1 January 2025.
+Both series jump in the first quarter of 2025 and fall back in the second (affected in particular by the automatic updating of January to
+March 2025); their gap does not measure the effect of the full employment act.
 Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)
-Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares.
+Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail’s individualised support for young people (AIJ), according to the Dares.
 RSA: minimum income benefit.
 Scope and period differ from those of the 2024 cross-tabulation figure.
-Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority).
+Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by the French Official Statistics Authority).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
 Category A registrants: published series and series excluding RSA recipients and young people in programmes
 France excluding Mayotte, quarterly average of end-of-month registrants, seasonally and working-day adjusted; same scale for both panels
@@ -371,15 +448,17 @@ Published category A
 4.2m
 2022: form
 2025: law
+late 2024: form
 Excluding RSA recipients and young people in programmes
 2022: form
 2025: law
-Both series jump in the first quarter of 2025 and fall back in the second (affected by the automatic updating of
-January to March 2025); their gap does not measure the effect of the reform.
+late 2024: form
+Bands: new monthly updating form, 2022; form changed, October-November 2024.
+Vertical dotted line: full employment act, 1 January 2025.
+Both series jump in the first quarter of 2025 and fall back in the second (affected in particular by the automatic updating of January to March 2025); their gap does not measure the effect of the full employment act.
 Dares and France Travail, quarterly average of end-of-month registrants, France excluding Mayotte, seasonally and working-day adjusted (series excluding RSA recipients and young people in programmes since 2018)
-Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail's individualised support for young people (AIJ), according to the Dares.
+Young people in programmes: on a youth commitment contract (CEJ), a contractual support pathway towards employment and autonomy (Pacea) or France Travail’s individualised support for young people (AIJ), according to the Dares.
 RSA: minimum income benefit.
 Scope and period differ from those of the 2024 cross-tabulation figure.
-Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by France's official statistics authority).
+Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by the French Official Statistics Authority).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
-By Stéphane Lalut, economist and independent researcher.

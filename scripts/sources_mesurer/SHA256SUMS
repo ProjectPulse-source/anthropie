@@ -13,3 +13,8 @@ f97c43bae661978a702af57c641db534daec231dec162d146812d15c3e135e3e  dreets_normand
 19757cf6f4fa85ea5b2699c29285c4f67b0319db674951ed45a03ee963f5bca9  insee_ir192_2026-08-07_avertissement_extrait.txt
 # 2026-11-17 : ajout manuel de insee_ir270_2026-11-10_extrait.txt (Informations rapides n° 270 du 10/11/2026, page lue le 17/11/2026 ; lot promesses-b de la reprise des ressources)
 22dce236f31167754c9c2b1034ae2103bde3cac4a362f2b73655a706f3f0d2eb  insee_ir270_2026-11-10_extrait.txt
+# 2026-12-13 : ajout manuel de trois fichiers PDF tels que servis (lot promesses-d de la reprise des ressources : relecture R1, P1 et § 7 ; recherche, fiche F4), lus le 13/12/2026 :
+# delibere de l'ASP du 02/07/2026 (site de l'ASP, par WebFetch) ; Dares Indicateurs n° 47, octobre 2026 (servi par statistiques.francetravail.org, le site de la Dares opposant une protection anti-robot) ; rapport du Cnis de juin 2008 (servi par solidarites.gouv.fr)
+9c405289a57239a4057c8ae915810a14a634dc8b157d6d83a925fa4ad312a2d7  asp_delibere_2026-07-02.pdf
+b923f51a4737707dc40723c6d90923077f487bb69910194d9eab64316d27361a  dares_indicateurs_47_2026-10.pdf
+5cd5d11dd910383f4c2dee3537d0b2c5cfc4d213f0a4aa96165a884d65fa5a7e  cnis_2008_rapport_emploi_chomage_precarite.pdf

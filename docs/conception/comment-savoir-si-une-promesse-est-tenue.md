@@ -37,6 +37,8 @@ portent : relecture `SOURCES\comment-savoir-si-une-promesse-est-tenue_R1.md`, l.
 de l'Insee, figure 2, recalculés), § 5 (la phrase « 49 % » prise seule laisse croire que l'autre moitié travaille : 84 % des
 inscrits non chômeurs sont sans emploi), l. 72-116 (ruptures, conformes aux métadonnées de la Dares et à la Dreets).
 
+Relecture du 13/12/2026 (lot promesses-d) : des séries de la catégorie A corrigées du seul décret « sanctions » existent (+2,8 % contre +8,4 % en moyenne 2025, Insee ; +0,6 % contre +2,1 % sur un an au troisième trimestre 2026, Dares) ; l'ASP situe la fin de la transition à la fin de 2027 et la rétropolation à partir de 2028 (`_R1`, § 7, points 1 et 2) ; le Cnis (2008) fait de l'enquête la référence pour mesurer le chômage (`LITTERATURE_mesurer.md`, F4).
+
 ### Mécanisme explicatif
 
 Une enquête mesure une situation (sans emploi, disponible, en recherche active), un registre enregistre une inscription
@@ -64,6 +66,14 @@ calculée ; nom complet de la série, définition de la Dares, depuis le 24/11/2
 
 Le croisement décrit la moyenne de 2024 ; aucune donnée lue ne mesure l'effet de la loi ; les séries corrigées des
 changements de procédure que publient la Dares et France Travail n'ont pas été lues (CAPTCHA, relecture § 3).
+
+### Objection la plus forte
+
+Le chômage au sens du BIT a lui aussi sa rupture (2021) et son aléa d'enquête, et l'inscription mesure précisément ce que la loi pour le plein emploi voulait changer. Test : la page dit les deux ; la rupture de l'enquête est corrigée par l'Insee (pondérations rétropolées), celle du registre ne l'est pas avant 2028. Sort : l'objection précise le rôle de chaque mesure, elle ne renverse pas la conclusion. Qu'affirmons-nous de trop ? « s'en tient depuis à un suivi régulier » sans le délibéré du 2/07/2026 (`_R1`, P1 requalifié P2) ; « 64 200 de plus » sans la réserve de la Dares (P2-4). Que savons-nous que nous n'avons pas encore dit ? Les séries corrigées, le calendrier de l'ASP, l'actualisation hybride, la référence du Cnis : dits.
+
+### Formats relus isolément
+
+Chapô ; encadré d'ouverture ; tableau des séries publiée et corrigée ; phrase du calendrier de l'ASP ; réponses de FAQ ; bloc à réutiliser ; textes des figures : relus seuls le 13/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -113,3 +123,4 @@ J+60 : à inscrire dans `06_PROMOTION\FEUILLE_DE_ROUTE_GEO_RESSOURCES.md` à la 
   sous l'autre). Aucun nombre ne change ; `--check` (11 gardes), `check-figures` à 0 ; trois passages de chaque
   contrôleur, le dernier sans défaut bloquant ni gênant (une coupure cosmétique, corrigée comme le contrôleur l'avait
   testée) ; instantanés FR et EN refaits.
+- Lot promesses-d (13/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-d\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.

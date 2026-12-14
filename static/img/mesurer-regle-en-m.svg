@@ -1,83 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1201" role="img" font-variant-numeric="tabular-nums" aria-labelledby="mgm-t mgm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<title id="mgm-t">Category A registrants: published series and series excluding RSA recipients and young people in programmes</title><desc id="mgm-d">Two panels from 2018 to 2026, on the same scale: top, published category A; bottom, the series excluding RSA recipients and young people in programmes. A band marks 2022 (new monthly updating form), a line 1 January 2025 (full employment act). In the third quarter of 2026, 3.4m for published category A and 2.4m excluding RSA recipients and young people in programmes.</desc>
-<rect width="300" height="1201" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 1305" role="img" font-variant-numeric="tabular-nums" aria-labelledby="mgm-t mgm-d" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<title id="mgm-t">Category A registrants: published series and series excluding RSA recipients and young people in programmes</title><desc id="mgm-d">Two panels from 2018 to 2026, on the same scale: top, published category A; bottom, the series excluding RSA recipients and young people in programmes. A band marks 2022 (new monthly updating form), a line 1 January 2025 (full employment act); a narrow band, on the fourth quarter of 2024, the form changed in October-November 2024. In the third quarter of 2026, 3.4m for published category A and 2.4m excluding RSA recipients and young people in programmes.</desc>
+<rect width="300" height="1305" fill="#ffffff"/>
 <text x="0" y="20" font-size="17" font-weight="600" fill="#0A0A0E">Category A registrants:</text>
 <text x="0" y="42" font-size="17" font-weight="600" fill="#0A0A0E">published series and series</text>
 <text x="0" y="64" font-size="17" font-weight="600" fill="#0A0A0E">excluding RSA recipients</text>
 <text x="0" y="86" font-size="17" font-weight="600" fill="#0A0A0E">and young people in programmes</text>
 <text x="0.0" y="142.0" font-size="15.5" fill="#184f95" text-anchor="start" font-weight="600">Published category A</text>
-<rect x="163.1" y="160.0" width="20.8" height="158.0" fill="#eeede8" opacity="0.6"/>
-<line x1="52.0" y1="318.0" x2="288.0" y2="318.0" stroke="#e1e0d9"/>
-<text x="46.0" y="322.0" font-size="14.5" fill="#6f6c66" text-anchor="end">2.2m</text>
-<line x1="52.0" y1="290.7" x2="288.0" y2="290.7" stroke="#e1e0d9"/>
-<text x="46.0" y="294.7" font-size="14.5" fill="#6f6c66" text-anchor="end">2.6m</text>
-<line x1="52.0" y1="263.5" x2="288.0" y2="263.5" stroke="#e1e0d9"/>
-<text x="46.0" y="267.5" font-size="14.5" fill="#6f6c66" text-anchor="end">3.0m</text>
-<line x1="52.0" y1="236.2" x2="288.0" y2="236.2" stroke="#e1e0d9"/>
-<text x="46.0" y="240.2" font-size="14.5" fill="#6f6c66" text-anchor="end">3.4m</text>
-<line x1="52.0" y1="208.9" x2="288.0" y2="208.9" stroke="#e1e0d9"/>
-<text x="46.0" y="212.9" font-size="14.5" fill="#6f6c66" text-anchor="end">3.8m</text>
-<line x1="52.0" y1="181.6" x2="288.0" y2="181.6" stroke="#e1e0d9"/>
-<text x="46.0" y="185.6" font-size="14.5" fill="#6f6c66" text-anchor="end">4.2m</text>
-<text x="107.5" y="333.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2020</text>
-<text x="218.6" y="333.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2024</text>
-<line x1="242.9" y1="160.0" x2="242.9" y2="318.0" stroke="#52514e" stroke-dasharray="3 3"/>
-<polyline points="52.0,215.1 58.9,215.5 65.9,215.7 72.8,217.1 79.8,218.8 86.7,220.8 93.6,222.0 100.6,224.9 107.5,224.1 114.5,168.3 121.4,200.7 128.4,206.5 135.3,208.9 142.2,213.7 149.2,226.6 156.1,238.8 163.1,249.5 170.0,252.0 176.9,253.0 183.9,260.2 190.8,262.6 197.8,262.5 204.7,260.8 211.6,261.7 218.6,262.8 225.5,262.0 232.5,260.3 239.4,254.7 246.4,236.8 253.3,248.3 260.2,244.1 267.2,240.7 274.1,243.3 281.1,241.4 288.0,239.4" fill="none" stroke="#184f95" stroke-width="2.4"/>
-<text x="173.5" y="158.0" font-size="13.5" fill="#52514e" text-anchor="middle">2022</text>
-<text x="245.9" y="158.0" font-size="13.5" fill="#52514e" text-anchor="start">2025</text>
-<text x="298.0" y="352.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">third quarter of 2026: 3.4m</text>
-<text x="0.0" y="392.0" font-size="15.5" fill="#52514e" text-anchor="start" font-weight="600">Excluding RSA recipients</text>
-<text x="0.0" y="410.0" font-size="15.5" fill="#52514e" text-anchor="start" font-weight="600">and young people in programmes</text>
-<rect x="163.1" y="434.0" width="20.8" height="158.0" fill="#eeede8" opacity="0.6"/>
-<line x1="52.0" y1="592.0" x2="288.0" y2="592.0" stroke="#e1e0d9"/>
-<text x="46.0" y="596.0" font-size="14.5" fill="#6f6c66" text-anchor="end">2.2m</text>
-<line x1="52.0" y1="564.7" x2="288.0" y2="564.7" stroke="#e1e0d9"/>
-<text x="46.0" y="568.7" font-size="14.5" fill="#6f6c66" text-anchor="end">2.6m</text>
-<line x1="52.0" y1="537.5" x2="288.0" y2="537.5" stroke="#e1e0d9"/>
-<text x="46.0" y="541.5" font-size="14.5" fill="#6f6c66" text-anchor="end">3.0m</text>
-<line x1="52.0" y1="510.2" x2="288.0" y2="510.2" stroke="#e1e0d9"/>
-<text x="46.0" y="514.2" font-size="14.5" fill="#6f6c66" text-anchor="end">3.4m</text>
-<line x1="52.0" y1="482.9" x2="288.0" y2="482.9" stroke="#e1e0d9"/>
-<text x="46.0" y="486.9" font-size="14.5" fill="#6f6c66" text-anchor="end">3.8m</text>
-<line x1="52.0" y1="455.6" x2="288.0" y2="455.6" stroke="#e1e0d9"/>
-<text x="46.0" y="459.6" font-size="14.5" fill="#6f6c66" text-anchor="end">4.2m</text>
-<text x="107.5" y="607.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2020</text>
-<text x="218.6" y="607.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2024</text>
-<line x1="242.9" y1="434.0" x2="242.9" y2="592.0" stroke="#52514e" stroke-dasharray="3 3"/>
-<polyline points="52.0,545.1 58.9,549.7 65.9,549.4 72.8,548.8 79.8,551.2 86.7,556.0 93.6,555.9 100.6,556.3 107.5,555.5 114.5,510.9 121.4,541.8 128.4,546.9 135.3,548.5 142.2,552.4 149.2,563.4 156.1,571.7 163.1,579.0 170.0,582.3 176.9,581.8 183.9,586.4 190.8,587.8 197.8,588.1 204.7,586.3 211.6,586.2 218.6,586.8 225.5,586.4 232.5,585.0 239.4,579.8 246.4,573.0 253.3,578.1 260.2,576.9 267.2,572.7 274.1,575.8 281.1,576.0 288.0,575.5" fill="none" stroke="#8a8f98" stroke-width="2.4" stroke-dasharray="5 3"/>
-<text x="173.5" y="432.0" font-size="13.5" fill="#52514e" text-anchor="middle">2022</text>
-<text x="245.9" y="432.0" font-size="13.5" fill="#52514e" text-anchor="start">2025</text>
-<text x="298.0" y="626.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">third quarter of 2026: 2.4m</text>
-<text x="0.0" y="650.0" font-size="13.5" fill="#52514e" text-anchor="start">Band: new monthly updating form, 2022;</text>
-<text x="0.0" y="668.0" font-size="13.5" fill="#52514e" text-anchor="start">dotted line: full employment act,</text>
-<text x="0.0" y="686.0" font-size="13.5" fill="#52514e" text-anchor="start">1 January 2025.</text>
-<text x="0.0" y="704.0" font-size="13.5" fill="#52514e" text-anchor="start">Both series jump in the first quarter</text>
-<text x="0.0" y="722.0" font-size="13.5" fill="#52514e" text-anchor="start">of 2025 and fall back in the second</text>
-<text x="0.0" y="740.0" font-size="13.5" fill="#52514e" text-anchor="start">(affected by the automatic updating of</text>
-<text x="0.0" y="758.0" font-size="13.5" fill="#52514e" text-anchor="start">January to March 2025); their gap does</text>
-<text x="0.0" y="776.0" font-size="13.5" fill="#52514e" text-anchor="start">not measure the effect of the reform.</text>
-<line x1="0" y1="788.0" x2="300" y2="788.0" stroke="#e1e0d9"/>
-<text class="pied-source" x="0" y="809.0" font-size="13.5" fill="#52514e">Dares and France Travail, quarterly</text>
-<text class="pied-source" x="0" y="826.0" font-size="13.5" fill="#52514e">average of end-of-month registrants,</text>
-<text class="pied-source" x="0" y="843.0" font-size="13.5" fill="#52514e">France excluding Mayotte, seasonally</text>
-<text class="pied-source" x="0" y="860.0" font-size="13.5" fill="#52514e">and working-day adjusted (series</text>
-<text class="pied-source" x="0" y="877.0" font-size="13.5" fill="#52514e">excluding RSA recipients and young</text>
-<text class="pied-source" x="0" y="894.0" font-size="13.5" fill="#52514e">people in programmes since 2018)</text>
-<text class="pied-note" x="0" y="915.0" font-size="13.5" fill="#52514e">Young people in programmes: on a youth</text>
-<text class="pied-note" x="0" y="932.0" font-size="13.5" fill="#52514e">commitment contract (CEJ), a</text>
-<text class="pied-note" x="0" y="949.0" font-size="13.5" fill="#52514e">contractual support pathway towards</text>
-<text class="pied-note" x="0" y="966.0" font-size="13.5" fill="#52514e">employment and autonomy (Pacea) or</text>
-<text class="pied-note" x="0" y="983.0" font-size="13.5" fill="#52514e">France Travail's individualised</text>
-<text class="pied-note" x="0" y="1000.0" font-size="13.5" fill="#52514e">support for young people (AIJ),</text>
-<text class="pied-note" x="0" y="1017.0" font-size="13.5" fill="#52514e">according to the Dares. RSA: minimum</text>
-<text class="pied-note" x="0" y="1034.0" font-size="13.5" fill="#52514e">income benefit. Scope and period</text>
-<text class="pied-note" x="0" y="1051.0" font-size="13.5" fill="#52514e">differ from those of the 2024</text>
-<text class="pied-note" x="0" y="1068.0" font-size="13.5" fill="#52514e">cross-tabulation figure. Series no</text>
-<text class="pied-note" x="0" y="1085.0" font-size="13.5" fill="#52514e">longer carrying the official</text>
-<text class="pied-note" x="0" y="1102.0" font-size="13.5" fill="#52514e">statistics label since 1 January 2025</text>
-<text class="pied-note" x="0" y="1119.0" font-size="13.5" fill="#52514e">(label granted in 2021, valid until</text>
-<text class="pied-note" x="0" y="1136.0" font-size="13.5" fill="#52514e">20 May 2026, suspended by</text>
-<text class="pied-note" x="0" y="1153.0" font-size="13.5" fill="#52514e">France's official statistics authority).</text>
-<text class="pied-licence" x="0" y="1174.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
-<text class="pied-licence" x="0" y="1191.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
+<rect x="159.6" y="176.0" width="27.8" height="158.0" fill="#eeede8" opacity="0.6"/>
+<rect x="235.9" y="162.0" width="6.9" height="172.0" fill="#eeede8" opacity="0.6"/>
+<line x1="52.0" y1="334.0" x2="288.0" y2="334.0" stroke="#e1e0d9"/>
+<text x="46.0" y="338.0" font-size="14.5" fill="#6f6c66" text-anchor="end">2.2m</text>
+<line x1="52.0" y1="306.7" x2="288.0" y2="306.7" stroke="#e1e0d9"/>
+<text x="46.0" y="310.7" font-size="14.5" fill="#6f6c66" text-anchor="end">2.6m</text>
+<line x1="52.0" y1="279.5" x2="288.0" y2="279.5" stroke="#e1e0d9"/>
+<text x="46.0" y="283.5" font-size="14.5" fill="#6f6c66" text-anchor="end">3.0m</text>
+<line x1="52.0" y1="252.2" x2="288.0" y2="252.2" stroke="#e1e0d9"/>
+<text x="46.0" y="256.2" font-size="14.5" fill="#6f6c66" text-anchor="end">3.4m</text>
+<line x1="52.0" y1="224.9" x2="288.0" y2="224.9" stroke="#e1e0d9"/>
+<text x="46.0" y="228.9" font-size="14.5" fill="#6f6c66" text-anchor="end">3.8m</text>
+<line x1="52.0" y1="197.6" x2="288.0" y2="197.6" stroke="#e1e0d9"/>
+<text x="46.0" y="201.6" font-size="14.5" fill="#6f6c66" text-anchor="end">4.2m</text>
+<text x="107.5" y="349.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2020</text>
+<text x="218.6" y="349.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2024</text>
+<line x1="242.9" y1="176.0" x2="242.9" y2="334.0" stroke="#52514e" stroke-dasharray="3 3"/>
+<polyline points="52.0,231.1 58.9,231.5 65.9,231.7 72.8,233.1 79.8,234.8 86.7,236.8 93.6,238.0 100.6,240.9 107.5,240.1 114.5,184.3 121.4,216.7 128.4,222.5 135.3,224.9 142.2,229.7 149.2,242.6 156.1,254.8 163.1,265.5 170.0,268.0 176.9,269.0 183.9,276.2 190.8,278.6 197.8,278.5 204.7,276.8 211.6,277.7 218.6,278.8 225.5,278.0 232.5,276.3 239.4,270.7 246.4,252.8 253.3,264.3 260.2,260.1 267.2,256.7 274.1,259.3 281.1,257.4 288.0,255.4" fill="none" stroke="#184f95" stroke-width="2.4"/>
+<text x="173.5" y="174.0" font-size="13.5" fill="#52514e" text-anchor="middle">2022</text>
+<text x="245.9" y="174.0" font-size="13.5" fill="#52514e" text-anchor="start">2025</text>
+<text x="239.4" y="158.0" font-size="13.5" fill="#52514e" text-anchor="middle">late 2024</text>
+<text x="298.0" y="368.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">third quarter of 2026: 3.4m</text>
+<text x="0.0" y="408.0" font-size="15.5" fill="#52514e" text-anchor="start" font-weight="600">Excluding RSA recipients</text>
+<text x="0.0" y="426.0" font-size="15.5" fill="#52514e" text-anchor="start" font-weight="600">and young people in programmes</text>
+<rect x="159.6" y="466.0" width="27.8" height="158.0" fill="#eeede8" opacity="0.6"/>
+<rect x="235.9" y="452.0" width="6.9" height="172.0" fill="#eeede8" opacity="0.6"/>
+<line x1="52.0" y1="624.0" x2="288.0" y2="624.0" stroke="#e1e0d9"/>
+<text x="46.0" y="628.0" font-size="14.5" fill="#6f6c66" text-anchor="end">2.2m</text>
+<line x1="52.0" y1="596.7" x2="288.0" y2="596.7" stroke="#e1e0d9"/>
+<text x="46.0" y="600.7" font-size="14.5" fill="#6f6c66" text-anchor="end">2.6m</text>
+<line x1="52.0" y1="569.5" x2="288.0" y2="569.5" stroke="#e1e0d9"/>
+<text x="46.0" y="573.5" font-size="14.5" fill="#6f6c66" text-anchor="end">3.0m</text>
+<line x1="52.0" y1="542.2" x2="288.0" y2="542.2" stroke="#e1e0d9"/>
+<text x="46.0" y="546.2" font-size="14.5" fill="#6f6c66" text-anchor="end">3.4m</text>
+<line x1="52.0" y1="514.9" x2="288.0" y2="514.9" stroke="#e1e0d9"/>
+<text x="46.0" y="518.9" font-size="14.5" fill="#6f6c66" text-anchor="end">3.8m</text>
+<line x1="52.0" y1="487.6" x2="288.0" y2="487.6" stroke="#e1e0d9"/>
+<text x="46.0" y="491.6" font-size="14.5" fill="#6f6c66" text-anchor="end">4.2m</text>
+<text x="107.5" y="639.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2020</text>
+<text x="218.6" y="639.0" font-size="14.5" fill="#6f6c66" text-anchor="middle">2024</text>
+<line x1="242.9" y1="466.0" x2="242.9" y2="624.0" stroke="#52514e" stroke-dasharray="3 3"/>
+<polyline points="52.0,577.1 58.9,581.7 65.9,581.4 72.8,580.8 79.8,583.2 86.7,588.0 93.6,587.9 100.6,588.3 107.5,587.5 114.5,542.9 121.4,573.8 128.4,578.9 135.3,580.5 142.2,584.4 149.2,595.4 156.1,603.7 163.1,611.0 170.0,614.3 176.9,613.8 183.9,618.4 190.8,619.8 197.8,620.1 204.7,618.3 211.6,618.2 218.6,618.8 225.5,618.4 232.5,617.0 239.4,611.8 246.4,605.0 253.3,610.1 260.2,608.9 267.2,604.7 274.1,607.8 281.1,608.0 288.0,607.5" fill="none" stroke="#8a8f98" stroke-width="2.4" stroke-dasharray="5 3"/>
+<text x="173.5" y="464.0" font-size="13.5" fill="#52514e" text-anchor="middle">2022</text>
+<text x="245.9" y="464.0" font-size="13.5" fill="#52514e" text-anchor="start">2025</text>
+<text x="239.4" y="448.0" font-size="13.5" fill="#52514e" text-anchor="middle">late 2024</text>
+<text x="298.0" y="658.0" font-size="13.5" fill="#0A0A0E" text-anchor="end" font-weight="600">third quarter of 2026: 2.4m</text>
+<text x="0.0" y="682.0" font-size="13.5" fill="#52514e" text-anchor="start">Bands: new monthly updating form,</text>
+<text x="0.0" y="700.0" font-size="13.5" fill="#52514e" text-anchor="start">2022; form changed,</text>
+<text x="0.0" y="718.0" font-size="13.5" fill="#52514e" text-anchor="start">October-November 2024.</text>
+<text x="0.0" y="736.0" font-size="13.5" fill="#52514e" text-anchor="start">Vertical dotted line:</text>
+<text x="0.0" y="754.0" font-size="13.5" fill="#52514e" text-anchor="start">full employment act, 1 January 2025.</text>
+<text x="0.0" y="772.0" font-size="13.5" fill="#52514e" text-anchor="start">Both series jump in the first quarter</text>
+<text x="0.0" y="790.0" font-size="13.5" fill="#52514e" text-anchor="start">of 2025 and fall back in the second</text>
+<text x="0.0" y="808.0" font-size="13.5" fill="#52514e" text-anchor="start">(affected in particular by the</text>
+<text x="0.0" y="826.0" font-size="13.5" fill="#52514e" text-anchor="start">automatic updating of January to</text>
+<text x="0.0" y="844.0" font-size="13.5" fill="#52514e" text-anchor="start">March 2025); their gap does not</text>
+<text x="0.0" y="862.0" font-size="13.5" fill="#52514e" text-anchor="start">measure the effect of the full</text>
+<text x="0.0" y="880.0" font-size="13.5" fill="#52514e" text-anchor="start">employment act.</text>
+<line x1="0" y1="892.0" x2="300" y2="892.0" stroke="#e1e0d9"/>
+<text class="pied-source" x="0" y="913.0" font-size="13.5" fill="#52514e">Dares and France Travail, quarterly</text>
+<text class="pied-source" x="0" y="930.0" font-size="13.5" fill="#52514e">average of end-of-month registrants,</text>
+<text class="pied-source" x="0" y="947.0" font-size="13.5" fill="#52514e">France excluding Mayotte, seasonally</text>
+<text class="pied-source" x="0" y="964.0" font-size="13.5" fill="#52514e">and working-day adjusted (series</text>
+<text class="pied-source" x="0" y="981.0" font-size="13.5" fill="#52514e">excluding RSA recipients and young</text>
+<text class="pied-source" x="0" y="998.0" font-size="13.5" fill="#52514e">people in programmes since 2018)</text>
+<text class="pied-note" x="0" y="1019.0" font-size="13.5" fill="#52514e">Young people in programmes: on a youth</text>
+<text class="pied-note" x="0" y="1036.0" font-size="13.5" fill="#52514e">commitment contract (CEJ), a</text>
+<text class="pied-note" x="0" y="1053.0" font-size="13.5" fill="#52514e">contractual support pathway towards</text>
+<text class="pied-note" x="0" y="1070.0" font-size="13.5" fill="#52514e">employment and autonomy (Pacea) or</text>
+<text class="pied-note" x="0" y="1087.0" font-size="13.5" fill="#52514e">France Travail’s individualised</text>
+<text class="pied-note" x="0" y="1104.0" font-size="13.5" fill="#52514e">support for young people (AIJ),</text>
+<text class="pied-note" x="0" y="1121.0" font-size="13.5" fill="#52514e">according to the Dares. RSA: minimum</text>
+<text class="pied-note" x="0" y="1138.0" font-size="13.5" fill="#52514e">income benefit. Scope and period</text>
+<text class="pied-note" x="0" y="1155.0" font-size="13.5" fill="#52514e">differ from those of the 2024</text>
+<text class="pied-note" x="0" y="1172.0" font-size="13.5" fill="#52514e">cross-tabulation figure. Series no</text>
+<text class="pied-note" x="0" y="1189.0" font-size="13.5" fill="#52514e">longer carrying the official</text>
+<text class="pied-note" x="0" y="1206.0" font-size="13.5" fill="#52514e">statistics label since 1 January 2025</text>
+<text class="pied-note" x="0" y="1223.0" font-size="13.5" fill="#52514e">(label granted in 2021, valid until</text>
+<text class="pied-note" x="0" y="1240.0" font-size="13.5" fill="#52514e">20 May 2026, suspended by the</text>
+<text class="pied-note" x="0" y="1257.0" font-size="13.5" fill="#52514e">French Official Statistics Authority).</text>
+<text class="pied-licence" x="0" y="1278.0" font-size="13.5" fill="#6f6c66">Compiled by Stéphane Lalut, CC BY 4.0</text>
+<text class="pied-licence" x="0" y="1295.0" font-size="13.5" fill="#6f6c66">· stephane-lalut.com</text>
 </svg>
