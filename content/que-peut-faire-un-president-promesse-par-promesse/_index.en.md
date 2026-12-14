@@ -78,7 +78,7 @@ The first zone of the map exists, but the pen usually belongs to the director ge
 
 </div>
 
-The page [Can a campaign promise produce results within five years?](/en/can-a-campaign-promise-produce-results-within-five-years/) details this clock and explains who sets the number of students admitted; it does not deal with the regulation of where doctors set up.
+The page [Can a campaign promise have an effect within five years?](/en/can-a-campaign-promise-produce-results-within-five-years/) details this clock and explains who sets the number of students admitted; it does not deal with the regulation of where doctors set up.
 
 ## Wages: can a president get your pay raised? {#salaires}
 
@@ -108,7 +108,7 @@ A promise to bring prices down most often requires returning to earlier prices: 
 
 **Must be voted on.** VAT and the level of the excise duty are set by statute, in practice in the budget act, with a majority. The European list of reduced rates, in Annex III of Directive 2006/112/EC, as amended by Council Directive (EU) 2022/542 of 5 April 2022, allows a reduced rate on electricity with no end date, and on gas until 1 January 2030. Since the regulated tariff is calculated excluding taxes, going from 20 to 5.5% would remove about 12% of the typical bill, 130 euros a year out of 1,072 on 1 August 2026 (the book's calculation on the bill published by the CRE in July 2026), if nothing else moves.
 
-**Must be negotiated or shared.** A reduced rate on motor fuels and heating oil complies with Union law only if the European list includes them, and it can only be amended by unanimity in the Council (article 113 of the Treaty on the Functioning of the European Union). Its last revision took four years and two months, and it phases out reduced rates on fossil fuels by 1 January 2030 at the latest. A State can apply such a reduced rate without waiting, as Spain and Poland did in March 2026, each by an act of its government; it then loses the legal certainty of what it has decided.
+**Must be negotiated or shared.** A reduced rate on motor fuels and heating oil complies with Union law only if the European list includes them, and it can only be amended by unanimity in the Council (article 113 of the Treaty on the Functioning of the European Union). Its last revision took four years and two months, and it phases out reduced rates on fossil fuels by 1 January 2030 at the latest. A State can apply such a reduced rate without waiting, as Spain and Poland did in March 2026, each by an act of its government; it then loses the [legal certainty](/en/what-can-france-decide-in-the-european-union/#primaute) of what it has decided.
 
 **Out of his hands.** Wholesale prices, shelf prices as negotiated with retailers, and the level already reached. The pass-through of a tax cut depends on sellers, competition and market structure: after the 2009 VAT cut in restaurants, prices fell by about 2% as a result, according to an estimate, where full pass-through would have given nearly 10% (Insee working paper, 2014).
 
@@ -252,6 +252,8 @@ One row per theme, the four zones in columns. Each cell restates the correspondi
 </div>
 
 Read with the sections that precede it, the table shows that the nine promises do not run into the same obstacle: wages, prices and jobs depend mainly on decentralised economic decisions; health and schools, on training and observation lead times; security and immigration, on judges' decisions and enforcement capacity; debt and climate, on long trajectories and shared commitments.
+
+Studies that track promises one by one find that governing parties keep most of them, at least partially (59% in a study of twelve democracies, where a party governing alone keeps more of them than a coalition partner); but what they count is an action taken, rarely a result achieved.
 
 {{< confrontation-recherche verifie="2026-12-13" publie="oui" resume="how many promises governments keep" >}}
 **What we observe.** For each theme, who can decide each step of a promise, according to the texts in force. The page does not count the promises kept.

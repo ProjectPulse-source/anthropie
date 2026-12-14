@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 213efca1ed93d632 (379 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 2ce10db3a68454d5 (380 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Nine campaign promises: what can a president really do?
 By Stéphane Lalut, economist and independent researcher.
@@ -37,7 +37,7 @@ In the executive’s hands: zoning, out-of-hours care, approval of training plac
 Must be voted on: regulation of where doctors set up, exemptions for combining work and pension
 Must be negotiated or shared: training targets (universities, binding opinion), set-up subsidies
 Out of his hands: the practitioner’s choice: set up, take a salaried post, host a trainee
-The page Can a campaign promise produce results within five years? details this clock and explains who sets the number of students admitted; it does not deal with the regulation of where doctors set up.
+The page Can a campaign promise have an effect within five years? details this clock and explains who sets the number of students admitted; it does not deal with the regulation of where doctors set up.
 Wages: can a president get your pay raised?
 A promise to raise private-sector wages requires an employer to pay more.
 The executive directly sets only a floor, the Smic, France’s minimum wage, which already rises without it through a statutory formula.
@@ -291,6 +291,7 @@ carbon budgets and national low-carbon strategy (decree)
 European target of 47.5%, local authorities that “take into account” the strategy
 emitting sectors, imported emissions, carbon sinks
 Read with the sections that precede it, the table shows that the nine promises do not run into the same obstacle: wages, prices and jobs depend mainly on decentralised economic decisions; health and schools, on training and observation lead times; security and immigration, on judges’ decisions and enforcement capacity; debt and climate, on long trajectories and shared commitments.
+Studies that track promises one by one find that governing parties keep most of them, at least partially (59% in a study of twelve democracies, where a party governing alone keeps more of them than a coalition partner); but what they count is an action taken, rarely a result achieved.
 Tested against the research literature: how many promises governments keep
 What we observe.
 For each theme, who can decide each step of a promise, according to the texts in force.

@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte e9e37ab66c394cc4 (347 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte 203f7b14cc1deaf9 (348 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Neuf promesses de campagne : que peut vraiment faire un président ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -274,6 +274,7 @@ cap de 2030 et neutralité 2050 (code de l’énergie)
 objectif européen de 47,5 %, collectivités qui « prennent en compte » la stratégie
 secteurs émetteurs, émissions importées, puits de carbone
 Lu avec les sections qui le précèdent, le tableau montre que les neuf promesses ne butent pas sur le même obstacle : salaires, prix et emploi dépendent surtout de décisions économiques décentralisées ; santé et école, de délais de formation et d’observation ; sécurité et immigration, de décisions de juges et de capacités d’exécution ; dette et climat, de trajectoires longues et d’engagements partagés.
+Les études qui suivent les promesses une à une trouvent que les partis au gouvernement en tiennent la majorité, au moins en partie (59 % dans une étude de douze démocraties, où un parti seul au pouvoir en tient davantage qu’un partenaire de coalition) ; mais ce qu’elles comptent est un acte pris, rarement un résultat obtenu.
 Confrontation à la recherche : combien de promesses les gouvernements tiennent
 Ce que nous observons.
 Pour chaque thème, qui peut décider chaque étape d’une promesse, d’après les textes en vigueur.
