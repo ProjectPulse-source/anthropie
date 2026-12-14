@@ -45,6 +45,8 @@ l'organisation, avec une chaîne d'exécution longue ; sur l'immigration, une pa
 et des conventions internationales. Aucune promesse n'est « tenable » ou « intenable » en bloc : chacune se découpe en
 zones.
 
+Relecture du 13/12/2026 (lot promesses-d) : deux phrases en ligne étaient devenues fausses (coup de pouce au Smic du 1er décembre 2026 ; paramètres de 2026 de la réduction de cotisations jamais appliqués : `_R1a`, P1, vérifiés à Légifrance, correctif minimal préparé) ; l'écart entre prononcer et éloigner a une mesure (Eurostat 2025 : 28 % des décisions de l'Union, 12 % des départs ; `_R1b`, § 7, point 1, relu à l'API) ; la recherche sur la tenue des promesses (59 % au moins en partie dans douze démocraties ; `LITTERATURE_neuf.md`, F1 à F3 lues).
+
 ### Mécanisme explicatif
 
 La grille en quatre zones du livre *Un président peut-il tenir ses promesses ?* : ce que le président décide dans sa
@@ -69,6 +71,14 @@ extérieur — là où le débat public oppose seulement « tenable » et « int
 La page résume chaque chapitre du livre ; elle ne refait pas la démonstration complète ni l'examen des promesses déjà
 formulées. Elle n'évalue aucun candidat, ne donne aucun conseil de vote, ne déclare aucune promesse bonne ou mauvaise.
 Le droit cité est celui en vigueur au jour de la rédaction (date de lecture indiquée).
+
+### Objection la plus forte
+
+La page, tirée d'un livre, minimiserait ce que peut l'exécutif, puisque les gouvernements tiennent la plupart de leurs promesses. Test : bloc « Confrontation à la recherche » ; les décomptes portent surtout sur des actes, la page sépare décider et obtenir. Sort : les deux lectures portent sur deux objets ; la carte dit où une promesse peut casser, non combien cassent, et la page l'écrit. Qu'affirmons-nous de trop ? Le dernier coup de pouce daté de 2012, les paramètres de 2026 (corrigés) ; les P2 de `_R1a` et `_R1b`. Que savons-nous que nous n'avons pas encore dit ? Eurostat 2025, le règlement (UE) 2026/2280, la trajectoire « conventionnelle » du RESF, le constat de la Depp : dits.
+
+### Formats relus isolément
+
+Encadré d'ouverture ; résultat en une phrase ; résumés par thème ; tableau ; réponses de FAQ ; bloc de confrontation ; cartes de partage : relus seuls le 13/12. Traduction anglaise : même passe.
 
 ### Valeur finale
 
@@ -167,3 +177,4 @@ page, liens entrants depuis le dossier. Pas de campagne de mesure des réponses 
 - Le chapô et la description disent désormais « l'exécutif » : le président ne décide pas seul ce que la page range dans la
   première zone. Premier écran retesté (voir `LOT.md` du lot).
 - Reste à la publication : relecture phrase à phrase, instantanés, accord de l'auteur ; P2 reportés (`A_ARBITRER.md`).
+- Lot promesses-d (13/12/2026) : relecture des sources par des rédacteurs séparés (`06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\LOTS\promesses-d\SOURCES\`) ; diagnostic de l'étape 4 bis (`LOT.md`) ; confrontation à la recherche (`RECHERCHE\`) ; gardes nouvelles vues mordre (voir `LOT.md`). Juge interne, dossier avant/après et contradicteur externe, relecture phrase à phrase FR et EN, instantané et `ressource.refonte` : à la publication, après l'arbitrage du dossier.
