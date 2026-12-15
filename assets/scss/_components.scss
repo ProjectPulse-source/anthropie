@@ -1008,7 +1008,8 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
 // Les autres livres : deux colonnes ; question, puis couverture et titre côte à côte
 .livres-portes { display: grid; gap: 0 2.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .livres-portes > .livre-porte { padding: 1.1rem 0 1.4rem; border-bottom: 1px solid var(--color-rule-soft); min-width: 0; }
-.livre-porte__g { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 1.1rem; align-items: start; }
+// Couvertures des autres livres : +20 % (auteur, 15/12/2026), 104 → 125 px ; 84 → 101 px au téléphone.
+.livre-porte__g { display: grid; grid-template-columns: 125px minmax(0, 1fr); gap: 1.2rem; align-items: start; }
 .livre-porte__pied { padding-top: 0.75rem; }
 
 @media (max-width: 1080px) {
@@ -1024,7 +1025,7 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
 @media (max-width: 520px) {
   .livre-porte--une { grid-template-columns: minmax(0, 1fr); }
   .livre-porte--une .livre-porte__couv { max-width: 150px; margin-bottom: 1rem; }
-  .livre-porte__g { grid-template-columns: 84px minmax(0, 1fr); gap: 0.9rem; }
+  .livre-porte__g { grid-template-columns: 101px minmax(0, 1fr); gap: 0.9rem; }
   .livre-porte__question { font-size: 15.5px; }
   .livre-porte--une .livre-porte__question { font-size: 17px; }
 }
