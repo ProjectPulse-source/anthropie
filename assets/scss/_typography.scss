@@ -146,6 +146,7 @@ main .book-sommaire li,
 main .ro-chiffres li,
 main .awp-breadcrumb li,
 main .related-awp__list > li,
+main .livre-preuve__escales > li,
 main .aller-plus-loin > li {
   padding-left: 0 !important;
   margin-bottom: 0 !important;
@@ -161,6 +162,7 @@ main .book-others__list--grille,
 main .book-sommaire ol,
 main .awp-breadcrumb ol,
 main .awp-sidebar__series,
+main ul.livre-preuve__escales, // escales en accès libre sur /livres/ (15/12/2026)
 main ul.aller-plus-loin {
   padding-left: 0 !important;
   margin: 0 !important;

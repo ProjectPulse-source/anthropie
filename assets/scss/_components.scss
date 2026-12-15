@@ -935,116 +935,99 @@ main .pastilles ul {
   .pastilles a::after { content: none; }
 }
 
-// ----- Page /livres/ (maquette L2+, auteur, 07/11/2026 ; arbitrage Audit-08) : six portes d'entrée -----
+// ----- Page /livres/ (maquette A « La une », auteur, 15/12/2026 ; avant : L2+ du 07/11) -----
+// Un livre à la une, puis les autres sous leur question ; preuves (partials/livre-preuves.html) ; « Prolonger la lecture ».
 // Spécificité (0,4,1) : la règle commune `.home-section h2:not(.page-header__title):not(.section-title)` (0,3,1,
 // _page-common.scss) en faisait un grand titre à filet (28 px, mesuré le 01/10).
 .home-section h2.livres-sous:not(.page-header__title):not(.section-title) {
   font-family: var(--font-sans); font-size: 12px; font-weight: 600;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--color-accent); margin: 2.5rem 0 1rem; border: 0; padding: 0;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--color-text-subtle); margin: 1.6rem 0 0.8rem; border: 0; padding: 0;
 }
-.livres-groupe { margin-bottom: 1rem; }
+.livres-une { padding-bottom: 1.9rem; border-bottom: 1px solid var(--color-rule-soft); }
+.livres-groupe { margin-bottom: 0.5rem; }
 .livres-note { font-family: var(--font-sans); font-size: var(--fs-small); color: var(--color-text-subtle); margin: 0.75rem 0 0; }
-// « Le projet » : toute la largeur de la page, en deux colonnes sur ordinateur (une ligne pleine largeur ferait
-// ~170 caractères) ; une colonne sous 900 px. Demande de l'auteur, 07/11/2026.
+.livres-relie { margin-top: 1.6rem; border-top: 1px solid var(--color-rule-soft); border-bottom: 1px solid var(--color-rule-soft); padding: 0.5rem 0;
+  summary { cursor: pointer; font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--color-text); } }
 .livres-projet { color: var(--color-text-muted); }
 @media (min-width: 900px) {
   .livres-projet { column-count: 2; column-gap: 3rem; }
   .livres-projet > p:first-child { margin-top: 0; }
 }
 
-// Grille : quatre portes (corpus), puis deux cartes en largeur (autres ouvrages)
-.livres-portes { display: grid; gap: 1.1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.livres-portes--larges { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-@media (max-width: 980px) {
-  .livres-portes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .livres-portes--larges { grid-template-columns: minmax(0, 1fr); }
-}
-
-// Carte : question (bandeau), couverture, titre, ligne, voix, prix et note, deux chemins
-.livre-porte {
-  display: flex; flex-direction: column; min-width: 0;
-  background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); border-radius: 10px; overflow: hidden;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-.livre-porte:hover { border-color: var(--color-accent-soft); box-shadow: 0 14px 28px -20px rgba(15, 27, 54, 0.5); }
-.livre-porte__question {
-  margin: 0; padding: 0.75rem 1rem; min-height: 3.9em; display: flex; align-items: center;
-  background: var(--color-accent); color: #fff;
-  font-family: var(--font-sans); font-size: 13.5px; font-weight: 500; line-height: 1.35;
-}
-.livre-porte__couv {
-  display: block; padding: 1.1rem 1.1rem 0; text-align: center; text-decoration: none;
-  background: linear-gradient(180deg, var(--color-dossier-tint), var(--color-bg-elevated));
-}
-.livre-porte__cover-wrap { display: block; width: 50%; max-width: 150px; margin: 0 auto; }
-.livre-porte__cover {
-  display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 12px 26px -12px rgba(15, 27, 54, 0.45); transition: transform 0.2s ease;
-}
-.livre-porte:hover .livre-porte__cover { transform: translateY(-2px); }
-.livre-porte__corps { display: flex; flex-direction: column; gap: 0.45rem; flex: 1; padding: 1rem 1.1rem 0.6rem; min-width: 0; }
-.livre-porte__pied { padding: 0 1.1rem 1.1rem; display: flex; flex-direction: column; gap: 0.45rem; }
-.livre-porte__titre { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 500; line-height: 1.22; margin: 0; }
+// La question du lecteur : plus visible (demande de l'auteur, 15/12/2026) — corps 16 px, marine, gras ; 19 px à la une.
+.livre-porte__question { font-family: var(--font-sans); font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--color-accent); margin: 0 0 0.6rem; }
+.livre-porte__titre { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; line-height: 1.2; margin: 0; }
 .livre-porte__titre a { color: var(--color-text); text-decoration: none; }
-.livre-porte__titre a:hover { color: var(--color-accent); }
-// Livre sans édition anglaise, vu de la page anglaise : la langue se dit au titre, là où l'on clique, quelle que soit la
-// longueur de l'accroche et de la citation qui suivent (09/12/2026 : celle de Promesses repoussait la mention du prix
-// hors de vue du titre). La ligne du prix garde la sienne, qui décrit l'édition.
+.livre-porte__titre a:hover { text-decoration: underline; text-underline-offset: 4px; }
+// Livre sans édition anglaise, vu de la page anglaise : la langue se dit au titre, là où l'on clique (09/12/2026).
 .livre-porte__langue { font-family: var(--font-sans); font-size: 12px; font-weight: 400; color: var(--color-text-subtle); margin-left: 0.3rem; white-space: nowrap; }
-.livre-porte__st { font-family: var(--font-sans); font-size: var(--fs-small); line-height: 1.45; color: var(--color-text-muted); margin: 0; }
-.livre-porte__voix { font-family: var(--font-serif); font-style: italic; font-size: 1rem; line-height: 1.35; color: var(--color-accent); margin: 0; }
+.livre-porte__st { font-size: 1rem; line-height: 1.5; color: var(--color-text-muted); margin: 0.35rem 0 0; }
+.livre-porte__voix { font-family: var(--font-serif); font-style: italic; font-size: 1.05rem; line-height: 1.45; color: var(--color-accent); margin: 0.5rem 0 0; }
 .livre-porte__voix-auteur { display: block; font-family: var(--font-sans); font-style: normal; font-size: 12.5px; color: var(--color-text-subtle); margin-top: 0.2rem; }
-.livre-porte__infos {
-  padding-top: 0.6rem; border-top: 1px solid var(--color-rule-ghost);
-  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.3rem 0.6rem;
-}
-.livre-porte__prix { font-family: var(--font-sans); font-size: 1.05rem; font-weight: 600; color: var(--color-text); }
-.livre-porte__prix small { font-size: 12px; font-weight: 400; color: var(--color-text-subtle); margin-left: 0.3rem; }
-// Note et nouveauté (partial preuve-sociale, centrées sur /ressources-offertes/) : alignées ici, en petit.
-.livre-porte .ressources-book__rating, .livre-porte .ressources-book__novelty { justify-content: flex-start; margin: 0; font-size: 12.5px; }
-// La note coule comme du texte : en flex, chaque morceau (étoile, note, nombre, « sur Amazon.fr ») passait seul à la
-// ligne dans une carte étroite — six lignes à 320 px (mesuré le 07/11/2026).
-.livre-porte .ressources-book__rating { display: block; }
+.livre-porte__cover { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08), 0 12px 26px -12px rgba(15, 27, 54, 0.45); }
+.livre-porte__couv { display: block; text-decoration: none; }
+.livre-porte__cover-wrap { display: block; }
+// Preuves : revues, escales en accès libre, page en ligne
+.livre-preuve { margin: 0.8rem 0 0; padding-top: 0.6rem; border-top: 1px solid var(--color-rule-ghost); font-family: var(--font-sans); font-size: 14px; line-height: 1.55; color: var(--color-text-muted);
+  p { margin: 0; } i { font-family: var(--font-serif); font-size: 15.5px; color: var(--color-text); } a { font-weight: 600; } }
+.livre-preuve__lbl { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-pivot); margin: 0 0 0.25rem; }
+// Sans puce ni retrait : exemption inscrite dans _typography.scss (règle commune `main ul` / `main li`).
+.livre-preuve__escales { margin-top: 0.3rem !important; font-family: var(--font-serif); font-size: 16px; line-height: 1.45;
+  li { margin-bottom: 0.35rem !important; } a { font-weight: 400; color: var(--color-text-body); } }
+// Prix, note relevée, deux chemins : « Découvrir le livre » (bouton), « Acheter » (lien)
+.livre-porte__infos { font-family: var(--font-sans); font-size: 13px; color: var(--color-text-subtle); }
+.livre-porte__prix { display: block; font-family: var(--font-sans); font-size: 1.05rem; font-weight: 600; color: var(--color-text); }
+.livre-porte__prix small { font-size: 12.5px; font-weight: 400; color: var(--color-text-subtle); margin-left: 0.35rem; }
+.livre-porte .ressources-book__rating, .livre-porte .ressources-book__novelty { display: block; justify-content: flex-start; margin: 0.1rem 0 0; font-size: 12.5px; text-align: left; }
 .livre-porte .ressources-book__rating > * + * { margin-left: 0.3em; }
-// Note et date sous le prix, sur toute la largeur de la carte (à côté du prix, elles n'avaient que la moitié).
-.livre-porte__infos > .ressources-book__rating, .livre-porte__infos > .ressources-book__rating-date { flex-basis: 100%; }
-.livre-porte .ressources-book__rating-date { text-align: left; }
-.livre-porte__autre-edition { font-size: var(--fs-small); color: var(--color-text-muted); margin: 0.2rem 0 0; }
-.livre-porte__actions { display: flex; gap: 0.5rem; margin-top: 0.5rem; }
-a.livre-porte__btn {
-  flex: 1; text-align: center; white-space: nowrap; text-decoration: none; border-radius: 4px;
-  font-family: var(--font-sans); font-size: 13px; font-weight: 500; line-height: 1; padding: 0.65rem 0.4rem;
-}
-a.livre-porte__btn--fiche { flex: 1.7; background: #1A3A5C; color: #fff; }
+.livre-porte .ressources-book__rating-date { text-align: left; margin: 0; }
+.livre-porte__autre-edition { font-family: var(--font-sans); font-size: var(--fs-small); color: var(--color-text-muted); margin: 0.4rem 0 0; }
+.livre-porte__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.1rem; margin-top: 0.75rem; }
+a.livre-porte__btn--fiche { display: inline-flex; align-items: center; min-height: 40px; padding: 0 1rem; border-radius: 4px; background: #1A3A5C; color: #fff;
+  font-family: var(--font-sans); font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
 a.livre-porte__btn--fiche:hover { background: var(--color-accent-hover); color: #fff; }
-a.livre-porte__btn--achat { background: var(--color-bg-elevated); color: var(--color-accent); border: 1px solid var(--color-accent-soft); }
-a.livre-porte__btn--achat:hover { border-color: var(--color-accent); }
+a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--color-accent); }
 
-// Autres ouvrages : la même carte, en largeur (couverture à gauche)
-.livre-porte--large { display: grid; grid-template-columns: 150px minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
-.livre-porte--large .livre-porte__couv { grid-row: 2 / span 2; }
-.livre-porte--large .livre-porte__question { grid-column: 1 / -1; min-height: 0; }
-.livre-porte--large .livre-porte__couv { padding: 1.1rem 0 1.1rem 1.1rem; background: none; }
-.livre-porte--large .livre-porte__cover-wrap { width: 100%; }
-.livre-porte--large .livre-porte__corps { grid-column: 2; }
-.livre-porte--large .livre-porte__pied { grid-column: 2; }
+// La une : couverture | corps | preuves
+.livre-porte--une { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 4fr); gap: 0 2.25rem; align-items: start; }
+.livre-porte--une .livre-porte__question { font-size: 19px; margin-bottom: 0.45rem; }
+.livre-porte--une .livre-porte__titre { font-size: clamp(2.4rem, 4.2vw, 3.4rem); line-height: 1.04; letter-spacing: -0.01em; }
+.livre-porte--une .livre-porte__st { font-size: 1.2rem; }
+.livre-porte--une .livre-porte__voix { margin: 1.1rem 0 0; padding: 0 0 0 1.1rem; border: 0; border-left: 3px solid var(--color-accent); font-size: 1.5rem; line-height: 1.35; }
+.livre-porte--une .livre-porte__cover { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22); }
+.livre-porte__extrait { margin: 0.9rem 0 0;
+  summary { cursor: pointer; font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--color-text); }
+  p { color: var(--color-text-muted); margin: 0.5rem 0 0; } }
+.livre-porte__extrait-source { font-family: var(--font-sans); font-size: 13px; color: var(--color-text-subtle); margin-top: 0.3rem; }
+.livre-porte--une .livre-porte__infos { margin-top: 1rem; }
+.livre-porte--une .livre-porte__preuves { border-left: 1px solid var(--color-rule-soft); padding-left: 1.5rem;
+  > .livre-preuve:first-child { margin-top: 0; padding-top: 0; border-top: 0; } }
 
-// Téléphone : une colonne, couverture réduite à gauche du texte
-@media (max-width: 560px) {
-  .livres-portes, .livres-portes--larges { grid-template-columns: minmax(0, 1fr); }
-  .livre-porte, .livre-porte--large { display: grid; grid-template-columns: 96px minmax(0, 1fr); grid-template-rows: auto auto auto; }
-  .livre-porte--large .livre-porte__couv { grid-row: auto; }
-  .livre-porte__question { grid-column: 1 / -1; min-height: 0; }
-  .livre-porte__couv, .livre-porte--large .livre-porte__couv { padding: 0.9rem 0 0.9rem 0.9rem; background: none; }
-  .livre-porte__cover-wrap { width: 100%; }
-  .livre-porte__corps, .livre-porte--large .livre-porte__corps { padding: 0.9rem 0.9rem 0.4rem; grid-column: 2; }
-  .livre-porte__pied, .livre-porte--large .livre-porte__pied { grid-column: 1 / -1; padding: 0 0.9rem 0.9rem; }
+// Les autres livres : deux colonnes ; question, puis couverture et titre côte à côte
+.livres-portes { display: grid; gap: 0 2.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.livres-portes > .livre-porte { padding: 1.1rem 0 1.4rem; border-bottom: 1px solid var(--color-rule-soft); min-width: 0; }
+.livre-porte__g { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 1.1rem; align-items: start; }
+.livre-porte__pied { padding-top: 0.75rem; }
+
+@media (max-width: 1080px) {
+  .livre-porte--une { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .livre-porte--une .livre-porte__preuves { grid-column: 1 / -1; border-left: 0; padding: 1.1rem 0 0; margin-top: 1.25rem; border-top: 1px solid var(--color-rule-soft); }
 }
-@media (prefers-reduced-motion: reduce) { .livre-porte, .livre-porte__cover { transition: none; } }
-// Téléphone (audit du 07/11/2026) : à 320 px les deux boutons côte à côte débordaient ; empilés, 44 px de haut.
-@media (max-width: 767px) { a.livre-porte__btn { min-height: 44px; display: flex; align-items: center; justify-content: center; } }
-@media (max-width: 374px) { .livre-porte__actions { flex-direction: column; } }
+@media (max-width: 860px) {
+  .livres-portes { grid-template-columns: minmax(0, 1fr); }
+  .livre-porte--une { grid-template-columns: 120px minmax(0, 1fr); gap: 0 1.1rem; }
+  .livre-porte--une .livre-porte__titre { font-size: 2.1rem; }
+  .livre-porte--une .livre-porte__voix { font-size: 1.25rem; }
+}
+@media (max-width: 520px) {
+  .livre-porte--une { grid-template-columns: minmax(0, 1fr); }
+  .livre-porte--une .livre-porte__couv { max-width: 150px; margin-bottom: 1rem; }
+  .livre-porte__g { grid-template-columns: 84px minmax(0, 1fr); gap: 0.9rem; }
+  .livre-porte__question { font-size: 15.5px; }
+  .livre-porte--une .livre-porte__question { font-size: 17px; }
+}
 
 // ----- Page « Qu'est-ce que l'anthropie ? » : frontière et trois questions (mise en page : _anthropie-editoriale.scss) -----
 // Ce que l'hypothèse affirme / n'affirme pas.

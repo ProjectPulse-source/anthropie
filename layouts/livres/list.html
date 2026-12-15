@@ -3,6 +3,7 @@
 <article class="home-section">
   <header class="page-header">
     <h1 class="page-header__title">{{ partial "fr-typo.html" .Title }}</h1>
+    {{- if eq .Section "livres" }}{{ partial "signature-ligne.html" . }}{{ end }}
     {{- /* `sans_chapo: true` : même règle que _default/list.html (07/11/2026). Ce gabarit sert aussi /livresque/methode-et-corpus/
            (garde ci-dessous), qui le pose ; sans cette condition, le drapeau y restait sans effet (constaté au build, 16/11/2026). */ -}}
     {{ with and (not .Params.sans_chapo) (.Params.chapo | default .Description) }}
@@ -19,12 +20,14 @@
     {{ .Content }}
   </div>
   {{- else }}
-  {{/* Page refaite le 07/11/2026 (maquette L2+ retenue par l'auteur ; arbitrage Audit-08,
-       06_PROMOTION/MAQUETTES_PAGE_LIVRES_2026-11-07) : six portes d'entrée, une par livre, formulées par la question
-       du lecteur ; voix du livre ; prix ; « Découvrir le livre » puis « Acheter ». Fusion FR/EN sans doublon (fiche
-       native de la langue, sinon repli FR). Ordre ÉDITORIAL : celui de `commencer` (front matter de l'index, indexé
-       par slug). La présence vient du dépôt : un livre absent de `commencer` s'affiche quand même, à la suite, et le
-       build l'avertit. Corpus = `serie: "anthropie"`, même champ que l'accueil et la page À propos. */}}
+  {{/* Page refaite le 15/12/2026 : maquette A « La une », retenue par l'auteur (dossier
+       D:\PRO\06_PROMOTION\MAQUETTES_PAGE_LIVRES_2026-12-15\ ; avant : L2+ du 07/11/2026, arbitrage Audit-08). Un livre à la
+       une (`une` de l'index français, lu aussi par la page anglaise), puis les autres sous leur question, chacun avec ses
+       preuves (partials/livre-preuves.html) ; « Ce qui relie ces livres » replié ; « Prolonger la lecture ».
+       Fusion FR/EN sans doublon (fiche native de la langue, sinon repli FR). Ordre ÉDITORIAL : celui de `commencer`
+       (indexé par slug). La présence vient du dépôt : un livre absent de `commencer` s'affiche quand même, à la suite, et
+       le build l'avertit. Plus de groupes « corpus » / « autres ouvrages » : ils reléguaient les deux livres les plus
+       lus (décision de l'auteur, 15/12/2026). */}}
   {{- $livres := partial "livres-merged.html" . -}}
   {{- $ordre := slice -}}
   {{- range .Params.commencer }}
@@ -38,48 +41,49 @@
     {{- range $.Params.commencer }}{{ if eq .livre $slug }}{{ $vu = true }}{{ end }}{{ end -}}
     {{- if not $vu }}{{ warnf "livres : %q absent de `commencer` (%s) — affiché sans porte" $slug $.File.Path }}{{ $ordre = $ordre | append (dict "page" . "porte" nil) }}{{ end -}}
   {{- end }}
-  {{- $corpus = slice -}}{{- $autres = slice -}}
-  {{- range $ordre }}{{ if eq .page.Params.serie "anthropie" }}{{ $corpus = $corpus | append . }}{{ else }}{{ $autres = $autres | append . }}{{ end }}{{ end -}}
+  {{- $uneSlug := "" }}{{ with (index site.Sites 0).GetPage "/livres" }}{{ $uneSlug = .Params.une | default "" }}{{ end -}}
+  {{- $une := false -}}
+  {{- range $ordre }}{{ if eq .page.File.ContentBaseName $uneSlug }}{{ $une = . }}{{ else }}{{ $autres = $autres | append . }}{{ end }}{{ end -}}
+  {{- if and $uneSlug (not $une) }}{{ errorf "livres : `une` cite %q, absent de la page (%s)" $uneSlug $.File.Path }}{{ end -}}
 
-  {{- with $corpus }}
-  <section class="livres-groupe" aria-labelledby="livres-corpus-titre">
-    <h2 id="livres-corpus-titre" class="livres-sous">{{ if $isEn }}The anthropic corpus{{ else }}Le corpus anthropique{{ end }}</h2>
-    <div class="livres-portes">
-      {{- range . }}{{ partial "livre-porte.html" (dict "page" .page "porte" .porte "isEn" $isEn "large" false) }}{{ end }}
-    </div>
+  {{- with $une }}
+  <section class="livres-une" aria-labelledby="livres-une-titre">
+    <h2 id="livres-une-titre" class="livres-sous">{{ if $isEn }}Featured{{ else }}À la une{{ end }}</h2>
+    {{ partial "livre-porte.html" (dict "page" .page "porte" .porte "isEn" $isEn "une" true) }}
   </section>
   {{- end }}
 
   {{- with $autres }}
   <section class="livres-groupe" aria-labelledby="livres-autres-titre">
-    <h2 id="livres-autres-titre" class="livres-sous">{{ if $isEn }}Other works{{ else }}Autres ouvrages{{ end }}</h2>
-    <div class="livres-portes livres-portes--larges">
-      {{- range . }}{{ partial "livre-porte.html" (dict "page" .page "porte" .porte "isEn" $isEn "large" true) }}{{ end }}
+    <h2 id="livres-autres-titre" class="publications-h2 section-title">{{ if $une }}{{ if $isEn }}The other books, by question{{ else }}Les autres livres, par question{{ end }}{{ else }}{{ if $isEn }}The books, by question{{ else }}Les livres, par question{{ end }}{{ end }}</h2>
+    <div class="livres-portes">
+      {{- range . }}{{ partial "livre-porte.html" (dict "page" .page "porte" .porte "isEn" $isEn "une" false) }}{{ end }}
     </div>
   </section>
   {{- end }}
+  {{- with $une }}{{ $corpus = slice . }}{{ end -}}
+
+  <details class="livres-relie"><summary>{{ if $isEn }}What connects these books{{ else }}Ce qui relie ces livres{{ end }}</summary>
+    <div class="article__body livres-projet">{{ .Content }}</div>
+  </details>
   <p class="livres-note">{{ if $isEn }}Formats and other Amazon marketplaces on each book's page.{{ else }}Formats et autres pays sur la fiche de chaque livre.{{ end }}</p>
 
-  <section class="livres-groupe" aria-labelledby="livres-projet-titre">
-    <h2 id="livres-projet-titre" class="livres-sous">{{ if $isEn }}The project{{ else }}Le projet{{ end }}</h2>
-    <div class="article__body livres-projet">
-      {{ .Content }}
-    </div>
-  </section>
-
+  {{ partial "prolonger-lecture.html" (dict "isEn" $isEn "cibles" (slice (slice "/publications" "Publications" "Publications") (slice "/ressources" "Ressources" "Resources") (slice "/serie-awp" "Anthropie Working Papers" "Anthropy Working Papers") (slice "/contact" "Contact" "Contact"))) }}
   {{- end }}
+  {{- if ne .Section "livres" }}
   <div class="page-exit">
     <a href="{{ "/serie-awp/" | relLangURL }}" class="text-link">
       {{ if $isEn }}View the Working Papers →{{ else }}Voir la série AWP →{{ end }}
     </a>
   </div>
+  {{- end }}
 </article>
 
-{{/* Schema.org ItemList des ouvrages — ordre aligné sur la liste visible (ordre de `commencer` : corpus, puis autres ouvrages) */}}
+{{/* Schema.org ItemList des ouvrages — ordre de la liste visible : le livre à la une ($corpus), puis les autres ($autres) */}}
 {{- if eq .Section "livres" -}}
 {{- $items := slice -}}
 {{- $pos := 0 -}}
-{{- range (append $autres $corpus) -}}
+{{- range ($corpus | append $autres) -}}
   {{- $pos = add $pos 1 -}}
   {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "item" (dict "@type" "Book" "name" .page.Title "url" .page.Permalink)) -}}
 {{- end -}}

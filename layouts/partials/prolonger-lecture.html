@@ -1,0 +1,17 @@
+{{- /* prolonger-lecture.html — bloc final « Prolonger la lecture » (/publications/ et /livres/, maquettes A du 15/12/2026).
+       Entrée : dict { isEn, cibles : liste de [chemin, libellé FR, libellé EN] }. Chaque destination porte la première
+       phrase de sa description publiée (page de la langue, sinon française) ; une destination introuvable arrête la
+       construction. Styles : .pubs-prol* (_publication-card.scss). */ -}}
+{{- $isEn := .isEn -}}
+{{- $frSite := index site.Sites 0 -}}
+<section class="pubs-prol" aria-labelledby="prolonger-la-lecture">
+  <h2 class="publications-h2 section-title" id="prolonger-la-lecture">{{ if $isEn }}Keep reading{{ else }}Prolonger la lecture{{ end }}</h2>
+  <div class="pubs-prol__g">
+  {{- range $c := .cibles }}
+    {{- $pg := site.GetPage (index $c 0) }}{{ if not $pg }}{{ $pg = $frSite.GetPage (index $c 0) }}{{ end -}}
+    {{- with $pg }}
+    <a class="pubs-prol__c" href="{{ .RelPermalink }}"><span class="pubs-prol__t">{{ cond $isEn (index $c 2) (index $c 1) }}&nbsp;→</span>{{ with .Description }}<span class="pubs-prol__d">{{ (partial "chapo-phrases.html" .).premiere | partial "fr-typo.html" }}</span>{{ end }}</a>
+    {{- else }}{{ errorf "prolonger-lecture : page introuvable (%s)" (index $c 0) }}{{ end }}
+  {{- end }}
+  </div>
+</section>

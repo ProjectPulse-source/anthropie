@@ -10,6 +10,8 @@ Section `awp` : quatre sorties par working paper — `single.html` plus **BibTeX
 
 Fiche livre (`livres/single.html`, maquette B+ v2 validée le 07/11/2026) : le livre reste visible à chaque étape — marge d'achat collante sur ordinateur, barre compacte sur téléphone (`partials/book-barre.html` + `static/js/book-barre.js`, cachée quand la marge ou le second appel `partials/book-appel.html` est à l'écran). Blocs propres à un livre par champs facultatifs (`surtitre`, `accroche`, `extrait_voix`) ; un composant HTML du corps (`book-parcours`, `book-colonnes`…) qui est une liste s'inscrit aux exemptions de `main li` dans `_typography.scss`.
 
+Page `/livres/` (maquette A « La une », retenue par l'auteur le 15/12/2026 ; `D:\PRO\06_PROMOTION\MAQUETTES_PAGE_LIVRES_2026-12-15\`) : un livre à la une (`une:` de `content/livres/_index.md`, lu aussi par la page anglaise), puis les autres sous leur question (`commencer`, question du lecteur en marine, plus visible : demande de l'auteur) ; preuves par `partials/livre-preuves.html` (revues des fiches de publications qui renvoient au livre, escales en accès libre, page en ligne : `en_ligne` de `commencer` sinon `ressources_livre`) ; « Ce qui relie ces livres » replié ; « Prolonger la lecture » (`partials/prolonger-lecture.html`, commun avec `/publications/`). Plus de groupes « corpus » / « autres ouvrages ». Aucun chiffre de ventes (auteur, 15/12).
+
 Menu : la rubrique en cours se calcule dans `partials/menu-actif.html` (sous-pages comprises), onglet sur le bord du bandeau.
 
 Section `publications` : tuile de revue **160×107** (`.pub-thumb`, `_publication-card.scss`) que réemploie le mur presse de `/a-propos/` (`partials/presse-wall.html`, liens `/publications/#<slug>`).

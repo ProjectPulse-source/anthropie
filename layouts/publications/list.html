@@ -140,18 +140,7 @@
     {{- end }}
   </div>
 
-  {{- /* Prolonger la lecture : quatre destinations, chacune avec la première phrase de sa description publiée. */ -}}
-  <section class="pubs-prol" aria-labelledby="prolonger-la-lecture">
-    <h2 class="publications-h2 section-title" id="prolonger-la-lecture">{{ if $isEn }}Keep reading{{ else }}Prolonger la lecture{{ end }}</h2>
-    <div class="pubs-prol__g">
-    {{- range $c := slice (slice "/ressources" "Ressources" "Resources") (slice "/livres" "Livres" "Books") (slice "/serie-awp" "Anthropie Working Papers" "Anthropy Working Papers") (slice "/contact" "Contact" "Contact") }}
-      {{- $pg := site.GetPage (index $c 0) }}{{ if not $pg }}{{ $pg = $frSite.GetPage (index $c 0) }}{{ end -}}
-      {{- with $pg }}
-      <a class="pubs-prol__c" href="{{ .RelPermalink }}"><span class="pubs-prol__t">{{ cond $isEn (index $c 2) (index $c 1) }}&nbsp;→</span>{{ with .Description }}<span class="pubs-prol__d">{{ (partial "chapo-phrases.html" .).premiere | partial "fr-typo.html" }}</span>{{ end }}</a>
-      {{- else }}{{ errorf "publications : page introuvable (%s)" (index $c 0) }}{{ end }}
-    {{- end }}
-    </div>
-  </section>
+  {{ partial "prolonger-lecture.html" (dict "isEn" $isEn "cibles" (slice (slice "/ressources" "Ressources" "Resources") (slice "/livres" "Livres" "Books") (slice "/serie-awp" "Anthropie Working Papers" "Anthropy Working Papers") (slice "/contact" "Contact" "Contact"))) }}
 </div>
 <script>
   (function () {

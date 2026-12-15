@@ -1,0 +1,34 @@
+{{- /* livre-preuves.html — ce qui, hors de la page, atteste un livre sur /livres/ (maquette A, retenue par l'auteur le
+       15/12/2026 ; dossier D:\PRO\06_PROMOTION\MAQUETTES_PAGE_LIVRES_2026-12-15\). Rien n'est saisi ici, tout se lit :
+         En revue    : les revues où l'auteur a publié un texte dont la fiche renvoie au livre (`related_book` des fiches de
+                       content/publications/, billets exclus) ; le lien mène à /publications/ ;
+         En accès libre (escales: true) : les escales du livre publiées sur le site (partials/escales-du-livre.html) ;
+         En ligne    : la page du site qui prolonge le livre — `en_ligne` de son entrée `commencer` (index français), sinon
+                       la première de ses `ressources_livre` ; titre de la page dans la langue de la page.
+       Entrée : dict { page (fiche du livre), isEn, escales (bool) }. */ -}}
+{{- $p := .page }}{{ $isEn := .isEn }}{{ $slug := $p.File.ContentBaseName -}}
+{{- $frSite := index site.Sites 0 -}}
+{{- $revues := slice -}}
+{{- range where $frSite.RegularPages "Type" "publications" }}{{ if and (eq .Params.related_book $slug) (ne .Params.source_type "Blog") (not (in $revues .Params.revue)) }}{{ $revues = $revues | append .Params.revue }}{{ end }}{{ end -}}
+{{- with sort $revues }}
+<div class="livre-preuve"><span class="livre-preuve__lbl">{{ if $isEn }}In journals{{ else }}En revue{{ end }}</span>
+  <p>{{ if $isEn }}On these questions, the author has published in{{ else }}Sur ces questions, l’auteur a publié dans{{ end }} {{ $n := slice }}{{ range . }}{{ $n = $n | append (printf "<i>%s</i>" .) }}{{ end }}{{ delimit $n "&nbsp;· " | safeHTML }}. <a href="{{ "publications/" | relLangURL }}">{{ if $isEn }}Publications{{ else }}Ses publications{{ end }}&nbsp;→</a></p></div>
+{{- end }}
+{{- if .escales }}
+  {{- with partial "escales-du-livre.html" (dict "slug" $slug "forme" "liste" "classe" "livre-preuve__escales") }}
+<div class="livre-preuve"><span class="livre-preuve__lbl">{{ if $isEn }}Free to read{{ else }}En accès libre{{ end }}</span>
+  <p>{{ if $isEn }}Read in full, in French:{{ else }}À lire en entier, en ligne&nbsp;:{{ end }}</p>{{ . }}</div>
+  {{- end }}
+{{- end }}
+{{- $url := "" -}}
+{{- with $frSite.GetPage "/livres" }}{{ range .Params.commencer }}{{ if eq .livre $slug }}{{ $url = .en_ligne | default "" }}{{ end }}{{ end }}{{ end -}}
+{{- if not $url }}{{ with $p.Params.ressources_livre }}{{ $url = (index . 0).url }}{{ end }}{{ end -}}
+{{- with $url }}
+  {{- $u := . }}{{ $cible := site.GetPage $u }}{{ if not $cible }}{{ $cible = $frSite.GetPage $u }}{{ end -}}
+  {{- /* Une fiche peut déclarer l'adresse publiée (ex. /en/register-of-offloaded-costs/) plutôt que le chemin de contenu. */ -}}
+  {{- if not $cible }}{{ range site.Pages }}{{ if eq .RelPermalink $u }}{{ $cible = . }}{{ end }}{{ end }}{{ end -}}
+  {{- with $cible }}
+<div class="livre-preuve"><span class="livre-preuve__lbl">{{ if $isEn }}Online{{ else }}En ligne{{ end }}</span>
+  <p><a href="{{ .RelPermalink }}"{{ if and $isEn (ne .Lang "en") }} hreflang="fr" lang="fr"{{ end }}>{{ partial "fr-typo.html" .Title }}&nbsp;→</a></p></div>
+  {{- else }}{{ errorf "livre-preuves : page introuvable (%s) pour %s" $url $slug }}{{ end }}
+{{- end -}}

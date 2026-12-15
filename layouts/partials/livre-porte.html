@@ -1,18 +1,19 @@
-{{- /* livre-porte.html — carte d'un livre sur /livres/ (maquette L2+, validée par l'auteur le 07/11/2026 ;
-       06_PROMOTION/MAQUETTES_PAGE_LIVRES_2026-11-07, arbitrage Audit-08). Remplace partials/livre-carte.html.
+{{- /* livre-porte.html — un livre sur /livres/ (maquette A « La une », retenue par l'auteur le 15/12/2026 ; dossier
+       D:\PRO\06_PROMOTION\MAQUETTES_PAGE_LIVRES_2026-12-15\ ; avant : L2+ du 07/11/2026, arbitrage Audit-08).
 
-       Ordre de lecture : la QUESTION du lecteur (porte), la couverture, le titre, une ligne, la VOIX du livre,
-       le prix, puis deux chemins — « Découvrir le livre » (fiche) d'abord, « Acheter » ensuite.
-       Entrée : dict { page (fiche), porte (entrée de `commencer` de l'index, ou nil), isEn (langue de la PAGE),
-       large (bool : carte en largeur, autres ouvrages) }.
-
-       Rien n'est recopié : question et ligne viennent de l'index (table indexée par slug) ; la voix vient de
-       `extrait_voix` de la fiche (`ligne` si la phrase de carte diffère de la chute, sinon `chute`), texte déjà
-       vérifié verbatim contre la dernière édition ; la note passe par preuve-sociale (règle unique liste/fiche) ;
-       le lien d'achat par amazon-href (balise Attribution). */ -}}
+       Deux formes, mêmes données :
+         une   : couverture en grand ; la QUESTION du lecteur, plus visible (demande de l'auteur, 15/12) ; titre, ligne,
+                 voix en exergue, un extrait vérifié à déplier, prix et note, « Découvrir le livre » puis « Acheter » ;
+                 à droite, les preuves (revues, escales en accès libre, page en ligne) ;
+         carte : la question, couverture et titre côte à côte, ligne, voix ; preuves ; prix et note ; les deux chemins.
+       Rien n'est recopié : question et ligne viennent de l'index (`commencer`) ; la voix et l'extrait de `extrait_voix`
+       de la fiche (texte vérifié verbatim contre la dernière édition) ; la note passe par preuve-sociale (règle unique
+       liste/fiche) ; le lien d'achat par amazon-href (balise Attribution) ; les preuves par livre-preuves.html.
+       Entrée : dict { page (fiche), porte (entrée de `commencer`, ou nil), isEn (langue de la PAGE), une (bool) }. */ -}}
 {{- $p := .page -}}
 {{- $isEn := .isEn -}}
 {{- $porte := .porte -}}
+{{- $une := .une -}}
 {{- $repli := and $isEn (eq $p.Lang "fr") -}}
 {{- $v := $p.Params.extrait_voix -}}
 {{- $ligne := "" -}}{{- $auteur := "" -}}
@@ -22,31 +23,53 @@
 {{- $achat := $broche | default $kindle -}}
 {{- $price := "" -}}
 {{- with $p.Params.price -}}{{- $cur := $p.Params.currency | default "EUR" -}}{{- $price = cond (eq $cur "USD") (printf "$%s" .) (printf "%s&nbsp;€" (cond $isEn . (replace . "." ","))) -}}{{- end -}}
-<article class="livre-porte{{ if .large }} livre-porte--large{{ end }}"{{ if $repli }} lang="fr"{{ end }}>
-  {{- with $porte }}{{ with .pour }}<p class="livre-porte__question"{{ if $repli }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}{{ end }}
+{{- $en := eq $p.Lang "en" -}}
+{{- $st := "" -}}{{- with $porte }}{{ $st = .pourquoi }}{{ end -}}
+
+{{- define "partials/inline/livre-porte-pied.html" -}}
+{{- $p := .p }}{{ $isEn := .isEn }}{{ $repli := .repli -}}
+<div class="livre-porte__infos">
+  {{- with .price }}<span class="livre-porte__prix">{{ . | safeHTML }}<small>{{ if $isEn }}paperback{{ else }}broché{{ end }}{{ with $p.Params.pages }} · {{ . }}&nbsp;p.{{ end }}{{ if $repli }} · <span lang="en">in French</span>{{ end }}</small></span>{{ end }}
+  {{- if not $isEn }}{{ partial "preuve-sociale.html" $p }}{{ end }}
+</div>
+{{- range $p.Translations }}
+<p class="livre-porte__autre-edition">{{ if eq .Lang "en" }}Aussi en anglais&nbsp;: {{ else }}Also in French: {{ end }}<a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}"><i>{{ .Title }}</i></a></p>
+{{- end }}
+<div class="livre-porte__actions">
+  <a class="livre-porte__btn livre-porte__btn--fiche" href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ if $isEn }}Discover the book{{ else }}Découvrir le livre{{ end }}</a>
+  {{- with .achat }}<a class="livre-porte__achat" href="{{ partial "amazon-href.html" . }}" target="_blank" rel="noopener noreferrer">{{ if $isEn }}Buy{{ else }}Acheter{{ end }}</a>{{ end }}
+</div>
+{{- end -}}
+
+<article class="livre-porte{{ if $une }} livre-porte--une{{ end }}"{{ if $repli }} lang="fr"{{ end }}>
+  {{- if $une }}
   <a class="livre-porte__couv" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
-    {{- partial "book-cover.html" (dict "slug" $p.File.ContentBaseName "alt" "" "wrapClass" "livre-porte__cover-wrap" "class" "livre-porte__cover" "sizes" "160px" "lang" $p.Lang) -}}
+    {{- partial "book-cover.html" (dict "slug" $p.File.ContentBaseName "alt" "" "wrapClass" "livre-porte__cover-wrap" "class" "livre-porte__cover" "sizes" "(max-width: 860px) 150px, 300px" "lang" $p.Lang) -}}
   </a>
   <div class="livre-porte__corps">
+    {{- with $porte }}{{ with .pour }}<p class="livre-porte__question"{{ if $repli }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}{{ end }}
     <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
-    {{- $st := "" -}}{{- with $porte }}{{ $st = .pourquoi }}{{ end -}}
     {{- with ($st | default $p.Params.subtitle) }}<p class="livre-porte__st"{{ if and $repli $st }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}
-    {{- $en := eq $p.Lang "en" -}}
-    {{- with $ligne }}<p class="livre-porte__voix">{{ if $en }}“{{ . }}”{{ else }}«&nbsp;{{ partial "fr-typo.html" . }}&nbsp;»{{ end }}{{ with $auteur }}<span class="livre-porte__voix-auteur"{{ if and $repli $v.ligne_auteur_en }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</span>{{ end }}</p>{{ end }}
+    {{- with $ligne }}<blockquote class="livre-porte__voix">{{ if $en }}“{{ . }}”{{ else }}«&nbsp;{{ partial "fr-typo.html" . }}&nbsp;»{{ end }}{{ with $auteur }}<span class="livre-porte__voix-auteur">{{ partial "fr-typo.html" . }}</span>{{ end }}</blockquote>{{ end }}
+    {{- with $v }}{{ with .paragraphes }}
+    <details class="livre-porte__extrait"><summary>{{ if $isEn }}An excerpt from the book{{ else }}Un extrait du livre{{ end }}</summary><p>{{ index . 0 | markdownify | partial "fr-typo.html" }}</p>{{ with $v.source }}<div class="livre-porte__extrait-source">{{ partial "fr-typo.html" . }}</div>{{ end }}</details>
+    {{- end }}{{ end }}
+    {{ partial "inline/livre-porte-pied.html" (dict "p" $p "isEn" $isEn "repli" $repli "price" $price "achat" $achat) }}
   </div>
-  {{- /* Pied de carte hors du corps : sur téléphone il passe sous la couverture, sur toute la largeur (audit du 07/11/2026 :
-         dans la colonne de texte, la note s'étalait sur quatre à six lignes à 320 px). */}}
-  <div class="livre-porte__pied">
-    <div class="livre-porte__infos">
-      {{- with $price }}<span class="livre-porte__prix">{{ . | safeHTML }}<small>{{ if $isEn }}paperback{{ else }}broché{{ end }}{{ with $p.Params.pages }} · {{ . }}&nbsp;p.{{ end }}{{ if $repli }} · <span lang="en">in French</span>{{ end }}</small></span>{{ end }}
-      {{- if not $isEn }}{{ partial "preuve-sociale.html" $p }}{{ end }}
-    </div>
-    {{- range $p.Translations }}
-    <p class="livre-porte__autre-edition">{{ if eq .Lang "en" }}Aussi en anglais&nbsp;: {{ else }}Also in French: {{ end }}<a href="{{ .RelPermalink }}" hreflang="{{ .Lang }}"><i>{{ .Title }}</i></a></p>
-    {{- end }}
-    <div class="livre-porte__actions">
-      <a class="livre-porte__btn livre-porte__btn--fiche" href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ if $isEn }}Discover the book{{ else }}Découvrir le livre{{ end }}</a>
-      {{- with $achat }}<a class="livre-porte__btn livre-porte__btn--achat" href="{{ partial "amazon-href.html" . }}" target="_blank" rel="noopener noreferrer">{{ if $isEn }}Buy{{ else }}Acheter{{ end }}</a>{{ end }}
+  <div class="livre-porte__preuves">{{ partial "livre-preuves.html" (dict "page" $p "isEn" $isEn "escales" true) }}</div>
+  {{- else }}
+  {{- with $porte }}{{ with .pour }}<p class="livre-porte__question"{{ if $repli }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}{{ end }}
+  <div class="livre-porte__g">
+    <a class="livre-porte__couv" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
+      {{- partial "book-cover.html" (dict "slug" $p.File.ContentBaseName "alt" "" "wrapClass" "livre-porte__cover-wrap" "class" "livre-porte__cover" "sizes" "110px" "lang" $p.Lang) -}}
+    </a>
+    <div class="livre-porte__corps">
+      <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
+      {{- with ($st | default $p.Params.subtitle) }}<p class="livre-porte__st"{{ if and $repli $st }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}
+      {{- with $ligne }}<p class="livre-porte__voix">{{ if $en }}“{{ . }}”{{ else }}«&nbsp;{{ partial "fr-typo.html" . }}&nbsp;»{{ end }}{{ with $auteur }}<span class="livre-porte__voix-auteur"{{ if and $repli $v.ligne_auteur_en }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</span>{{ end }}</p>{{ end }}
     </div>
   </div>
+  <div class="livre-porte__preuves">{{ partial "livre-preuves.html" (dict "page" $p "isEn" $isEn "escales" false) }}</div>
+  <div class="livre-porte__pied">{{ partial "inline/livre-porte-pied.html" (dict "p" $p "isEn" $isEn "repli" $repli "price" $price "achat" $achat) }}</div>
+  {{- end }}
 </article>

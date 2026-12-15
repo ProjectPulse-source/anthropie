@@ -1,5 +1,17 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-15 (suite) — `/livres/` refondue en maquette A « La une » (FR et EN), décisions de l'auteur du 15/12
+
+- *L'Odyssée des idées* à la une (question, thèse, extrait vérifié à déplier, note relevée, six escales en accès libre) ;
+  les cinq autres livres sous leur question, question plus visible (demande de l'auteur) ; aucun chiffre de ventes.
+- Preuves calculées (`partials/livre-preuves.html`) : revues des fiches de publications qui renvoient au livre, escales
+  (`partials/escales-du-livre.html`, forme liste), page en ligne (`en_ligne` dans `commencer` pour *Un président…* et
+  *Livresque*, sinon `ressources_livre` ; adresse publiée acceptée). « Prolonger la lecture » mis en commun avec
+  `/publications/` (`partials/prolonger-lecture.html`). Groupes corpus / autres ouvrages retirés.
+- Contrôles (build de la CI en local) : typo 0, balisage 0, `check-all --ci` 0 (taille de texte vue mordre à 11,5 px,
+  corrigée), liens 0 critique sur 228 pages, dates concordantes, `check-replis` OK, recette 320-1 600 px FR et EN OK ;
+  `/livresque/methode-et-corpus/` (même gabarit) inchangée.
+
 ## 2026-12-15 — `/publications/` refondue en maquette A « La une » (FR et EN), sur « Go pour A » de l'auteur
 
 - **Origine** : pièce `ARBITRAGE_PUBLICATIONS.pdf` (14/12), arbitrée point par point ; trois maquettes HTML sur les données
