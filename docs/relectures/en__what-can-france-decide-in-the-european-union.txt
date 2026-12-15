@@ -1,11 +1,11 @@
-# relu le 2026-12-13 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 433899a80e2eb5c5 (1008 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-15 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 0ac76426c0538fce (1009 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 By Stéphane Lalut, economist and independent researcher.
 France sets its own school curricula: the Treaties leave the content of teaching to the Member States.
 In the Council of the Union, it can block VAT harmonisation on its own, since that requires unanimity; under ordinary qualified majority, when all twenty-seven vote, it needs at least three allies to block a text.
 In the public legislative votes of the Council, from 22 December 2009 to 11 December 2026, it voted against twice, and the two texts were adopted; it abstained three times and voted in favour in every other case.
-Page updated 13 December 2026
+Page updated 15 December 2026
 Presidential promises
 What do France’s votes in the Council show?
 Of the 1,789 entries in the record of the Council’s public legislative votes, from 22 December 2009 to 11 December 2026, 1,784 show a vote in favour by France, 3 an abstention and 2 a vote against: French governments therefore approved almost all the texts in this record.
@@ -549,6 +549,7 @@ That they represent two distinct votes is not established: they bear the same da
 The Council’s monthly summary of acts for May 2021 (document ST 8962/21, published on 28 June 2021) mentions no Council meeting on that day; for that day it lists only one act, a common foreign and security policy decision adopted by written procedure, outside the scope of legislative acts, and it reports no legislative written procedure in the month.
 The Council’s voting-results search, consulted on 12 October 2026, returns votes on 10 May and then on 26 May 2021, and none in between; the Council’s document register contains no voting result in the week of 17 May 2021, while it does contain those of the previous week.
 As they could not be corroborated, the published count does not include them.
+Asked on 26 November 2026, the public information service of the Council’s General Secretariat replied on 14 December that no vote is recorded in its database for that date; it could not look up the two procedures, whose identifiers no longer lead to any page, and states that its reply is not an official position of the Council.
 None of the documents read makes it possible to say which act they concerned, or whether they reflect a data-entry error, a duplicate or a vote that was never published.
 The five acts.
 For each, the Council’s “voting result” note and the act published in the Official Journal, in French and in English, were archived on 12 October 2026.

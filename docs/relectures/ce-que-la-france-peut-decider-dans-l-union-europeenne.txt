@@ -1,11 +1,11 @@
-# relu le 2026-12-13 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte cbb5ddfdc422db57 (1011 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-15 ; texte servi de /ce-que-la-france-peut-decider-dans-l-union-europeenne/ ; empreinte a7878882e5eb7d4d (1012 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider la France dans l’Union européenne ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 La France fixe elle-même ses programmes scolaires : les traités laissent aux États le contenu de l’enseignement.
 Au Conseil de l’Union, elle peut bloquer seule une harmonisation de la TVA, qui exige l’unanimité ; à la majorité qualifiée ordinaire, quand les Vingt-Sept votent, elle doit trouver au moins trois alliés pour bloquer un texte.
 Dans les votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, elle a voté contre deux fois, et les deux textes ont été adoptés ; elle s’est abstenue trois fois et a voté pour dans tous les autres cas.
-Page mise à jour le 13 décembre 2026
+Page mise à jour le 15 décembre 2026
 Promesses présidentielles
 Que disent les votes de la France au Conseil ?
 Sur les 1 789 entrées du relevé des votes législatifs publics du Conseil, du 22 décembre 2009 au 11 décembre 2026, 1 784 indiquent un vote favorable de la France, 3 une abstention et 2 un vote contre : les gouvernements français ont donc approuvé presque tous les textes de ce relevé.
@@ -549,6 +549,7 @@ Qu’elles correspondent à deux votes distincts n’est pas établi : elles por
 Le récapitulatif mensuel des actes du Conseil pour mai 2021 (document ST 8962/21, publié le 28 juin 2021) ne mentionne aucune réunion du Conseil ce jour-là ; pour ce jour, il ne porte qu’un acte, une décision de politique étrangère et de sécurité commune adoptée par procédure écrite, hors du champ des actes législatifs, et il ne signale aucune procédure écrite législative dans le mois.
 La recherche des votes du Conseil, consultée le 12 octobre 2026, rend des votes le 10 mai, puis le 26 mai 2021, et aucun entre les deux ; le registre des documents du Conseil ne contient aucun résultat de vote la semaine du 17 mai 2021, alors qu’il contient ceux de la semaine précédente.
 Faute de corroboration, le compte publié ne les intègre pas.
+Interrogé le 26 novembre 2026, le service d’information au public du Secrétariat général du Conseil a répondu le 14 décembre qu’aucun vote n’est enregistré dans sa base de données à cette date ; il n’a pas pu rechercher les deux procédures, dont les identifiants ne renvoient plus à aucune page, et précise que sa réponse ne constitue pas une position officielle du Conseil.
 Quel acte elles concernaient, et s’il s’agit d’une erreur de saisie, d’un doublon ou d’un vote jamais publié, aucune des pièces lues ne permet de le dire.
 Les cinq actes.
 Pour chacun, la note « résultat de vote » du Conseil et l’acte publié au Journal officiel, en français et en anglais, ont été archivés le 12 octobre 2026.
