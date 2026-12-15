@@ -10,7 +10,10 @@ cascade:
   og_image: "images/og-publications.jpg"
   og_image_alt: "Publications — Recensions & articles. On ne crée pas l'ordre, on déplace le désordre."
 accroche: "Non pas *combien* coûte une politique publique, mais *qui* en porte le coût. Non pas *si* une transition a lieu, mais *vers qui* se déplace le désordre qu'elle prétend résoudre."  # recopiée du texte de l'auteur (paragraphe replié en fin de page) ; maquette D2, 26/11/2026
-exergue: nonfiction-fressoz  # fiche dont la première phrase ouvre l'ensemble de son thème (choix de l'auteur, facultatif)
+une: [en-attendant-nadeau-muhlhoff, alternatives-economiques-teletravail, revue-projet-commune-republique, la-vie-des-idees-khalili,
+      la-grande-conversation-dette-francaise, nonfiction-fressoz, terrestres-sous-le-cloud-la-fournaise]
+# ↑ la une (maquette A, retenue par l'auteur le 15/12/2026) : principal, trois secondaires, rangée de trois. Lue aussi par la page
+#   anglaise (une seule source). Une fiche inconnue arrête la construction ; une liste courte se complète par les plus récentes.
 ---
 
 <details class="publications-chantiers"><summary>Ce qui relie ces textes</summary>

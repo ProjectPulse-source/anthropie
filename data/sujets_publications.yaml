@@ -1,0 +1,33 @@
+# Sujets de /publications/ (maquette A « La une », retenue par l'auteur le 15/12/2026 : « Go pour A » ; arbitrage
+# D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\ARBITRAGE.md, point C1). Remplace themes_publications.yaml : les
+# thèmes déduits des working papers étiquetaient mal des textes (Neel & Chavez en « Numérique », Vuillemey et Ridde en
+# « Dette publique », Alternatives Économiques sans thème, donc introuvable par filtre).
+# Un sujet = une question de lecteur. Chaque fiche déclare les siens (`sujets:`, plusieurs possibles) ; un identifiant
+# inconnu ou une fiche sans sujet arrête la construction. Ordre de ce fichier = ordre d'affichage (cartes et filtres).
+# Une seule passerelle par sujet : `page` (page du site ; image = sa vignette d'index, vig-…) ou `awp` (working paper).
+# `type` donne le libellé de la passerelle : dossier | donnees | page | awp.
+- id: ia
+  fr: "Intelligence artificielle et société"
+  en: "Artificial intelligence and society"
+  page: "/intelligence-artificielle-et-societe/"
+  type: dossier
+- id: dette
+  fr: "Dette publique et finances publiques"
+  en: "Public debt and public finances"
+  page: "/qui-paie-la-dette-publique/"
+  type: donnees
+- id: energie
+  fr: "Énergie et environnement"
+  en: "Energy and environment"
+  page: "/decouplage-energie-croissance/"
+  type: donnees
+- id: histoire
+  fr: "Histoire, savoir et transmission"
+  en: "History, knowledge and transmission"
+  page: "/comment-lecriture-a-transforme-la-pensee/"
+  type: page
+- id: travail
+  fr: "Travail et entreprises"
+  en: "Work and business"
+  awp: "awp-01"
+  type: awp

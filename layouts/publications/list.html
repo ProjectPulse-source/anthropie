@@ -1,97 +1,199 @@
+{{- define "partials/inline/pubs-kick.html" -}}
+{{- $p := .p }}{{ $isEn := .isEn -}}
+{{- $genres := dict "recension" (cond $isEn "Review" "Recension") "article" "Article" "billet" (cond $isEn "Blog post" "Billet") -}}
+<p class="pub-entree__meta">{{ with index $genres ($p.Params.genre | default "") }}<span class="pub-entree__genre pub-entree__genre--{{ $p.Params.genre }}">{{ . }}</span> {{ end }}<i class="pub-entree__revue">{{ $p.Params.revue }}</i>{{ if eq $p.Params.source_type "Académique" }} <span class="pub-entree__academique">· {{ if $isEn }}academic journal{{ else }}revue académique{{ end }}</span>{{ end }} · <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ partial "date-affichee.html" (dict "t" $p.Date "fmt" ":date_long" "en" $isEn) }}</time>{{ if $isEn }} · <span lang="en">In French</span>{{ end }}</p>
+{{- end -}}
+
+{{- define "partials/inline/pubs-court.html" -}}
+{{- $p := .p }}{{ $isEn := .isEn -}}
+{{- $chapo := cond (and $isEn $p.Params.chapo_en) $p.Params.chapo_en $p.Params.chapo -}}
+<article class="{{ .cls }}">{{ partial "inline/pubs-kick.html" . }}<h3 class="{{ .cls }}__titre"><a href="{{ $p.Params.url_externe }}" target="_blank" rel="noopener"{{ if $isEn }} lang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}<span class="pub-entree__ext" aria-hidden="true">&nbsp;↗</span></a></h3><p class="pub-entree__chapo">{{ (partial "chapo-phrases.html" ($chapo | default "")).premiere | safeHTML }}</p></article>
+{{- end -}}
+
 {{ define "main" }}
-{{- /* Page /publications/ — maquette F4.2 retenue par l'auteur (26/11/2026 ; cinq contre-expertises arbitrées :
-       D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-11-26\03_ARBITRAGE_PUBLICATIONS.md). Remplace D2 (même jour).
-       Ordre : en-tête sur une bande (titre, accroche de l'auteur, accès au catalogue) ; montage éditorial en trois
-       ensembles, calculé à partir des fiches (partials/publications-montage.html) ; revues et supports ; catalogue
-       complet filtrable par thème et par genre, groupé par année ; le texte de l'auteur replié.
-       AUCUN COMPTE AFFICHÉ (décision de l'auteur, 26/11/2026). Les fiches n'existent qu'en français ; la page anglaise
-       les marque « In French ». */ -}}
+{{- /* Page /publications/ — maquette A « La une », retenue par l'auteur le 15/12/2026 (« Go pour A ») ; arbitrage de la pièce
+       ARBITRAGE_PUBLICATIONS et maquettes : D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\. Remplace F4.2 (26/11).
+       Ordre : titre, signature et accroche de l'auteur ; les revues, en toutes lettres et par ordre alphabétique, chacune
+       filtre le catalogue ; la une (principal, trois secondaires, rangée de trois : clé `une` de content/publications/_index.md,
+       lue aussi par la page anglaise) ; « Explorer par sujet » (data/sujets_publications.yaml : une passerelle par sujet et
+       deux titres absents de la une) ; le texte de l'auteur replié ; le catalogue complet, filtrable par sujet, genre et
+       revue, groupé par année ; « Prolonger la lecture ».
+       AUCUN COMPTE AFFICHÉ (décision de l'auteur, 26/11/2026). Aucune phrase écrite pour la page : titres des fiches, chapôs
+       recopiés et coupés (partials/chapo-phrases.html), titres et descriptions des pages de destination.
+       Les fiches n'existent qu'en français ; la page anglaise les marque « In French ». */ -}}
 {{- $isEn := eq .Lang "en" -}}
 {{- $frSite := index site.Sites 0 -}}
 {{- $pubs := (where $frSite.RegularPages "Type" "publications").ByDate.Reverse -}}
+{{- $frIdx := $frSite.GetPage "/publications" -}}
+{{- $sujets := site.Data.sujets_publications -}}
+{{- $parSlug := dict }}{{ range $pubs }}{{ $parSlug = merge $parSlug (dict .File.ContentBaseName .) }}{{ end -}}
+
+{{- /* La une : la liste déclarée, complétée au besoin par les plus récentes (hors billets) jusqu'à sept. */ -}}
+{{- $une := slice }}{{ $vus := slice -}}
+{{- range ($frIdx.Params.une | default slice) }}{{ $p := index $parSlug . }}{{ if not $p }}{{ errorf "publications : fiche de la une introuvable (%q), voir content/publications/_index.md" . }}{{ end }}{{ $une = $une | append $p }}{{ $vus = $vus | append . }}{{ end -}}
+{{- range $pubs }}{{ if and (lt (len $une) 7) (not (in $vus .File.ContentBaseName)) (ne .Params.genre "billet") }}{{ $une = $une | append . }}{{ $vus = $vus | append .File.ContentBaseName }}{{ end }}{{ end -}}
+
 <div class="home-section publications-page">
   <header class="page-header publications-tete">
-    <h1 class="page-header__title">{{ partial "fr-typo.html" .Title }}</h1>
+    <div class="publications-tete__titre">
+      <h1 class="page-header__title">{{ partial "fr-typo.html" .Title }}</h1>
+      {{ partial "signature-ligne.html" . }}
+    </div>
     {{ with .Params.accroche }}<p class="publications-accroche">{{ . | markdownify | partial "fr-typo.html" }}</p>{{ end }}
-    <p class="publications-vers-catalogue"><a href="#toutes-les-publications">{{ if $isEn }}All publications{{ else }}Toutes les publications{{ end }}&nbsp;↓</a></p>
   </header>
 
-  {{ partial "publications-montage.html" (dict "page" . "pubs" $pubs) }}
-
-  {{- /* Où ces textes ont paru : revues et journaux par ordre alphabétique, sans compteur ; blogs à part. */ -}}
+  {{- /* Où ces textes ont paru : revues et journaux par ordre alphabétique, sans compteur ; chaque nom filtre le catalogue
+         (sans script, le lien mène au catalogue). Blogs à part (un billet n'est pas un texte de presse, règle du 16/08). */ -}}
   {{- $revues := slice }}{{ $blogs := slice -}}
   {{- range $pubs }}{{ $r := .Params.revue }}{{ if $r }}{{ if eq .Params.source_type "Blog" }}{{ if not (in $blogs $r) }}{{ $blogs = $blogs | append $r }}{{ end }}{{ else if not (in $revues $r) }}{{ $revues = $revues | append $r }}{{ end }}{{ end }}{{ end -}}
-  <p class="publications-parus">
-    <span class="publications-sous">{{ if $isEn }}Journals and outlets{{ else }}Revues et supports de publication{{ end }}</span>
-    {{ if $isEn }}Reviews and articles published in{{ else }}Recensions et articles parus dans{{ end }}
-    <span class="publications-parus__noms">{{ $parts := slice }}{{ range sort $revues }}{{ $parts = $parts | append (printf "<i>%s</i>" .) }}{{ end }}{{ delimit $parts " · " | safeHTML }}</span>.
+  <div class="publications-parus">
+    <p class="publications-sous">{{ if $isEn }}Reviews and articles published in{{ else }}Recensions et articles parus dans{{ end }}</p>
+    <p class="publications-parus__noms">{{ $parts := slice }}{{ range sort $revues }}{{ $parts = $parts | append (printf `<a href="#toutes-les-publications" data-revue="%s"><i>%s</i></a>` (. | htmlEscape) .) }}{{ end }}{{ delimit $parts "&nbsp;· " | safeHTML }}.</p>
     {{- with $blogs }}
-    <span class="publications-parus__blogs">{{ if $isEn }}As well as blog posts on{{ else }}Ainsi que des billets sur le{{ end }} {{ $b := slice }}{{ range . }}{{ $b = $b | append (printf "<i>%s</i>" .) }}{{ end }}{{ delimit $b ", " | safeHTML }}.</span>
+    <p class="publications-parus__blogs">{{ if $isEn }}As well as blog posts on{{ else }}Ainsi que des billets sur le{{ end }} {{ $b := slice }}{{ range . }}{{ $b = $b | append (printf "<i>%s</i>" .) }}{{ end }}{{ delimit $b ", " | safeHTML }}.</p>
     {{- end }}
-  </p>
+  </div>
+
+  {{- /* La une */ -}}
+  {{- with index $une 0 }}
+  {{- $pr := . -}}
+  {{- $chapo := cond (and $isEn $pr.Params.chapo_en) $pr.Params.chapo_en $pr.Params.chapo -}}
+  {{- $ph := partial "chapo-phrases.html" ($chapo | default "") -}}
+  {{- $deux := $ph.premiere }}{{ with $ph.reste }}{{ $deux = printf "%s %s" $deux (partial "chapo-phrases.html" .).premiere }}{{ end -}}
+  {{- $titre := $pr.Title }}{{ $auteurR := "" }}{{ with findRE ` — ` $pr.Title 1 }}{{ $parts := split $pr.Title " — " }}{{ $titre = index $parts 0 }}{{ $auteurR = delimit (after 1 $parts) " — " }}{{ end -}}
+  {{- $lire := dict "recension" (cond $isEn "Read the review in" "Lire la recension chez") "article" (cond $isEn "Read the article in" "Lire l’article chez") "billet" (cond $isEn "Read the blog post on" "Lire le billet sur le") -}}
+  <section class="pubs-une" aria-labelledby="a-la-une">
+    <h2 class="pubs-label" id="a-la-une">{{ if $isEn }}Featured{{ else }}À la une{{ end }}</h2>
+    <div class="pubs-une__g">
+      <article class="pubs-princ">
+        {{ partial "inline/pubs-kick.html" (dict "p" $pr "isEn" $isEn) }}
+        <h3 class="pubs-princ__titre"><a href="{{ $pr.Params.url_externe }}" target="_blank" rel="noopener"{{ if $isEn }} lang="fr"{{ end }}>{{ partial "fr-typo.html" $titre }}</a></h3>
+        {{ with $auteurR }}<p class="pubs-princ__auteur"{{ if $isEn }} lang="fr"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}
+        <p class="pubs-princ__chapo">{{ $deux | safeHTML }}</p>
+        <p class="pubs-lire"><a href="{{ $pr.Params.url_externe }}" target="_blank" rel="noopener">{{ index $lire ($pr.Params.genre | default "article") }} <i>{{ $pr.Params.revue }}</i>{{ if $isEn }} (in French){{ end }}&nbsp;↗</a></p>
+      </article>
+      <div class="pubs-une__d">{{ range first 3 (after 1 $une) }}{{ partial "inline/pubs-court.html" (dict "p" . "isEn" $isEn "cls" "pubs-sec") }}{{ end }}</div>
+    </div>
+    {{- with after 4 $une }}
+    <div class="pubs-une__rang">{{ range first 3 . }}{{ partial "inline/pubs-court.html" (dict "p" . "isEn" $isEn "cls" "pubs-rang") }}{{ end }}</div>
+    {{- end }}
+  </section>
+  {{- end }}
+
+  {{- /* Explorer par sujet : une carte par sujet qui a des textes ; sa passerelle ; deux titres absents de la une et des
+         cartes précédentes (hors billets) ; le lien filtre le catalogue. */ -}}
+  {{- $L := dict "dossier" (cond $isEn "The dossier" "Le dossier") "donnees" (cond $isEn "The data behind it" "Les données pour comprendre") "page" (cond $isEn "The page" "La page") -}}
+  <section class="pubs-explorer" aria-labelledby="explorer-par-sujet">
+    <h2 class="publications-h2 section-title" id="explorer-par-sujet">{{ if $isEn }}Explore by subject{{ else }}Explorer par sujet{{ end }}</h2>
+    <div class="pubs-suj__g">
+    {{- range $s := $sujets }}
+      {{- $fs := slice }}{{ range $pubs }}{{ if in (.Params.sujets | default slice) $s.id }}{{ $fs = $fs | append . }}{{ end }}{{ end -}}
+      {{- if $fs }}
+      {{- $autres := slice }}{{ range $fs }}{{ if and (lt (len $autres) 2) (not (in $vus .File.ContentBaseName)) (ne .Params.genre "billet") }}{{ $autres = $autres | append . }}{{ $vus = $vus | append .File.ContentBaseName }}{{ end }}{{ end }}
+      <div class="pubs-suj">
+        <h3 class="pubs-suj__titre">{{ cond $isEn $s.en $s.fr }}</h3>
+        {{- if $s.awp }}
+          {{- with site.GetPage (printf "/awp/%s" $s.awp) }}<a class="pubs-pass pubs-pass--awp" href="{{ .RelPermalink }}"><span class="pubs-label">Working paper · {{ upper $s.awp }}</span><span class="pubs-pass__titre">{{ partial "fr-typo.html" .Title }}</span></a>{{ else }}{{ errorf "publications : working paper introuvable (%s), data/sujets_publications.yaml" $s.awp }}{{ end }}
+        {{- else }}
+          {{- $pg := site.GetPage $s.page }}{{ if not $pg }}{{ $pg = $frSite.GetPage $s.page }}{{ end -}}
+          {{- with $pg }}
+          {{- $og := .Params.og_image }}{{ $src := $og }}{{ $w := 1200 }}{{ $h := 630 -}}
+          {{- with $og }}{{ $vig := replace . "images/og-" "images/vig-" }}{{ if fileExists (printf "static/%s" $vig) }}{{ $src = $vig }}{{ $w = 720 }}{{ $h = 378 }}{{ else }}{{ warnf "publications : vignette absente (%s), carte de partage utilisée" $vig }}{{ end }}{{ end }}
+          <a class="pubs-pass" href="{{ .RelPermalink }}"><span class="pubs-label">{{ index $L ($s.type | default "page") }}</span>{{ with $src }}<img src="{{ . | relURL }}" alt="{{ $pg.Params.og_image_alt | default "" }}" width="{{ $w }}" height="{{ $h }}" loading="lazy">{{ end }}<span class="pubs-pass__titre">{{ partial "fr-typo.html" .Title }}</span></a>
+          {{- else }}{{ errorf "publications : page introuvable (%s), data/sujets_publications.yaml" $s.page }}{{ end }}
+        {{- end }}
+        {{- with $autres }}
+        <div class="pubs-suj__l">{{ range . }}<p><a href="{{ .Params.url_externe }}" target="_blank" rel="noopener"{{ if $isEn }} lang="fr"{{ end }}>{{ partial "fr-typo.html" .Title }}</a> <i class="pubs-suj__revue">{{ .Params.revue }}</i></p>{{ end }}</div>
+        {{- end }}
+        <a class="pubs-suj__tous" href="#toutes-les-publications" data-sujet="{{ $s.id }}">{{ if $isEn }}Texts on this subject{{ else }}Les textes de ce sujet{{ end }}&nbsp;↓</a>
+      </div>
+      {{- end }}
+    {{- end }}
+    </div>
+    <div class="article__body publications-intro">{{ .Content }}</div>
+  </section>
 
   <h2 class="publications-h2 section-title" id="toutes-les-publications">{{ if $isEn }}All publications{{ else }}Toutes les publications{{ end }}</h2>
 
-  {{- /* Filtres par thème (déduits des working papers de chaque fiche) et par genre (champ `genre`), sans compteur.
-         Sans script, tout reste visible ; le script masque les entrées hors filtre et les années vides. */ -}}
-  {{- $presents := slice -}}
-  {{- range $pubs }}{{ $rel := .Params.related | default (slice) }}{{ range site.Data.themes_publications }}{{ if and (in $rel .awp) (not (in $presents .awp)) }}{{ $presents = $presents | append .awp }}{{ end }}{{ end }}{{ end }}
-  <div class="publications-filtres" role="group" aria-label="{{ if $isEn }}Themes{{ else }}Thèmes{{ end }}" data-filtre="theme" hidden>
-    <button type="button" class="is-actif" data-valeur="" aria-pressed="true">{{ if $isEn }}All{{ else }}Tous{{ end }}</button>
-    {{- range $t := site.Data.themes_publications }}{{ if in $presents $t.awp }}{{ $lib := cond $isEn $t.en $t.fr }}
-    <button type="button" data-valeur="{{ $lib }}" aria-pressed="false">{{ $lib }}</button>
+  {{- /* Filtres par sujet et par genre, sans compteur ; filtre par revue posé par la bande des revues. Sans script, tout
+         reste visible ; le script masque les entrées hors filtre et les années vides. */ -}}
+  <div class="publications-filtres" role="group" aria-label="{{ if $isEn }}Subjects{{ else }}Sujets{{ end }}" data-filtre="sujet" hidden>
+    <button type="button" class="is-actif" data-valeur="" aria-pressed="true">{{ if $isEn }}All subjects{{ else }}Tous les sujets{{ end }}</button>
+    {{- range $s := $sujets }}{{ $n := 0 }}{{ range $pubs }}{{ if in (.Params.sujets | default slice) $s.id }}{{ $n = add $n 1 }}{{ end }}{{ end }}{{ if $n }}
+    <button type="button" data-valeur="{{ $s.id }}" aria-pressed="false">{{ cond $isEn $s.en $s.fr }}</button>
     {{- end }}{{ end }}
   </div>
-  <div class="publications-filtres publications-filtres--genre" role="group" aria-label="{{ if $isEn }}Genres{{ else }}Genres{{ end }}" data-filtre="genre" hidden>
+  <div class="publications-filtres publications-filtres--genre" role="group" aria-label="Genres" data-filtre="genre" hidden>
     <button type="button" class="is-actif" data-valeur="" aria-pressed="true">{{ if $isEn }}All genres{{ else }}Tous genres{{ end }}</button>
     {{- range $g := slice (slice "recension" "Recensions" "Reviews") (slice "article" "Articles" "Articles") (slice "billet" "Billets de blog" "Blog posts") }}
     <button type="button" data-valeur="{{ index $g 0 }}" aria-pressed="false">{{ cond $isEn (index $g 2) (index $g 1) }}</button>
     {{- end }}
   </div>
+  <p class="publications-filtre-revue" hidden>{{ if $isEn }}Journal:{{ else }}Revue&nbsp;:{{ end }} <i></i> <button type="button">{{ if $isEn }}Show all{{ else }}Tout afficher{{ end }}&nbsp;✕</button></p>
 
   <div class="publications-liste">
     {{- range $pubs.GroupByDate "2006" }}
     <h3 class="publications-annee">{{ .Key }}</h3>
     <div class="publications-grille">
-      {{- range .Pages }}{{ partial "publication-entree.html" (dict "page" . "lang" $.Lang "forme" "liste") }}{{ end }}
+      {{- range .Pages }}{{ partial "publication-entree.html" (dict "page" . "lang" $.Lang) }}{{ end }}
     </div>
     {{- end }}
   </div>
 
-  <div class="article__body publications-intro">{{ .Content }}</div>
-
-  <div class="page-exit publications-sortie">
-    <a href="{{ "/livres/" | relLangURL }}" class="text-link">{{ if $isEn }}The books →{{ else }}Les livres →{{ end }}</a>
-    <a href="{{ "/serie-awp/" | relLangURL }}" class="text-link">{{ if $isEn }}View the Working Papers →{{ else }}Voir la série AWP →{{ end }}</a>
-  </div>
+  {{- /* Prolonger la lecture : quatre destinations, chacune avec la première phrase de sa description publiée. */ -}}
+  <section class="pubs-prol" aria-labelledby="prolonger-la-lecture">
+    <h2 class="publications-h2 section-title" id="prolonger-la-lecture">{{ if $isEn }}Keep reading{{ else }}Prolonger la lecture{{ end }}</h2>
+    <div class="pubs-prol__g">
+    {{- range $c := slice (slice "/ressources" "Ressources" "Resources") (slice "/livres" "Livres" "Books") (slice "/serie-awp" "Anthropie Working Papers" "Anthropy Working Papers") (slice "/contact" "Contact" "Contact") }}
+      {{- $pg := site.GetPage (index $c 0) }}{{ if not $pg }}{{ $pg = $frSite.GetPage (index $c 0) }}{{ end -}}
+      {{- with $pg }}
+      <a class="pubs-prol__c" href="{{ .RelPermalink }}"><span class="pubs-prol__t">{{ cond $isEn (index $c 2) (index $c 1) }}&nbsp;→</span>{{ with .Description }}<span class="pubs-prol__d">{{ (partial "chapo-phrases.html" .).premiere | partial "fr-typo.html" }}</span>{{ end }}</a>
+      {{- else }}{{ errorf "publications : page introuvable (%s)" (index $c 0) }}{{ end }}
+    {{- end }}
+    </div>
+  </section>
 </div>
 <script>
   (function () {
-    var blocs = document.querySelectorAll('.publications-filtres');
-    if (!blocs.length) return;
-    var choix = { theme: '', genre: '' };
+    var page = document.querySelector('.publications-page');
+    if (!page) return;
+    var choix = { sujet: '', genre: '', revue: '' };
+    var boiteRevue = page.querySelector('.publications-filtre-revue');
     function appliquer() {
-      document.querySelectorAll('.pub-entree--liste').forEach(function (a) {
-        var okT = !choix.theme || a.dataset.themes.split('|').indexOf(choix.theme) >= 0;
-        var okG = !choix.genre || a.dataset.genre === choix.genre;
-        a.hidden = !(okT && okG);
+      page.querySelectorAll('.pub-entree--liste').forEach(function (a) {
+        var ok = (!choix.sujet || a.dataset.sujets.split('|').indexOf(choix.sujet) >= 0)
+          && (!choix.genre || a.dataset.genre === choix.genre)
+          && (!choix.revue || a.dataset.revue === choix.revue);
+        a.hidden = !ok;
       });
-      document.querySelectorAll('.publications-annee').forEach(function (h) {
+      page.querySelectorAll('.publications-annee').forEach(function (h) {
         var g = h.nextElementSibling;
         h.hidden = g ? !g.querySelector('.pub-entree--liste:not([hidden])') : false;
       });
-    }
-    blocs.forEach(function (bloc) {
-      bloc.hidden = false;
-      var boutons = bloc.querySelectorAll('button');
-      boutons.forEach(function (b) {
-        b.addEventListener('click', function () {
-          choix[bloc.dataset.filtre] = b.dataset.valeur;
-          boutons.forEach(function (x) { var on = x === b; x.classList.toggle('is-actif', on); x.setAttribute('aria-pressed', on); });
-          appliquer();
+      boiteRevue.hidden = !choix.revue;
+      boiteRevue.querySelector('i').textContent = choix.revue;
+      page.querySelectorAll('.publications-parus__noms a').forEach(function (a) { a.classList.toggle('is-actif', a.dataset.revue === choix.revue); });
+      page.querySelectorAll('.publications-filtres').forEach(function (bloc) {
+        bloc.querySelectorAll('button').forEach(function (b) {
+          var on = b.dataset.valeur === choix[bloc.dataset.filtre];
+          b.classList.toggle('is-actif', on); b.setAttribute('aria-pressed', on);
         });
       });
+    }
+    page.querySelectorAll('.publications-filtres').forEach(function (bloc) {
+      bloc.hidden = false;
+      bloc.addEventListener('click', function (ev) {
+        var b = ev.target.closest('button'); if (!b) return;
+        choix[bloc.dataset.filtre] = b.dataset.valeur; appliquer();
+      });
     });
+    page.querySelectorAll('.publications-parus__noms a[data-revue]').forEach(function (a) {
+      a.addEventListener('click', function () { choix.revue = a.dataset.revue; appliquer(); });
+    });
+    page.querySelectorAll('a[data-sujet]').forEach(function (a) {
+      a.addEventListener('click', function () { choix.sujet = a.dataset.sujet; choix.revue = ''; appliquer(); });
+    });
+    boiteRevue.querySelector('button').addEventListener('click', function () { choix.revue = ''; appliquer(); });
   })();
 </script>
 {{ end }}

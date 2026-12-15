@@ -9,9 +9,8 @@
        SANS DATE, délibérément : publication, révision, données et période restent sur la ligne de date qui suit le
        chapô (partials/page-date-visible.html) ; les confondre créerait une ambiguïté documentaire (décision C2).
        Ni doctorat, ni nombre de livres, ni revues : le lecteur juge l'auteur sur le travail, puis le vérifie
-       (« ne pas survendre », CLAUDE.md du site). */ -}}
+       (« ne pas survendre », CLAUDE.md du site).
+       La ligne elle-même vit dans partials/signature-ligne.html, que /publications/ appelle aussi (maquette A, 15/12/2026). */ -}}
 {{- with .Params.ressource -}}{{- if ne (printf "%v" .signature) "false" -}}
-{{- $a := site.Data.author.author -}}
-{{- if not $a.name }}{{ errorf "signature-auteur : data/author.toml sans nom (page %s)" $.RelPermalink }}{{ end -}}
-<p class="page-header__signature">{{ i18n "signature_par" }} <a href="{{ "a-propos/" | relLangURL }}" rel="author">{{ $a.name }}</a>, {{ i18n "signature_qualite" }}.</p>
+{{- partial "signature-ligne.html" $ -}}
 {{- end -}}{{- end -}}

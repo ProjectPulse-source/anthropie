@@ -10,6 +10,7 @@ chapo: "Welgryn et Alves Da Costa déconstruisent le récit qui rend l'IA inélu
 chapo_en: "Welgryn and Alves Da Costa deconstruct the narrative that renders AI inescapable. Technological necessity is not given — it is manufactured. Review of <em>IA. Le grand enfumage. Comprendre les enjeux, déconstruire les mythes, reprendre le pouvoir</em> (Payot, 240 p., €19.90)."
 related: [awp-06]
 related_book: anthropie-ordre-ici-dette-ailleurs
+sujets: [ia]  # sujets de /publications/ (data/sujets_publications.yaml ; auteur, 15/12/2026)
 domaines: ["ia"]  # dossier « Intelligence artificielle et société » (partials/dossier-domaine.html)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,

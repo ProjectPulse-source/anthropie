@@ -1,5 +1,22 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-15 — `/publications/` refondue en maquette A « La une » (FR et EN), sur « Go pour A » de l'auteur
+
+- **Origine** : pièce `ARBITRAGE_PUBLICATIONS.pdf` (14/12), arbitrée point par point ; trois maquettes HTML sur les données
+  réelles, A retenue. Dossier : `D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\` (`ARBITRAGE.md`, maquettes, captures).
+- **Page** : signature (organe commun `partials/signature-ligne.html`, appelé aussi par `signature-auteur.html`) ; revues en
+  toutes lettres au premier écran, chacune filtre le catalogue ; la une (`une:` de `_index.md`, principal + 3 + 3) ;
+  « Explorer par sujet » (`data/sujets_publications.yaml`, une passerelle par sujet) ; catalogue filtrable par sujet, genre
+  et revue, « Pour aller plus loin » et DOI dans le repli ; « Prolonger la lecture ». Aucun compte affiché.
+- **Retirés** : montage F4.2 (`partials/publications-montage.html`), `data/themes_publications.yaml` (thèmes déduits des
+  AWP, qui étiquetaient mal Neel & Chavez, Vuillemey, Ridde et laissaient *Alternatives Économiques* sans thème), champ
+  `exergue`. Le débordement de « 2,4 Md$ » (768-1 024 px et impression) disparaît avec le bloc.
+- **Données** : champ `sujets:` sur les 21 fiches (affectation de la maquette A) ; garde : fiche sans sujet ou sujet inconnu
+  = construction arrêtée.
+- **Contrôles** (build de la CI en local) : `typo_build` 0, balisage visible 0 (témoin vu), `check-all --ci` 0, liens 0
+  critique sur 228 pages, dates concordantes, recette 320-1 600 px FR et EN OK (25 ancres), 0 débordement aux 7 largeurs.
+  Hauteur à 1 440 px : 5 285 (6 463 avant) ; onze revues visibles au premier écran (0 avant).
+
 ## 2026-12-14 (suite) — Promesses : suites du lot `promesses-d` (titre, citations françaises, couleurs, figures, « Délais », erratum)
 
 - **Origine** : la liste « à arbitrer » du lot, contre-expertisée (`LOTS\promesses-d\EXTERNE\ARBITRAGE_A_ARBITRER.md`) et faite

@@ -10,6 +10,7 @@ chapo: "Le solaire coûte moins cher que le charbon. Mais le capital ne suit pas
 chapo_en: "Solar is cheaper than coal. But capital doesn't follow prices — it follows profits. Christophers explains why the transition stalls."
 related: [awp-04]
 related_book: anthropie-ordre-ici-dette-ailleurs
+sujets: [energie]  # sujets de /publications/ (data/sujets_publications.yaml ; auteur, 15/12/2026)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,
 # decision 1.3a). NB : PAS de _build.list ici (retirerait la carte de /publications/,

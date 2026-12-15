@@ -173,18 +173,77 @@
   .pub-thumb__rule  { background: rgba(27, 42, 78, 0.55); }
 }
 
-// ── Page /publications/ (maquette D2 retenue par l'auteur, 26/11/2026) ──
-// Accroche de l'auteur, supports sans compteur, « À découvrir », liste par année en deux colonnes sur ordinateur, résumé
-// en première phrase puis repli (ligne « Lire le détail » posée par replis-action.js), texte de l'auteur replié en fin.
-.publications-accroche {
-  font-family: var(--font-serif); font-size: 1.55rem; line-height: 1.4; color: var(--color-accent);
-  max-width: 46ch; margin: 0.4rem 0 0; padding-left: 1.1rem; border-left: 3px solid var(--color-accent);
+// ── Page /publications/ (maquette A « La une », retenue par l'auteur le 15/12/2026 ; remplace F4.2 du 26/11) ──
+// Tête (titre, signature, accroche de l'auteur) ; revues en toutes lettres, qui filtrent le catalogue ; la une (principal,
+// trois secondaires, rangée de trois) ; « Explorer par sujet » ; catalogue en deux colonnes sur ordinateur, résumé en
+// première phrase puis repli (ligne « Lire le détail » posée par replis-action.js) ; « Prolonger la lecture ».
+.publications-tete {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 2.5rem; align-items: end;
+  padding-bottom: 1.3rem; border-bottom: 1.5px solid var(--color-accent); margin-bottom: 0;
+  .page-header__title { margin: 0; }
+  .page-header__signature { margin: 0.45rem 0 0; }
 }
-.publications-sous { display: block; font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-text-subtle); margin: 0 0 0.25rem; }
-.publications-parus { font-family: var(--font-sans); font-size: 14px; line-height: 1.7; color: var(--color-text-subtle); max-width: 95ch; margin: 0 0 0.5rem; }
-.publications-parus__noms { font-family: var(--font-serif); font-size: 1.05rem; color: var(--color-accent); }
-.publications-parus__noms i { white-space: nowrap; }
-.publications-parus__blogs { display: block; margin-top: 0.2rem; }
+// La règle commune des en-têtes (`.page-header`, 3rem en bas, _page-common.scss) l'emportait : 48 px avant la bande (mesuré le 15/12).
+.publications-page .publications-tete { margin-bottom: 0; }
+.publications-accroche {
+  font-family: var(--font-serif); font-size: 1.3rem; line-height: 1.45; color: var(--color-accent);
+  max-width: 80ch; margin: 0; padding-left: 1.1rem; border-left: 3px solid var(--color-accent);
+}
+// Revues et supports : noms en toutes lettres, ordre alphabétique ; chacun filtre le catalogue (arbitrage du 15/12, A3-A6).
+.publications-parus { padding: 1.1rem 0 1.3rem; border-bottom: 1px solid var(--color-rule-soft);
+  p { margin: 0; } }
+.publications-sous, .pubs-label { display: block; font-family: var(--font-sans); font-size: 12px; font-weight: 600; font-style: normal;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-pivot); margin: 0 0 0.35rem; }
+.publications-parus__noms { font-family: var(--font-serif); font-size: 1.2rem; line-height: 1.7; color: var(--color-text-subtle);
+  a { color: var(--color-text); text-decoration: none; white-space: nowrap; }
+  a:hover i, a:focus-visible i { text-decoration: underline; text-underline-offset: 3px; }
+  a.is-actif i { background: var(--color-dossier-tint); box-shadow: 0 0 0 3px var(--color-dossier-tint); } }
+.publications-parus .publications-parus__blogs { font-family: var(--font-sans); font-size: 14px; color: var(--color-text-subtle); margin-top: 0.25rem; }
+// La une. Spécificité (0,4,1) : bat la règle commune `.home-section h2:not(.page-header__title):not(.section-title)` (0,3,1).
+.pubs-une { padding: 1.6rem 0 1.9rem; border-bottom: 1px solid var(--color-rule-soft); }
+.home-section h2.pubs-label:not(.page-header__title):not(.section-title) { font-family: var(--font-sans); font-size: 12px; color: var(--color-text-subtle);
+  margin: 0 0 0.6rem; padding: 0; border: 0; }
+.pubs-une__g { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 2.75rem; }
+.pubs-princ__titre { font-family: var(--font-serif); font-size: clamp(2.5rem, 4.6vw, 3.75rem); font-weight: 400; line-height: 1.04;
+  letter-spacing: -0.01em; margin: 0.35rem 0 0;
+  a { color: var(--color-text); text-decoration: none; } a:hover { text-decoration: underline; text-underline-offset: 6px; } }
+.pubs-princ__auteur { font-family: var(--font-serif); font-style: italic; font-size: 1.5rem; color: var(--color-accent); margin: 0.5rem 0 0; }
+.pubs-princ__chapo { font-size: 1.2rem; line-height: 1.6; color: var(--color-text-body); margin: 1rem 0 0; max-width: 60ch; }
+.pubs-lire { font-family: var(--font-sans); font-size: 15px; font-weight: 600; margin: 0.9rem 0 0;
+  a { color: var(--color-text); } }
+.pubs-une__d { border-left: 1px solid var(--color-rule-soft); padding-left: 1.75rem; display: grid; align-content: start; }
+.pubs-sec { padding: 0 0 1rem; margin: 0 0 1rem; border-bottom: 1px solid var(--color-rule-ghost);
+  &:last-child { border: 0; margin: 0; padding: 0; } }
+.pubs-sec__titre, .pubs-rang__titre { font-family: var(--font-serif); font-weight: 400; line-height: 1.22; margin: 0.15rem 0 0.3rem;
+  a { color: var(--color-text); } }
+.pubs-sec__titre { font-size: 1.5rem; }
+.pubs-rang__titre { font-size: 1.3rem; }
+.pubs-une__rang { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; margin-top: 1.6rem; padding-top: 1.25rem;
+  border-top: 1px solid var(--color-rule-soft); }
+// Explorer par sujet : une carte par sujet (data/sujets_publications.yaml), sa passerelle, deux titres, le lien du filtre.
+.pubs-explorer { padding: 0.2rem 0 0.5rem; }
+.pubs-suj__g { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.9rem; }
+.pubs-suj { display: flex; flex-direction: column; gap: 0.65rem; padding-top: 0.75rem; border-top: 2px solid var(--color-accent); min-width: 0; }
+.pubs-suj__titre { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 400; line-height: 1.2; margin: 0; }
+.pubs-pass { display: block; background: var(--color-bg-elevated); border: 1px solid var(--color-rule-soft); text-decoration: none; color: var(--color-accent);
+  .pubs-label { padding: 0.65rem 0.8rem 0; color: var(--color-text-subtle); margin: 0; }
+  img { display: block; width: 100%; height: auto; margin-top: 0.25rem; }
+  &:hover .pubs-pass__titre { text-decoration: underline; } }
+.pubs-pass__titre { display: block; font-family: var(--font-sans); font-size: 14px; line-height: 1.4; padding: 0.5rem 0.8rem 0.65rem;
+  border-top: 1px solid var(--color-rule-ghost); }
+.pubs-pass--awp { background: var(--color-dossier-tint); border-color: transparent;
+  .pubs-pass__titre { font-family: var(--font-serif); font-size: 1.25rem; line-height: 1.35; color: var(--color-text); border: 0; padding-top: 0.3rem; } }
+.pubs-suj__l { font-size: 1rem; line-height: 1.45;
+  p { margin: 0 0 0.35rem; } a { color: var(--color-text-body); } }
+.pubs-suj__revue { font-family: var(--font-sans); font-size: 12.5px; color: var(--color-text-subtle); }
+.pubs-suj__tous { font-family: var(--font-sans); font-size: 13.5px; font-weight: 600; color: var(--color-accent); margin-top: auto; }
+.publications-intro { margin-top: 1.8rem; }
+.publications-intro details.publications-chantiers {
+  border-top: 1px solid var(--color-rule-soft); border-bottom: 1px solid var(--color-rule-soft); padding: 0.5rem 0;
+  summary { cursor: pointer; font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--color-accent); }
+  p { color: var(--color-text-muted); }
+}
+// Catalogue
 .home-section h2.publications-h2.section-title { margin: 2.2rem 0 1rem; }
 .publications-filtres { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 0.5rem; }
 .publications-filtres button {
@@ -194,93 +253,15 @@
   &.is-actif { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-bg); }
   &:focus-visible { outline: 2px solid var(--color-pivot); outline-offset: 2px; }
 }
+.publications-filtre-revue { font-family: var(--font-sans); font-size: 14px; color: var(--color-text-muted); margin: 0.6rem 0 0;
+  i { font-family: var(--font-serif); font-size: 1.05rem; color: var(--color-text); }
+  button { font-family: var(--font-sans); font-size: 13px; font-weight: 600; border: 0; background: none; color: var(--color-link); cursor: pointer;
+    text-decoration: underline; padding: 0; } }
 .publications-annee { font-family: var(--font-sans); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: var(--color-text-subtle); margin: 1.2rem 0 0; }
 .publications-grille { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
 
-// ── En-tête sur une bande et montage éditorial (maquette F4.2, auteur, 26/11/2026 ; partials/publications-montage.html) ──
-.publications-tete {
-  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0 2.25rem; align-items: end;
-  padding-bottom: 1.3rem; border-bottom: 1.5px solid var(--color-accent); margin-bottom: 0;
-  .page-header__title { margin: 0; }
-  .publications-accroche { margin: 0; max-width: 80ch; font-size: 1.3rem; }
-}
-.publications-vers-catalogue { margin: 0; font-family: var(--font-sans); font-size: 14px; font-weight: 600; white-space: nowrap; }
-.mtg-ens { padding: 1.7rem 0 1.9rem; border-bottom: 1px solid var(--color-rule-soft); }
-.mtg-tete { margin: 0 0 1.1rem; }
-.mtg-num { font-family: var(--font-sans); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-pivot); margin: 0 0 0.25rem; }
-// Spécificité (0,4,1) : bat la règle commune `.home-section h2:not(.page-header__title):not(.section-title)` (0,3,1) de
-// _page-common.scss, qui posait marge, retrait, filet et taille fixe (mesuré le 26/11/2026).
-.home-section h2.mtg-question:not(.page-header__title):not(.section-title) { font-family: var(--font-serif); font-size: 1.85rem; font-weight: 400; line-height: 1.2; color: var(--color-accent); margin: 0; max-width: 40ch; border: 0; padding: 0; }
-.mtg-grille { display: grid; gap: 2.9rem; }
-.mtg-grille--57 { grid-template-columns: minmax(0, 57fr) minmax(0, 43fr); }
-.mtg-grille--43 { grid-template-columns: minmax(0, 43fr) minmax(0, 57fr); }
-.mtg-g, .mtg-d { display: grid; gap: 1.3rem; align-content: start; min-width: 0; }
-.mtg-d { border-left: 1px solid var(--color-rule-soft); padding-left: 1.9rem; }
-.mtg-label { display: block; font-family: var(--font-sans); font-size: 12px; font-weight: 600; font-style: normal; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-text-subtle); margin: 0 0 0.35rem; }
-.mtg-sur { font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-pivot); margin: 0 0 0.6rem; }
-// Spécificité (0,4,1) : bat la règle commune `.home-section h2:not(.page-header__title):not(.section-title)` (0,3,1) de
-// _page-common.scss, qui posait marge, retrait, filet et taille fixe (mesuré le 26/11/2026).
-.home-section h2.mtg-une__titre:not(.page-header__title):not(.section-title) { font-family: var(--font-serif); font-size: 3.4rem; font-weight: 400; line-height: 1.04; letter-spacing: -0.01em; margin: 0.25rem 0 0.35rem; border: 0; padding: 0;
-  a { color: var(--color-text); text-decoration: none; } a:hover { text-decoration: underline; text-underline-offset: 6px; } }
-.mtg-une__auteur { font-family: var(--font-serif); font-style: italic; font-size: 1.5rem; color: var(--color-accent); margin: 0 0 1rem; }
-.mtg-une__chapeau { font-size: 1.3rem; line-height: 1.55; color: var(--color-text-muted); margin: 0 0 1rem; max-width: 60ch; }
-.mtg-une__exergue { font-family: var(--font-serif); font-style: italic; font-size: 1.45rem; line-height: 1.4; color: var(--color-accent); border-left: 3px solid var(--color-accent); padding: 0.1rem 0 0.1rem 1.1rem; margin: 0.25rem 0 1.25rem; max-width: 56ch; }
-.mtg-une__lire { font-family: var(--font-sans); font-size: 15px; font-weight: 600; margin: 0; }
-.mtg-court .pub-entree__titre { font-size: 1.35rem; line-height: 1.22; margin: 0.1rem 0 0.35rem; }
-.mtg-g .mtg-court, .mtg-d .mtg-court + .mtg-court { border-top: 1px solid var(--color-rule-soft); padding-top: 1rem; }
-// Carte « Les données pour comprendre » : fond blanc, filet marine en tête (celui des ensembles), bordure fine ; l'image
-// (vignette sur fond blanc) va bord à bord (auteur, 26/11/2026 : le beige des cartes de partage est écarté).
-.mtg-carte { display: block; text-decoration: none; background: #fff; border: 1px solid var(--color-rule-soft); border-top: 2px solid var(--color-accent);
-  .mtg-label { padding: 0.7rem 0.9rem 0; margin: 0; }
-  img { display: block; width: 100%; height: auto; }
-  .mtg-carte__titre { display: block; font-family: var(--font-sans); font-size: 14px; line-height: 1.4; color: var(--color-accent); padding: 0.1rem 0.9rem 0.8rem; border-top: 1px solid var(--color-rule-ghost); margin-top: 0; } }
-.mtg-carte:hover .mtg-carte__titre { text-decoration: underline; }
-.mtg-awp { font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--color-accent); text-decoration: none; }
-.mtg-livre { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 0.9rem; align-items: start;
-  .mtg-livre__couv img { display: block; width: 84px; height: auto; box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22); } }
-.mtg-livre__titre { font-family: var(--font-serif); font-size: 1.05rem; }
-.mtg-livre__ligne { font-size: 0.97rem; line-height: 1.5; color: var(--color-text-muted); margin: 0.35rem 0 0; }
-.mtg-chiffre { background: linear-gradient(180deg, #0f1a33 0%, var(--color-accent) 45%, #3a5182 100%); color: #fff; padding: 1.5rem 1.5rem 1.35rem;
-  .mtg-label { color: #b9c6e0; }
-  p { margin: 0; } }
-.mtg-chiffre__l { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem;
-  b { display: block; font-family: var(--font-serif); font-weight: 400; font-size: 3.4rem; line-height: 1; }
-  span { font-family: var(--font-sans); font-size: 14px; line-height: 1.35; color: #d5ddef; } }
-.mtg-chiffre .mtg-chiffre__phrase { font-size: 1.15rem; line-height: 1.5; margin: 0.9rem 0 0.4rem; }
-.mtg-chiffre .mtg-chiffre__suite { font-family: var(--font-serif); font-style: italic; font-size: 1.08rem; line-height: 1.5; color: #e3e9f5;
-  border-top: 1px solid rgba(255, 255, 255, 0.25); padding-top: 0.8rem; margin: 0.8rem 0 0.9rem; }
-.mtg-chiffre__cta { display: block; margin-top: 1.4rem; padding: 0.85rem 1rem; border: 1px solid rgba(255, 255, 255, 0.55); color: #fff; text-decoration: none;
-  font-family: var(--font-sans); font-size: 15px; font-weight: 600; line-height: 1.35;
-  span { display: block; } i { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 400; white-space: nowrap; }
-  small { display: block; margin-top: 0.2rem; font-size: 13px; font-weight: 400; color: #d5ddef; font-style: italic; }
-  &:hover, &:focus-visible { background: rgba(255, 255, 255, 0.1); } }
-/* Bloc chiffre étiré à la hauteur de la colonne voisine, lien en pied (auteur, 26/11/2026). */
-.mtg-grille--43 > .mtg-g { display: flex; flex-direction: column; }
-.mtg-grille--43 .mtg-chiffre { flex: 1 0 auto; display: flex; flex-direction: column;
-  .mtg-chiffre__cta { margin-top: auto; } .mtg-chiffre__src { margin-bottom: 1.4rem; } }
-.mtg-chiffre .mtg-chiffre__src { font-family: var(--font-sans); font-size: 13px; line-height: 1.5; color: #d5ddef;
-  a { color: #fff; } }
-.mtg-idee { margin: 0; background: var(--color-dossier-tint); padding: 1.35rem 1.4rem 1.1rem;
-  blockquote { font-family: var(--font-serif); font-style: italic; font-size: 2.1rem; line-height: 1.2; color: var(--color-accent); margin: 0 0 0.7rem; padding: 0; border: 0; }
-  figcaption { font-family: var(--font-sans); font-size: 13px; color: var(--color-text-subtle); } }
-.publications-page .publications-parus { margin-top: 1.4rem; }
-@media (max-width: 760px) {
-  .publications-tete { grid-template-columns: 1fr; gap: 0.7rem; }
-  .publications-tete .publications-accroche { font-size: 1.15rem; }
-  .mtg-grille--57, .mtg-grille--43 { grid-template-columns: 1fr; gap: 1.3rem; }
-  .mtg-d { border-left: 0; padding-left: 0; border-top: 1px solid var(--color-rule-soft); padding-top: 1.1rem; }
-  .home-section h2.mtg-question:not(.page-header__title):not(.section-title) { font-size: 1.5rem; }
-  .home-section h2.mtg-une__titre:not(.page-header__title):not(.section-title) { font-size: 2.25rem; }
-  .mtg-une__auteur { font-size: 1.25rem; }
-  .mtg-une__chapeau { font-size: 1.12rem; }
-  .mtg-une__exergue { font-size: 1.2rem; }
-  .mtg-chiffre__l b { font-size: 2.5rem; }
-  .mtg-idee blockquote { font-size: 1.6rem; }
-  .mtg-livre { grid-template-columns: 64px minmax(0, 1fr); }
-  .mtg-livre .mtg-livre__couv img { width: 64px; }
-}
-
-// Une entrée : genre · revue · date, titre vers l'article, résumé (première phrase + repli), thèmes, « Pour aller plus loin », DOI.
+// Une entrée : genre · revue · date, titre vers l'article, première phrase ; dans le repli : la suite, « Pour aller plus
+// loin » et DOI (en <div>, arbitrage du 15/12, D4).
 .pub-entree {
   display: grid; gap: 0.3rem; align-content: start; min-width: 0;
   padding: 1.1rem 0; border-bottom: 1px solid var(--color-rule-soft);
@@ -305,24 +286,38 @@
 .pub-entree__resume > summary .pub-entree__chapo { display: block; }
 .pub-entree__resume > summary .repli__action { margin-top: 0.2rem; font-weight: 500; } // discrète : elle revient sous chaque résumé
 .pub-entree__resume > p { margin: 0.3rem 0 0; }
-.pub-entree__themes { display: flex; flex-wrap: wrap; gap: 5px; margin: 0.1rem 0 0; }
-.pub-entree__themes span {
-  font-family: var(--font-sans); font-size: 12px; font-weight: 600; color: var(--color-accent);
-  background: var(--color-dossier-tint); padding: 2px 8px; border-radius: 999px;
-}
-.pub-entree .pub-card__related, .pub-entree .pub-card__doi { margin: 0; padding: 0; }
+.pub-entree__resume > div { margin: 0.45rem 0 0; }
+.pub-entree .pub-card__related, .pub-entree .pub-card__doi { padding: 0; }
 .pub-card__related-awps { display: inline-flex; flex-wrap: wrap; gap: 0.25rem 0.8rem; } // les codes passent à la ligne ensemble, jamais un seul
-.publications-intro { margin-top: 2rem; }
-.publications-intro details.publications-chantiers {
-  border-top: 1px solid var(--color-rule-soft); border-bottom: 1px solid var(--color-rule-soft); padding: 0.5rem 0;
-  summary { cursor: pointer; font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--color-accent); }
-  p { color: var(--color-text-muted); }
+// Prolonger la lecture
+.pubs-prol { margin-top: 1.5rem; }
+.pubs-prol__g { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.75rem; }
+.pubs-prol__c { display: block; text-decoration: none; padding: 0.75rem 0; border-top: 2px solid var(--color-accent);
+  &:hover .pubs-prol__t { text-decoration: underline; } }
+.pubs-prol__t { display: block; font-family: var(--font-sans); font-size: 16px; font-weight: 600; color: var(--color-accent); }
+.pubs-prol__d { display: block; font-size: 1rem; line-height: 1.5; color: var(--color-text-muted); margin-top: 0.25rem; }
+@media (max-width: 1080px) {
+  .pubs-suj__g { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pubs-prol__g { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.5rem; }
 }
-.publications-sortie { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
-@media (max-width: 760px) {
-  .publications-accroche { font-size: 1.3rem; padding-left: 0.9rem; }
-  .publications-grille { grid-template-columns: 1fr; }
-  .publications-grille .pub-entree__themes { display: none; } // le filtre par thème reste ; les pastilles allongeaient chaque entrée
+@media (max-width: 860px) {
+  .publications-tete { grid-template-columns: 1fr; gap: 0.8rem; }
+  .publications-accroche { font-size: 1.15rem; padding-left: 0.9rem; }
+  .publications-parus__noms { font-size: 1.1rem; }
+  .pubs-une__g { grid-template-columns: 1fr; }
+  .pubs-une__d { border-left: 0; padding-left: 0; border-top: 1px solid var(--color-rule-soft); padding-top: 1rem; margin-top: 1.25rem; }
+  .pubs-une__rang { grid-template-columns: 1fr; gap: 1rem; }
+  .pubs-princ__titre { font-size: 2.35rem; }
+  .pubs-princ__auteur { font-size: 1.3rem; }
+  .pubs-princ__chapo { font-size: 1.12rem; }
+  .pubs-sec__titre { font-size: 1.3rem; }
+  .pubs-suj__g { grid-template-columns: 1fr; }
 }
+@media (max-width: 760px) { .publications-grille { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .pubs-prol__g { grid-template-columns: 1fr; } }
 // `display: grid` de l'entrée l'emportait sur l'attribut `hidden` posé par le filtre (mesuré le 01/10/2026).
-.pub-entree[hidden], .publications-annee[hidden], .publications-filtres[hidden] { display: none; }
+.pub-entree[hidden], .publications-annee[hidden], .publications-filtres[hidden], .publications-filtre-revue[hidden] { display: none; }
+@media print {
+  .publications-filtres, .publications-filtre-revue { display: none !important; }
+  .pubs-princ, .pubs-sec, .pubs-rang, .pubs-suj, .pub-entree { break-inside: avoid; }
+}

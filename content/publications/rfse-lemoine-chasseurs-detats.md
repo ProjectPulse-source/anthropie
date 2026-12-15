@@ -22,6 +22,7 @@ chiffres_sources: "Martín Guzmán et Joseph E. Stiglitz, *The New York Times*, 
 chiffres_sources_en: "Martín Guzmán and Joseph E. Stiglitz, *The New York Times*, 1 April 2016; Argentine government, [Report No. 93 of the Chief of Cabinet to Congress](https://www2.hcdn.gob.ar/export/hcdn/secparl/dgral_info_parlamentaria/dip/archivos/Informe-93-Diputados.pdf), p. 10."
 related: [awp-03, awp-09]
 related_book: dette-publique-qui-paie-vraiment
+sujets: [dette]  # sujets de /publications/ (data/sujets_publications.yaml ; auteur, 15/12/2026)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,
 # decision 1.3a). NB : PAS de _build.list ici (retirerait la carte de /publications/,

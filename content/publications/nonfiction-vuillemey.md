@@ -10,6 +10,7 @@ chapo: "L'entreprise moderne peut agir sans que personne n'en réponde. Vuilleme
 chapo_en: "The modern corporation can act without anyone being answerable. Vuillemey shows how limited liability severs action from accountability, shifting the damage onto the commons."
 related: [awp-01, awp-03, awp-07]
 related_book: anthropie-ordre-ici-dette-ailleurs
+sujets: [travail]  # sujets de /publications/ (data/sujets_publications.yaml ; auteur, 15/12/2026)
 # Fiche interne noindex + hors sitemap : la carte /publications/ pointe l'article
 # externe ; ce corps quasi vide ne doit pas diluer le sitemap (audit GEO 2026-07-04,
 # decision 1.3a). NB : PAS de _build.list ici (retirerait la carte de /publications/,

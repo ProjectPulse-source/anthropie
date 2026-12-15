@@ -1,0 +1,7 @@
+{{- /* signature-ligne.html — la ligne « Par Stéphane Lalut, économiste et chercheur indépendant. » (texte arrêté le 03/12/2026).
+       Source unique de la ligne : appelée par signature-auteur.html (pages de ressource, sous condition) et par
+       publications/list.html (maquette A, auteur, 15/12/2026). Entrée : la page. Nom lu dans data/author.toml, qualité dans
+       l'i18n ; le nom mène à « À propos » dans la langue de la page. */ -}}
+{{- $a := site.Data.author.author -}}
+{{- if not $a.name }}{{ errorf "signature-ligne : data/author.toml sans nom (page %s)" .RelPermalink }}{{ end -}}
+<p class="page-header__signature">{{ i18n "signature_par" }} <a href="{{ "a-propos/" | relLangURL }}" rel="author">{{ $a.name }}</a>, {{ i18n "signature_qualite" }}.</p>

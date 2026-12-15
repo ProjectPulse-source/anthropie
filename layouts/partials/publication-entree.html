@@ -1,48 +1,49 @@
-{{- /* publication-entree.html — une publication sur /publications/ (maquette D2 retenue par l'auteur, 26/11/2026 ;
-       dossier D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-11-26\).
-       Entrée : dict { page (fiche publication, toujours française), lang (langue de la page), forme ("liste") }.
-       Le montage du haut de page a ses propres blocs (partials/publications-montage.html, maquette F4.2).
-         liste : genre · revue · date, titre vers l'article, première phrase du chapô puis la suite repliée (la ligne
-                 « Lire le détail » est posée par replis-action.js), thèmes, « Pour aller plus loin » (livre d'abord, puis
-                 dossier thématique de la clé `domaines`, puis working papers, leur titre au survol), DOI. L'id = slug de la fiche : adresse publiée et visée par le mur
-                 presse de /a-propos/ (/publications/#<slug>).
-       Genre : champ `genre` de la fiche (recension | article | billet) ; absent, l'entrée s'affiche et le build avertit. */ -}}
+{{- /* publication-entree.html — une publication du catalogue de /publications/ (maquette A « La une », retenue par l'auteur le
+       15/12/2026 ; dossier D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\ ; avant : D2 du 26/11/2026).
+       Entrée : dict { page (fiche publication, toujours française), lang (langue de la page) }.
+       Genre · revue · date, titre vers l'article, première phrase du chapô, puis le repli : la suite du chapô (la ligne
+       « Lire le détail » est posée par replis-action.js), « Pour aller plus loin » (livre, dossier de la clé `domaines`,
+       working papers, leur titre au survol) et DOI. Ces deux derniers vivent DANS le repli (arbitrage du 15/12, D4 : le même
+       livre revenait sous 13 entrées) et en <div>, pour que le décompte « N paragraphes » reste celui du texte ; une fiche
+       d'une seule phrase, sans repli, les garde visibles. Tout reste dans le HTML.
+       L'id = slug de la fiche : adresse publiée et visée par le mur presse de /a-propos/ (/publications/#<slug>).
+       Filtres : data-sujets (clé `sujets` de la fiche, ids de data/sujets_publications.yaml), data-genre, data-revue.
+       Genre : champ `genre` (recension | article | billet) ; absent, l'entrée s'affiche et le build avertit. Une fiche sans
+       sujet, ou d'un sujet inconnu, arrête la construction : sans sujet, aucun filtre ne la retrouverait. */ -}}
 {{- $p := .page -}}
 {{- $isEn := eq .lang "en" -}}
-{{- $forme := .forme | default "liste" -}}
-{{- $themes := slice -}}
-{{- $rel := $p.Params.related | default (slice) -}}
-{{- range site.Data.themes_publications }}{{ if in $rel .awp }}{{ $themes = $themes | append (cond $isEn .en .fr) }}{{ end }}{{ end -}}
+{{- $ids := slice }}{{ range site.Data.sujets_publications }}{{ $ids = $ids | append .id }}{{ end -}}
+{{- $suj := $p.Params.sujets | default slice -}}
+{{- if not $suj }}{{ errorf "publication-entree : fiche %s sans `sujets:` (ids de data/sujets_publications.yaml)" $p.File.Path }}{{ end -}}
+{{- range $suj }}{{ if not (in $ids .) }}{{ errorf "publication-entree : sujet inconnu %q dans %s (data/sujets_publications.yaml)" . $p.File.Path }}{{ end }}{{ end -}}
 {{- $genres := dict "recension" (cond $isEn "Review" "Recension") "article" "Article" "billet" (cond $isEn "Blog post" "Billet") -}}
 {{- $genre := index $genres ($p.Params.genre | default "") -}}
 {{- if not $genre }}{{ warnf "publication-entree : fiche %s sans genre valide (recension | article | billet)" $p.File.Path }}{{ end -}}
 {{- $chapo := cond (and $isEn $p.Params.chapo_en) $p.Params.chapo_en $p.Params.chapo -}}
 {{- $ph := partial "chapo-phrases.html" ($chapo | default "") -}}
-<article class="pub-entree pub-entree--{{ $forme }}"{{ if eq $forme "liste" }} id="{{ $p.File.ContentBaseName }}" data-themes="{{ delimit $themes "|" }}" data-genre="{{ $p.Params.genre }}"{{ end }}>
+{{- $plus := "" -}}
+{{- if or $p.Params.related $p.Params.related_book $p.Params.domaines -}}
+  {{- $liens := "" -}}
+  {{- with $p.Params.related_book }}
+    {{- $slug := . }}{{ $book := site.GetPage (printf "/livres/%s" $slug) }}
+    {{- if not $book }}{{ range site.Sites }}{{ if eq .Language.Lang "fr" }}{{ $book = .GetPage (printf "/livres/%s" $slug) }}{{ end }}{{ end }}{{ end }}
+    {{- with $book }}{{ $liens = printf `%s<a class="pub-card__related-book" href="%s"%s>%s%s</a>` $liens .RelPermalink (cond (and $isEn (ne .Lang "en")) ` hreflang="fr" lang="fr"` "") (.Title | htmlEscape) (cond (and $isEn (ne .Lang "en")) ` <span lang="en">(in French)</span>` "") }}{{ end }}
+  {{- end }}
+  {{- range $p.Params.domaines }}{{ with partial "dossier-domaine.html" . }}{{ $liens = printf `%s<a class="pub-card__related-dossier" href="%s">%s</a>` $liens .RelPermalink (partial "fr-typo.html" .Params.domaine.libelle) }}{{ end }}{{ end }}
+  {{- with $p.Params.related }}{{ $a := "" }}{{ range $slug := . }}{{ with site.GetPage (printf "/awp/%s" $slug) }}{{ $a = printf `%s<a class="pub-card__related-awp" href="%s" title="%s">%s</a>` $a .RelPermalink (.Title | htmlEscape) (upper $slug) }}{{ end }}{{ end }}{{ $liens = printf `%s<span class="pub-card__related-awps">%s</span>` $liens $a }}{{ end }}
+  {{- $plus = printf `<div class="pub-card__related"><span class="pub-card__related-label">%s</span>%s</div>` (i18n "pub_related_label") $liens -}}
+{{- end -}}
+{{- with $p.Params.doi -}}
+  {{- $href := printf "https://doi.org/%s" . }}{{ with $p.Params.doi_url }}{{ $href = . }}{{ end -}}
+  {{- $plus = printf `%s<div class="pub-card__doi"><a href="%s" target="_blank" rel="noopener noreferrer">%s%s</a></div>` $plus $href (cond $isEn "DOI: " "DOI&nbsp;: ") . -}}
+{{- end -}}
+<article class="pub-entree pub-entree--liste" id="{{ $p.File.ContentBaseName }}" data-sujets="{{ delimit $suj "|" }}" data-genre="{{ $p.Params.genre }}" data-revue="{{ $p.Params.revue }}">
   <p class="pub-entree__meta">{{ with $genre }}<span class="pub-entree__genre pub-entree__genre--{{ $p.Params.genre }}">{{ . }}</span> {{ end }}<i class="pub-entree__revue">{{ $p.Params.revue }}</i>{{ if eq $p.Params.source_type "Académique" }} <span class="pub-entree__academique">· {{ if $isEn }}academic journal{{ else }}revue académique{{ end }}</span>{{ end }} · <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ partial "date-affichee.html" (dict "t" $p.Date "fmt" ":date_long" "en" $isEn) }}</time>{{ if $isEn }} · <span lang="en">In French</span>{{ end }}</p>
   <h3 class="pub-entree__titre"><a href="{{ $p.Params.url_externe }}" target="_blank" rel="noopener"{{ if $isEn }} lang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}<span class="pub-entree__ext" aria-hidden="true">&nbsp;↗</span></a></h3>
-  {{- if eq $forme "liste" }}
-    {{- if $ph.reste }}
-  <details class="pub-entree__resume"><summary><span class="pub-entree__chapo">{{ $ph.premiere | safeHTML }}</span></summary><p class="pub-entree__chapo">{{ $ph.reste | safeHTML }}</p></details>
-    {{- else }}
+  {{- if $ph.reste }}
+  <details class="pub-entree__resume"><summary><span class="pub-entree__chapo">{{ $ph.premiere | safeHTML }}</span></summary><p class="pub-entree__chapo">{{ $ph.reste | safeHTML }}</p>{{ $plus | safeHTML }}</details>
+  {{- else }}
   <p class="pub-entree__chapo">{{ $ph.premiere | safeHTML }}</p>
-    {{- end }}
-    {{- with $themes }}<p class="pub-entree__themes">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}
+  {{ $plus | safeHTML }}
   {{- end }}
-  {{- if or $p.Params.related $p.Params.related_book $p.Params.domaines }}
-  <p class="pub-card__related">
-    <span class="pub-card__related-label">{{ i18n "pub_related_label" }}</span>
-    {{- with $p.Params.related_book }}
-      {{- $slug := . }}{{ $book := site.GetPage (printf "/livres/%s" $slug) }}
-      {{- if not $book }}{{ range site.Sites }}{{ if eq .Language.Lang "fr" }}{{ $book = .GetPage (printf "/livres/%s" $slug) }}{{ end }}{{ end }}{{ end }}
-      {{- with $book }}<a class="pub-card__related-book" href="{{ .RelPermalink }}"{{ if and $isEn (ne .Lang "en") }} hreflang="fr" lang="fr"{{ end }}>{{ .Title }}{{ if and $isEn (ne .Lang "en") }} <span lang="en">(in French)</span>{{ end }}</a>{{ end }}
-    {{- end }}
-    {{- range $p.Params.domaines }}{{ with partial "dossier-domaine.html" . }}<a class="pub-card__related-dossier" href="{{ .RelPermalink }}">{{ partial "fr-typo.html" .Params.domaine.libelle }}</a>{{ end }}{{ end }}
-    {{- with $p.Params.related }}<span class="pub-card__related-awps">{{ range $slug := . }}{{ with site.GetPage (printf "/awp/%s" $slug) }}<a class="pub-card__related-awp" href="{{ .RelPermalink }}" title="{{ .Title }}">{{ upper $slug }}</a>{{ end }}{{ end }}</span>{{ end }}
-  </p>
-  {{- end }}
-  {{- if eq $forme "liste" }}{{ with $p.Params.doi }}
-    {{- $href := printf "https://doi.org/%s" . }}{{ with $p.Params.doi_url }}{{ $href = . }}{{ end }}
-  <p class="pub-card__doi"><a href="{{ $href }}" target="_blank" rel="noopener noreferrer">{{ if $isEn }}DOI: {{ else }}DOI&nbsp;: {{ end }}{{ . }}</a></p>
-  {{- end }}{{ end }}
 </article>

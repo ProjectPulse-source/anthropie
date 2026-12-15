@@ -12,7 +12,9 @@ Fiche livre (`livres/single.html`, maquette B+ v2 validée le 07/11/2026) : le l
 
 Menu : la rubrique en cours se calcule dans `partials/menu-actif.html` (sous-pages comprises), onglet sur le bord du bandeau.
 
-Section `publications` : cartes via `partials/publication-card.html`, gabarit **160×107** (164×107 sur `/publications/` et le mur presse, auteur, 02/11/2026) que réemploie le mur presse de `/a-propos/` (`partials/presse-wall.html`) — une seule règle y sert donc les deux pages.
+Section `publications` : tuile de revue **160×107** (`.pub-thumb`, `_publication-card.scss`) que réemploie le mur presse de `/a-propos/` (`partials/presse-wall.html`, liens `/publications/#<slug>`).
+
+Page `/publications/` (maquette A « La une », retenue par l'auteur le 15/12/2026 ; arbitrage `D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\ARBITRAGE.md`) : signature, accroche de l'auteur, revues en toutes lettres (chacune filtre le catalogue), la une, « Explorer par sujet », catalogue, « Prolonger la lecture ». **Une publication nouvelle = une fiche** avec `genre` et `sujets:` (ids de `data/sujets_publications.yaml`, plusieurs possibles ; fiche sans sujet ou sujet inconnu = construction arrêtée). La une est la liste `une:` de `content/publications/_index.md` (lue aussi par la page anglaise ; complétée par les plus récentes si elle est courte) : la changer est le seul geste pour renouveler la une. Aucun compte affiché (auteur, 26/11). Entrée du catalogue : `partials/publication-entree.html` (« Pour aller plus loin » et DOI dans le repli).
 
 ⚠ `assets/js/hero-flowfield.js` existe dans le dépôt mais n'est plus chargé (canvas supprimé lors du redesign home).
 
