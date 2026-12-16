@@ -614,7 +614,11 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    (`D:\PRO\06_PROMOTION\PARTENARIATS\EXTRAITS\`) depuis l'EPUB en vente ; témoins mot à mot sur le PDF, la page et la
    page construite puis servie (`--temoin-html`) ; pages de l'édition imprimée vérifiées dans l'intérieur en vente.
 2. **La page** : `ressource.type: corpus`, `bloc: "escales"`, `rang` = numéro de l'escale, `livres`, front matter
-   `extrait:` (livre, escale, date repère, période, renvois, pages, PDF, contrôle des citations) ; `surtitre`
+   `extrait:` (livre, escale, date repère, période, renvois, pages, PDF, contrôle des citations) ; **`titre_balise`**,
+   titre pour les moteurs (auteur, 16/12/2026, « pour les escales déjà en ligne et celles à venir ») : sujet nommé en
+   tête, « — Stéphane Lalut », jamais « Anthropie » (repli du gabarit pour tout `extrait:` qui n'en a pas), et une
+   **description qui commence par la question ou le sujet du chapitre**, jamais par « Texte intégral » ; le H1 garde le
+   titre du chapitre ; `creer_escale.py` refuse des paramètres sans l'un ou l'autre ; `surtitre`
    « L'Odyssée des idées · escale N · date » ; signature commune ; chapeau choisi escale par escale, aucune forme
    imposée ; le texte d'un seul tenant, rien d'intercalé ; après la chute : renvois du livre, « Sources et repères »
    (organe `escale-reference` : date repère, texte d'auteur, édition de contrôle, puis source primaire et références

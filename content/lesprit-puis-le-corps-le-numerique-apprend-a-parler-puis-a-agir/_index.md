@@ -1,7 +1,8 @@
 ---
 title: "L’esprit, puis le corps : le numérique apprend à parler, puis à agir"
+titre_balise: "Intelligence artificielle, de Turing à ChatGPT, de la parole à l’action — Stéphane Lalut"  # titre pour les moteurs (auteur, 16/12/2026 : sujet nommé en tête, « Anthropie » retiré des escales) ; le H1 garde le titre du chapitre
 surtitre: "L'Odyssée des idées · escale 250 · 2022"
-description: "Texte intégral, en accès libre, de l'escale 250, la dernière de L'Odyssée des idées (Stéphane Lalut) : l'intelligence artificielle, de Turing à ChatGPT, puis le robot et la question de l'automatisation du geste."
+description: "Du rêve de la machine pensante à Turing et ChatGPT, puis du robot de Čapek aux machines qui agissent : qui décide des gestes que l'on automatise ? Texte intégral, en accès libre, de l'escale 250, la dernière de L'Odyssée des idées (Stéphane Lalut)."
 chapo: "Fin 2022, une machine se met à parler comme nous. L'escale qui clôt L'Odyssée des idées suit le rêve de la machine pensante jusqu'à Turing et Dartmouth, puis le robot de Čapek jusqu'aux machines qui agissent, demande qui décide des gestes que l'on automatise, et referme le livre sur la question qui l'ouvrait."
 date: 2026-12-09T17:00:00+01:00  # heure de Paris
 og_title: "L’esprit, puis le corps : le numérique apprend à parler, puis à agir — S. Lalut"

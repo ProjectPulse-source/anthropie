@@ -1,7 +1,8 @@
 ---
 title: "Flaubert : le pourfendeur des idées reçues"
+titre_balise: "Gustave Flaubert et le Dictionnaire des idées reçues — Stéphane Lalut"  # titre pour les moteurs (auteur, 16/12/2026 : sujet nommé en tête, « Anthropie » retiré des escales) ; le H1 garde le titre du chapitre
 surtitre: "L'Odyssée des idées · escale 141 · 1875"
-description: "Texte intégral, en accès libre, de l'escale 141 de L'Odyssée des idées (Stéphane Lalut) : le Dictionnaire des idées reçues de Flaubert, ou l'opinion qui circule sans auteur."
+description: "Comment une opinion collective finit-elle par tenir lieu de pensée ? Le Dictionnaire des idées reçues de Flaubert, ou l'opinion qui circule sans auteur. Texte intégral, en accès libre, de l'escale 141 de L'Odyssée des idées (Stéphane Lalut)."
 chapo: "Comment une opinion collective finit-elle par tenir lieu de pensée ? Une lecture du Dictionnaire des idées reçues de Flaubert."
 date: 2026-12-08T04:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC
 og_title: "Flaubert : le pourfendeur des idées reçues — S. Lalut"

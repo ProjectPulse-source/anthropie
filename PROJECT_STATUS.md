@@ -961,6 +961,17 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (suite) — Escales : titres pour les moteurs sur toute la collection, et pour les suivantes
+
+- Décision de l'auteur (16/12) : les titres pour les moteurs aussi pour les escales déjà en ligne et à venir ; la
+  seconde série prévue à J+28 est faite tout de suite (la comparaison échelonnée est abandonnée). Escales 141, 233,
+  250 : `titre_balise` et description (titres arbitrés dans PRO-20261216-062706).
+- Repli du gabarit (`head.html`) : un extrait (`extrait:`) sans `titre_balise` ne porte jamais « Anthropie » ; essayé
+  en retirant le champ de l'escale 141 (titre servi sans « Anthropie »), puis restauré.
+- `creer_escale.py` (06_PROMOTION) refuse des paramètres sans `titre_balise` conforme ou dont la description commence
+  par « Texte intégral » ; trois témoins arrêtés, un cas conforme passe (copie de l'outil qui n'écrit rien).
+- Build de la CI, `typo_build`, balisage visible, `check-all --ci` : 0 défaut.
+
 ### 2026-12-16 — Escales : titres pour les moteurs (première série)
 
 - Champ `titre_balise` (`layouts/partials/head.html`) : titre complet pour les moteurs, signature comprise ; le H1,
