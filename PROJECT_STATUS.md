@@ -974,6 +974,7 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 - Page de méthode du livre : section `#d-une-citation-a-l-autre` (page d'ouverture de la rubrique, sans page propre).
 - Contrôles : `check-all --ci` 0, Hugo 0, liens, dates, rendu, balisage visible, relecture (instantané), recette
   320-1600 OK, LanguageTool 1 fausse alerte.
+- Publié (`a209a7ab`, déploiement 49817775375) ; version servie attestée : citations = EPUB mot pour mot, témoin en échec.
 
 ### 2026-12-16 (fin de matinée) — Titres : « Anthropie » retiré hors des pages du concept ; effet rebond
 

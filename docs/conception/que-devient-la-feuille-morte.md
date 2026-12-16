@@ -202,4 +202,7 @@ n'existe pas. Relevés J+28, J+56 et J+90, inscrits dans la feuille de route à 
 - Impression réelle, clavier au-delà des boutons : non fait.
 - Panel après, gate éditorial, relecture phrase à phrase, instantané de relecture, contre-expertise de la page : non fait.
 - Ligne du registre des ressources, ligne du domaine dans la carte des compétences, fiche D0 dans la feuille de route :
-  fait (16/12). Accord de l'auteur sur la page construite, commit, « pousse », attestation de la version servie : non fait.
+  fait (16/12). Accord de l'auteur (« commite et pousse », 16/12), commit `a209a7ab`, déploiement 49817775375 réussi,
+  IndexNow lancé ; version servie attestée (16/12) : trois citations identiques mot pour mot à l'EPUB, phrases de la
+  lecture, volet du *Cor*, section de méthode et rubrique de l'index servis ; témoin modifié non trouvé.
+- Panel de lecteurs simulés avant et après : non fait (reporté, quota) ; impression réelle : non fait.
