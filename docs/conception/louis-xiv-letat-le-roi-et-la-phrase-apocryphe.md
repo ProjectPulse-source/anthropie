@@ -92,6 +92,5 @@ J+7, J+14, J+31, J+90 et six mois, comme la page pilote.
 - Chaîne `chaine_escale.py` : fait le 16/12/2026 (texte et PDF, carte et vignettes, build de la CI, typographie, balisage visible, instantané, `check-all --ci` à 0, liens, dates, témoin mot à mot de la page construite, recette 320-1600 px, recette de la formule C à 0 défaut, maquette `D:\PRO\06_PROMOTION\MAQUETTES_ESCALE_FLAUBERT_2026-12-08\`).
 - Panel de lecteurs, vérification contradictoire, gate éditorial : non fait (texte du livre publié, jamais réécrit ;
   la page n'ajoute qu'un appareil documentaire relu), sauf décision contraire de l'auteur.
-- Lien retour depuis la page du site qui prolonge l'escale, s'il y a relation (point 7 du modèle) : à porter (fait, ou
-  écarté avec motif) ; les liens entrants (fiche du livre, exemplaire offert, pages partenaires) sont automatiques.
-- Maquette montrée à l'auteur, « pousse », témoin sur la page servie, carte des compétences : à porter.
+- Lien retour depuis la page du site qui prolonge l'escale (point 7 du modèle) : fait le 16/12/2026, depuis `/le-pouvoir-de-machiavel-a-foucault/` (nom de l'escale dans la ligne « Dans le livre », texte visible inchangé ; lien constaté sur la page servie).
+- Maquette montrée à l'auteur, « commite et publie » (16/12/2026), site `9d597371`, déploiement 49750146662 réussi ; témoin sur la page servie : texte identique à l'EPUB mot pour mot, titre pour les moteurs et PDF servis, contre-épreuve en échec sur une autre page ; ligne de `static/llms.txt` ; carte des compétences : fait (16/12/2026, ligne « Histoire des idées »).
