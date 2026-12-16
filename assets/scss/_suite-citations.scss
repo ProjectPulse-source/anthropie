@@ -2,16 +2,25 @@
 // Sobriété (règle de l'auteur du 11/12) : fond blanc, typographie de lecture, un filet discret entre les voix.
 .suite-citations { margin: 2.25rem 0 2.75rem; }
 .suite-citation {
-  margin: 0 0 2rem;
-  padding-left: 1.25rem;
-  border-left: 2px solid #c9d1dd;
+  // Chaque citation sur une feuille blanche, même principe que le texte des escales (`.escale-texte`, décision de
+  // l'auteur du 08/12/2026, rappelée pour cette rubrique le 16/12) : blanc sur le fond du site, ombre très douce, sans
+  // bordure ni angle arrondi ; au téléphone, la feuille va de bord à bord, sans ombre.
+  margin: 0 0 1.75rem;
+  padding: 1.75rem 2rem 1.4rem;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
   scroll-margin-top: 6rem;  // arrivée par l'ancre (k…) sous l'en-tête collant (recette du 16/12, 320 et 390 px)
+  @media (max-width: 768px) {
+    box-shadow: none;
+    margin-inline: calc(-1 * (var(--marge-main) + var(--marge-colonne)));
+    padding: 1.4rem calc(var(--marge-main) + var(--marge-colonne)) 1.1rem;
+  }
   &[hidden] { display: none; }
   &:focus { outline: none; }
   &:focus-visible { outline: 2px solid #184f95; outline-offset: 4px; }
   blockquote { margin: 0; padding: 0; border: 0; background: none; }
   blockquote p { margin: 0; font-size: 1.2rem; line-height: 1.6; font-style: normal; }
-  figcaption { margin-top: .6rem; font-size: .95rem; color: #6f6c66; }
+  figcaption { margin-top: .75rem; font-size: .95rem; color: #6f6c66; }
 }
 .suite-bouton {
   display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 2rem; padding: 0 1.1rem;
