@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte cffa3e9fa6b6ae4d (1220 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte 91ee2c9fafb555b0 (1221 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider le président de la République seul ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -1219,3 +1219,4 @@ Constitution du 4 octobre 1958, art.
 Case pleine : citation exacte de l’article (liste et justification sur la page).
 Case vide : rien dans cet article ; ne dit rien des autres articles ni de la pratique. « Exigé avant » : proposition, consultation ou acte d’un autre acteur ; « autre acteur » : institution, autorité ou corps électoral à qui l’article attribue une intervention distincte après l’acte, même facultative ; les modalités matérielles d’exécution ne comptent pas. « Pouvoir de même nature détenu par d’autres » : d’autres autorités, nommées par l’article, détiennent un pouvoir de même nature, qu’elles exercent séparément ; « autre encadrement écrit » : limite de temps, d’objet ou d’effet que l’article fixe à l’acte.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pouvoirs-du-president-de-la-republique/
+Sommaire et extraits →

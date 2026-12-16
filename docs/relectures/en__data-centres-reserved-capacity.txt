@@ -1,4 +1,4 @@
-# relu le 2026-12-07 ; texte servi de /en/data-centres-reserved-capacity/ ; empreinte 9b2739db22921afc (212 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-07 ; texte servi de /en/data-centres-reserved-capacity/ ; empreinte 5a40388cbfeca252 (213 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Data centres: do reserved gigawatts foretell consumption?
 By Stéphane Lalut, economist and independent researcher.
@@ -211,3 +211,4 @@ RTE: Bilan prévisionnel 2025-2035 (Dec.
 Reserved capacity is neither power drawn nor consumption: the two panels are not comparable, and no ratio is computed between them.
 Pathways: RTE's assumptions, not measurements.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/data-centres-reserved-capacity/
+Contents and excerpts →

@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /comment-savoir-si-une-promesse-est-tenue/ ; empreinte db724abc35ad231a (458 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /comment-savoir-si-une-promesse-est-tenue/ ; empreinte 7e470dd0b2f71088 (459 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment savoir si une promesse est tenue ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -457,3 +457,4 @@ Jeunes en parcours : en contrat d’engagement jeune (CEJ), en parcours contract
 Champ et période différents de ceux de la figure du croisement 2024.
 Séries non labellisées depuis le 1ᵉʳ janvier 2025 : l’Autorité de la statistique publique a suspendu leur label de 2021, valable jusqu’au 20 mai 2026.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/comment-savoir-si-une-promesse-est-tenue/
+Sommaire et extraits →

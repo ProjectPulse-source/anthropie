@@ -1,4 +1,4 @@
-# relu le 2026-12-08 ; texte servi de /decouplage-energie-croissance/ ; empreinte c04fc1e698623ae2 (252 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-08 ; texte servi de /decouplage-energie-croissance/ ; empreinte 29afd06513075433 (253 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 L’économie mondiale se découple-t-elle de l’énergie ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -251,3 +251,4 @@ L'effet de l'intensité mêle efficacité, structure de l'économie et effet de 
 Décomposition comptable (indice de Divisia, PIB en parité de pouvoir d'achat) : ses termes ne mesurent ni des causes ni ce qu'on aurait consommé sans la baisse de l'intensité.
 Effets arrondis au dixième : leur somme peut s'écarter du total de 0,1 point.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/decouplage-energie-croissance/
+Sommaire et extraits →

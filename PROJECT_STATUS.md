@@ -961,6 +961,16 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (après-midi) — « Que devient la feuille morte ? » : corrections après vérification de la page servie
+
+- Bloc du livre dans la partie dévoilée avec la dernière citation (il apparaissait avant Verlaine) ; « Tout afficher » ;
+  option de gabarit `colonne_lecture: true` (`list.html`, classe `page-lecture`, 42,5 rem centrés à partir de 1 100 px,
+  mesure des escales) ; surtitre, `nature`, paragraphe. Arbitrage `ENTRANTE_2026-12-16_livresque_citations-05_arbitrage.md`.
+- `appel-livre` : « Sommaire, extraits et recensions » seulement si la fiche déclare `reviews` (une fiche sur six), sinon
+  « Sommaire et extraits » / « Contents and excerpts » ; tournures attestées (22 et 8 pages).
+- `/citations-celebres-verifiees/` : marge d'ancre de l'encadré « atelier » (ancres sous l'en-tête à 320 et 390 px).
+- Contrôles : `check-all --ci` 0, build et contrôles du build 0, recette OK, essai du script OK.
+
 ### 2026-12-16 (midi) — Livresque des mots : rubrique « D'une citation à l'autre », première page
 
 - Page `/que-devient-la-feuille-morte/` (FR seul, `corpus`, bloc `citation-a-l-autre`, `rang` = ancre EPUB k2796) :

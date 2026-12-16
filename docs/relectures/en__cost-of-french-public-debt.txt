@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte e8a390b2f70231bf (466 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/cost-of-french-public-debt/ ; empreinte fc4d7d708dd883a7 (467 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What does French public debt actually cost?
 By Stéphane Lalut, economist and independent researcher.
@@ -465,3 +465,4 @@ pandemic
 INSEE, Maastricht debt, 1978-Q2 2026
 Maastricht debt, general government. "> 80%": first year-end above the threshold; in quarterly data it may be crossed earlier.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/cost-of-french-public-debt/
+Contents and excerpts →

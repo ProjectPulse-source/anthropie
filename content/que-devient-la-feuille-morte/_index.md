@@ -1,7 +1,7 @@
 ---
 title: "Que devient la feuille morte ?"
 titre_balise: "Que devient la feuille morte ? Stendhal, Verlaine et Vigny — Stéphane Lalut"  # titre pour les moteurs (arbitrage Citations-01, 16/12/2026) ; à revoir au relevé J+28
-surtitre: "D'une citation à l'autre · Livresque des mots"
+surtitre: "Livresque des mots · pages 393-394"  # le nom de la rubrique est déjà dans la ligne d'appartenance (vérification du 16/12 : trois répétitions)
 description: "De la musique de Stendhal aux violons de Verlaine et au cor de Vigny, trois citations voisines invitent à relire Chanson d'automne."
 chapo: "Stendhal, Verlaine, Vigny : trois citations se suivent dans Livresque des mots. Ce qu'on lit après peut-il changer ce qu'on vient de lire ?"
 date: 2026-12-16T08:00:00+01:00  # heure de Paris : une date nue se lit minuit UTC
@@ -14,6 +14,7 @@ og_image: "images/og-suite-feuille-morte.jpg"
 # été lus à leur source le 16/12/2026. Français seulement : le livre n'existe qu'en français (exclusion déclarée).
 stats_isbn: "978-2-9586347-0-4"  # chiffres du corpus de Livresque des mots (shortcode stat)
 lang_repli: "/en/resources/"  # pas de version anglaise : cible de l'onglet EN
+colonne_lecture: true  # colonne de lecture centrée à partir de 1 100 px (mesure des escales ; mesuré avant : lignes de 1 216 px)
 ressource:
   type: ["corpus"]  # citations du livre publié, dans son ordre, avec leurs sources (CLAUDE.md du site, « Production des ressources »)
   conception: "docs/conception/que-devient-la-feuille-morte.md"  # fiche de conception (règle 12)
@@ -21,7 +22,7 @@ ressource:
   livres: ["livresque-des-mots"]  # livre que la page prolonge (fiche du livre, « Ressources et données du livre »)
   bloc: "citation-a-l-autre"
   rang: 2796  # ancre de la première citation dans l'EPUB : l'index range la rubrique dans l'ordre du livre
-  nature: "Corpus — citations du livre, dans son ordre"
+  nature: "Lecture d'auteur — trois citations qui se suivent dans le livre"
 ---
 
 {{< suite-citations >}}
@@ -31,7 +32,10 @@ ressource:
 </blockquote>
 <figcaption>Henri Beyle dit Stendhal</figcaption>
 </figure>
+<div class="suite-boutons" data-suite-ligne hidden>
 <button type="button" class="suite-bouton" data-suite-bouton hidden data-goatcounter-click="suite-feuille-morte-2">Lire la citation suivante&nbsp;→</button>
+<button type="button" class="suite-tout" data-suite-tout hidden data-goatcounter-click="suite-feuille-morte-tout">Tout afficher</button>
+</div>
 <figure class="suite-citation" id="k2797">
 <blockquote>
 <p>Les sanglots longs<br>
@@ -86,7 +90,9 @@ Ceux-là blessent le cœur. Le poète finit par s'en aller au gré du vent, pare
 
 Vient Vigny. Le vent souffle toujours. Les feuilles sont encore là.
 
-Relisez les deux poètes. Chez Verlaine, le vent *emporte*. Chez Vigny, il *porte*.
+Relisez les deux poètes.
+
+Chez Verlaine, le vent *emporte*. Chez Vigny, il *porte*.
 
 Deux lettres ont disparu. La feuille, elle, a changé de rôle. Tout à l'heure, le poète lui ressemblait, livré comme elle au caprice du vent. À présent, c'est de feuille en feuille que voyage l'adieu du chasseur.
 
@@ -133,8 +139,8 @@ Chez Vigny, le son du cor réveille aussi le souvenir d'un monde disparu, celui 
 - Alfred de Vigny, «&nbsp;Le Cor&nbsp;», *Poèmes antiques et modernes*, édition d'Edmond Estève, 1914&nbsp;: [texte sur Wikisource](https://fr.wikisource.org/wiki/Po%C3%A8mes_antiques_et_modernes/Le_Cor).
 - *Livresque des mots*, édition 2026, p.&nbsp;393-394 (broché).
 
-</div>
-
-{{< appel-livre slug="livresque-des-mots" sur="Et après Vigny ?" avis="non" >}}
+{{< appel-livre slug="livresque-des-mots" sur="Et après Vigny ?" avis="non" offert="non" >}}
 Après le soir de Vigny vient l'aurore de Théophile de Viau. *Livresque des mots* réunit {{< stat "citations" "nbsp" >}} citations&nbsp;; ces trois-là tiennent sur les pages 393 et 394. Il en reste quelques milliers à découvrir, et autant d'occasions, peut-être, de revenir sur ses pas. [Comment cette anthologie a été composée](/livresque/methode-et-corpus/#d-une-citation-a-l-autre).
 {{< /appel-livre >}}
+
+</div>

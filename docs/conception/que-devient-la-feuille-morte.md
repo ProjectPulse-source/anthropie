@@ -206,3 +206,10 @@ n'existe pas. Relevés J+28, J+56 et J+90, inscrits dans la feuille de route à 
   IndexNow lancé ; version servie attestée (16/12) : trois citations identiques mot pour mot à l'EPUB, phrases de la
   lecture, volet du *Cor*, section de méthode et rubrique de l'index servis ; témoin modifié non trouvé.
 - Panel de lecteurs simulés avant et après : non fait (reporté, quota) ; impression réelle : non fait.
+- Vérification contradictoire de la page servie (pièce Citations-05, 16/12) : arbitrée ; corrigé : bloc du livre dévoilé
+  avec la dernière citation, colonne de lecture (680 px centrés à 1 440 px, mesure des escales), « Tout afficher »,
+  surtitre « *Livresque des mots* · pages 393-394 », `nature` reformulée, paragraphe « Relisez les deux poètes. » ;
+  lien commun « Sommaire et extraits » quand la fiche n'a pas de recensions. Essai du script, recette, contrôles : OK.
+  Décision de l'auteur (16/12) : `offert="non"`, « on privilégie l'achat ; si dans une opération on veut l'offrir on
+  proposera le lien offert » (l'exemplaire reste proposé sous l'achat). Restent à l'auteur : signature propre à la
+  rubrique, invitation sur la fiche du livre (page vitrine, maquettes).

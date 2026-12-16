@@ -194,6 +194,7 @@ details > summary:hover .repli__action, details > summary:focus-visible .repli__
 // Carte « En atelier » (auteur, 04/11/2026) : la carte de synthèse du site (filet, surtitre), une ligne d'usage comme les
 // fiches de /enseignants/, et un bouton par citation vers sa fiche ; aucune réponse écrite dans la carte.
 .atelier {
+  scroll-margin-top: 5rem;  // arrivée par #en-atelier sous l'en-tête collant (recette du 16/12/2026, 320 et 390 px)
   position: relative; margin: 2rem 0 2.4rem; padding: 24px 28px 16px;
   background: var(--color-bg-elevated); border: 0.5px solid var(--color-rule-strong); box-shadow: 0 2px 14px rgba(15, 15, 18, 0.07);
   &::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: var(--color-accent); }
@@ -501,3 +502,4 @@ h2.fiche-commune__titre::before {
   .fiche-commune__imprime .fiche-commune__texte, .fiche-commune__imprime .fiche-commune__sources { padding-left: 0; padding-right: 0; }
   .fiche-commune__imprime .fiche-commune__cols { height: 5rem; }
 }
+.atelier__titre { scroll-margin-top: 5rem; }  // #atelier-titre, même motif

@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 16375688ed9428e2 (271 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /le-pouvoir-de-machiavel-a-foucault/ ; empreinte 0facf951c57268a3 (272 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 À quoi tient l’obéissance ?
 Le pouvoir, de Machiavel à Foucault
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -270,3 +270,4 @@ Au nom du peuple
 Foucault
 Thatcher
 L’attraction et les conditions
+Sommaire et extraits →

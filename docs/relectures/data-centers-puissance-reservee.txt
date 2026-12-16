@@ -1,4 +1,4 @@
-# relu le 2026-12-07 ; texte servi de /data-centers-puissance-reservee/ ; empreinte 2a317619235568c6 (217 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-07 ; texte servi de /data-centers-puissance-reservee/ ; empreinte 8c9b80db77e0ed91 (218 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Data centers : les gigawatts réservés annoncent-ils la consommation ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -216,3 +216,4 @@ RTE : Bilan prévisionnel 2025-2035 (déc.
 Une puissance réservée n'est ni une puissance appelée ni une consommation : les deux panneaux ne se comparent pas, aucun rapport n'est calculé entre eux.
 Trajectoires : hypothèses de RTE, non des mesures.
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/data-centers-puissance-reservee/
+Sommaire et extraits →

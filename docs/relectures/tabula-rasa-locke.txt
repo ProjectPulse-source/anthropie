@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /tabula-rasa-locke/ ; empreinte 66068dfa8e033e6d (178 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /tabula-rasa-locke/ ; empreinte 334fbd237289cfe5 (179 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 La tabula rasa : Locke a-t-il vraiment parlé d’une page blanche ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 D’un « papier blanc », oui : l’Essai de 1690 dit « white paper ».
@@ -177,3 +177,4 @@ Locke, la formule
 Locke
 Leibniz
 Pottier
+Sommaire et extraits →

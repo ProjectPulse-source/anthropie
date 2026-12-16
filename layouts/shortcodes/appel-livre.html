@@ -80,6 +80,10 @@
 {{- /* Fiche du livre dans une autre langue que la page (livre français cité depuis une page anglaise) :
        le lien le déclare (hreflang), au lieu de laisser croire à une page dans la langue du lecteur. */ -}}
 {{- $hl := cond (ne $livre.Lang .Page.Lang) (printf " hreflang=\"%s\"" $livre.Lang) "" -}}
+{{- /* Libellé du lien vers la fiche (16/12/2026, vérification contradictoire de la page « Que devient la feuille morte ? ») :
+       « recensions » seulement si la fiche en déclare (`reviews`, rendues par book-reviews.html) ; elles n'existaient
+       que sur une fiche sur six, et le lien promettait aux cinq autres une rubrique absente. */ -}}
+{{- if not $livre.Params.reviews -}}{{- $T = merge $T (dict "fiche" (cond $en "Contents and excerpts&nbsp;→" "Sommaire et extraits&nbsp;→")) -}}{{- end -}}
 {{- /* Et le lecteur le lit AVANT de cliquer (arbitrage Architecture_Dette-02, B et D : la mention visible compte
        plus que l'attribut). Seul cas présent : livre français sur une page anglaise. */ -}}
 {{- $mention := cond (and (ne $livre.Lang .Page.Lang) (eq $livre.Lang "fr")) " (in French)" "" -}}

@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte 16bb15122f5c24c3 (962 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /une-loi-votee-s-applique-t-elle-tout-de-suite/ ; empreinte 4d195ac166d83d65 (963 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une loi votée s’applique-t-elle tout de suite ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -961,3 +961,4 @@ Six définitions successives : ne pas relier les segments.
 Deux valeurs pour une session et une rupture de définition sont deux faits distincts.
 2009-2010 non représentée : date d'arrêt des comptes du taux non établie.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-loi-votee-s-applique-t-elle-tout-de-suite/
+Sommaire et extraits →

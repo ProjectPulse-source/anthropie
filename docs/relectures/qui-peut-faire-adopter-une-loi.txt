@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte 4c4856ff8dc29606 (594 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /qui-peut-faire-adopter-une-loi/ ; empreinte f76d2e624ad936aa (595 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire adopter une loi ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -593,3 +593,4 @@ Catégories de l'art.
 Chaque engagement est compté une fois ; un même projet peut en recevoir plusieurs, y compris au cours d'une même lecture.
 XVIIe en cours au 12/12/2026.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-adopter-une-loi/
+Sommaire et extraits →
