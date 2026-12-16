@@ -225,3 +225,12 @@ enseignants/litterature:
       "« La raison du plus fort… »": ["La raison du plus fort"]
       "« Les femmes sont comme… »": ["Les femmes sont comme"]
       "« Que diable allait-il faire… »": ["Que diable allait-il faire"]
+
+que-devient-la-feuille-morte:
+  logique: suite           # trois citations voisines du livre, dans son ordre ; sous chacune, le mot qui fait le passage
+  bloc: citation-a-l-autre
+  fr:
+    voix: ["Stendhal", "Verlaine", "Vigny"]
+    mots: ["la bonne musique", "le vent emporte", "porte de feuille en feuille"]
+    note: "trois citations se suivent"
+    accroche: "Ce qu'on lit après peut-il changer ce qu'on vient de lire ?"

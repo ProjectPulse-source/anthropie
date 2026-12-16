@@ -74,6 +74,7 @@ class Libelles:
 
     def __init__(self, page: str, lang: str, M: dict):
         self.page, self.lang, self.L = page, lang, M[page][lang]
+        self.page_bloc = M[page].get("bloc", "")  # bloc de la page (logique « suite », 16/12/2026)
         self.vus: list[str] = []
 
     def __getitem__(self, cle):
@@ -434,6 +435,34 @@ def chaine(L, tel, carte):
     return d, " → ".join(et) + f" ({M['note']} : {', '.join(et[1:4])})"
 
 
+def suite(L, tel, carte):
+    """Trois citations voisines d'un livre, dans son ordre (rubrique « D'une citation à l'autre », 16/12/2026) : un
+    nœud par voix, la dernière en centre ; sous chaque voix, le mot qui fait le passage, relu dans la page."""
+    M = L.L
+    voix = [L.a(x) for x in M["voix"]]
+    mots = [L.a(x) for x in M["mots"]]
+    d = G.Dessin()
+    if tel:  # verticale : la voix, puis son mot
+        ys = [44, 150, 256]
+        for i in range(2):
+            courbe(d, (60, ys[i]), (60, ys[i + 1]), r0=13, r1=13 if i < 1 else 21)
+        for i, (y, v, m) in enumerate(zip(ys, voix, mots)):
+            noeud(d, 60, y, "centre" if i == 2 else "plat", nom=v)
+            d.texte(100 if i == 2 else 90, y + 11, v, "inter", 32, 700, BLEU if i == 2 else LIB)
+            d.texte(100 if i == 2 else 90, y + 52, m, "inter", 32, 500, GENRE)
+    else:
+        xs, y = [120, 360, 600], 150
+        for i in range(2):
+            courbe(d, (xs[i], y), (xs[i + 1], y), r0=13, r1=13 if i < 1 else 21)
+        for i, (x, v, m) in enumerate(zip(xs, voix, mots)):
+            noeud(d, x, y, "centre" if i == 2 else "plat", nom=v)
+            etiquette_dessus(d, x, y - 38, v, t=24, g=700, couleur=BLEU if i == 2 else LIB, maxw=200)
+            etiquette(d, x, y + 50, m, ancre="middle", t=22, g=500, couleur=GENRE, maxw=200)
+        etiquette(d, 360, y + 150, L.a(M["note"]), t=22, g=500, couleur=GENRE, ancre="middle")
+    bande(d, L.lang, L.page_bloc, tel, carte)
+    return d, " → ".join(voix) + f" ({', '.join(mots)})"
+
+
 def chaine_registres(L, tel, carte):
     M = L.L
     ch = [L.a(x) for x in M["chaine"]]
@@ -676,7 +705,7 @@ def grille(L, tel, carte):
 
 
 LOGIQUES = {"axes": axes, "familles": familles, "questions": questions, "points": points, "cycle": cycle,
-            "chaine": chaine, "chaine_registres": chaine_registres, "seuils": seuils, "convergence": convergence,
+            "chaine": chaine, "suite": suite, "chaine_registres": chaine_registres, "seuils": seuils, "convergence": convergence,
             "regroupement": regroupement, "frise": frise, "grille": grille}
 MANIFESTE_DONNEES: dict = {}
 

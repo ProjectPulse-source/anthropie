@@ -95,5 +95,11 @@ blocs:
     titre: "Escales de L’Odyssée des idées"
     titre_barre: "Escales en accès libre"
     chapo: "Le texte intégral d’escales du livre, tel que publié : à lire, à citer, à reproduire et à diffuser librement, avec mention de la source."
+  # D'une citation à l'autre (Livresque des mots) : des citations qui se suivent dans le livre, dans son ordre, et leur
+  # lecture par l'auteur (arbitrages du 16/12/2026 ; la page de méthode du livre tient lieu de page d'ouverture). Français seul.
+  - id: citation-a-l-autre
+    titre: "D’une citation à l’autre"
+    titre_barre: "D’une citation à l’autre"
+    chapo: "Des citations qui se suivent dans Livresque des mots, dans l’ordre du livre, et ce que l’une fait lire dans l’autre."
 ---
 

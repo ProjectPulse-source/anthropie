@@ -4,7 +4,7 @@ url: /livresque/methode-et-corpus/
 description: "La page de référence du corpus de Livresque des mots : chiffres exacts de l'édition courante, explication des écarts avec les notices anciennes, méthode de sélection et principe du recueil sans classement."
 sans_chapo: true  # le premier paragraphe redit la description dans le même ordre (décision de l'auteur, 16/11/2026) ; elle reste en métadonnée
 date: 2026-07-24
-lastmod: 2026-10-04
+lastmod: 2026-12-16
 stats_isbn: "978-2-9586347-0-4"
 faq:
   - question: "Combien de citations contient Livresque des mots ?"
@@ -53,6 +53,14 @@ Derrière la sélection, {{< stat "annees_selection" >}} ans de lectures. C'est 
 ## Ce que ce recueil n'est pas
 
 Un mot d'honnêteté éditoriale. Il existe des dictionnaires de citations plus volumineux — certains dépassent les 7&nbsp;000 entrées. *Livresque des mots* ne joue pas ce jeu-là&nbsp;: un dictionnaire se consulte, ce recueil se **lit**. Sa promesse n'est pas le plus grand nombre, mais un parcours composé — {{< stat "citations" "nbsp" >}} citations dont l'ordre même est une proposition de lecture. C'est à cette aune qu'il faut le juger, et c'est pour cela que sa fiche parle d'«&nbsp;anthologie éclectique&nbsp;», jamais d'anthologie «&nbsp;la plus complète&nbsp;».
+
+## Une citation peut-elle changer de sens sans qu'on en modifie un seul mot&nbsp;? {#d-une-citation-a-l-autre}
+
+Il suffit parfois de changer celle qui la suit. Le livre le dit de lui-même&nbsp;: «&nbsp;un fil invisible court d'une citation à l'autre — chacune résout la tension laissée par la précédente, et lègue la sienne à la suivante.&nbsp;» Pour composer cet ordre, l'auteur a déplacé des citations par dizaines, et par centaines au total. Le même texte rattache ce fil à l'idée défendue dans [*Anthropie*](/quest-ce-que-lanthropie/)&nbsp;: «&nbsp;Renoncer au classement n'a pas supprimé le désordre du sens&nbsp;: il l'a déplacé, de citation en citation.&nbsp;»
+
+La rubrique «&nbsp;D'une citation à l'autre&nbsp;» montre ce fil sur des passages du livre, dans son ordre exact, puis ce que l'une fait lire dans l'autre&nbsp;:
+
+- [Que devient la feuille morte&nbsp;?](/que-devient-la-feuille-morte/) — Stendhal, Verlaine, Vigny.
 
 ## Pour aller plus loin
 

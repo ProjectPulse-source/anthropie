@@ -961,6 +961,20 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (midi) — Livresque des mots : rubrique « D'une citation à l'autre », première page
+
+- Page `/que-devient-la-feuille-morte/` (FR seul, `corpus`, bloc `citation-a-l-autre`, `rang` = ancre EPUB k2796) :
+  Stendhal → Verlaine → Vigny, recopiés par script depuis l'EPUB en vente (p. 393-394), lecture de l'auteur approuvée
+  (version 3), deux volets (strophe coupée de Verlaine, suite du *Cor*), sources Wikisource. Fiche :
+  `docs/conception/que-devient-la-feuille-morte.md` ; arbitrages `ENTRANTE_2026-12-16_livresque_citations*`.
+- Organes nouveaux : shortcode `suite-citations`, `static/js/suite-citations.js` (amélioration progressive ; essai
+  pas à pas, ancre `#k2798` à 96 px, sans script : OK), `_suite-citations.scss`, logique d'image `suite` dans
+  `og_ressources_figures.py` (`Libelles.page_bloc`). Bloc `citation-a-l-autre` dans `content/ressources/_index.md` :
+  la bande des rubriques change sur 51 images (seule zone touchée, mesurée).
+- Page de méthode du livre : section `#d-une-citation-a-l-autre` (page d'ouverture de la rubrique, sans page propre).
+- Contrôles : `check-all --ci` 0, Hugo 0, liens, dates, rendu, balisage visible, relecture (instantané), recette
+  320-1600 OK, LanguageTool 1 fausse alerte.
+
 ### 2026-12-16 (fin de matinée) — Titres : « Anthropie » retiré hors des pages du concept ; effet rebond
 
 - `head.html` : « — Anthropie — Stéphane Lalut » seulement pour les working papers, le bloc `notions` et

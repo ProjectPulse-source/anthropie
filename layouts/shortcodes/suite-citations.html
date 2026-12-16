@@ -1,0 +1,9 @@
+{{- /* suite-citations — rubrique « D'une citation à l'autre » de Livresque des mots (16/12/2026).
+       Citations du livre, dans son ordre, l'une après l'autre. Amélioration progressive (arbitrages du 16/12) : sans
+       script, tout se lit dans l'ordre et les boutons restent masqués ; static/js/suite-citations.js montre d'abord la
+       première citation, puis « Lire la citation suivante », et la lecture (bloc data-suite-apres) avec la dernière.
+       Boutons écrits dans le HTML (data-goatcounter-click lu au chargement). Style : assets/scss/_suite-citations.scss. */ -}}
+<div class="suite-citations" data-suite>
+{{ .Inner }}
+</div>
+<script src="{{ partial "js-url.html" "suite-citations.js" }}" defer></script>
