@@ -102,6 +102,9 @@ Aucun des deux articles ne relie les réponses entre elles ni ne montre la limit
 - Working paper : écarté.
 - Pages voisines : `/citations-celebres-verifiees/`, retenue (« L'État, c'est moi », « la fin justifie les moyens »,
   « bon plaisir » : même méthode). `/tabula-rasa-locke/`, retenue en une phrase (Locke, parcours « Liberté »).
+- Escale en accès libre `/louis-xiv-letat-le-roi-et-la-phrase-apocryphe/` (16/12/2026), retenue : le nom de l'escale,
+  dans la ligne « Dans le livre » de la section Louis XIV, devient le lien (point 7 du modèle des escales ; même
+  question, mêmes sources) ; réciproque : « Pour aller plus loin » de l'escale vers cette page.
 
 ## Test de contribution marginale (arbitrage PRO-20261101-060949, point 7)
 
