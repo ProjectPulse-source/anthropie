@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /que-devient-la-feuille-morte/ ; empreinte 0a2c4afada8fc8a6 (112 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /que-devient-la-feuille-morte/ ; empreinte f61084a8face2fe6 (112 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Que devient la feuille morte ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Stendhal, Verlaine, Vigny : trois citations se suivent dans Livresque des mots.
@@ -96,7 +96,7 @@ Après le soir de Vigny vient l’aurore de Théophile de Viau.
 Livresque des mots réunit 4 656 citations ; ces trois-là tiennent sur les pages 393 et 394.
 Il en reste quelques milliers à découvrir, et autant d’occasions, peut-être, de revenir sur ses pas.
 Comment cette anthologie a été composée.
-36 €broché, 678 pagesKindle
+36 €broché, 678 pagesKindle : disponible
 Acheter le broché — 36 €Édition Kindle
 Sommaire et extraits →
 Journalistes, enseignants, chercheurs, responsables publics ou associatifs

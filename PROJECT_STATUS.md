@@ -961,6 +961,15 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (fin d'après-midi) — « Que devient la feuille morte ? » : ancres, lien vers l'index, ligne Kindle
+
+- `suite-citations.js` : une ancre de la partie masquée (`#lecture`, `#sources`, volets) dévoile puis conduit sous
+  l'en-tête, à l'ouverture et sur `hashchange` ; « Toutes les ressources » (`ressource-retour`) masqué jusqu'à la
+  dernière citation. Arbitrage `ENTRANTE_2026-12-16_livresque_citations-06_arbitrage.md`.
+- `appel-livre`, mise en page d'achat : « Kindle : disponible » / « Kindle: available » quand la fiche n'a pas de prix
+  Kindle (le mot restait seul) ; tournure attestée (8 pages anglaises).
+- Contrôles : `check-all --ci` 0, build et contrôles du build 0, recette OK, essai du script OK.
+
 ### 2026-12-16 (après-midi) — « Que devient la feuille morte ? » : corrections après vérification de la page servie
 
 - Bloc du livre dans la partie dévoilée avec la dernière citation (il apparaissait avant Verlaine) ; « Tout afficher » ;

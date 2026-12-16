@@ -213,3 +213,7 @@ n'existe pas. Relevés J+28, J+56 et J+90, inscrits dans la feuille de route à 
   Décision de l'auteur (16/12) : `offert="non"`, « on privilégie l'achat ; si dans une opération on veut l'offrir on
   proposera le lien offert » (l'exemplaire reste proposé sous l'achat). Restent à l'auteur : signature propre à la
   rubrique, invitation sur la fiche du livre (page vitrine, maquettes).
+- Vérification de la page corrigée (pièce Citations-06, 16/12) : arbitrée ; corrigé : toute ancre de la partie masquée
+  (`#lecture`, `#sources`, volets) dévoile puis conduit, `hashchange` compris ; « Toutes les ressources » après la
+  dernière citation ; « Kindle : disponible » dans la ligne du livre (organe commun). Essai (sept situations), recette,
+  contrôles : OK.

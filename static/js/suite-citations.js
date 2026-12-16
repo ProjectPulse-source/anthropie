@@ -10,9 +10,11 @@
     var ligne = suite.querySelector('[data-suite-ligne]');
     var tout = suite.querySelector('[data-suite-tout]');
     var apres = document.querySelector('[data-suite-apres]');
+    var retour = document.querySelector('.ressource-retour');  // « Toutes les ressources » : après la lecture, pas avant Verlaine (16/12)
     if (cits.length < 2 || bts.length !== cits.length - 1) return;
     cits.slice(1).forEach(function (c) { c.hidden = true; });
     if (apres) apres.hidden = true;
+    if (retour) retour.hidden = true;
     if (ligne) ligne.hidden = false;
     bts[0].hidden = false;
     if (tout) tout.hidden = false;
@@ -20,18 +22,30 @@
       for (var j = 1; j <= n; j++) { cits[j].hidden = false; bts[j - 1].hidden = true; }
       if (n >= 1) { if (tout) tout.hidden = true; if (ligne) ligne.hidden = true; }
       if (bts[n]) bts[n].hidden = false;
-      else if (apres) apres.hidden = false;
+      else { if (apres) apres.hidden = false; if (retour) retour.hidden = false; }
     }
     function aller(c) { c.setAttribute('tabindex', '-1'); c.focus(); }
-    var cible = location.hash ? cits.map(function (c) { return '#' + c.id; }).indexOf(location.hash) : -1;
-    if (cible > 0) {  // arrivée par l'ancre d'une citation masquée : la découvrir, puis y aller sous l'en-tête collant
-      montrer(cible);
-      var defiler = function () {
-        var marge = parseFloat(getComputedStyle(cits[cible]).scrollMarginTop) || 96;
-        window.scrollTo(0, cits[cible].getBoundingClientRect().top + window.pageYOffset - marge);
+    function defiler(el) {  // sous l'en-tête collant, après chargement complet
+      var go = function () {
+        var marge = parseFloat(getComputedStyle(el).scrollMarginTop) || 96;
+        window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - marge);
       };
-      if (document.readyState === 'complete') defiler(); else window.addEventListener('load', defiler);
+      if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
     }
+    // Arrivée par une ancre masquée (citation suivante, lecture, sources, volet), à l'ouverture ou après (hashchange) :
+    // découvrir ce qu'il faut, puis y aller (vérification du 16/12 : #lecture et #sources restaient masqués).
+    function cibler() {
+      var id = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+      var el = id && document.getElementById(id);
+      if (!el) return;
+      var k = cits.indexOf(el);
+      if (k > 0) montrer(k);
+      else if (apres && apres.contains(el)) montrer(cits.length - 1);
+      else return;
+      defiler(el);
+    }
+    cibler();
+    window.addEventListener('hashchange', cibler);
     bts.forEach(function (b, i) {
       b.addEventListener('click', function () { montrer(i + 1); aller(cits[i + 1]); });
     });

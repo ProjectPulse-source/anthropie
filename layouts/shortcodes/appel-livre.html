@@ -133,7 +133,7 @@
       {{- with $p.pages }}<span>{{ printf $T.pages (string .) | safeHTML }}</span>{{ end }}
       {{- /* kindle_price est stocke au format schema.org (separateur point),
              comme `price` : on le rend a la francaise, jamais tel quel. */ -}}
-      {{- with $kindle }}<span>Kindle{{ with $prixK }}&nbsp;{{ . | safeHTML }}{{ end }}</span>{{ end }}
+      {{- with $kindle }}<span>Kindle{{ with $prixK }}&nbsp;{{ . | safeHTML }}{{ else }}{{ cond $en ": available" "&nbsp;: disponible" | safeHTML }}{{ end }}</span>{{ end }}{{/* sans prix, même repli que la mise en page de l'exemplaire offert (« Kindle » restait seul, 16/12/2026) */}}
       {{- /* avis="non" (30/09) : sur une ressource documentaire, la note Amazon fait basculer le registre vers le
          commercial et vieillit ; la fiche du livre la garde. */ -}}
       {{- if and $p.amazon_rating $p.amazon_reviews (ne ($.Get "avis") "non") }}

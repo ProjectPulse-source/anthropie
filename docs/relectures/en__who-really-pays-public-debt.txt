@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/who-really-pays-public-debt/ ; empreinte 8f3da0e763d477f3 (875 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/who-really-pays-public-debt/ ; empreinte ad9af60d8d72b9bd (876 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who really pays for public debt?
 The same budgetary effort of €10 billion, allocated using INSEE’s 2023 distributional accounts (an accounting profile at constant structure, not a simulation of its effects), falls on different households depending on the instrument chosen: an adjustment through education weighs proportionally more on low-income households, an adjustment through taxes on income and wealth more on well-off households.
@@ -874,3 +874,4 @@ Simplified: the State is only part of general government, and the Banque de Fran
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-really-pays-public-debt/
 By Stéphane Lalut, economist and independent researcher.
 Contents and excerpts →
+$29.99paperback, 644 pagesKindle: available

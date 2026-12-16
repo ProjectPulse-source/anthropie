@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/ ; empreinte 9d8863ec68e36d83 (393 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/inflation-and-french-public-debt/ ; empreinte fc77b5fefb395a9b (394 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Did inflation really ease France’s debt burden?
 Did the French government gain €150bn from inflation?
@@ -392,3 +392,4 @@ Not a forecast, not a series of recorded spending, not the cost of QE.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/inflation-and-french-public-debt/
 By Stéphane Lalut, economist and independent researcher.
 Contents and excerpts →
+$29.99paperback, 644 pagesKindle: available

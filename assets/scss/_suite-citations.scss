@@ -38,3 +38,4 @@
   &:hover, &:focus-visible { color: #184f95; }
   &[hidden] { display: none; }
 }
+.ressource-retour[hidden] { display: none; }  // masqué par suite-citations.js jusqu'à la dernière citation
