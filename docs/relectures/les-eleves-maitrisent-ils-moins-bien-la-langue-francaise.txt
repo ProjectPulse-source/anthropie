@@ -1,10 +1,11 @@
-# relu le 2026-11-29 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte 9200934474ec06c8 (519 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte 710c2a4e590e189c (520 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Les élèves maîtrisent-ils moins bien la langue française ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 Pas d’un bloc.
 À la même dictée de CM2, les élèves faisaient 10,7 erreurs en 1987 et 19,4 en 2021 ; mais sur ces 8,7 erreurs supplémentaires, environ 0,9 portent sur l’orthographe des mots eux-mêmes.
 Les copies, corrigées par les professeurs des élèves en 1987, l’ont été de façon centralisée à partir de 2007 : la DEPP indique que l’effet éventuel de ce changement ne peut pas être estimé directement.
 Que mesure-t-on réellement quand on dit que les élèves maîtrisent moins bien la langue ?
-Page mise à jour le 29 novembre 2026
+Page mise à jour le 16 décembre 2026
 École, lycée et université
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 29 novembre 2026 DEPP : Notes d’Information 98.39, 08.08, 08.38, 12.21, 16.20, 16.28, 16.38, 17.24, 22.28, 22.29, 22.37, 23.21, 25.15, 25.66, 26.18, 26.21, 26.22, documents de travail 2025-E12, 2025-E14, 2025-E15, 2026-E19, 2026-E22, 2026-E23, 2026-E24, 2026-E26, 2026-E27 et Repères et références statistiques 2025 ; OCDE : PISA 2025, 21st-Century Readers ; IEA : PIRLS ; ministère de la Culture ; CREDOC.
@@ -184,6 +185,7 @@ Les travaux universitaires retrouvés, un poster de master et un article de trad
 Si la langue en sort simplifiée, et de combien, aucune mesure publiée retrouvée ne le dit.
 Une telle mesure ne suppose pas de numériser les livres : la longueur des phrases, la part de chaque temps verbal ou celle des dialogues se relèvent à la main sur des exemplaires achetés, et seuls les comptes se publient.
 Elle demande en revanche une précaution : ne comparer que les passages conservés d’une version à l’autre effacerait une partie des changements, puisque des descriptions entières ont disparu ; les suppressions se comptent à part.
+Au-delà de ces comptes, un outil de mesure de la lisibilité du français comme FABRA (CENTAL, UCLouvain, encore en version de démonstration) calcule sur un texte un grand nombre d’indicateurs lexicaux, morphologiques et syntaxiques, qui se comparent d’une version à l’autre ; l’appliquer au texte même des livres relève des règles de fouille rappelées plus haut.
 Plusieurs recherches combleraient ces manques :
 recenser les manuels de lecture de français, sur le modèle de ce que la base Emmanuelle a fait pour d’autres disciplines : c’est le préalable à toute série ;
 mesurer les réécritures de classiques pour la jeunesse, le Club des Cinq et les autres séries rééditées, en comparant les mêmes tomes d’une version à l’autre, passages conservés et supprimés comptés séparément ;
@@ -517,4 +519,3 @@ Score moyen fixé à 250 en 2015 ; valeur de 2021 en gras.
 Orange : baisse significative selon la DEPP ; gris : sans évolution significative.
 Aucun test de l'évolution des écarts entre groupes n'est publié.
 Données : DEPP ; graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
-Par Stéphane Lalut, économiste et chercheur indépendant.

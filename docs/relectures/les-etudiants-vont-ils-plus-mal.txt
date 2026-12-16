@@ -1,9 +1,10 @@
-# relu le 2026-11-19 ; texte servi de /les-etudiants-vont-ils-plus-mal/ ; empreinte 2e02bb3f291a8a37 (362 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /les-etudiants-vont-ils-plus-mal/ ; empreinte 967065a01088c0c9 (366 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Les étudiants vont-ils plus mal que les autres jeunes ?
+Par Stéphane Lalut, économiste et chercheur indépendant.
 La dépression déclarée a fortement augmenté chez les étudiants de 2017 à 2021, et les traitements comme le taux de jeunes hospitalisés pour un geste auto-infligé vont dans le même sens et indiquent une dégradation réelle dans cette classe d’âge.
 Mais cette dégradation touche d’abord les jeunes femmes, commence avant l’université et avant le covid, et elle ne se limite pas aux étudiants : dans la comparaison publiée par situation d’activité (18-25 ans, 2017-2021), la hausse estimée de la dépression déclarée est plus forte chez les jeunes en emploi ou sans emploi ni formation, sans que l’écart soit testé.
 En niveau, après ajustement sur l’âge et le sexe, les étudiants de 18 à 25 ans, élèves du secondaire compris, la déclarent plus souvent que les jeunes en emploi (Baromètres santé de 2005 à 2021).
-Page mise à jour le 19 novembre 2026
+Page mise à jour le 16 décembre 2026
 École, lycée et université
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 Données mises à jour le 18 novembre 2026 Santé publique France : Baromètre santé (BEH 2023 n° 2 et 2025 n° 14), EnCLASS 2024 ; DREES, patients hospitalisés pour geste auto-infligé depuis 2012 ; Assurance maladie, cartographie des pathologies ; Eurostat (CépiDc-Inserm) ; Insee, compte de l’éducation.
@@ -175,7 +176,11 @@ Ce que ces données ne disent pas
 Pour la dépression, nous n’avons trouvé aucune comparaison nationale publiée de l’évolution qui ajuste à la fois l’âge et le sexe et teste l’écart entre étudiants et non-étudiants (recherche du 18 novembre 2026).
 Celle qui existe, par situation d’activité chez les 18-25 ans, est descriptive.
 Pour les idées et les tentatives de suicide, cette comparaison a été publiée (Husky et coauteurs, 2024) : elle ne montre pas que l’évolution des étudiants soit plus défavorable que celle des autres jeunes.
-Les séries de soins et d’hospitalisation ignorent le statut d’étudiant, et les suicides comptés à partir de 2018 ne se comparent pas à ceux d’avant : deux changements du recueil intervenus cette année-là, dont un nouveau certificat de décès, l’ont amélioré.
+Les séries de soins et d’hospitalisation ignorent le statut d’étudiant.
+Le programme de travail 2025 publié par le Cnis mentionne un projet d’appariement destiné à mieux connaître la santé des étudiants à partir du Système national des données de santé (p.
+18).
+Une question reste ouverte : à âge et sexe égaux, les étudiants et les autres jeunes recourent-ils différemment aux soins ?
+Par ailleurs, les suicides comptés à partir de 2018 ne se comparent pas à ceux d’avant : deux changements du recueil intervenus cette année-là, dont un nouveau certificat de décès, l’ont amélioré.
 Le Baromètre santé de 2024 a changé de méthode (nouvel échantillon, collecte en partie par internet) : Santé publique France invite à en interpréter les évolutions avec précaution et n’a pas encore publié celle de la dépression depuis 2021, où s’arrête ici la série déclarative.
 Son niveau de 2024 ne se compare pas directement à celui de 2021, la méthode ayant changé : 21,7 % des personnes en études déclarent avoir vécu un épisode dépressif caractérisé au cours des douze derniers mois (intervalle de confiance à 95 % : 19,7 à 23,7 %), parmi les 18-79 ans de France hexagonale et de quatre départements d’outre-mer.
 Les enquêtes de l’Observatoire de la vie étudiante ne forment pas une série homogène : aucune évolution n’est calculée à partir d’elles.
@@ -303,7 +308,6 @@ LinkedIn
 X
 E-mail
 Copier le lien
-# 2026-11-27 : alt, title et textes des figures servies, relus (extension de l'organe de relecture, décision de l'auteur) ; 57 phrase(s)
 Deux courbes de 2012 à 2025, patients hospitalisés pour un geste auto-infligé, pour 100 000 habitants : femmes de 18 à 24 ans 235,8 en 2012, 200,3 en 2014, 206,7 en 2017, 234,5 en 2019, 359,7 en 2025 ; hommes de 18 à 24 ans 142,7 en 2012, 120,0 en 2017, 130,2 en 2019, 149,5 en 2025.
 Deux courbes de 2015 à 2024, part des 20-24 ans traités par antidépresseurs ou régulateurs de l'humeur, hors pathologie psychiatrique repérée, en pourcentage : femmes 1,20 en 2015, 1,24 en 2017, 1,93 en 2021, 2,78 en 2024 ; hommes 0,69 en 2015, 0,70 en 2017, 0,81 en 2021, 1,10 en 2024.
 Deux séries reliées en tirets, enquêtes de 2018, 2022 et 2024, part des lycéens présentant un risque important de dépression, en pourcentage : lycéennes 18,0 en 2018, 22,7 en 2022, 25,7 en 2024 ; lycéens (garçons) 8,6 en 2018, 8,0 en 2022, 11,7 en 2024.
@@ -361,4 +365,3 @@ Santé publique France, enquête EnCLASS 2024 (Le point sur, 2 juin 2026), lycé
 Risque important : au moins 7 symptômes sur les 10 de l'ADRS, échelle de repérage de la dépression de l'adolescent.
 Trois enquêtes (2018, 2022, 2024), reliées en tirets, auprès d'élèves différents à chaque fois.
 Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/les-etudiants-vont-ils-plus-mal/
-Par Stéphane Lalut, économiste et chercheur indépendant.
