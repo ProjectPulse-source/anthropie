@@ -142,7 +142,7 @@ Sous chaque citation, la première ligne reproduit l'attribution imprimée dans 
 - *Livresque des mots*, édition 2026, p.&nbsp;393-394 (broché).
 
 {{< appel-livre slug="livresque-des-mots" sur="Et après Vigny ?" avis="non" offert="non" >}}
-Après le soir de Vigny vient l'aurore de Théophile de Viau. *Livresque des mots* réunit {{< stat "citations" "nbsp" >}} citations&nbsp;; ces trois-là tiennent sur les pages 393 et 394. Il en reste quelques milliers à découvrir, et autant d'occasions, peut-être, de revenir sur ses pas. [Comment cette anthologie a été composée](/livresque/methode-et-corpus/#d-une-citation-a-l-autre).
+Après le soir de Vigny vient l'aurore de Théophile de Viau. *Livresque des mots* réunit {{< stat "citations" "nbsp" >}} citations&nbsp;; ces trois-là tiennent sur les pages 393 et 394. Il en reste quelques milliers à découvrir, et autant d'occasions, peut-être, de revenir sur ses pas. Lire aussi&nbsp;: [Que lit-on après Alphonse Daudet&nbsp;?](/que-lit-on-apres-alphonse-daudet/)&nbsp;; [comment cette anthologie a été composée](/livresque/methode-et-corpus/#d-une-citation-a-l-autre).
 {{< /appel-livre >}}
 
 </div>

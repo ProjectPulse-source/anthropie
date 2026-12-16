@@ -961,6 +961,18 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (soir) — Rubrique « D'une citation à l'autre » : deuxième page, « Que lit-on après Alphonse Daudet ? »
+
+- Page `/que-lit-on-apres-alphonse-daudet/` sur le modèle de la rubrique : Daudet (k1399) → Tailhade (k1400), recopiés
+  depuis l'EPUB en vente (p. 206-207) ; seconde ligne *Vitraux* sous Tailhade seulement (l'attribution de Daudet nomme
+  déjà le recueil ; règle 4 de la rubrique affinée dans le `CLAUDE.md`) ; volets : la lettre de Daudet autour de la
+  citation, les tercets du sonnet ; sources Wikisource (Charpentier 1895, Vanier 1891, p. 52-53). Vérification
+  contradictoire arbitrée (Citations-08) ; lecture d'auteur en version 2, soumise à l'auteur.
+- Logique d'image `suite` à deux ou trois citations ; bande des rubriques régénérée (54 images, seule zone modifiée) ;
+  liens réciproques avec la première page (« Lire aussi ») et depuis la page de méthode.
+- Contrôles : `check-all --ci` 0, build et contrôles du build 0, recette des deux pages OK, essai du script OK,
+  LanguageTool 3 fausses alertes (textes cités), relecture et instantanés.
+
 ### 2026-12-16 (soir) — « Que devient la feuille morte ? » : liseré, œuvre sous chaque citation, modèle de la rubrique
 
 - Feuille blanche par citation (`bb212355`), puis liseré intérieur bleu ardoise (`--color-link`) et seconde ligne

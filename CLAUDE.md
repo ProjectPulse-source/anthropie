@@ -732,8 +732,9 @@ Page modèle : `/que-devient-la-feuille-morte/` ; arbitrages : `D:\PRO\.claude\e
    feuille blanche par citation (principe des escales), liseré intérieur bleu ardoise (`--color-link`), dévoilement pas
    à pas par amélioration progressive (sans script, tout se lit), « Tout afficher », lecture et bloc du livre avec la
    dernière citation, toute ancre de la partie masquée dévoilée puis atteinte.
-4. **Sous chaque citation, deux lignes** : l'attribution imprimée dans le livre, à l'identique ; puis l'œuvre, ajoutée
-   par le site (`.suite-oeuvre`), ce que la section « Sources » dit en une phrase. Une attribution discutée le dit là.
+4. **Sous chaque citation** : l'attribution imprimée dans le livre, à l'identique ; puis, quand elle ne nomme pas le livre
+   ou le recueil, une seconde ligne ajoutée par le site qui le fait (`.suite-oeuvre`) ; la section « Sources » le dit en
+   une phrase (page Daudet, 16/12 : l'attribution du livre nommait déjà les *Lettres de mon moulin*). Une attribution discutée le dit là.
    Éditions, dates et liens dans « Sources ».
 5. **La lecture de l'auteur** est approuvée par lui ; tout texte cité hors du livre est lu à sa source ; ce que le livre
    coupe s'offre en volet, sans toucher à la citation imprimée.

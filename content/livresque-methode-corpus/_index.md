@@ -60,6 +60,7 @@ Il suffit parfois de changer celle qui la suit. Le livre le dit de lui-même&nbs
 
 La rubrique «&nbsp;D'une citation à l'autre&nbsp;» montre ce fil sur des passages du livre, dans son ordre exact, puis ce que l'une fait lire dans l'autre&nbsp;:
 
+- [Que lit-on après Alphonse Daudet&nbsp;?](/que-lit-on-apres-alphonse-daudet/) — Daudet, Tailhade.
 - [Que devient la feuille morte&nbsp;?](/que-devient-la-feuille-morte/) — Stendhal, Verlaine, Vigny.
 
 ## Pour aller plus loin

@@ -234,3 +234,12 @@ que-devient-la-feuille-morte:
     mots: ["la bonne musique", "le vent emporte", "porte de feuille en feuille"]
     note: "trois citations se suivent"
     accroche: "Ce qu'on lit après peut-il changer ce qu'on vient de lire ?"
+
+que-lit-on-apres-alphonse-daudet:
+  logique: suite           # deux citations voisines du livre, dans son ordre ; sous chacune, les mots qui font le passage
+  bloc: citation-a-l-autre
+  fr:
+    voix: ["Daudet", "Tailhade"]
+    mots: ["ne vit que par la lumière", "pour la dernière fois"]
+    note: "deux citations voisines"
+    accroche: "Que reste-t-il du soleil de Provence lorsqu'on revient à Daudet ?"

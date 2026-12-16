@@ -443,21 +443,25 @@ def suite(L, tel, carte):
     mots = [L.a(x) for x in M["mots"]]
     d = G.Dessin()
     if tel:  # verticale : la voix, puis son mot
-        ys = [44, 150, 256]
-        for i in range(2):
-            courbe(d, (60, ys[i]), (60, ys[i + 1]), r0=13, r1=13 if i < 1 else 21)
+        n = len(voix)  # deux ou trois citations (16/12/2026 : la page Daudet-Tailhade en a deux)
+        ys = [44, 150, 256][:n]
+        for i in range(n - 1):
+            courbe(d, (60, ys[i]), (60, ys[i + 1]), r0=13, r1=13 if i < n - 2 else 21)
         for i, (y, v, m) in enumerate(zip(ys, voix, mots)):
-            noeud(d, 60, y, "centre" if i == 2 else "plat", nom=v)
-            d.texte(100 if i == 2 else 90, y + 11, v, "inter", 32, 700, BLEU if i == 2 else LIB)
-            d.texte(100 if i == 2 else 90, y + 52, m, "inter", 32, 500, GENRE)
+            der = i == n - 1
+            noeud(d, 60, y, "centre" if der else "plat", nom=v)
+            d.texte(100 if der else 90, y + 11, v, "inter", 32, 700, BLEU if der else LIB)
+            d.texte(100 if der else 90, y + 52, m, "inter", 32, 500, GENRE)
     else:
-        xs, y = [120, 360, 600], 150
-        for i in range(2):
-            courbe(d, (xs[i], y), (xs[i + 1], y), r0=13, r1=13 if i < 1 else 21)
+        n = len(voix)
+        xs, y = ([120, 360, 600] if n == 3 else [200, 520]), 150
+        for i in range(n - 1):
+            courbe(d, (xs[i], y), (xs[i + 1], y), r0=13, r1=13 if i < n - 2 else 21)
         for i, (x, v, m) in enumerate(zip(xs, voix, mots)):
-            noeud(d, x, y, "centre" if i == 2 else "plat", nom=v)
-            etiquette_dessus(d, x, y - 38, v, t=24, g=700, couleur=BLEU if i == 2 else LIB, maxw=200)
-            etiquette(d, x, y + 50, m, ancre="middle", t=22, g=500, couleur=GENRE, maxw=200)
+            der = i == n - 1
+            noeud(d, x, y, "centre" if der else "plat", nom=v)
+            etiquette_dessus(d, x, y - 38, v, t=24, g=700, couleur=BLEU if der else LIB, maxw=200)
+            etiquette(d, x, y + 50, m, ancre="middle", t=22, g=500, couleur=GENRE, maxw=200 if n == 3 else 280)
         etiquette(d, 360, y + 150, L.a(M["note"]), t=22, g=500, couleur=GENRE, ancre="middle")
     bande(d, L.lang, L.page_bloc, tel, carte)
     return d, " → ".join(voix) + f" ({', '.join(mots)})"
