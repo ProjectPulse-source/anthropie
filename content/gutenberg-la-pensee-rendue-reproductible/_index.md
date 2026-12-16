@@ -1,7 +1,8 @@
 ---
 title: "Gutenberg : la pensée rendue reproductible"
+titre_balise: "Gutenberg, l’imprimerie et la pensée rendue reproductible — Stéphane Lalut"  # titre pour les moteurs (auteur, 16/12/2026 : sujet nommé en tête, « Anthropie » retiré des escales) ; le H1 garde le titre du chapitre
 surtitre: "L'Odyssée des idées · escale 58 · v. 1454"
-description: "Texte intégral, en accès libre, de l'escale 58 de L'Odyssée des idées (Stéphane Lalut) : Gutenberg, la Bible à quarante-deux lignes et la pensée rendue reproductible."
+description: "Qu'a changé l'imprimerie de Gutenberg, de la Bible à quarante-deux lignes à la pensée rendue reproductible ? Texte intégral, en accès libre, de l'escale 58 de L'Odyssée des idées (Stéphane Lalut)."
 chapo: "Vers 1454, à Mayence, Gutenberg n'invente pas le caractère mobile, connu en Chine puis en Corée avant lui : il assemble la chaîne qui rend un texte reproductible, là où la copie le faisait dériver. Cette escale de L'Odyssée des idées suit ce que ce changement fait au savoir, de la Réforme à la révolution scientifique, et l'autorité nouvelle qu'il donne aussi au faux."
 date: 2026-12-08T17:00:00+01:00  # heure de Paris
 og_title: "Gutenberg : la pensée rendue reproductible — S. Lalut"

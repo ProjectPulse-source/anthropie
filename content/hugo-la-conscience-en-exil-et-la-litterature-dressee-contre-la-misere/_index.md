@@ -1,7 +1,8 @@
 ---
 title: "Hugo, la conscience en exil et la littérature dressée contre la misère"
+titre_balise: "Victor Hugo en exil, de Napoléon le Petit aux Misérables — Stéphane Lalut"  # titre pour les moteurs (auteur, 16/12/2026 : sujet nommé en tête, « Anthropie » retiré des escales) ; le H1 garde le titre du chapitre
 surtitre: "L'Odyssée des idées · escale 136 · 1862"
-description: "Texte intégral, en accès libre, de l'escale 136 de L'Odyssée des idées (Stéphane Lalut) : Victor Hugo, de « Napoléon le Petit » à l'exil et à la préface des Misérables (1862)."
+description: "Comment Victor Hugo fait-il de l'exil une tribune contre la misère, de « Napoléon le Petit » à la préface des Misérables (1862) ? Texte intégral, en accès libre, de l'escale 136 de L'Odyssée des idées (Stéphane Lalut)."
 chapo: "Le 17 juillet 1851, à la tribune, Victor Hugo lance contre le futur auteur du coup d'État le sobriquet de « Napoléon le Petit » ; suivent près de dix-neuf ans d'exil, Les Châtiments et, en 1862, la préface des Misérables. Cette escale de L'Odyssée des idées suit comment un proscrit fait de la littérature une accusation de la misère."
 date: 2026-12-09T06:00:00+01:00  # heure de Paris
 og_title: "Hugo, la conscience en exil et la littérature dressée contre la misère — S. Lalut"

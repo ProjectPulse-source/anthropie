@@ -961,6 +961,16 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 — Escales : titres pour les moteurs (première série)
+
+- Champ `titre_balise` (`layouts/partials/head.html`) : titre complet pour les moteurs, signature comprise ; le H1,
+  `og:title` et `citation_title` gardent le titre du chapitre. Décision de l'auteur (16/12) : « Anthropie » seulement
+  sur les pages du concept ; le sujet nommé en tête. Deux contre-expertises arbitrées (PRO-20261216-052543, -062706).
+- Escales 136 (Victor Hugo en exil…), 170 (Marc Bloch, Lucien Febvre et les Annales…), 58 (Gutenberg, l'imprimerie…) :
+  titre et description. Seconde série (141, 233, 250) 28 jours après la mise en ligne, titres arbitrés dans
+  PRO-20261216-062706. Build de la CI, `typo_build`, balisage visible, `check-all --ci` : 0 défaut ; autres pages
+  inchangées (témoins Flaubert, coût de la dette).
+
 ### 2026-12-14 (soir) — Cartes conceptuelles : restes tranchés (fond, bord de l'image, exceptions bornées)
 
 - Vérifié que la règle vaut pour les figures à venir : toute constellation et tout schéma passent par l'un des deux

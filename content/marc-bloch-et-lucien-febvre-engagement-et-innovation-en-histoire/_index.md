@@ -1,7 +1,8 @@
 ---
 title: "Marc Bloch et Lucien Febvre : engagement et innovation en histoire"
+titre_balise: "Marc Bloch, Lucien Febvre et les Annales (1929) — Stéphane Lalut"  # titre pour les moteurs (auteur, 16/12/2026 : sujet nommé en tête, « Anthropie » retiré des escales) ; le H1 garde le titre du chapitre
 surtitre: "L'Odyssée des idées · escale 170 · 1929"
-description: "Texte intégral, en accès libre, de l'escale 170 de L'Odyssée des idées (Stéphane Lalut) : la fondation des Annales en 1929, et Marc Bloch, de la méthode à la Résistance."
+description: "En 1929, Marc Bloch et Lucien Febvre fondent les Annales et changent la manière d'écrire l'histoire ; quinze ans plus tard, Bloch est fusillé comme résistant. Texte intégral, en accès libre, de l'escale 170 de L'Odyssée des idées (Stéphane Lalut)."
 chapo: "En 1929, Marc Bloch et Lucien Febvre fondent les Annales et déplacent l'histoire des règnes et des batailles vers la vie des sociétés ; quinze ans plus tard, Bloch est fusillé comme résistant. Cette escale de L'Odyssée des idées tient ensemble la méthode et l'engagement."
 date: 2026-12-08T16:00:00+01:00  # heure de Paris
 og_title: "Marc Bloch et Lucien Febvre : engagement et innovation en histoire — S. Lalut"

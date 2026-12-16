@@ -8,7 +8,8 @@
 {{- /* Titre complet (H1 court + sous-titre) pour <title>, citation_title et JSON-LD headline, aligné sur Zenodo. Le H1 visible reste court. AWP sans subtitle et autres pages : inchangés. */ -}}
 {{- $fullTitle := .Title -}}
 {{- if and (eq .Type "awp") .Params.subtitle -}}{{- $fullTitle = printf "%s%s%s" .Title (cond (eq .Lang "en") ": " " : ") .Params.subtitle -}}{{- end -}}
-<title>{{ if .IsHome }}{{ .Params.titre_balise | default .Site.Title }}{{ else }}{{ $fullTitle }} — {{ .Site.Title }}{{ end }}</title>
+{{- /* titre_balise : titre complet pour les moteurs, signature comprise, quand le titre de la page ne nomme pas ce qu'on cherche ou que « Anthropie » n'y a pas sa place (escales : décision de l'auteur du 16/12/2026, contre-expertise PRO-20261216-052543). Le H1, og:title et citation_title gardent le titre de la page. */ -}}
+<title>{{ if .IsHome }}{{ .Params.titre_balise | default .Site.Title }}{{ else if .Params.titre_balise }}{{ .Params.titre_balise }}{{ else }}{{ $fullTitle }} — {{ .Site.Title }}{{ end }}</title>
 
 <!-- hreflang -->
 {{ if .IsTranslated }}
