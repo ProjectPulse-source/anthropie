@@ -603,6 +603,38 @@ relève de la recommandation ; corriger ce qui relève de l'exactitude.
    auteur identifié, résultats exacts et autonomes, sources accessibles, passerelles pertinentes, contrôles verts, ajouts
    réversibles, plus de gain substantiel identifiable. Aucun tableau de bord nouveau.
 
+## Pages vitrines : publications, livres et toute page d'index (auteur, 15/12/2026) — RÈGLE DU SITE
+
+Tirée de deux refontes jugées réussies par l'auteur : `/publications/` (« La page est très réussie ») puis `/livres/`,
+le 15/12/2026 (maquettes, arbitrages et mesures : `D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\` et
+`MAQUETTES_PAGE_LIVRES_2026-12-15\`). Vaut pour toute page qui présente un ensemble (accueil, « À propos », livres,
+publications, index d'une série) ; les pages de ressource gardent leur méthode (skill `ressource-site`).
+**Racine du défaut corrigé deux fois** : la page était rangée selon le programme de l'auteur (corpus, working papers,
+« autres ouvrages »), non selon ce qui convainc le lecteur ; le plus probant était relégué (les onze revues au 3ᵉ écran,
+*L'Odyssée*, livre le plus évalué, sous « Autres ouvrages »).
+
+1. **Ordre** : légitimité extérieure, puis curiosité (une), lecture, approfondissement, circulation.
+2. **Premier écran, mesuré à 1 440 × 900 et 390 × 844** : qui (signature, `partials/signature-ligne.html`), qui
+   l'a reconnu (revues en toutes lettres, note relevée), sur quoi (questions ou sujets du lecteur), et au moins un titre
+   à lire.
+3. **Des preuves que le lecteur constate, jamais déclarées** : noms des revues en toutes lettres, ordre alphabétique,
+   sans logos ; note avec nombre d'évaluations et date de relevé ; textes en accès libre ; pages du site qui prolongent.
+   **Aucun compte agrégé ni chiffre de ventes** (auteur, 26/11 et 15/12). Chaque preuve se calcule depuis les fiches
+   (`related_book`, `sujets`, escales, `ressources_livre`), rien n'est saisi deux fois.
+4. **Une hiérarchie, pilotable en une ligne** : une dominante (`une:` dans l'index), le reste plus petit ; la une reste
+   la plus grande **à toutes les largeurs** (cas de la tablette, 15/12 : 120 px contre 138 pour les autres couvertures).
+5. **Entrer par les questions du lecteur**, non par les catégories internes ; libellés éprouvés sur le corpus (aucune
+   rubrique vide, chaque élément rattaché, une fiche sans rattachement arrête la construction).
+6. **Rien de répété** : un seul renvoi pertinent par groupe ; DOI, working papers et livre de chaque entrée dans le
+   repli, toujours dans le HTML. Six bandeaux ou douze boutons identiques n'informent plus.
+7. **Rien d'écrit pour la page qui ne vienne des fiches** (titres exacts, chapôs recopiés et coupés), hors libellés
+   descriptifs validés en maquette.
+8. **Circulation** : « Prolonger la lecture » (`partials/prolonger-lecture.html`), les pages vitrines se renvoient
+   l'une à l'autre.
+9. **Méthode** : au moins deux maquettes HTML réellement distinctes sur les données réelles, avant toute mise en ligne ;
+   l'auteur choisit ; construction, contrôles de la CI, recette de 320 à 1 600 px FR et EN ; « pousse » ; attestation de
+   la version servie avec un témoin qui doit échouer.
+
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection
 
 Décision de l'auteur (08/12) : la page pilote est rangée dans les ressources, et **quelques autres escales suivront sur
