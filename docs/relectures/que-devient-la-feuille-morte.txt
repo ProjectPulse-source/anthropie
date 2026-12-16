@@ -1,11 +1,11 @@
-# relu le 2026-12-16 ; texte servi de /que-devient-la-feuille-morte/ ; empreinte f61084a8face2fe6 (112 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /que-devient-la-feuille-morte/ ; empreinte f7dd24fd8976dbc3 (113 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Que devient la feuille morte ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Stendhal, Verlaine, Vigny : trois citations se suivent dans Livresque des mots.
 Ce qu’on lit après peut-il changer ce qu’on vient de lire ?
 Page publiée le 16 décembre 2026
 La bonne musique ne se trompe pas, et va droit au fond de l’âme chercher le chagrin qui nous dévore.
-Henri Beyle dit Stendhal
+Henri Beyle dit StendhalVies de Haydn, de Mozart et de Métastase, lettre XVI
 Lire la citation suivante →
 Tout afficher
 Les sanglots longs
@@ -21,13 +21,13 @@ Qui m’emporte
 Deçà, delà,
 Pareil à la
 Feuille morte.
-Paul Verlaine (Chanson d’automne)
+Paul Verlaine (Chanson d’automne)Poèmes saturniens
 Lire la citation suivante →
 J’aime le son du cor, le soir, au fond des bois,
 Soit qu’il chante les pleurs de la biche aux abois,
 Ou l’adieu du chasseur que l’écho faible accueille,
 Et que le vent du nord porte de feuille en feuille.
-Alfred de Vigny (Le Cor)
+Alfred de Vigny (Le Cor)Poèmes antiques et modernes
 D’une citation à l’autre
 En composant Livresque des mots, j’ai déplacé des centaines de citations.
 Certaines ont beaucoup voyagé avant de trouver leur place.
@@ -84,6 +84,7 @@ Qui précédaient la mort des Paladins antiques.
 — Alfred de Vigny, « Le Cor », Poèmes antiques et modernes, édition d’Edmond Estève, 1914
 Chez Vigny, le son du cor réveille aussi le souvenir d’un monde disparu, celui des paladins et de Roland, mort à Roncevaux.
 Sources
+Sous chaque citation, la première ligne reproduit l’attribution imprimée dans Livresque des mots ; la seconde, ajoutée ici, nomme l’œuvre d’où vient le texte.
 Stendhal, Vies de Haydn, de Mozart et de Métastase, lettre XVI, édition établie par Henri Martineau, Paris, Le Divan, 1928 : texte sur Wikisource.
 Paul Verlaine, « Chanson d’automne », Poèmes saturniens, Paris, Lemerre, 1866 : texte sur Wikisource.
 Alfred de Vigny, « Le Cor », Poèmes antiques et modernes, édition d’Edmond Estève, 1914 : texte sur Wikisource.

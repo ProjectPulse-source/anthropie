@@ -715,6 +715,29 @@ page modèle : `/flaubert-le-pourfendeur-des-idees-recues/`.
    l'EPUB), le vocabulaire « escale » (surtitre, bloc `escales` de `/ressources/`, texte de la carte) ; le partiel
    `escales-du-livre` sélectionne déjà par `extrait.livre`, donc par livre.
 
+## Rubrique « D'une citation à l'autre » de *Livresque des mots* (16/12/2026) — modèle de la rubrique
+
+Page modèle : `/que-devient-la-feuille-morte/` ; arbitrages : `D:\PRO\.claude\external-audits\ARBITRATIONS\ENTRANTE_2026-12-16_livresque_citations*_arbitrage.md` ;
+étude et relevé des voisinages : `D:\PRO\06_PROMOTION\LIVRESQUE_CITATION_A_L_AUTRE_2026-12-16\`. On généralise la méthode, jamais le plan de la page modèle.
+
+1. **Une suite réellement contiguë** dans l'EPUB en vente, recopiée par script, ancres `k…` du livre reprises comme
+   ancres de la page ; le passage se nomme (mot, image, renversement). L'auteur dit quelles suites il a composées ; la
+   page ne lui prête aucune autre intention (ce que la relecture découvre se dit comme tel).
+2. **La page** : `ressource.type: corpus`, `bloc: "citation-a-l-autre"`, `rang` = ancre de la première citation,
+   `colonne_lecture: true` (42,5 rem centrés, mesure des escales), `nature` qui dit la lecture. Pas de page d'ouverture
+   propre : la section `#d-une-citation-a-l-autre` de `/livresque/methode-et-corpus/` en tient lieu.
+3. **Les citations** par `{{< suite-citations >}}` (`static/js/suite-citations.js`, `_suite-citations.scss`) : une
+   feuille blanche par citation (principe des escales), liseré intérieur bleu ardoise (`--color-link`), dévoilement pas
+   à pas par amélioration progressive (sans script, tout se lit), « Tout afficher », lecture et bloc du livre avec la
+   dernière citation, toute ancre de la partie masquée dévoilée puis atteinte.
+4. **Sous chaque citation, deux lignes** : l'attribution imprimée dans le livre, à l'identique ; puis l'œuvre, ajoutée
+   par le site (`.suite-oeuvre`), ce que la section « Sources » dit en une phrase. Une attribution discutée le dit là.
+   Éditions, dates et liens dans « Sources ».
+5. **La lecture de l'auteur** est approuvée par lui ; tout texte cité hors du livre est lu à sa source ; ce que le livre
+   coupe s'offre en volet, sans toucher à la citation imprimée.
+6. **Bloc du livre** : `offert="non"` (auteur, 16/12/2026 : « on privilégie l'achat ; si dans une opération on veut
+   l'offrir on proposera le lien offert »).
+
 ## Constellations des idées — pages de texte (auteur, 11/12/2026)
 
 Même direction « Constellation » que les escales, pour les pages de texte qui la déclarent ; pilote : les cinq pages

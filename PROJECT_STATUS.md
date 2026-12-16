@@ -961,6 +961,14 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (soir) — « Que devient la feuille morte ? » : liseré, œuvre sous chaque citation, modèle de la rubrique
+
+- Feuille blanche par citation (`bb212355`), puis liseré intérieur bleu ardoise (`--color-link`) et seconde ligne
+  `.suite-oeuvre` (l'œuvre, ajoutée par le site, sous l'attribution imprimée dans le livre) ; phrase d'explication dans
+  « Sources ». Arbitrage `ENTRANTE_2026-12-16_livresque_citations-07_arbitrage.md`.
+- `CLAUDE.md` du site : section « Rubrique « D'une citation à l'autre » — modèle de la rubrique » (six règles).
+- Contrôles : recette, essai du script, `check-all --ci`, contrôles du build : OK.
+
 ### 2026-12-16 (fin d'après-midi) — « Que devient la feuille morte ? » : ancres, lien vers l'index, ligne Kindle
 
 - `suite-citations.js` : une ancre de la partie masquée (`#lecture`, `#sources`, volets) dévoile puis conduit sous

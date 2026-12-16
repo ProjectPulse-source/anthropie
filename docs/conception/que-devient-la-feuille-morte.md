@@ -217,3 +217,6 @@ n'existe pas. Relevés J+28, J+56 et J+90, inscrits dans la feuille de route à 
   (`#lecture`, `#sources`, volets) dévoile puis conduit, `hashchange` compris ; « Toutes les ressources » après la
   dernière citation ; « Kindle : disponible » dans la ligne du livre (organe commun). Essai (sept situations), recette,
   contrôles : OK.
+- Feuilles blanches (16/12, `bb212355`) puis liseré intérieur et ligne de l'œuvre sous chaque citation (pièce
+  Citations-07) : attribution du livre à l'identique, œuvre ajoutée par le site ; modèle de la rubrique écrit dans le
+  `CLAUDE.md` du site. Signature : décision de l'auteur attendue (« économiste et essayiste » proposé).

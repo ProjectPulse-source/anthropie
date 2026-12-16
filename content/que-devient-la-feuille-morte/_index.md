@@ -30,7 +30,7 @@ ressource:
 <blockquote>
 <p>La bonne musique ne se trompe pas, et va droit au fond de l’âme chercher le chagrin qui nous dévore.</p>
 </blockquote>
-<figcaption>Henri Beyle dit Stendhal</figcaption>
+<figcaption>Henri Beyle dit Stendhal<span class="suite-oeuvre"><i>Vies de Haydn, de Mozart et de Métastase</i>, lettre XVI</span></figcaption>
 </figure>
 <div class="suite-boutons" data-suite-ligne hidden>
 <button type="button" class="suite-bouton" data-suite-bouton hidden data-goatcounter-click="suite-feuille-morte-2">Lire la citation suivante&nbsp;→</button>
@@ -52,7 +52,7 @@ Deçà, delà,<br>
 Pareil à la<br>
 Feuille morte.</p>
 </blockquote>
-<figcaption>Paul Verlaine (Chanson d’automne)</figcaption>
+<figcaption>Paul Verlaine (Chanson d’automne)<span class="suite-oeuvre"><i>Poèmes saturniens</i></span></figcaption>
 </figure>
 <button type="button" class="suite-bouton" data-suite-bouton hidden data-goatcounter-click="suite-feuille-morte-3">Lire la citation suivante&nbsp;→</button>
 <figure class="suite-citation" id="k2798">
@@ -62,7 +62,7 @@ Soit qu’il chante les pleurs de la biche aux abois,<br>
 Ou l’adieu du chasseur que l’écho faible accueille,<br>
 Et que le vent du nord porte de feuille en feuille.</p>
 </blockquote>
-<figcaption>Alfred de Vigny (Le Cor)</figcaption>
+<figcaption>Alfred de Vigny (Le Cor)<span class="suite-oeuvre"><i>Poèmes antiques et modernes</i></span></figcaption>
 </figure>
 {{< /suite-citations >}}
 
@@ -133,6 +133,8 @@ Chez Vigny, le son du cor réveille aussi le souvenir d'un monde disparu, celui 
 </details>
 
 ## Sources {#sources}
+
+Sous chaque citation, la première ligne reproduit l'attribution imprimée dans *Livresque des mots*&nbsp;; la seconde, ajoutée ici, nomme l'œuvre d'où vient le texte.
 
 - Stendhal, *Vies de Haydn, de Mozart et de Métastase*, lettre XVI, édition établie par Henri Martineau, Paris, Le Divan, 1928&nbsp;: [texte sur Wikisource](https://fr.wikisource.org/wiki/Stendhal_-_Vies_de_Haydn,_de_Mozart_et_de_M%C3%A9tastase,_1928,_%C3%A9d._Martineau/Lettre_XVI).
 - Paul Verlaine, «&nbsp;Chanson d'automne&nbsp;», *Poèmes saturniens*, Paris, Lemerre, 1866&nbsp;: [texte sur Wikisource](https://fr.wikisource.org/wiki/Po%C3%A8mes_saturniens_(1866)/Chanson_d%E2%80%99automne).
