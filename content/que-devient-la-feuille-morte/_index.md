@@ -38,29 +38,14 @@ ressource:
 </div>
 <figure class="suite-citation" id="k2797">
 <blockquote>
-<p>Les sanglots longs<br>
-Des violons<br>
-De l’automne<br>
-Blessent mon cœur<br>
-D’une langueur<br>
-Monotone.<br>
-(…)<br>
-Et je m’en vais<br>
-Au vent mauvais<br>
-Qui m’emporte<br>
-Deçà, delà,<br>
-Pareil à la<br>
-Feuille morte.</p>
+<p><span class="vers">Les sanglots longs</span><br><span class="vers">Des violons</span><br><span class="vers">De l’automne</span><br><span class="vers">Blessent mon cœur</span><br><span class="vers">D’une langueur</span><br><span class="vers">Monotone.</span><br><span class="vers">(…)</span><br><span class="vers">Et je m’en vais</span><br><span class="vers">Au vent mauvais</span><br><span class="vers">Qui m’emporte</span><br><span class="vers">Deçà, delà,</span><br><span class="vers">Pareil à la</span><br><span class="vers">Feuille morte.</span></p>
 </blockquote>
 <figcaption>Paul Verlaine (Chanson d’automne)<span class="suite-oeuvre"><i>Poèmes saturniens</i></span></figcaption>
 </figure>
 <button type="button" class="suite-bouton" data-suite-bouton hidden data-goatcounter-click="suite-feuille-morte-3">Lire la citation suivante&nbsp;→</button>
 <figure class="suite-citation" id="k2798">
 <blockquote>
-<p>J’aime le son du cor, le soir, au fond des bois,<br>
-Soit qu’il chante les pleurs de la biche aux abois,<br>
-Ou l’adieu du chasseur que l’écho faible accueille,<br>
-Et que le vent du nord porte de feuille en feuille.</p>
+<p><span class="vers">J’aime le son du cor, le soir, au fond des bois,</span><br><span class="vers">Soit qu’il chante les pleurs de la biche aux abois,</span><br><span class="vers">Ou l’adieu du chasseur que l’écho faible accueille,</span><br><span class="vers">Et que le vent du nord porte de feuille en feuille.</span></p>
 </blockquote>
 <figcaption>Alfred de Vigny (Le Cor)<span class="suite-oeuvre"><i>Poèmes antiques et modernes</i></span></figcaption>
 </figure>

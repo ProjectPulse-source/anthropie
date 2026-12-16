@@ -37,14 +37,8 @@ ressource:
 </div>
 <figure class="suite-citation" id="k1400">
 <blockquote>
-<p>Les nostalgiques citronniers aux feuilles blêmes<br>
-S’étiolent et leurs parfums, avec ennui,<br>
-Meurent dans le jardin peuplé de chrysanthèmes.<br>
-Pour la dernière fois, le soleil tiède a lui.</p>
-<p>Soir des morts ! Glas chargé de pleurs et d’anathèmes :<br>
-Le Souvenir s’éveille et reprend, aujourd’hui,<br>
-En sourdine, les vieux, les adorables thèmes<br>
-Des renouveaux lointains et du bonheur enfui.</p>
+<p><span class="vers">Les nostalgiques citronniers aux feuilles blêmes</span><br><span class="vers">S’étiolent et leurs parfums, avec ennui,</span><br><span class="vers">Meurent dans le jardin peuplé de chrysanthèmes.</span><br><span class="vers">Pour la dernière fois, le soleil tiède a lui.</span></p>
+<p><span class="vers">Soir des morts ! Glas chargé de pleurs et d’anathèmes :</span><br><span class="vers">Le Souvenir s’éveille et reprend, aujourd’hui,</span><br><span class="vers">En sourdine, les vieux, les adorables thèmes</span><br><span class="vers">Des renouveaux lointains et du bonheur enfui.</span></p>
 </blockquote>
 <figcaption>Laurent Tailhade (Funerei Flores)<span class="suite-oeuvre"><i>Vitraux</i></span></figcaption>
 </figure>

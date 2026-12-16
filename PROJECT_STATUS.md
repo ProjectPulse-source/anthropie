@@ -961,6 +961,15 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (soir) — Rubrique : mesure de lecture à 33,5 rem, vers, couverture ; arbitrage sur la largeur du texte
+
+- Compte exact des caractères par ligne (ligne par ligne) : escale 536 px médiane 74 ; rubrique 680 px 92,5 ; dette
+  1 216 px 169. Rubrique passée à 33,5 rem (médianes 74,5 et 73,5), feuilles alignées sur l'axe du texte ; vers en blocs
+  avec retrait de continuation (`<br>` masqué conservé) ; couverture du bloc du livre inclinée (-3°, comme l'accueil).
+- Arbitrage `ENTRANTE_2026-12-16_largeur_lecture_arbitrage.md` : grille texte / large, repères à gauche, duo figure-lecture
+  selon la place, plafond 1 440 px, motifs aux marges ; à éprouver sur quatre maquettes (César, Dette, Citations, feuille
+  morte) avant toute généralisation (direction artistique, étape 2).
+
 ### 2026-12-16 (soir) — Rubrique « D'une citation à l'autre » : deuxième page, « Que lit-on après Alphonse Daudet ? »
 
 - Page `/que-lit-on-apres-alphonse-daudet/` sur le modèle de la rubrique : Daudet (k1399) → Tailhade (k1400), recopiés

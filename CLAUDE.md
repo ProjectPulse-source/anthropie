@@ -726,10 +726,14 @@ Page modèle : `/que-devient-la-feuille-morte/` ; arbitrages : `D:\PRO\.claude\e
    ancres de la page ; le passage se nomme (mot, image, renversement). L'auteur dit quelles suites il a composées ; la
    page ne lui prête aucune autre intention (ce que la relecture découvre se dit comme tel).
 2. **La page** : `ressource.type: corpus`, `bloc: "citation-a-l-autre"`, `rang` = ancre de la première citation,
-   `colonne_lecture: true` (42,5 rem centrés, mesure des escales), `nature` qui dit la lecture. Pas de page d'ouverture
+   `colonne_lecture: true` (texte à 33,5 rem, la mesure du texte des escales : médiane 74 caractères par ligne pleine,
+   comptée ligne par ligne ; arbitrage du 16/12), `nature` qui dit la lecture. Pas de page d'ouverture
    propre : la section `#d-une-citation-a-l-autre` de `/livresque/methode-et-corpus/` en tient lieu.
 3. **Les citations** par `{{< suite-citations >}}` (`static/js/suite-citations.js`, `_suite-citations.scss`) : une
-   feuille blanche par citation (principe des escales), liseré intérieur bleu ardoise (`--color-link`), dévoilement pas
+   feuille blanche par citation (principe des escales), débordant de la colonne de son retrait pour que son texte suive
+   l'axe de la lecture, liseré intérieur bleu ardoise (`--color-link`), un vers par bloc (`.vers`, retrait de continuation
+   au téléphone, `<br>` masqué gardé entre les vers pour l'extraction du texte), couverture du livre inclinée comme sur
+   l'accueil, dévoilement pas
    à pas par amélioration progressive (sans script, tout se lit), « Tout afficher », lecture et bloc du livre avec la
    dernière citation, toute ancre de la partie masquée dévoilée puis atteinte.
 4. **Sous chaque citation** : l'attribution imprimée dans le livre, à l'identique ; puis, quand elle ne nomme pas le livre
