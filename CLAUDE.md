@@ -142,7 +142,7 @@ une section de ressource.** Trois règles en tiennent lieu de rappel :
      existants).
    - **Écarté** : pages carrefours par grand sujet, blocs « voir aussi » générés, liens ajoutés pour la densité.
      Aucun contrôle automatique ne juge la pertinence d'un lien : c'est une discipline de session ; la mesure de ce
-     que produisent les liens se fait au relevé J+60 (`06_PROMOTION\GEO_FRAICHEUR_2026-10-16\VERIFICATIONS\`).
+     que produisent les liens se fait au relevé J+60 (`06_PROMOTION\_ARCHIVE\GEO_FRAICHEUR_2026-10-16\RELEVE_J60_CITATIONS_IA.md`).
 
 ## Modèle d'une ressource de données — le dossier dette (acté par l'auteur, 2026-09-30)
 
@@ -920,7 +920,7 @@ déploiement. Suivi jusqu'à la promulgation : commande `/suivi-plf-2027` de `D:
 
 ## Dates des pages — une source, trois canaux (arbitrages PRO-20261016-174136 et PRO-20261016-195302)
 
-Dossier : `D:\PRO\06_PROMOTION\GEO_FRAICHEUR_2026-10-16\` (état des lieux, deux contre-expertises, relevé J0).
+Dossier : `D:\PRO\06_PROMOTION\_ARCHIVE\GEO_FRAICHEUR_2026-10-16\` (état des lieux, deux contre-expertises, relevé J0).
 **On ne fabrique aucune fraîcheur ; on rend exacte la chaîne qui date l'information.** Une date exacte aide les moteurs
 à prendre une mise à jour en compte ; elle ne fait pas citer davantage (aucune source primaire ne le montre).
 
