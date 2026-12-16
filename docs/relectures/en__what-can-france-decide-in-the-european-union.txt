@@ -1,4 +1,4 @@
-# relu le 2026-12-15 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte 0ac76426c0538fce (1009 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-15 ; texte servi de /en/what-can-france-decide-in-the-european-union/ ; empreinte c41bdb9bdb17d93d (1010 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can France decide in the European Union?
 By Stéphane Lalut, economist and independent researcher.
@@ -1008,3 +1008,4 @@ Series compiled by the author from 24 editions of the Commission's scoreboard.
 The number of directives monitored (about 1,500 in 2011, about 1,000 since 2016), the frequency and the membership of the Union have changed: the series places France relative to the average at each date; it does not measure a change on a constant basis.
 No data for France in November 2011.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-france-decide-in-the-european-union/
+By Stéphane Lalut, economist and essayist.

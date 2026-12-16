@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere/ ; empreinte ada9ead7062762a2 (114 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /hugo-la-conscience-en-exil-et-la-litterature-dressee-contre-la-misere/ ; empreinte eae1792182978489 (115 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Hugo, la conscience en exil et la littérature dressée contre la misère
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Le 17 juillet 1851, à la tribune, Victor Hugo lance contre le futur auteur du coup d’État le sobriquet de « Napoléon le Petit » ; suivent près de dix-neuf ans d’exil, Les Châtiments et, en 1862, la préface des Misérables.
@@ -113,3 +113,4 @@ Fil 130
 Écho 139
 Écho 144
 INDUSTRIE
+Par Stéphane Lalut, économiste et essayiste.

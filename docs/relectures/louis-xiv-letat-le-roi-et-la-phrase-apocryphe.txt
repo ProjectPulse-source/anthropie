@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /louis-xiv-letat-le-roi-et-la-phrase-apocryphe/ ; empreinte db61dcc7e72ec299 (143 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /louis-xiv-letat-le-roi-et-la-phrase-apocryphe/ ; empreinte b26452c2b41817d0 (144 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Louis XIV : l’État, le roi et la phrase apocryphe
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Le 13 avril 1655, Louis XIV, seize ans, vient au Parlement de Paris défendre qu’on s’assemble sur ses édits ; la formule « L’État, c’est moi » s’est déposée plus tard sur cette scène, et aucun témoignage contemporain solide ne la rapporte.
@@ -142,3 +142,4 @@ Escale 78
 Fil 76
 Fil 94
 RENAISSANCE
+Par Stéphane Lalut, économiste et essayiste.

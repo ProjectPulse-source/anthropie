@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /effet-rebond/ ; empreinte 640228d2e43944c4 (253 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /effet-rebond/ ; empreinte 965240ab2e28d0a7 (254 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qu’est-ce que l’effet rebond, et quand devient-il un paradoxe de Jevons ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -252,3 +252,4 @@ E-mail
 Copier le lien
 Couverture — ANTHROPIE – Ordre ici.
 Dette ailleurs
+Par Stéphane Lalut, économiste et essayiste.

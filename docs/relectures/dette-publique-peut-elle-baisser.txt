@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /dette-publique-peut-elle-baisser/ ; empreinte c9bdea4ecaf6cde8 (780 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /dette-publique-peut-elle-baisser/ ; empreinte 0b53d62db24ca0da (781 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 La dette publique peut-elle baisser ?
 Oui.
@@ -779,3 +779,4 @@ Comparaison comptable : elle ne dit ni si l'écart vient des dépenses ou des re
 Taux implicite = intérêts payés / dette de fin d'année précédente.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/
 Par Stéphane Lalut, économiste et chercheur indépendant.
+Par Stéphane Lalut, économiste et essayiste.

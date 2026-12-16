@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte bc8803d3ab2142fd (521 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/ ; empreinte f49c6d50e3801b39 (522 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Les élèves maîtrisent-ils moins bien la langue française ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Pas d’un bloc.
@@ -520,3 +520,4 @@ Orange : baisse significative selon la DEPP ; gris : sans évolution significati
 Aucun test de l'évolution des écarts entre groupes n'est publié.
 Données : DEPP ; graphique : Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/les-eleves-maitrisent-ils-moins-bien-la-langue-francaise/
 Sommaire et extraits →
+Par Stéphane Lalut, économiste et essayiste.

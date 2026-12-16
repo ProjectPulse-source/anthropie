@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/public-debt-future-generations/ ; empreinte de54658e4168cf04 (615 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/public-debt-future-generations/ ; empreinte 21afbb63b18b07e8 (616 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is public debt a burden on future generations?
 A debt can leave the next generations a charge, but also schools, roads and other equipment.
@@ -614,3 +614,4 @@ Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/public-debt-futu
 By Stéphane Lalut, economist and independent researcher.
 Contents and excerpts →
 $29.99paperback, 644 pagesKindle: available
+By Stéphane Lalut, economist and essayist.

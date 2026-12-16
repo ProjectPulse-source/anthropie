@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /marie-curie-la-science-et-le-prix-du-corps/ ; empreinte a102fcce9d99bab3 (127 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /marie-curie-la-science-et-le-prix-du-corps/ ; empreinte 2437060891521d83 (128 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Marie Curie : la science et le prix du corps
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Le 10 décembre 1903, le prix Nobel de physique est partagé entre Henri Becquerel, Pierre et Marie Curie : pour la première fois, une femme est couronnée.
@@ -126,3 +126,4 @@ Fil 148
 Fil 156
 Écho 169
 SCIENCES
+Par Stéphane Lalut, économiste et essayiste.

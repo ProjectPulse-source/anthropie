@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte 6b706a8f7a3d36dc (254 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /en/how-writing-transformed-thought/ ; empreinte ad91296b81829a45 (255 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How did writing transform thought?
 By Stéphane Lalut, economist and independent researcher.
@@ -253,3 +253,4 @@ Goody, The
 Domestication of the
 Savage Mind
 Six criteria
+By Stéphane Lalut, economist and essayist.

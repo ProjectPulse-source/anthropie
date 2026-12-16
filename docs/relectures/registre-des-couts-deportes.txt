@@ -1,4 +1,4 @@
-# relu le 2026-12-09 ; texte servi de /registre-des-couts-deportes/ ; empreinte 827035888274088c (1626 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /registre-des-couts-deportes/ ; empreinte cec43217eba3122f (1627 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Le Registre des coûts déportés
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -1625,3 +1625,4 @@ ANTHROPIE – Ordre ici.
 Dette ailleurs
 Couverture — ANTHROPIE – Ordre ici.
 Dette ailleurs
+Par Stéphane Lalut, économiste et essayiste.

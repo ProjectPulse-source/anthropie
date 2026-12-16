@@ -1,4 +1,4 @@
-# relu le 2026-12-03 ; texte servi de /en/decoupling-energy-growth/ ; empreinte 2f9df499d800ea29 (248 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-03 ; texte servi de /en/decoupling-energy-growth/ ; empreinte 007af61e80d06f18 (249 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Is the world economy decoupling from energy?
 By Stéphane Lalut, economist and independent researcher.
@@ -247,3 +247,4 @@ Effects rounded to one decimal place: their sum may differ from the total by 0.1
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/decoupling-energy-growth/
 Contents and excerpts →
 $29.99paperback, 644 pagesKindle: available
+By Stéphane Lalut, economist and essayist.

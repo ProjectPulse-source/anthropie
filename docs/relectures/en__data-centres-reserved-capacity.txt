@@ -1,4 +1,4 @@
-# relu le 2026-12-07 ; texte servi de /en/data-centres-reserved-capacity/ ; empreinte 0f6d5d050116c98f (214 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-07 ; texte servi de /en/data-centres-reserved-capacity/ ; empreinte f94ba5c3a08b182f (215 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Data centres: do reserved gigawatts foretell consumption?
 By Stéphane Lalut, economist and independent researcher.
@@ -213,3 +213,4 @@ Pathways: RTE's assumptions, not measurements.
 Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/data-centres-reserved-capacity/
 Contents and excerpts →
 $29.99paperback, 644 pagesKindle: available
+By Stéphane Lalut, economist and essayist.

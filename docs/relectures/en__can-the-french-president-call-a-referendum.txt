@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte 2c63e48f01e4eb14 (545 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/can-the-french-president-call-a-referendum/ ; empreinte 08626b1a8c50807d (546 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can the French president call a referendum?
 By Stéphane Lalut, economist and independent researcher.
@@ -544,3 +544,4 @@ Conseil constitutionnel, 'RIP' decisions (DILA CONSTIT database, as at 11 Dec.
 11
 Three other bills tabled 'under article 11' (Senate, National Assembly) gave rise to no decision in the register consulted.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-the-french-president-call-a-referendum/
+By Stéphane Lalut, economist and essayist.

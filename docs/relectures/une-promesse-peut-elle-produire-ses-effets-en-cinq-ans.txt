@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte 4171eeadeeca1dc1 (419 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/ ; empreinte 003fad8da5617ad7 (420 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Une promesse peut-elle produire ses effets en cinq ans ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -418,3 +418,4 @@ Un effectif présent, non un flux : il dépend des entrées, des départs et des
 Cercle vide : effectifs de 2024, reconstitués par la DREES (extraction du répertoire au 30 septembre 2024).
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/une-promesse-peut-elle-produire-ses-effets-en-cinq-ans/
 Sommaire et extraits →
+Par Stéphane Lalut, économiste et essayiste.

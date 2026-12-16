@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte dcdeee2a81ff9831 (464 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/how-can-we-tell-whether-a-promise-was-kept/ ; empreinte dcbbb6e1139f4572 (465 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 How can we tell whether a promise was kept?
 By Stéphane Lalut, economist and independent researcher.
@@ -463,3 +463,4 @@ RSA: minimum income benefit.
 Scope and period differ from those of the 2024 cross-tabulation figure.
 Series no longer carrying the official statistics label since 1 January 2025 (label granted in 2021, valid until 20 May 2026, suspended by the French Official Statistics Authority).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/how-can-we-tell-whether-a-promise-was-kept/
+By Stéphane Lalut, economist and essayist.

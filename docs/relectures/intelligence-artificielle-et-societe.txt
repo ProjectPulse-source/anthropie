@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte 703bc601bf3a397d (355 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /intelligence-artificielle-et-societe/ ; empreinte 2934b344243332e6 (356 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Intelligence artificielle et société : coûts, savoir et pouvoir
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -354,3 +354,4 @@ LinkedIn
 X
 E-mail
 Copier le lien
+Par Stéphane Lalut, économiste et essayiste.

@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /en/radioactive-waste-volume-or-radioactivity/ ; empreinte 7bc171ffc7a61c88 (195 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /en/radioactive-waste-volume-or-radioactivity/ ; empreinte 82c165f078cd6a32 (196 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Radioactive waste: what can volume really tell us?
 In France, radioactive waste is first counted in cubic metres: 1.89 million at end-2024 in Andra’s inventory summaries.
@@ -194,3 +194,4 @@ Computed by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/radioactive-wast
 By Stéphane Lalut, economist and independent researcher.
 Contents and excerpts →
 $29.99paperback, 644 pagesKindle: available
+By Stéphane Lalut, economist and essayist.

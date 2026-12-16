@@ -573,8 +573,10 @@ Finalité : que la découverte d'une enquête conduise à son auteur et à son �
 **Trois opérations, trois rythmes, jamais liées** : généraliser ce qui relève de l'attribution ; sélectionner ce qui
 relève de la recommandation ; corriger ce qui relève de l'exactitude.
 
-1. **Signature — systématique.** « Par Stéphane Lalut, économiste et chercheur indépendant. » / « By Stéphane Lalut,
-   economist and independent researcher. », sous le H1, avant le chapô, nom vers « À propos », **sans date** (les dates
+1. **Signature — systématique.** « Par Stéphane Lalut, économiste et essayiste. » / « By Stéphane Lalut, economist and
+   essayist. » (décision de l'auteur du 16/12/2026 : une identité unique sur toutes les pages, la dimension d'essayiste
+   comprise ; « chercheur indépendant » reste dans « À propos », dans le `jobTitle` des données structurées et dans
+   l'affiliation des working papers), sous le H1, avant le chapô, nom vers « À propos », **sans date** (les dates
    restent sur la ligne de date). Organe : `partials/signature-auteur.html`, posé par **défaut** sur toute page à
    `ressource:` par `_default/list.html` et `premier-coup/list.html` ; un gabarit de ressource neuf l'appelle aussi.
    Retrait page par page : `ressource.signature: false`, motif en commentaire (seule exception :

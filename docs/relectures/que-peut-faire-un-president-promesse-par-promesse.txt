@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte 7cb7402d8d8d9b83 (349 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /que-peut-faire-un-president-promesse-par-promesse/ ; empreinte 628c6815e5ae1d46 (350 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Neuf promesses de campagne : que peut vraiment faire un président ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -348,3 +348,4 @@ E-mail
 Copier le lien
 Couverture — Un président peut-il tenir ses promesses ?
 Sommaire et extraits →
+Par Stéphane Lalut, économiste et essayiste.

@@ -1,4 +1,4 @@
-# relu le 2026-12-09 ; texte servi de /en/register-of-offloaded-costs/ ; empreinte f3cc4f39761a159e (1612 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-09 ; texte servi de /en/register-of-offloaded-costs/ ; empreinte 22b9839422c384c9 (1613 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 The Register of Offloaded Costs
 By Stéphane Lalut, economist and independent researcher.
@@ -1611,3 +1611,4 @@ X
 Email
 Copy link
 ANTHROPY – A Big History of Civilization's Hidden Costs
+By Stéphane Lalut, economist and essayist.

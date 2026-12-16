@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/ ; empreinte ad375047ee3bf1a0 (432 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/can-a-campaign-promise-produce-results-within-five-years/ ; empreinte fe29fe09899ea335 (433 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can a campaign promise have an effect within five years?
 By Stéphane Lalut, economist and independent researcher.
@@ -431,3 +431,4 @@ DREES, demography of health professionals, RPPS (published 2 July 2026)
 A headcount at a given date, not a flow: it depends on entries, departures and choices of specialty; it does not by itself identify the causes of its change.
 Open circle: 2024 headcounts, reconstructed by DREES (register extracted on 30 September 2024).
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-a-campaign-promise-produce-results-within-five-years/
+By Stéphane Lalut, economist and essayist.

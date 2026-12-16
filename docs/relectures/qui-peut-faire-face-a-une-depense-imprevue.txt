@@ -1,4 +1,4 @@
-# relu le 2026-11-30 ; texte servi de /qui-peut-faire-face-a-une-depense-imprevue/ ; empreinte ca8fbce9cd225c0a (173 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-11-30 ; texte servi de /qui-peut-faire-face-a-une-depense-imprevue/ ; empreinte b8bfd2b468575671 (174 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Qui peut faire face à une dépense imprévue ?
 Ne pas pouvoir faire face à une dépense imprévue, est-ce une affaire de pauvreté ?
@@ -172,3 +172,4 @@ Association, non cause : les groupes ne sont pas comparés à revenu égal (la d
 Calcul Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/qui-peut-faire-face-a-une-depense-imprevue/
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Sommaire et extraits →
+Par Stéphane Lalut, économiste et essayiste.

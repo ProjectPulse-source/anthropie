@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /les-etudiants-vont-ils-plus-mal/ ; empreinte d965449e28095861 (367 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /les-etudiants-vont-ils-plus-mal/ ; empreinte 963048340f7b93f8 (368 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Les étudiants vont-ils plus mal que les autres jeunes ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 La dépression déclarée a fortement augmenté chez les étudiants de 2017 à 2021, et les traitements comme le taux de jeunes hospitalisés pour un geste auto-infligé vont dans le même sens et indiquent une dégradation réelle dans cette classe d’âge.
@@ -366,3 +366,4 @@ Risque important : au moins 7 symptômes sur les 10 de l'ADRS, échelle de repé
 Trois enquêtes (2018, 2022, 2024), reliées en tirets, auprès d'élèves différents à chaque fois.
 Calcul Stéphane Lalut, licence CC BY 4.0 · stephane-lalut.com/les-etudiants-vont-ils-plus-mal/
 Sommaire et extraits →
+Par Stéphane Lalut, économiste et essayiste.

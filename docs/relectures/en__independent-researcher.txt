@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /en/independent-researcher/ ; empreinte 1f4136952db6a62a (107 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /en/independent-researcher/ ; empreinte 063d7b7c13dab744 (108 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Independent researcher: working and publishing outside an institution
 By Stéphane Lalut, economist and independent researcher.
@@ -106,3 +106,4 @@ SSRN
 Google
 Scholar
 Journals
+By Stéphane Lalut, economist and essayist.

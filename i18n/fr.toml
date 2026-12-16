@@ -72,7 +72,7 @@ other = "{{ .Count }} à venir"
 [signature_par]
 other = "Par"
 [signature_qualite]
-other = "économiste et chercheur indépendant"
+other = "économiste et essayiste"  # décision de l'auteur du 16/12/2026 (était « économiste et chercheur indépendant », 03/12)
 # Bloc « Pour aller plus loin » (shortcodes/aller-plus-loin.html, décision C3)
 [aller_plus_loin]
 other = "Pour aller plus loin"

@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /chercheur-independant/ ; empreinte 7e6837cc2b6305b2 (107 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /chercheur-independant/ ; empreinte f4b213133fb3ea2c (108 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Chercheur indépendant : travailler et publier hors institution
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -106,3 +106,4 @@ SSRN
 Google
 Scholar
 Les revues
+Par Stéphane Lalut, économiste et essayiste.

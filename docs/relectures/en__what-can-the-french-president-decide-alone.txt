@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte 17bfef2db42c3cab (1187 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte 930a3ca04e15f2ff (1188 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
 By Stéphane Lalut, economist and independent researcher.
@@ -1186,3 +1186,4 @@ Empty cell: nothing in that article; says nothing of other articles or of practi
 “Required before”: recommendation, consultation or act of another actor; “another actor”: an institution, authority or electorate to which the article assigns a distinct intervention after the act, even an optional one; practical arrangements for carrying out the act are not counted.
 “Power of the same kind held by others”: other authorities, named by the article, hold a power of the same kind, which they exercise separately; “other written limit”: a limit of time, subject or effect that the article places on the act.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-the-french-president-decide-alone/
+By Stéphane Lalut, economist and essayist.

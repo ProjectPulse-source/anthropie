@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /que-devient-la-feuille-morte/ ; empreinte f7dd24fd8976dbc3 (113 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /que-devient-la-feuille-morte/ ; empreinte 145e0bd8befc01cd (114 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Que devient la feuille morte ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
 Stendhal, Verlaine, Vigny : trois citations se suivent dans Livresque des mots.
@@ -112,3 +112,4 @@ X
 E-mail
 Copier le lien
 Couverture — Livresque des mots
+Par Stéphane Lalut, économiste et essayiste.

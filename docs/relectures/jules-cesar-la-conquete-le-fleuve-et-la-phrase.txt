@@ -1,4 +1,4 @@
-# relu le 2026-12-16 ; texte servi de /jules-cesar-la-conquete-le-fleuve-et-la-phrase/ ; empreinte c7eb98209ed5135c (125 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-16 ; texte servi de /jules-cesar-la-conquete-le-fleuve-et-la-phrase/ ; empreinte 996f430e22f7a5b8 (126 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 Jules César : la conquête, le fleuve et la phrase
 Par Stéphane Lalut, économiste et chercheur indépendant.
 En janvier 49 avant notre ère, selon la tradition, César franchit le Rubicon en armes ; Suétone lui prête les mots latins dont l’école a fait « Alea jacta est », Plutarque une phrase grecque, « que le dé soit jeté ».
@@ -124,3 +124,4 @@ ANTIQUITÉ
 Escale 32
 Fil 34
 ANTIQUITÉ
+Par Stéphane Lalut, économiste et essayiste.

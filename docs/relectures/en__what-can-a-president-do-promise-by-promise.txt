@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 2ce10db3a68454d5 (380 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/what-can-a-president-do-promise-by-promise/ ; empreinte 9bc461804c54b58f (381 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Nine campaign promises: what can a president really do?
 By Stéphane Lalut, economist and independent researcher.
@@ -379,3 +379,4 @@ LinkedIn
 X
 Email
 Copy link
+By Stéphane Lalut, economist and essayist.

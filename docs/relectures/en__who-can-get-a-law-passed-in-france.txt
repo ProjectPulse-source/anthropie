@@ -1,4 +1,4 @@
-# relu le 2026-12-14 ; texte servi de /en/who-can-get-a-law-passed-in-france/ ; empreinte afcb0a9f408f2101 (593 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-14 ; texte servi de /en/who-can-get-a-law-passed-in-france/ ; empreinte 876524df78a3c497 (594 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Who can get a law passed in France?
 By Stéphane Lalut, economist and independent researcher.
@@ -592,3 +592,4 @@ Categories of art.
 Each use of Article 49(3) is counted once; the same bill may be subject to several uses, including during the same reading.
 17th ongoing on 12 December 2026.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/who-can-get-a-law-passed-in-france/
+By Stéphane Lalut, economist and essayist.

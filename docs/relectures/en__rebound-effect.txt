@@ -1,4 +1,4 @@
-# relu le 2026-12-12 ; texte servi de /en/rebound-effect/ ; empreinte cf2d0e73677146c3 (253 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-12 ; texte servi de /en/rebound-effect/ ; empreinte e7848adbc1f6bbe4 (254 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What is the rebound effect, and when does it become a Jevons paradox?
 By Stéphane Lalut, economist and independent researcher.
@@ -252,3 +252,4 @@ LinkedIn
 X
 Email
 Copy link
+By Stéphane Lalut, economist and essayist.

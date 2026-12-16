@@ -1,4 +1,4 @@
-# relu le 2026-12-13 ; texte servi de /cout-de-la-dette-publique/ ; empreinte f50a87901915ac81 (469 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-13 ; texte servi de /cout-de-la-dette-publique/ ; empreinte 3f7d92c3541d3c3d (470 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Combien coûte la dette publique ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -468,3 +468,4 @@ crise sanitaire
 INSEE, dette de Maastricht, 1978-T2 2026
 Dette au sens de Maastricht, toutes administrations publiques. « > 80 % » : première fin d'année au-delà du seuil ; en trimestriel, il peut être franchi plus tôt.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/cout-de-la-dette-publique/
+Par Stéphane Lalut, économiste et essayiste.

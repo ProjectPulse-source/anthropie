@@ -1,4 +1,4 @@
-# relu le 2026-12-11 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte b7cbdf2d565fde75 (257 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-11 ; texte servi de /comment-lecriture-a-transforme-la-pensee/ ; empreinte b525635390800410 (258 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Comment l’écriture a-t-elle transformé la pensée ?
 Par Stéphane Lalut, économiste et chercheur indépendant.
@@ -256,3 +256,4 @@ Gutenberg
 Goody,
 La Raison graphique
 Six critères
+Par Stéphane Lalut, économiste et essayiste.

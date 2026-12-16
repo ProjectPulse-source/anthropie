@@ -72,7 +72,7 @@ other = "{{ .Count }} coming soon"
 [signature_par]
 other = "By"
 [signature_qualite]
-other = "economist and independent researcher"
+other = "economist and essayist"  # author's decision, 16/12/2026 (was "economist and independent researcher", 03/12)
 # "Further reading" block (shortcodes/aller-plus-loin.html, decision C3)
 [aller_plus_loin]
 other = "Further reading"
