@@ -1,5 +1,6 @@
 ---
 title: "Anthropie Working Papers"
+titre_anthropie: true  # le concept est le sujet : « Anthropie » garde sa place dans le titre (auteur, 16/12/2026)
 aggregates: [awp]  # lastmod du sitemap = la fiche la plus recente de ces sections (layouts/sitemap.xml)
 description: "Série de working papers sur l'anthropie par Stéphane Lalut, économiste, chercheur indépendant et essayiste."
 aliases:

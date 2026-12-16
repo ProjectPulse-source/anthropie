@@ -961,6 +961,18 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-16 (fin de matinée) — Titres : « Anthropie » retiré hors des pages du concept ; effet rebond
+
+- `head.html` : « — Anthropie — Stéphane Lalut » seulement pour les working papers, le bloc `notions` et
+  `titre_anthropie: true` (série AWP, livre *ANTHROPIE*, FR et EN) ; ailleurs « — Stéphane Lalut ». Relevé avant/après
+  sur le build : 225 pages, **171 titres changés**, aucun ne garde « Anthropie », aucune double signature ; les 38 pages
+  du concept inchangées.
+- Effet rebond : `titre_balise` FR « Effet rebond : définition, et quand il devient un paradoxe de Jevons », EN
+  « Rebound effect vs Jevons paradox: when efficiency gains backfire » (requêtes relevées dans Search Console, 28 jours).
+- Coût de la dette : diagnostic de la perte de citations Bing clos sans anomalie (relevé J+60, § 7) ; titre selon la
+  règle commune. Règle écrite dans `CLAUDE.md` (section « Titres pour les moteurs »).
+- Build de la CI, `typo_build`, balisage visible, `check-all --ci` : 0 défaut.
+
 ### 2026-12-16 (suite) — Escales : titres pour les moteurs sur toute la collection, et pour les suivantes
 
 - Décision de l'auteur (16/12) : les titres pour les moteurs aussi pour les escales déjà en ligne et à venir ; la

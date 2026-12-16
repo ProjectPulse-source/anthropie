@@ -1,5 +1,6 @@
 ---
 title: "ANTHROPIE – Ordre ici. Dette ailleurs"
+titre_anthropie: true  # le concept est le sujet : « Anthropie » garde sa place dans le titre (auteur, 16/12/2026)
 subtitle: "Sept âges d'histoire pour une seule hypothèse : le désordre ne se résout pas, il se déplace."
 promo_slug: "anthropie"  # clé D1/books.toml pour /ressources-offertes (guichet Kindle)
 date: 2025-09-09

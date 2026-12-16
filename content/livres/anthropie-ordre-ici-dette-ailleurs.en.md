@@ -1,5 +1,6 @@
 ---
 title: "ANTHROPY – A Big History of Civilization's Hidden Costs"
+titre_anthropie: true  # le concept est le sujet : « Anthropie » garde sa place dans le titre (auteur, 16/12/2026)
 subtitle: "Seven ages of history for a single hypothesis: disorder is never resolved, only displaced."
 date: 2026-07-21  # date de publication de l'édition anglaise (mise en vente KDP)
 lastmod: 2026-11-16

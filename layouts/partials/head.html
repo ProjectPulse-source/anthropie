@@ -9,7 +9,9 @@
 {{- $fullTitle := .Title -}}
 {{- if and (eq .Type "awp") .Params.subtitle -}}{{- $fullTitle = printf "%s%s%s" .Title (cond (eq .Lang "en") ": " " : ") .Params.subtitle -}}{{- end -}}
 {{- /* titre_balise : titre complet pour les moteurs, signature comprise, quand le titre de la page ne nomme pas ce qu'on cherche ou que « Anthropie » n'y a pas sa place (escales : décision de l'auteur du 16/12/2026, contre-expertise PRO-20261216-052543). Le H1, og:title et citation_title gardent le titre de la page. Repli : un extrait de livre (front matter extrait:) sans titre_balise ne porte jamais « Anthropie » (auteur, 16/12/2026 : « pour les escales déjà en ligne et celles à venir »). */ -}}
-<title>{{ if .IsHome }}{{ .Params.titre_balise | default .Site.Title }}{{ else if .Params.titre_balise }}{{ .Params.titre_balise }}{{ else if .Params.extrait }}{{ $fullTitle }} — Stéphane Lalut{{ else }}{{ $fullTitle }} — {{ .Site.Title }}{{ end }}</title>
+{{- /* « Anthropie » dans le titre seulement là où le concept est le sujet (auteur, 16/12/2026 : « ne pas mettre anthropie partout, seulement sur les pages adaptées ») : working papers, bloc « notions » (cadre d'analyse), pages qui déclarent titre_anthropie: true (série AWP, livre ANTHROPIE). Partout ailleurs : « — Stéphane Lalut ». */ -}}
+{{- $resT := .Params.ressource | default dict -}}{{- $conceptT := or (eq .Type "awp") (eq (index $resT "bloc") "notions") .Params.titre_anthropie -}}
+<title>{{ if .IsHome }}{{ .Params.titre_balise | default .Site.Title }}{{ else if .Params.titre_balise }}{{ .Params.titre_balise }}{{ else if $conceptT }}{{ $fullTitle }} — {{ .Site.Title }}{{ else }}{{ $fullTitle }} — Stéphane Lalut{{ end }}</title>
 
 <!-- hreflang -->
 {{ if .IsTranslated }}

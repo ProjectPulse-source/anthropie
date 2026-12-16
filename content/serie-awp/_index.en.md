@@ -1,5 +1,6 @@
 ---
 title: "Anthropy Working Papers"
+titre_anthropie: true  # le concept est le sujet : « Anthropie » garde sa place dans le titre (auteur, 16/12/2026)
 aggregates: [awp]  # lastmod du sitemap = la fiche la plus recente de ces sections (layouts/sitemap.xml)
 description: "The Anthropy Working Papers (AWP) constitute the academic corpus of the framework of anthropy by Stéphane Lalut, economist, independent researcher and essayist."
 aliases:

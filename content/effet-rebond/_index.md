@@ -1,5 +1,6 @@
 ---
 title: "Qu'est-ce que l'effet rebond, et quand devient-il un paradoxe de Jevons ?"
+titre_balise: "Effet rebond : définition, et quand il devient un paradoxe de Jevons — Stéphane Lalut"  # titre pour les moteurs (16/12/2026) : requêtes « effet rebond », « effet rebond définition », « effet jevons »
 og_image: "images/og-notion-rebond.jpg"
 description: "L'effet rebond désigne la part des économies d'énergie attendues d'un gain d'efficacité qui ne se réalise pas, parce que ce gain incite à consommer davantage ; quand la reprise dépasse le gain, la consommation finit plus haute qu'elle ne l'aurait été sans lui : c'est le paradoxe de Jevons. Comment on le mesure, ce que la recherche dit de son ampleur, ce qui le distingue du découplage."
 sans_chapo: true  # le premier paragraphe dit déjà la description (07/11/2026)

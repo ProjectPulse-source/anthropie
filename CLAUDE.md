@@ -788,6 +788,18 @@ SHA-256 `e1182dd0…a64c`), après deux contre-expertises arbitrées point par p
    ces concepts ; sur les fiches des livres et du guichet, pages d'achat. Aucun contrôle ne juge le sens : discipline
    de session ; `audit-liens-build.py` vérifie les ancres.
 
+## Titres pour les moteurs — « Anthropie » seulement où le concept est le sujet (auteur, 16/12/2026)
+
+Décision de l'auteur : « ne pas mettre Anthropie partout, seulement sur les pages adaptées, et utiliser ce principe pour
+mieux cibler » ; contre-expertises PRO-20261216-052543 et -062706 arbitrées. `layouts/partials/head.html` : le `<title>`
+porte « — Anthropie — Stéphane Lalut » seulement pour les working papers, le bloc `notions` (cadre d'analyse) et les
+pages qui déclarent `titre_anthropie: true` (série AWP, livre *ANTHROPIE*) ; partout ailleurs « — Stéphane Lalut ».
+Une page dont le titre ne nomme pas ce qu'on cherche déclare `titre_balise` (titre complet, signature comprise ; le H1,
+`og:title` et `citation_title` gardent le titre de la page) : escales (règle de la section « Escales », point 2), effet
+rebond FR et EN. Un `titre_balise` s'écrit depuis les requêtes réellement relevées (Search Console), sujet en tête, sans
+promettre ce que la page ne contient pas. Les pages du concept restent inchangées jusqu'à la clôture de leur chantier de
+mesure (fin février 2027).
+
 ## Couche pédagogique — `/enseignants/` (actée par l'auteur, 2026-09-30)
 
 Une page d'**usage** pour les enseignants, qui transforme les ressources en activités sans les recopier ; les pages de
