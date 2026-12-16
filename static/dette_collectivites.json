@@ -1,5 +1,5 @@
 {
- "releve_le": "2026-11-18",
+ "releve_le": "2026-12-16",
  "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Eurostat, OFGL, Légifrance",
  "meta": {
   "page": "https://stephane-lalut.com/dette-publique-collectivites-locales/",
@@ -17,8 +17,8 @@
    },
    "pib": {
     "jeu": "nama_10_gdp",
-    "maj_source": "2026-12-02T23:00:00+0100",
-    "sha256": "8f487f8ee650506bdb484fce3728a7bc58201461ee10d7a4cb64d6c4d310ce68"
+    "maj_source": "2026-12-09T23:00:00+0100",
+    "sha256": "31a3f5a74942650ba39517140f50940d99e8f475b2da7929f47a8d511fe4cfbc"
    },
    "dette": {
     "jeu": "gov_10q_ggdebt",
@@ -32,8 +32,8 @@
    },
    "ofgl": {
     "jeu": "data.ofgl.fr (4 bases consolidees)",
-    "maj_source": "2026-12-05T",
-    "sha256": "c924192f0552b859d6837582dc5875f8ddf7ef1bbb41823aebb284e77dcc93a0"
+    "maj_source": "2026-12-16T",
+    "sha256": "4f627c0b2ee108d7b0bf96084c96add9ee0e9bf221b731f5cf8de649d9eddeef"
    },
    "notif": {
     "jeu": "gov_10dd_edpt1",
@@ -920,33 +920,33 @@
   "of_eb_dep_min": 5.71083338364,
   "of_eb_dep_fin": 7.97736159071,
   "of_eq_com_20": 19.9875524193,
-  "of_eq_com_fin": 30.0914299498,
+  "of_eq_com_fin": 30.1336974555,
   "categories": [
    {
     "cat": "communes",
     "nom": "Communes",
     "nom_en": "Municipalities",
     "eb_21": 14.1495446432,
-    "eb_fin": 15.3370759245,
+    "eb_fin": 15.3549661319,
     "eq_21": 21.1439825686,
-    "eq_fin": 30.0914299498,
+    "eq_fin": 30.1336974555,
     "dette_21": 70.6095893556,
-    "dette_fin": 73.8914549081,
+    "dette_fin": 73.9538032808,
     "concours_21": 14.9272409087,
-    "concours_fin": 16.6119341635
+    "concours_fin": 16.6302958642
    },
    {
     "cat": "intercommunalites",
     "nom": "Intercommunalités",
     "nom_en": "Inter-municipal groupings",
     "eb_21": 9.9425852336,
-    "eb_fin": 11.5870861744,
+    "eb_fin": 11.6068485383,
     "eq_21": 12.374556123,
-    "eq_fin": 17.7485897278,
+    "eq_fin": 17.7733025008,
     "dette_21": 48.7870799693,
-    "dette_fin": 56.4555570103,
+    "dette_fin": 56.5701921167,
     "concours_21": 9.57093070096,
-    "concours_fin": 9.9541670591
+    "concours_fin": 9.97400543432
    },
    {
     "cat": "departements",
@@ -988,7 +988,7 @@
    -3.385239,
    -2.361801
   ],
-  "of_encours_total": 204.979933014,
+  "of_encours_total": 205.156916493,
   "dette_loc_md": 278.206610995,
   "of_encours_rec0_annee": 2023,
   "of_encours_rec0": 188.977178733,
@@ -1621,7 +1621,7 @@
   "dgf_vote_b15": "3,5",
   "dgf_vote_b16": "3,4",
   "dgf_vote_b17": "2,4",
-  "of_encours_total": "205,0",
+  "of_encours_total": "205,2",
   "dette_loc_md": "278",
   "of_ecart_maastricht": "73",
   "pib_ecart_fr": "0,09",
@@ -1665,7 +1665,7 @@
   "recent_inv_deb1": "2,2",
   "of_encours_rec0": "189,0",
   "of_encours_rec0_annee": "2023",
-  "of_encours_hausse": "16,0",
+  "of_encours_hausse": "16,2",
   "consolidation_ecart_pt": "0,2 point",
   "plf_somme": "6,2",
   "plf_ecart_mde": "1,2 milliard d’euros",
@@ -1897,7 +1897,7 @@
   "dgf_vote_b15": "3.5",
   "dgf_vote_b16": "3.4",
   "dgf_vote_b17": "2.4",
-  "of_encours_total": "205.0",
+  "of_encours_total": "205.2",
   "dette_loc_md": "278",
   "of_ecart_maastricht": "73",
   "pib_ecart_fr": "0.09",
@@ -1941,7 +1941,7 @@
   "recent_inv_deb1": "2.2",
   "of_encours_rec0": "189.0",
   "of_encours_rec0_annee": "2023",
-  "of_encours_hausse": "16.0",
+  "of_encours_hausse": "16.2",
   "consolidation_ecart_pt": "0.2 points",
   "plf_somme": "6.2",
   "plf_ecart_mde": "€1.2 billion",
