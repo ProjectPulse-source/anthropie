@@ -965,6 +965,10 @@ main .pastilles ul {
 .livre-porte__titre { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 400; line-height: 1.2; margin: 0; }
 .livre-porte__titre a { color: var(--color-text); text-decoration: none; }
 .livre-porte__titre a:hover { text-decoration: underline; text-underline-offset: 4px; }
+// Suite d'un titre à sous-titre, après le tiret (auteur, 18/12/2026 : « le sous-titre doit avoir une police plus petite que
+// le titre ») : à la ligne, plus petite ; à la une, toujours au-dessus du sous-titre de la fiche (19,2 px) à toutes les largeurs.
+.livre-porte__titre-suite { display: block; font-size: 0.72em; line-height: 1.25; margin-top: 0.25em; letter-spacing: 0; }
+.livre-porte--une .livre-porte__titre-suite { font-size: 0.55em; margin-top: 0.35em; }
 // Livre sans édition anglaise, vu de la page anglaise : la langue se dit au titre, là où l'on clique (09/12/2026).
 .livre-porte__langue { font-family: var(--font-sans); font-size: 12px; font-weight: 400; color: var(--color-text-subtle); margin-left: 0.3rem; white-space: nowrap; }
 .livre-porte__st { font-size: 1rem; line-height: 1.5; color: var(--color-text-muted); margin: 0.35rem 0 0; }
@@ -1037,6 +1041,7 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
   .livre-porte--une .livre-porte__preuves { gap: 16px; }
   .livre-porte--une .livre-preuve { padding: 16px 16px 18px; }
   .livre-porte--une .livre-porte__titre { font-size: 2.1rem; }
+  .livre-porte--une .livre-porte__titre-suite { font-size: 0.62em; }
   .livre-porte--une .livre-porte__voix { font-size: 1.25rem; }
 }
 @media (max-width: 520px) {

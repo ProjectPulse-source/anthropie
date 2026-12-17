@@ -1,5 +1,14 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — `/livres/` : la suite d'un titre à sous-titre, plus petite
+
+- Demande de l'auteur : « le sous-titre A Big History… doit avoir une police plus petite que le titre ANTHROPY ». Partiel
+  `inline/livre-porte-titre.html` (une et cartes, FR et EN) : le titre se coupe au « – », la suite passe à la ligne
+  (0,55 em à la une, 0,62 em sous 860 px, 0,72 em dans les cartes ; toujours au-dessus du sous-titre de la fiche) ; le tiret
+  reste pour les lecteurs d'écran (`.sr-only`). Seuls ANTHROPIE et ANTHROPY sont concernés à cette date.
+- Recettes livres, accueil, publications : 0 défaut ; `check-all --ci` à 0. Même famille, non traité (hors demande) : le
+  titre `h1` de la fiche du livre, d'une seule taille.
+
 ## 2026-12-18 — `/en/books/` : ANTHROPY à la une, obligatoirement un livre en anglais
 
 - Décision de l'auteur : la une de la page anglaise est « obligatoirement un livre en anglais » (ANTHROPY, seul à cette date ;

@@ -26,6 +26,19 @@
 {{- $en := eq $p.Lang "en" -}}
 {{- $st := "" -}}{{- with $porte }}{{ $st = .pourquoi }}{{ end -}}
 
+{{- /* Titre à sous-titre (« ANTHROPY – A Big History… », « ANTHROPIE – Ordre ici. Dette ailleurs ») : le nom du livre à sa
+       taille, la suite du tiret à la ligne et plus petite (auteur, 18/12/2026) ; le tiret reste pour les lecteurs d'écran
+       et le copier-coller (.sr-only). Un titre sans « – » s'affiche tel quel. */ -}}
+{{- define "partials/inline/livre-porte-titre.html" -}}
+{{- $t := . -}}
+{{- if findRE ` – ` $t 1 -}}
+{{- $parts := split $t " – " -}}
+{{- partial "fr-typo.html" (index $parts 0) }}<span class="sr-only"> – </span><span class="livre-porte__titre-suite">{{ partial "fr-typo.html" (delimit (after 1 $parts) " – ") }}</span>
+{{- else -}}
+{{- partial "fr-typo.html" $t -}}
+{{- end -}}
+{{- end -}}
+
 {{- define "partials/inline/livre-porte-pied.html" -}}
 {{- $p := .p }}{{ $isEn := .isEn }}{{ $repli := .repli -}}
 <div class="livre-porte__infos">
@@ -50,7 +63,7 @@
   </a>
   <div class="livre-porte__corps">
     {{- with $porte }}{{ with .pour }}<p class="livre-porte__question"{{ if $repli }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}{{ end }}
-    <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
+    <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "inline/livre-porte-titre.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
     {{- with ($st | default $p.Params.subtitle) }}<p class="livre-porte__st"{{ if and $repli $st }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}
     {{- with $ligne }}<blockquote class="livre-porte__voix">{{ if $en }}“{{ . }}”{{ else }}«&nbsp;{{ partial "fr-typo.html" . }}&nbsp;»{{ end }}{{ with $auteur }}<span class="livre-porte__voix-auteur">{{ partial "fr-typo.html" . }}</span>{{ end }}</blockquote>{{ end }}
     {{- with $v }}{{ with .paragraphes }}
@@ -67,7 +80,7 @@
       {{- partial "book-cover.html" (dict "slug" $p.File.ContentBaseName "alt" "" "wrapClass" "livre-porte__cover-wrap" "class" "livre-porte__cover" "sizes" "138px" "lang" $p.Lang) -}}
     </a>
     <div class="livre-porte__corps">
-      <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "fr-typo.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
+      <h3 class="livre-porte__titre"><a href="{{ $p.RelPermalink }}"{{ if $repli }} hreflang="fr"{{ end }}>{{ partial "inline/livre-porte-titre.html" $p.Title }}</a>{{ if $repli }} <span class="livre-porte__langue" lang="en">in French</span>{{ end }}</h3>
       {{- with ($st | default $p.Params.subtitle) }}<p class="livre-porte__st"{{ if and $repli $st }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</p>{{ end }}
       {{- with $ligne }}<p class="livre-porte__voix">{{ if $en }}“{{ . }}”{{ else }}«&nbsp;{{ partial "fr-typo.html" . }}&nbsp;»{{ end }}{{ with $auteur }}<span class="livre-porte__voix-auteur"{{ if and $repli $v.ligne_auteur_en }} lang="en"{{ end }}>{{ partial "fr-typo.html" . }}</span>{{ end }}</p>{{ end }}
     </div>
