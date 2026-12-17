@@ -1,6 +1,6 @@
 {
- "_role": "Frise « Où en est le texte » de la fiche de chaque commune (/budget-2027-votre-commune/#fiche, maquette v3, auteur 23/10/2026). Une entrée par étape de la procédure, état : fait | encours | prevu | possible. La date de dépôt et la prochaine échéance, écrite sous la frise, viennent du registre des votes (plf_depot, plf_etape_suivante de data/dette_collectivites.json) : rien à réécrire ici tant que l'étape ne change pas. À mettre à jour avec le registre des votes, à chaque échéance de data/sources_maj.json (source plf-2027-etat, un ticket par échéance passée) : passer l'étape achevée à « fait », la suivante à « encours », et `etat_au`. 06/11/2026 : texte rejeté par l'Assemblée le 4/11 (registre des votes, `texte_rejete`) ; étape Sénat en cours, dates de son ordre du jour archivé.",
- "etat_au": "2026-11-05",
+ "_role": "Frise « Où en est le texte » de la fiche de chaque commune (/budget-2027-votre-commune/#fiche, maquette v3, auteur 23/10/2026). Une entrée par étape de la procédure, état : fait | encours | prevu | possible. La date de dépôt et la prochaine échéance, écrite sous la frise, viennent du registre des votes (plf_depot, plf_etape_suivante de data/dette_collectivites.json) : rien à réécrire ici tant que l'étape ne change pas. À mettre à jour avec le registre des votes, à chaque échéance de data/sources_maj.json (source plf-2027-etat, un ticket par échéance passée) : passer l'étape achevée à « fait », la suivante à « encours », et `etat_au`. 06/11/2026 : texte rejeté par l'Assemblée le 4/11 (registre des votes, `texte_rejete`) ; étape Sénat en cours, dates de son ordre du jour archivé. 17/12/2026 : fin de la procédure (Sénat 9/12, commission mixte paritaire, nouvelle lecture, lecture définitive engagée) ; à l'adoption définitive, passer « definitive » à « fait » et « loi » à « encours ».",
+ "etat_au": "2026-12-16",
  "etapes": [
   {
    "cle": "depot",
@@ -10,39 +10,39 @@
    "detail": "plf_depot"
   },
   {
-   "cle": "an",
+   "cle": "premiere",
    "etat": "fait",
-   "fr": "Assemblée nationale, 1re lecture",
-   "en": "National Assembly, first reading",
-   "detail_fr": "texte rejeté le 4 novembre",
-   "detail_en": "bill rejected on 4 November"
+   "fr": "Première lecture",
+   "en": "First reading",
+   "detail_fr": "rejeté par l'Assemblée le 4 novembre, adopté modifié par le Sénat le 9 décembre",
+   "detail_en": "rejected by the Assembly on 4 November, adopted as amended by the Senate on 9 December"
   },
   {
-   "cle": "senat",
+   "cle": "nouvelle",
+   "etat": "fait",
+   "fr": "Nouvelle lecture, après l'échec de la commission mixte",
+   "en": "New reading, after the joint committee failed",
+   "detail_fr": "16 décembre : considéré comme adopté par l'Assemblée, rejeté par le Sénat",
+   "detail_en": "16 December: deemed adopted by the Assembly, rejected by the Senate"
+  },
+  {
+   "cle": "definitive",
    "etat": "encours",
-   "fr": "Sénat",
-   "en": "Senate",
-   "detail_fr": "texte initial, à partir du 20 novembre",
-   "detail_en": "initial bill, from 20 November"
-  },
-  {
-   "cle": "cmp",
-   "etat": "possible",
-   "fr": "Commission mixte paritaire",
-   "en": "Joint committee",
-   "detail_fr": "si désaccord",
-   "detail_en": "if the chambers disagree"
+   "fr": "Lecture définitive",
+   "en": "Final reading",
+   "detail_fr": "engagée le 16 décembre, motions de censure le 18",
+   "detail_en": "opened on 16 December, motions of no confidence on 18 December"
   },
   {
    "cle": "loi",
    "etat": "prevu",
    "fr": "Loi de finances",
    "en": "Finance act",
-   "detail_fr": "en principe avant le 31 décembre",
-   "detail_en": "in principle before 31 December"
+   "detail_fr": "après promulgation",
+   "detail_en": "once promulgated"
   }
  ],
- "note_fr": "Les dates annoncées peuvent changer. L'Assemblée nationale ayant rejeté le texte, le Sénat est saisi du projet initial du Gouvernement ; le délai de l'article 47 de la Constitution court pour le Parlement jusqu'au 17 décembre à minuit.",
- "note_en": "Announced dates may change. As the National Assembly rejected the bill, the Government's initial draft is before the Senate; the deadline under article 47 of the Constitution runs for Parliament until midnight on 17 December.",
+ "note_fr": "Les dates annoncées peuvent changer. Le délai de soixante-dix jours que l'article 47 de la Constitution donne au Parlement expire le 17 décembre à minuit ; s'il ne s'est pas prononcé d'ici là, le Gouvernement peut mettre le projet en vigueur par ordonnance.",
+ "note_en": "Announced dates may change. The seventy-day period that article 47 of the Constitution gives Parliament expires at midnight on 17 December; if Parliament has not reached a decision by then, the Government may bring the bill into force by ordinance.",
  "_source_note": "Assemblée nationale, Direction de la séance, « Organisation de la discussion budgétaire », 29/09/2026, annexe 1 (point de départ des délais : vendredi 9 octobre 2026) ; archive scripts/sources_collectivites/an_organisation_discussion_budgetaire_plf2027_2026-09-29.pdf, SHA-256 623281d5…"
 }

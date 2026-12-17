@@ -20,7 +20,7 @@ les annexes des arrêtés sur Légifrance refusent un script : même donnée, au
   - DILICO 2025 prélevé et reversement 2026 ; absente de la liste = non contributrice (0), absente du jeu = null ;
   - DGF notifiée 2026 et ses composantes ; dotation en faveur des communes nouvelles, montant distinct ;
   - rangs 2026 à la DSU et à la DSR cible, et exonération de l'article 37 du PLF 2027 qui s'en déduit (classement de
-    l'année précédant la contribution, CGCT L. 2336-3, III), outre-mer compris ; seuil de 5 000 € quand le plafond
+    l'année précédant la contribution, CGCT L. 2336-3, III), outre-mer compris ; seuil de 10 000 € quand le plafond
     arithmétique (3 % des recettes 2024) est déjà inférieur.
 
 Gardes (arrêt sans rien écrire) :
@@ -71,12 +71,13 @@ DOT = {"dil": (AN_DOT - 1, "Montant du prélèvement DILICO"), "rev": (AN_DOT, "
        "r_dsu10": (AN_DOT, "Rang de classement à la DSU des communes métropolitaines de plus de 10 000 hab."),
        "r_dsu5": (AN_DOT, "Rang de classement à la DSU des communes métropolitaines de 5 000 à 9 999 hab."),
        "r_dsrc": (AN_DOT, "Rang DSR Cible"), "i_dsrc": (AN_DOT, "Indice synthétique de la DSR cible")}
+SEUIL_CPEB = 10_000  # contribution sous laquelle la commune ne paie pas : PLF 2027 considere comme adopte le 16/12/2026, art. 87, II, D, 3° (5 000 au projet depose, art. 37)
 SEUILS = {"r_dsu10": 250, "r_dsu5": 30, "r_dsrc": 2500}  # CGCT L. 2336-3, III, repris par l'article 37 du PLF 2027
 DILICO_COMMUNES_2025 = 250_000_000
 # Qualification graduee (contre-expertise PRO-20261022-215525) : etablie par le texte et une donnee publiee ; possible
-# quand l'annee du classement (DSR cible) ou l'assiette legale (seuil de 5 000 EUR) n'est pas demontree.
+# quand l'annee du classement (DSR cible) ou l'assiette legale (seuil de 10 000 EUR) n'est pas demontree.
 QUALIF = {"dom": "etablie_outre_mer", "r_dsu10": "etablie_dsu", "r_dsu5": "etablie_dsu", "r_dsrc": "possible_dsr_cible",
-          "seuil": "possible_seuil_5000", None: "aucun_critere_etabli"}
+          "seuil": "possible_seuil_10000", None: "aucun_critere_etabli"}
 
 
 def fail(m: str) -> None:
@@ -269,7 +270,7 @@ def fiche_dot(e: dict | None, rf24) -> dict | None:
         if exo is None and k in rangs and rangs[k] <= SEUILS[k]:
             exo = k
     rang = next(([k, rangs[k]] for k in ([exo] if exo in rangs else []) + list(SEUILS) if k in rangs), None)
-    if exo is None and rf24 is not None and 0.03 * rf24 < 5000:
+    if exo is None and rf24 is not None and 0.03 * rf24 < SEUIL_CPEB:
         exo = "seuil"
     # DGF et dotation en faveur des communes nouvelles : deux dispositifs, deux montants (arbitrage de l'auteur, piece
     # 2231_Communes-06 : l'OFGL range la seconde parmi les « autres dotations », hors du total « Montant Dotation DGF »).
@@ -398,7 +399,7 @@ def main() -> int:
         tete += ["%s_%d" % (k, a) for k in AGREGATS]
     tete += ["dilico_preleve_%d" % (AN_DOT - 1), "dilico_reverse_%d" % AN_DOT, "dgf_notifiee_%d" % AN_DOT,
              "dotation_communes_nouvelles_%d" % AN_DOT,
-             "rang_%d" % AN_DOT, "classement_rang", "exoneration_art37_texte_depose"]
+             "rang_%d" % AN_DOT, "classement_rang", "exoneration_contribution_progressive"]
     w.writerow(tete)
     for c in sorted(gardees.values(), key=lambda x: x["insee"]):  # brut-ok: tri par code Insee du CSV, aucun rang publie
         ligne = [c["insee"], c["nom"], c["dep"], c.get("epci") or "", c.get("epci_nom") or "", c.get("strate") or "", c.get("pop") or ""]

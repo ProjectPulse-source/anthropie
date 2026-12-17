@@ -236,3 +236,17 @@ une section de `/budget-2027-votre-commune/` (`#fiche`), non une page neuve — 
     servi (faux positifs), relecture phrase à phrase des phrases changées, instantanés de relecture refaits ;
   - non fait — contre-expertise et panel (motif : mise à jour d'état sur sources primaires citées mot pour mot ; aucune
     lecture nouvelle des données) ; recette 320-1280 (motif : aucun changement de gabarit, figure aux mêmes dimensions).
+- **Mise à jour d'état, 17/12/2026 : fin de la procédure.** Dossier législatif du Sénat, texte n° 283 (considéré comme adopté
+  par l'Assemblée le 16/12, Const., art. 49, al. 3), texte n° 40 du Sénat, comptes rendus du 9/12 (Sénat) et du 16/12
+  (Assemblée), rapport n° 284 : archivés par extraits exacts et cités au registre (`texte_courant`, cinq étapes ; vérificateur
+  étendu). La question change : non plus « qu'a voté chaque chambre ? » mais « que contient le dernier texte ? ». Contribution
+  à l'article 87, reversée en 2028, seuil de 10 000 € ; FCTVA, exceptions élargies ; TVA pour 2027 seulement ; article 84
+  rétabli. Apport propre : le calendrier du reversement n'est pas intangible, le même texte étalant celui du DILICO.
+  Générateur : phase finale (`texte_final`, `textes_finaux`), variante « loi adoptée » écrite pour le 18/12 ; arrêt si un statut
+  d'article change (témoin `texte_final`, vu mordre). Étapes :
+  - fait — huit témoins du générateur, check-all --ci, build, liens, dates, balisage, rendu ; fiche par commune recalculée
+    (7 159 communes de plus sous le seuil, 95 communes nouvellement publiées par l'OFGL) ; captures de la fiche (trois communes,
+    FR et EN), de la figure et des cartes ; débordement nul de 320 à 1 920 px ; frise à cinq étapes, puces corrigées au téléphone ;
+    relecture phrase à phrase FR et EN du texte construit, instantanés refaits ;
+  - non fait — contre-expertise et panel (motif : mise à jour d'état sur sources primaires citées mot pour mot, texte appelé à
+    changer le 18/12 ; à proposer à la promulgation).

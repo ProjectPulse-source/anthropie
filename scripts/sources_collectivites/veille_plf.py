@@ -229,12 +229,6 @@ def etape(v: dict, nom: str) -> dict | None:
     return next((e for e in v.get("etapes", []) if e["etape"] == nom), None)
 
 
-def au_senat(v: dict) -> bool:
-    """Le Senat est saisi du texte (rejet par l'Assemblee, ou transmission lue) et ne l'a pas encore vote : seules ses
-    seances datent l'etat. Le vote du Senat sur l'ensemble n'entre au registre que par un geste humain (ticket)."""
-    return bool(v.get("texte_rejete") or etape(v, "senat_transmis")) and not etape(v, "senat_ensemble")
-
-
 def date_evolution(v: dict) -> str:
     """Date de la derniere evolution parlementaire integree : la plus recente des dates des FAITS du registre (vote ou
     resultat d'article, etape, decision de commission, sort d'amendement, rejet du texte). Jamais une date de lecture :
@@ -252,16 +246,19 @@ def date_evolution(v: dict) -> str:
 def passer_an(v: dict, tech: dict, ecrire: bool, tickets: list) -> bool:
     """Seances de l'Assemblee depuis la frontiere de lecture (registre technique `tech` ; `t` y est le texte d'une page lue). Rend True si un FAIT est integre."""
     lues = set(tech["seances_lues"])
-    depuis = tech["frontiere"]
+    # 17/12/2026 (constat n° 11 du 30/11) : une frontiere par chambre. Commune, elle avancait par l'Assemblee des que le Senat
+    # n'etait plus saisi, et les seances du Senat publiees plus tard passaient derriere elle sans etre lues.
+    depuis = tech.get("frontiere_an", tech["frontiere"])
     liste = seances_listees(lire_url(LISTE).decode("utf-8", "replace"), v["edition"])
     nouvelles = [s for s in liste if s[0] >= depuis and cle(s[0], s[2]) not in lues and cle(s[0], s[2]) not in v["seances"]]
     print("Assemblee : seances listees : %d ; nouvelles depuis le %s : %d" % (len(liste), depuis, len(nouvelles)))
-    change, derniere = False, None
+    change, derniere, attente = False, None, None
     for date, slug, rang in nouvelles:
         brut = lire_url(BASE + slug)
         t = texte(brut.decode("utf-8", "replace"))
         if "Avertissement: version provisoire" in t or "version provisoire" in t[:4000]:
             print("  %s : version provisoire, relue au passage suivant" % slug)
+            attente = min(attente or date, date)
             continue
         k = cle(date, rang)
         r = extraire(t, suivis(v), v["edition"])
@@ -309,10 +306,10 @@ def passer_an(v: dict, tech: dict, ecrire: bool, tickets: list) -> bool:
                 v["etape_source"] = {"seance": k, "citation": r["premiere"]["citation"]}
                 print("  %s : premiere partie adoptee -- « %s »" % (k, r["premiere"]["citation"]))
             change = True
-    # 19/11/2026 : tant que le Senat est saisi, une seance de l'Assemblee (sur un autre texte) ne fait pas avancer la
-    # lecture. Frontiere et seances lues vont au registre technique : elles ne font jamais publier (30/11/2026).
-    if derniere and derniere > tech["frontiere"] and not au_senat(v):
-        tech["frontiere"] = derniere
+    # Frontieres et seances lues vont au registre technique : elles ne font jamais publier (30/11/2026).
+    # Une seance provisoire attend sa version definitive : la frontiere de l'Assemblee ne la depasse pas.
+    if derniere and min(derniere, attente or derniere) > depuis:
+        tech["frontiere_an"] = min(derniere, attente or derniere)
     tech["seances_lues"] = sorted(lues)
     return change
 
@@ -836,15 +833,13 @@ def passer_senat(v: dict, tech: dict, ecrire: bool, tickets: list, aujourdhui: d
 def passer_tout(v: dict, t: dict, ecrire: bool, aujourdhui: dt.date | None = None, senat: bool = True) -> tuple[bool, list]:
     """Une veille complete sur les registres en memoire : rend (fait, tickets). Un fait integre fait avancer `etat_au` a
     la date de la derniere evolution integree ; une lecture sans fait ne change que le registre technique t.
-    `senat` faux (senat.fr injoignable) : l'Assemblee seule, sans avancer la frontiere commune aux deux chambres, sinon
-    les seances du Senat non lues passeraient derriere elle et ne le seraient jamais."""
-    tickets, an, frontiere_avant = [], [], t["frontiere"]
+    `senat` faux (senat.fr injoignable) : l'Assemblee seule ; la frontiere du Senat, distincte, ne bouge pas."""
+    tickets, an = [], []
     fait = passer_an(v, t, ecrire, an)
     tickets += [(x.split(" : ")[0], x, False) for x in an]
     if senat:
         fait = passer_senat(v, t, ecrire, tickets, aujourdhui) or fait
     else:
-        t["frontiere"] = frontiere_avant
         print("Senat : non lu a ce passage (senat.fr injoignable) ; sa lecture attend le passage suivant")
     if fait:
         v["etat_au"] = date_evolution(v)

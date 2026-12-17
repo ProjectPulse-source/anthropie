@@ -80,6 +80,19 @@ def main():
             sys.exit(f"ECHEC : etape {e['etape']} : scrutin {e['pour']}-{e['contre']} introuvable")
         if e["seance"] not in hors:
             print(f"etape {e['etape']} -- citation retrouvee" + (" + scrutin" if "pour" in e else ""))
+        if "citation_motions" in e and e["seance"] not in hors and norm(e["citation_motions"]) not in textes[e["seance"]]:
+            sys.exit(f"ECHEC : etape {e['etape']} : date des motions introuvable dans {e['seance']}")
+    # Dernier texte (17/12/2026) : etat de chaque article suivi, et chiffrage du rapport du Senat.
+    tc = v.get("texte_courant")
+    for a in tc["articles"] if tc else []:
+        for s_, cs in ((tc["seance"], a["citations"]), (a.get("seance_complement"), a.get("citations_complement", []))):
+            for c in cs:
+                if norm(c) not in textes[s_]:
+                    sys.exit(f"ECHEC : texte courant, art. {a['article']} : « {c} » introuvable dans {s_}")
+        print(f"texte courant, art. {a['article']} : {a['statut']} -- citations retrouvees")
+    for c in tc["chiffrage"]["citations"] if tc else []:
+        if norm(c) not in textes[tc["chiffrage"]["seance"]]:
+            sys.exit(f"ECHEC : chiffrage : « {c} » introuvable dans {tc['chiffrage']['seance']}")
     # Decisions de commission (05/11/2026) : citees sur la page de l'amendement archivee (hors depot).
     for c in v.get("commission", []):
         if d is None:

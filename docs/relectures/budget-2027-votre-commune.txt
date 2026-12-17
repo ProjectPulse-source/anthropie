@@ -1,80 +1,76 @@
-# relu le 2026-12-02 ; texte servi de /budget-2027-votre-commune/ ; empreinte eb1bbba0d98adc0b (419 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /budget-2027-votre-commune/ ; empreinte c6a233209c7178b2 (378 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Budget 2027 : que sait-on réellement pour votre commune ?
-Le 4 novembre 2026, l’Assemblée nationale a rejeté le projet de loi de finances pour 2027 (0 voix pour, 458 contre, sur sa première partie telle qu’elle l’avait amendée) : depuis le 20 novembre 2026, le Sénat examine le texte initial du Gouvernement, où figurent les cinq principales mesures qu’il destinait aux collectivités.
-Le 19 octobre 2026, l’Assemblée avait écarté trois des cinq mesures, dont les deux plus importantes en montant : elle avait supprimé la baisse du taux du FCTVA (art.
-35) et la contribution progressive à l’effort budgétaire (art.
-37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
-36) ; ces votes tombent avec le texte.
-Peuvent donc concerner la commune la contribution progressive, la baisse du FCTVA, l’écrêtement de la TVA affectée si elle en perçoit une fraction, l’étalement du DILICO, inscrit à l’ordre du jour du Sénat du 2 décembre 2026, et la répartition de la DGF.
-Elle peut vérifier dès maintenant ses comptes de 2024, son FCTVA et ses sommes mises en réserve ; ses montants pour 2027 viendront de la loi votée, puis des notifications.
-Page mise à jour le 2 décembre 2026
+Par Stéphane Lalut, économiste et essayiste.
+Le dernier texte du budget 2027, le texte considéré comme adopté par l’Assemblée nationale le 16 décembre 2026, rétablit l’essentiel de ce que le projet initial demandait aux collectivités et que le Sénat avait réduit.
+Il contient la contribution progressive, la baisse du taux du FCTVA, l’écrêtement de la TVA affectée et l’étalement des reversements du DILICO, avec trois changements principaux par rapport au projet déposé : les sommes prélevées au titre de la contribution sont reversées en 2028, pour 90 % aux contributeurs ; le taux du FCTVA est maintenu aussi pour certaines dépenses de bâtiments scolaires et de services de secours ; l’écrêtement de la TVA ne vaut que pour 2027.
+Le Gouvernement a de nouveau engagé sa responsabilité, en lecture définitive : ce texte sera adopté si aucune motion de censure ne l’est le 18 décembre 2026.
+Une commune peut dès maintenant vérifier ses comptes de 2024, son FCTVA et ses sommes mises en réserve ; ses montants pour 2027 viendront de la loi promulguée, puis des arrêtés et des notifications.
+Page mise à jour le 17 décembre 2026
 Dossier dette publique
-Source · PLF 2027, dernière évolution parlementaire intégrée : 29 novembre 2026
+Source · PLF 2027, dernière évolution parlementaire intégrée : 16 décembre 2026
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
 L’essentiel pour votre commune
-Projet de loi de finances pour 2027, à la dernière évolution parlementaire intégrée (29 novembre 2026) : aucune mesure n’est définitivement acquise ni définitivement écartée.
-Cette page est révisée chaque fois qu’un compte rendu officiel confirme un fait parlementaire touchant ces mesures ; les autres étapes de la procédure y sont reprises à la main.
-Qu’a décidé l’Assemblée nationale ?
-Elle a rejeté le projet le 4 novembre 2026 : sa première partie, telle qu’elle l’avait amendée, a recueilli 0 voix pour et 458 contre, ce qui emporte l’ensemble du texte.
-Auparavant, le 19 octobre 2026, elle avait supprimé la baisse du taux du FCTVA (art.
-35) et la contribution progressive à l’effort budgétaire (art.
-37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
-36), et avait porté la DGF nationale pour 2027 à 27,9 milliards d’euros ; ces votes tombent avec le texte.
-Depuis le 20 novembre 2026, le Sénat examine le projet initial du Gouvernement.
-Quelles mesures pourraient encore concerner ma commune en 2027 ?
-Toutes celles du projet initial, que le Sénat examine depuis le 20 novembre 2026 : en première partie, la contribution progressive, la baisse du taux du FCTVA et l’écrêtement de la TVA affectée ; en seconde partie, avec la mission « Relations avec les collectivités territoriales » et ses articles (ordre du jour du Sénat du 2 décembre 2026), l’étalement du reversement des sommes mises en réserve en 2025 (DILICO ; celui de 2026 ne vise que les intercommunalités, les départements et les régions), la répartition de la DGF et une nouvelle dotation pour les communes rurales de faible densité.
-Le texte définitif peut encore les modifier ou les supprimer.
+Cette page décrit le texte considéré comme adopté par l’Assemblée nationale le 16 décembre 2026.
+Le Gouvernement a de nouveau engagé sa responsabilité, en lecture définitive : ce texte sera adopté si aucune motion de censure ne l’est le 18 décembre 2026.
+La page est révisée à chaque étape de la procédure.
+Le budget 2027 est-il adopté ?
+Pas encore, au 16 décembre 2026.
+L’Assemblée nationale a rejeté le projet le 4 novembre 2026 ; le Sénat l’a adopté avec des modifications le 9 décembre, par 188 voix contre 123 ; la commission mixte paritaire n’ayant pas abouti, une nouvelle version a été considérée comme adoptée par l’Assemblée le 16 décembre, sans vote, le Gouvernement ayant engagé sa responsabilité (Constitution, article 49, alinéa 3) ; le Sénat l’a rejetée le même jour.
+Le Gouvernement a de nouveau engagé sa responsabilité, en lecture définitive : ce texte sera adopté si aucune motion de censure ne l’est le 18 décembre 2026.
+Quelles mesures du budget 2027 concernent ma commune ?
+Dans le dernier texte : la contribution progressive (article 87), prélevée en 2027 et reversée en 2028, sauf exonération ; la baisse du taux du FCTVA (article 35), hors exceptions ; l’étalement jusqu’en 2031 du reversement des sommes mises en réserve en 2025 (DILICO, article 84 ; celui de 2026 ne vise que les intercommunalités, les départements et les régions) ; l’écrêtement, pour 2027, de la TVA affectée si la commune en perçoit une fraction (article 36) ; la répartition de la DGF (article 83).
+S’y ajoute une dotation pour des communes rurales à habitat dispersé (article 85).
 Quels chiffres ma commune peut-elle vérifier dès maintenant ?
-Ses propres comptes, pas des montants pour 2027 : les sommes qu’elle a mises en réserve au DILICO en 2025, notifiées par arrêté (les communes n’y contribuent pas en 2026) ; le FCTVA qu’elle perçoit et l’année des dépenses sur laquelle il porte ; ses recettes réelles de fonctionnement de 2024, exercice qui servirait d’assiette à la contribution progressive si elle était adoptée.
+Ses propres comptes, pas des montants pour 2027 : les sommes qu’elle a mises en réserve au DILICO en 2025, notifiées par arrêté (les communes n’y contribuent pas en 2026) ; le FCTVA qu’elle perçoit et l’année des dépenses sur laquelle il porte ; ses recettes réelles de fonctionnement de 2024, exercice qui sert d’assiette à la contribution progressive.
 Quand ma commune connaîtra-t-elle ses montants pour 2027 ?
-Après le vote définitif de la loi de finances : le préfet communique alors le montant de chacune des dotations de la DGF, et les mesures nouvelles passent par leurs arrêtés ou décrets.
-Prochaine étape, à la dernière évolution parlementaire intégrée (29 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
+Après la promulgation de la loi de finances : le préfet communique alors le montant de chacune des dotations de la DGF, et les mesures nouvelles passent par leurs arrêtés ou décrets.
+Prochaine étape, à la dernière évolution parlementaire intégrée (16 décembre 2026) : à l’Assemblée nationale, discussion des motions de censure le 18 décembre 2026 ; si aucune n’est adoptée, le texte est définitivement adopté, sans vote ; viennent ensuite la décision du Conseil constitutionnel, s’il est saisi, et la promulgation.
 Ce que le service financier doit retenir, vérifier et en faire
 Contribution progressive (art.
-37)
-adopté modifié par le Sénat
+87)
+dans le texte, sommes reversées en 2028
 Ce qu’il faut retenir
-Un prélèvement envisagé sur les recettes fiscales, chaque mois, si la mesure était adoptée
+Un prélèvement sur les recettes fiscales, chaque mois après notification en 2027, reversé en 2028 pour l’essentiel
 Ce que l’on peut vérifier dès maintenant
-Les comptes de 2024 de la commune et de son intercommunalité ; une éventuelle exonération (rangs DSU et DSR)
-Pour préparer le budget 2027 → Ne pas l’inscrire comme une charge certaine ; la garder en scénario conditionnel.
+Les comptes de 2024 de la commune et de son intercommunalité ; une éventuelle exonération (rangs DSU et DSR, seuil de 10 000 €)
+Pour préparer le budget 2027 → Bâtir un scénario de trésorerie, prélèvement en 2027 et reversement en 2028 ; n’inscrire un montant qu’après l’arrêté.
 FCTVA (art.
 35)
-supprimé par le Sénat
+dans le texte, exceptions élargies
 Ce qu’il faut retenir
-La baisse envisagée peut toucher des investissements déjà réalisés
+Un taux réduit sur les attributions versées en 2027, donc souvent sur des investissements déjà réalisés
 Ce que l’on peut vérifier dès maintenant
-L’année des dépenses sur laquelle porte l’attribution, et la part des dépenses de transition écologique et de voirie
-Pour préparer le budget 2027 → Inscrire l’attribution au taux en vigueur ; la baisse, en scénario conditionnel.
+L’année des dépenses sur laquelle porte l’attribution, et la part de la transition écologique, de la voirie, des bâtiments scolaires et des secours
+Pour préparer le budget 2027 → Calculer l’attribution aux deux taux ; retenir le taux réduit, hors exceptions, si la loi est promulguée en l’état.
 DGF (art.
 34)
-adopté modifié par le Sénat
+dans le texte, au montant du projet déposé
 Ce qu’il faut retenir
-Une enveloppe nationale en hausse dans le projet déposé, sans garantie de hausse pour chaque commune
+Une enveloppe nationale en hausse, sans garantie de hausse pour chaque commune
 Ce que l’on peut vérifier dès maintenant
 La composition de la DGF de la commune : dotation forfaitaire, dotations de péréquation
 Pour préparer le budget 2027 → Ne pas lire la hausse nationale comme une recette garantie pour la commune.
 DILICO (art.
 84)
-texte initial, au Sénat
+dans le texte, calendrier du projet déposé
 Ce qu’il faut retenir
-Des restitutions qui seraient étalées jusqu’en 2031 selon le projet déposé, sans changer leur total ; les communes ne sont concernées que par celui de 2025
+Des restitutions étalées jusqu’en 2031, sans changer leur total ; les communes ne sont concernées que par celui de 2025
 Ce que l’on peut vérifier dès maintenant
 Le montant mis en réserve par la commune en 2025, notifié par arrêté ; pour 2026, celui de son intercommunalité
-Pour préparer le budget 2027 → Préparer l’échéancier des reversements du DILICO 2025, selon le droit actuel et selon le projet.
+Pour préparer le budget 2027 → Préparer l’échéancier des reversements selon le droit actuel et selon l’article 84 ; retenir le second si la loi est promulguée en l’état.
 TVA affectée (art.
 36)
-réécrit par le Sénat
+dans le texte, pour 2027 seulement
 Ce qu’il faut retenir
-Un écrêtement envisagé, d’effet différent selon les bénéficiaires
+Un écrêtement limité à 2027, d’effet différent selon les bénéficiaires
 Ce que l’on peut vérifier dès maintenant
 Une fraction de TVA perçue par la commune, ou par son intercommunalité
-Pour préparer le budget 2027 → Inscrire la fraction selon les règles actuelles ; l’écrêtement, en scénario conditionnel.
-Prochaine étape, à la dernière évolution parlementaire intégrée (29 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026.
-Chaque ligne est développée mesure par mesure, avec ce qu’il serait trompeur de chiffrer à ce stade.
+Pour préparer le budget 2027 → Inscrire la fraction avec prudence : sa progression de 2027 serait réduite de l’inflation de 2026.
+Prochaine étape, à la dernière évolution parlementaire intégrée (16 décembre 2026) : à l’Assemblée nationale, discussion des motions de censure le 18 décembre 2026 ; si aucune n’est adoptée, le texte est définitivement adopté, sans vote ; viennent ensuite la décision du Conseil constitutionnel, s’il est saisi, et la promulgation.
+Chaque ligne est développée mesure par mesure, avec ce qu’il serait trompeur de chiffrer.
 Budget 2027 : ce qui pourrait changer pour votre commune
-Les chiffres officiels de la commune et le statut, provisoire, de chaque mesure à la dernière évolution parlementaire intégrée (29 novembre 2026).
+Les chiffres officiels de la commune et le statut de chaque mesure à la dernière évolution parlementaire intégrée (16 décembre 2026).
 Une fiche pour préparer le budget 2027 et, s’il y a lieu, le débat d’orientation budgétaire.
 Votre commune : nom, département ou code Insee
 Voir la fiche
@@ -83,22 +79,17 @@ Tous les chiffres sont dans le fichier CSV complet.
 Pour chaque commune, la fiche commence par une réponse : le fait le plus informatif que les données établissent pour elle.
 C’est l’effet du report des reversements du DILICO quand elle y a contribué en 2025, la part de la dotation globale dans ses recettes quand elle dépasse nettement celle des communes de même taille, ou ce que les données publiées permettent de dire de son exonération de la contribution progressive.
 Suivent les principales mesures du projet, avec leur statut au Parlement, puis la situation financière de la commune comparée à celle des communes de même taille, et enfin le calcul et les sources, chacune liée à son document officiel.
-Les seuls montants pour 2027 sont les reversements du DILICO selon le droit actuel et selon le projet, dont l’écart suppose l’article 84 adopté en l’état : ce qui n’est pas publié s’affiche « non disponible », jamais zéro, et la commune n’est jamais confondue avec son intercommunalité.
+Les seuls montants pour 2027 sont les reversements du DILICO selon le droit actuel et selon l’article 84, dont l’écart suppose cet article promulgué en l’état : ce qui n’est pas publié s’affiche « non disponible », jamais zéro, et la commune n’est jamais confondue avec son intercommunalité.
 Que prévoyait le projet déposé, et où en est-il au Parlement ?
-Les cinq principales mesures du projet de loi de finances déposé qui visent les collectivités, toutes dans le texte initial que le Sénat examine.
-Montants du projet déposé, le texte initial que le Sénat examine : ils décrivent le cadrage initial du débat, non la loi qui sera votée ; leur somme arithmétique ne mesure pas un prélèvement net.
+Les cinq principales mesures du projet de loi de finances déposé qui visent les collectivités, avec, sous chaque barre, ce que le dernier texte en a fait.
+Les montants sont ceux du projet déposé, le cadrage initial du débat, non ceux de la loi ; leur somme arithmétique ne mesure pas un prélèvement net.
 Le résultat en une phrase.
-Le projet de loi de finances pour 2027 déposé prévoyait cinq principales mesures visant les collectivités, d’une somme arithmétique de 6,2 milliards d’euros, qui ne mesure pas un prélèvement net ; le 19 octobre 2026, l’Assemblée nationale avait supprimé la baisse du taux du FCTVA (art.
-35) et la contribution progressive à l’effort budgétaire (art.
-37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
-36), puis elle a rejeté l’ensemble du texte le 4 novembre 2026 : le Sénat, qui examine le texte initial, a adopté avec modifications l’article qui portait la contribution progressive à l’effort budgétaire (art.
-37), a supprimé la baisse du taux du FCTVA (art.
-35) et a adopté une nouvelle rédaction de l’article qui portait l’écrêtement de la TVA affectée (art.
-36).
+Le projet déposé prévoyait cinq principales mesures visant les collectivités, d’une somme arithmétique de 6,2 milliards d’euros, qui ne mesure pas un prélèvement net ; l’Assemblée puis le Sénat avaient écarté ou réduit les deux plus importantes, et le texte considéré comme adopté par l’Assemblée nationale le 16 décembre 2026 les rétablit toutes deux, la contribution étant désormais reversée en 2028, pour 90 % à ceux qui l’ont versée.
 TéléchargerCiterDonnées
 Cette somme décrivait le projet déposé ; elle ne mesurait pas un prélèvement net, et la page consacrée aux collectivités explique pourquoi elle coexistait avec une hausse prévue des ressources locales.
-La seconde partie ne pouvant être discutée avant l’adoption de la première (loi organique relative aux lois de finances, article 42), le rejet de la première partie emporte l’ensemble du texte : les votes de l’Assemblée sur les articles tombent avec lui, et le Sénat examine depuis le 20 novembre 2026 le projet initial du Gouvernement.
-À l’ouverture du débat du 19 octobre, la ministre de l’aménagement du territoire et de la décentralisation, Françoise Gatel, chiffrait à 5,5 milliards d’euros la contribution des collectivités prévue par le projet, sans dire quelles mesures la composent ni pour quel montant chacune : ce chiffre ne se compare donc pas, mesure par mesure, à la somme des cinq mesures.
+Le texte a ensuite changé plusieurs fois : l’Assemblée nationale a rejeté le projet le 4 novembre 2026 ; le Sénat l’a adopté avec des modifications le 9 décembre, par 188 voix contre 123 ; la commission mixte paritaire n’ayant pas abouti, une nouvelle version a été considérée comme adoptée par l’Assemblée le 16 décembre, sans vote, le Gouvernement ayant engagé sa responsabilité (Constitution, article 49, alinéa 3) ; le Sénat l’a rejetée le même jour.
+Le rapporteur général du budget au Sénat chiffre à 5,4 milliards d’euros, dont 2,0 pour la baisse du FCTVA, l’effort, selon lui « inacceptable », que ce dernier texte demande aux collectivités ; le projet déposé en demandait 5,5.
+À l’ouverture du débat, le 19 octobre, la ministre de l’aménagement du territoire et de la décentralisation, Françoise Gatel, donnait pour le projet le même total de 5,5 milliards, sans dire quelles mesures le composent ni pour quel montant chacune : aucun de ces totaux ne se compare, mesure par mesure, à la somme des cinq mesures.
 Le détail des cinq mesures du projet déposé : texte, nature, montant
 Mesure du projet de loi de finances pour 2027, tel que déposé
 Texte
@@ -109,96 +100,87 @@ Contribution progressive à l’effort budgétaire, prélevée sur les avances d
 article 37
 prélèvement sur les avances de fiscalité, institué pour 2027
 2,5
-art.
-37 adopté modifié par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
-37 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
+la contribution, article 37 du projet déposé, figure à l’article 87 ; les sommes prélevées en 2027 sont mises en réserve et reversées en 2028, pour 90 % aux contributeurs et pour 10 % à la péréquation ; le Sénat l’avait adoptée modifiée le 28 novembre 2026
 Fonds de compensation pour la TVA : taux abaissé de 5 points, sauf dépenses vertes et voirie
 articles 35 et 41
 réduction d’un concours de l’État lié aux dépenses d’investissement éligibles
 2,1
-art.
-35 supprimé par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
-35 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
+l’article 35, que le Sénat avait supprimé le 28 novembre 2026, est rétabli ; le taux de 16,404 % est maintenu non seulement pour la transition écologique et la voirie, mais aussi pour certaines dépenses liées aux services d’incendie et de secours et aux bâtiments scolaires
 TVA affectée, hors régions : hausse annuelle réduite de l’inflation
 article 36
 écrêtement de la progression de la TVA affectée, hors régions
 0,6
-art.
-36 adopté dans une nouvelle rédaction par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
-36 non adopté en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
+l’article 36 limite l’écrêtement à 2027, comme l’avait voté le Sénat ; le projet déposé le prévoyait « à compter de 2027 »
 Contributions de certains ministères aux collectivités
 crédits des missions
 réduction de contributions de certains ministères
 0,7
-dans le texte transmis au Sénat ; seconde partie, que l’Assemblée n’a pas examinée avant de rejeter l’ensemble du texte le 4 novembre 2026
+crédits de la seconde partie, que cette page ne suit pas mission par mission
 Sommes mises en réserve en 2025 et 2026 (DILICO) : reversement étalé jusqu’en 2031
 article 84
 étalement du reversement ; montant total restitué inchangé
 0,3
-dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
-84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026
+l’article 84, que le Sénat avait supprimé le 2 décembre 2026, est rétabli avec le même calendrier que dans le projet déposé
 Montants pour 2027, tels que le projet déposé les prévoit (cadrage initial du débat).
-Dernière colonne, à la dernière évolution parlementaire intégrée (29 novembre 2026) : état de la mesure au Sénat, puis son sort à l’Assemblée nationale, d’après les comptes rendus des séances (de la commission, pour l’article 84 à l’Assemblée) ; une disposition supprimée peut être rétablie d’ici la loi définitive.
+Dernière colonne, à la dernière évolution parlementaire intégrée (16 décembre 2026) : état de la mesure dans le dernier texte voté ou considéré comme adopté, dont les montants n’ont pas été recalculés.
 Sources : projet de loi de finances (exposés des motifs) pour les deux premières lignes ; avis du Haut Conseil des finances publiques pour les trois suivantes, que le texte du projet ne chiffre pas.
 Mesure par mesure
-La contribution progressive à l’effort budgétaire (article 37)
-Ce que prévoyait le projet.
-Une contribution de 2,5 milliards d’euros pour 2027, due selon l’exposé des motifs par 40 % des communes et par les intercommunalités, à un taux de 0,5 % à 3 % des recettes réelles de fonctionnement de 2024, retraitées, et prélevée chaque mois sur les douzièmes de fiscalité : un effet de trésorerie dès la notification.
-Un fonds de soutien de 50 millions d’euros était prévu pour les communes contributrices en difficulté (article 87), dont le texte déposé renvoie encore à un « article X » : une référence non finalisée, et un fonds qui dépend du sort de la contribution.
-Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : art.
-37 adopté modifié par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
-37 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
-Si elle était adoptée, le montant de chaque collectivité serait fixé par un arrêté publié au Journal officiel.
-En séance, le 28 novembre 2026, le Sénat a adopté cet article modifié ; l’amendement de sa commission des finances (n° I-48) y a été adopté après modification.
+La contribution progressive à l’effort budgétaire (article 87)
+Ce que prévoit le texte.
+Une contribution instituée pour 2027, à un taux de 0,5 % à 3 % des recettes réelles de fonctionnement de 2024, retraitées, prélevée chaque mois sur les douzièmes de fiscalité : un effet de trésorerie dès la notification.
+Le projet déposé, qui la plaçait à l’article 37, en attendait 2,5 milliards d’euros, la faisait payer par 40 % des communes et ne prévoyait pas de la reverser.
+Le dernier texte la met en réserve et la reverse en 2028 : 90 % aux contributeurs, au prorata de leur contribution, 10 % au fonds de péréquation intercommunal.
+Une commune dont la contribution serait inférieure à 10 000 euros ne paie pas ; le seuil était de 5 000 euros.
+Un fonds de soutien est prévu pour les communes et intercommunalités contributrices dont la situation financière s’est nettement dégradée en 2026.
+Où en est le texte, à la dernière évolution parlementaire intégrée (16 décembre 2026) : la contribution, article 37 du projet déposé, figure à l’article 87 ; les sommes prélevées en 2027 sont mises en réserve et reversées en 2028, pour 90 % aux contributeurs et pour 10 % à la péréquation ; le Sénat l’avait adoptée modifiée le 28 novembre 2026.
+Le montant de chaque collectivité doit être fixé par un arrêté publié au Journal officiel.
 Ce que cela signifie pour une commune.
-Rien n’est dû en l’état du texte.
-La commune et son intercommunalité étaient visées par deux contributions distinctes ; ce que celle de l’intercommunalité ferait peser sur ses membres dépendrait de leurs relations financières, que le texte ne règle pas.
+Une avance pour l’essentiel, une dépense pour la part qui va à la péréquation, si le reversement a lieu comme prévu.
+Ce calendrier n’est pas intangible : à son article 84, le même texte étale jusqu’en 2031 le reversement des sommes mises en réserve en 2025 et en 2026, que les lois de finances de ces deux années fixaient sur trois ans.
+La commune et son intercommunalité sont visées par deux contributions distinctes ; ce que celle de l’intercommunalité ferait peser sur ses membres dépend de leurs relations financières, que le texte ne règle pas.
 Ce que le service financier peut vérifier dès maintenant.
-Les recettes réelles de fonctionnement du budget principal de 2024, l’exercice qui aurait servi d’assiette, en sachant que l’assiette prévue par le projet en retranche les atténuations de produits, les recettes exceptionnelles et les mises à disposition de personnel facturées à l’intercommunalité ; les rangs de la commune dans les classements de la dotation de solidarité urbaine et de la fraction cible de la dotation de solidarité rurale, qui ouvraient une exonération.
+Les recettes réelles de fonctionnement du budget principal de 2024, l’exercice qui sert d’assiette, en sachant que le texte en retranche les atténuations de produits, les recettes exceptionnelles et les mises à disposition de personnel facturées à l’intercommunalité ; les rangs de la commune dans les classements de la dotation de solidarité urbaine et de la fraction cible de la dotation de solidarité rurale, qui ouvrent une exonération.
 Ce qu’il serait trompeur de chiffrer.
 Un montant : le taux dépend du rang de la commune parmi toutes les autres.
-Des associations d’élus et des cabinets de conseil l’ont simulé sur le texte initial ; ces simulations décrivent l’article initial, non celui que retiendra le Parlement.
+Des associations d’élus et des cabinets de conseil l’ont simulé sur le texte initial ; ces simulations ignorent le nouveau seuil et le reversement.
 Les associations qui les publient contestent le dispositif ; France urbaine en demande une autre répartition et un effort global réduit.
 Entre 0,5 % et 3 % de l’assiette retraitée, c’est une comparaison statique, pas une prévision.
 Pour préparer le budget 2027.
-Ne pas inscrire la contribution comme une charge certaine ; la garder dans un scénario conditionnel, calculé sur l’assiette de 2024 retraitée, à réactiver si l’article était adopté.
-Classement, taux, assiette et exonérations prévus par l’article 37
+Bâtir un scénario de trésorerie sur l’assiette de 2024 retraitée, avec un prélèvement en 2027 et un reversement en 2028 ; n’inscrire un montant qu’une fois l’arrêté publié.
+Classement, taux, assiette et exonérations prévus par l’article 87
 Les communes sont classées selon un indice qui pondère à 75 % leur potentiel financier par habitant et à 25 % le revenu par habitant, chacun rapporté à la moyenne.
 Le taux va de 0,5 % pour le premier décile à 2 % pour le dixième, et 3 % pour les deux derniers centiles.
 Il s’applique aux recettes réelles de fonctionnement du budget principal constatées dans le compte financier unique de l’antépénultième exercice, soit 2024 pour une contribution due en 2027, minorées des atténuations de produits, des recettes exceptionnelles et du produit des mises à disposition de personnel facturées dans le cadre d’une mutualisation avec l’intercommunalité.
 Sont exonérées les communes des départements et régions d’outre-mer, celles que l’article L.
-2336-3 du code général des collectivités territoriales exempte déjà du fonds de péréquation intercommunal (les 250 premières communes de 10 000 habitants et plus et les 30 premières de 5 000 à 9 999 au classement de la dotation de solidarité urbaine, les 2 500 premières au classement de la fraction cible de la dotation de solidarité rurale), et celles dont la contribution serait inférieure à 5 000 euros.
+2336-3 du code général des collectivités territoriales exempte déjà du fonds de péréquation intercommunal (les 250 premières communes de 10 000 habitants et plus et les 30 premières de 5 000 à 9 999 au classement de la dotation de solidarité urbaine, les 2 500 premières au classement de la fraction cible de la dotation de solidarité rurale), et celles dont la contribution serait inférieure à 10 000 euros.
 Les intercommunalités sont classées de même, sur leur potentiel fiscal, à un taux de 0,5 % à 2 %.
 Le fonds de compensation pour la TVA (articles 35 et 41)
-Ce que prévoyait le projet.
-Pour les attributions versées à compter du 1er janvier 2027, un taux ramené de 16,404 % à 11,404 %, soit 5 points de moins, sauf pour les dépenses liées à la transition écologique et à la voirie, maintenues à 16,404 %, et un rendement de 2,1 milliards d’euros.
-La liste des comptes ouvrant droit au taux maintenu relevait d’un arrêté à venir.
-Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : art.
-35 supprimé par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
-35 supprimé en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
-Si la mesure était adoptée, l’arrêté fixant les comptes au taux maintenu dirait quelles dépenses en bénéficient.
-En séance, le 28 novembre 2026, le Sénat a supprimé cet article, comme le proposait sa commission des finances (amendement n° I-46).
+Ce que prévoit le texte.
+Pour les attributions versées à compter du 1er janvier 2027, un taux ramené de 16,404 % à 11,404 %, soit 5 points de moins, sauf pour les dépenses de transition écologique et de voirie et, ajout du dernier texte, pour certaines dépenses liées aux services départementaux d’incendie et de secours et aux bâtiments scolaires, maintenues à 16,404 %.
+Un arrêté doit fixer la liste des comptes au taux maintenu.
+Le projet déposé attendait de la réforme 2,1 milliards d’euros.
+Où en est le texte, à la dernière évolution parlementaire intégrée (16 décembre 2026) : l’article 35, que le Sénat avait supprimé le 28 novembre 2026, est rétabli ; le taux de 16,404 % est maintenu non seulement pour la transition écologique et la voirie, mais aussi pour certaines dépenses liées aux services d’incendie et de secours et aux bâtiments scolaires.
 Ce que cela signifie pour une commune.
-La mesure portait sur les attributions versées, pas sur les dépenses engagées.
+La mesure porte sur les attributions versées, pas sur les dépenses engagées.
 Selon l’article L.
 1615-6 du code, les attributions d’une commune au régime de droit commun portent sur les dépenses de l’avant-dernière année : en 2027, celles de 2025, déjà réalisées sous l’ancien taux.
 Pour certaines communes, elles portent sur les dépenses de l’année précédente ; pour les communes nouvelles, sur celles de l’année en cours.
 Ce que le service financier peut vérifier dès maintenant.
-Le régime de versement de la commune, donc l’année de dépenses concernée ; la part de ces dépenses imputée sur des comptes de transition écologique ou de voirie.
+Le régime de versement de la commune, donc l’année de dépenses concernée ; la part de ces dépenses imputée sur des comptes de transition écologique, de voirie, de bâtiments scolaires ou de secours.
 Ce qu’il serait trompeur de chiffrer.
 Une perte : sans la liste des comptes au taux maintenu, la ventilation des dépenses reste inconnue.
-Pour la seule part qui aurait relevé du taux réduit, 5 points sur 16,404 représentent un peu moins d’un tiers de l’attribution correspondante : une comparaison statique, pas une prévision du versement de 2027.
+Pour la seule part qui relèverait du taux réduit, 5 points sur 16,404 représentent un peu moins d’un tiers de l’attribution correspondante : une comparaison statique, pas une prévision du versement de 2027.
 Pour préparer le budget 2027.
-Inscrire l’attribution au taux de droit commun en vigueur, 16,404 %, sur les dépenses de l’année de référence ; garder la baisse dans un scénario conditionnel.
+Calculer l’attribution deux fois sur les dépenses de l’année de référence, au taux de 16,404 % et au taux de 11,404 % hors exceptions ; retenir la seconde si la loi est promulguée en l’état.
 La dotation globale de fonctionnement (articles 34 et 83)
-Ce que prévoyait le projet.
-Un montant national de 27,5 milliards d’euros ; une hausse des dotations de solidarité urbaine et rurale financée en partie par l’écrêtement de la dotation forfaitaire (article 83, seconde partie).
+Ce que prévoit le texte.
+Un montant national de 27,5 milliards d’euros, celui du projet déposé ; une hausse des dotations de solidarité urbaine et rurale financée en partie par l’écrêtement de la dotation forfaitaire (article 83, seconde partie).
 L’article 83 fixe lui-même, dans le code (article L.
 2334-13), la répartition de cette hausse entre les deux dotations, la même qu’en 2026 ; la présentation générale du projet en inverse les deux montants.
 Le Comité des finances locales peut majorer ces dotations au-delà de cette hausse.
-Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : le 19 octobre 2026, l’Assemblée avait adopté l’article 34 modifié, portant la DGF pour 2027 à 27,9 milliards d’euros, soit 356 millions de plus que le projet ; ce vote tombe avec le rejet du texte le 4 novembre 2026, et le Sénat a adopté l’article 34 modifié le 28 novembre 2026.
-En séance, le 28 novembre 2026, le Sénat a adopté cet article modifié ; l’amendement de sa commission des finances (n° I-45) a été rejeté.
-L’article 83 relève de la seconde partie ; il est inscrit à l’ordre du jour du Sénat du 2 décembre 2026, avec la mission « Relations avec les collectivités territoriales ».
+Une commune qui cesse de remplir les conditions de la fraction cible de la dotation de solidarité rurale perçoit pendant deux ans une garantie de 75 %, puis de 50 %, du dernier montant reçu.
+Où en est le texte, à la dernière évolution parlementaire intégrée (16 décembre 2026) : le montant est celui du projet déposé.
+Le 19 octobre 2026, l’Assemblée l’avait porté à 27,9 milliards d’euros, soit 356 millions de plus ; ce vote est tombé avec le rejet du texte le 4 novembre 2026.
 Ce que cela signifie pour une commune.
 Un montant national ne se répartit pas entre communes par simple proportion : chaque dotation obéit à ses propres critères, et une commune peut voir sa dotation forfaitaire écrêtée tandis que sa dotation de solidarité augmente.
 Ce que le service financier peut vérifier dès maintenant.
@@ -210,8 +192,8 @@ Ne pas lire la hausse nationale comme une recette garantie pour la commune ; ret
 Les sommes mises en réserve en 2025 et 2026 (DILICO, article 84)
 Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une part des recettes des communes, des intercommunalités, des départements et des régions (loi de finances pour 2025, article 186) ; en 2026, les communes n’y contribuent pas : seulement les intercommunalités dont l’indice de ressources et de charges dépasse 110 % de la moyenne, les départements et les régions (loi de finances pour 2026, article 196).
 Chaque reversement annuel va pour 10 % à la péréquation (pour le bloc communal, le fonds de péréquation intercommunal), le reste aux contributeurs : une collectivité récupère ainsi 90 % de sa contribution.
-Ce que prévoyait le projet.
-Étaler jusqu’en 2031 le reversement des sommes mises en réserve, sans changer leur total ; selon l’exposé des motifs, environ 2 000 collectivités sont concernées.
+Ce que prévoit le texte.
+Étaler jusqu’en 2031 le reversement des sommes mises en réserve, sans changer leur total ; selon l’exposé des motifs du projet, environ 2 000 collectivités sont concernées.
 Pour le seul DILICO de 2025, la Cour des comptes dénombrait parmi les contributeurs 1 924 communes, 141 intercommunalités à fiscalité propre, 50 départements et 12 régions, soit 2 127 collectivités.
 Les deux dispositifs ne se traitent pas de la même façon : pour celui de 2025, un tiers a déjà été reversé en 2026 et les deux tiers restants seraient reversés par cinquièmes de 2027 à 2031, au lieu de deux tiers en 2027 et 2028 ; pour celui de 2026, la totalité serait reversée par cinquièmes de 2027 à 2031, au lieu de tiers de 2027 à 2029.
 Pour 300 000 € mis en réserve (exemple), part revenant au contributeur
@@ -223,37 +205,32 @@ Déjà reçu en 2026
 Chaque année, selon le droit actuel
 90 000 € en 2027 et en 2028
 90 000 € de 2027 à 2029
-Chaque année, selon le projet déposé
+Chaque année, selon l’article 84
 36 000 € de 2027 à 2031
 54 000 € de 2027 à 2031
 Total reçu
 270 000 € dans les deux cas
 270 000 € dans les deux cas
-Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : dans le texte transmis au Sénat, examen prévu le 2 décembre 2026 ; à l’Assemblée, art.
-84 supprimé en commission le 28 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
-Au Sénat, date limite de dépôt des amendements sur cette mission : le 27 novembre 2026 à 11 heures.
-L’exposé des motifs annonce un arrêté unique de reversement.
+Où en est le texte, à la dernière évolution parlementaire intégrée (16 décembre 2026) : l’article 84, que le Sénat avait supprimé le 2 décembre 2026, est rétabli avec le même calendrier que dans le projet déposé.
+L’exposé des motifs du projet annonce un arrêté unique de reversement.
 Le report, commune par commune.
-Le même calcul, appliqué aux montants des arrêtés publiés, donne l’écart de 2027 entre le droit actuel et le projet, détaillé par commune, département et circonscription dans un tableur, avec la méthode, les limites et un lien vers la fiche de chaque commune : télécharger le fichier Excel (268 Ko, calculs du 23 octobre 2026).
+Le même calcul, appliqué aux montants des arrêtés publiés, donne l’écart de 2027 entre le droit actuel et l’article 84, dont le calendrier est resté celui du projet déposé.
+Il est détaillé par commune, département et circonscription dans un tableur, avec la méthode, les limites et un lien vers la fiche de chaque commune : télécharger le fichier Excel (268 Ko, calculs du 23 octobre 2026).
 Ce que cela signifie pour une commune.
 Seul le DILICO 2025 la concerne directement ; celui de 2026 touche, le cas échéant, son intercommunalité.
 Pour une commune contributrice en 2025, le total restitué ne change pas ; ses versements annuels baissent et s’étalent jusqu’en 2031, ce qui pèse sur sa trésorerie et, si l’inflation se poursuit, sur la valeur réelle des sommes restituées.
 Ce que le service financier peut vérifier dès maintenant.
 Le montant mis en réserve par la commune en 2025, notifié par arrêté, et ce qu’elle a déjà reçu en 2026 ; pour 2026, la contribution éventuelle de son intercommunalité.
-Si le texte est voté tel quel, le calcul ci-dessus s’applique à ces montants.
+Si la loi est promulguée en l’état, le calcul ci-dessus s’applique à ces montants.
 Ce qu’il serait trompeur de chiffrer.
-Rien de plus que ce calcul : il ne vaut que pour le projet déposé.
+Rien de plus que ce calcul : il ne vaut que pour l’article 84 dans cette rédaction.
 Pour préparer le budget 2027.
-Établir l’échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon le projet ; retenir la seconde si l’article 84 est adopté sans modification ; signaler, dans les relations financières avec l’intercommunalité, l’étalement de son propre DILICO 2026.
+Établir l’échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon l’article 84 ; retenir la seconde si la loi est promulguée en l’état ; signaler, dans les relations financières avec l’intercommunalité, l’étalement de son propre DILICO 2026.
 Les fractions de TVA (article 36)
-Ce que prévoyait le projet.
-Pour les fractions de TVA versées en remplacement d’impôts supprimés (articles 16 de la loi de finances pour 2020 et 55 de celle pour 2023), une progression annuelle diminuée de l’inflation hors tabac de l’année précédente, sans que cette réduction puisse faire baisser le montant d’une année sur l’autre.
-Le Haut Conseil des finances publiques chiffrait l’écrêtement à 0,6 milliard d’euros pour l’ensemble des bénéficiaires.
-Où en est le texte, à la dernière évolution parlementaire intégrée (29 novembre 2026) : art.
-36 adopté dans une nouvelle rédaction par le Sénat le 28 novembre 2026 ; à l’Assemblée, art.
-36 non adopté en séance le 19 octobre 2026, avant le rejet de l’ensemble du texte le 4 novembre 2026.
-À l’Assemblée, les amendements qui supprimaient l’article avaient d’abord été rejetés ; c’est l’article amendé qui n’avait pas été adopté.
-En séance, le 28 novembre 2026, le Sénat a adopté une nouvelle rédaction de cet article ; l’amendement de sa commission des finances (n° I-47), qui limite l’écrêtement à 2027, y a été adopté.
+Ce que prévoit le texte.
+Pour les fractions de TVA versées en remplacement d’impôts supprimés (articles 16 de la loi de finances pour 2020 et 55 de celle pour 2023), une progression de 2027 diminuée de l’inflation hors tabac de 2026, sans que cette réduction puisse ramener le montant sous celui de 2026.
+Pour la rédaction du projet déposé, le Haut Conseil des finances publiques chiffrait l’écrêtement à 0,6 milliard d’euros, tous bénéficiaires confondus.
+Où en est le texte, à la dernière évolution parlementaire intégrée (16 décembre 2026) : l’article 36 limite l’écrêtement à 2027, comme l’avait voté le Sénat ; le projet déposé le prévoyait « à compter de 2027 ».
 Ce que cela signifie pour une commune.
 Seules sont concernées les collectivités qui perçoivent une telle fraction ; si c’est l’intercommunalité, l’effet sur la commune passerait par leurs relations financières.
 Ce que le service financier peut vérifier dès maintenant.
@@ -261,13 +238,14 @@ Si la commune perçoit elle-même une fraction de TVA, ou si c’est son interco
 Ce qu’il serait trompeur de chiffrer.
 L’effet : il dépendrait de la TVA encaissée et de l’inflation, inconnues à ce jour.
 Pour préparer le budget 2027.
-Inscrire la fraction selon les règles actuelles ; garder l’écrêtement envisagé dans un scénario conditionnel.
+Inscrire la fraction avec prudence, sa progression de 2027 étant réduite de l’inflation de 2026 si la loi est promulguée en l’état.
 Les autres dispositions
-Dotation pour les communes rurales de faible densité (article 85, seconde partie) : 50 millions d’euros, réservés aux communes peu ou très peu denses de la grille de l’Insee dont la densité est inférieure à une moyenne de référence, à l’exclusion des bénéficiaires de la dotation pour les aménités rurales, et répartis selon la superficie par un décret à venir.
-Forfaits de post-stationnement (article 53, première partie ; supprimé par le Sénat le 28 novembre 2026) : 1,9 % des forfaits acquittés après l’émission d’un titre exécutoire reversés au budget de l’État, pour les titres émis à compter du 1er janvier 2027.
-Métropole du Grand Paris (article 40 ; supprimé par le Sénat le 28 novembre 2026) : la prolongation du financement transitoire jusqu’en 2028, que l’Assemblée n’avait pas adoptée le 19 octobre 2026 ; les communes de la métropole sont concernées par l’intermédiaire de leur établissement public territorial, et la Ville de Paris directement.
+Dotation pour les communes rurales à habitat dispersé (article 85) : 50 millions d’euros en 2027, réservés aux communes à habitat dispersé ou très dispersé de la grille de l’Insee dont la densité est inférieure à une moyenne de référence, à l’exclusion des bénéficiaires de la dotation pour les aménités rurales, et répartis selon la superficie.
+Forfaits de post-stationnement (article 53) : 1,9 % des forfaits acquittés après l’émission d’un titre exécutoire reversés au budget de l’État, pour les sommes recouvrées à compter du 1er janvier 2027.
+Métropole du Grand Paris (article 40) : la prolongation du financement transitoire jusqu’en 2028, que l’Assemblée n’avait pas adoptée le 19 octobre 2026 et que le Sénat a supprimée, ne figure pas dans le texte ; les communes de la métropole sont concernées par l’intermédiaire de leur établissement public territorial, et la Ville de Paris directement.
 Quand la commune connaîtra-t-elle ses montants ?
-Au Parlement, à la dernière évolution parlementaire intégrée (29 novembre 2026) : au Sénat, examen de la mission « Relations avec les collectivités territoriales » et de l’article 84 le 2 décembre 2026, puis vote sur l’ensemble le 9 décembre 2026 ; puis, le cas échéant, une commission mixte paritaire, une nouvelle lecture et une lecture définitive, avant l’adoption de la loi, qui peut être promulguée après le 1er janvier, comme celles pour 2025 et pour 2026, promulguées en février.
+Au Parlement, à la dernière évolution parlementaire intégrée (16 décembre 2026) : à l’Assemblée nationale, discussion des motions de censure le 18 décembre 2026 ; si aucune n’est adoptée, le texte est définitivement adopté, sans vote ; viennent ensuite la décision du Conseil constitutionnel, s’il est saisi, et la promulgation.
+La loi peut être promulguée après le 1er janvier, comme celles pour 2025 et pour 2026, promulguées en février.
 Pour le cas où la loi de finances ne pourrait pas être promulguée avant le début de l’année, la Constitution (article 47) et la loi organique relative aux lois de finances (article 45) prévoient que le Parlement autorise d’abord l’État à continuer de percevoir les impôts existants, par un vote séparé de la première partie du projet ou par une loi spéciale ; le Gouvernement ouvre ensuite par décret les seuls crédits des « services votés », le minimum qu’il juge indispensable pour poursuivre les services publics dans les conditions approuvées l’année précédente.
 Après la loi : les arrêtés et décrets qu’elle prévoit, puis les informations que le préfet communique aux maires, dont le montant de chacune des dotations de la DGF (article D.
 1612-1 du code).
@@ -277,16 +255,16 @@ Pour une commune existante, hors année de renouvellement du conseil municipal, 
 Attendre un autre montant, celui d’une mesure nouvelle par exemple, n’ouvre aucun délai : le budget se vote avec les informations disponibles, et se corrige ensuite par décision modificative.
 Ce que ses comptes publiés permettent déjà
 L’Observatoire des finances et de la gestion publique locales publie, commune par commune sur data.ofgl.fr, les comptes de 2024 et de 2025 : recettes réelles de fonctionnement, FCTVA perçu, DGF, épargne brute.
-Ces agrégats ne sont pas l’assiette de la contribution progressive prévue par le projet, qui en retranche plusieurs postes ; ils situent un ordre de grandeur.
+Ces agrégats ne sont pas l’assiette de la contribution progressive, qui en retranche plusieurs postes ; ils situent un ordre de grandeur.
 L’épargne brute mesure la marge dont la commune dispose pour absorber une baisse de recettes ; cette marge finance aussi ses investissements et le remboursement du capital de ses emprunts.
 La page consacrée aux collectivités détaille comment lire ces lignes.
 Ce que cette page ne dit pas
-Elle ne prévoit pas le texte définitif : le Sénat peut modifier ou supprimer chaque mesure, et le texte peut encore changer ensuite.
-Elle ne donne aucun montant certain pour 2027 : les seuls montants 2027 de la fiche d’une commune sont les reversements du DILICO selon les deux calendriers, et leur écart suppose l’article 84 adopté en l’état ; les ordres de grandeur qu’elle indique sont des comparaisons statiques, sous les conditions écrites à côté d’eux.
+Elle décrit un texte qui n’est pas promulgué : s’il est saisi, le Conseil constitutionnel peut encore en écarter des dispositions.
+Elle ne donne aucun montant certain pour 2027 : les seuls montants 2027 de la fiche d’une commune sont les reversements du DILICO selon les deux calendriers, et leur écart suppose l’article 84 promulgué en l’état ; les ordres de grandeur qu’elle indique sont des comparaisons statiques, sous les conditions écrites à côté d’eux.
 Elle ne reprend que les principales dispositions du projet qui visent directement les communes ; les mesures fiscales générales peuvent aussi peser sur leurs recettes.
 D’où viennent ces chiffres
-État du texte — Assemblée nationale, comptes rendus des première et deuxième séances du 19 octobre 2026 et de la deuxième séance du 4 novembre 2026 (rejet du texte) ; Sénat, ordre du jour de la séance publique (lu le 5 novembre 2026, puis le 19 novembre), dossier législatif et comptes rendus intégraux des séances ; Sénat, commission des finances, amendements adoptés sur la première partie (liasse provisoire) et examen du 12 novembre 2026 ; chaque résultat repris ici y est cité mot pour mot dans le registre des votes de la page, archivé avec l’empreinte des comptes rendus.
-Dossier législatif de l’Assemblée nationale pour les étapes franchies, l’ordre du jour du Sénat pour le calendrier à venir.
+État du texte — Assemblée nationale, comptes rendus des première et deuxième séances du 19 octobre 2026 et de la deuxième séance du 4 novembre 2026 (rejet du texte), et de la deuxième séance du 16 décembre 2026 (engagement de responsabilité en lecture définitive) ; Sénat, ordre du jour de la séance publique (lu le 5 novembre 2026, puis le 19 novembre), dossier législatif (lu le 17 décembre 2026), texte n° 283, considéré comme adopté par l’Assemblée nationale (version provisoire), texte n° 40, adopté par le Sénat le 9 décembre 2026, rapport n° 284 du rapporteur général du budget (synthèse) et comptes rendus intégraux des séances ; Sénat, commission des finances, amendements adoptés sur la première partie (liasse provisoire) et examen du 12 novembre 2026 ; chaque résultat repris ici y est cité mot pour mot dans le registre des votes de la page, archivé avec l’empreinte des comptes rendus.
+Dossier législatif de l’Assemblée nationale pour les étapes franchies et le calendrier à venir.
 Comptes des communes (fiche) — Observatoire des finances et de la gestion publique locales, base des comptes des communes (DGFiP), budget principal, deux derniers exercices publiés ; relevés par script ; à chaque relevé, la recette de fonctionnement de dix communes tirées au sort est relue par une seconde requête.
 Dotations des communes (fiche) — Observatoire des finances et de la gestion publique locales, dotations des communes, données de la Direction générale des collectivités locales : DILICO prélevé en 2025 et reversé en 2026, dotation globale notifiée pour 2026, rangs de 2026 à la dotation de solidarité urbaine et à la fraction cible de la dotation de solidarité rurale ; relevés par script et confrontés, commune par commune et à l’euro près, aux annexes des arrêtés publiées au Journal officiel (prélèvement DILICO 2025, reversement 2026, DGF 2026), ainsi qu’au total de 250 millions d’euros fixé par la loi de finances pour 2025.
 L’annexe de la DGF 2026 omet trois communes des Landes (Aire-sur-l’Adour, Amou, Angoumé) : leur fiche reprend la valeur de l’OFGL.
@@ -302,32 +280,25 @@ Cour des comptes, Les finances publiques locales 2025, fascicule 2, septembre 20
 Réutiliser cette page
 Les figures, les données et une citation prête, sous licence libre.
 Chaque figure porte dans l’image sa source, sa période et sa précaution de lecture : reprise dans un cours ou un article, elle ne se sépare pas de ce qui permet de la lire.
-Projet de loi de finances pour 2027 : ce qu’il demande aux collectivités, dans le texte transmis au Sénat
-Le projet déposé prévoyait cinq principales mesures visant les collectivités, dont la somme arithmétique atteignait 6,2 milliards d’euros ; l’Assemblée nationale avait supprimé la baisse du taux du FCTVA (art.
-35) et la contribution progressive à l’effort budgétaire (art.
-37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
-36), puis a rejeté l’ensemble du texte le 4 novembre 2026 : les cinq mesures figurent dans le texte transmis au Sénat.
+Projet de loi de finances pour 2027 : ce qu’il demandait aux collectivités, et ce qu’il en reste
+Le projet déposé prévoyait cinq principales mesures visant les collectivités, dont la somme arithmétique atteignait 6,2 milliards d’euros ; quatre d’entre elles figurent, modifiées ou non, dans le texte considéré comme adopté par l’Assemblée nationale le 16 décembre 2026, et la cinquième, faite de crédits, n’est pas suivie ici.
 Précaution d’interprétation.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
-Le Sénat peut modifier chaque mesure avant la loi définitive.
-Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques ; état : Assemblée nationale, comptes rendus des séances du 19 octobre 2026 et du 4 novembre 2026 ; commission des finances, amendement II-CF2778 (art.
-84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances des 28 et 29 novembre 2026.
-Dernière évolution parlementaire intégrée : 29 novembre 2026.
+Montants du projet déposé, non recalculés sur le dernier texte.
+Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques pour les montants ; état : texte n° 283 (2026-2027) transmis au Sénat et comptes rendus intégraux du Sénat, séances du 28 novembre 2026, du 29 novembre 2026 et du 2 décembre 2026.
+Dernière évolution parlementaire intégrée : 16 décembre 2026.
 Télécharger en PNG
 SVG
 Citer cette page
-Lalut, Stéphane (2026). « Budget 2027 : que sait-on réellement pour votre commune ? » Données Assemblée nationale, Sénat, Haut Conseil des finances publiques, Légifrance et OFGL, relevé du 18 novembre 2026. https://stephane-lalut.com/budget-2027-votre-commune/
+Lalut, Stéphane (2026). « Budget 2027 : que sait-on réellement pour votre commune ? » Données Assemblée nationale, Sénat, Haut Conseil des finances publiques, Légifrance et OFGL, relevé du 16 décembre 2026. https://stephane-lalut.com/budget-2027-votre-commune/
 Copier la citation
 En trois phrases
 Le projet de loi de finances pour 2027 déposé prévoyait cinq principales mesures visant les collectivités, d’une somme arithmétique de 6,2 milliards d’euros, qui ne mesure pas un prélèvement net.
-Le 19 octobre 2026, l’Assemblée nationale avait supprimé la baisse du taux du FCTVA (art.
-35) et la contribution progressive à l’effort budgétaire (art.
-37), n’avait pas adopté l’écrêtement de la TVA affectée (art.
-36), puis elle a rejeté l’ensemble du texte le 4 novembre 2026 ; le Sénat examine depuis le 20 novembre 2026 le projet initial du Gouvernement.
-Aucun montant communal certain ne se déduit d’un projet : l’écart du DILICO que la page calcule suppose l’article 84 voté tel quel, et les autres montants viendront de la loi votée, puis des arrêtés et notifications.
+Le dernier texte, le texte considéré comme adopté par l’Assemblée nationale le 16 décembre 2026, conserve ou rétablit la contribution progressive, la baisse du taux du FCTVA, l’écrêtement de la TVA affectée et l’étalement des reversements du DILICO.
+Aucun montant communal certain ne s’en déduit : l’écart du DILICO que la page calcule suppose l’article 84 promulgué tel quel, et les autres montants viendront des arrêtés et notifications.
 Copier le résumé
 Les données
-Les montants des cinq mesures du projet déposé, l’état de chaque article au Parlement et la DGF votée par l’Assemblée nationale (vote tombé avec le texte), dans le jeu « collectivités locales et finances publiques » ; le même contenu existe en CSV, en format long, lisible dans un tableur.
+Les montants des cinq mesures du projet déposé, l’état de chaque mesure dans le dernier texte et la DGF votée par l’Assemblée nationale en première lecture (vote tombé avec le texte), dans le jeu « collectivités locales et finances publiques » ; le même contenu existe en CSV, en format long, lisible dans un tableur.
 Télécharger en JSON CSV
 Données et graphiques CC BY 4.0 — réutilisation libre, y compris commerciale, en citant la source.
 Texte soumis au droit d’auteur — citation courte libre, reproduction intégrale sur demande.
@@ -335,7 +306,7 @@ Les séries brutes appartiennent à leurs producteurs (Assemblée nationale, Sé
 Prolonger l’analyse
 Dette Publique : Qui paie vraiment ?
 La question n’est pas « combien ? » mais « qui paie ? » — et par quels canaux le coût se déplace.
-Cette page suit un texte en discussion ; le livre soutient que les finances locales deviennent, d’un budget à l’autre, un levier de l’ajustement national, et examine qui en supporte le coût au bout de la chaîne.
+Cette page suit un budget ; le livre soutient que les finances locales deviennent, d’un budget à l’autre, un levier de l’ajustement national, et examine qui en supporte le coût au bout de la chaîne.
 Journalistes, enseignants, chercheurs, responsables publics ou associatifs
 Exemplaire numérique de consultation offert, sans contrepartie, dans la limite du stock ; compte Amazon.fr requis.
 Votre exemplaire, disponible immédiatement →
@@ -349,72 +320,60 @@ LinkedIn
 X
 E-mail
 Copier le lien
-Cinq barres horizontales orange pleines, en milliards d'euros : les mesures du projet de loi de finances déposé qui visent les collectivités, contribution progressive, baisse du FCTVA, contributions de ministères, écrêtement de la TVA et étalement du DILICO ; sous chaque barre, l'état de l'article au Parlement.
-Projet de loi de finances pour 2027 : ce qu'il demande aux collectivités, dans le texte transmis au Sénat
+Cinq barres horizontales orange pleines, en milliards d'euros : les mesures du projet de loi de finances déposé qui visent les collectivités, contribution progressive, baisse du FCTVA, contributions de ministères, écrêtement de la TVA et étalement du DILICO ; sous chaque barre, l'état de la mesure dans le dernier texte.
+Projet de loi de finances pour 2027 : ce qu'il demandait aux collectivités, et ce qu'il en reste
 Couverture — Dette Publique : Qui paie vraiment ?
 Vue d'ensemble du dossier : les six questions et les prolongements
 État du projet de loi de finances au Parlement, d'après les comptes rendus officiels des séances
-Projet de loi de finances pour 2027 : ce qu'il demande aux collectivités
+Projet de loi de finances pour 2027 : ce qu'il demandait aux collectivités
 milliards d'euros, montants du projet déposé
-En orange : dans le texte transmis au
-Sénat
+En orange : montant prévu par le projet déposé
 2,5 Md€
 Contribution progressive (art.
-37)
-Sénat : adopté modifié le 28 novembre 2026 ; Assemblée : art.
-37 supprimé en séance le 19 octobre 2026
+37) dans le texte (art.
+87), sommes reversées en 2028 ; Sénat, première lecture : adopté modifié
 2,1 Md€
 FCTVA, taux abaissé (art.
-35)
-Sénat : supprimé le 28 novembre 2026 ;
-Assemblée : art.
-35 supprimé en séance le 19 octobre 2026
+35) dans le texte (art.
+35), exceptions élargies ; supprimé par le Sénat le 28 novembre 2026
 0,7 Md€
-Contributions de ministères texte transmis au Sénat ; Assemblée : seconde partie, non examinée
+Contributions de ministères crédits de la seconde partie, non suivis mission par mission
 0,6 Md€
 TVA affectée, écrêtement (art.
-36)
-Sénat : adopté dans une nouvelle rédaction le 28 novembre 2026 ;
-Assemblée : art.
-36 non adopté en séance le 19 octobre 2026
+36) dans le texte (art.
+36), pour 2027 seulement
 0,3 Md€
 DILICO, reversement étalé (art.
-84) texte transmis au Sénat, examen prévu le 2 décembre 2026 ; Assemblée : art.
-84 supprimé en commission le 28 octobre 2026
-Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques ; état : Assemblée nationale, comptes rendus des séances du 19 octobre 2026 et du 4 novembre 2026 ; commission des finances, amendement II-CF2778 (art.
-84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances des 28 et 29 novembre 2026.
-Dernière évolution parlementaire intégrée : 29 novembre 2026.
+84) dans le texte (art.
+84), calendrier du projet déposé ; supprimé par le Sénat le 2 décembre 2026
+Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques pour les montants ; état : texte n° 283 (2026-2027) transmis au Sénat et comptes rendus intégraux du Sénat, séances du 28 novembre 2026, du 29 novembre 2026 et du 2 décembre 2026.
+Dernière évolution parlementaire intégrée : 16 décembre 2026.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
-Le Sénat peut modifier chaque mesure avant la loi définitive.
+Montants du projet déposé, non recalculés sur le dernier texte.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
-Projet de loi de finances pour 2027 : ce qu'il demande aux collectivités, dans le texte transmis au Sénat
-dans le texte transmis au Sénat
+Projet de loi de finances pour 2027 : ce qu'il demandait aux collectivités, et ce qu'il en reste
+montant prévu par le projet déposé
 milliards d'euros, montants du projet déposé
 Contribution progressive (art.
 37)
-Sénat : adopté modifié le 28 novembre 2026 ; Assemblée : art.
-37 supprimé en séance le 19 octobre 2026
+dans le texte (art.
+87), sommes reversées en 2028 ; Sénat, première lecture : adopté modifié
 FCTVA, taux abaissé (art.
 35)
-Sénat : supprimé le 28 novembre 2026 ; Assemblée : art.
-35 supprimé en séance le 19 octobre 2026
+dans le texte (art.
+35), exceptions élargies ; supprimé par le Sénat le 28 novembre 2026
 Contributions de ministères
-texte transmis au Sénat ; Assemblée : seconde partie, non examinée
+crédits de la seconde partie, non suivis mission par mission
 TVA affectée, écrêtement (art.
 36)
-Sénat : adopté dans une nouvelle rédaction le 28 novembre 2026 ;
-Assemblée : art.
-36 non adopté en séance le 19 octobre 2026
+dans le texte (art.
+36), pour 2027 seulement
 DILICO, reversement étalé (art.
 84)
-texte transmis au Sénat, examen prévu le 2 décembre 2026 ;
-Assemblée : art.
-84 supprimé en commission le 28 octobre 2026
-Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques ; état : Assemblée nationale, comptes rendus des séances du 19 octobre 2026 et du 4 novembre 2026 ; commission des finances, amendement II-CF2778 (art.
-84), 28 octobre 2026 ; Sénat, ordre du jour et comptes rendus intégraux des séances des 28 et 29 novembre 2026.
-Dernière évolution parlementaire intégrée : 29 novembre 2026.
+dans le texte (art.
+84), calendrier du projet déposé ; supprimé par le Sénat le 2 décembre 2026
+Projet de loi de finances pour 2027 (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques pour les montants ; état : texte n° 283 (2026-2027) transmis au Sénat et comptes rendus intégraux du Sénat, séances du 28 novembre 2026, du 29 novembre 2026 et du 2 décembre 2026.
+Dernière évolution parlementaire intégrée : 16 décembre 2026.
 Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne mesure pas un prélèvement net.
-Le Sénat peut modifier chaque mesure avant la loi définitive.
+Montants du projet déposé, non recalculés sur le dernier texte.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/budget-2027-votre-commune/
-Par Stéphane Lalut, économiste et chercheur indépendant.
-Par Stéphane Lalut, économiste et essayiste.

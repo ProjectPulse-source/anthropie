@@ -1,5 +1,12 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-17 (suite) — Budget 2027 : les quatre pages décrivent le dernier texte (Assemblée, 16/12)
+
+- Sénat 9/12 (188 contre 123), commission mixte en désaccord, texte considéré comme adopté le 16/12 (49.3), rejeté par le Sénat,
+  lecture définitive engagée ; motions le 18/12. Registre, générateur (phase finale), pages FR et EN, fiche par commune, frise,
+  figure, cartes de partage. Veille : une frontière de lecture par chambre.
+- **Le 18/12 au soir** : étape `an_definitive_adoptee` au registre, frise, régénération (phrases déjà écrites), instantanés.
+
 ## 2026-12-17 — Veille du projet de loi de finances : échecs répétés corrigés (`plf-veille.yml`, `veille_plf.py`)
 
 - **Cause** : senat.fr injoignable depuis une partie des machines de GitHub (du 13 au 17/12 : 7 passages sur 8 chez AWS,
@@ -8,7 +15,6 @@
   ni fermé ; échec seulement si le Sénat n'est pas lu depuis 36 h ; six passages par jour au lieu de trois.
 - **Second défaut, silencieux** : frontière de lecture figée au 27/11 depuis le 30/11 (l'index du Sénat porte deux n° 31) ;
   elle passe au 08/12. Essais ajoutés, chacun vu échouer sans sa correction ; `check-all --ci` à 0.
-- **Reste, à la main** (`/suivi-plf-2027`) : les pages en sont au 2/12.
 
 ## 2026-12-15 (suite) — `/livres/` refondue en maquette A « La une » (FR et EN), décisions de l'auteur du 15/12
 

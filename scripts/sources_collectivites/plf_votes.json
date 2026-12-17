@@ -1,12 +1,12 @@
 {
  "_role": "Etat du projet de loi de finances au Parlement, article par article, pour la page collectivites. Chaque resultat est une citation VERBATIM du compte rendu officiel de la seance ; le compte rendu est archive hors depot (06_PROMOTION/RECHERCHE_VOTRE_COMMUNE_2026-10-22/_SOURCES, SHA256SUMS.txt) et chaque citation y a ete retrouvee par verifier_plf_votes.py le jour de l'ecriture. Une decision de commission (amendement adopte) entre dans `commission`, citee sur la page de l'amendement archivee : en premiere lecture, la seance discute le texte du Gouvernement (Constitution, art. 42), la decision de commission n'y vaut que si la seance la reprend. A completer a chaque etape (27/10-2/11, vote solennel du 3/11, Senat, CMP, loi promulguee) : une etape = une entree datee, jamais une ecrasee. 06/11/2026 : texte rejeté par l'Assemblée le 4/11 (`texte_rejete`) ; les entrées `articles` et `commission` restent comme historique, sans effet sur le texte transmis au Sénat ; calendrier du Sénat dans `senat` (ordre du jour archivé).",
  "edition": 2027,
- "etat_au": "2026-12-02",
- "etape_suivante": "examen par le Sénat, sous réserve de sa transmission, du texte initial du Gouvernement à partir du 20 novembre, de la mission « Relations avec les collectivités territoriales » et de l'article 84 le 2 décembre, puis vote sur l'ensemble le 9 décembre",
- "etape_suivante_en": "examination by the Senate, subject to its transmission, of the Government's initial bill from 20 November, of the “Relations with local authorities” mission and article 84 on 2 December, then vote on the whole bill on 9 December",
+ "etat_au": "2026-12-16",
+ "etape_suivante": "voir etapes (an_definitive_engagee) : phrases produites par update_dette_collectivites.py",
+ "etape_suivante_en": "see etapes (an_definitive_engagee): sentences produced by update_dette_collectivites.py",
  "etape_source": {
-  "seance": "SENAT-ODJ-2026-11-05",
-  "citation": "Mercredi 2 décembre 2026 À 10 h 30, l'après-midi, le soir et la nuit Sous réserve de sa transmission, projet de loi de finances pour 2027"
+  "seance": "AN-2026-12-16-2",
+  "citation": "elles seront, conformément à la décision prise par la conférence des présidents, examinées le vendredi 18 décembre."
  },
  "seances": {
   "AN-2026-10-19-1": {
@@ -158,6 +158,63 @@
    "format": "lignes",
    "texte": "comptes_rendus/SENAT-2026-12-02.txt",
    "sha256_texte": "1f38ce9c5c51178dfeb7c2b06ffba31a0af0a68e4eba2c3347193a5e9dd22942"
+  },
+  "SENAT-2026-12-09": {
+   "date": "2026-12-09",
+   "assemblee": "Sénat",
+   "seance": "séance du mercredi 9 décembre 2026 (n° 42), compte rendu intégral, version provisoire",
+   "numero": 42,
+   "version": "provisoire",
+   "url": "https://www.senat.fr/seances/s202612/s20261209/s20261209_mono.html",
+   "sha256_html": "9cd5224adba275913988e7eb6579af5968cbaf4fcbba71a712bd9f96c08cbe5a",
+   "format": "lignes",
+   "texte": "comptes_rendus/SENAT-2026-12-09.txt",
+   "sha256_texte": "ad2a45a6e88009df5b707c695cff711c055f5b7600d614c12c85ef2e55bd0eea"
+  },
+  "SENAT-DOSLEG-2026-12-17": {
+   "date": "2026-12-17",
+   "assemblee": "Sénat",
+   "seance": "dossier législatif du projet de loi de finances pour 2027, lu le jeudi 17 décembre 2026",
+   "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+   "sha256_html": "ab5befe5d8c9382450487f7d8f51f5e36b364dba468da2814b1cf35fdbf4d8ba",
+   "texte": "comptes_rendus/SENAT-DOSLEG-2026-12-17.txt",
+   "sha256_texte": "7aec61f8de2900853f666a7c7092daadc8dab51143b6921f572f8d6c64e07e8e"
+  },
+  "SENAT-TEXTE-283": {
+   "date": "2026-12-16",
+   "assemblee": "Assemblée nationale",
+   "seance": "texte n° 283 (2026-2027) transmis au Sénat le 16 décembre 2026 : projet de loi de finances pour 2027 considéré comme adopté par l'Assemblée nationale en nouvelle lecture (T.A. n° 410), extraits exacts, pastilles d'alinéa retirées (en-tête, articles 34 à 41, 53 et 83 à 87), version provisoire",
+   "url": "https://www.senat.fr/leg/pjl26-283.html",
+   "sha256_html": "ea0a7d5528e435cc12c92fb4fba73dfef0b8d853089313da21c137a62a2d0e90",
+   "texte": "comptes_rendus/SENAT-TEXTE-283.txt",
+   "sha256_texte": "36c03325f90d54ea05957a576837a2ebd4f8954c553cccd6f0e1bd9d96506fbe"
+  },
+  "SENAT-TA-40": {
+   "date": "2026-12-09",
+   "assemblee": "Sénat",
+   "seance": "texte n° 40 (2026-2027) adopté par le Sénat le 9 décembre 2026, extraits exacts, pastilles d'alinéa retirées (articles 34 à 40 et 83 à 87)",
+   "url": "https://www.senat.fr/leg/tas26-040.html",
+   "sha256_html": "f97a60c715e666ada6e73eff0c225f0560a1657753b41b253d9820d3aaf4d344",
+   "texte": "comptes_rendus/SENAT-TA-40.txt",
+   "sha256_texte": "d2ef7a3baf27adb1488535c4d786e01ea9b5c381abed77f675a163c9444fd146"
+  },
+  "AN-2026-12-16-2": {
+   "date": "2026-12-16",
+   "assemblee": "Assemblée nationale",
+   "seance": "deuxieme seance du mercredi 16 decembre 2026, version provisoire, extrait exact (point 3)",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2026-2027/deuxieme-seance-du-mercredi-16-decembre-2026",
+   "sha256_html": "867c5ed8b8f1d36d419dddbb6b0edb0f494cd54351265d0e1b1cc6bfcd76dc10",
+   "texte": "comptes_rendus/AN-2026-12-16-2.txt",
+   "sha256_texte": "8653b4dfbe94f057006cc2d52926cbdd54dadd4fccfd217b553dde79fb3920d2"
+  },
+  "SENAT-R-284": {
+   "date": "2026-12-16",
+   "assemblee": "Sénat",
+   "seance": "rapport n° 284 (2026-2027) de Mme Christine Lavarde, rapporteur général, fait au nom de la commission des finances, synthèse, extrait exact (III, B)",
+   "url": "https://www.senat.fr/rap/r26-284/r26-284-syn.pdf",
+   "sha256_html": "4abcdb21a9f5bd5f0bca2b77a83c933ae6ea932aa07f57a5e25a211bb8d2ea55",
+   "texte": "comptes_rendus/SENAT-R-284.txt",
+   "sha256_texte": "740857a6d32ed86785ec08cd97c3dedf8196b7d9447222b42e89e157d509bd2c"
   }
  },
  "articles": [
@@ -377,6 +434,39 @@
    "etape": "senat_premiere_partie_adoptee",
    "seance": "SENAT-2026-11-29",
    "citation": "Je mets aux voix, modifié, l’ensemble de la première partie du projet de loi de finances pour 2027. En application de l’article 59 du règlement, le scrutin public ordinaire est de droit. Il va y être procédé dans les conditions fixées par l’article 56 du règlement. Le scrutin est ouvert. (Le scrutin a lieu.) M. le président. Personne ne demande plus à voter ?… Le scrutin est clos. Voici, compte tenu de l’ensemble des délégations de vote accordées par les sénateurs aux groupes politiques et notifiées à la présidence, le résultat du scrutin n° 209 : Nombre de votants 345 Nombre de suffrages exprimés 313 Pour l’adoption 194 Contre 119 Le Sénat a adopté."
+  },
+  {
+   "etape": "senat_ensemble",
+   "seance": "SENAT-2026-12-09",
+   "citation": "résultat du scrutin n° 251 : Nombre de votants 343 Nombre de suffrages exprimés 311 Pour l’adoption 188 Contre 123 Le Sénat a adopté.",
+   "pour": "188",
+   "contre": "123"
+  },
+  {
+   "etape": "cmp_desaccord",
+   "seance": "SENAT-DOSLEG-2026-12-17",
+   "citation": "Commission mixte paritaire (désaccord)",
+   "date": "2026-12-09"
+  },
+  {
+   "etape": "an_nouvelle_lecture",
+   "seance": "SENAT-DOSLEG-2026-12-17",
+   "citation": "Texte n° 410 considéré comme adopté par l'Assemblée nationale en application de l'article 49, alinéa 3, de la Constitution le 16 décembre 2026",
+   "date": "2026-12-16"
+  },
+  {
+   "etape": "senat_nouvelle_lecture",
+   "seance": "SENAT-DOSLEG-2026-12-17",
+   "citation": "Texte n° 48 (2026-2027) rejeté par l'adoption d'une question préalable le 16 décembre 2026",
+   "date": "2026-12-16"
+  },
+  {
+   "etape": "an_definitive_engagee",
+   "seance": "AN-2026-12-16-2",
+   "date": "2026-12-16",
+   "motions": "2026-12-18",
+   "citation": "J’engage la responsabilité du gouvernement sur l’ensemble du projet de loi de finances pour 2027, en lecture définitive.",
+   "citation_motions": "elles seront, conformément à la décision prise par la conférence des présidents, examinées le vendredi 18 décembre."
   }
  ],
  "texte_rejete": {
@@ -521,5 +611,104 @@
    "citation": "Je mets aux voix les amendements identiques nos II-64 et II-229 rectifié. (Les amendements sont adoptés.)",
    "seance": "SENAT-2026-12-02"
   }
- ]
+ ],
+ "texte_courant": {
+  "_role": "Dernier texte voté ou considéré comme adopté (17/12/2026) : état de chaque article suivi, lu dans le texte lui-même ; statut = retabli | retabli_modifie | supprime | conserve | conserve_modifie (par rapport au projet déposé) ; chaque citation est retrouvée dans l'extrait archivé (verifier_plf_votes.py).",
+  "seance": "SENAT-TEXTE-283",
+  "date": "2026-12-16",
+  "articles": [
+   {
+    "article": 34,
+    "statut": "conserve",
+    "citations": [
+     "Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement 27 543 261 857"
+    ]
+   },
+   {
+    "article": 35,
+    "statut": "retabli_modifie",
+    "citations": [
+     "« 1° À 16,404 % pour les dépenses liées à la transition écologique, les dépenses d’aménagement du territoire concernant la voirie, certaines dépenses liées aux services départementaux d’incendie et de secours et certaines dépenses liées aux bâtiments scolaires imputées sur des comptes déterminés par un arrêté conjoint",
+     "« 3° À 11,404 % pour les autres dépenses. »"
+    ]
+   },
+   {
+    "article": 36,
+    "statut": "conserve_modifie",
+    "citations": [
+     "Article 36 I. – (Non modifié)"
+    ],
+    "seance_complement": "SENAT-TA-40",
+    "citations_complement": [
+     "I. – En 2027, le taux d’évolution annuelle du montant des fractions",
+     "est réduit du taux d’évolution des prix à la consommation des ménages, hors tabac, constaté au titre de l’année 2026. Le produit à verser ne peut toutefois, du seul fait de cette réduction, être inférieur à celui de l’année 2026."
+    ]
+   },
+   {
+    "article": 37,
+    "statut": "supprime",
+    "citations": [
+     "Article 37 (Supprimé)"
+    ]
+   },
+   {
+    "article": 40,
+    "statut": "supprime",
+    "citations": [
+     "Article 40 (Suppression conforme)"
+    ]
+   },
+   {
+    "article": 53,
+    "statut": "conserve",
+    "citations": [
+     "sous déduction d’une fraction de 1,9 % reversée au budget général de l’État"
+    ]
+   },
+   {
+    "article": 83,
+    "statut": "conserve_modifie",
+    "citations": [
+     "elle perçoit, à titre de garantie, pendant les deux années suivant sa dernière année d’éligibilité, une attribution égale respectivement à 75 % puis à 50 %"
+    ]
+   },
+   {
+    "article": 84,
+    "statut": "retabli",
+    "citations": [
+     "les deux tiers restants sont reversés, à compter de 2027 et jusqu’en 2031, à hauteur d’un cinquième par année. »",
+     "le mot : « trois » est remplacé par le mot : « cinq » et le mot : « tiers » est remplacé par le mot : « cinquième »."
+    ]
+   },
+   {
+    "article": 85,
+    "statut": "conserve_modifie",
+    "citations": [
+     "En 2027, ce montant est égal à 50 millions d’euros.",
+     "au nombre des communes rurales à habitat dispersé ou très dispersé"
+    ]
+   },
+   {
+    "article": 87,
+    "statut": "retabli_modifie",
+    "citations": [
+     "Il est institué, pour l’année 2027, une contribution progressive des collectivités territoriales et de leurs groupements à l’effort budgétaire.",
+     "3° Les communes dont le montant de la contribution est inférieur à 10 000 euros.",
+     "Le produit des contributions mentionnées aux II à IV du présent article est mis en réserve.",
+     "Le produit de la contribution mentionnée au II est reversé, l’année suivant sa mise en réserve, aux communes mentionnées au A du même II. Le reversement est réparti entre le fonds mentionné à l’article L. 2336-1 du code général des collectivités territoriales, pour 10 % de son montant, et, pour le solde, les communes contributrices au prorata de leur contribution.",
+     "1° Pour les communes du premier décile, à 0,5 % ;",
+     "à l’exception des communes des deux derniers centiles, pour lesquelles le taux est de 3 %."
+    ]
+   }
+  ],
+  "chiffrage": {
+   "seance": "SENAT-R-284",
+   "citations": [
+    "Le Gouvernement exige des collectivités territoriales un effort financier de 5,4 milliards d’euros",
+    "le Gouvernement portait la contribution des collectivités territoriales à 5,5 milliards d’euros",
+    "ce fonds diminuant toujours de 2,0 milliards d’euros",
+    "Un effort inacceptable demandé aux collectivités territoriales"
+   ]
+  }
+ }
 }

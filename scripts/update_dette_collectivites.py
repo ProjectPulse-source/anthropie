@@ -654,7 +654,7 @@ def plf_mesures() -> dict:
 
 
 PLF_VOTES = DON / "plf_votes.json"
-PLF_VOTES_SHA = "7518d4c8291c15656f157c11b3cf2b1965f562b19dfaca18fd4d22940d86f121"  # 19/11/2026 : commission des finances du Senat (12/11), etat au 19/11
+PLF_VOTES_SHA = "95446ce00f171bbcaf1a5935681f6d9ab853ce2f1a06b728ef7e247d6286ddc6"  # 19/11/2026 : commission des finances du Senat (12/11), etat au 19/11
 # Etat du projet au Parlement (22/10/2026, arbitrage de l'auteur, piece 1807_Communes.txt) : chaque resultat est une
 # citation verbatim du compte rendu officiel, retrouvee par sources_collectivites/verifier_plf_votes.py dans le compte
 # rendu archive (empreinte dans plf_votes.json). Mesure -> article qui la porte ; None = credits de seconde partie.
@@ -900,7 +900,10 @@ SEN_COURT = {"supprime": ("supprimé par le Sénat", "deleted by the Senate"), "
 # Étapes de la procédure que les pages savent dire (30/11/2026, relevé des tournures, G1-2) : toute autre arrête.
 ETAPES_PREVUES = {"premiere_partie_adoptee", "premiere_partie_rejetee", "texte_rejete_assemblee", "senat_calendrier",
                   "senat_article_84", "senat_premiere_partie_fin", "senat_mission_rct", "senat_commission_examen",
-                  "senat_commission_adoption", "senat_transmis", "senat_discussion", "senat_premiere_partie_adoptee"}
+                  "senat_commission_adoption", "senat_transmis", "senat_discussion", "senat_premiere_partie_adoptee",
+                  # 17/12/2026 : pages reprises pour la fin de la procédure (texte_final, textes_finaux).
+                  "senat_ensemble", "cmp_desaccord", "an_nouvelle_lecture", "senat_nouvelle_lecture", "an_definitive_engagee",
+                  "an_definitive_adoptee"}
 
 
 # Objet de la séance que chaque date du calendrier du Sénat doit ouvrir dans l'ordre du jour archivé (30/11/2026, G1-7 ;
@@ -990,7 +993,7 @@ def plf_votes(r: dict) -> dict:
     # l'ensemble, commission mixte paritaire, nouvelle lecture, adoption, promulgation), ou la fin de la procédure, arrête
     # la régénération jusqu'à ce que les pages soient reprises à la main. Témoin : --mutation=phase_inconnue.
     if MUTATION == "phase_inconnue":
-        v["etapes"] = v.get("etapes", []) + [dict(v["etapes"][-1], etape="senat_ensemble", citation="témoin")]
+        v["etapes"] = v.get("etapes", []) + [dict(v["etapes"][-1], etape="loi_promulguee", citation="témoin")]
     inconnues = sorted({e["etape"] for e in v.get("etapes", [])} - ETAPES_PREVUES)
     if inconnues or v.get("termine"):
         fail("registre des votes : phase non prévue par la page (%s) : reprendre Budget 2027 et collectivités à la main "
@@ -1020,6 +1023,7 @@ def plf_votes(r: dict) -> dict:
         if err:
             fail("registre des votes : calendrier du Sénat sans séance de cet objet dans l'ordre du jour archivé %s : %s"
                  % (cal["source"], " ; ".join(err)))
+    final = texte_final(v)
     an_arts = [a for a in v["articles"] if v["seances"][a["seance"]].get("assemblee") != "Sénat"]
     arts = {a["article"]: a for a in an_arts}
     cion = {c["article"]: c for c in v.get("commission", []) if c["statut"] == "suppression_adoptee"}
@@ -1092,6 +1096,8 @@ def plf_votes(r: dict) -> dict:
             att = senat_attendu(v)
             for k in ("etat", "etat_en", "etat_fig", "etat_fig_en", "statut_court", "statut_court_en"):
                 m[k] = senat_txt(m[k], att)
+        if final:
+            etat_final(m, final, es)
     hausse = re.search(r"de ([\d ]+) € à ([\d ]+) €", arts[34]["precision"])
     if not hausse:
         fail("registre des votes : montants de la DGF illisibles dans la precision de l'article 34")
@@ -1103,6 +1109,8 @@ def plf_votes(r: dict) -> dict:
         dgf_court = SEN_COURT[r34["statut"]]
     else:
         dgf_court = tuple(senat_txt(x, rejet and senat_attendu(v)) for x in STATUT_COURT["senat" if rejet else arts[34]["statut"]])
+    if final:
+        dgf_court = tuple(x % final["dans"][i] for i, x in enumerate(COURT_FINAL["dgf"]))
     supp_an = sorted(a["article"] for a in an_arts if a["statut"] in ("supprime", "non_adopte"))
     extra = {}
     if rejet:
@@ -1110,17 +1118,203 @@ def plf_votes(r: dict) -> dict:
         extra = {"plf_senat_attendu": senat_attendu(v), "plf_rejet": rejet["date"], "plf_rejet_contre": e_["contre"], "plf_rejet_pour": e_["pour"],
                  "plf_senat_debut": sen["debut"], "plf_senat_rct": sen["mission_rct"],
                  "plf_senat_amdt": sen["amendements_rct"], "plf_senat_vote": sen["vote_ensemble"],
-                 "plf_senat": es, "plf_senat_phase": es["phase"]}
+                 "plf_senat": es, "plf_senat_phase": "final" if final else es["phase"]}
+    if final:
+        extra["plf_final"] = final
     cs = commission_senat(v, r)
     return {**extra, **cs, "plf_votes": an_arts, "plf_vote_dates": dates, "plf_etat_au": v["etat_au"],
             "plf_statut_dgf": dgf_court[0], "plf_statut_dgf_en": dgf_court[1],
-            "plf_etape_suivante": v["etape_suivante"], "plf_etape_suivante_en": v["etape_suivante_en"],
+            "plf_etape_suivante": v["etape_suivante"] if not final else textes_finaux(final, "fr")["plf_etape_suivante"],
+            "plf_etape_suivante_en": v["etape_suivante_en"] if not final else textes_finaux(final, "en")["plf_etape_suivante"],
             "plf_dgf_an_m": (ap - av) / 1e6, "plf_dgf_an": ap / 1e9,
             "plf_commission": v.get("commission", []),
             # Mesures retirées du texte EN DISCUSSION : aucune après le rejet (le Sénat examine le texte initial ; son vote
             # sur un article se lit dans l'état de la mesure, la barre reste pleine) ; celles que l'Assemblée avait écartées
             # restent dans plf_supprimes_an (historique, gardes de prose).
             "plf_supprimes": [] if rejet else supp_an, "plf_supprimes_an": supp_an}
+
+
+# ------------------------------------------------------------------ fin de la procédure (17/12/2026)
+# Du 9 au 16/12/2026 : Sénat (adopté modifié), commission mixte paritaire (désaccord), Assemblée (considéré comme adopté,
+# Const., art. 49, al. 3), Sénat (rejet), puis lecture définitive engagée. La question n'est plus « qu'a voté chaque
+# chambre ? » mais « que contient le dernier texte ? » : l'état de chaque mesure se lit dans ce texte (registre,
+# `texte_courant`, citations retrouvées dans l'extrait archivé). Deux phases : « definitive » (responsabilité engagée, motions
+# à venir) et « adoptee » (étape `an_definitive_adoptee`) ; la promulgation arrête encore le générateur (ETAPES_PREVUES).
+STATUTS_FINAUX = {34: "conserve", 35: "retabli_modifie", 36: "conserve_modifie", 37: "supprime", 40: "supprime", 53: "conserve",
+                  83: "conserve_modifie", 84: "retabli", 85: "conserve_modifie", 87: "retabli_modifie"}
+
+
+def majuscule(x: str) -> str:
+    return x[:1].upper() + x[1:]
+
+
+def jour_mois(iso: str, L: int) -> str:
+    """« 9 décembre », « 9 December » : date sans année, dans une phrase qui l'a déjà donnée."""
+    x = date_en(date_fr(iso)) if L else date_fr(iso)
+    return x.rsplit("\u00a0" if "\u00a0" in x else " ", 1)[0]
+
+
+def texte_final(v: dict) -> dict | None:
+    """Dernier texte et fin de la procédure, lus au registre ; None avant la nouvelle lecture. Les phrases écrites plus bas
+    disent CES statuts : un texte qui en changerait un arrête la régénération."""
+    import re
+    et = {e["etape"]: e for e in v.get("etapes", [])}
+    if "an_nouvelle_lecture" not in et:
+        return None
+    suite = ["senat_ensemble", "cmp_desaccord", "an_nouvelle_lecture", "senat_nouvelle_lecture", "an_definitive_engagee"]
+    manque = [x for x in suite if x not in et]
+    tc = v.get("texte_courant")
+    if manque or not tc:
+        fail("registre des votes : fin de procédure incomplète (%s)" % (", ".join(manque) or "texte_courant absent"))
+    date = {x: et[x].get("date") or v["seances"][et[x]["seance"]]["date"] for x in et}
+    if [date[x] for x in suite] != sorted(date[x] for x in suite):
+        fail("registre des votes : étapes de la fin de procédure hors de l'ordre chronologique")
+    lus = {a["article"]: a for a in tc["articles"]}
+    ecarts = sorted(n for n, st in STATUTS_FINAUX.items() if lus.get(n, {}).get("statut") != st)
+    if ecarts or MUTATION == "texte_final":
+        fail("registre des votes : statut d'article que les phrases de la fin de procédure ne disent pas (art. %s)"
+             % (", ".join(map(str, ecarts)) or "témoin"))
+
+    def lire(cle, citations, motif):
+        t = texte_archive(v["seances"][cle])
+        for c in citations:
+            if c not in t:
+                fail("texte final : citation introuvable dans %s : %s" % (cle, c[:80]))
+        m = re.search(motif, " ".join(citations))
+        if not m:
+            fail("texte final : valeur introuvable dans les citations de %s (%s)" % (cle, motif))
+        return m.group(1)
+    for a in tc["articles"]:
+        lire(tc["seance"], a["citations"], r"(.)")
+        if a.get("citations_complement"):
+            lire(a["seance_complement"], a["citations_complement"], r"(.)")
+    c87, ch = lus[87]["citations"], tc["chiffrage"]
+    seuil = lire(tc["seance"], c87, r"est inférieur à ([\d ]+) euros")
+    adoptee = "an_definitive_adoptee" in et
+    return {"phase": "adoptee" if adoptee else "definitive", "dates": {x: date[x] for x in suite},
+            "motions": et["an_definitive_engagee"]["motions"], "adoptee": date.get("an_definitive_adoptee"),
+            "senat_pour": et["senat_ensemble"]["pour"], "senat_contre": et["senat_ensemble"]["contre"],
+            "rejet": v["texte_rejete"]["date"], "seuil": _entier(seuil),
+            "peq_pct": int(lire(tc["seance"], c87, r"pour (\d+) % de son montant")),
+            "effort": lire(ch["seance"], ch["citations"], r"effort financier de ([\d,]+) milliards"),
+            "effort_projet": lire(ch["seance"], ch["citations"], r"territoriales à ([\d,]+) milliards"),
+            "effort_fctva": lire(ch["seance"], ch["citations"], r"diminuant toujours de ([\d,]+) milliards"),
+            "dans": ("dans la loi votée", "in the act as passed") if adoptee else ("dans le texte", "in the bill"),
+            "articles": {str(n): a["statut"] for n, a in sorted(lus.items())}}
+
+
+# Statut court (tableau du service financier, fiche de commune) et ligne sous chaque barre : sans genre, pour toute mesure.
+COURT_FINAL = {"cpeb": ("%s, sommes reversées en 2028", "%s, sums repaid in 2028"),
+               "fctva": ("%s, exceptions élargies", "%s, with wider exceptions"),
+               "tva": ("%s, pour 2027 seulement", "%s, for 2027 only"),
+               "dilico": ("%s, calendrier du projet déposé", "%s, on the schedule as tabled"),
+               "ministeres": ("crédits non suivis mission par mission", "appropriations not tracked one by one"),
+               "dgf": ("%s, au montant du projet déposé", "%s, at the amount as tabled")}
+
+
+def etat_final(m: dict, f: dict, es: dict) -> None:
+    """État long, statut court et ligne de figure d'une mesure dans le dernier texte ; le vote du Sénat en rappel."""
+    cle, res = m["cle"], es["res"]
+    d = lambda n, L: (date_en(date_fr(res[str(n)]["date"])) if L else date_fr(res[str(n)]["date"]))  # noqa: E731
+    if (res["35"]["statut"], res["84"]["statut"], res["37"]["statut"]) != ("supprime", "supprime", "adopte_modifie"):
+        fail("texte final : les votes du Sénat rappelés par les phrases (art. 35, 37, 84) ne sont plus ceux du registre")
+    peq = f["peq_pct"]
+    if cle == "cpeb":
+        e = ("la contribution, article 37 du projet déposé, figure à l'article 87 ; les sommes prélevées en 2027 sont mises en "
+             "réserve et reversées en 2028, pour %d\u00a0%% aux contributeurs et pour %d\u00a0%% à la péréquation ; le Sénat l'avait "
+             "adoptée modifiée le %s" % (100 - peq, peq, d(37, 0)),
+             "the contribution, article 37 of the bill as tabled, is now in article 87; the sums levied in 2027 are placed in reserve "
+             "and repaid in 2028, %d%% to the contributors and %d%% to equalisation; the Senate had adopted it as amended on %s"
+             % (100 - peq, peq, d(37, 1)))
+        g = ("%s (art. 87), sommes reversées en 2028 ; Sénat, première lecture : adopté modifié" % f["dans"][0],
+             "%s (art. 87), sums repaid in 2028; Senate, first reading: adopted as amended" % f["dans"][1])
+    elif cle == "fctva":
+        e = ("l'article 35, que le Sénat avait supprimé le %s, est rétabli ; le taux de 16,404\u00a0%% est maintenu non seulement pour "
+             "la transition écologique et la voirie, mais aussi pour certaines dépenses liées aux services d'incendie et de "
+             "secours et aux bâtiments scolaires" % d(35, 0),
+             "article 35, which the Senate had deleted on %s, is reinstated; the 16.404%% rate is kept not only for ecological "
+             "transition and roads, but also for some spending on fire and rescue services and on school buildings" % d(35, 1))
+        g = ("%s (art. 35), exceptions élargies ; supprimé par le Sénat le %s" % (f["dans"][0], d(35, 0)),
+             "%s (art. 35), with wider exceptions; deleted by the Senate on %s" % (f["dans"][1], d(35, 1)))
+    elif cle == "tva":
+        e = ("l'article 36 limite l'écrêtement à 2027, comme l'avait voté le Sénat ; le projet déposé le prévoyait « à compter de 2027 »",
+             "article 36 limits the capping to 2027, as the Senate had voted; the bill as tabled provided for it “from 2027” onwards")
+        g = ("%s (art. 36), pour 2027 seulement" % f["dans"][0], "%s (art. 36), for 2027 only" % f["dans"][1])
+    elif cle == "dilico":
+        e = ("l'article 84, que le Sénat avait supprimé le %s, est rétabli avec le même calendrier que dans le projet déposé" % d(84, 0),
+             "article 84, which the Senate had deleted on %s, is reinstated with the same schedule as in the bill as tabled" % d(84, 1))
+        g = ("%s (art. 84), calendrier du projet déposé ; supprimé par le Sénat le %s" % (f["dans"][0], d(84, 0)),
+             "%s (art. 84), on the schedule as tabled; deleted by the Senate on %s" % (f["dans"][1], d(84, 1)))
+    else:
+        e = ("crédits de la seconde partie, que cette page ne suit pas mission par mission",
+             "second-part appropriations, which this page does not track mission by mission")
+        g = ("crédits de la seconde partie, non suivis mission par mission", "second-part appropriations, not tracked mission by mission")
+    m["etat"], m["etat_en"] = e
+    m["etat_fig"], m["etat_fig_en"] = g
+    m["statut_court"], m["statut_court_en"] = ((x % f["dans"][i]) if "%s" in x else x for i, x in enumerate(COURT_FINAL[cle]))
+
+
+def textes_finaux(f: dict, lang: str) -> dict:
+    """Jetons de la fin de procédure, FR ou EN : parcours du texte, ce qu'il contient, prochaine étape, chiffrage du Sénat."""
+    L, D = (1 if lang == "en" else 0), f["dates"]
+    an = lambda iso: date_en(date_fr(iso)) if L else date_fr(iso)  # noqa: E731
+    jm = lambda iso: jour_mois(iso, L)  # noqa: E731
+    adoptee, peq = f["phase"] == "adoptee", f["peq_pct"]
+    nombre = (lambda x: x.replace(",", ".")) if L else (lambda x: x)
+    t = {"plf_seuil_cpeb": lg.nombre(f["seuil"], 0, lang), "plf_reversement_pct": str(100 - peq), "plf_perequation_pct": str(peq)}
+    if L:
+        t["plf_texte_nom"] = ("the finance act finally adopted on %s" % an(f["adoptee"]) if adoptee else
+                              "the text deemed adopted by the National Assembly on %s" % an(D["an_nouvelle_lecture"]))
+        t["plf_parcours"] = ("the National Assembly rejected the bill on %s; the Senate adopted it with amendments on %s, by %s votes to %s; as "
+                             "the joint committee failed to agree, the Assembly was deemed to have adopted a new version on %s, without a "
+                             "vote, after the Government made it a matter of confidence (Constitution, article 49, paragraph 3); the Senate "
+                             "rejected that version the same day" % (an(f["rejet"]), jm(D["senat_ensemble"]), f["senat_pour"],
+                                                                       f["senat_contre"], jm(D["an_nouvelle_lecture"])))
+        t["plf_stade"] = ("The act was finally adopted on %s, without a vote, as no motion of no confidence was carried; it has not yet "
+                          "been promulgated." % an(f["adoptee"]) if adoptee else
+                          "The Government has again made it a matter of confidence, on final reading: this text will be adopted unless a "
+                          "motion of no confidence is carried on %s." % an(f["motions"]))
+        t["plf_etape_suivante"] = ("promulgation of the act, after the ruling of the Constitutional Council if the act is referred to it" if adoptee else
+                                   "in the National Assembly, debate on the motions of no confidence on %s; if none is carried, the bill is "
+                                   "finally adopted, without a vote; then come the ruling of the Constitutional Council, if the act is "
+                                   "referred to it, and promulgation" % an(f["motions"]))
+        t["plf_contenu"] = ("It contains the progressive contribution, the cut in the FCTVA rate, the capping of assigned VAT and the "
+                            "spreading of DILICO repayments, with three main changes from the bill as tabled: the sums levied as a "
+                            "contribution are repaid in 2028, %d%% of them to the contributors; the FCTVA rate is also kept for some spending on "
+                            "school buildings and fire and rescue services; the capping of VAT applies to 2027 only" % (100 - peq))
+        t["plf_effort"] = ("The Senate's general rapporteur for the budget puts at €%s billion, including €%s billion for the FCTVA cut, the effort, "
+                           "“unacceptable” in the report's words, that this latest text asks of local authorities; the bill as tabled asked for "
+                           "€%s billion." % (
+                               nombre(f["effort"]), nombre(f["effort_fctva"]), nombre(f["effort_projet"])))
+        t["plf_reponse_adoption"] = ("Yes, on final reading. " if adoptee else "Not yet, as of %s. " % an(D["an_definitive_engagee"])) + \
+            majuscule(t["plf_parcours"]) + ". " + t["plf_stade"]
+        return t
+    t["plf_texte_nom"] = ("la loi de finances définitivement adoptée le %s" % an(f["adoptee"]) if adoptee else
+                          "le texte considéré comme adopté par l'Assemblée nationale le %s" % an(D["an_nouvelle_lecture"]))
+    t["plf_parcours"] = ("l'Assemblée nationale a rejeté le projet le %s ; le Sénat l'a adopté avec des modifications le %s, par %s voix contre "
+                         "%s ; la commission mixte paritaire n'ayant pas abouti, une nouvelle version a été considérée comme adoptée par "
+                         "l'Assemblée le %s, sans vote, le Gouvernement ayant engagé sa responsabilité (Constitution, article 49, alinéa 3) ; "
+                         "le Sénat l'a rejetée le même jour" % (an(f["rejet"]), jm(D["senat_ensemble"]), f["senat_pour"], f["senat_contre"],
+                                                                jm(D["an_nouvelle_lecture"])))
+    t["plf_stade"] = ("La loi a été définitivement adoptée le %s, sans vote, aucune motion de censure n'ayant été adoptée ; elle n'est pas "
+                      "encore promulguée." % an(f["adoptee"]) if adoptee else
+                      "Le Gouvernement a de nouveau engagé sa responsabilité, en lecture définitive : ce texte sera adopté si aucune motion "
+                      "de censure ne l'est le %s." % an(f["motions"]))
+    t["plf_etape_suivante"] = ("la promulgation de la loi, après la décision du Conseil constitutionnel s'il est saisi" if adoptee else
+                               "à l'Assemblée nationale, discussion des motions de censure le %s ; si aucune n'est adoptée, le texte est "
+                               "définitivement adopté, sans vote ; viennent ensuite la décision du Conseil constitutionnel, s'il est saisi, et "
+                               "la promulgation" % an(f["motions"]))
+    t["plf_contenu"] = ("Il contient la contribution progressive, la baisse du taux du FCTVA, l'écrêtement de la TVA affectée et l'étalement des "
+                        "reversements du DILICO, avec trois changements principaux par rapport au projet déposé : les sommes prélevées au "
+                        "titre de la contribution sont reversées en 2028, pour %d\u00a0%% aux contributeurs ; le taux du FCTVA est maintenu aussi "
+                        "pour certaines dépenses de bâtiments scolaires et de services de secours ; l'écrêtement de la TVA ne vaut que pour "
+                        "2027" % (100 - peq))
+    t["plf_effort"] = ("Le rapporteur général du budget au Sénat chiffre à %s milliards d'euros, dont %s pour la baisse du FCTVA, l'effort, selon "
+                       "lui « inacceptable », que ce dernier texte demande aux collectivités ; le projet déposé en demandait %s." % (
+                           f["effort"], f["effort_fctva"], f["effort_projet"]))
+    t["plf_reponse_adoption"] = ("Oui, définitivement. " if adoptee else "Pas encore, au %s. " % an(D["an_definitive_engagee"])) + \
+        majuscule(t["plf_parcours"]) + ". " + t["plf_stade"]
+    return t
 
 
 # ------------------------------------------------------------------ phrases de l'etat au Senat (19/11/2026)
@@ -1466,7 +1660,7 @@ def coherence_senat(r: dict, aff: dict, lang: str) -> list[str]:
     condition « en seance » tant qu'aucun vote de seance n'est lu, et ne la dit plus ensuite (elle cite alors le vote et
     sa date) ; la phase « attendu » n'est jamais affichee apres la transmission lue."""
     es = r.get("plf_senat")
-    if not es:
+    if not es or r.get("plf_final"):  # fin de procédure : les pages ne portent plus les phrases de l'examen au Sénat
         return []
     L = lang == "en"
     cond = "applies only if the Senate adopts it in plenary" if L else "ne vaut que si le Sénat l'adopte en séance"
@@ -1519,6 +1713,7 @@ def temoin_coherence_senat() -> None:
     (aucun faux positif) ; la phrase d'avant le vote, laissee sur l'article 35, doit la faire mordre."""
     r = plf_mesures()
     r.update(plf_votes(r))
+    r.pop("plf_final", None)  # la garde porte sur les phrases de l'examen au Sénat, que le registre courant ne produit plus
     if not r.get("plf_senat"):
         fail("mutation senat_coherence : registre sans etat du Senat (texte non rejete ?)")
     s = senat_simule(r)
@@ -1936,8 +2131,8 @@ def calculer(J: Jeu) -> tuple[dict, list[dict]]:
         ("état du texte (même chapô) : « dont les deux plus importantes en montant » parmi elles",
          all(PLF_ARTICLE[m_["cle"]] in r["plf_supprimes_an"]
              for m_ in sorted(r["plf_mesures"], key=lambda x: -x["md"])[:2])),
-        ("état du texte (chapô, 06/11/2026) : « texte rejeté », « les cinq mesures sont dans le texte transmis au Sénat »",
-         bool(r.get("plf_rejet")) and r["plf_supprimes"] == [] and r.get("plf_rejet_pour") == 0),
+        ("état du texte : texte rejeté par l'Assemblée le 4/11 sans une voix pour ; les cinq mesures restent comptées dans la "
+         "figure du projet déposé", bool(r.get("plf_rejet")) and r["plf_supprimes"] == [] and r.get("plf_rejet_pour") == 0),
         ("projet de loi de finances : somme arithmétique des cinq montants = somme des lignes du tableau",
          abs(r["plf_somme"] - sum(m_["md"] for m_ in r["plf_mesures"])) < 1e-9 and len(r["plf_mesures"]) == 5),
         ("projet de loi de finances : la somme affichée égale la somme des montants affichés (arrondis au dixième)",
@@ -2100,7 +2295,9 @@ def affichage(r: dict, lang: str = "fr") -> dict:
         a[f"{k}_part_etat_pct"] = fr1(p["part_etat_pct"], 0)
         a[f"{k}_excedents"] = (LETTRES_ANGLAIS if lang == "en" else EN_LETTRES).get(p["excedents_2012_2019"], str(p["excedents_2012_2019"]))
     # Etat du texte au Senat (19/11/2026) : phrases produites a partir du registre, jamais ecrites dans les pages.
-    if r.get("plf_senat"):
+    if r.get("plf_final"):
+        a.update(textes_finaux(r["plf_final"], lang))
+    elif r.get("plf_senat"):
         a.update(textes_senat(r, lang))
     return a
 
@@ -2727,8 +2924,44 @@ PLF_TXT_REJET = {
 }
 
 
+# Fin de procédure (17/12/2026) : les barres restent celles du projet déposé ; la ligne sous chacune dit ce que le dernier
+# texte en a fait. Les montants ne sont pas recalculés, et la note le dit.
+PLF_TXT_FINAL = {
+    "fr": dict(PLF_TXT["fr"],
+               titre="Projet de loi de finances pour {ed} : ce qu'il demandait aux collectivités, et ce qu'il en reste",
+               titre_m="Projet de loi de finances pour {ed} : ce qu'il demandait aux collectivités",
+               leg_reste="montant prévu par le projet déposé", leg_m_reste="En orange : montant prévu par le projet déposé",
+               desc="Montants pour {ed} des cinq principales mesures du projet de loi de finances déposé visant les collectivités, en "
+                    "milliards d'euros : {liste}. Leur somme arithmétique, {somme}, ne mesure pas un prélèvement net. Sous chaque barre, "
+                    "l'état de la mesure : {etats}. Dernière évolution parlementaire intégrée : {etat}.",
+               src="Projet de loi de finances pour {ed} (n° 3210) et avis n° 2026-5 du Haut Conseil des finances publiques pour les "
+                   "montants ; état : texte n° 283 (2026-2027) transmis au Sénat et comptes rendus intégraux du Sénat{sen}. Dernière "
+                   "évolution parlementaire intégrée : {etat}.",
+               note="Somme arithmétique de montants hétérogènes, chacun évalué par rapport à la situation sans la mesure : elle ne "
+                    "mesure pas un prélèvement net. Montants du projet déposé, non recalculés sur le dernier texte.",
+               montre="Le projet déposé prévoyait cinq principales mesures visant les collectivités, dont la somme arithmétique "
+                      "atteignait {somme} milliards d'euros ; quatre d'entre elles figurent, modifiées ou non, dans {nom}, et la "
+                      "cinquième, faite de crédits, n'est pas suivie ici."),
+    "en": dict(PLF_TXT["en"],
+               titre="Draft budget bill for {ed}: what it asked of local authorities, and what is left of it",
+               titre_m="Draft budget bill for {ed}: what it asked of local authorities",
+               leg_reste="amount in the bill as tabled", leg_m_reste="In orange: amount in the bill as tabled",
+               desc="Amounts for {ed} of the five main measures of the draft budget bill as tabled aimed at local authorities, in "
+                    "billions of euros: {liste}. Their arithmetic sum, {somme}, does not measure a net levy. Under each bar, the status "
+                    "of the measure: {etats}. Latest parliamentary development included: {etat}.",
+               src="Draft budget bill for {ed} (no. 3210) and opinion no. 2026-5 of the High Council of Public Finance for the amounts; "
+                   "status: text no. 283 (2026-2027) sent to the Senate and full records of the Senate{sen}. Latest parliamentary "
+                   "development included: {etat}.",
+               note="Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it does not "
+                    "measure a net levy. Amounts of the bill as tabled, not recalculated on the latest text.",
+               montre="The bill as tabled provided for five main measures aimed at local authorities, whose arithmetic sum came to "
+                      "€{somme} billion; four of them are, amended or not, in {nom}, and the fifth, made up of appropriations, is not "
+                      "tracked here."),
+}
+
+
 def _plf_txt(r, lang):
-    T = (PLF_TXT_REJET if r.get("plf_rejet") else PLF_TXT)[lang]
+    T = (PLF_TXT_FINAL if r.get("plf_final") else PLF_TXT_REJET if r.get("plf_rejet") else PLF_TXT)[lang]
     return {k: senat_txt(x, bool(r.get("plf_senat_attendu"))) for k, x in T.items()}
 
 
@@ -2745,8 +2978,11 @@ def _plf_vals(r, A, lang):
     # 29 novembre 2026 » ; mois différents : « du 28 novembre 2026 et du 2 décembre 2026 ».
     sen = ((" and full records of the sittings %s" if L == "en" else " et comptes rendus intégraux des séances %s")
            % dates_seances(sea, L == "en")) if sea else ""
+    if r.get("plf_final"):
+        sen = (", sittings %s" if L == "en" else ", séances %s") % dates_seances(sea, L == "en")
     V = dict(ed=r["plf_edition"], somme=A["plf_somme"], vote=A["plf_vote_date"], etat=A["plf_etat_au"], sen=sen,
-             resume=A["plf_vote_resume"], liste=liste, rejet=A.get("plf_rejet_date", ""),
+             resume=A["plf_vote_resume"], liste=liste, rejet=A.get("plf_rejet_date", ""), nom=A.get("plf_texte_nom", ""),
+             etats=("; " if L == "en" else " ; ").join("%s, %s" % (x[1], x[5].replace(" ;", ",").replace(";", ",")) for x in lignes),
              # Décision de commission citée comme source de l'état qu'elle fonde (05/11/2026).
              cion="".join(("; finance committee, amendment %s (art. %d), %s" if L == "en" else
                            " ; commission des finances, amendement %s (art. %d), %s")
@@ -2953,6 +3189,10 @@ def csv_texte(r: dict) -> str:
                     m["source"] + " (projet depose ; %s)" % m["etat"]])
     w.writerow(["projet_loi_finances_dgf", "FR", r["plf_edition"], "%.3f" % r["plf_dgf"], "Md EUR",
                 "projet de loi de finances pour %d, article 34 (projet depose)" % r["plf_edition"]])
+    if r.get("plf_final"):
+        w.writerow(["effort_collectivites_texte_nouvelle_lecture", "FR", r["plf_edition"], r["plf_final"]["effort"].replace(",", ".") + "00", "Md EUR",
+                    "Senat, rapport n. 284 (2026-2027), commission des finances : effort demande aux collectivites par le texte considere "
+                    "comme adopte par l'Assemblee le %s" % r["plf_final"]["dates"]["an_nouvelle_lecture"]])
     r34 = ((r.get("plf_senat") or {}).get("res") or {}).get("34")
     w.writerow(["dgf_adoptee_assemblee_premiere_lecture", "FR", r["plf_edition"], "%.3f" % r["plf_dgf_an"], "Md EUR",
                 "Assemblee nationale, %s, article 34 amende (texte non definitif)" % r["plf_vote_dates"][-1]
@@ -3050,7 +3290,7 @@ def main() -> int:
         return 1
 
 
-MUTATIONS_REGISTRE = ("etat_lecture", "phase_inconnue", "an_apres_rejet", "calendrier")
+MUTATIONS_REGISTRE = ("etat_lecture", "phase_inconnue", "an_apres_rejet", "calendrier", "texte_final")
 
 
 def _main() -> int:

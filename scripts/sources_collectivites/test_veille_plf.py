@@ -301,9 +301,8 @@ def main():
     finally:
         urllib.request.urlopen, V.time.sleep = vraie, attente
     ok(lu == b"page" and http_relu == "1 appel(s)", "lire_url : panne passagere retentee, 404 jamais retente (%s)" % http_relu)
-    # 17/12/2026 : senat.fr injoignable de certaines machines de GitHub. L'Assemblee se lit seule, le Senat n'est pas appele,
-    # et la frontiere commune ne bouge pas, meme quand il n'est plus saisi (etape « senat_ensemble ») : sinon ses seances non
-    # lues passeraient derriere elle.
+    # 17/12/2026 : senat.fr injoignable de certaines machines de GitHub. L'Assemblee se lit seule, le Senat n'est pas appele ;
+    # chaque chambre a sa frontiere (constat n° 11) : celle du Senat ne bouge pas, meme quand il n'est plus saisi.
     demandees = []
     V.seances_listees = lambda page, ed: [("2026-12-15", "seance/temoin", 1)]
     V.lire_url = lambda url: (demandees.append(url), b"" if url == V.LISTE else ("Sommaire " + TETE + FIN).encode("utf-8"))[1]
@@ -314,8 +313,20 @@ def main():
         fait, tick = V.passer_tout(v, t, False, dt_.date(2026, 12, 16), senat=False)
     finally:
         V.seances_listees, V.lire_url = listees, reel
-    ok(not fait and v == avant and not tick and t == {"frontiere": "2026-11-27", "seances_lues": ["AN-2026-12-15-1"]}
+    ok(not fait and v == avant and not tick
+       and t == {"frontiere": "2026-11-27", "frontiere_an": "2026-12-15", "seances_lues": ["AN-2026-12-15-1"]}
        and not any("senat.fr" in u for u in demandees), "Senat injoignable : Assemblee lue seule, frontiere inchangee")
+    # Seance provisoire du 15/12 sautee, seance du 16/12 lue : la frontiere de l'Assemblee reste au 15, sinon la seance
+    # provisoire ne serait jamais relue.
+    V.seances_listees = lambda page, ed: [("2026-12-15", "seance/prov", 2), ("2026-12-16", "seance/def", 1)]
+    V.lire_url = lambda url: b"" if url == V.LISTE else (("version provisoire " if url.endswith("prov") else "") + TETE + FIN).encode("utf-8")
+    try:
+        t = {"frontiere": "2026-12-08", "frontiere_an": "2026-12-14", "seances_lues": []}
+        V.passer_an(copy.deepcopy(reg), t, False, [])
+    finally:
+        V.seances_listees, V.lire_url = listees, reel
+    ok(t["frontiere_an"] == "2026-12-15" and t["frontiere"] == "2026-12-08" and t["seances_lues"] == ["AN-2026-12-16-1"],
+       "AN : une seance provisoire retient la frontiere de l'Assemblee, celle du Senat ne bouge pas (%s)" % t)
     # joindre_senat : panne qui dure -> motif des deux adresses (l'IPv6 seule masquait l'expiration de l'IPv4) ; panne
     # passagere -> joignable au troisieme essai.
     appels, vraie, attente = [], V.socket.create_connection, V.time.sleep

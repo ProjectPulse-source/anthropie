@@ -693,7 +693,7 @@ def carte_collectivites() -> None:
            (URL_GREY, "Local debt: %s → %s%% of GDP (%s-%s)" % (E["dette_loc_deb"], E["dette_loc_fin"], E["an_dette_deb"], E["an_dette_fin"]))])
 
 
-def figure_plf_mini(d: ImageDraw.ImageDraw, mesures: list, retires: set, lang: str = "fr") -> None:
+def figure_plf_mini(d: ImageDraw.ImageDraw, mesures: list, retires: set, lang: str = "fr", note: str = "") -> None:
     """/budget-2027-votre-commune/ (22/10/2026) : la figure de la page, réduite — les cinq mesures du projet déposé en
     barres horizontales (orange), évidées quand l'article a été supprimé ou non adopté en séance."""
     x0, x1, top = 660, 1126, 110
@@ -709,7 +709,9 @@ def figure_plf_mini(d: ImageDraw.ImageDraw, mesures: list, retires: set, lang: s
         v = ("%.1f" % m["md"]) if lang == "en" else ("%.1f" % m["md"]).replace(".", ",")
         d.text((x0 + w + 12, y + 2), v, font=font("inter", 22, 600), fill=(10, 10, 14))
     en = lang == "en"
-    if retires:
+    if note:  # 17/12/2026, fin de procédure : les barres restent celles du projet déposé
+        d.text((x0, top + 5 * pas + 8), note, font=font("inter", 17, 400), fill=URL_GREY)
+    elif retires:
         d.text((x0, top + 5 * pas + 8), "€ billion, bill as tabled; hollow: deleted" if en
                else "Md€, projet déposé ; évidé : supprimé", font=font("inter", 17, 400), fill=URL_GREY)
         d.text((x0, top + 5 * pas + 30), "or not adopted in plenary" if en
@@ -743,6 +745,30 @@ def carte_plf_communes() -> None:
     # 19/11/2026 : « examine » seulement quand la veille a lu l'ouverture de la discussion au Senat (phase « discussion »
     # du registre) ; transmis mais pas encore en seance, il « doit examiner ».
     examine = c.get("plf_senat_phase") == "discussion"
+    if c.get("plf_final"):
+        # 17/12/2026 : dernier texte, considéré comme adopté ; garde de l'accroche « l'effort rétabli ».
+        f_ = c["plf_final"]
+        if [f_["articles"][n] for n in ("35", "84", "87")] != ["retabli_modifie", "retabli", "retabli_modifie"]:
+            fail("carte budget 2027 : « l'effort rétabli » n'est plus vrai dans les données")
+        jour = lambda iso, en=False: ("%d December" if en else "%d décembre") % int(iso[8:])  # noqa: E731
+        nl = f_["dates"]["an_nouvelle_lecture"]
+        carte("og-budget-2027-commune.jpg",
+              ["Budget 2027 :", "l'effort rétabli"],
+              "Contribution reversée en 2028, FCTVA réduit hors exceptions, DILICO étalé : ce que contient le dernier texte.",
+              "PLF %s · dernière évolution intégrée : %s" % (A["plf_edition"], A["plf_etat_au"]),
+              "stephane-lalut.com/budget-2027-votre-commune/",
+              lambda d: figure_plf_mini(d, c["plf_mesures"], retires, note="Md€, montants du projet déposé"),
+              [(C2, "Projet déposé : %s Md€ (somme arithmétique)" % A["plf_somme"]),
+               (URL_GREY, "Dernier texte : considéré comme adopté le %s" % jour(nl))])
+        carte("og-budget-2027-commune-en.jpg",
+              ["Budget 2027:", "the effort is back"],
+              "Contribution repaid in 2028, lower FCTVA rate, DILICO spread out: what the latest text contains.",
+              "Draft budget bill %s · latest development included: %s" % (E["plf_edition"], E["plf_etat_au"]),
+              "stephane-lalut.com/en/2027-budget-your-municipality/",
+              lambda d: figure_plf_mini(d, c["plf_mesures"], retires, "en", note="€ billion, amounts in the bill as tabled"),
+              [(C2, "Bill as tabled: €%s bn (arithmetic sum)" % E["plf_somme"]),
+               (URL_GREY, "Latest text: deemed adopted on %s" % jour(nl, True))])
+        return
     if c.get("plf_rejet"):
         # 06/11/2026 : texte rejeté par l'Assemblée ; garde de l'accroche « les cinq mesures reviennent au Sénat ».
         if retires or len(c["plf_mesures"]) != 5 or c.get("plf_rejet_pour") != 0:

@@ -1,80 +1,76 @@
-# relu le 2026-12-02 ; texte servi de /en/2027-budget-your-municipality/ ; empreinte 0bd452d486bd9cdc (421 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /en/2027-budget-your-municipality/ ; empreinte 32212d2bb813a45f (383 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Budget 2027: what do we actually know for your municipality?
-On 4 November 2026, the National Assembly rejected the draft budget bill for 2027 (0 votes for, 458 against, on its first part as it had amended it): since 20 November 2026, the Senate has been examining the Government’s initial bill, which contains the five main measures it aimed at local authorities.
-On 19 October 2026, the Assembly had set aside three of the five measures, including the two largest by amount: it had deleted the cut in the FCTVA rate (art.
-35) and the progressive contribution to the budgetary effort (art.
-37), had not adopted the capping of assigned VAT (art.
-36); those votes ceased to have effect when the bill was rejected.
-So the municipality may be affected by the progressive contribution, the FCTVA cut, the capping of assigned VAT if it receives a share, the spreading of DILICO repayments, on the Senate’s agenda for 2 December 2026, and the distribution of the DGF.
-It can check its 2024 accounts, its FCTVA and its sums placed in reserve now; its amounts for 2027 will come from the act as passed, then from notifications.
-Page updated 2 December 2026
+By Stéphane Lalut, economist and essayist.
+The latest text of the 2027 budget, the text deemed adopted by the National Assembly on 16 December 2026, restores most of what the initial bill asked of local authorities and the Senate had reduced.
+It contains the progressive contribution, the cut in the FCTVA rate, the capping of assigned VAT and the spreading of DILICO repayments, with three main changes from the bill as tabled: the sums levied as a contribution are repaid in 2028, 90% of them to the contributors; the FCTVA rate is also kept for some spending on school buildings and fire and rescue services; the capping of VAT applies to 2027 only.
+The Government has again made it a matter of confidence, on final reading: this text will be adopted unless a motion of no confidence is carried on 18 December 2026.
+A municipality can already check its 2024 accounts, its FCTVA and its sums placed in reserve; its amounts for 2027 will come from the act once promulgated, then from orders and notifications.
+Page updated 17 December 2026
 Public debt dossier
-Source · draft budget bill 2027, latest parliamentary development included: 29 November 2026
+Source · draft budget bill 2027, latest parliamentary development included: 16 December 2026
 ↓ Charts, data and citations to reuseReuse this page
 The essentials for your municipality
-Draft budget bill for 2027, as of the latest parliamentary development included (29 November 2026): no measure is settled, and none has been set aside for good.
-This page is revised whenever an official record of proceedings confirms a parliamentary development affecting these measures; the other stages of the procedure are added by hand.
-What did the National Assembly decide?
-It rejected the bill on 4 November 2026: its first part, as it had amended it, received 0 votes for and 458 against, which carries the whole bill with it.
-Earlier, on 19 October 2026, it had deleted the cut in the FCTVA rate (art.
-35) and the progressive contribution to the budgetary effort (art.
-37), had not adopted the capping of assigned VAT (art.
-36), and had raised the national DGF for 2027 to €27.9 billion; those votes ceased to have effect when the bill was rejected.
-Since 20 November 2026, the Senate has been examining the Government’s initial bill.
-Which measures could still affect my municipality in 2027?
-All those in the initial bill, which the Senate has been examining since 20 November 2026: in the first part, the progressive contribution, the FCTVA rate cut and the capping of assigned VAT; in the second part, with the “Relations with local authorities” mission and its articles (Senate agenda for 2 December 2026), the spreading of the repayment of the sums placed in reserve in 2025 (DILICO; the 2026 one targets only inter-municipal bodies, departments and regions), the distribution of the DGF and a new grant for low-density rural municipalities.
-The final act may still amend or remove them.
+This page describes the text deemed adopted by the National Assembly on 16 December 2026.
+The Government has again made it a matter of confidence, on final reading: this text will be adopted unless a motion of no confidence is carried on 18 December 2026.
+The page is revised at each stage of the procedure.
+Has the 2027 budget been adopted?
+Not yet, as of 16 December 2026.
+The National Assembly rejected the bill on 4 November 2026; the Senate adopted it with amendments on 9 December, by 188 votes to 123; as the joint committee failed to agree, the Assembly was deemed to have adopted a new version on 16 December, without a vote, after the Government made it a matter of confidence (Constitution, article 49, paragraph 3); the Senate rejected that version the same day.
+The Government has again made it a matter of confidence, on final reading: this text will be adopted unless a motion of no confidence is carried on 18 December 2026.
+Which measures of the 2027 budget affect my municipality?
+In the latest text: the progressive contribution (article 87), levied in 2027 and repaid in 2028, unless exempt; the cut in the FCTVA rate (article 35), outside the exceptions; the spreading to 2031 of the repayment of the sums placed in reserve in 2025 (DILICO, article 84; the 2026 one targets only inter-municipal bodies, departments and regions); the capping, for 2027, of assigned VAT if the municipality receives a share (article 36); the distribution of the DGF (article 83).
+There is also a grant for rural municipalities with dispersed housing (article 85).
 Which figures can my municipality check now?
-Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that would serve as the base of the progressive contribution if it were adopted.
+Its own accounts, not amounts for 2027: the sums it placed in reserve under DILICO in 2025, notified by order (municipalities do not contribute in 2026); the FCTVA it receives and the year of spending it relates to; its 2024 real operating revenue, the year that serves as the base of the progressive contribution.
 When will my municipality know its amounts for 2027?
-After the budget act is finally passed: the prefect then communicates the amount of each DGF grant, and new measures go through their orders or decrees.
-Next step, as of the latest parliamentary development included (29 November 2026): in the Senate, examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026.
+Once the budget act is promulgated: the prefect then communicates the amount of each DGF grant, and new measures go through their orders or decrees.
+Next step, as of the latest parliamentary development included (16 December 2026): in the National Assembly, debate on the motions of no confidence on 18 December 2026; if none is carried, the bill is finally adopted, without a vote; then come the ruling of the Constitutional Council, if the act is referred to it, and promulgation.
 What finance departments should note, check and do
 Progressive contribution (art.
-37)
-adopted as amended by the Senate
+87)
+in the bill, sums repaid in 2028
 What to note
-A monthly levy on tax revenue, were the measure adopted
+A levy on tax revenue, monthly once notified in 2027, most of it repaid in 2028
 What can be checked now
-The 2024 accounts of the municipality and of its inter-municipal body; any exemption (urban and rural solidarity grant rankings)
-For the 2027 budget → Do not enter it as a certain charge; keep it as a conditional scenario.
+The 2024 accounts of the municipality and of its inter-municipal body; any exemption (urban and rural solidarity grant rankings, €10,000 threshold)
+For the 2027 budget → Build a cash-flow scenario, with a levy in 2027 and a repayment in 2028; enter an amount only once the order is published.
 FCTVA (art.
 35)
-deleted by the Senate
+in the bill, with wider exceptions
 What to note
-The proposed cut may hit investment already carried out
+A lower rate on payments made in 2027, hence often on investment already carried out
 What can be checked now
-The year of spending the payment relates to, and the share of ecological transition and road spending
-For the 2027 budget → Enter the payment at the current rate; the cut, as a conditional scenario.
+The year of spending the payment relates to, and the share of ecological transition, roads, school buildings and rescue services
+For the 2027 budget → Compute the payment at both rates; use the lower one, outside the exceptions, if the act is promulgated as it stands.
 DGF (art.
 34)
-adopted as amended by the Senate
+in the bill, at the amount as tabled
 What to note
-A larger national envelope in the bill as tabled, with no guaranteed rise for each municipality
+A larger national envelope, with no guaranteed rise for each municipality
 What can be checked now
 The make-up of the municipality’s DGF: lump-sum grant, equalisation grants
 For the 2027 budget → Do not read the national rise as guaranteed revenue for the municipality.
 DILICO (art.
 84)
-initial text, before the Senate
+in the bill, on the schedule as tabled
 What to note
-Repayments that would be spread to 2031 under the bill as tabled, their total unchanged; municipalities are concerned only by the 2025 one
+Repayments spread to 2031, their total unchanged; municipalities are concerned only by the 2025 one
 What can be checked now
 The amount the municipality placed in reserve in 2025, notified by order; for 2026, that of its inter-municipal body
-For the 2027 budget → Prepare the repayment schedule for the 2025 DILICO, under current law and under the bill.
+For the 2027 budget → Prepare the repayment schedule under current law and under article 84; use the second if the act is promulgated as it stands.
 Assigned VAT (art.
 36)
-rewritten by the Senate
+in the bill, for 2027 only
 What to note
-A proposed cap, with effects that differ by recipient
+A cap limited to 2027, with effects that differ by recipient
 What can be checked now
 A share of VAT received by the municipality, or by its inter-municipal body
-For the 2027 budget → Enter the share under the current rules; the capping, as a conditional scenario.
-Next step, as of the latest parliamentary development included (29 November 2026): in the Senate, examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026.
-Each row is developed measure by measure, with what it would be misleading to quantify at this stage.
+For the 2027 budget → Enter the share with caution: its 2027 growth would be reduced by 2026 inflation.
+Next step, as of the latest parliamentary development included (16 December 2026): in the National Assembly, debate on the motions of no confidence on 18 December 2026; if none is carried, the bill is finally adopted, without a vote; then come the ruling of the Constitutional Council, if the act is referred to it, and promulgation.
+Each row is developed measure by measure, with what it would be misleading to quantify.
 2027 budget: what could change for your municipality
-The municipality’s official figures and the provisional status of each measure as of the latest parliamentary development included (29 November 2026).
+The municipality’s official figures and the status of each measure as of the latest parliamentary development included (16 December 2026).
 A sheet to help prepare the 2027 budget and, where applicable, the budget policy debate.
 Your municipality: name, department or INSEE code
 See the sheet
@@ -83,22 +79,17 @@ All figures are in the full CSV file.
 For each municipality, the sheet opens with an answer: the most informative fact that the data establish for it.
 That is the effect of deferring DILICO repayments when it contributed in 2025, the share of the general operating grant in its revenue when it clearly exceeds that of municipalities of the same size, or what the published data allow us to say about its exemption from the progressive contribution.
 Then come the main measures of the bill, with their status in Parliament, the municipality’s financial position set against municipalities of the same size, and finally the calculation and the sources, each linked to its official document.
-The only amounts for 2027 are the DILICO repayments under current law and under the bill, whose gap assumes article 84 is adopted as it stands: anything not published shows as “not available”, never zero, and the municipality is never confused with its inter-municipal body.
+The only amounts for 2027 are the DILICO repayments under current law and under article 84, whose gap assumes that article is promulgated as it stands: anything not published shows as “not available”, never zero, and the municipality is never confused with its inter-municipal body.
 What did the bill as tabled provide for, and where does it stand in Parliament?
-The five main measures of the draft budget bill as tabled aimed at local authorities, all in the initial bill the Senate is examining.
-Amounts in the bill as tabled, the initial bill the Senate is examining: they describe the initial framing of the debate, not the act that will be passed; their arithmetic sum does not measure a net levy.
+The five main measures of the draft budget bill as tabled aimed at local authorities and, under each bar, what the latest text has done with them.
+The amounts are those of the bill as tabled, the initial framing of the debate, not those of the act; their arithmetic sum does not measure a net levy.
 The result in one sentence.
-The draft budget bill for 2027 as tabled provided for five main measures aimed at local authorities, with an arithmetic sum of €6.2 billion, which does not measure a net levy; on 19 October 2026, the National Assembly had deleted the cut in the FCTVA rate (art.
-35) and the progressive contribution to the budgetary effort (art.
-37), had not adopted the capping of assigned VAT (art.
-36), then it rejected the whole bill on 4 November 2026: the Senate, examining the initial bill, adopted with amendments the article that carried the progressive contribution to the budgetary effort (art.
-37), deleted the cut in the FCTVA rate (art.
-35) and adopted a new wording of the article that carried the capping of assigned VAT (art.
-36).
+The bill as tabled provided for five main measures aimed at local authorities, with an arithmetic sum of €6.2 billion, which does not measure a net levy; the Assembly, then the Senate, had set aside or reduced the two largest, and the text deemed adopted by the National Assembly on 16 December 2026 restores both, the contribution now being repaid in 2028, 90% of it to those who paid it.
 DownloadCiteData
 That sum described the bill as tabled; it did not measure a net levy, and the page on local authorities explains why it coexisted with a projected rise in local resources.
-As the second part cannot be debated before the first is adopted (Organic Law on Finance Acts, article 42), rejecting the first part carries the whole bill with it: the Assembly’s votes on the articles fall with it, and the Senate has been examining the Government’s initial bill since 20 November 2026.
-When the debate opened on 19 October, the Minister for Regional Planning and Decentralisation, Françoise Gatel, put the contribution of local authorities provided for by the bill at €5.5 billion, without saying which measures make it up or how much each contributes, so it cannot be compared measure by measure with the sum of the five measures.
+The text has since changed several times: the National Assembly rejected the bill on 4 November 2026; the Senate adopted it with amendments on 9 December, by 188 votes to 123; as the joint committee failed to agree, the Assembly was deemed to have adopted a new version on 16 December, without a vote, after the Government made it a matter of confidence (Constitution, article 49, paragraph 3); the Senate rejected that version the same day.
+The Senate’s general rapporteur for the budget puts at €5.4 billion, including €2.0 billion for the FCTVA cut, the effort, “unacceptable” in the report’s words, that this latest text asks of local authorities; the bill as tabled asked for €5.5 billion.
+When the debate opened, on 19 October, the Minister for Regional Planning and Decentralisation, Françoise Gatel, gave the same total of €5.5 billion for the bill, without saying which measures make it up or how much each contributes: none of these totals can be compared, measure by measure, with the sum of the five measures.
 The detail of the five measures of the bill as tabled: text, nature, amount
 Measure in the 2027 draft budget bill as tabled
 Text
@@ -109,99 +100,87 @@ Progressive contribution to the budgetary effort, levied on tax advances
 article 37
 levy on tax advances, introduced for 2027
 2.5
-art.
-37 adopted as amended by the Senate on 28 November 2026; in the Assembly, art.
-37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026
+the contribution, article 37 of the bill as tabled, is now in article 87; the sums levied in 2027 are placed in reserve and repaid in 2028, 90% to the contributors and 10% to equalisation; the Senate had adopted it as amended on 28 November 2026
 VAT compensation fund: rate cut by 5 percentage points, except green spending and roads
 articles 35 and 41
 cut in a central government grant tied to eligible investment spending
 2.1
-art.
-35 deleted by the Senate on 28 November 2026; in the Assembly, art.
-35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026
+article 35, which the Senate had deleted on 28 November 2026, is reinstated; the 16.404% rate is kept not only for ecological transition and roads, but also for some spending on fire and rescue services and on school buildings
 Assigned VAT, excluding regions: annual increase reduced by inflation
 article 36
 capping of the growth of assigned VAT, excluding regions
 0.6
-art.
-36 adopted in a new wording by the Senate on 28 November 2026; in the Assembly, art.
-36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026
+article 36 limits the capping to 2027, as the Senate had voted; the bill as tabled provided for it “from 2027” onwards
 Contributions of certain ministries to local authorities
 appropriations under State budget missions
 cut in contributions from certain ministries
 0.7
-in the bill sent to the Senate; second part, which the Assembly did not examine before rejecting the whole bill on 4 November 2026
+second-part appropriations, which this page does not track mission by mission
 Sums placed in reserve in 2025 and 2026 (DILICO): repayment spread until 2031
 article 84
 repayment spread out; total amount returned unchanged
 0.3
-in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art.
-84 deleted in committee on 28 October 2026, before the whole bill was rejected on 4 November 2026
+article 84, which the Senate had deleted on 2 December 2026, is reinstated with the same schedule as in the bill as tabled
 Amounts for 2027, as provided for in the bill as tabled (initial framing of the debate).
-Last column, as of the latest parliamentary development included (29 November 2026): status of the measure in the Senate, then its fate in the National Assembly, from the records of the sittings (of the committee, for article 84 in the Assembly); a deleted provision may be reinstated before the final act.
+Last column, as of the latest parliamentary development included (16 December 2026): state of the measure in the latest text voted or deemed adopted, whose amounts have not been recalculated.
 Sources: draft budget bill (explanatory memoranda) for the first two rows; opinion of the High Council of Public Finance for the next three, which the text of the bill does not quantify.
 Measure by measure
-The progressive contribution to the budgetary effort (article 37)
-What the bill provided for.
-A contribution of €2.5 billion for 2027, owed according to the explanatory memorandum by 40% of municipalities and by inter-municipal bodies, at a rate of 0.5% to 3% of 2024 real operating revenue, after deductions, and deducted every month from the monthly tax advances: a cash effect from notification onwards.
-A support fund of €50 million was planned for contributing municipalities in difficulty (article 87); the bill as tabled still refers to an “article X” there: an unfinished reference, and a fund that depends on the fate of the contribution.
-Where the text stands, as of the latest parliamentary development included (29 November 2026): art.
-37 adopted as amended by the Senate on 28 November 2026; in the Assembly, art.
-37 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026.
-Were it adopted, each authority’s amount would be set by an order published in the Journal officiel.
-In plenary, on 28 November 2026, the Senate adopted this article as amended; its finance committee’s amendment (no.
-I-48) was adopted after being amended.
+The progressive contribution to the budgetary effort (article 87)
+What the text provides for.
+A contribution for 2027, at a rate of 0.5% to 3% of 2024 real operating revenue, after deductions, taken every month from the monthly tax advances: a cash effect from notification onwards.
+The bill as tabled, which placed it in article 37, expected €2.5 billion from it, levied it on 40% of municipalities and did not provide for its repayment.
+The latest text places it in reserve and repays it in 2028: 90% to the contributors, in proportion to their contribution, and 10% to the inter-municipal equalisation fund.
+A municipality whose contribution would be under €10,000 does not pay; the threshold was €5,000.
+A support fund is planned for contributing municipalities and inter-municipal bodies whose financial position worsened markedly in 2026.
+Where the text stands, as of the latest parliamentary development included (16 December 2026): the contribution, article 37 of the bill as tabled, is now in article 87; the sums levied in 2027 are placed in reserve and repaid in 2028, 90% to the contributors and 10% to equalisation; the Senate had adopted it as amended on 28 November 2026.
+Each authority’s amount is to be set by an order published in the Journal officiel.
 What it means for a municipality.
-Nothing is owed as the text stands.
-The municipality and its inter-municipal body were targeted by two separate contributions; what the body’s contribution would put on its members would depend on their financial relations, which the text does not settle.
+An advance for the most part, and a cost for the share that goes to equalisation, if the repayment takes place as planned.
+That timetable is not set in stone: in article 84, the same text spreads to 2031 the repayment of the sums placed in reserve in 2025 and 2026, which the budget acts of those two years had set over three years.
+The municipality and its inter-municipal body are targeted by two separate contributions; what the body’s contribution would put on its members depends on their financial relations, which the text does not settle.
 What finance departments can check now.
-The real operating revenue of the 2024 main budget, the year that would have served as the base, bearing in mind that the base provided for in the bill deducts revenue reductions, exceptional revenue and staff made available to the inter-municipal body and invoiced; the municipality’s rankings for the urban solidarity grant and the targeted share of the rural solidarity grant, which opened an exemption.
+The real operating revenue of the 2024 main budget, the year that serves as the base, bearing in mind that the text deducts revenue reductions, exceptional revenue and staff made available to the inter-municipal body and invoiced; the municipality’s rankings for the urban solidarity grant and the targeted share of the rural solidarity grant, which open an exemption.
 What it would be misleading to quantify.
 An amount: the rate depends on the municipality’s rank among all the others.
-Associations of elected officials and consultancies have simulated it on the initial text; those simulations describe the initial article, not the one Parliament will retain.
+Associations of elected officials and consultancies have simulated it on the initial text; those simulations ignore the new threshold and the repayment.
 The associations that publish them contest the scheme; France urbaine asks for a different distribution and a smaller overall effort.
 Between 0.5% and 3% of the adjusted base is a static comparison, not a forecast.
 For the 2027 budget.
-Do not enter the contribution as a certain charge; keep it as a conditional scenario, computed on the adjusted 2024 base, to be reactivated if the article were adopted.
-Ranking, rates, base and exemptions provided for by article 37
+Build a cash-flow scenario on the adjusted 2024 base, with a levy in 2027 and a repayment in 2028; enter an amount only once the order is published.
+Ranking, rates, base and exemptions provided for by article 87
 Municipalities are ranked on an index that weights their financial potential per inhabitant at 75% and income per inhabitant at 25%, each relative to the average.
 The rate runs from 0.5% for the first decile to 2% for the tenth, and 3% for the top two percentiles.
 It applies to the real operating revenue of the main budget recorded in the single financial account of the third preceding year, that is 2024 for a contribution due in 2027, net of revenue reductions, exceptional revenue and the proceeds of staff made available and invoiced under service-sharing with the inter-municipal body.
 Exempt are municipalities in the overseas departments and regions, those that article L.
-2336-3 of the General Code of Local Authorities already exempts from the inter-municipal equalisation fund (the first 250 municipalities of 10,000 inhabitants or more and the first 30 of 5,000 to 9,999 in the ranking for the urban solidarity grant, the first 2,500 in the ranking for the targeted share of the rural solidarity grant), and those whose contribution would be under €5,000.
+2336-3 of the General Code of Local Authorities already exempts from the inter-municipal equalisation fund (the first 250 municipalities of 10,000 inhabitants or more and the first 30 of 5,000 to 9,999 in the ranking for the urban solidarity grant, the first 2,500 in the ranking for the targeted share of the rural solidarity grant), and those whose contribution would be under €10,000.
 Inter-municipal bodies are ranked in the same way, on their tax potential, at a rate of 0.5% to 2%.
 The VAT compensation fund (articles 35 and 41)
-What the bill provided for.
-For payments made from 1 January 2027, a rate cut from 16.404% to 11.404%, that is 5 percentage points lower, except for spending on the ecological transition and on roads, kept at 16.404%, and a yield of €2.1 billion.
-The list of accounts qualifying for the maintained rate was left to a forthcoming order.
-Where the text stands, as of the latest parliamentary development included (29 November 2026): art.
-35 deleted by the Senate on 28 November 2026; in the Assembly, art.
-35 deleted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026.
-Were the measure adopted, the order setting the accounts at the maintained rate would say which spending benefits.
-In plenary, on 28 November 2026, the Senate deleted this article, as its finance committee proposed (amendment no.
-I-46).
+What the text provides for.
+For payments made from 1 January 2027, a rate cut from 16.404% to 11.404%, that is 5 percentage points lower, except for spending on the ecological transition and on roads and, added in the latest text, for some spending on departmental fire and rescue services and on school buildings, kept at 16.404%.
+An order is to set the list of accounts at the maintained rate.
+The bill as tabled expected €2.1 billion from the reform.
+Where the text stands, as of the latest parliamentary development included (16 December 2026): article 35, which the Senate had deleted on 28 November 2026, is reinstated; the 16.404% rate is kept not only for ecological transition and roads, but also for some spending on fire and rescue services and on school buildings.
 What it means for a municipality.
-The measure bore on payments made, not on spending committed.
+The measure bears on payments made, not on spending committed.
 Under article L.
 1615-6 of the Code, the payments of a municipality under the standard regime relate to spending of the year before last: in 2027, spending of 2025, already carried out at the former rate.
 For some municipalities, payments relate to the previous year’s spending; for new municipalities, to the current year’s.
 What finance departments can check now.
-The municipality’s payment regime, hence the year of spending concerned; the share of that spending recorded in ecological transition or road accounts.
+The municipality’s payment regime, hence the year of spending concerned; the share of that spending recorded in ecological transition, road, school building or rescue service accounts.
 What it would be misleading to quantify.
 A loss: without the list of accounts at the maintained rate, the split of spending remains unknown.
-For the share alone that would have fallen under the reduced rate, 5 points out of 16.404 amount to a little under a third of the corresponding payment: a static comparison, not a forecast of the 2027 payment.
+For the share alone that would fall under the reduced rate, 5 points out of 16.404 amount to a little under a third of the corresponding payment: a static comparison, not a forecast of the 2027 payment.
 For the 2027 budget.
-Enter the payment at the current standard rate, 16.404%, on the spending of the reference year; keep the cut as a conditional scenario.
+Compute the payment twice on the spending of the reference year, at 16.404% and at 11.404% outside the exceptions; use the second if the act is promulgated as it stands.
 The general operating grant (articles 34 and 83)
-What the bill provided for.
-A national amount of €27.5 billion; a rise in the urban and rural solidarity grants funded partly by capping the lump-sum grant (article 83, second part).
+What the text provides for.
+A national amount of €27.5 billion, that of the bill as tabled; a rise in the urban and rural solidarity grants funded partly by capping the lump-sum grant (article 83, second part).
 Article 83 itself writes into the code (article L.
 2334-13) how that rise is split between the two grants, the same split as in 2026; the general presentation of the bill swaps the two amounts.
 The Local Finance Committee may raise those grants beyond that rise.
-Where the text stands, as of the latest parliamentary development included (29 November 2026): on 19 October 2026, the Assembly had adopted article 34 as amended, raising the DGF for 2027 to €27.9 billion, €356 million more than in the bill; that vote fell with the bill’s rejection on 4 November 2026, and the Senate adopted article 34 as amended on 28 November 2026.
-In plenary, on 28 November 2026, the Senate adopted this article as amended; its finance committee’s amendment (no.
-I-45) was rejected.
-Article 83 belongs to the second part; it is on the Senate’s agenda for 2 December 2026, with the “Relations with local authorities” mission.
+A municipality that ceases to meet the conditions of the targeted share of the rural solidarity grant receives for two years a guarantee of 75%, then 50%, of the last amount received.
+Where the text stands, as of the latest parliamentary development included (16 December 2026): the amount is that of the bill as tabled.
+On 19 October 2026, the Assembly had raised it to €27.9 billion, €356 million more; that vote fell with the bill’s rejection on 4 November 2026.
 What it means for a municipality.
 A national amount is not shared out among municipalities in simple proportion: each grant follows its own criteria, and a municipality may see its lump-sum grant capped while its solidarity grant rises.
 What finance departments can check now.
@@ -213,8 +192,8 @@ Do not read the national rise as guaranteed revenue for the municipality; keep a
 The sums placed in reserve in 2025 and 2026 (DILICO, article 84)
 The tax revenue smoothing mechanism placed in reserve, in 2025, part of the revenue of municipalities, inter-municipal bodies, departments and regions (2025 budget act, article 186); in 2026, municipalities do not contribute: only inter-municipal bodies whose resources-and-burdens index exceeds 110% of the average, departments and regions (2026 budget act, article 196).
 Each annual repayment goes 10% to equalisation (for municipalities and their groupings, the inter-municipal equalisation fund), the rest to the contributors: an authority thus recovers 90% of its contribution.
-What the bill provided for.
-Spreading to 2031 the repayment of the sums placed in reserve, without changing their total; according to the explanatory memorandum, about 2,000 authorities are concerned.
+What the text provides for.
+Spreading to 2031 the repayment of the sums placed in reserve, without changing their total; according to the explanatory memorandum of the bill, about 2,000 authorities are concerned.
 For the 2025 DILICO alone, the Cour des comptes counted among the contributors 1,924 municipalities, 141 inter-municipal groupings with their own tax powers, 50 departments and 12 regions, 2,127 authorities in all.
 The two schemes are not treated the same way: for the 2025 one, a third was already repaid in 2026 and the remaining two thirds would be repaid in fifths from 2027 to 2031, instead of two thirds in 2027 and 2028; for the 2026 one, the whole amount would be repaid in fifths from 2027 to 2031, instead of thirds from 2027 to 2029.
 For €300,000 placed in reserve (example), share returned to the contributor
@@ -226,38 +205,32 @@ Already received in 2026
 Each year under current law
 €90,000 in 2027 and 2028
 €90,000 from 2027 to 2029
-Each year under the bill as tabled
+Each year under article 84
 €36,000 from 2027 to 2031
 €54,000 from 2027 to 2031
 Total received
 €270,000 in both cases
 €270,000 in both cases
-Where the text stands, as of the latest parliamentary development included (29 November 2026): in the bill sent to the Senate, examination scheduled for 2 December 2026; in the Assembly, art.
-84 deleted in committee on 28 October 2026, before the whole bill was rejected on 4 November 2026.
-In the Senate, deadline for amendments on this mission: 11 a.m. on 27 November 2026.
-The explanatory memorandum announces a single repayment order.
+Where the text stands, as of the latest parliamentary development included (16 December 2026): article 84, which the Senate had deleted on 2 December 2026, is reinstated with the same schedule as in the bill as tabled.
+The explanatory memorandum of the bill announces a single repayment order.
 The deferral, municipality by municipality.
-The same calculation, applied to the amounts in the published orders, gives the 2027 gap between current law and the bill, broken down by municipality, department and constituency in a spreadsheet, with the method, the limits and a link to each municipality’s sheet: download the Excel file, in French (268 KB, calculations of 23 October 2026).
+The same calculation, applied to the amounts in the published orders, gives the 2027 gap between current law and article 84, whose timetable has remained that of the bill as tabled.
+It is broken down by municipality, department and constituency in a spreadsheet, with the method, the limits and a link to each municipality’s sheet: download the Excel file, in French (268 KB, calculations of 23 October 2026).
 What it means for a municipality.
 Only the 2025 DILICO concerns it directly; the 2026 one affects, where relevant, its inter-municipal body.
 For a municipality that contributed in 2025, the total returned does not change; its annual payments fall and are spread to 2031, which weighs on its cash flow and, if inflation continues, on the real value of the sums returned.
 What finance departments can check now.
 The amount the municipality placed in reserve in 2025, notified by order, and what it already received in 2026; for 2026, any contribution by its inter-municipal body.
-If the text is passed as it stands, the calculation above applies to these amounts.
+If the act is promulgated as it stands, the calculation above applies to these amounts.
 What it would be misleading to quantify.
-Anything beyond that calculation: it holds only for the bill as tabled.
+Anything beyond that calculation: it holds only for article 84 as worded here.
 For the 2027 budget.
-Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under the bill; use the second if article 84 is passed unamended; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
+Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under article 84; use the second if the act is promulgated as it stands; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
 The shares of VAT (article 36)
-What the bill provided for.
-For the shares of VAT paid in place of abolished taxes (article 16 of the 2020 budget act and article 55 of the 2023 act), annual growth reduced by the previous year’s inflation excluding tobacco, without that reduction being allowed to make the amount fall from one year to the next.
-The High Council of Public Finance put the capping at €0.6 billion for all recipients.
-Where the text stands, as of the latest parliamentary development included (29 November 2026): art.
-36 adopted in a new wording by the Senate on 28 November 2026; in the Assembly, art.
-36 not adopted in plenary on 19 October 2026, before the whole bill was rejected on 4 November 2026.
-In the Assembly, the amendments deleting the article had first been rejected; it is the amended article that had not been adopted.
-In plenary, on 28 November 2026, the Senate adopted a new wording of this article; its finance committee’s amendment (no.
-I-47), which limits the capping to 2027, was adopted.
+What the text provides for.
+For the shares of VAT paid in place of abolished taxes (article 16 of the 2020 budget act and article 55 of the 2023 act), 2027 growth reduced by 2026 inflation excluding tobacco, without that reduction being allowed to bring the amount below that of 2026.
+For the wording of the bill as tabled, the High Council of Public Finance put the capping at €0.6 billion for all recipients.
+Where the text stands, as of the latest parliamentary development included (16 December 2026): article 36 limits the capping to 2027, as the Senate had voted; the bill as tabled provided for it “from 2027” onwards.
 What it means for a municipality.
 Only authorities receiving such a share are concerned; if it is the inter-municipal body, the effect on the municipality would go through their financial relations.
 What finance departments can check now.
@@ -265,13 +238,14 @@ Whether the municipality itself receives a share of VAT, or its inter-municipal 
 What it would be misleading to quantify.
 The effect: it would depend on VAT receipts and on inflation, unknown to date.
 For the 2027 budget.
-Enter the share under the current rules; keep the proposed capping as a conditional scenario.
+Enter the share with caution, its 2027 growth being reduced by 2026 inflation if the act is promulgated as it stands.
 Other provisions
-Grant for low-density rural municipalities (article 85, second part): €50 million, reserved for municipalities classed as sparsely or very sparsely populated in the Insee grid whose density is below a reference average, excluding recipients of the rural amenities grant, and shared out by area under a forthcoming decree.
-Post-parking charges (article 53, first part; deleted by the Senate on 28 November 2026): 1.9% of charges paid after an enforcement order is issued would go to the central government budget, for orders issued from 1 January 2027.
-Greater Paris Metropolis (article 40; deleted by the Senate on 28 November 2026): the extension of the transitional financing arrangement to 2028, which the Assembly had not adopted on 19 October 2026; the metropolis’s municipalities are concerned through their territorial public body, and the City of Paris directly.
+Grant for rural municipalities with dispersed housing (article 85): €50 million in 2027, reserved for municipalities with dispersed or very dispersed housing in the Insee grid whose density is below a reference average, excluding recipients of the rural amenities grant, and shared out by area.
+Post-parking charges (article 53): 1.9% of charges paid after an enforcement order is issued go to the central government budget, for sums collected from 1 January 2027.
+Greater Paris Metropolis (article 40): the extension of the transitional financing arrangement to 2028, which the Assembly had not adopted on 19 October 2026 and the Senate deleted, is not in the text; the metropolis’s municipalities are concerned through their territorial public body, and the City of Paris directly.
 When will the municipality know its amounts?
-In Parliament, as of the latest parliamentary development included (29 November 2026): in the Senate, examination of the “Relations with local authorities” mission and article 84 on 2 December 2026, then vote on the whole bill on 9 December 2026; then, where needed, a joint committee, a new reading and a final reading, before the act is adopted; it may be promulgated after 1 January, as the acts for 2025 and 2026 were, in February.
+In Parliament, as of the latest parliamentary development included (16 December 2026): in the National Assembly, debate on the motions of no confidence on 18 December 2026; if none is carried, the bill is finally adopted, without a vote; then come the ruling of the Constitutional Council, if the act is referred to it, and promulgation.
+The act may be promulgated after 1 January, as the acts for 2025 and 2026 were, in February.
 For the case where the finance act could not be promulgated before the start of the year, the Constitution (article 47) and the organic law on finance acts (article 45) provide that Parliament first authorises the State to keep collecting existing taxes, through a separate vote on the first part of the bill or a special act; the Government then opens by decree only the appropriations for “services votés”, the minimum it deems essential to continue public services on the terms approved the previous year.
 After the act: the orders and decrees it provides for, then the information the prefect communicates to mayors, including the amount of each DGF grant (article D.
 1612-1 of the Code).
@@ -281,16 +255,19 @@ For an existing municipality, outside a year of municipal council elections, the
 Waiting for another amount, that of a new measure for instance, opens no extra time: the budget is voted on the information available and corrected afterwards by an amending decision.
 What its published accounts already allow
 The Observatory of Local Public Finance and Management (OFGL) publishes, municipality by municipality on data.ofgl.fr, the 2024 and 2025 accounts: real operating revenue, FCTVA received, DGF, gross savings.
-These aggregates are not the base of the progressive contribution provided for in the bill, which deducts several items from them; they provide an indication of scale.
+These aggregates are not the base of the progressive contribution, which deducts several items from them; they provide an indication of scale.
 Gross savings show the margin available to absorb a fall in revenue; that margin also funds the municipality’s investment and the repayment of its loan principal.
 The page on local authorities explains how to read these lines.
 What this page does not say
-It does not forecast the final text: the Senate may amend or remove each measure, and the text may still change afterwards.
-It gives no certain amount for 2027: the only 2027 amounts in a municipality’s sheet are the DILICO repayments under the two timetables, and their gap assumes article 84 is adopted as it stands; the orders of magnitude it mentions are static comparisons, under the conditions written next to them.
+It describes a text that has not been promulgated: if the act is referred to it, the Constitutional Council may still strike down some of its provisions.
+It gives no certain amount for 2027: the only 2027 amounts in a municipality’s sheet are the DILICO repayments under the two timetables, and their gap assumes article 84 is promulgated as it stands; the orders of magnitude it mentions are static comparisons, under the conditions written next to them.
 It covers only the main provisions of the bill that target municipalities directly; general tax measures may also weigh on their revenue.
 Where these figures come from
-State of the text — National Assembly, records of the first and second sittings of 19 October 2026 and of the second sitting of 4 November 2026 (rejection of the bill) (in French); Senate, plenary agenda (read on 5 November 2026, then on 19 November), legislative file and full records of the sittings (in French); Senate, finance committee, amendments adopted on the first part (provisional document) and examination of 12 November 2026 (in French); each result used here is quoted word for word in the page’s register of votes, archived with the hash of the records.
-Legislative file of the National Assembly (in French) for the steps already taken, the Senate’s agenda for the timetable ahead.
+State of the text — National Assembly, records of the first and second sittings of 19 October 2026 and of the second sitting of 4 November 2026 (rejection of the bill), and of the second sitting of 16 December 2026 (confidence engaged on final reading) (in French); Senate, plenary agenda (read on 5 November 2026, then on 19 November), legislative file (read on 17 December 2026), text no.
+283, deemed adopted by the National Assembly (provisional version), text no.
+40, adopted by the Senate on 9 December 2026, report no.
+284 of the general rapporteur for the budget (summary) and full records of the sittings (in French); Senate, finance committee, amendments adopted on the first part (provisional document) and examination of 12 November 2026 (in French); each result used here is quoted word for word in the page’s register of votes, archived with the hash of the records.
+Legislative file of the National Assembly (in French) for the steps already taken and the timetable ahead.
 Municipal accounts (sheet) — Observatory of Local Public Finance and Management (OFGL), municipal accounts database (DGFiP), main budget, last two published years; retrieved by script; at each retrieval, the operating revenue of ten randomly drawn municipalities is re-read through a second query.
 Municipal grants (sheet) — Observatory of Local Public Finance and Management (OFGL), municipal grants, data from the Directorate-General for Local Authorities: DILICO withheld in 2025 and repaid in 2026, general operating grant notified for 2026, 2026 rankings for the urban solidarity grant and the targeted share of the rural solidarity grant; retrieved by script and checked, municipality by municipality and to the euro, against the annexes to the orders published in the Journal officiel (2025 DILICO withholding, 2026 repayment, 2026 DGF), and against the €250 million total set by the 2025 budget act.
 The 2026 DGF annex omits three municipalities in the Landes (Aire-sur-l’Adour, Amou, Angoumé): their sheets use the OFGL value.
@@ -307,35 +284,29 @@ Cour des comptes, Les finances publiques locales 2025, fascicule 2, September 20
 Reusing this page
 The charts, the data and a ready-made citation, under an open licence.
 Each chart includes its source, time period and notes on interpretation within the image itself, so this essential context is preserved when the chart is reproduced in a lecture or article.
-Draft budget bill for 2027: what it asks of local authorities, in the bill sent to the Senate
-The bill as tabled provided for five main measures aimed at local authorities, whose arithmetic sum came to €6.2 billion; the National Assembly had deleted the cut in the FCTVA rate (art.
-35) and the progressive contribution to the budgetary effort (art.
-37), had not adopted the capping of assigned VAT (art.
-36), then rejected the whole bill on 4 November 2026: all five measures are in the bill sent to the Senate.
+Draft budget bill for 2027: what it asked of local authorities, and what is left of it
+The bill as tabled provided for five main measures aimed at local authorities, whose arithmetic sum came to €6.2 billion; four of them are, amended or not, in the text deemed adopted by the National Assembly on 16 December 2026, and the fifth, made up of appropriations, is not tracked here.
 Interpretive caveat.
 Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it does not measure a net levy.
-The Senate may amend each measure before the final act.
+Amounts of the bill as tabled, not recalculated on the latest text.
 Draft budget bill for 2027 (no.
 3210) and opinion no.
-2026-5 of the High Council of Public Finance; status: National Assembly, records of the sittings of 19 October 2026 and 4 November 2026; finance committee, amendment II-CF2778 (art.
-84), 28 October 2026; Senate, agenda and full records of the sittings of 28 and 29 November 2026.
-Latest parliamentary development included: 29 November 2026.
+2026-5 of the High Council of Public Finance for the amounts; status: text no.
+283 (2026-2027) sent to the Senate and full records of the Senate, sittings of 28 November 2026, 29 November 2026 and 2 December 2026.
+Latest parliamentary development included: 16 December 2026.
 Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Budget 2027: what do we actually know for your municipality?” National Assembly, Senate, High Council of Public Finance, Légifrance and OFGL data, retrieved 18 November 2026. https://stephane-lalut.com/en/2027-budget-your-municipality/
+“Budget 2027: what do we actually know for your municipality?” National Assembly, Senate, High Council of Public Finance, Légifrance and OFGL data, retrieved 16 December 2026. https://stephane-lalut.com/en/2027-budget-your-municipality/
 Copy citation
 In three sentences
 The draft budget bill for 2027 as tabled provided for five main measures aimed at local authorities, with an arithmetic sum of €6.2 billion, which does not measure a net levy.
-On 19 October 2026, the National Assembly had deleted the cut in the FCTVA rate (art.
-35) and the progressive contribution to the budgetary effort (art.
-37), had not adopted the capping of assigned VAT (art.
-36), then it rejected the whole bill on 4 November 2026; the Senate has been examining the Government’s initial bill since 20 November 2026.
-No certain municipal amount can be inferred from a bill: the DILICO gap the page computes assumes article 84 is passed as it stands, and the other amounts will come from the act as passed, then from orders and notifications.
+The latest text, the text deemed adopted by the National Assembly on 16 December 2026, keeps or reinstates the progressive contribution, the cut in the FCTVA rate, the capping of assigned VAT and the spreading of DILICO repayments.
+No certain municipal amount can be inferred from it: the DILICO gap the page computes assumes article 84 is promulgated as it stands, and the other amounts will come from orders and notifications.
 Copy summary
 The data
-The amounts of the five measures of the bill as tabled, the state of each article in Parliament and the DGF voted by the National Assembly (a vote that fell with the bill), in the dataset “local authorities and public finances”; the same content exists as CSV, in long format, readable in a spreadsheet.
+The amounts of the five measures of the bill as tabled, the state of each measure in the latest text and the DGF voted by the National Assembly on first reading (a vote that fell with the bill), in the dataset “local authorities and public finances”; the same content exists as CSV, in long format, readable in a spreadsheet.
 Download JSON CSV
 Data and charts CC BY 4.0 — free reuse, including commercial, with attribution.
 Text under copyright — short quotations permitted, full reproduction on request.
@@ -349,74 +320,65 @@ LinkedIn
 X
 Email
 Copy link
-Five solid horizontal orange bars, in € billion: the measures of the draft budget bill as tabled aimed at local authorities, the progressive contribution, the FCTVA cut, contributions from ministries, the VAT capping and the spreading of DILICO; under each bar, the status of the article in Parliament.
-Draft budget bill for 2027: what it asks of local authorities, in the bill sent to the Senate
+Five solid horizontal orange bars, in € billion: the measures of the draft budget bill as tabled aimed at local authorities, the progressive contribution, the FCTVA cut, contributions from ministries, the VAT capping and the spreading of DILICO; under each bar, the state of the measure in the latest text.
+Draft budget bill for 2027: what it asked of local authorities, and what is left of it
 Overview of the dossier: the six questions and the further topics
 Status of the draft budget bill in Parliament, from the official records of the sittings
-Draft budget bill for 2027: what it asks of local authorities
+Draft budget bill for 2027: what it asked of local authorities
 € billion, amounts in the bill as tabled
-In orange: in the bill sent to the
-Senate
+In orange: amount in the bill as tabled
 2.5 bn
 Progressive contribution (art.
-37)
-Senate: adopted as amended on 28 November 2026; Assembly: art.
-37 deleted in plenary on 19 October 2026
+37) in the bill (art.
+87), sums repaid in 2028; Senate, first reading: adopted as amended
 2.1 bn
 FCTVA, rate cut (art.
-35)
-Senate: deleted on 28 November 2026;
-Assembly: art.
-35 deleted in plenary on 19 October 2026
+35) in the bill (art.
+35), with wider exceptions; deleted by the Senate on 28 November 2026
 0.7 bn
-Contributions from ministries bill sent to the Senate; Assembly: second part, not examined
+Contributions from ministries second-part appropriations, not tracked mission by mission
 0.6 bn
 Assigned VAT, capping (art.
-36)
-Senate: adopted in a new wording on 28 November 2026; Assembly: art.
-36 not adopted in plenary on 19 October 2026
+36) in the bill (art.
+36), for 2027 only
 0.3 bn
 DILICO, repayment spread out (art.
-84) bill sent to the Senate, examination scheduled for 2 December 2026;
-Assembly: art.
-84 deleted in committee on 28 October 2026
+84) in the bill (art.
+84), on the schedule as tabled; deleted by the Senate on 2 December 2026
 Draft budget bill for 2027 (no.
 3210) and opinion no.
-2026-5 of the High Council of Public Finance; status: National Assembly, records of the sittings of 19 October 2026 and 4 November 2026; finance committee, amendment II-CF2778 (art.
-84), 28 October 2026; Senate, agenda and full records of the sittings of 28 and 29 November 2026.
-Latest parliamentary development included: 29 November 2026.
+2026-5 of the High Council of Public Finance for the amounts; status: text no.
+283 (2026-2027) sent to the Senate and full records of the Senate, sittings of 28 November 2026, 29 November 2026 and 2 December 2026.
+Latest parliamentary development included: 16 December 2026.
 Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it does not measure a net levy.
-The Senate may amend each measure before the final act.
+Amounts of the bill as tabled, not recalculated on the latest text.
 Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
-Draft budget bill for 2027: what it asks of local authorities, in the bill sent to the Senate
-in the bill sent to the Senate
+Draft budget bill for 2027: what it asked of local authorities, and what is left of it
+amount in the bill as tabled
 € billion, amounts in the bill as tabled
 Progressive contribution (art.
 37)
-Senate: adopted as amended on 28 November 2026; Assembly: art.
-37 deleted in plenary on 19 October 2026
+in the bill (art.
+87), sums repaid in 2028; Senate, first reading: adopted as amended
 FCTVA, rate cut (art.
 35)
-Senate: deleted on 28 November 2026; Assembly: art.
-35 deleted in plenary on 19 October 2026
+in the bill (art.
+35), with wider exceptions; deleted by the Senate on 28 November 2026
 Contributions from ministries
-bill sent to the Senate; Assembly: second part, not examined
+second-part appropriations, not tracked mission by mission
 Assigned VAT, capping (art.
 36)
-Senate: adopted in a new wording on 28 November 2026; Assembly: art.
-36 not adopted in plenary on 19 October 2026
+in the bill (art.
+36), for 2027 only
 DILICO, repayment spread out (art.
 84)
-bill sent to the Senate, examination scheduled for 2 December 2026;
-Assembly: art.
-84 deleted in committee on 28 October 2026
+in the bill (art.
+84), on the schedule as tabled; deleted by the Senate on 2 December 2026
 Draft budget bill for 2027 (no.
 3210) and opinion no.
-2026-5 of the High Council of Public Finance; status: National Assembly, records of the sittings of 19 October 2026 and 4 November 2026; finance committee, amendment II-CF2778 (art.
-84), 28 October 2026; Senate, agenda and full records of the sittings of 28 and 29 November 2026.
-Latest parliamentary development included: 29 November 2026.
+2026-5 of the High Council of Public Finance for the amounts; status: text no.
+283 (2026-2027) sent to the Senate and full records of the Senate, sittings of 28 November 2026, 29 November 2026 and 2 December 2026.
+Latest parliamentary development included: 16 December 2026.
 Arithmetic sum of heterogeneous amounts, each assessed against the situation without the measure: it does not measure a net levy.
-The Senate may amend each measure before the final act.
+Amounts of the bill as tabled, not recalculated on the latest text.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/2027-budget-your-municipality/
-By Stéphane Lalut, economist and independent researcher.
-By Stéphane Lalut, economist and essayist.

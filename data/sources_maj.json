@@ -298,6 +298,7 @@
    {"date": "2026-12-03", "etape": "Sénat : mission « Relations avec les collectivités territoriales » et article 84, le mercredi 2 décembre ; amendements jusqu'au 27 novembre à 11 heures"},
    {"date": "2026-12-10", "etape": "Sénat : vote sur l'ensemble, le mercredi 9 décembre ; puis commission mixte paritaire éventuelle"},
    {"date": "2026-12-17", "etape": "expiration du délai de 70 jours, jeudi 17 décembre à minuit (même annexe ; mise en vigueur possible par ordonnance)"},
+   {"date": "2026-12-19", "etape": "lecture définitive : motions de censure discutées le vendredi 18 décembre à l'Assemblée (compte rendu de la deuxième séance du 16/12) ; si aucune n'est adoptée, ajouter au registre l'étape an_definitive_adoptee (date et citation du compte rendu), passer la frise (data/plf_procedure.json) et régénérer : les phrases de la phase « adoptee » sont écrites"},
    {"date": "2026-12-31", "etape": "loi de finances promulguée en principe ; fiche et lots de courriels à revoir sur le texte définitif"}
   ]
  },

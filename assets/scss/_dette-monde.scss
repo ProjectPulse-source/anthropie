@@ -480,7 +480,8 @@ h2.fiche-commune__titre::before {
   .fiche-commune__saisie button { padding: 0 0.7rem; font-size: 0.75rem; }
   .fiche-commune__actions button, .fiche-commune__actions a { margin: 0 0.9rem 0 0; }
   .fiche-commune__frise { grid-template-columns: minmax(0, 1fr); text-align: left; }
-  .fiche-commune__frise li { padding: 0 0 0.5rem 1.4rem; }
+  // !important : la règle « main li » (_typography.scss) impose 0,6 em, et la puce mordait la première lettre (17/12/2026).
+  .fiche-commune__frise li { padding: 0 0 0.5rem 1.4rem !important; }
   .fiche-commune__frise li::before { display: none; }
   .fiche-commune__frise li::after { top: 0.25rem; left: 0; }
 }
