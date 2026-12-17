@@ -203,7 +203,13 @@
 .pubs-une { padding: 1.6rem 0 1.9rem; border-bottom: 1px solid var(--color-rule-soft); }
 .home-section h2.pubs-label:not(.page-header__title):not(.section-title) { font-family: var(--font-sans); font-size: 12px; color: var(--color-text-subtle);
   margin: 0 0 0.6rem; padding: 0; border: 0; }
-.pubs-une__g { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 2.75rem; }
+// Une feuille blanche par publication (auteur, 17/12/2026 : « le même fond blanc » que les enquêtes de l'accueil ; maquette A,
+// D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) : surface des escales, blanc et ombre très douce, ni bordure
+// ni arrondi ; les intervalles remplacent les filets entre les publications. Au téléphone, marges et ombre gardées.
+.pubs-une__g { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 20px; }
+.pubs-princ, .pubs-sec, .pubs-rang { min-width: 0; background: #fff; padding: 18px 20px 20px;
+  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); }
+.pubs-princ { padding: 24px 28px 26px; }
 .pubs-princ__titre { font-family: var(--font-serif); font-size: clamp(2.5rem, 4.6vw, 3.75rem); font-weight: 400; line-height: 1.04;
   letter-spacing: -0.01em; margin: 0.35rem 0 0;
   a { color: var(--color-text); text-decoration: none; } a:hover { text-decoration: underline; text-underline-offset: 6px; } }
@@ -211,15 +217,12 @@
 .pubs-princ__chapo { font-size: 1.2rem; line-height: 1.6; color: var(--color-text-body); margin: 1rem 0 0; max-width: 60ch; }
 .pubs-lire { font-family: var(--font-sans); font-size: 15px; font-weight: 600; margin: 0.9rem 0 0;
   a { color: var(--color-text); } }
-.pubs-une__d { border-left: 1px solid var(--color-rule-soft); padding-left: 1.75rem; display: grid; align-content: start; }
-.pubs-sec { padding: 0 0 1rem; margin: 0 0 1rem; border-bottom: 1px solid var(--color-rule-ghost);
-  &:last-child { border: 0; margin: 0; padding: 0; } }
+.pubs-une__d { display: grid; align-content: start; gap: 20px; }
 .pubs-sec__titre, .pubs-rang__titre { font-family: var(--font-serif); font-weight: 400; line-height: 1.22; margin: 0.15rem 0 0.3rem;
   a { color: var(--color-text); } }
 .pubs-sec__titre { font-size: 1.5rem; }
 .pubs-rang__titre { font-size: 1.3rem; }
-.pubs-une__rang { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; margin-top: 1.6rem; padding-top: 1.25rem;
-  border-top: 1px solid var(--color-rule-soft); }
+.pubs-une__rang { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
 // Explorer par sujet : une carte par sujet (data/sujets_publications.yaml), sa passerelle, deux titres, le lien du filtre.
 .pubs-explorer { padding: 0.2rem 0 0.5rem; }
 .pubs-suj__g { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.9rem; }
@@ -305,8 +308,9 @@
   .publications-accroche { font-size: 1.15rem; padding-left: 0.9rem; }
   .publications-parus__noms { font-size: 1.1rem; }
   .pubs-une__g { grid-template-columns: 1fr; }
-  .pubs-une__d { border-left: 0; padding-left: 0; border-top: 1px solid var(--color-rule-soft); padding-top: 1rem; margin-top: 1.25rem; }
-  .pubs-une__rang { grid-template-columns: 1fr; gap: 1rem; }
+  .pubs-une__g, .pubs-une__d, .pubs-une__rang { gap: 16px; }
+  .pubs-une__rang { grid-template-columns: 1fr; margin-top: 16px; }
+  .pubs-princ, .pubs-sec, .pubs-rang { padding: 16px 16px 18px; }
   .pubs-princ__titre { font-size: 2.35rem; }
   .pubs-princ__auteur { font-size: 1.3rem; }
   .pubs-princ__chapo { font-size: 1.12rem; }

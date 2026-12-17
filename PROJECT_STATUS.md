@@ -1,5 +1,13 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-17 (nuit, fin) — `/publications/` : une feuille blanche par titre de la une
+
+- Demande de l'auteur : « le même fond blanc » que les enquêtes de l'accueil pour « À la une ». Deux maquettes (A, une feuille
+  par publication ; B, une feuille pour toute la une) ; A appliquée, par cohérence avec le choix de l'accueil.
+  `_publication-card.scss` : `.pubs-princ`, `.pubs-sec`, `.pubs-rang` sur la surface des escales, intervalles de 20 px (16 au
+  téléphone) à la place des filets entre les titres. FR et EN.
+- Recette 320 à 1 600 px, FR et EN : 0 défaut (sept feuilles) ; accueil sans régression. `check-all --ci` à 0.
+
 ## 2026-12-17 (nuit, suite) — Accueil : une feuille blanche par enquête (maquette A de l'auteur)
 
 - Demande de l'auteur : les trois enquêtes de l'accueil « sous fond blanc comme les textes » des escales, « pour donner un peu
