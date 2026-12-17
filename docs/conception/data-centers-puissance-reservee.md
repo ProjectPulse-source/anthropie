@@ -290,3 +290,10 @@ Méthode `06_PROMOTION\INTELLIGIBILITE_RESSOURCES_2026-11-11\METHODE_REPRISE_RES
   `hugo.yml` n° 43393816179 réussi (build, mise en ligne, contrôle de fumée, relecture). Attestation de la version
   servie : faite le 13/11/2026 à 9 h 33 (heure de Paris) ; HTML servi identique au build contrôlé, aux empreintes de
   cache des feuilles et scripts près ; fichiers statiques servis (figures, cartes de partage) identiques au commit.
+
+**Mise à jour du 17/12/2026 : nouveau relevé de RTE.** RTE a remplacé sur sa page « près de 18 GW en mai 2026, environ 80 projets »
+par « 21 GW en octobre 2026, soit 57 % des 37 GW réservés pour la consommation », sans changer la date affichée (01/06/2026). Le
+générateur s'arrêtait, signalé par un seul avertissement de journal. Désormais : mois et valeur lus dans la phrase ; relevé de mai
+gardé dans la série (copie archivée, empreinte contrôlée) ; « a environ quadruplé » sous garde (rapport de 3,6 à 4,4) ; SDES
+injoignable = copie archivée, sans arrêt ; publication changée = ticket. Fait : six témoins vus mordre, build, relecture FR et EN,
+figure et version téléphone regardées, instantanés. Non fait : contre-expertise (motif : actualisation d'une valeur, lecture inchangée).

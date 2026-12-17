@@ -1,5 +1,11 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-17 (nuit) — Data centers : relevé d'octobre 2026 de RTE (21 GW), arrêt silencieux corrigé
+
+- Page FR et EN, figure (quatre relevés, échelle à 25 GW), jeu et CSV ; relevé de mai lu dans la copie archivée.
+- `update_data_centers.py` : mois lu dans la phrase ; SDES en maintenance non bloquant ; `dette-monde.yml` ouvre un ticket quand
+  une publication change. Flux dette-monde relancé, réussi (run 50156184279, `1b452e50`), ticket 227 fermé.
+
 ## 2026-12-17 (suite) — Budget 2027 : les quatre pages décrivent le dernier texte (Assemblée, 16/12)
 
 - Sénat 9/12 (188 contre 123), commission mixte en désaccord, texte considéré comme adopté le 16/12 (49.3), rejeté par le Sénat,

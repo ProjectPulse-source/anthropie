@@ -14,7 +14,11 @@ Entrées (aucune série statistique ouverte n'existe ; trois publications de RTE
 SHA-256 consignées dans le jeu) :
   - Bilan prévisionnel 2025-2035, volet consommation (PDF, décembre 2025) ;
   - Bilan électrique 2025, principaux résultats (PDF, février 2026) ;
-  - page « Les data centers en chiffres clés » (HTML, date de mise à jour lue dans la page).
+  - page « Les data centers en chiffres clés » (HTML). Le mois de son dernier relevé se lit dans la phrase : RTE y remplace
+    un chiffre par le suivant (17/12/2026 : mai 2026 par octobre 2026) sans changer la date affichée en tête de page. Le
+    relevé remplacé reste dans la série, lu dans la copie archivée (sources_data_centers/, empreintes contrôlées).
+  - recensement du SDES, simple recoupement : site injoignable = phrases de la copie archivée, sans arrêt.
+Sortie 3 : source de RTE injoignable (rien n'est écrit, le passage suivant reprend) ; sortie 1 : publication changée.
 Deux catégories de valeurs, déclarées comme telles dans le jeu :
   - LUES DANS LE TEXTE : chaque valeur est capturée par une expression régulière dans la phrase de la publication qui la
     porte (table TEXTES) ; phrase absente = arrêt, rien n'est écrit ;
@@ -70,10 +74,14 @@ SOURCES = {
     "sdes": ("https://www.statistiques.developpement-durable.gouv.fr/la-consommation-delectricite-des-data-centers-en-2024",
              "SDES, « La consommation d'électricité des data centers en 2024 »"),
 }
+PIECES = ROOT / "scripts" / "sources_data_centers"
+WEB_MAI = ("rte_chiffres_cles_mai2026.txt", "RTE, « Les data centers en chiffres clés », version archivée le 23/11/2026")
 N = r"(\d+(?:,\d+)?)"   # nombre français
 # Valeurs LUES DANS LE TEXTE : (clé, source, expression sur le texte normalisé ; chaque groupe nommé est une valeur).
 TEXTES = [
-    ("reserve_2026", "web", r"En mai 2026, RTE avait réservé près de (?P<res_mai2026>\d+) GW de capacité, pour environ (?P<projets_2026>\d+) projets"),
+    ("reserve_dernier", "web", r"En (?P<mois_der>[a-zéû]+ 20\d\d), RTE a(?:vait)? réservé (?P<res_der>\d+) GW de capacité, soit (?P<part_der>\d+) ?% "
+                                r"des (?P<tot_der>\d+) GW réservés pour la consommation"),
+    ("reserve_mai2026", "web_mai", r"En mai 2026, RTE avait réservé près de (?P<res_mai2026>\d+) GW de capacité, pour environ (?P<projets_2026>\d+) projets"),
     ("reserve_2024", "web", r"Fin 2024, il y avait une quarantaine de projets totalisant environ (?P<res_fin2024>\d+) GW"),
     ("raccordes", "web", r"(?P<sites_rte_l>Huit) d'entre eux sont directement raccordés au réseau à haute et très haute tension de RTE, "
                          r"avec une puissance cumulée de (?P<mw_rte>\d+) MW"),
@@ -127,10 +135,19 @@ def log(msg: str) -> None:
     print(msg.encode("ascii", "replace").decode("ascii"))
 
 
-def fail(msg: str) -> None:
+def fail(msg: str, code: int = 1) -> None:
     log("ECHEC : " + msg)
     log("Aucun fichier ecrit.")
-    sys.exit(1)
+    sys.exit(code)
+
+
+def piece(f: str) -> str:
+    """Phrases archivées d'une publication (sources_data_centers/), empreinte contrôlée, fins de ligne indifférentes."""
+    b = (PIECES / f).read_bytes().replace(b"\r\n", b"\n")
+    sommes = dict(reversed(l.split()) for l in (PIECES / "SHA256SUMS").read_text(encoding="utf-8").splitlines() if l.strip())
+    if hashlib.sha256(b).hexdigest() != sommes.get(f):
+        fail("piece archivee %s alteree (empreinte)" % f)
+    return normalise(b.decode("utf-8"))
 
 
 def num(s: str) -> float:
@@ -146,14 +163,17 @@ def normalise(t: str) -> str:
 
 
 # ------------------------------------------------------------------ relevé
-def telecharger(url: str) -> bytes:
+def telecharger(url: str, facultatif: bool = False) -> bytes | None:
     try:
         with urllib.request.urlopen(url, timeout=120) as r:
             raw = r.read()
         # le serveur du SDES envoie sa page compressée même sans en-tête Accept-Encoding (04/11/2026)
         return gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
     except Exception as exc:
-        fail("source inaccessible %s : %s" % (url, exc))
+        if facultatif:
+            log("source de recoupement inaccessible (%s : %s) : phrases de la copie archivee" % (url, exc))
+            return None
+        fail("source inaccessible %s : %s" % (url, exc), 3)
 
 
 def texte_html(raw: bytes) -> str:
@@ -166,15 +186,19 @@ def relever() -> tuple[dict, dict, dict]:
     import fitz  # PyMuPDF : texte et géométrie des PDF
     raws, textes, docs = {}, {}, {}
     for k, (url, _) in SOURCES.items():
-        raws[k] = telecharger(url)
-        if k in ("web", "sdes"):
+        raws[k] = telecharger(url, facultatif=(k == "sdes"))
+        if raws[k] is None:
+            textes[k] = piece("sdes_data_centers_2024.txt")
+        elif k in ("web", "sdes"):
             textes[k] = normalise(texte_html(raws[k]))
         else:
             docs[k] = fitz.open(stream=raws[k], filetype="pdf")
             textes[k] = normalise(" ".join(p.get_text() for p in docs[k]))
     # empreinte des seuls PDF : le HTML d'une page web peut changer d'un chargement à l'autre sans donnée nouvelle, il
     # ferait avancer la date de relevé ; la page web est identifiée par sa date de mise à jour, lue ci-dessous
+    textes["web_mai"] = piece(WEB_MAI[0])
     meta = {k: {"url": SOURCES[k][0], "titre": SOURCES[k][1]} for k in SOURCES}
+    meta["web_mai"] = {"url": re.search(r"Source : (\S+)", textes["web_mai"]).group(1), "titre": WEB_MAI[1]}
     for k in ("bp", "be"):
         meta[k]["sha256"] = hashlib.sha256(raws[k]).hexdigest()
     m = re.search(r"(\d\d)/(\d\d)/(20\d\d) [^0-9]{0,40}Publication ?: ?(\d\d)/(\d\d)/(20\d\d)", textes["web"])
@@ -201,7 +225,7 @@ def lire_textes(textes: dict) -> dict:
             fail("%d phrases repondent a %s dans %s : expression a preciser" % (len(trouves), cle, src))
         m = trouves[0]
         for g, s in m.groupdict().items():
-            v[g] = s if g in ("sites_rte_l", "montee", "date_fig23") else num(s)
+            v[g] = s if g in ("sites_rte_l", "montee", "date_fig23", "mois_der") else num(s)
     return v
 
 
@@ -314,7 +338,7 @@ def mutation(c: dict):
     m = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--mutation=")), None)
     v = c["v"]
     if m == "triple":
-        v["res_mai2026"] = 14.0
+        v["res_der"] = 30.0
     elif m == "devant":
         v["tot_h2"] = 15.0
     elif m == "moitie":
@@ -359,8 +383,13 @@ def gardes(c: dict) -> int:
     for s, t in c["totaux_ecrits"].items():
         g(abs(c["totaux_mesures"][s] - t) <= TOL_TOTAL,
           "temoin de la figure 2.3 : %s mesure %.2f GW pour %.1f ecrits (couleurs ou echelle fausses)" % (s, c["totaux_mesures"][s], t))
-    g(v["res_mai2026"] / v["res_fin2024"] > 3, "« a plus que triplé » : %.0f / %.0f GW" % (v["res_mai2026"], v["res_fin2024"]))
-    g(v["res_fin2024"] < v["res_nov2025"] < v["res_mai2026"], "« a augmenté à chaque relevé » : %s" % [v["res_fin2024"], v["res_nov2025"], v["res_mai2026"]])
+    g(3.6 <= v["res_der"] / v["res_fin2024"] <= 4.4, "« a environ quadruplé » : %.0f / %.0f GW" % (v["res_der"], v["res_fin2024"]))
+    an, mois = annee_mois(v["mois_der"])
+    g((2026, 5) < (an, mois) < (2027, 1), "« en moins de deux ans » depuis fin 2024, après mai 2026 : %s" % v["mois_der"])
+    serie = [v["res_fin2024"], v["res_nov2025"], v["res_mai2026"], v["res_der"]]
+    g(serie == sorted(set(serie)), "« a augmenté à chaque relevé » : %s" % serie)
+    g(abs(100 * v["res_der"] / v["tot_der"] - v["part_der"]) <= 1, "part de la puissance réservée : %.0f / %.0f GW pour %.0f %% écrits"
+      % (v["res_der"], v["tot_der"], v["part_der"]))
     g(v["res_nov2025"] > max(v["tot_h2"], v["tot_ind"]), "« les data centers, devant l'hydrogène et l'industrie » : %s / %s / %s GW"
       % (v["res_nov2025"], v["tot_h2"], v["tot_ind"]))
     g(c["part_2030"] > 50, "« plus de la moitié vise une mise en service à partir de 2030 » : %.1f %%" % c["part_2030"])
@@ -391,6 +420,13 @@ MOIS = {"fr": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet",
         "en": ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")}
 
 
+def annee_mois(s: str) -> tuple[int, int]:
+    """« octobre 2026 » -> (2026, 10)."""
+    m, a = s.split()
+    numero = dict(zip(MOIS["fr"], range(1, 13)))
+    return (int(a), numero[m]) if m in numero else fail("mois illisible : %s" % s)
+
+
 def date_longue(iso: str, lang: str) -> str:
     y, m, d = (int(x) for x in iso.split("-"))
     return "%s %s %d" % ("1er" if d == 1 and lang == "fr" else str(d), MOIS[lang][m - 1], y)
@@ -400,7 +436,13 @@ def affichage(c: dict, meta: dict, lang: str) -> dict:
     f = lambda x, d=1: lg.nombre(x, d, lang)  # noqa: E731
     v, st, f210 = c["v"], c["statuts"], c["f210"]
     lo30, hi30 = sorted(f210["etiquettes_2030"])
-    A = {"res_fin2024": f(v["res_fin2024"], 0), "res_nov2025": f(v["res_nov2025"], 0), "res_mai2026": f(v["res_mai2026"], 0),
+    an, mois = annee_mois(v["mois_der"])
+    nom = MOIS[lang][mois - 1]
+    der = "%s\u00a0%d" % (nom, an)
+    A = {"res_der": f(v["res_der"], 0), "part_der": f(v["part_der"], 0), "tot_der": f(v["tot_der"], 0), "mois_der": der,
+         "mois_der_maj": der[:1].upper() + der[1:],
+         "de_mois_der": "of " + der if lang == "en" else ("d'" if nom[0] in "ao" else "de ") + der,
+         "res_fin2024": f(v["res_fin2024"], 0), "res_nov2025": f(v["res_nov2025"], 0), "res_mai2026": f(v["res_mai2026"], 0),
          "projets_2026": f(v["projets_2026"], 0), "tot_nov2025": f(v["tot_nov2025"], 0),
          "tot_h2": f(v["tot_h2"], 1 if v["tot_h2"] % 1 else 0), "tot_ind": f(v["tot_ind"], 1 if v["tot_ind"] % 1 else 0),
          "rac_gw": f(v["mw_rte"] / 1000, 1), "rac_mw": f(v["mw_rte"], 0),
@@ -435,22 +477,22 @@ TXT = {
                titre_m="Data centers : puissance réservée et électricité consommée",
                pa="Puissance de raccordement réservée auprès de RTE, en gigawatts (GW)",
                pb="Consommation d'électricité des data centers sur sites dédiés, en térawattheures par an (TWh)",
-               fin2024="Fin 2024", nov2025="Novembre 2025", mai2026="Mai 2026", rac="Déjà raccordés au réseau de RTE ({sites_rte} sites, puissance cumulée ; date de mesure non précisée)",
+               fin2024="Fin 2024", nov2025="Novembre 2025", mai2026="Mai 2026", der="{mois_der_maj}", rac="Déjà raccordés au réseau de RTE ({sites_rte} sites, puissance cumulée ; date de mesure non précisée)",
                avant="mise en service prévue avant 2030", apres="à partir de 2030", abandon="Suspendu (trait gris en bout de barre) : {st_suspendu} GW ; abandonné depuis 2023 : environ {st_abandon} GW",
-               total="Fin 2024 et mai 2026 : total, sans répartition",
+               total="Barres hachurées : total, sans répartition",
                m24="2024, mesurée (réseau de RTE)", m25="2025, mesurée (réseau de RTE)", e24="2024, estimée par RTE (tous\u00a0sites\u00a0dédiés)",
                leg="En novembre 2025" + " :", fourchette="Plein : bas de la fourchette ; contour : jusqu'au haut.",
                t30="2030, deux trajectoires de RTE (tous\u00a0sites\u00a0dédiés)", t35="2035, deux trajectoires de RTE (tous\u00a0sites\u00a0dédiés)",
-               v_fin2024="environ {res_fin2024} GW", v_nov2025="{res_nov2025} GW", v_mai2026="près de {res_mai2026} GW", v_rac="{rac_gw} GW",
+               v_fin2024="environ {res_fin2024} GW", v_nov2025="{res_nov2025} GW", v_mai2026="près de {res_mai2026} GW", v_der="{res_der} GW", v_rac="{rac_gw} GW",
                v_m24="{rpt_2024} TWh", v_m25="près de {rpt_2025} TWh", v_e24="{sd_bas} à {sd_haut} TWh", v_t30="{l2030} à {r2030} TWh", v_t35="{l2035} à {r2035} TWh",
                desc="Deux panneaux, deux grandeurs. Puissance de raccordement réservée par les data centers auprès de RTE : environ {res_fin2024} GW "
                     "fin 2024, {res_nov2025} GW en novembre 2025 (dont {st_avant2030} GW pour une mise en service avant 2030, {st_2030} GW à partir "
-                    "de 2030 et {st_suspendu} GW suspendu), près de {res_mai2026} GW en mai 2026 ; {rac_gw} GW déjà raccordé au réseau de RTE ({sites_rte} sites, selon sa page du {date_web}, sans date de mesure) ; environ "
+                    "de 2030 et {st_suspendu} GW suspendu), près de {res_mai2026} GW en mai 2026, {res_der} GW en {mois_der} ; {rac_gw} GW déjà raccordé au réseau de RTE ({sites_rte} sites, selon sa page web, sans date de mesure) ; environ "
                     "{st_abandon} GW abandonné depuis 2023. Consommation des data centers sur sites dédiés : {rpt_2024} TWh en 2024 et près de "
                     "{rpt_2025} TWh en 2025 mesurés sur le réseau de RTE ; {sd_bas} à {sd_haut} TWh estimés pour l'ensemble en 2024 ; "
                     "{l2030} à {r2030} TWh en 2030 et {l2035} à {r2035} TWh en 2035 dans les deux trajectoires de RTE.",
                source="RTE : Bilan prévisionnel 2025-2035 (déc. 2025), Bilan électrique 2025 (févr. 2026), page « Les data centers en chiffres clés » "
-                      "({date_web}) ; répartition de novembre 2025 mesurée sur la figure 2.3 du Bilan prévisionnel (somme : {actif_dc} GW).",
+                      "({mois_der}, et version archivée pour mai 2026) ; répartition de novembre 2025 mesurée sur la figure 2.3 du Bilan prévisionnel (somme : {actif_dc} GW).",
                note="Une puissance réservée n'est ni une puissance appelée ni une consommation : les deux panneaux ne se comparent pas, "
                     "aucun rapport n'est calculé entre eux. Trajectoires : hypothèses de RTE, non des mesures.",
                montre="En novembre 2025, les data centers avaient réservé {res_nov2025} GW auprès de RTE, dont {st_2030} GW pour une mise en "
@@ -459,22 +501,22 @@ TXT = {
                titre_m="Data centres: reserved capacity and electricity consumed",
                pa="Grid connection capacity reserved with RTE, in gigawatts (GW)",
                pb="Electricity consumption of dedicated-site data centres, in terawatt-hours per year (TWh)",
-               fin2024="End-2024", nov2025="November 2025", mai2026="May 2026", rac="Already connected to RTE's grid ({sites_rte} sites, combined capacity; measurement date not stated)",
+               fin2024="End-2024", nov2025="November 2025", mai2026="May 2026", der="{mois_der_maj}", rac="Already connected to RTE's grid ({sites_rte} sites, combined capacity; measurement date not stated)",
                avant="commissioning planned before 2030", apres="from 2030", abandon="Suspended (grey end tick): {st_suspendu} GW; abandoned since 2023: about {st_abandon} GW",
-               total="End-2024 and May 2026: total, not broken down",
+               total="Hatched bars: total, not broken down",
                m24="2024, metered (RTE's grid)", m25="2025, metered (RTE's grid)", e24="2024, estimated by RTE (all\u00a0dedicated\u00a0sites)",
                leg="In November 2025:", fourchette="Solid: low end of the range; outline: up to the high end.",
                t30="2030, two RTE pathways (all\u00a0dedicated\u00a0sites)", t35="2035, two RTE pathways (all\u00a0dedicated\u00a0sites)",
-               v_fin2024="about {res_fin2024} GW", v_nov2025="{res_nov2025} GW", v_mai2026="nearly {res_mai2026} GW", v_rac="{rac_gw} GW",
+               v_fin2024="about {res_fin2024} GW", v_nov2025="{res_nov2025} GW", v_mai2026="nearly {res_mai2026} GW", v_der="{res_der} GW", v_rac="{rac_gw} GW",
                v_m24="{rpt_2024} TWh", v_m25="nearly {rpt_2025} TWh", v_e24="{sd_bas} to {sd_haut} TWh", v_t30="{l2030} to {r2030} TWh", v_t35="{l2035} to {r2035} TWh",
                desc="Two panels, two quantities. Grid connection capacity reserved by data centres with RTE: about {res_fin2024} GW at end-2024, "
                     "{res_nov2025} GW in November 2025 (of which {st_avant2030} GW for commissioning before 2030, {st_2030} GW from 2030 and {st_suspendu} GW suspended), "
-                    "nearly {res_mai2026} GW in May 2026; {rac_gw} GW already connected to RTE's grid ({sites_rte} sites, according to its web page of {date_web}, with no measurement date); about {st_abandon} GW "
+                    "nearly {res_mai2026} GW in May 2026, {res_der} GW in {mois_der}; {rac_gw} GW already connected to RTE's grid ({sites_rte} sites, according to its web page, with no measurement date); about {st_abandon} GW "
                     "abandoned since 2023. Consumption of dedicated-site data centres: {rpt_2024} TWh in 2024 and nearly {rpt_2025} TWh in 2025 "
                     "metered on RTE's grid; {sd_bas} to {sd_haut} TWh estimated for all of them in 2024; {l2030} to {r2030} TWh in 2030 and "
                     "{l2035} to {r2035} TWh in 2035 in RTE's two pathways.",
                source="RTE: Bilan prévisionnel 2025-2035 (Dec. 2025), Bilan électrique 2025 (Feb. 2026), web page “Les data centers en chiffres clés” "
-                      "({date_web}); November 2025 breakdown measured on figure 2.3 of the Bilan prévisionnel (sum: {actif_dc} GW).",
+                      "({mois_der}, and archived version for May 2026); November 2025 breakdown measured on figure 2.3 of the Bilan prévisionnel (sum: {actif_dc} GW).",
                note="Reserved capacity is neither power drawn nor consumption: the two panels are not comparable, and no ratio is computed "
                     "between them. Pathways: RTE's assumptions, not measurements.",
                montre="In November 2025, data centres had reserved {res_nov2025} GW with RTE, {st_2030} GW of it for commissioning from 2030; "
@@ -524,11 +566,12 @@ def fig(c, Aff, lang):
     # panneau A : gigawatts réservés
     y = 50
     e.append('<text x="0" y="%d" font-size="12" font-weight="600" fill="%s">%s</text>' % (y, BLEU, esc(t["pa"])))
-    vmax = 20.0
+    vmax = 25.0
     H = "url(#dtc-hach)"
     lignes = [(t["fin2024"], [(v["res_fin2024"], H)], t["v_fin2024"]),
               (t["nov2025"], [(c["avant_2030"], BLEU), (st["signe_2030"], BLEU_CLAIR), (st["suspendu"], GRIS)], t["v_nov2025"]),
               (t["mai2026"], [(v["res_mai2026"], H)], t["v_mai2026"]),
+              (t["der"], [(v["res_der"], H)], t["v_der"]),
               (t["rac"], [(v["mw_rte"] / 1000, ANTHR)], t["v_rac"])]
     for i, (lib, segs, val) in enumerate(lignes):
         yy = y + 18 + 34 * i
@@ -621,10 +664,11 @@ def fig_m(c, Aff, lang, svg_d):
             y += 12
         return y
 
-    y = panneau(y, t["pa"], BLEU, 20.0, [
+    y = panneau(y, t["pa"], BLEU, 25.0, [
         (t["fin2024"], [(v["res_fin2024"], H)], t["v_fin2024"], False),
         (t["nov2025"], [(c["avant_2030"], BLEU), (st["signe_2030"], BLEU_CLAIR), (st["suspendu"], GRIS)], t["v_nov2025"], False),
         (t["mai2026"], [(v["res_mai2026"], H)], t["v_mai2026"], False),
+        (t["der"], [(v["res_der"], H)], t["v_der"], False),
         (t["rac"], [(v["mw_rte"] / 1000, ANTHR)], t["v_rac"], False)])
     y += 8
     for k, l in enumerate(pied_figure.coupe(t["total"], 32)):   # hachures d'abord, hors du bloc « En novembre 2025 »
@@ -673,10 +717,13 @@ def lignes_csv(c, meta) -> list[list]:
     v, st = c["v"], c["statuts"]
     lo30, hi30 = sorted(c["f210"]["etiquettes_2030"])
     L, M = "lue dans le texte", "mesurée sur la figure"
-    bp, be, web = SOURCES["bp"][1], SOURCES["be"][1], SOURCES["web"][1] + " (mise à jour du %s)" % meta["web"]["mise_a_jour"]
+    bp, be, web = SOURCES["bp"][1], SOURCES["be"][1], SOURCES["web"][1] + " (relevé de %s)" % v["mois_der"]
+    an, mois = annee_mois(v["mois_der"])
     r = [["puissance_reservee", "centres de données, réseau de transport", "2024-12", v["res_fin2024"], v["res_fin2024"], "GW", "environ", L, web],
          ["puissance_reservee", "centres de données, réseau de transport", "2025-11", v["res_nov2025"], v["res_nov2025"], "GW", "", L, be],
-         ["puissance_reservee", "centres de données, réseau de transport", "2026-05", v["res_mai2026"], v["res_mai2026"], "GW", "près de", L, web],
+         ["puissance_reservee", "centres de données, réseau de transport", "2026-05", v["res_mai2026"], v["res_mai2026"], "GW", "près de", L, WEB_MAI[1]],
+         ["puissance_reservee", "centres de données, réseau de transport", "%d-%02d" % (an, mois), v["res_der"], v["res_der"], "GW", "", L, web],
+         ["puissance_reservee", "tous les consommateurs, réseau de transport", "%d-%02d" % (an, mois), v["tot_der"], v["tot_der"], "GW", "", L, web],
          ["puissance_raccordee", "centres de données raccordés au réseau de RTE (8 sites)", "2026", v["mw_rte"] / 1000, v["mw_rte"] / 1000, "GW", "", L, web]]
     for s in STATUTS:
         r.append(["puissance_reservee_par_statut", "centres de données : " + s.replace("_", " "), "2025-11-01", st[s], st[s], "GW", "à 0,1 GW près", M, bp + ", figure 2.3"])
@@ -706,7 +753,7 @@ def main() -> int:
     check = "--check" in sys.argv[1:] or any(a.startswith("--mutation") for a in sys.argv[1:])
     textes, docs, meta = relever()
     if "--mutation=texte" in sys.argv[1:]:   # témoin du relevé : la phrase de la page web reformulée, la lecture doit s'arrêter
-        textes["web"] = textes["web"].replace("RTE avait réservé près de", "RTE avait réservé environ")
+        textes["web"] = re.sub(r"RTE a(?:vait)? réservé \d+ GW", "RTE a réservé environ vingt GW", textes["web"])
     if "--mutation=doublon" in sys.argv[1:]:  # témoin de l'unicité : une phrase présente deux fois doit arrêter la lecture
         textes["bp"] += " " + textes["bp"]
     v = lire_textes(textes)
@@ -716,8 +763,8 @@ def main() -> int:
     if m:
         fail("mutation %s : aucune garde n'a mordu" % m)
     Aff = {lang: affichage(c, meta, lang) for lang in ("fr", "en")}
-    log("Reserve : %s / %s / %s GW ; nov. 2025 par statut %s (a partir de 2030 : %.1f %%) ; totaux mesures %s ; traces 2030 %s"
-        % (v["res_fin2024"], v["res_nov2025"], v["res_mai2026"], c["statuts"], c["part_2030"],
+    log("Reserve : %s / %s / %s / %s GW ; nov. 2025 par statut %s (a partir de 2030 : %.1f %%) ; totaux mesures %s ; traces 2030 %s"
+        % (v["res_fin2024"], v["res_nov2025"], v["res_mai2026"], v["res_der"], c["statuts"], c["part_2030"],
            {k: round(x, 2) for k, x in c["totaux_mesures"].items()},
            {k: round(c["f210"][k]["2030"], 2) for k in ("lente", "rapide")}))
     figs = {}

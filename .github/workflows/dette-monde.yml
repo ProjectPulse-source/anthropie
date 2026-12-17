@@ -36,6 +36,7 @@ jobs:
     outputs:
       changed: ${{ steps.diff.outputs.changed }}
       sha: ${{ steps.push.outputs.sha }}
+      data_centers: ${{ steps.calc.outputs.data_centers }}
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -84,10 +85,16 @@ jobs:
           python3 scripts/update_empreinte_matieres.py || echecs="$echecs empreinte_matieres"
           # Page « Data centers : les gigawatts reserves annoncent-ils la consommation ? » (27/10/2026) : trois publications de
           # RTE (deux PDF, une page web), relues a chaque passage. Une phrase reformulee par RTE arrete le script SANS rien
-          # ecrire : l'avertissement suffit (les donnees publiees restent celles du dernier releve), et l'echec ne doit pas
-          # bloquer la mise a jour des autres jeux de ce workflow.
+          # ecrire et sans bloquer les autres jeux. 17/12/2026 : un simple avertissement de journal a laisse passer un nouveau
+          # releve de RTE ; une publication changee (sortie 1) ouvre donc un ticket. Source injoignable (sortie 3) : avertissement,
+          # le passage suivant reprend.
           python3 -m pip install --quiet pymupdf==1.25.2
-          python3 scripts/update_data_centers.py || echo "::warning::update_data_centers.py arrete : relire les publications de RTE (phrase ou figure changee)"
+          dc=0; python3 scripts/update_data_centers.py || dc=$?
+          case "$dc" in
+            0) echo "data_centers=success" >> "$GITHUB_OUTPUT" ;;
+            3) echo "data_centers=injoignable" >> "$GITHUB_OUTPUT"; echo "::warning::update_data_centers.py : source injoignable, reprise au passage suivant" ;;
+            *) echo "data_centers=failure" >> "$GITHUB_OUTPUT"; echo "::warning::update_data_centers.py arrete : relire les publications de RTE (phrase ou figure changee)" ;;
+          esac
 
           echo "echecs=$echecs" >> "$GITHUB_OUTPUT"
           [ -z "$echecs" ] || echo "::warning::Jeux en echec :$echecs -- les autres sont publies"
@@ -239,3 +246,16 @@ jobs:
       titre: 'Donnees dette-monde : echec du workflow'
       resultat: ${{ (needs.update.result == 'failure' || needs.deploy.result == 'failure') && 'failure' || 'success' }}
       corps: "${{ needs.update.result == 'failure' && 'Le workflow dette-monde a echoue -- etape : rapatriement, garde (dont gardes de prose : une phrase de la page n est plus soutenue par les donnees), build gate ou push. Repli : `python scripts/update_dette_monde.py` en local ; si une garde de prose bloque, reformuler la phrase de la page, puis commit humain.' || 'Le workflow dette-monde a echoue -- etape : deploiement de la page (la donnee est sur main, la page est en retard). Repli : `python scripts/update_dette_monde.py` en local ; si une garde de prose bloque, reformuler la phrase de la page, puis commit humain.' }}"
+
+  # Publication de RTE (ou du SDES) changee : un ticket a elle, ferme au premier passage ou le generateur retrouve ses phrases.
+  # Source injoignable : ni ouvert, ni ferme (17/12/2026).
+  alerte_data_centers:
+    needs: update
+    if: ${{ !cancelled() && (needs.update.outputs.data_centers == 'success' || needs.update.outputs.data_centers == 'failure') }}
+    permissions:
+      issues: write
+    uses: ./.github/workflows/ticket-flux.yml
+    with:
+      titre: 'Data centers : publication de RTE changee, page non mise a jour'
+      resultat: ${{ needs.update.outputs.data_centers }}
+      corps: "Une phrase ou une figure suivie par update_data_centers.py a change (RTE, ou SDES). La page publiee garde le dernier releve. Geste : relire la publication, adapter le motif et, s il le faut, la phrase de la page : `python scripts/update_data_centers.py --check`."

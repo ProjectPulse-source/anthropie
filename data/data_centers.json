@@ -1,5 +1,5 @@
 {
- "releve_le": "2026-11-11",
+ "releve_le": "2026-12-17",
  "_licence": "CC BY 4.0 — calcul et mesures Stéphane Lalut ; source RTE",
  "meta": {
   "page": "https://stephane-lalut.com/data-centers-puissance-reservee/",
@@ -25,6 +25,10 @@
     "url": "https://www.statistiques.developpement-durable.gouv.fr/la-consommation-delectricite-des-data-centers-en-2024",
     "titre": "SDES, « La consommation d'électricité des data centers en 2024 »",
     "publication": "2026-07-02"
+   },
+   "web_mai": {
+    "url": "https://web.archive.org/web/20261123094614/https://www.rte-france.com/bases-electricite/consommation-electricite/essor-data-centers-france",
+    "titre": "RTE, « Les data centers en chiffres clés », version archivée le 23/11/2026"
    }
   },
   "nature_des_valeurs": {
@@ -35,6 +39,10 @@
   "avertissement": "Une puissance de raccordement réservée n'est ni une puissance appelée ni une consommation ; aucun rapport n'est calculé entre GW et TWh."
  },
  "valeurs": {
+  "mois_der": "octobre 2026",
+  "res_der": 21.0,
+  "part_der": 57.0,
+  "tot_der": 37.0,
   "res_mai2026": 18.0,
   "projets_2026": 80.0,
   "res_fin2024": 5.0,
@@ -115,6 +123,12 @@
   }
  },
  "affichage": {
+  "res_der": "21",
+  "part_der": "57",
+  "tot_der": "37",
+  "mois_der": "octobre 2026",
+  "mois_der_maj": "Octobre 2026",
+  "de_mois_der": "d'octobre 2026",
   "res_fin2024": "5",
   "res_nov2025": "14",
   "res_mai2026": "18",
@@ -172,6 +186,12 @@
   "deux_points": " : "
  },
  "affichage_en": {
+  "res_der": "21",
+  "part_der": "57",
+  "tot_der": "37",
+  "mois_der": "October 2026",
+  "mois_der_maj": "October 2026",
+  "de_mois_der": "of October 2026",
   "res_fin2024": "5",
   "res_nov2025": "14",
   "res_mai2026": "18",

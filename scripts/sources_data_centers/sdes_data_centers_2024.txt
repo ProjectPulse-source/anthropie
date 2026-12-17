@@ -1,0 +1,4 @@
+Source : https://web.archive.org/web/20261205210140/https://www.statistiques.developpement-durable.gouv.fr/la-consommation-delectricite-des-data-centers-en-2024
+Publié le 02/07/2026
+En 2024, 471 centres de données (data centers) consommant plus de 1 GWh par an ont été identifiés en France métropolitaine. Ils consomment au total près de 4,3 TWh.
+la consommation totale d'électricité des centres de données de France métropolitaine est estimée entre 4,3 et 6 TWh, soit 1 à 1,5 % de l'électricité consommée en France.
