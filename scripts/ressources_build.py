@@ -108,7 +108,10 @@ def _textes_svg(svg: str) -> tuple[list[str], int]:
                 # deux lignes ; deux légendes, elles, sont séparées par leur pastille
                 suite = True
         if suite:
-            retenus[-1] += " " + t
+            # Mot coupé à son trait d'union (« Proto- » / « cuneiform », 17/12/2026, ticket 220) : recollé sans espace ;
+            # un trait d'union suspendu (« low- » / « and intermediate-level », « moyen- » / « et long terme ») garde la sienne.
+            coupe = re.search(r"[^\W_]-$", retenus[-1]) and not re.match(r"(?:and|or|to|et|ou|à)\b", t)
+            retenus[-1] += ("" if coupe else " ") + t
             prec = (x, y, fs, classe, mt.end())
             continue
         if not _LETTRE.search(t):
