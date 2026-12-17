@@ -1,0 +1,41 @@
+// =======================================================================
+// Une grille, deux compositions (auteur, 17/12/2026) : dossiers de données des blocs « dette » (questions et
+// prolongements) et « école » de l'index des ressources. Classe .grille-donnees posée par layouts/_default/list.html.
+// Règle : .claude/external-audits/INBOX/ENTRANTE_2026-12-17_regle_cc_0a406aef.pdf (dépôt D:\PRO) ; maquette de
+// référence : ENTRANTE_2026-12-17_dette_pleine_largeur_ded15b53.html.
+//
+// À partir de 1 200 px UTILES (requête de conteneur sur la colonne, jamais sur la fenêtre : une barre de défilement
+// classique retire 17 px) :
+//  - un bloc seul occupe toute la grille, jusqu'au texte qu'il contient : aucun plafond intérieur ;
+//  - deux blocs qui se répondent vont côte à côte : groupes DÉCLARÉS dans la page (<div class="paire">, deux <div>),
+//    jamais formés par rang de paragraphe ; 564 + 72 + 564 px ;
+//  - figure accompagnée : 792 + 40 + 368 px (les plus petits textes des figures, dessinés à 11 px sur 720, s'affichent
+//    à 12,1 px ; règle du site : 12 au moins). La suite de l'analyse reste sous le bloc ; la lecture ne dépasse pas la
+//    figure de plus de 150 px.
+// En dessous : tout s'empile dans l'ordre de lecture (colonne de gauche, puis de droite) ; mesure mobile et tablette,
+// figures téléphone et corps de 17 et 18 px inchangés.
+// =======================================================================
+.home-section.grille-donnees {
+  max-width: 1200px;
+  container: grille / inline-size;
+}
+// Duo empilé tant que la colonne n'a pas 1 200 px, même quand la fenêtre dépasse 1 280 px.
+@media (min-width: 1280px) {
+  .grille-donnees .figure-lecture { display: block; }
+}
+@container grille (min-width: 1200px) {
+  .grille-donnees .figure-lecture {
+    display: grid; grid-template-columns: minmax(0, 1fr) 368px; column-gap: 40px; align-items: start;
+  }
+  .grille-donnees .figure-lecture > figure.figure-ciseau { margin: 0; }
+  .grille-donnees .figure-lecture__texte > :first-child { margin-top: 0; }
+  .grille-donnees .figure-lecture__texte > :last-child { margin-bottom: 0; }
+  .grille-donnees .figure-lecture__texte .cartes-paire { grid-template-columns: minmax(0, 1fr); }
+  .grille-donnees .paire {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 72px; align-items: start;
+    margin: 1.2rem 0;
+  }
+  .grille-donnees .paire > div { min-width: 0; }
+  .grille-donnees .paire > div > :first-child { margin-top: 0; }
+  .grille-donnees .paire > div > :last-child { margin-bottom: 0; }
+}

@@ -113,15 +113,33 @@ The first reason is on the chart: the erosion materialises as payments fall due,
 
 **Because inflation also worked elsewhere in the budget, outside this calculation.** It may have swollen revenue measured in current euros, VAT for instance; it also led to the uprating of pensions and benefits, and to support measures. What is demonstrated here: the inflation surprise reduced the real value of payments already promised. What is possible: the government may have benefited through other channels, including some nominal revenue. What is not established: the total fiscal balance of the inflation surprise. The net effect on revenue is not quantified here, for lack, in the work read, of a comparable causal estimate: same perimeter, same unexpected shock, same period. The gross advantage measured is therefore not an identifiable net fiscal gain, which does not mean that no gain existed.
 
+<div class="paire">
+<div>
+
 **Because inflation-linked bonds worked the other way.** At end-2020, {{< infl-val "idx_n" >}} inflation-linked bonds, worth €{{< infl-val "idx_encours" >}}bn, escaped the erosion. Had the government issued them at a fixed rate rather than inflation-linked, the erosion would have been about €{{< infl-val "idx" >}}bn larger: these bonds protected their holders.
+
+</div>
+<div>
 
 **Because the amount depends on the unit of account.** Measured in units of domestic output (the GDP deflator) rather than in consumer purchasing power, the same erosion is smaller, of the order of €{{< infl-val "defl_bas" >}}bn to €{{< infl-val "defl_haut" >}}bn ([details](#sensibilite)); neither unit measures a fiscal gain.
 
+</div>
+</div>
+
 ## The Banque de France: why interest rates can bite sooner {#achats-banque-centrale}
+
+<div class="paire">
+<div>
 
 The central bank changes how fast a rise in interest rates weighs on the public finances. A fixed-rate bond only becomes more expensive when it is replaced, at maturity, sometimes ten years later. Yet from 2015 to 2022 the Banque de France bought part of those bonds and paid for them with bank reserves, the money banks hold with it, whose remuneration follows current rates. For the government and its central bank taken together, a rise in rates therefore weighs on that share at once, instead of waiting for the bonds to mature.
 
+</div>
+<div>
+
 At end-2022, a lasting one-percentage-point rise across the whole yield curve would have raised the annual interest bill, one year on, by €{{< infl-val "qe_sc1" >}}bn for the government and the Banque de France taken together ({{< infl-val "qe_sc1_pib" >}} percentage points of GDP), against €{{< infl-val "qe_sm1" >}}bn for central-government marketable debt alone: {{< infl-val "qe_r1" >}} times as much. At a five-year horizon the ratio falls to {{< infl-val "qe_r5" >}} (€{{< infl-val "qe_sc5" >}}bn against €{{< infl-val "qe_sm5" >}}bn): central-bank purchases mainly brought the repricing forward in time. This scenario measures an exposure, it forecasts nothing: a rise in policy rates need not shift the whole curve.
+
+</div>
+</div>
 
 <figure class="figure-ciseau">
   <picture>

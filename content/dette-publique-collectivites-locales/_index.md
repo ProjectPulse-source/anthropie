@@ -119,9 +119,18 @@ La somme des encours des quatre catégories suivies par l'OFGL ({{< coll-val "of
 
 ## Deux récits, une même série {#deux-recits}
 
+<div class="paire">
+<div>
+
 L'Association des maires de France, en réponse à la Cour des comptes (juin 2025)&nbsp;: «&nbsp;Considérer les collectivités locales comme la variable d'ajustement des erreurs de stratégie de l'exécutif ne fait que creuser le déficit public […]&nbsp;» La Cour des comptes (septembre 2025), «&nbsp;sans se prononcer en opportunité sur son montant&nbsp;», appelle à «&nbsp;organiser dans la durée la participation des collectivités au redressement des finances publiques&nbsp;».
 
+</div>
+<div>
+
 La même série donne un appui à chaque lecture. La dépense des administrations locales est passée de {{< coll-val "te_0" >}}&nbsp;% du PIB en {{< coll-val "te_a0" >}} à {{< coll-val "te_pic" >}}&nbsp;% en {{< coll-val "te_apic" >}}&nbsp;: c'est l'argument d'une participation des collectivités à l'effort. Elle était revenue à {{< coll-val "ep_te_pc_a1" >}}&nbsp;% en {{< coll-val "ep_a1" >}}, au terme de la baisse des dotations, et s'établit à {{< coll-val "te_fin" >}}&nbsp;% en {{< coll-val "an_fin" >}}&nbsp;: c'est l'argument de collectivités déjà mises à contribution. Aucune des deux lectures ne suffit seule&nbsp;; la question utile est de savoir quand, par quel canal et dans quelle unité une contrainte s'observe.
+
+</div>
+</div>
 
 <span id="le-paradoxe-apparent-peu-endettées-très-contraintes"></span>
 
@@ -236,11 +245,20 @@ Les comparaisons se font ici par périmètre statistique, non par compétences e
 
 {{< fig-actions id="europe" >}}
 
+<div class="paire">
+<div>
+
 **En Espagne**, la dette territoriale passe de {{< coll-val "es_dette_deb" >}}&nbsp;% du PIB en {{< coll-val "an_dette_deb" >}} à {{< coll-val "es_dette_fin" >}}&nbsp;% en {{< coll-val "an_dette_fin" >}}, portée par les communautés autonomes, et l'investissement territorial perd {{< coll-val "es_inv_baisse_pct" >}}&nbsp;% entre son plus haut des années 2000 et son plus bas des années 2010 (tableau ci-dessous). Mais cette dette ne mesure pas un report de contrainte vers le bas&nbsp;: en {{< coll-val "an_ggd" >}}, {{< coll-val "es_detenu_etat" >}}&nbsp;points de PIB sur {{< coll-val "es_detenu_total" >}}, soit {{< coll-val "es_part_etat_pct" >}}&nbsp;%, sont détenus par l'État central lui-même, notamment par le Fondo de Liquidez Autonómico, par lequel l'État prête aux communautés autonomes. Ce fonds, créé en 2012 (Real Decreto-ley 21/2012, articles&nbsp;9 et 14), est devenu en 2015 un compartiment du Fondo de Financiación a Comunidades Autónomas (Real Decreto-ley 17/2014, article&nbsp;6). La part équivalente est de {{< coll-val "it_part_etat_pct" >}}&nbsp;% en Italie, de {{< coll-val "fr_part_etat_pct" >}}&nbsp;% en France et de {{< coll-val "de_part_etat_pct" >}}&nbsp;% en Allemagne. **Qui porte une dette et qui la finance sont deux questions distinctes.**
+
+</div>
+<div>
 
 **En Italie**, les trois indicateurs vont dans le même sens&nbsp;: la dette territoriale redescend de {{< coll-val "it_dette_pic" >}}&nbsp;% du PIB en {{< coll-val "it_dette_pic_annee" >}} à {{< coll-val "it_dette_fin" >}}&nbsp;% en {{< coll-val "an_dette_fin" >}}, le solde est excédentaire {{< coll-val "it_excedents" >}}&nbsp;années sur huit entre 2012 et 2019 (France&nbsp;: {{< coll-val "fr_excedents" >}}), et l'investissement est divisé par deux entre son plus haut des années 2000 et son plus bas des années 2010. Ces concomitances n'isolent pas l'effet des règles nationales — le pacte de stabilité interne, institué en 1999 et abandonné pour les collectivités locales en 2016 — de celui de la crise des dettes souveraines.
 
 **En Allemagne**, la dette territoriale reste nettement sous son pic de {{< coll-val "de_dette_pic_annee" >}} ({{< coll-val "de_dette_pic" >}}&nbsp;%, {{< coll-val "de_dette_fin" >}}&nbsp;% en {{< coll-val "an_dette_fin" >}}), avec un recul d'investissement limité ({{< coll-val "de_inv_baisse_pct" >}}&nbsp;% entre son plus haut des années 2000 et son plus bas des années 2010)&nbsp;; elle est portée surtout par les Länder.
+
+</div>
+</div>
 
 La comparaison ne fait apparaître aucun classement unique&nbsp;: dette, solde et investissement ordonnent les quatre pays différemment. Elle fait voir des configurations opposées, compatibles avec une contrainte de finances publiques qui circulerait entre niveaux d'administration sous des formes différentes — baisse de dotation, recul d'investissement, dette, ou financement du niveau territorial par le centre.
 
@@ -342,11 +360,20 @@ Cette page montre par quels canaux une contrainte peut atteindre les finances lo
 
 ## D'où viennent ces chiffres {#sources}
 
+<div class="paire">
+<div>
+
 **Comptabilité nationale** — Eurostat, administrations publiques par sous-secteur, SEC 2010&nbsp;: comptes annuels (`gov_10a_main`&nbsp;: formation brute de capital fixe P51G, transferts courants reçus D73REC, impôts D2, D5 et D91, recettes TR, dépenses TE, solde B9), dette trimestrielle (`gov_10q_ggdebt`), dette par secteur détenteur (`gov_10dd_ggd`), PIB nominal et dette de la notification (`gov_10dd_edpt1`), PIB des comptes nationaux en témoin du dénominateur (`nama_10_gdp`). Les points de PIB de la cascade sont calculés sur le PIB des mêmes comptes annuels&nbsp;; la croissance du PIB citée est celle de la notification.
 
 **Comptes de gestion** — OFGL, bases consolidées des communes, des intercommunalités, des départements et des régions (data.ofgl.fr, données DGFiP).
 
+</div>
+<div>
+
 **Textes** — code général des collectivités territoriales, articles L.&nbsp;1612-4 et L.&nbsp;1613-1&nbsp;; loi n°&nbsp;2018-32 du {{< coll-val "cahors_date_lpfp" >}} de programmation des finances publiques pour les années 2018 à 2022, articles 13 et 29&nbsp;; loi n°&nbsp;2020-290 du {{< coll-val "cahors_date_urgence" >}} d'urgence pour faire face à l'épidémie de covid-19, article 12&nbsp;; lois de finances pour 2020 (art.&nbsp;16), 2021 (art.&nbsp;8 et 29), 2025 (art.&nbsp;186) et 2026&nbsp;; projet de loi de finances déposé le {{< coll-val "plf_depot" >}} et avis du Haut Conseil des finances publiques sur ce projet&nbsp;; tous lus dans le texte, et archivés avec leur empreinte sauf les lois de finances pour 2020, 2021 et 2026&nbsp;; Real Decreto-ley 21/2012 et loi organique 2/2012 (Espagne)&nbsp;; loi n°&nbsp;448/1998, art.&nbsp;28, et loi n°&nbsp;208/2015 (Italie, pacte de stabilité interne puis règle d'équilibre)&nbsp;; Insee, *Les comptes des administrations publiques* en 2010, 2014 et 2015&nbsp;; Cour des comptes, *Les finances publiques locales 2025* et réponses publiées.
+
+</div>
+</div>
 
 Les calculs, les gardes et les figures sont produits par un script unique, relancé chaque semaine&nbsp;; les montants sont lus dans les séries d'Eurostat et de l'OFGL et dans les textes archivés (Légifrance, projet de loi de finances). Le script s'arrête si une donnée ne vérifie plus l'une des phrases chiffrées qu'il contrôle, ou si la page emploie l'une des formulations qu'il interdit. Le partage du reversement du DILICO, tiré de l'article 186 de la loi de finances pour 2025, est écrit dans le texte. **Télécharger les données** (licence CC BY 4.0)&nbsp;: [CSV](/dette_collectivites.csv), en format long, lisible dans un tableur&nbsp;; [JSON](/dette_collectivites.json), avec les calculs, les définitions et le compte rendu des gardes.
 

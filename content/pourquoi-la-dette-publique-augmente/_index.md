@@ -85,15 +85,28 @@ ressource:  # index /ressources/ (layouts/ressources/list.html)
 **Le résultat en une phrase.** Les intérêts ({{< dyn-val "effet_interets" >}} points) et la croissance du PIB nominal (−{{< dyn-val "effet_croissance" >}}) se compensent presque&nbsp;: leur effet net n'est que de {{< dyn-val "effet_net" >}} {{< dyn-val "effet_net_pt" >}} sur trente ans, mais il additionne deux périodes opposées, {{< dyn-val "tc_avant" >}} points avant {{< dyn-val "tc_bascule" >}} et {{< dyn-val "tc_apres" >}} depuis&nbsp;; les ajustements flux-stock, ce qui ne passe pas par le déficit, ajoutent {{< dyn-val "flux_stock_nb" >}} points.
 
 </div>
+
+**Comment des intérêts payés peuvent-ils «&nbsp;s'annuler&nbsp;»&nbsp;?** Ils ne s'annulent pas&nbsp;: ils sont une charge réelle&nbsp;; toutes choses égales par ailleurs, ils augmentent le besoin de financement et contribuent à accroître la dette. Mais la page mesure un ratio, la dette rapportée à la richesse produite dans l'année, et cette richesse grossit elle aussi.
+
 </div>
 </div>
 
-**Comment des intérêts payés peuvent-ils «&nbsp;s'annuler&nbsp;»&nbsp;?** Ils ne s'annulent pas&nbsp;: ils sont une charge réelle&nbsp;; toutes choses égales par ailleurs, ils augmentent le besoin de financement et contribuent à accroître la dette. Mais la page mesure un ratio, la dette rapportée à la richesse produite dans l'année, et cette richesse grossit elle aussi. Prenez une dette égale au PIB et isolez les intérêts, sans autre dépense, recette ni opération financière, en les finançant par un nouvel emprunt&nbsp;: si les intérêts de l'année augmentent la dette d'un cinquantième et que le PIB augmente aussi d'un cinquantième, la dette a augmenté en euros, mais le ratio n'a pas bougé. Les intérêts n'ont pas disparu&nbsp;: c'est la progression du dénominateur qui compense leur effet sur le ratio.
+<div class="paire">
+<div>
+
+Prenez une dette égale au PIB et isolez les intérêts, sans autre dépense, recette ni opération financière, en les finançant par un nouvel emprunt&nbsp;: si les intérêts de l'année augmentent la dette d'un cinquantième et que le PIB augmente aussi d'un cinquantième, la dette a augmenté en euros, mais le ratio n'a pas bougé. Les intérêts n'ont pas disparu&nbsp;: c'est la progression du dénominateur qui compense leur effet sur le ratio.
+
+</div>
+<div>
 
 Les {{< dyn-val "effet_interets" >}} points «&nbsp;effacés&nbsp;» pour l'essentiel par la croissance sont donc des contributions, cumulées sur trente ans, à l'évolution d'un ratio, pas une somme versée égale à {{< dyn-val "effet_interets" >}}&nbsp;% du PIB. Qui reçoit ces intérêts et qui supporte ce que la dette coûte est l'objet de [Qui paie vraiment la dette publique&nbsp;?](/qui-paie-la-dette-publique/)
 
+</div>
+</div>
+
 ## Année par année, quels termes contribuent à la variation du ratio&nbsp;? {#annee-par-annee}
 
+<div class="figure-lecture">
 <figure class="figure-ciseau">
   <picture>
     <source media="screen and (max-width: 899px)" srcset="/img/dette-dynamique-annuelle-m.svg" width="300" height="725">
@@ -101,18 +114,40 @@ Les {{< dyn-val "effet_interets" >}} points «&nbsp;effacés&nbsp;» pour l'esse
   </picture>
   <figcaption>Contributions annuelles à la variation du ratio dette/PIB, France (Eurostat). La somme des trois barres égale la variation, marquée par le point noir. Ici, les couleurs désignent des termes, non le sens de leur effet comme dans la cascade.</figcaption>
 </figure>
+<div class="figure-lecture__texte">
 
 Trois périodes se dégagent&nbsp;: l'effet taux–croissance domine la première, les déficits primaires les deux suivantes, et l'effet taux–croissance change de signe dans la dernière. La bascule de {{< dyn-val "tc_bascule" >}}, qui partage la série en deux pour l'effet taux–croissance, tombe à l'intérieur de la deuxième période.
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **{{< dyn-val "p1_lib" >}}&nbsp;: l'effet taux–croissance.** Le ratio gagne {{< dyn-val "p1_hausse_abs" >}} points. Le taux implicite de la dette, c'est-à-dire le taux moyen auquel revient l'ensemble de la dette, dépasse alors, en moyenne, la croissance nominale&nbsp;: l'effet taux–croissance ajoute {{< dyn-val "p1_taux_croissance_abs" >}} points, quand le solde primaire, proche de l'équilibre et parfois excédentaire, contribue pour {{< dyn-val "p1_deficits" >}}.
 
 **{{< dyn-val "p2_lib" >}}&nbsp;: les déficits primaires.** Le ratio gagne {{< dyn-val "p2_hausse_abs" >}} points, dont {{< dyn-val "p2_deficits" >}} par les déficits primaires et {{< dyn-val "p2_taux_croissance" >}} par l'effet taux–croissance. L'année 2009 compte à elle seule {{< dyn-val "hausse_2009" >}} points&nbsp;: le déficit primaire se creuse, le PIB recule et les ajustements flux-stock pèsent aussi, trois mouvements qui coïncident avec la crise financière.
 
+</div>
+<div>
+
 **{{< dyn-val "p3_lib" >}}&nbsp;: la croissance nominale freine le ratio, les déficits le poussent.** Le ratio gagne {{< dyn-val "p3_hausse_abs" >}} points. En 2020, il bondit de {{< dyn-val "hausse_2020" >}} points, avec la crise sanitaire. De 2021 à 2023, la forte croissance du PIB nominal, hausse des prix comprise, fait baisser le ratio&nbsp;: l'effet taux–croissance retire {{< dyn-val "effet_2021_2023" >}} points au ratio, plus que les déficits primaires n'en ajoutent ({{< dyn-val "deficits_2021_2023" >}}). Cette décomposition ne sépare pas la part des prix de celle de la croissance réelle&nbsp;; [L'inflation a-t-elle allégé la dette&nbsp;?](/inflation-et-dette-publique/) mesure autre chose&nbsp;: ce que l'inflation non prévue de 2021-2023 a retiré à la valeur réelle des paiements promis sur la dette de l'État à taux fixe. Depuis 2024, le ratio remonte.
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **Le taux implicite remonte depuis son point bas de {{< dyn-val "ti_creux_an" >}}, surtout par un saut en 2022.** Après {{< dyn-val "ti_creux" >}}&nbsp;% en {{< dyn-val "ti_creux_an" >}}, il augmente légèrement en 2021 ({{< dyn-val "ti_2021" >}}&nbsp;%), bondit en 2022 ({{< dyn-val "ti_2022" >}}&nbsp;%), puis progresse plus lentement. Ce saut ne vient pas seulement du renouvellement des titres aux taux nouveaux&nbsp;: en 2022, l'inflation a aussi fortement accru la charge comptabilisée des obligations de l'État indexées sur les prix, selon le rapport du Sénat sur les comptes de l'année. Les comptes présentés ici ne permettent pas de séparer la part de chaque mécanisme dans le taux implicite de l'ensemble des administrations publiques.
 
+</div>
+<div>
+
 **Les comptes de {{< dyn-val "annee_fin" >}} restent révisables.** Ceux de cette page sont les séries d'Eurostat {{< dyn-val "maj_long" >}}. {{< dyn-val "insee_phrase" >}} Cette année-là, taux implicite ({{< dyn-val "taux_implicite_dernier" >}}&nbsp;%) et croissance nominale ({{< dyn-val "croissance_derniere" >}}&nbsp;%) sont presque égaux, et l'effet taux–croissance est voisin de zéro&nbsp;: un écart aussi mince ne dit pas dans quel sens l'effet ira ensuite.
+
+</div>
+</div>
 
 Sur les {{< dyn-val "annees_total" >}} années de la série, le solde primaire n'a été excédentaire que {{< dyn-val "annees_excedent" >}} fois. Ce décompte décrit une récurrence&nbsp;; il ne dit pas si chacun de ces déficits était souhaitable, évitable ou conjoncturel.
 
@@ -124,14 +159,24 @@ Le déficit primaire est l'écart entre les dépenses hors intérêts et les rec
 - **De {{< dyn-val "tresor_debut" >}} à {{< dyn-val "tresor_fin" >}}**, la période retenue par la direction générale du Trésor&nbsp;: les dépenses hors intérêts varient de {{< dyn-val "tresor_dep_hi" >}} {{< dyn-val "tresor_dep_hi_pt" >}}, les recettes de {{< dyn-val "tresor_rec" >}}. La hausse des dépenses domine.
 - **De {{< dyn-val "tresor_debut" >}} à {{< dyn-val "ofce_fin" >}}**, la fenêtre commune aux deux&nbsp;: les dépenses hors intérêts varient de {{< dyn-val "croise_dep_hi" >}} {{< dyn-val "croise_dep_hi_pt" >}}, les recettes de {{< dyn-val "croise_rec" >}}. Le recul des recettes domine de nouveau.
 
+<div class="paire">
+<div>
+
 **Le diagnostic dépend des deux bornes.** Il change avec l'année de départ, mais aussi avec l'année d'arrivée&nbsp;: en finissant en {{< dyn-val "ofce_fin" >}} plutôt qu'en {{< dyn-val "tresor_fin" >}}, la même année de départ donne la conclusion inverse. Deux comparaisons exactes, sur des périodes différentes, peuvent donc conduire à des constats descriptifs opposés — aucune ne suffit, à elle seule, à établir les causes des déficits ni à désigner la politique qu'il aurait fallu conduire. La page mesure un même indicateur d'Eurostat sur ces fenêtres&nbsp;; elle ne rend pas équivalents les travaux de l'OFCE et du Trésor, qui diffèrent aussi par leurs définitions et leurs questions&nbsp;: devant l'un ou l'autre de ces travaux, il faut d'abord demander&nbsp;: «&nbsp;de quelle année à quelle année&nbsp;?&nbsp;». Deux fenêtres également exactes ne sont pas pour autant également pertinentes&nbsp;: une période se justifie par la question posée (l'effet de décisions prises depuis telle date, la situation d'avant une crise), non par le résultat qu'elle donne. 
 
+</div>
+<div>
+
 **Ce qui retourne la conclusion entre les deux fenêtres qui partent de {{< dyn-val "tresor_debut" >}}, ce sont les recettes.** Les dépenses hors intérêts varient de la même quantité dans les deux fenêtres, à l'arrondi près&nbsp;; les recettes, elles, remontent de {{< dyn-val "rec_fin_abs" >}} {{< dyn-val "rec_fin_pt" >}} de PIB en {{< dyn-val "tresor_fin" >}}. Sur {{< dyn-val "tresor_debut" >}}-{{< dyn-val "tresor_fin" >}}, la hausse des dépenses ne l'emporte sur le recul des recettes que de {{< dyn-val "tresor_marge" >}}&nbsp;point&nbsp;: une révision des comptes de cet ordre suffirait à retourner le constat. Le constat sur {{< dyn-val "ofce_debut" >}}-{{< dyn-val "ofce_fin" >}}, qui s'arrête avant {{< dyn-val "tresor_fin" >}}, ne dépend pas de cette révision. C'est l'atténuation du recul des recettes, non un mouvement des dépenses, qui fait basculer leur poids relatif. Ces mouvements sont mesurés en part de PIB&nbsp;: ils peuvent venir du numérateur, du dénominateur, ou des deux. Et un déficit qui se réduit n'a pas disparu&nbsp;: en {{< dyn-val "tresor_fin" >}}, le solde primaire reste déficitaire et la dette continue de monter. Ces comparaisons, sur des comptes encore révisables, ne disent pas quelles décisions ont produit ces mouvements, ni ce qu'il faudrait corriger. Ce que l'OFCE et la direction générale du Trésor en concluent, et sur quels objets, est confronté plus bas.
+
+</div>
+</div>
 
 ## Conjoncture ou structure&nbsp;? {#conjoncture}
 
 Un déficit peut tenir à la conjoncture&nbsp;: quand l'activité reste sous son niveau potentiel (celui qu'elle pourrait soutenir durablement sans tensions sur les prix), les recettes fléchissent et certaines dépenses augmentent, puis le déficit se résorbe avec la reprise. Il peut aussi être structurel, et demeurer quand l'économie revient à son potentiel. Trois institutions estiment ce partage, chacune avec sa méthode&nbsp;: la Commission européenne, le FMI et l'OCDE.
 
+<div class="figure-lecture">
 <figure class="figure-ciseau">
   <picture>
     <source media="screen and (max-width: 899px)" srcset="/img/dette-dynamique-conjoncture-m.svg" width="300" height="778">
@@ -139,14 +184,27 @@ Un déficit peut tenir à la conjoncture&nbsp;: quand l'activité reste sous son
   </picture>
   <figcaption>Solde primaire corrigé du cycle selon trois estimations (FMI depuis 1996, Commission et OCDE depuis 2010), et solde primaire observé (Eurostat). Les zones grises marquent les deux périodes comparées.</figcaption>
 </figure>
+<div class="figure-lecture__texte">
 
 **Sur {{< dyn-val "cs_apres_lib" >}}, le déficit ne se résorberait pas avec la seule conjoncture.** Corrigé du cycle, le solde primaire est plus bas sur {{< dyn-val "cs_apres_lib" >}} que sur {{< dyn-val "cs_avant_lib" >}} dans les trois estimations&nbsp;: de {{< dyn-val "cs_ce_saut_pt" >}} selon la Commission ({{< dyn-val "cs_ce_avant" >}}&nbsp;% puis {{< dyn-val "cs_ce_apres" >}}&nbsp;% du PIB potentiel), de {{< dyn-val "cs_fmi_saut_pt" >}} selon le FMI ({{< dyn-val "cs_fmi_avant" >}}&nbsp;% puis {{< dyn-val "cs_fmi_apres" >}}&nbsp;%) et de {{< dyn-val "cs_ocde_saut_pt" >}} selon l'OCDE ({{< dyn-val "cs_ocde_avant" >}}&nbsp;% puis {{< dyn-val "cs_ocde_apres" >}}&nbsp;%). Sur {{< dyn-val "cs_apres_lib" >}}, l'écart, calculé ici, entre le solde observé et le solde corrigé du cycle que le FMI publie dans la même édition est de {{< dyn-val "cs_fmi_conj_pt" >}}, l'un rapporté au PIB, l'autre au PIB potentiel.
 
 **Ce sont trois estimations, et elles ne coïncident pas.** La Commission et l'OCDE retirent aussi les mesures ponctuelles (recettes ou dépenses exceptionnelles, sans lendemain), le FMI non&nbsp;; et chacune repose sur une estimation de la production potentielle, qui n'est pas une mesure et se révise. La page donne les trois valeurs, sans en faire la moyenne.
 
+</div>
+</div>
+
+<div class="paire">
+<div>
+
 **En moyenne sur {{< dyn-val "cs_long_lib" >}}, le solde corrigé du cycle était proche de l'équilibre.** Des trois soldes de la figure, seul celui du FMI y est tracé avant 2010&nbsp;; l'OCDE publie son solde sous-jacent depuis 1995, et la Commission son solde corrigé du cycle depuis 1978. Son solde primaire corrigé du cycle vaut en moyenne {{< dyn-val "cs_fmi_long" >}}&nbsp;% du PIB potentiel sur {{< dyn-val "cs_long_lib" >}}, {{< dyn-val "cs_fmi_crise" >}}&nbsp;% sur {{< dyn-val "cs_crise_lib" >}}, {{< dyn-val "cs_fmi_avant" >}}&nbsp;% sur {{< dyn-val "cs_avant_lib" >}}, puis {{< dyn-val "cs_fmi_apres" >}}&nbsp;% sur {{< dyn-val "cs_apres_lib" >}}. Cette moyenne réunit des excédents à la fin des années 1990 et des déficits dès 2002&nbsp;: le déficit corrigé précède la crise de 2008&nbsp;; creusé après elle, il a été en partie résorbé, et celui d'après 2020 ne l'est pas à ce jour. Cette succession date les dégradations&nbsp;; elle ne suffit pas à établir que les crises les ont produites.
 
+</div>
+<div>
+
 **Par où&nbsp;: les recettes sur la période récente, les dépenses sur la longue.** Les recettes et les dépenses hors intérêts corrigées du cycle que publie la Commission redonnent exactement son solde corrigé. De {{< dyn-val "cs_avant_lib" >}} à {{< dyn-val "cs_apres_lib" >}}, ce solde baisse de {{< dyn-val "cs_ca_saut_pt" >}}&nbsp;: les recettes corrigées reculent de {{< dyn-val "cs_rec_pt" >}}, les dépenses corrigées varient de {{< dyn-val "cs_dep" >}}&nbsp;point. Le solde structurel cité plus haut baisse de {{< dyn-val "cs_ce_saut_pt" >}}, un écart qui peut tenir à ce qu'il retire aussi les mesures ponctuelles, surtout présentes en 2019. Depuis {{< dyn-val "cs_long_lib" >}} en revanche, les dépenses corrigées ont augmenté de {{< dyn-val "cs_l_dep" >}}&nbsp;points de PIB potentiel et les recettes de {{< dyn-val "cs_l_rec" >}}&nbsp;: sur la longue période, la hausse des dépenses domine. Comme pour les fenêtres de l'OFCE et du Trésor plus haut, la réponse dépend des années comparées.
+
+</div>
+</div>
 
 **Ce que ce partage ne dit pas.** Une recette corrigée du cycle qui baisse mêle les baisses d'impôts décidées et le rendement spontané de l'impôt, qui peut croître moins vite que l'économie. Ces séries ne séparent pas les deux&nbsp;: elles disent où le déficit s'est creusé, et que la conjoncture ne suffit pas à l'expliquer, non quelles décisions l'ont creusé. Les comptes de la Cour des comptes les séparent&nbsp;; la section suivante les rapproche des séries d'Eurostat et de l'INSEE, et montre qu'une part de ce recul des recettes a son pendant en dépense.
 
@@ -178,9 +236,20 @@ En % du PIB potentiel (en % du PIB pour le solde observé)&nbsp;; un nombre nég
 
 ## Baisses d'impôts ou recettes qui ralentissent&nbsp;? {#mesures}
 
+<div class="paire">
+<div>
+
 Une recette peut reculer en part de PIB parce que la loi l'a réduite, ou parce qu'à législation inchangée elle croît moins vite que l'économie. La Cour des comptes sépare chaque année ces deux mouvements pour les prélèvements obligatoires (impôts et cotisations sociales)&nbsp;: leur évolution spontanée, à législation constante, et les mesures nouvelles, hausses ou baisses décidées, chiffrées par l'administration. Cumulées depuis 2015 et ramenées aux deux périodes de la section précédente, ses séries permettent d'éprouver une lecture du déficit récent&nbsp;: des baisses d'impôts pérennes, dont le coût serait resté masqué jusqu'en 2023 par des recettes dynamiques.
 
-**Plus d'un tiers du recul des recettes observées tient à la façon de compter les crédits d'impôt restituables, et il a son pendant en dépense.** Ces crédits peuvent être remboursés au-delà de l'impôt dû. Selon les règles européennes, Eurostat, comme la Commission, compte donc les impôts avant ces crédits et range les crédits parmi les dépenses&nbsp;; l'INSEE et la Cour calculent les prélèvements obligatoires nets de ces crédits. Or le plus important d'entre eux, le crédit d'impôt pour la compétitivité et l'emploi (CICE), a été remplacé en 2019 par une baisse pérenne des cotisations patronales&nbsp;: la recette brute a baissé, la dépense de crédit d'impôt aussi. Les crédits d'impôt qu'Eurostat ajoute aux recettes passent de {{< dyn-val "mn_ptc_avant" >}}&nbsp;% du PIB sur {{< dyn-val "cs_avant_lib" >}} à {{< dyn-val "mn_ptc_apres" >}}&nbsp;% sur {{< dyn-val "cs_apres_lib" >}}. Nets de ces crédits, les prélèvements obligatoires reculent de {{< dyn-val "mn_po" >}}&nbsp;{{< dyn-val "mn_po_pt" >}} de PIB, et non de {{< dyn-val "mn_tr" >}} comme les recettes totales, corrigées du cycle ou non&nbsp;; le reste, écart de rapprochement entre ces séries, varie de {{< dyn-val "mn_hors_po" >}}&nbsp;{{< dyn-val "mn_hors_po_pt" >}}. Retirée aussi des dépenses hors intérêts observées, la même série porte leur hausse à environ {{< dyn-val "mn_dep_nette" >}}&nbsp;{{< dyn-val "mn_dep_nette_pt" >}} de PIB au lieu de {{< dyn-val "mn_dep" >}}. Ce chiffre reste une estimation&nbsp;: dans ses comptes actuels, en base 2020, l'INSEE enregistre la dépense de crédit d'impôt l'année où naît le droit, et la recette l'année où le crédit s'impute. Le solde, lui, ne change pas&nbsp;: c'est le partage entre recettes et dépenses qui change.
+**Plus d'un tiers du recul des recettes observées tient à la façon de compter les crédits d'impôt restituables, et il a son pendant en dépense.** Ces crédits peuvent être remboursés au-delà de l'impôt dû. Selon les règles européennes, Eurostat, comme la Commission, compte donc les impôts avant ces crédits et range les crédits parmi les dépenses&nbsp;; l'INSEE et la Cour calculent les prélèvements obligatoires nets de ces crédits.
+
+</div>
+<div>
+
+Or le plus important d'entre eux, le crédit d'impôt pour la compétitivité et l'emploi (CICE), a été remplacé en 2019 par une baisse pérenne des cotisations patronales&nbsp;: la recette brute a baissé, la dépense de crédit d'impôt aussi. Les crédits d'impôt qu'Eurostat ajoute aux recettes passent de {{< dyn-val "mn_ptc_avant" >}}&nbsp;% du PIB sur {{< dyn-val "cs_avant_lib" >}} à {{< dyn-val "mn_ptc_apres" >}}&nbsp;% sur {{< dyn-val "cs_apres_lib" >}}. Nets de ces crédits, les prélèvements obligatoires reculent de {{< dyn-val "mn_po" >}}&nbsp;{{< dyn-val "mn_po_pt" >}} de PIB, et non de {{< dyn-val "mn_tr" >}} comme les recettes totales, corrigées du cycle ou non&nbsp;; le reste, écart de rapprochement entre ces séries, varie de {{< dyn-val "mn_hors_po" >}}&nbsp;{{< dyn-val "mn_hors_po_pt" >}}. Retirée aussi des dépenses hors intérêts observées, la même série porte leur hausse à environ {{< dyn-val "mn_dep_nette" >}}&nbsp;{{< dyn-val "mn_dep_nette_pt" >}} de PIB au lieu de {{< dyn-val "mn_dep" >}}. Ce chiffre reste une estimation&nbsp;: dans ses comptes actuels, en base 2020, l'INSEE enregistre la dépense de crédit d'impôt l'année où naît le droit, et la recette l'année où le crédit s'impute. Le solde, lui, ne change pas&nbsp;: c'est le partage entre recettes et dépenses qui change.
+
+</div>
+</div>
 
 **Les mesures, à elles seules, retirent davantage que ce recul net.**
 
@@ -192,11 +261,22 @@ Une recette peut reculer en part de PIB parce que la loi l'a réduite, ou parce 
 | Évolution spontanée plus rapide que le PIB (effet d'élasticité cumulé) | {{< dyn-val "mn_el" >}} |
 | Écart de bouclage | {{< dyn-val "mn_ecart" >}} |
 
+<div class="paire">
+<div>
+
 Dans cette reconstitution, les mesures cumulées retirent {{< dyn-val "mn_mes_abs" >}}&nbsp;{{< dyn-val "mn_mes_abs_pt" >}}, près du double du recul observé&nbsp;: des recettes spontanément plus dynamiques que le PIB en compensent encore {{< dyn-val "mn_el_abs" >}}. Pour 2017-2022, la Cour publie en base 2020, en points de PIB, des mesures de {{< dyn-val "mn_c_mes" >}} et une évolution spontanée de {{< dyn-val "mn_c_sp" >}}&nbsp;; en rapportant, comme elle le fait pour 2018-2023, le cumul des mesures en euros au PIB de la dernière année, le même calcul donne ici {{< dyn-val "mn_tc_mes" >}} et {{< dyn-val "mn_tc_sp" >}}. Rapportées chacune au PIB de son année, comme dans le tableau, ces mesures pèsent {{< dyn-val "mn_t_mes" >}}. D'une année à l'autre, l'écart de bouclage avec le taux publié par l'INSEE ne dépasse pas {{< dyn-val "mn_ec_max" >}}&nbsp;{{< dyn-val "mn_ec_max_pt" >}}.
 
-**Le masquage, puis la normalisation.** De 2017 à 2022, l'élasticité compense presque exactement les baisses décidées, dont la Cour détaille les montants&nbsp;; parmi les plus fortes&nbsp;: suppression de la taxe d'habitation ({{< dyn-val "mn_th" >}}&nbsp;Md€), baisse des impôts de production ({{< dyn-val "mn_ip" >}}&nbsp;Md€) et du taux de l'impôt sur les sociétés ({{< dyn-val "mn_is" >}}&nbsp;Md€), réforme du barème de l'impôt sur le revenu ({{< dyn-val "mn_ir" >}}&nbsp;Md€). Le taux de prélèvements obligatoires de 2022, {{< dyn-val "mn_po2022" >}}&nbsp;% du PIB, est ainsi proche de celui de 2017, {{< dyn-val "mn_po2017" >}}&nbsp;%. Puis l'élasticité se retourne et retire {{< dyn-val "mn_el_2324" >}}&nbsp;{{< dyn-val "mn_el_2324_pt" >}} en 2023 et 2024&nbsp;: les baisses décidées ne sont alors plus compensées dans le taux de prélèvements. La Cour l'écrivait dès juillet 2024&nbsp;: ce dynamisme spontané «&nbsp;masquait encore, fin 2022, l'effet des baisses de prélèvements obligatoires intervenues depuis 2018&nbsp;». De 2024 à {{< dyn-val "mn_fin" >}}, les mesures nouvelles changent de sens et rendent {{< dyn-val "mn_mes_24fin" >}}&nbsp;{{< dyn-val "mn_mes_24fin_pt" >}}. Celles de 2024 comprennent une baisse de {{< dyn-val "mn_fru" >}}&nbsp;Md€ de la contribution des banques au fonds de résolution unique européen, sans effet sur le solde public&nbsp;; hors ces prélèvements affectés à l'Europe, elles atteignent {{< dyn-val "mn_24_hors_ue" >}}&nbsp;Md€. Le cumul des mesures depuis 2015 passe de {{< dyn-val "mn_cum_2023" >}} en 2023 à {{< dyn-val "mn_cum_fin" >}} en {{< dyn-val "mn_fin" >}}. Près de {{< dyn-val "mn_tempo_md" >}}&nbsp;Md€ des hausses de 2025, soit {{< dyn-val "mn_tempo_pt" >}}&nbsp;{{< dyn-val "mn_tempo_pt_pt" >}} de PIB, viennent de dispositifs annoncés comme temporaires, dont deux ont été prorogés en 2026.
+**Le masquage, puis la normalisation.** De 2017 à 2022, l'élasticité compense presque exactement les baisses décidées, dont la Cour détaille les montants&nbsp;; parmi les plus fortes&nbsp;: suppression de la taxe d'habitation ({{< dyn-val "mn_th" >}}&nbsp;Md€), baisse des impôts de production ({{< dyn-val "mn_ip" >}}&nbsp;Md€) et du taux de l'impôt sur les sociétés ({{< dyn-val "mn_is" >}}&nbsp;Md€), réforme du barème de l'impôt sur le revenu ({{< dyn-val "mn_ir" >}}&nbsp;Md€). Le taux de prélèvements obligatoires de 2022, {{< dyn-val "mn_po2022" >}}&nbsp;% du PIB, est ainsi proche de celui de 2017, {{< dyn-val "mn_po2017" >}}&nbsp;%. Puis l'élasticité se retourne et retire {{< dyn-val "mn_el_2324" >}}&nbsp;{{< dyn-val "mn_el_2324_pt" >}} en 2023 et 2024&nbsp;: les baisses décidées ne sont alors plus compensées dans le taux de prélèvements. La Cour l'écrivait dès juillet 2024&nbsp;: ce dynamisme spontané «&nbsp;masquait encore, fin 2022, l'effet des baisses de prélèvements obligatoires intervenues depuis 2018&nbsp;».
+
+</div>
+<div>
+
+De 2024 à {{< dyn-val "mn_fin" >}}, les mesures nouvelles changent de sens et rendent {{< dyn-val "mn_mes_24fin" >}}&nbsp;{{< dyn-val "mn_mes_24fin_pt" >}}. Celles de 2024 comprennent une baisse de {{< dyn-val "mn_fru" >}}&nbsp;Md€ de la contribution des banques au fonds de résolution unique européen, sans effet sur le solde public&nbsp;; hors ces prélèvements affectés à l'Europe, elles atteignent {{< dyn-val "mn_24_hors_ue" >}}&nbsp;Md€. Le cumul des mesures depuis 2015 passe de {{< dyn-val "mn_cum_2023" >}} en 2023 à {{< dyn-val "mn_cum_fin" >}} en {{< dyn-val "mn_fin" >}}. Près de {{< dyn-val "mn_tempo_md" >}}&nbsp;Md€ des hausses de 2025, soit {{< dyn-val "mn_tempo_pt" >}}&nbsp;{{< dyn-val "mn_tempo_pt_pt" >}} de PIB, viennent de dispositifs annoncés comme temporaires, dont deux ont été prorogés en 2026.
 
 **Ce que ce test établit, et ce qu'il laisse ouvert.** Le mécanisme, la Cour le décrit elle-même&nbsp;: des baisses de prélèvements, pour l'essentiel pérennes, compensées jusqu'en 2022 par des recettes spontanément dynamiques, dont l'effet a paru en 2023 et 2024. Le test en mesure la portée entre les deux périodes. Sur le recul de {{< dyn-val "mn_tr" >}}&nbsp;{{< dyn-val "mn_tr_pt" >}} des recettes observées, {{< dyn-val "mn_ptc" >}} tient au recul des crédits d'impôt restituables, la fin du CICE pour l'essentiel, qui a son pendant en dépense. Sur le recul net de {{< dyn-val "mn_po" >}}&nbsp;{{< dyn-val "mn_po_pt" >}}, mesures, CICE et élasticité laissent un écart de bouclage de {{< dyn-val "mn_ecart" >}}. C'est une décomposition comptable, non une attribution causale&nbsp;: l'administration chiffre les mesures pour l'essentiel à comportements inchangés, sans leur effet sur l'activité ni sur les assiettes, et ces effets se mêlent à l'évolution dite spontanée. Une partie des mesures est temporaire, une autre sans effet sur le solde public. Enfin, le test décrit un changement entre deux périodes&nbsp;; il ne dit pas pourquoi le déficit était déjà élevé auparavant.
+
+</div>
+</div>
 
 ## Comment le calcul fonctionne {#identite}
 
@@ -282,11 +362,20 @@ Cette page montre par quels termes la dette a augmenté. Elle ne dit pas qui en 
 
 ## D'où viennent ces chiffres {#sources}
 
+<div class="paire">
+<div>
+
 Eurostat, administrations publiques (S.13), comptes nationaux SEC 2010, en monnaie nationale&nbsp;: dette de Maastricht ([`gov_10dd_edpt1`](https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=fr)), intérêts dus ([`gov_10a_main`](https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=fr), D41PAY, comptés en droits constatés), capacité ou besoin de financement (B9), PIB nominal publié avec la notification de déficit et de dette (`gov_10dd_edpt1`, B1GQ)&nbsp;; dépenses (TE), recettes (TR) et solde en % du PIB tels qu'Eurostat les publie (`gov_10a_main`). Le solde primaire est le solde des administrations publiques augmenté des intérêts (D41PAY). Chaque année, l'identité est appliquée telle qu'écrite plus haut&nbsp;; les ajustements flux-stock sont le résidu. Le script compare ensuite, année par année, le ratio de dette et le solde primaire qu'il calcule à ceux qu'Eurostat publie en pourcentage du PIB, et s'arrête au-delà de 0,11 point d'écart. Les chiffres calculés sur les séries d'Eurostat viennent tous du même script, relancé à chaque publication des sources, qui vérifie les principales affirmations chiffrées et s'arrête si leurs conditions ne sont plus remplies&nbsp;; leur formulation fait l'objet d'une relecture éditoriale. Les chiffres attribués à d'autres études (CAE, OFCE, direction générale du Trésor) sont repris tels qu'elles les publient. Charge d'indexation des titres de l'État en 2022&nbsp;: Sénat, [rapport sur le projet de loi de règlement du budget 2022](https://www.senat.fr/rap/l22-771-1/l22-771-17.html).
+
+</div>
+<div>
 
 Section «&nbsp;Baisses d'impôts ou recettes qui ralentissent&nbsp;?&nbsp;»&nbsp;: mesures nouvelles, évolution spontanée et croissance du PIB en valeur transcrites des rapports de la Cour des comptes sur la situation et les perspectives des finances publiques, au dernier millésime de chaque année, et vérifiées contre les rapports archivés&nbsp;; taux de prélèvements obligatoires nets des crédits d'impôt de l'INSEE ([comptes nationaux, base 2020](https://www.insee.fr/fr/statistiques/2381412))&nbsp;; crédits d'impôt payables (PTC) et recettes totales d'Eurostat (`gov_10a_main`). Chaque année, l'identité de la Cour, Δτ = τ<sub>t−1</sub>&nbsp;×&nbsp;(s&nbsp;−&nbsp;g)&nbsp;/&nbsp;(1&nbsp;+&nbsp;g) + mesures nouvelles&nbsp;/&nbsp;PIB, avec s la croissance spontanée et g celle du PIB, est confrontée au taux publié par l'INSEE&nbsp;; le script s'arrête si l'écart dépasse 0,3&nbsp;point une année, ou si le calcul s'éloigne de plus de 0,15&nbsp;point de la décomposition que la Cour publie pour 2017-2022.
 
 La méthode de cette décomposition (l'identité, le témoin que forment les ratios publiés par Eurostat et l'erreur qu'il a rejetée) et son rapprochement avec trois lectures publiques de la même dette (l'audit citoyen de 2014, la Fondation iFRAP, la Cour des comptes) sont exposés dans le working paper [AWP-09 — *Ce que les comptes publics permettent d'établir sur le déplacement de la charge de la dette*](/awp/awp-09/) (DOI&nbsp;: 10.5281/zenodo.23143030, PDF en accès libre).
+
+</div>
+</div>
 
 {{< dette-methode >}}
 

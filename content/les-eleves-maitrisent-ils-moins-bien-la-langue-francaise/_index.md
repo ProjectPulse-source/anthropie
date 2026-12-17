@@ -96,9 +96,18 @@ Oui. La mesure en est une même dictée de 67&nbsp;mots, donnée à des élèves
 </div>
 </div>
 
+<div class="paire">
+<div>
+
 **De 1987 à 2007 seulement, ce que l'on sait de ces autres erreurs.** Pour ces deux années, la DEPP (le service statistique du ministère de l'Éducation nationale) publie le détail par type. Les erreurs grammaticales passent de {{< lan-val "gram87" >}} à {{< lan-val "gram07" >}}&nbsp;: elles font {{< lan-val "h_gram0707" >}} des {{< lan-val "h_tot0707" >}}&nbsp;erreurs supplémentaires, et la ponctuation ne progresse pas. La DEPP le résume&nbsp;: «&nbsp;ce sont principalement les erreurs grammaticales qui ont augmenté&nbsp;» — l'accord du verbe avec son sujet, de l'adjectif, du participe passé. **Ce partage ne vaut que pour 1987-2007.** Au-delà, la DEPP précise que la baisse de la réussite aux accords, observée de 1987 à 2015, ne se poursuit pas en 2021. La hausse de 2015 à 2021, deux fois moins forte que celle de 2007 à 2015, n'est pas détaillée par type.
 
+</div>
+<div>
+
 La répartition des élèves a changé avec la moyenne (mêmes seuils, même note de la DEPP). La part de ceux qui font vingt-cinq erreurs ou plus a quadruplé, de {{< lan-val "bcp87" >}}&nbsp;% à {{< lan-val "bcp21" >}}&nbsp;%. Celle des élèves qui en font deux ou moins est tombée de {{< lan-val "peu87" >}}&nbsp;% à {{< lan-val "peu21" >}}&nbsp;%. La hausse de 1987 à 2007 est significative selon la DEPP (un écart est dit significatif quand, selon le test employé, il serait peu vraisemblable s'il ne tenait qu'aux aléas de l'échantillon)&nbsp;; la DEPP rappelle aussi que des épreuves identiques ne suffisent pas à garantir la comparabilité d'une époque à l'autre. Elle en signale une raison précise&nbsp;: en 1987, les copies étaient corrigées par les professeurs des élèves, puis, en 2007, 2015 et 2021, de façon centralisée, par des correcteurs qu'elle recrute&nbsp;; l'effet éventuel de ce changement, écrit-elle, ne peut pas être estimé directement.
+
+</div>
+</div>
 
 Un indicateur de dispersion, publié dans la même note, précise ce changement de répartition. L'écart-type du nombre d'erreurs, qui mesure l'écart habituel à la moyenne, passe de {{< lan-val "et87" >}} en 1987 à {{< lan-val "et21" >}} en 2021&nbsp;: en nombre de fautes, les élèves sont plus éloignés les uns des autres. Rapporté à la moyenne, il baisse pourtant, de {{< lan-val "cv87" >}} à {{< lan-val "cv21" >}}&nbsp;: la dispersion a grandi moins vite que le nombre moyen d'erreurs. Aucune de ces deux mesures ne dit si les écarts entre groupes d'élèves se sont creusés.
 
@@ -124,9 +133,18 @@ La frise les détaille&nbsp;: en trait plein, le verdict d'un test, publié par 
 
 Le repère est celui de la généralisation du smartphone&nbsp;: {{< lan-val "smart11" >}}&nbsp;% des 12-17 ans en étaient équipés en 2011, {{< lan-val "smart13" >}}&nbsp;% en {{< lan-val "smart_seuil" >}}, première année où ils sont plus de la moitié (CREDOC). Avant cette date, les résultats à la dictée de CM2 avaient déjà reculé. Aux mêmes épreuves de lecture, les élèves de CM2 n'ont pas évolué significativement de 1987 à 1997, puis ont perdu {{< lan-val "lcm2_97_07" >}}&nbsp;écart-type de 1997 à 2007 (l'écart-type, ici celui des scores de 1987, mesure l'écart habituel des scores à la moyenne). À 15 ans, le temps de lecture pour le plaisir est passé de {{< lan-val "h00" >}} à {{< lan-val "h09" >}}&nbsp;heures par semaine entre 2000 et 2009, une baisse significative selon l'OCDE, qui estime ces heures à partir des classes de réponse des élèves. Ces trois reculs sont antérieurs à la généralisation du smartphone&nbsp;: elle ne peut donc pas expliquer leur apparition. La chronologie ne dit rien, en revanche, des premiers usages du smartphone, des autres écrans, ni de ce qui a pu s'ajouter ensuite.
 
+<div class="paire">
+<div>
+
 PISA raconte autre chose. En compréhension de l'écrit, la France était à {{< lan-val "pisa00" >}}&nbsp;points en 2000 (des points sur l'échelle propre à PISA, construite autour de la moyenne des pays de l'OCDE) et à {{< lan-val "pisa12" >}} en 2012. Elle recule ensuite à chaque enquête, jusqu'à {{< lan-val "pisa25" >}} en 2025&nbsp;: {{< lan-val "pisa_v12" >}}&nbsp;points de moins qu'en 2012. Sur des périodes qui recouvrent en partie cette baisse, les autres évaluations ne suivent pas toutes cette pente. PIRLS, en CM1, recule significativement de 2011 à 2016, de {{< lan-val "pirls11" >}} à {{< lan-val "pirls16" >}}&nbsp;points, c'est-à-dire d'un écart assez net pour qu'un test le distingue des aléas de l'échantillon, puis n'évolue plus significativement ({{< lan-val "pirls21" >}} en 2021). L'évaluation CEDRE de fin d'école (le cycle d'évaluations disciplinaires de la DEPP), sans évolution significative de 2003 à 2015, progresse significativement en 2021 ({{< lan-val "ce15" >}} puis {{< lan-val "ce21" >}}). Celle de fin de collège passe de {{< lan-val "cc15" >}} à {{< lan-val "cc21" >}}, sans évolution significative. L'OCDE fait le même constat pour PIRLS&nbsp;: la France figure parmi les pays dont les résultats PISA baissent de 2022 à 2025 malgré des résultats PIRLS sans baisse significative de 2016 à 2021&nbsp;; ce rapprochement ne désigne pas, pour la France, une cause apparue après 2022.
 
+</div>
+<div>
+
 Les évaluations nationales de début d'année, proposées à tous les élèves et sans test publié de leurs évolutions, vont en revanche dans le sens de PISA sur la période récente. Celle de début de sixième est à {{< lan-val "six26" >}}&nbsp;points en 2026 ({{< lan-val "six25" >}} en 2025), au-dessus de 2017 ({{< lan-val "six17" >}}) mais sous son sommet de 2020-2021 ({{< lan-val "six21" >}}). Celle de début de quatrième, créée en 2023, passe de {{< lan-val "q4_23" >}}&nbsp;points cette année-là à {{< lan-val "q4_25" >}} en 2025 et à {{< lan-val "q4_26" >}} en 2026. Le test d'entrée en seconde, les deux voies réunies, passe de {{< lan-val "sec2v_21" >}}&nbsp;points en 2021 à {{< lan-val "sec2v_26" >}} en 2026, le plus bas de la série, commencée en 2019&nbsp;; en voie générale et technologique, il est en 2026 au niveau de 2019 ({{< lan-val "sec19" >}} cette année-là, {{< lan-val "sec26" >}} en 2026), après un sommet en 2020-2021 ({{< lan-val "sec21" >}})&nbsp;; en voie professionnelle, il passe de {{< lan-val "sec_pro21" >}} en 2021 à {{< lan-val "sec_pro26" >}} en 2026. Chacune de ces trois évaluations a sa propre échelle, fixée à 250 une année de référence (2017 pour la sixième, 2019 pour la seconde, 2023 pour la quatrième)&nbsp;: ses points se comparent d'une année à l'autre, jamais d'une évaluation à l'autre, ni avec ceux de CEDRE ou de PISA.
+
+</div>
+</div>
 
 Ces mesures n'évoluent pas toutes de la même façon, sans se contredire&nbsp;: âges, compétences, enjeux et années diffèrent, et aucune ne suit les mêmes élèves d'un âge à l'autre. Elles ne disent donc pas à quel âge un recul commencerait. En mathématiques, la page voisine confronte PISA à TIMSS, en CM1 et en quatrième, ainsi qu'au test d'entrée en seconde, et dit ce que leurs écarts permettent ou interdisent de conclure&nbsp;: [toutes les évaluations montrent-elles la même baisse&nbsp;?](/le-niveau-des-eleves-baisse-t-il/#evaluations)
 
@@ -178,9 +196,18 @@ Les réponses des élèves de 15 ans eux-mêmes, dans PISA, ne tranchent pas dav
 
 De 2022 à 2025, la baisse du score de lecture est significative chez les élèves qui déclarent le plus de numérique de loisir les jours de classe (−{{< lan-val "d35" >}}&nbsp;points entre trois et cinq heures, −{{< lan-val "d5p" >}} au-delà), et pas chez ceux qui en déclarent peu. Le week-end, seule la tranche au-delà de cinq heures baisse significativement (−{{< lan-val "w5p" >}}&nbsp;points). Ces groupes ne réunissent pas les mêmes élèves d'une enquête à l'autre, et leur composition comme leur taux de réponse ont pu changer&nbsp;: c'est une description, pas une mesure d'effet du numérique. L'OCDE elle-même écrit que la montée du temps d'écran et le recul de la lecture pour le plaisir ont coïncidé avec des résultats plus faibles&nbsp;; son directeur de l'éducation avance que le recul de la lecture pour le plaisir et le passage à une lecture numérique rapide pourraient compromettre la capacité des élèves à lire des textes complexes, sans pouvoir l'affirmer avec certitude.
 
+<div class="paire">
+<div>
+
 **Confrontation à la recherche.** Une cohorte britannique suivie depuis la naissance associe la lecture pour le plaisir aux progrès en vocabulaire&nbsp;: ceux qui lisaient souvent dans l'enfance et à l'adolescence ont davantage progressé en vocabulaire, à niveau initial égal, ce que les auteurs ne présentent que comme un indice prudent d'effet (Sullivan et Brown, 2015). Une méta-analyse, synthèse statistique de nombreuses études, trouve que l'exposition à l'écrit va de pair avec le langage oral, de plus en plus nettement avec l'âge, et l'interprète comme une spirale où les progrès de l'un nourrissent ceux de l'autre (Mol et Bus, 2011).
 
+</div>
+<div>
+
 Pour le numérique, les résultats sont plus partagés. La lecture numérique de loisir n'est que très faiblement associée à la compréhension, négativement chez les plus jeunes et positivement chez les plus âgés (Altamura, Vargas et Salmerón, 2023). Une méta-analyse d'expériences trouve qu'on comprend un peu mieux un texte informatif sur papier que sur écran, surtout en temps limité (Delgado et al., 2018), un résultat propre aux conditions qu'elle examine. Chez les jeunes enfants, le temps d'écran est faiblement associé à un langage moins développé, et les programmes éducatifs, comme le fait de regarder avec un adulte, à un langage plus développé (Madigan et al., 2020).
+
+</div>
+</div>
 
 Aucun de ces travaux n'établit que les écrans ont fait baisser le vocabulaire des adolescents français.
 
@@ -204,9 +231,18 @@ Reste ce que la question de départ vise le plus directement, et que ces enquêt
 
 ## Les élèves connaissent-ils moins de mots&nbsp;? {#vocabulaire}
 
+<div class="paire">
+<div>
+
 Au collège et au lycée, les séries publiques ne le disent pas&nbsp;: aucune de celles recensées pour cette page, dont la liste figure dans «&nbsp;D'où viennent ces chiffres&nbsp;», ne mesure l'étendue du vocabulaire des élèves. La DEPP compare en revanche, depuis peu, des compétences lexicales. Au début de la quatrième, un test de lexique de quinze questions, repris à l'identique depuis 2024, demande de déduire le sens d'un mot de son contexte ou de sa formation, de reconnaître un champ lexical ou une famille de mots&nbsp;: {{< lan-val "q4_lex24" >}}&nbsp;% des élèves y ont une maîtrise satisfaisante en 2024, {{< lan-val "q4_lex25" >}}&nbsp;% en 2025 et {{< lan-val "q4_lex26" >}}&nbsp;% en 2026.
 
+</div>
+<div>
+
 Depuis le 18&nbsp;novembre 2026, elle compare aussi 2025 et 2026 au début de la sixième, où le test de lexique avait été en partie renouvelé entre 2024 et 2025&nbsp;: {{< lan-val "lex_sat" >}}&nbsp;% puis {{< lan-val "lex_sat26" >}}&nbsp;%. À l'entrée en seconde, ces taux passent de {{< lan-val "sec_lex_gt25" >}}&nbsp;% à {{< lan-val "sec_lex_gt26" >}}&nbsp;% en voie générale et technologique, et de {{< lan-val "sec_lex_pro25" >}}&nbsp;% à {{< lan-val "sec_lex_pro26" >}}&nbsp;% en voie professionnelle, où un test spécifique de lexique existe depuis 2025. En 2026, les quatre taux sont un peu plus bas qu'en 2025, de {{< lan-val "lex_baisse_min" >}} à {{< lan-val "lex_baisse_max" >}}&nbsp;; la DEPP parle de baisse en quatrième, de stabilité en sixième. **Deux ou trois années, sans test de significativité, ne font pas une tendance**, et ces séries mesurent des compétences lexicales, non l'étendue d'un vocabulaire.
+
+</div>
+</div>
 
 Le chiffre souvent cité selon lequel certains jeunes n'utiliseraient que quelques centaines de mots ne repose sur aucune étude retrouvée, et il ne dit pas ce qu'il compte&nbsp;: mots employés spontanément, reconnus, compris en contexte, ou disponibles pour s'exprimer avec précision.
 
@@ -279,9 +315,18 @@ Cette page montre que le temps passé à lire pour le plaisir recule avant {{< l
 
 **CEDRE.** DEPP, Notes d'Information 16.20, [22.28](https://www.education.gouv.fr/depp/maitrise-de-la-langue-en-fin-d-ecole-une-legere-hausse-du-niveau-global-des-eleves-en-2021-452145) (maîtrise de la langue en fin d'école, 2003-2021) et [22.29](https://www.education.gouv.fr/depp/competences-langagieres-et-litteratie-en-fin-de-college-des-resultats-stables-en-2021-452148) (compétences langagières et littératie en fin de collège, 2015-2021, cadre revu en 2015&nbsp;: pas de comparaison avec 2003 et 2009), leurs données et les rapports techniques de 2021&nbsp;; significativité lue dans les tableaux de la DEPP, où les évolutions significatives sont en gras.
 
+<div class="paire">
+<div>
+
 **Évaluations nationales.** DEPP, Note d'Information 26.21 et documents de travail 2025-E12 et 2026-E24 sur l'[évaluation de début de sixième 2025](https://www.education.gouv.fr/depp/evaluations-de-debut-de-sixieme-2025-resultats-467857) et sur celle de 2026 (scores 2017-2026, échelle fixée à 250 en 2017&nbsp;; maîtrise par domaine en 2025 et en 2026, tableau 19 pour le lexique selon l'indice de position sociale)&nbsp;; documents de travail 2025-E14 (version d'avril 2026) et 2026-E26 sur l'évaluation de début de quatrième (scores 2023-2026, échelle fixée à 250 en 2023&nbsp;; test spécifique de lexique de quinze questions, comparé depuis 2024)&nbsp;; Note 26.22 et documents de travail 2025-E15 et 2026-E27 ([test de positionnement de seconde](https://www.education.gouv.fr/depp/test-de-positionnement-de-seconde-2025-des-resultats-en-baisse-en-francais-dans-les-deux-voies-et-en-505001), échelle fixée à 250 en 2019&nbsp;; lexique en 2025 et en 2026)&nbsp;; [Note 25.66](https://www.education.gouv.fr/depp/pratiques-de-lecture-au-college-et-au-lycee-88-des-eleves-de-sixieme-declarent-lire-quotidiennement-467788) (pratiques de lecture, septembre 2023)&nbsp;; Notes 25.15 et 26.18 et documents de travail 2026-E19 et 2026-E22 (Repères de début de CP et de CM1&nbsp;: compréhension de mots, synonymes, mots de la même famille). Les documents de 2026, publiés le 18&nbsp;novembre 2026, portent sur des épreuves dont l'académie de Toulouse était absente en sixième, en quatrième et en seconde, et presque absente au CP et au CM1, où ses résultats n'ont été saisis qu'en très petite partie&nbsp;; la DEPP écrit, pour la sixième, la quatrième et la seconde, que cette absence «&nbsp;n'est pas de nature à modifier les grandes tendances&nbsp;», pour le CP et le CM1 que les données hors de cette académie «&nbsp;confirment les tendances présentées&nbsp;», et publie aussi les évolutions hors de cette académie. Le lexique du CM2 vient du document de travail 2026-E23 (*Évaluations 2026 Repères CM2*, novembre 2026, où l'académie de Toulouse est presque absente elle aussi et dont l'annexe I donne les taux de 2025 et de 2026 sans elle) et, pour 2024, de la fiche 5.10 de *Repères et références statistiques 2025*, qui concorde avec la figure 4 de ce document.
 
+</div>
+<div>
+
 **PIRLS et PISA.** DEPP, Notes 12.21, 17.24 et 23.21 (PIRLS), 08.08 (PISA 2006) et 16.38 (PISA 2015, p.&nbsp;4&nbsp;: première évaluation passée entièrement sur ordinateur dans les pays de l'OCDE)&nbsp;; OCDE, *PISA 2018 Results*, volume&nbsp;III, p.&nbsp;32 et note&nbsp;1 (en 2018, passation sur ordinateur, sur papier dans neuf pays, dont la France ne fait pas partie)&nbsp;; OCDE, [*PISA 2025 Results*, volume&nbsp;I](https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html), tableau I.B1.2a.37 (compréhension de l'écrit, 2000-2025, avec erreurs types) et annexe A1 (tendances de lecture 2018-2025)&nbsp;; [*21st-Century Readers*](https://www.oecd.org/en/publications/21st-century-readers_a83d84cb-en.html) (OCDE, 2021), tableaux B.4.4a (indice de plaisir de lire, déclaré comparable de 2009 à 2018) et B.4.8 (temps de lecture pour le plaisir, 2000, 2009, 2018)&nbsp;; *PISA 2018 Results*, volume&nbsp;II, tableau II.B1.8.5 (indice de plaisir de lire de 2000 à 2009, par sexe&nbsp;; significativité publiée par l'OCDE, en gras dans le tableau). PISA 2000-2012&nbsp;: aucun écart significatif entre ces deux années, d'après un test de l'auteur sur les erreurs types publiées, sans erreur de liaison&nbsp;; ce test détecte une baisse plus facilement que celui de l'OCDE, qui inclut l'erreur de liaison, et l'absence d'écart significatif n'y démontre pas une stabilité. Temps de lecture pour le plaisir&nbsp;: heures estimées par l'OCDE à partir des classes de réponse&nbsp;; significativité marquée dans son tableau. Numérique de loisir&nbsp;: bases PISA 2022 et 2025 (fichiers élèves publics), questions ST326Q05 et ST326Q06, mêmes modalités les deux années, en quatre tranches fixées avant le calcul&nbsp;; dix valeurs plausibles, 80&nbsp;poids répliqués, erreur de liaison 2022-2025 déduite du tableau de l'OCDE&nbsp;; témoin&nbsp;: les moyennes de la France publiées par l'OCDE, retrouvées au centième, et les parts par tranche, identiques à celles que l'OCDE publie au tableau I.B1.4.29&nbsp;; sensibilité à la non-réponse en classant tous les non-répondants dans la tranche la plus haute, puis la plus basse.
+
+</div>
+</div>
 
 **Lecture de livres et smartphone.** Ministère de la Culture, enquêtes Pratiques culturelles des Français, [tableaux de résultats 1988-2018](https://www.culture.gouv.fr/espace-documentation/service-statistique-ministeriel-deps/l-enquete-pratiques-culturelles/l-enquete-2018/generations-tous-les-resultats-de-l-enquete-2018/livres) (livres hors bandes dessinées, 15-24 ans, série recalculée en 2020) et Lombardo et Wolff, [*Cinquante ans de pratiques culturelles en France*](https://www.culture.gouv.fr/Media/medias-creation-rapide/CE-2020-2_Cinquante-ans-de-pratiques-culturelles-en-France.pdf) (2020) pour la rupture de série&nbsp;; CREDOC, Baromètre du numérique 2015 (tableau&nbsp;3, 12-17 ans, 2011-2015), dont l'enquête de 2013 est aussi présentée dans le dossier de l'ARCEP de 2013.
 

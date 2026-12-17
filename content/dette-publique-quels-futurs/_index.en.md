@@ -97,9 +97,18 @@ By construction, a debt path moves only through four channels: the primary balan
 
 {{< figure-svg fichier="dette-futurs-leviers-en" alt="Horizontal bars showing the gap in debt in 2035 relative to the Commission's baseline, grouped into three families: primary balance, financing conditions and economic activity. A primary balance one percentage point of GDP higher every year would lower debt the most, in an accounting calculation drawn as a dotted outline; interest rates 0.2 percentage points lower would do little to lower it; rates one point higher or growth half a point lower would raise it about as much as stronger growth would lower it." >}}Gap in public debt in 2035 relative to the European Commission's baseline, in points of GDP, one parameter changed at a time (author's calculations on the Debt Sustainability Monitor 2025 baseline).{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 **The balance.** A primary balance 1 percentage point of GDP higher every year from 2028 to 2035 would lower debt by {{< futurs-val "solde_2030_pts" >}} in 2030 and by {{< futurs-val "solde_2035_pts" >}} in 2035. It is an accounting calculation: it assumes the adjustment neither slows growth nor changes interest rates, which it would partly do. One point of GDP of borrowed investment every year, with no effect on growth, would do the opposite: {{< futurs-val "invest_2035_pts" >}} more.
 
+</div>
+<div>
+
 **Interest rates.** Market rates 0.2 percentage points (twenty basis points) lower on all new public borrowing would lower debt by {{< futurs-val "taux20_2035_pts" >}} in 2035 and the interest bill by about €{{< futurs-val "taux20_int_2035" >}} billion that year; ten basis points lower, by {{< futurs-val "taux10_2035_pts" >}}. A rise of one point would raise it by {{< futurs-val "taux100_2035_pts" >}}, and the interest bill by about €{{< futurs-val "taux100_int_2035" >}} billion. The effect is slow: a market rate first affects only short-term debt and the securities issued during the year, then the rest as it is rolled over.
+
+</div>
+</div>
 
 **Growth.** Half a point of extra real growth every year, with inflation unchanged, would lower debt by {{< futurs-val "croiss_plus_2035_pts" >}} in 2035; half a point less would raise it by {{< futurs-val "croiss_moins_2035_pts" >}}. Growth is not a decision: it is an assumption, which modulates all the others. It works together with the interest rate: by the simple arithmetic of debt, with a zero primary balance and no stock-flow adjustments, the ratio rises when the average interest rate on the debt exceeds nominal growth and falls in the opposite case. A primary deficit or stock-flow adjustments can nevertheless reverse that result. Technical progress enters growth as one possible driver; this page assigns it no separately quantified effect.
 
@@ -129,9 +138,18 @@ Proposals in the debate often promise to ease the debt other than through fiscal
 | Existing securities | the fall in the accounting stock and the net economic cost |
 | The currency | redenomination, the exchange rate and legal commitments |
 
+<div class="paire">
+<div>
+
 **The same reform can reduce measured debt, shift burdens, change risks or produce opposite effects, depending on how it is implemented.** Of the {{< futurs-val "n_operations" >}} operations, none can be classified once and for all: most depend on a condition the grid names, the return on an investment, the actual cost of joint borrowing, the reaction of creditors or taxpayers. Changing the rules of debt does not amount to choosing between paying and not paying: each operation changes a set of rights, obligations, risks and capacities.
 
+</div>
+<div>
+
 **Changing the rules can also change who decides.** Some operations lie mainly with French institutions, under European surveillance; others require the agreement of the Council of the Union, the central bank, each Member State or creditors. The possibility of acting depends as much on these agreements as on the economic result sought. Each card says who bears the cost (targeted taxpayers, bondholders and their savers, other States, later years) under "Who gains, who pays", in its fold-out.
+
+</div>
+</div>
 
 **The economic size of a reform says nothing about its legal difficulty.** Excluding some spending from European monitoring of net expenditure requires amending a regulation, adopted by the European Parliament and by the Council by qualified majority; joint borrowing financed from the Union's own resources, even capped, requires unanimity in the Council and the approval of each State, while emergency loans to States can rest on Article 122; changing the definition of the reference deficit, unanimity in the Council.
 
@@ -188,9 +206,18 @@ This page sets side by side, on a single baseline, what changing the rules of th
 
 ## Where these figures come from {#sources}
 
+<div class="paire">
+<div>
+
 European Commission, *Debt Sustainability Monitor 2025* (Institutional Paper 332, published on {{< futurs-val "dsm_publie" >}}), France country fiche: unchanged-policy path, deterministic variants and stochastic distribution, read from the fiche's spreadsheet, archived with its hash. Government: medium-term fiscal-structural plan 2025-2029 (October 2024) and the report on general government debt annexed to the 2027 draft budget, read from the archived documents. Agence France Trésor: sensitivity of the interest bill to a rise in rates, and the bond line sheets (nominal outstanding and creation order), read on 9 November 2026. Legal texts read on EUR-Lex and Légifrance: Treaties, Protocol No 12, Regulation (EU) 2024/1263, Decision 2020/2053, Monetary and Financial Code, the Court of Justice's Pringle judgment; they are cited in each card.
 
+</div>
+<div>
+
 The paths of the Commission and of the draft budget are read by the script from the archived sources, that of the 2024 plan transcribed and checked against its archived extract; the sensitivities are calculated by the same script, on the Commission's baseline; the share of lines subject to collective action clauses is recalculated from the archived record of the Agence France Trésor's line sheets. Figures attributed to other authors in the matrix (International Monetary Fund, EU Tax Observatory, Institut de l'entreprise, authors of a Conseil d'analyse économique Focus, France Stratégie's evaluation committee) are transcribed from their publications, checked against the archived documents. The script stops if a data point no longer meets the conditions on which the sentences it checks depend; their wording is subject to editorial review.
+
+</div>
+</div>
 
 {{< reutiliser figures="figures_futurs" jeu="dette_futurs" sources="European Commission, French Government and Agence France Trésor" donnees="The European Commission's unchanged-policy path, variants and stochastic distribution for France, the Government's forecasts, and the sensitivities calculated on the Commission's baseline; the complete institutional matrix is a second CSV file." >}}
 With unchanged policy, the European Commission projects French public debt at {{< futurs-val "ref_2030" >}}% of GDP in 2030 and {{< futurs-val "ref_2035" >}}% in 2035; the Government's forecast for 2030 ({{< futurs-val "plf_2030" >}}%) sits in the lower half of the fan of the Commission's projections, a rank that measures neither the specific effect of the Government's decisions nor their probability of success. A path changes only through the primary balance, interest rates, growth or the stock; depending on the operation, changing the rules of the game can change the powers and agreements required, and reduce debt, shift its burden or worsen it. The Commission's baseline is an unchanged-policy projection, the Government's path a forecast that assumes new measures, the levers sensitivities: none of these figures is certain.

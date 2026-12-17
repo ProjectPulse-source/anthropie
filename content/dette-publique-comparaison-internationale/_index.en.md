@@ -163,9 +163,18 @@ No, judging by thirty years of 10-year rates compared with Germany's. **Before 1
 
 {{< figure-svg fichier="dette-monde-transmission-en" alt="Scatter plot: the share of debt maturing within the year on the horizontal axis, the gap between the 10-year yield and the implicit interest rate on the stock on the vertical axis. France is among the countries where the market yield most exceeds the implicit rate; Sweden and Portugal have a much larger share of their debt maturing within a year; in Denmark, the 10-year yield is below the implicit rate." >}}Share of debt maturing within the year (Eurostat, debt by residual maturity) and gap between the harmonised 10-year yield and the implicit interest rate on the stock, {{< monde-val "annee" >}}. A pressure gauge, not a forecast: it measures only transmission through refinancing, whereas the cost of index-linked or floating-rate debt changes without waiting for maturity.{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 A year's implicit interest rate pays for debt issued at different dates: it moves towards market conditions, for the most part, only as debt is refinanced. Two measures capture this inertia: the share of debt maturing within the year, and the gap between the harmonised 10-year yield and the implicit rate. Neither is a forecast: a government does not borrow only at 10 years, today's yield is not tomorrow's, and debt maturing within a year does not exhaust future financing needs, to which future deficits and successive rollovers of short-term debt are added.
 
+</div>
+<div>
+
 **In France, {{< monde-val "fr_part_1an" >}} of the debt outstanding at the end of {{< monde-val "annee" >}} had a residual maturity of one year or less, and the 10-year yield exceeded the implicit interest rate on the stock by {{< monde-val "fr_ecart_taux" >}}.** If financing conditions remained above the cost of the debt being replaced, each refinancing would bring the price of the stock closer to the market price: interest could rise with unchanged debt. Its share of revenue would not necessarily rise, if revenue grew too. The mechanism is set out on the page [What does French public debt actually cost?](/en/cost-of-french-public-debt/) In Denmark, the indicator points the other way: the 10-year yield is below the implicit interest rate on the stock ({{< monde-val "dk_ecart_taux" >}}).
+
+</div>
+</div>
 
 ## Where does France rank by its debt? A ranking that does not tell the whole story {#stock}
 

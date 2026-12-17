@@ -779,6 +779,44 @@ maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`.
    produire). La vérification lit le texte des liens Markdown comme le lecteur (`plat`) : un renvoi posé sur un mot ne
    coupe plus un fragment. Les autres pages de texte ont leur propre logique : section suivante.
 
+## Une grille, deux compositions : dossiers de données (auteur, 17/12/2026) — RÈGLE DU SITE
+
+Pièce de l'auteur : `D:\PRO\.claude\external-audits\INBOX\ENTRANTE_2026-12-17_regle_cc_0a406aef.pdf` (« Règle à
+inscrire dans les consignes permanentes du projet ») ; référence visuelle : `ENTRANTE_2026-12-17_dette_pleine_largeur_ded15b53.html`
+(page Dette, section « Ce qu'il faut retenir »). Portée décidée par l'auteur le même jour : les pages des blocs « dette »
+(questions et prolongements, FR et EN) et « école » de l'index des ressources.
+
+> « Sur grand écran, associer par deux les blocs de texte qui se répondent. Tout bloc qui reste seul occupe la pleine
+> largeur de la grille, jusqu'au texte qu'il contient. Les bords extérieurs restent ceux de l'ensemble graphique et
+> commentaire. »
+
+- **Organe** : classe `grille-donnees` posée par `layouts/_default/list.html` quand `ressource.bloc` vaut `dette` ou
+  `ecole` ; styles `assets/scss/_grille-donnees.scss`. Le seuil se lit sur la **place disponible** (requête de conteneur
+  sur la colonne, 1 200 px), jamais sur la fenêtre : une barre de défilement classique retire 17 px.
+- **À 1 200 px utiles** : un bloc seul s'étend sur les 1 200 px, texte compris (aucun plafond intérieur : un cadre large
+  contenant des paragraphes plafonnés est un défaut ; encadrés et notes ouvertes compris) ; paire : deux colonnes de
+  564 px séparées par 72 px ; figure accompagnée (`figure-lecture`) : 792 + 40 + 368 px (les plus petits textes des
+  figures, dessinés à 11 px sur 720, s'affichent à 12,1 px) ; la suite de l'analyse sous le bloc ; la lecture ne dépasse
+  pas sa figure de plus de 150 px. Jamais toute la fenêtre panoramique. **En dessous** : tout s'empile dans l'ordre de
+  lecture ; mesure mobile et tablette, figures téléphone et corps de 17 et 18 px inchangés.
+- **Les paires sont DÉCLARÉES dans la page**, jamais formées par rang de paragraphe : `<div class="paire">` contenant deux
+  `<div>` (lignes vides autour du Markdown), comme `figure-lecture`. Former les groupes dans l'ordre du texte ; un bloc
+  peut contenir plusieurs paragraphes ; trois blocs compatibles : une paire, puis le troisième en pleine largeur ;
+  introduction et conclusion autonomes en pleine largeur ; recommencer après chaque titre, figure, tableau ou changement
+  de sujet. Ne jamais déplacer une phrase, modifier un chiffre ni forcer une association. Une coupe de paragraphe se fait
+  devant une phrase, à une articulation du sens, sans changer un caractère. Écart de hauteur au-delà de deux lignes
+  environ : revoir la coupe ; sinon les blocs restent en pleine largeur (seuil appliqué le 17/12 : 2,7 lignes, l'écart
+  le plus grand de la référence de l'auteur).
+- **Outils** (dossier `D:\PRO\06_PROMOTION\DIRECTION_ARTISTIQUE_2026-12-16\`) : `outils\paires_md.py lister|appliquer`
+  (coupes, duos et paires écrits dans la source ; refuse d'écrire si le texte de la page change d'un caractère) ;
+  compositions page par page, avec le motif de chaque paire et des paires retirées, dans `COMPOSITIONS\` ;
+  `outils\mesurer_grille.py` (recette : débordement, plafonds, écarts des paires, dépassement des lectures, plus petit
+  texte des figures, caractères par ligne).
+- **Recette avant déploiement** : 320, 390, 768, 1 024, 1 263, 1 264, 1 440, 1 920, 2 560 et 3 440 px et une fenêtre
+  peu haute ; zoom à 200 %, notes ouvertes, clavier, impression ; français et anglais séparément.
+- **Préservés** : pages littéraires (escales, rubrique « D'une citation à l'autre »), commentaires latéraux, et tout
+  organe à disposition propre (onglets, FAQ en colonnes, cartes, matrices, listes en colonnes, tableaux).
+
 ## Figures des pages de texte — une logique par ce que la page établit (auteur, 11/12/2026)
 
 Arbitrage définitif de l'auteur (pièce `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\_PIECES_RECUES\ARBITRAGE_FINAL_LOGIQUES_RESSOURCES_2026-12-11.pdf`,

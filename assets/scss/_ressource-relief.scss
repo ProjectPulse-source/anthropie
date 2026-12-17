@@ -29,8 +29,11 @@
   .reperes-page a:hover span, .reperes-page a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
   .reperes-page a:hover .reperes-page__precision, .reperes-page a:focus-visible .reperes-page__precision { text-decoration: none; }
   .reperes-page a:focus-visible { outline: 2px solid var(--color-link); outline-offset: 3px; }
-  // La parenthèse de précision ne se coupe pas (« soit 367 sur 1 695 »).
-  .reperes-page__precision { white-space: nowrap; }
+  // La parenthèse de précision ne se coupe pas (« soit 367 sur 1 695 ») : bloc en ligne, qui passe entier à la ligne
+  // suivante. Plus longue que sa colonne, elle s'y replie (17/12/2026 : « white-space: nowrap » faisait sortir de sa
+  // colonne, et de l'écran entre 1 100 et 1 330 px, la précision de 62 caractères du troisième repère de la page
+  // Professeurs).
+  .reperes-page__precision { display: inline-block; max-width: 100%; }
   // Un repère est un lien : son mot fort porte le soulignement des liens du site.
   .reperes-page b { text-decoration: underline; text-decoration-color: var(--color-link-rule); text-decoration-thickness: 1px; text-underline-offset: 5px; }
   // Le signe moins, maigre dans la police à empattements, se compose dans la police des figures, en gras.

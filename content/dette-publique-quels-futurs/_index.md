@@ -101,9 +101,18 @@ Par construction, une trajectoire de dette ne bouge que par quatre canaux&nbsp;:
 
 {{< figure-svg fichier="dette-futurs-leviers" alt="Barres horizontales de l'écart de dette en 2035 par rapport à la référence de la Commission, regroupées en trois familles : solde primaire, conditions de financement et activité économique. Un solde primaire supérieur d'un point de PIB chaque année abaisserait le plus la dette, par un calcul comptable dessiné en contour pointillé ; des taux plus bas de 0,2 point l'abaisseraient peu ; des taux plus hauts d'un point ou une croissance plus faible d'un demi-point la relèveraient à peu près autant qu'une croissance plus forte l'abaisserait." >}}Écart de dette publique en 2035 par rapport à la référence de la Commission européenne, en points de PIB, un paramètre modifié à la fois (calculs de l'auteur sur la référence du Debt Sustainability Monitor 2025).{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 **Le solde.** Un solde primaire supérieur d'un point de PIB chaque année de 2028 à 2035 abaisserait la dette de {{< futurs-val "solde_2030_pts" >}} en 2030 et de {{< futurs-val "solde_2035_pts" >}} en 2035. C'est un calcul comptable&nbsp;: il suppose que l'ajustement ne freine pas la croissance et ne change pas les taux, ce qu'il ferait en partie. Un point de PIB d'investissement emprunté chaque année, sans effet sur la croissance, ferait l'inverse&nbsp;: {{< futurs-val "invest_2035_pts" >}} de plus.
 
+</div>
+<div>
+
 **Les taux.** Des taux de marché plus bas de 0,2&nbsp;point (vingt points de base) sur tous les nouveaux emprunts publics abaisseraient la dette d'{{< futurs-val "taux20_2035_pts" >}} en 2035 et la charge d'intérêts d'environ {{< futurs-val "taux20_int_2035" >}}&nbsp;milliards d'euros cette année-là&nbsp;; de dix points de base, d'{{< futurs-val "taux10_2035_pts" >}}. Une hausse d'un point la relèverait de {{< futurs-val "taux100_2035_pts" >}}, et la charge d'intérêts d'environ {{< futurs-val "taux100_int_2035" >}}&nbsp;milliards. L'effet est lent&nbsp;: un taux de marché ne touche d'abord que la dette à court terme et les titres émis dans l'année, puis le reste à mesure qu'il est renouvelé.
+
+</div>
+</div>
 
 **La croissance.** Un demi-point de croissance réelle de plus chaque année, à inflation inchangée, abaisserait la dette de {{< futurs-val "croiss_plus_2035_pts" >}} en 2035&nbsp;; un demi-point de moins la relèverait de {{< futurs-val "croiss_moins_2035_pts" >}}. La croissance n'est pas une décision&nbsp;: c'est une hypothèse, qui module toutes les autres. Elle joue avec le taux&nbsp;: par simple arithmétique de la dette, à solde primaire nul et hors ajustements flux-stock, le ratio monte quand le taux d'intérêt moyen de la dette dépasse la croissance nominale et baisse dans le cas inverse. Un déficit primaire ou des ajustements flux-stock peuvent toutefois inverser ce résultat. Le progrès technique entre dans la croissance comme l'un de ses déterminants possibles&nbsp;; cette page ne lui attribue aucun effet propre chiffré.
 
@@ -133,13 +142,31 @@ Les propositions du débat promettent souvent d'alléger la dette autrement que 
 | Les titres existants | la baisse du stock comptable et le coût économique net |
 | La monnaie | la redénomination, le change et les engagements juridiques |
 
+<div class="paire">
+<div>
+
 **Une même réforme peut réduire la dette mesurée, déplacer des charges, modifier les risques ou produire des effets opposés, selon les conditions de sa mise en œuvre.** Sur les {{< futurs-val "n_operations" >}} opérations, aucune ne se classe une fois pour toutes&nbsp;: la plupart dépendent d'une condition que la grille nomme, le rendement d'un investissement, le coût effectif d'un emprunt commun, la réaction des créanciers ou des contribuables. Modifier les règles de la dette ne revient pas à choisir entre payer et ne pas payer&nbsp;: chaque opération modifie un ensemble de droits, d'obligations, de risques et de capacités.
+
+</div>
+<div>
 
 **Changer les règles peut aussi changer qui décide.** Certaines opérations relèvent principalement des institutions françaises, sous surveillance européenne&nbsp;; d'autres exigent l'accord du Conseil de l'Union, de la banque centrale, de chacun des États membres ou des créanciers. La possibilité d'agir dépend autant de ces accords que du résultat économique recherché. Sur qui retombe le coût (contribuables visés, détenteurs de titres et leurs épargnants, autres États, années suivantes), chaque fiche le dit sous «&nbsp;Qui gagne, qui paie&nbsp;», dans son repli.
 
+</div>
+</div>
+
+<div class="paire">
+<div>
+
 **L'ampleur économique d'une réforme ne dit pas sa difficulté juridique.** Exclure certaines dépenses du suivi européen des dépenses nettes passe par une modification de règlement, adoptée par le Parlement européen et par le Conseil à la majorité qualifiée&nbsp;; un emprunt commun financé par les ressources propres de l'Union, même borné, par l'unanimité du Conseil et l'approbation de chaque État, quand des prêts d'urgence aux États peuvent reposer sur l'article&nbsp;122&nbsp;; changer la définition du déficit de référence, par l'unanimité du Conseil.
 
+</div>
+<div>
+
 **Le droit européen distingue trois choses&nbsp;:** la souplesse des trajectoires budgétaires (allonger l'ajustement, traiter l'investissement), l'emprunt européen (prêter à un État ou dépenser pour l'Union), et la prise en charge des engagements d'un autre État, que les traités interdisent, sauf garanties mutuelles pour un projet commun. Ce ne sont pas trois variantes d'une même réforme.
+
+</div>
+</div>
 
 ## Ce que ces projections ne disent pas {#limites}
 
@@ -192,9 +219,18 @@ Cette page pose côte à côte, sur une même référence, ce que changent les r
 
 ## D'où viennent ces chiffres {#sources}
 
+<div class="paire">
+<div>
+
 Commission européenne, *Debt Sustainability Monitor 2025* (Institutional Paper 332, publié le {{< futurs-val "dsm_publie" >}}), fiche France&nbsp;: trajectoire à politique inchangée, variantes déterministes et distribution stochastique, lues dans le tableur de la fiche, archivé avec son empreinte. Gouvernement&nbsp;: plan budgétaire et structurel à moyen terme 2025-2029 (octobre 2024) et rapport sur la dette des administrations publiques annexé au projet de loi de finances pour 2027, lus dans les documents archivés. Agence France Trésor&nbsp;: sensibilité de la charge d'intérêts à une hausse des taux, et fiches des lignes d'obligations (encours nominal et arrêté de création), relevées le 9&nbsp;novembre 2026. Textes juridiques lus sur EUR-Lex et Légifrance&nbsp;: traités, protocole n°&nbsp;12, règlement (UE) 2024/1263, décision 2020/2053, code monétaire et financier, arrêt Pringle de la Cour de justice&nbsp;; ils sont cités dans chaque fiche.
 
+</div>
+<div>
+
 Les trajectoires de la Commission et du projet de loi de finances sont lues par le script dans les sources archivées, celle du plan de 2024 transcrite et contrôlée contre son extrait archivé&nbsp;; les sensibilités sont calculées par le même script, sur la référence de la Commission&nbsp;; la part des lignes soumises aux clauses d'action collective est recalculée sur le relevé archivé des fiches de l'Agence France Trésor. Les chiffres attribués à d'autres auteurs dans la matrice (Fonds monétaire international, Observatoire européen de la fiscalité, Institut de l'entreprise, auteurs d'un Focus du Conseil d'analyse économique, comité d'évaluation de France Stratégie) sont transcrits de leurs publications, vérifiées contre les pièces archivées. Le script s'arrête si une donnée ne remplit plus les conditions dont dépendent les phrases qu'il contrôle&nbsp;; leur formulation fait l'objet d'une relecture éditoriale.
+
+</div>
+</div>
 
 {{< reutiliser figures="figures_futurs" jeu="dette_futurs" sources="Commission européenne, Gouvernement et Agence France Trésor" donnees="La trajectoire à politique inchangée, les variantes et la distribution stochastique de la Commission européenne pour la France, les prévisions du Gouvernement, les sensibilités calculées sur la référence de la Commission ; la matrice institutionnelle complète est un second fichier CSV." >}}
 À politique inchangée, la Commission européenne projette une dette publique française de {{< futurs-val "ref_2030" >}}&nbsp;% du PIB en 2030 et de {{< futurs-val "ref_2035" >}}&nbsp;% en 2035&nbsp;; la prévision du Gouvernement pour 2030 ({{< futurs-val "plf_2030" >}}&nbsp;%) se place dans la moitié basse de l'éventail des projections de la Commission, un rang qui ne mesure ni l'effet propre des décisions du Gouvernement ni leur probabilité de réussite. Une trajectoire ne change que par le solde primaire, les taux, la croissance ou le stock&nbsp;; selon l'opération, changer les règles du jeu peut modifier les compétences et les accords nécessaires, et réduire la dette, en déplacer la charge ou l'aggraver. La référence de la Commission est une projection à politique inchangée, la trajectoire du Gouvernement une prévision qui suppose des mesures nouvelles, les leviers des sensibilités&nbsp;: aucun de ces chiffres n'est une certitude.

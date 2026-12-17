@@ -133,9 +133,18 @@ Cette somme décrivait le projet déposé&nbsp;; elle ne mesurait pas un prélè
 
 **Ce que cela signifie pour une commune.** Rien n'est dû en l'état du texte. La commune et son intercommunalité étaient visées par deux contributions distinctes&nbsp;; ce que celle de l'intercommunalité ferait peser sur ses membres dépendrait de leurs relations financières, que le texte ne règle pas.
 
+<div class="paire">
+<div>
+
 **Ce que le service financier peut vérifier dès maintenant.** Les recettes réelles de fonctionnement du budget principal de 2024, l'exercice qui aurait servi d'assiette, en sachant que l'assiette prévue par le projet en retranche les atténuations de produits, les recettes exceptionnelles et les mises à disposition de personnel facturées à l'intercommunalité&nbsp;; les rangs de la commune dans les classements de la dotation de solidarité urbaine et de la fraction cible de la dotation de solidarité rurale, qui ouvraient une exonération.
 
+</div>
+<div>
+
 **Ce qu'il serait trompeur de chiffrer.** Un montant&nbsp;: le taux dépend du rang de la commune parmi toutes les autres. Des associations d'élus et des cabinets de conseil l'ont simulé sur le texte initial&nbsp;; ces simulations décrivent l'article initial, non celui que retiendra le Parlement. Les associations qui les publient contestent le dispositif&nbsp;; France urbaine en demande une autre répartition et un effort global réduit. Entre 0,5&nbsp;% et 3&nbsp;% de l'assiette retraitée, c'est une comparaison statique, pas une prévision.
+
+</div>
+</div>
 
 **Pour préparer le budget 2027.** Ne pas inscrire la contribution comme une charge certaine&nbsp;; la garder dans un scénario conditionnel, calculé sur l'assiette de 2024 retraitée, à réactiver si l'article était adopté.
 
@@ -153,9 +162,18 @@ Les communes sont classées selon un indice qui pondère à 75&nbsp;% leur poten
 
 **Ce que cela signifie pour une commune.** La mesure portait sur les **attributions versées**, pas sur les dépenses engagées. Selon l'article L.&nbsp;1615-6 du code, les attributions d'une commune au régime de droit commun portent sur les dépenses de l'avant-dernière année&nbsp;: en {{< coll-val "plf_edition" >}}, celles de 2025, déjà réalisées sous l'ancien taux. Pour certaines communes, elles portent sur les dépenses de l'année précédente&nbsp;; pour les communes nouvelles, sur celles de l'année en cours.
 
+<div class="paire">
+<div>
+
 **Ce que le service financier peut vérifier dès maintenant.** Le régime de versement de la commune, donc l'année de dépenses concernée&nbsp;; la part de ces dépenses imputée sur des comptes de transition écologique ou de voirie.
 
+</div>
+<div>
+
 **Ce qu'il serait trompeur de chiffrer.** Une perte&nbsp;: sans la liste des comptes au taux maintenu, la ventilation des dépenses reste inconnue. Pour la seule part qui aurait relevé du taux réduit, {{< coll-val "plf_fctva_pts" >}}&nbsp;points sur 16,404 représentent un peu moins d'un tiers de l'attribution correspondante&nbsp;: une comparaison statique, pas une prévision du versement de 2027.
+
+</div>
+</div>
 
 **Pour préparer le budget 2027.** Inscrire l'attribution au taux de droit commun en vigueur, 16,404&nbsp;%, sur les dépenses de l'année de référence&nbsp;; garder la baisse dans un scénario conditionnel.
 
@@ -167,9 +185,18 @@ Les communes sont classées selon un indice qui pondère à 75&nbsp;% leur poten
 
 **Ce que cela signifie pour une commune.** Un montant national ne se répartit pas entre communes par simple proportion&nbsp;: chaque dotation obéit à ses propres critères, et une commune peut voir sa dotation forfaitaire écrêtée tandis que sa dotation de solidarité augmente.
 
+<div class="paire">
+<div>
+
 **Ce que le service financier peut vérifier dès maintenant.** La composition de la DGF de la commune en 2026&nbsp;: dotation forfaitaire et écrêtement éventuel, dotations de solidarité urbaine et rurale, dotation nationale de péréquation.
 
+</div>
+<div>
+
 **Ce qu'il serait trompeur de chiffrer.** La DGF de la commune pour 2027&nbsp;: elle dépend de la loi votée et de la répartition du Comité des finances locales.
+
+</div>
+</div>
 
 **Pour préparer le budget 2027.** Ne pas lire la hausse nationale comme une recette garantie pour la commune&nbsp;; retenir une estimation prudente jusqu'à la notification.
 
@@ -192,9 +219,18 @@ Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une p
 
 **Ce que cela signifie pour une commune.** Seul le DILICO 2025 la concerne directement&nbsp;; celui de 2026 touche, le cas échéant, son intercommunalité. Pour une commune contributrice en 2025, le total restitué ne change pas&nbsp;; ses versements annuels baissent et s'étalent jusqu'en 2031, ce qui pèse sur sa trésorerie et, si l'inflation se poursuit, sur la valeur réelle des sommes restituées.
 
+<div class="paire">
+<div>
+
 **Ce que le service financier peut vérifier dès maintenant.** Le montant mis en réserve par la commune en 2025, notifié par arrêté, et ce qu'elle a déjà reçu en 2026&nbsp;; pour 2026, la contribution éventuelle de son intercommunalité. Si le texte est voté tel quel, le calcul ci-dessus s'applique à ces montants.
 
+</div>
+<div>
+
 **Ce qu'il serait trompeur de chiffrer.** Rien de plus que ce calcul&nbsp;: il ne vaut que pour le projet déposé.
+
+</div>
+</div>
 
 **Pour préparer le budget 2027.** Établir l'échéancier des reversements du DILICO 2025, une colonne selon le droit actuel, une selon le projet&nbsp;; retenir la seconde si l'article 84 est adopté sans modification&nbsp;; signaler, dans les relations financières avec l'intercommunalité, l'étalement de son propre DILICO 2026.
 
@@ -206,9 +242,18 @@ Le dispositif de lissage des recettes fiscales a mis en réserve, en 2025, une p
 
 **Ce que cela signifie pour une commune.** Seules sont concernées les collectivités qui perçoivent une telle fraction&nbsp;; si c'est l'intercommunalité, l'effet sur la commune passerait par leurs relations financières.
 
+<div class="paire">
+<div>
+
 **Ce que le service financier peut vérifier dès maintenant.** Si la commune perçoit elle-même une fraction de TVA, ou si c'est son intercommunalité.
 
+</div>
+<div>
+
 **Ce qu'il serait trompeur de chiffrer.** L'effet&nbsp;: il dépendrait de la TVA encaissée et de l'inflation, inconnues à ce jour.
+
+</div>
+</div>
 
 **Pour préparer le budget 2027.** Inscrire la fraction selon les règles actuelles&nbsp;; garder l'écrêtement envisagé dans un scénario conditionnel.
 

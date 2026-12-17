@@ -92,9 +92,18 @@ Le Baromètre santé de Santé publique France suit l'épisode dépressif des é
 
 Ce classement ne dit pas que les étudiants se dégradent plus que les autres jeunes. Chez l'ensemble des 18-24&nbsp;ans, étudiants compris, la part passe de {{< etu-val "t1824_2017" >}}&nbsp;% en 2017 à {{< etu-val "t1824_2021" >}}&nbsp;% en 2021 ({{< etu-val "t1824_hausse" >}})&nbsp;: une hausse plus forte, pour un niveau du même ordre en 2021 ({{< etu-val "etu_2021" >}}&nbsp;% chez les étudiants). Les deux groupes se recouvrent et n'ont pas les mêmes âges&nbsp;: on ne peut pas en conclure que les jeunes non étudiants se dégradent davantage, seulement que la «&nbsp;plus forte hausse&nbsp;» des étudiants ne vaut que parmi les situations professionnelles.
 
+<div class="paire">
+<div>
+
 Une comparaison publiée, dans une même tranche d'âge, va dans le même sens. Sur les mêmes enquêtes, restreintes aux 18-25&nbsp;ans, Mathilde Husky et ses coauteurs, parmi lesquels deux auteurs du bulletin, comparent les jeunes selon leur situation d'activité. De 2017 à 2021, la part des étudiants déclarant un épisode dépressif passe de {{< etu-val "hk_etu_2017" >}}&nbsp;% à {{< etu-val "hk_etu_2021" >}}&nbsp;% ({{< etu-val "hk_etu_h" >}}), celle des jeunes en emploi de {{< etu-val "hk_emp_2017" >}}&nbsp;% à {{< etu-val "hk_emp_2021" >}}&nbsp;% ({{< etu-val "hk_emp_h" >}}), celle des jeunes sans emploi, ni études, ni formation de {{< etu-val "hk_neet_2017" >}}&nbsp;% à {{< etu-val "hk_neet_2021" >}}&nbsp;% ({{< etu-val "hk_neet_h" >}}). La hausse estimée des étudiants est la plus faible des trois.
 
+</div>
+<div>
+
 **Cet ordre ne prouve pas que leur hausse ait été moindre.** L'article ne teste pas l'écart entre les trois hausses, et rien ne dit qu'il dépasse l'incertitude des mesures. Les «&nbsp;étudiants&nbsp;» de l'article comprennent en outre les élèves du secondaire de 18 à 25&nbsp;ans, quand le bulletin compare des étudiants de 18 à 75&nbsp;ans&nbsp;: âges et échantillons diffèrent, ce qui peut expliquer, avec l'aléa d'échantillon, des niveaux un peu différents ({{< etu-val "hk_etu_2021" >}}&nbsp;% contre {{< etu-val "etu_2021" >}}&nbsp;% en 2021).
+
+</div>
+</div>
 
 Un questionnaire mesure ce que l'on déclare. Or déclarer plus n'est pas forcément souffrir plus&nbsp;: la parole sur la santé mentale a pu se libérer, et une partie de la hausse peut en venir. Pour savoir si quelque chose a changé au-delà des mots, il faut des indicateurs d'une autre nature, qui enregistrent des actes plutôt que des réponses.
 

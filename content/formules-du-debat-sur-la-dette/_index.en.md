@@ -71,9 +71,18 @@ dossier_dette_role: "8 September 2025, eleven claims"
 
 ## More money for interest than for education? {#interets-education}
 
+<div class="paire">
+<div>
+
 On 15 July 2025, the French government sent Parliament its spending ceilings for the following year. Page 3 contains one sentence: the debt brings “a debt charge for general government as a whole of more than €66bn, which today exceeds the budget of the Ministry of Education”. Eight weeks later, in the National Assembly, Laurent Wauquiez (Droite républicaine) turned it into a forecast: “At this rate, we shall soon be spending more on paying interest on the debt than on educating our children.”
 
+</div>
+<div>
+
 The amounts in the government's sentence match the forecasts of the time, and it names both scopes. Yet it compares two things of different size: the interest paid by **all** public administrations (central government, social security, local authorities) and the budget of **one** government ministry. The comparison is not like for like. It therefore does not allow anyone, without changing the question, to assert that France spends more on interest than on education.
+
+</div>
+</div>
 
 Measured each time on the same scope, the comparison gives two answers. For general government as a whole, the two lines of spending are nowhere near crossing: in {{< form-val "f4_an" >}}, interest amounted to {{< form-val "f4_r" >}}% of education spending (€{{< form-val "f4_int" >}}bn against €{{< form-val "f4_ens" >}}bn). The path taken up by the Court of Audit puts interest at €{{< form-val "f4_cour29" >}}bn in 2029: still less than education spending in {{< form-val "f4_an" >}}, and a crossing would also require the latter to fall. For the central government alone, the gap narrows. In the 2025 Finance Act, its debt charge was {{< form-val "f4_r_etat" >}}% of the appropriations of the “school education” mission, excluding pensions. The same July report set the 2026 ceiling of the budget mission that carries the debt charge at €{{< form-val "f4_ef26" >}}bn, against €{{< form-val "f4_es26" >}}bn for school education. Including teachers' pensions, the central government's debt charge is {{< form-val "f4_r_pens" >}}% of the school education appropriations in 2025.
 
@@ -133,9 +142,18 @@ Each claim takes four steps, and each needs its own evidence: a verifiable **qua
 
 An independent institution supplies accurate figures, those of the government's path that it analyses, and a speaker draws from them a conclusion it does not state. What the interest charge represents, and what it pays for, is the subject of the [part on the cost of debt](/en/cost-of-french-public-debt/).
 
+<div class="paire">
+<div>
+
 **“Debt has risen by more than €1,000bn”** (Boris Vallaud, Socialists); **“the reckless speculation of the Mozart of finance has cost us €1,000bn of extra debt”** (Mathilde Panot, La France insoumise). The amount holds under every variant tested. At the last quarter published on the day of the debate, debt had risen by €{{< form-val "f12d_elec" >}}bn since the 2017 election, by €{{< form-val "f12d_jan" >}}bn since January 2017. It is the only claim that remains accurate under every variant tested: start and end dates, vintage of the accounts. “Has cost us” nevertheless asks another question: measuring an increase is not attributing it to a policy. The period includes the health crisis and inflation, and no scenario without those policies is set out.
 
+</div>
+<div>
+
 **“€1,200bn of extra debt since 2017, […] after it rose by €400bn under François Hollande”** (Éric Ciotti). Judged at the precision they state, to the nearest hundred billion, the €400bn holds: the increase was €{{< form-val "f12d_hol" >}}bn. The €1,200bn only just holds from January 2017 (€{{< form-val "f12d_jan" >}}bn, a few billion from the rounding limit), not from the election (€{{< form-val "f12d_elec" >}}bn), which the sentence nonetheless points to (“under the presidency of Emmanuel Macron”). The implied comparison between the two presidencies then depends on the unit: in euros, debt rose by €{{< form-val "f13_eur_mac" >}}bn a year against €{{< form-val "f13_eur_hol" >}}bn, nearly double; in GDP points, by {{< form-val "f13_pts_mac_pt" >}} a year against {{< form-val "f13_pts_hol" >}}, almost the same.
+
+</div>
+</div>
 
 ## Concluding: from the figure to the decision {#conclure}
 
@@ -171,9 +189,18 @@ Collection follows the rule used for the debate: {{< form-val "hh_enonces" >}} s
 
 **The same measurement difficulties recur.** For the same debt, a few months apart, the texts write “3000”, “3.305”, “3417”, “3500” and “3,600” billion. The quarterly accounts gave €{{< form-val "hh_t1" >}}bn in the first quarter of 2026, €{{< form-val "hh_t2" >}}bn in the second. David Lisnard cites the mid-2025 amount. Florian Philippot cites the end-2024 amount as published in May 2025, revised since, but writes it as a threshold (“exceeds”) that the debt has indeed passed. The rise since 2017 is written “1,300” by Jean-Luc Mélenchon and “1,400” by Nicolas Dupont-Aignan: the gap lies in the starting point, the 2017 election or January 2017, and in the date of observation (€{{< form-val "hh_elec2" >}}bn and €{{< form-val "hh_jan2" >}}bn by the second quarter of 2026), as with Éric Ciotti in the debate. Written in July, on the first quarter, Bernard Cazeneuve's “one thousand four hundred billion” holds under neither reading (€{{< form-val "hh_elec1" >}}bn and €{{< form-val "hh_jan1" >}}bn).
 
+<div class="paire">
+<div>
+
 **Largest item, second, or ahead of National Education?** Three candidates give three ranks to the debt charge in the State budget, and the document read decides. Florian Philippot speaks of 2025: in the Finance Act, the mission that carries the debt charge, €{{< form-val "hh_ef25" >}}bn, was the second, behind school education (€{{< form-val "hh_es25" >}}bn) and ahead of Defence (€{{< form-val "hh_def25" >}}bn). In the 2026 Finance Act, the order is the same (€{{< form-val "hh_ef26" >}}bn against €{{< form-val "hh_es26" >}}bn): when Nathalie Arthaud writes, in late June, that this item “has overtaken that of National Education”, it is true only when the interest of all general government (€{{< form-val "hh_int_c" >}}bn in {{< form-val "hh_an_c" >}}) is compared with a single ministry's budget, as in the government's July 2025 report with which this page opens. On {{< form-val "hh_p26_date" >}}, the ceilings proposed for 2027 put the mission first: €{{< form-val "hh_ef27" >}}bn, ahead of school education (€{{< form-val "hh_es27" >}}bn) and Defence (€{{< form-val "hh_def27" >}}bn). Bernard Cazeneuve's letter, dated the same day, writes “the largest item”: accurate for that document, not for the budget in force. These are the ranks of a budget mission, excluding pensions and tax refunds, which contains the debt charge and other spending; they are no universal ranking of interest.
 
+</div>
+<div>
+
 **Do tax cuts explain the rise?** On the left, several candidates attribute the rise in debt to tax cuts. Jean-Luc Mélenchon puts a figure on a counterfactual: had revenue stayed at its 2017 share of GDP ({{< form-val "hh_rec17" >}}%), “the deficit would be 2.9% of GDP” instead of {{< form-val "hh_solde_c" >}}%. The calculation is accurate with the first estimate of the 2025 accounts, published in March 2026, which put revenue at {{< form-val "hh_rec_c" >}}% of GDP in {{< form-val "hh_an_c" >}}; the detailed accounts of May 2026, published before the text and used in its own chart, had already raised it, as does the Eurostat edition of {{< form-val "hh_rec_rev_maj" >}}, which puts it at {{< form-val "hh_rec_rev_c" >}}% and gives {{< form-val "hh_sans_rev" >}}%. This is arithmetic at unchanged spending: it does not say what share of the fall in revenue comes from tax measures, what share from the economic cycle, nor whether tax cuts were offset by other levies. Cumulated from 2018 to {{< form-val "hh_an_c" >}}, the same calculation gives €{{< form-val "hh_manque" >}}bn, about {{< form-val "hh_manque_pts" >}} of GDP, before interest and effects on activity. It can neither establish nor refute the debt “at least 400 billion euros lower” that Jean-Luc Mélenchon infers, nor Marine Tondelier's attribution: “because of these tax giveaways, public debt has risen by 20 points of GDP”. The rise is accurate ({{< form-val "hh_pts_h14" >}} since the end of 2017); its attribution to tax cuts alone is not established by these data, which does not mean it is refuted.
+
+</div>
+</div>
 
 **Scope decides again.** Nicolas Dupont-Aignan describes a debt “more than 55% held by foreign operators”: this is accurate for the State's negotiable debt ({{< form-val "hh_nr_etat" >}}% {{< form-val "hh_nr_etat_per" >}}), not for general government debt as a whole ({{< form-val "hh_nr_apu" >}}%). Bruno Retailleau writes that the pension system “is short of at least 40 billion euros every year”; the Conseil d'orientation des retraites, the official pensions advisory council, puts the system's financing need at {{< form-val "hh_cor_pct" >}} of GDP in {{< form-val "hh_cor_an" >}}, about €{{< form-val "hh_cor_md" >}}bn. Other presentations count as a need the balancing contributions the State pays, as employer, to its civil servants' scheme; the text does not say which convention gives 40 billion, and the verdict depends on it.
 
@@ -243,17 +270,35 @@ No inference is contradicted by the series; only one is demonstrated. As with th
 
 ## What this page does not say {#limites}
 
+<div class="paire">
+<div>
+
 **One debate is not the debate.** The corpus is the record of a single sitting, chosen so that no quotation is cherry-picked: every group spoke about public finances (debt, deficit, savings) on the same day. It does not represent television, the press or other sittings. The eleven claims were selected, from eighteen drawn up before the calculations, because they carried a testable figure; other numerical statements in the sitting are not tested here. This is a case study, not a sample, and no proportion from it is extended to the debate.
+
+</div>
+<div>
 
 **The verdicts judge sentences, not policies.** An accurate claim does not validate the policy it supports, and an inaccurate one does not refute it.
 
 **Not every current speaks in this debate, and the others are heard only through their texts.** The section “Outside the Assembly” tests the candidates' campaign texts, not their public speech (speeches, interviews, social media), which the corpus rule excludes. No text was found for {{< form-val "hh_sans_l" >}} declared candidates, including that of the Union populaire républicaine; the far left is represented by Lutte ouvrière, and the Nouveau Parti anticapitaliste-Révolutionnaires by a 2024 text with no statement about debt.
 
+</div>
+</div>
+
+<div class="paire">
+<div>
+
 **A collection can miss a statement.** A keyword filter, checked by an unfiltered reading of a random sample, missed statements in {{< form-val "hh_tem_manq" >}} documents out of {{< form-val "hh_tem_docs" >}}, beyond the threshold set in advance ({{< form-val "hh_tem_seuil" >}}%): every text was then read in full. That reading still let through a sentence of Bernard Cazeneuve's letter that does not contain the word “debt”; the same statement, present in the summary published by his campaign, is tested.
 
 **Automated checks verify consistency, not relevance.** The script that writes the page checks that the main sentences stay consistent with the numbers; it proves neither the soundness of the categories nor that of the interpretations.
 
+</div>
+<div>
+
 **The inventory was coded by automated agents**, for the debate as for the campaign texts. Two coders, one blind to the speaker, and an arbiter are instances of the same language model, applying the same written rule. On the campaign texts, their agreement (kappa) is {{< form-val "hh_k_ret" >}} for the choice of statements and {{< form-val "hh_k_reg" >}} for the register; {{< form-val "hh_arb" >}} disagreements were arbitrated. This agreement measures the rule's reproducibility, not the validity of the categories, nor the absence of a shared bias. No human coder has reviewed the sample: the counts by register remain exploratory. The [rules for selecting and classifying statements](/dette_formules_regles_classement.txt) are published as a downloadable file (in French), with the fingerprint of each original file. The numerical checks of the claims do not depend on this coding and can be redone from the sources.
+
+</div>
+</div>
 
 {{< faq-visible colonnes="2" >}}
 
@@ -275,9 +320,18 @@ Chapter 9 of the book (in French) analyses claims of this kind through language:
 
 **The claims.** French National Assembly, full record of the sitting of 8 September 2025 (general policy statement followed by a vote, under Article 49, paragraph 1, of the Constitution), *Journal officiel*, debates, p. 7691 ff. Quotations are the author's translations of the official French text; the page of each quotation is given in the downloadable data. The {{< form-val "inv_n" >}} statements about debt were collected using a rule written before the statements were extracted (after a first partial reading of the sitting, which the rule declares), then the whole sitting was re-read without a filter to check that none had been missed. The eleven cases come from a list of eighteen claims drawn up before the calculations: those carrying a figure testable against a published series are kept; normative claims or claims without a measurable quantity (“France cannot live on credit forever”) are set aside, and two cases combine two speakers.
 
+<div class="paire">
+<div>
+
 **Public balance.** Insee, [general government net lending or borrowing](https://www.insee.fr/fr/statistiques/2381402) since 1949, national accounts base 2020. Deficit, spending, revenue and debt since 1995: Eurostat and Insee, datasets of the debt dossier. For the accounts known on the day of the debate: Insee, *Informations rapides* no. 163 (debt in the first quarter of 2025, 26 June 2025, corrected on 15 July) and *Insee Première* no. 2054 (general government accounts for 2024, 28 May 2025). The verdicts are judged on those accounts; the accounts revised since change no verdict, but they change whether spending or revenue dominates over 2019–2024.
 
+</div>
+<div>
+
 **Rates.** Eurostat, [long-term government bond yields](https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table?lang=en), monthly averages. Daily: Banque de France, daily bond indices (ten-year constant-maturity rate, {{< form-val "f8_tec8" >}}% on 8 September 2025); Bank of Greece, official prices and yields of benchmark bonds (HDAT platform, {{< form-val "f8_hdat8" >}}% on 8 September, read on an archived copy of its last-30-trading-days page); Bank of Greece, *Note on the Greek economy* of 5 and 19 September 2025, table 7.1 (ten-year yields of Greece and France, same source for both).
+
+</div>
+</div>
 
 **Debt charge and education.** Court of Audit, [*La situation des finances publiques début 2025*](https://www.ccomptes.fr/fr/publications/la-situation-des-finances-publiques-debut-2025), p. 70 (projected interest) and summary of the report of 2 July 2025; Government, report on the spending ceilings of the 2026 budget bill, 15 July 2025, p. 3 and table of missions; Senate, reports on the “Engagements financiers de l'État” and “Enseignement scolaire” missions (2026 finance bill, which restates the 2025 Finance Act appropriations). General government education spending: Eurostat, classification of the functions of government. The “Engagements financiers de l'État” mission contains the debt charge and other spending: it slightly overstates the debt charge alone.
 

@@ -267,9 +267,20 @@ En août 2026, Jean-Luc Mélenchon a relancé, pour les titres de l'État que d�
 
 {{< figure-svg fichier="schema-emprunt-etat" alt="Schéma en deux volets. Le chemin d'un titre : l'Agence France Trésor vend les titres de l'État aux spécialistes en valeurs du Trésor, qui les gardent ou les revendent aux investisseurs ; de 2015 à 2022 (achats nets), la Banque de France en a acheté sur ce marché, jamais à l'État lui-même, en payant avec des réserves créditées à la banque du vendeur. Les intérêts payés chaque année : l'État les verse à chaque détenteur, Banque de France comprise ; la Banque de France rémunère au taux de dépôt de la BCE les réserves placées à sa facilité de dépôt et, depuis juin 2026, les excédents de réserves que les banques qui y ont accès laissent en compte courant, et reverse ses bénéfices à l'État selon ses résultats." >}}Le circuit d'un titre de l'État, puis les intérêts payés chaque année, et à qui. Les numéros renvoient aux étapes décrites sous le schéma.{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 **Ce que l'annulation effacerait.** La Banque de France indique détenir {{< annul-val "e" >}}&nbsp;milliards d'euros de dette publique achetée pour l'Eurosystème au {{< annul-val "date_e" >}}, en coût amorti (le prix d'achat, rapproché au fil du temps de la valeur de remboursement), contre {{< annul-val "e0" >}} au {{< annul-val "date_e0" >}}&nbsp;: l'encours baisse à chaque échéance, parce que les titres remboursés ne sont plus remplacés. Rapporté au PIB, ce montant représente environ {{< annul-val "pts" >}}&nbsp;points. La baisse effective de la dette au sens de Maastricht (la dette brute des administrations publiques, hors dettes entre elles, en valeur nominale) dépendrait des titres français annulés et de leur valeur nominale, que ce chiffre ne donne pas, et supposerait que l'opération soit permise et reconnue par la statistique européenne.
 
-**Ce qu'elle n'effacerait pas.** La Banque de France a payé ces titres avec de l'argent qu'elle a créé et crédité aux banques sur leur compte chez elle&nbsp;: ce sont les réserves (étape 4 du schéma). Annuler les titres ne supprime pas ces réserves. Or elles peuvent coûter&nbsp;: la Banque de France rémunère au taux fixé par la BCE, dit taux de dépôt ({{< annul-val "dfr" >}}&nbsp;% depuis le {{< annul-val "date_dfr" >}}), les réserves que les banques placent à la facilité de dépôt&nbsp;; ce taux est le principal instrument de la politique monétaire de la BCE. Les réserves obligatoires (le minimum que chaque banque doit détenir sur son compte courant à la Banque de France), elles, ne rapportent rien depuis septembre 2023&nbsp;; depuis juin 2026, les excédents de réserves que les banques ayant accès à la facilité de dépôt laissent en compte courant sont rémunérés au même taux. Lors des achats, la Banque de France a échangé des réserves contre des titres de l'État&nbsp;; l'annulation rendrait cet échange définitif.
+</div>
+<div>
+
+**Ce qu'elle n'effacerait pas.** La Banque de France a payé ces titres avec de l'argent qu'elle a créé et crédité aux banques sur leur compte chez elle&nbsp;: ce sont les réserves (étape 4 du schéma). Annuler les titres ne supprime pas ces réserves. Or elles peuvent coûter&nbsp;: la Banque de France rémunère au taux fixé par la BCE, dit taux de dépôt ({{< annul-val "dfr" >}}&nbsp;% depuis le {{< annul-val "date_dfr" >}}), les réserves que les banques placent à la facilité de dépôt&nbsp;; ce taux est le principal instrument de la politique monétaire de la BCE. Les réserves obligatoires (le minimum que chaque banque doit détenir sur son compte courant à la Banque de France), elles, ne rapportent rien depuis septembre 2023&nbsp;; depuis juin 2026, les excédents de réserves que les banques ayant accès à la facilité de dépôt laissent en compte courant sont rémunérés au même taux.
+
+</div>
+</div>
+
+Lors des achats, la Banque de France a échangé des réserves contre des titres de l'État&nbsp;; l'annulation rendrait cet échange définitif.
 
 **Deux trajectoires.** Sans annulation, chaque titre arrivé à échéance est remboursé, au besoin par un nouvel emprunt sur le marché&nbsp;; toutes choses égales par ailleurs, ce remboursement fait disparaître autant de réserves. Avec annulation, l'État n'a plus ce montant à rembourser ni à refinancer, mais les réserves subsistent. Tant qu'un titre court, les intérêts que l'État cesserait de verser sont autant de revenus que la Banque de France perdrait, même si les deux effets ne touchent pas forcément le budget la même année&nbsp;: ce qu'elle reverse à l'État dépend de ses résultats.
 
@@ -318,8 +329,6 @@ L'ensemble formé par l'État et la Banque de France est un périmètre d'analys
 ## Questions fréquentes {#questions}
 
 {{< faq-visible colonnes="2" >}}
-
-
 
 {{< appel-livre slug="dette-publique-qui-paie-vraiment" sur="Cette analyse est développée dans le livre" avis="non" >}}
 Cette page pose la méthode&nbsp;: une réponse par décision, des créanciers suivis aussi loin que les données le permettent, et ce qu'il faudrait observer pour conclure. Le livre la déploie sur le cas français — le transfert dans le temps, les créanciers, les services publics — et la prolonge par des scénarios 2025-2035.

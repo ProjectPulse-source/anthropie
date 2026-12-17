@@ -77,9 +77,18 @@ dossier_dette_role_en: "8 September 2025, eleven claims"
 
 ## Plus d'argent pour les intérêts que pour l'éducation&nbsp;? {#interets-education}
 
+<div class="paire">
+<div>
+
 Le 15&nbsp;juillet 2025, le gouvernement présente au Parlement le plafond des dépenses de l'année suivante. Page&nbsp;3, une phrase&nbsp;: la dette entraîne «&nbsp;une charge de la dette toutes administrations publiques confondues de plus de 66&nbsp;Md€ et qui dépasse aujourd'hui le budget du ministère de l'éducation nationale&nbsp;». Huit semaines plus tard, à la tribune de l'Assemblée, Laurent Wauquiez (Droite républicaine) en fait une prévision&nbsp;: «&nbsp;À ce rythme, nous allons bientôt dépenser plus pour payer les intérêts de la dette que pour former nos enfants.&nbsp;»
 
+</div>
+<div>
+
 Les montants de la phrase du gouvernement sont conformes aux prévisions du moment, et elle nomme ses deux périmètres. Elle compare pourtant deux choses qui n'ont pas la même taille&nbsp;: les intérêts payés par **toutes** les administrations publiques (l'État, la sécurité sociale, les collectivités) et le budget d'**un** ministère de l'État. La comparaison n'est pas homogène. Elle ne permet donc pas, sans changer de question, d'affirmer que la France dépense plus en intérêts que pour l'éducation.
+
+</div>
+</div>
 
 Mesurée chaque fois au même périmètre, la comparaison donne deux réponses. Pour l'ensemble des administrations publiques, les deux dépenses ne sont pas près de se croiser&nbsp;: en {{< form-val "f4_an" >}}, les intérêts représentaient {{< form-val "f4_r" >}}&nbsp;% de la dépense d'enseignement ({{< form-val "f4_int" >}} milliards d'euros contre {{< form-val "f4_ens" >}}). La trajectoire que reprend la Cour des comptes porte les intérêts à {{< form-val "f4_cour29" >}}&nbsp;milliards en 2029&nbsp;: c'est encore moins que la dépense d'enseignement de {{< form-val "f4_an" >}}, et un croisement demanderait en outre que celle-ci baisse. Pour l'État seul, l'écart se resserre. En loi de finances pour 2025, sa charge de la dette valait {{< form-val "f4_r_etat" >}}&nbsp;% des crédits de la mission «&nbsp;Enseignement scolaire&nbsp;», hors pensions. Et le même rapport de juillet plafonnait pour 2026 la mission budgétaire qui porte la charge de la dette à {{< form-val "f4_ef26" >}}&nbsp;milliards, contre {{< form-val "f4_es26" >}} pour l'enseignement scolaire. Pensions des enseignants comprises, la charge de la dette de l'État représente, en 2025, {{< form-val "f4_r_pens" >}}&nbsp;% des crédits de l'enseignement scolaire.
 
@@ -139,9 +148,18 @@ Chaque formule fait quatre pas, et chacun demande sa preuve&nbsp;: une **grandeu
 
 Une institution indépendante fournit des chiffres exacts, ceux de la trajectoire du gouvernement qu'elle analyse, et un orateur en tire une conclusion qu'elle n'énonce pas. Ce que la charge d'intérêts représente, et ce qu'elle rémunère, est l'objet du [volet sur le coût de la dette](/cout-de-la-dette-publique/).
 
+<div class="paire">
+<div>
+
 **«&nbsp;La dette a augmenté de plus de 1&nbsp;000&nbsp;milliards d'euros&nbsp;»** (Boris Vallaud, Socialistes)&nbsp;; **«&nbsp;les spéculations hasardeuses du Mozart de la finance nous ont coûté 1&nbsp;000&nbsp;milliards de dette supplémentaire&nbsp;»** (Mathilde Panot, La France insoumise). Le montant tient sous toutes les variantes testées. Au dernier trimestre publié le jour de la séance, la dette a augmenté de {{< form-val "f12d_elec" >}}&nbsp;milliards depuis l'élection de 2017, de {{< form-val "f12d_jan" >}} depuis janvier 2017. C'est la seule formule qui reste exacte sous toutes les variantes testées&nbsp;: dates de départ et d'arrivée, version des comptes. «&nbsp;Nous ont coûté&nbsp;» pose pourtant une autre question&nbsp;: mesurer une hausse n'est pas l'attribuer à une politique. La période contient la crise sanitaire et l'inflation, et aucun scénario sans ces politiques n'est posé.
 
+</div>
+<div>
+
 **«&nbsp;1&nbsp;200&nbsp;milliards d'euros de dette supplémentaire depuis 2017, […] après que celle-ci a augmenté de 400&nbsp;milliards sous François Hollande&nbsp;»** (Éric Ciotti). Jugés à la précision qu'ils annoncent, à la centaine de milliards près, les 400&nbsp;milliards tiennent&nbsp;: la hausse a été de {{< form-val "f12d_hol" >}}. Les 1&nbsp;200&nbsp;milliards tiennent de justesse depuis janvier 2017 ({{< form-val "f12d_jan" >}}, à quelques milliards de la limite de l'arrondi), pas depuis l'élection ({{< form-val "f12d_elec" >}}), que la phrase désigne pourtant («&nbsp;sous la présidence d'Emmanuel Macron&nbsp;»). La comparaison implicite entre les deux mandats dépend ensuite de l'unité&nbsp;: en euros, la dette a augmenté de {{< form-val "f13_eur_mac" >}}&nbsp;milliards par an contre {{< form-val "f13_eur_hol" >}}, près du double&nbsp;; en points de PIB, de {{< form-val "f13_pts_mac_pt" >}} par an contre {{< form-val "f13_pts_hol" >}}, presque autant.
+
+</div>
+</div>
 
 ## Conclure&nbsp;: du chiffre à la décision {#conclure}
 
@@ -177,9 +195,18 @@ Le relevé suit la règle de la séance&nbsp;: {{< form-val "hh_enonces" >}}&nbs
 
 **Les mêmes difficultés de mesure réapparaissent.** Pour la même dette, à quelques mois d'écart, les textes écrivent «&nbsp;3000&nbsp;», «&nbsp;3.305&nbsp;», «&nbsp;3417&nbsp;», «&nbsp;3500&nbsp;» et «&nbsp;3&nbsp;600&nbsp;»&nbsp;milliards. Les comptes trimestriels donnaient {{< form-val "hh_t1" >}}&nbsp;milliards au premier trimestre 2026, {{< form-val "hh_t2" >}} au deuxième. David Lisnard cite le montant de mi-2025. Florian Philippot cite celui de fin 2024 tel qu'il a été publié en mai 2025, révisé depuis, mais il l'écrit comme un seuil («&nbsp;dépasse&nbsp;») que la dette a bien franchi. La hausse depuis 2017 s'écrit «&nbsp;1&nbsp;300&nbsp;» chez Jean-Luc Mélenchon, «&nbsp;1&nbsp;400&nbsp;» chez Nicolas Dupont-Aignan&nbsp;: l'écart tient au point de départ, l'élection de 2017 ou janvier 2017, et à la date d'observation ({{< form-val "hh_elec2" >}} et {{< form-val "hh_jan2" >}}&nbsp;milliards au deuxième trimestre 2026), comme chez Éric Ciotti dans la séance. Écrits en juillet, sur le premier trimestre, les «&nbsp;mille quatre cents milliards&nbsp;» de Bernard Cazeneuve ne tiennent dans aucune des deux lectures ({{< form-val "hh_elec1" >}} et {{< form-val "hh_jan1" >}}).
 
+<div class="paire">
+<div>
+
 **Premier poste, deuxième, ou devant l'Éducation nationale&nbsp;?** Trois candidats donnent trois rangs à la charge de la dette dans le budget de l'État, et le document lu en décide. Florian Philippot parle de 2025&nbsp;: en loi de finances, la mission qui porte la charge de la dette, {{< form-val "hh_ef25" >}}&nbsp;milliards, était la deuxième, derrière l'enseignement scolaire ({{< form-val "hh_es25" >}}) et devant la Défense ({{< form-val "hh_def25" >}}). En loi de finances pour 2026, l'ordre est le même ({{< form-val "hh_ef26" >}} contre {{< form-val "hh_es26" >}})&nbsp;: quand Nathalie Arthaud écrit, fin juin, que ce poste «&nbsp;est passé devant celui de l'Éducation nationale&nbsp;», ce n'est vrai qu'en comparant les intérêts de toutes les administrations ({{< form-val "hh_int_c" >}}&nbsp;milliards en {{< form-val "hh_an_c" >}}) au budget d'un seul ministère, comme le rapport du gouvernement de juillet 2025 par lequel cette page s'ouvre. Le {{< form-val "hh_p26_date" >}}, les plafonds proposés pour 2027 placent la mission en tête&nbsp;: {{< form-val "hh_ef27" >}}&nbsp;milliards, devant l'enseignement scolaire ({{< form-val "hh_es27" >}}) et la Défense ({{< form-val "hh_def27" >}}). La lettre de Bernard Cazeneuve, datée du même jour, écrit «&nbsp;le premier poste&nbsp;»&nbsp;: c'est exact pour ce document, pas pour le budget en vigueur. Ces rangs sont ceux d'une mission budgétaire, hors pensions et hors remboursements d'impôts, qui contient la charge de la dette et d'autres dépenses&nbsp;; ils ne valent pas classement universel des intérêts.
 
+</div>
+<div>
+
 **Les baisses d'impôt expliquent-elles la hausse&nbsp;?** À gauche, plusieurs candidats attribuent la hausse de la dette aux baisses d'impôt. Jean-Luc Mélenchon chiffre un contrefactuel&nbsp;: si les recettes étaient restées à leur part du PIB de 2017 ({{< form-val "hh_rec17" >}}&nbsp;%), «&nbsp;le déficit serait de 2,9&nbsp;% du PIB&nbsp;» au lieu de {{< form-val "hh_solde_c" >}}&nbsp;%. Le calcul est exact avec la première estimation des comptes de 2025, publiée en mars 2026, qui donnait des recettes de {{< form-val "hh_rec_c" >}}&nbsp;% du PIB en {{< form-val "hh_an_c" >}}&nbsp;; les comptes détaillés de mai 2026, publiés avant le texte et repris dans son propre graphique, les relevaient déjà, comme l'édition d'Eurostat du {{< form-val "hh_rec_rev_maj" >}}, qui les porte à {{< form-val "hh_rec_rev_c" >}}&nbsp;% et donne {{< form-val "hh_sans_rev" >}}&nbsp;%. C'est une arithmétique à dépenses inchangées&nbsp;: elle ne dit pas quelle part de la baisse des recettes vient des mesures fiscales, quelle part de la conjoncture, ni si des baisses d'impôt ont été compensées par d'autres prélèvements. Cumulé de 2018 à {{< form-val "hh_an_c" >}}, le même calcul donne {{< form-val "hh_manque" >}}&nbsp;milliards, environ {{< form-val "hh_manque_pts" >}} de PIB, avant intérêts et effets sur l'activité. Il ne suffit ni à établir ni à réfuter la dette «&nbsp;au moins inférieure de 400&nbsp;milliards d'euros&nbsp;» qu'en tire Jean-Luc Mélenchon, ni l'attribution de Marine Tondelier&nbsp;: «&nbsp;A cause de ces cadeaux fiscaux, la dette publique a augmenté de 20&nbsp;points de PIB&nbsp;». La hausse est exacte ({{< form-val "hh_pts_h14" >}} depuis fin 2017)&nbsp;; son attribution aux seules baisses d'impôt n'est pas établie par ces données, ce qui ne veut pas dire qu'elle soit réfutée.
+
+</div>
+</div>
 
 **Le périmètre décide encore.** Nicolas Dupont-Aignan décrit une dette «&nbsp;détenue à plus de 55&nbsp;% par des opérateurs étrangers&nbsp;»&nbsp;: c'est exact pour la dette négociable de l'État ({{< form-val "hh_nr_etat" >}}&nbsp;% {{< form-val "hh_nr_etat_per" >}}), pas pour celle de toutes les administrations ({{< form-val "hh_nr_apu" >}}&nbsp;%). Bruno Retailleau écrit qu'il manque aux retraites «&nbsp;au moins 40&nbsp;milliards d'euros chaque année&nbsp;»&nbsp;; le Conseil d'orientation des retraites chiffre le besoin de financement du système à {{< form-val "hh_cor_pct" >}} de PIB en {{< form-val "hh_cor_an" >}}, environ {{< form-val "hh_cor_md" >}}&nbsp;milliards. D'autres présentations comptent comme un besoin les contributions d'équilibre que l'État verse, comme employeur, au régime de ses fonctionnaires&nbsp;; le texte ne dit pas quelle convention donne 40&nbsp;milliards, et le verdict en dépend.
 
@@ -249,17 +276,35 @@ Aucune inférence n'est contredite par les séries&nbsp;; une seule est démontr
 
 ## Ce que cette page ne dit pas {#limites}
 
+<div class="paire">
+<div>
+
 **Une séance n'est pas le débat.** Le corpus est le compte rendu d'une seule séance, choisie pour qu'aucune citation ne soit triée&nbsp;: tous les groupes y parlent des finances publiques (dette, déficit, économies) le même jour. Il ne représente ni les plateaux, ni la presse, ni d'autres séances. Les onze formules ont été retenues, parmi dix-huit relevées avant les calculs, parce qu'elles portaient un chiffre testable&nbsp;; d'autres énoncés chiffrés de la séance ne sont pas testés ici. C'est une étude de cas, pas un échantillon, et aucune proportion n'en est étendue au débat.
+
+</div>
+<div>
 
 **Les verdicts jugent des phrases, pas des politiques.** Une formule exacte ne valide pas la politique qu'elle défend, et une formule inexacte ne la réfute pas.
 
 **Tous les courants ne parlent pas dans cette séance, et les autres ne sont entendus que par leurs textes.** La section «&nbsp;Hors de l'hémicycle&nbsp;» teste les textes de campagne des candidats, pas leur parole publique (discours, entretiens, réseaux sociaux), que la règle du corpus exclut. Aucun texte n'a été retrouvé pour {{< form-val "hh_sans_l" >}} candidats déclarés, dont celui de l'Union populaire républicaine&nbsp;; l'extrême gauche y est représentée par Lutte ouvrière, le Nouveau Parti anticapitaliste-Révolutionnaires par un texte de 2024 sans énoncé sur la dette.
 
+</div>
+</div>
+
+<div class="paire">
+<div>
+
 **Un relevé peut manquer un énoncé.** Un filtre par mots-clés, contrôlé par la lecture sans filtre d'un échantillon tiré au sort, manquait des énoncés dans {{< form-val "hh_tem_manq" >}}&nbsp;documents sur {{< form-val "hh_tem_docs" >}}, au-delà du seuil fixé à l'avance ({{< form-val "hh_tem_seuil" >}}&nbsp;%)&nbsp;: tous les textes ont alors été relus en entier. Cette relecture a encore laissé passer une phrase de la lettre de Bernard Cazeneuve qui ne contient pas le mot «&nbsp;dette&nbsp;»&nbsp;; le même énoncé, présent dans la synthèse publiée par sa campagne, est testé.
 
 **Les contrôles automatiques vérifient la cohérence, pas la pertinence.** Le programme qui écrit la page vérifie que les principales phrases restent conformes aux nombres&nbsp;; il ne prouve ni la justesse des catégories ni celle des interprétations.
 
+</div>
+<div>
+
 **Le codage de l'inventaire a été fait par des agents automatiques**, celui de la séance comme celui des textes de campagne. Deux codeurs, l'un aveugle à l'orateur, et un arbitre sont des instances du même modèle de langage, appliquant la même règle écrite. Sur les textes de campagne, leur accord (kappa) vaut {{< form-val "hh_k_ret" >}} pour le choix des énoncés et {{< form-val "hh_k_reg" >}} pour le registre&nbsp;; {{< form-val "hh_arb" >}}&nbsp;désaccords ont été arbitrés. Cet accord mesure la reproductibilité de la règle, non la validité des catégories ni l'absence d'un biais commun. Aucun codeur humain n'a relu l'échantillon&nbsp;: les comptes par registre restent exploratoires. Les [règles de relevé et de classement](/dette_formules_regles_classement.txt) sont publiées dans un fichier téléchargeable, avec l'empreinte de chaque fichier d'origine. Les vérifications chiffrées des formules, elles, ne dépendent pas de ce codage et se refont sur les sources.
+
+</div>
+</div>
 
 {{< faq-visible colonnes="2" >}}
 
@@ -281,9 +326,18 @@ Le chapitre&nbsp;9 du livre analyse par le langage des formules de ce type&nbsp;
 
 **Les formules.** Assemblée nationale, compte rendu intégral de la séance du 8&nbsp;septembre 2025 (déclaration de politique générale suivie d'un vote, au titre de l'article&nbsp;49, alinéa&nbsp;1er, de la Constitution), *Journal officiel*, débats, p.&nbsp;7691 et suivantes. Les citations sont exactes&nbsp;; la page de chaque citation figure dans les données téléchargeables. Les {{< form-val "inv_n" >}}&nbsp;énoncés sur la dette ont été relevés par une règle écrite avant l'extraction des énoncés (après une première lecture partielle de la séance, ce que la règle déclare), puis toute la séance a été relue sans filtre pour vérifier qu'aucun n'avait été omis. Les onze cas viennent d'une liste de dix-huit formules relevées avant les calculs&nbsp;: sont retenues celles qui portent un chiffre testable par une série publiée&nbsp;; sont écartées les formules normatives ou sans grandeur mesurable («&nbsp;la France ne peut vivre éternellement à crédit&nbsp;»), et deux cas réunissent deux orateurs.
 
+<div class="paire">
+<div>
+
 **Solde public.** Insee, [capacité ou besoin de financement des administrations publiques](https://www.insee.fr/fr/statistiques/2381402) depuis 1949, comptes nationaux base 2020. Déficit, dépenses, recettes et dette depuis 1995&nbsp;: Eurostat et Insee, jeux du dossier dette. Pour les comptes connus le jour de la séance&nbsp;: Insee, *Informations rapides* n°&nbsp;163 (dette au premier trimestre 2025, 26&nbsp;juin 2025, corrigée le 15&nbsp;juillet) et *Insee Première* n°&nbsp;2054 (comptes des administrations publiques en 2024, 28&nbsp;mai 2025). Les verdicts se jugent sur ces comptes&nbsp;; les comptes révisés depuis ne changent aucun verdict, mais ils changent la prédominance des dépenses ou des recettes sur 2019-2024.
 
+</div>
+<div>
+
 **Taux.** Eurostat, [rendements des emprunts d'État à long terme](https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table?lang=fr), moyennes mensuelles. Au jour&nbsp;: Banque de France, indices obligataires quotidiens (taux à dix ans à maturité constante, {{< form-val "f8_tec8" >}}&nbsp;% le 8&nbsp;septembre 2025)&nbsp;; Banque de Grèce, prix et rendements officiels des obligations de référence (plateforme HDAT, {{< form-val "f8_hdat8" >}}&nbsp;% le 8&nbsp;septembre, lu sur une copie archivée de sa page des trente derniers jours de bourse)&nbsp;; Banque de Grèce, *Note on the Greek economy* des 5 et 19&nbsp;septembre 2025, tableau&nbsp;7.1 (rendements à dix ans de la Grèce et de la France, même source pour les deux).
+
+</div>
+</div>
 
 **Charge de la dette et enseignement.** Cour des comptes, [*La situation des finances publiques début 2025*](https://www.ccomptes.fr/fr/publications/la-situation-des-finances-publiques-debut-2025), p.&nbsp;70 (intérêts prévus) et synthèse du rapport du 2&nbsp;juillet 2025&nbsp;; Gouvernement, rapport sur les plafonds de dépenses du projet de loi de finances pour 2026, 15&nbsp;juillet 2025, p.&nbsp;3 et tableau des missions&nbsp;; Sénat, rapports sur les missions «&nbsp;Engagements financiers de l'État&nbsp;» et «&nbsp;Enseignement scolaire&nbsp;» (projet de loi de finances pour 2026, qui reprend les crédits de la loi de finances pour 2025). Dépense d'enseignement des administrations publiques&nbsp;: Eurostat, classification des fonctions des administrations publiques. La mission «&nbsp;Engagements financiers de l'État&nbsp;» contient la charge de la dette et d'autres dépenses&nbsp;: elle majore un peu la seule charge de la dette.
 

@@ -163,9 +163,18 @@ Non, à en juger par trente ans de taux à 10 ans comparés à ceux de l'Allemag
 
 {{< figure-svg fichier="dette-monde-transmission" alt="Nuage de points : en abscisse la part de la dette qui arrive à échéance dans les douze mois, en ordonnée l'écart entre le rendement à 10 ans et le taux implicite du stock. La France se situe parmi les pays où le rendement de marché dépasse le plus le taux implicite ; la Suède et le Portugal ont une part bien plus grande de leur dette à un an au plus ; au Danemark, le rendement à 10 ans est inférieur au taux implicite." >}}Part de la dette arrivant à échéance dans l'année (Eurostat, dette par échéance résiduelle) et écart entre le rendement harmonisé à 10 ans et le taux implicite du stock, {{< monde-val "annee" >}}. Repère de pression, non prévision&nbsp;: il ne mesure que la transmission par les refinancements, alors que le coût de la dette indexée ou à taux variable change sans attendre l'échéance.{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 Le taux implicite d'une année rémunère une dette émise à des dates différentes&nbsp;: il ne rejoint les conditions de marché, pour l'essentiel, qu'au fil des refinancements. Deux mesures situent cette inertie&nbsp;: la part de la dette qui arrive à échéance dans les douze mois, et l'écart entre le rendement harmonisé à 10 ans et le taux implicite. Ni l'une ni l'autre n'est une prévision&nbsp;: un État n'emprunte pas qu'à 10 ans, le rendement d'aujourd'hui n'est pas celui de demain, et la dette à un an au plus n'épuise pas les besoins de financement à venir, auxquels s'ajoutent les déficits futurs et les renouvellements successifs de dette courte.
 
+</div>
+<div>
+
 **En France, {{< monde-val "fr_part_1an" >}} de l'encours de la dette à la fin de {{< monde-val "annee" >}} avait une échéance résiduelle d'un an au plus, et le rendement à 10 ans dépassait de {{< monde-val "fr_ecart_taux" >}} le taux implicite du stock.** Si les conditions de financement restaient supérieures au coût de la dette remplacée, chaque refinancement rapprocherait le prix du stock de celui du marché&nbsp;: les intérêts pourraient augmenter à dette inchangée. Leur part dans les recettes n'augmenterait pas nécessairement pour autant, si les recettes augmentaient elles aussi. Le mécanisme est détaillé sur la page [Combien coûte la dette publique&nbsp;?](/cout-de-la-dette-publique/) Au Danemark, l'indicateur est orienté dans l'autre sens&nbsp;: le rendement à 10 ans se situe sous le taux implicite du stock ({{< monde-val "dk_ecart_taux" >}}).
+
+</div>
+</div>
 
 ## Où se classe la France par sa dette&nbsp;? Un classement qui ne dit pas tout {#stock}
 

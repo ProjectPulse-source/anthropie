@@ -116,19 +116,46 @@ Le chiffre circule&nbsp;: «&nbsp;10&nbsp;% d'heures non assurées dans les lyc�
 
 La DEPP, service statistique du ministère de l'Éducation nationale, le décompose en quatre motifs. Les **absences individuelles** non remplacées (maladie, congé, grève, convenance personnelle) pèsent {{< lyc-val "h_indiv_pt" >}}. Les trois autres tiennent à l'organisation du service&nbsp;: {{< lyc-val "h_sys_pt" >}} pour des enseignants **mobilisés par les examens ou les commissions**, {{< lyc-val "h_form_pt" >}} pour leur **formation** continue, {{< lyc-val "h_ferm_pt" >}} pour la **fermeture** totale de l'établissement.
 
+<div class="paire">
+<div>
+
 **Deux de ces trois motifs sont aussi des absences d'enseignants.** Un professeur mobilisé par un examen ou en formation n'est pas devant sa classe&nbsp;; quand son cours n'est pas remplacé, l'heure compte ici. La décomposition ne montre donc pas que les professeurs sont peu absents&nbsp;: elle montre qu'en 2024-2025, au lycée général et technologique, les absences **individuelles** non remplacées pèsent moins que les trois autres motifs réunis&nbsp;: c'est le constat d'une seule année d'enquête, sans marge d'erreur publiée. Aucun de ces trois motifs ne pèse, seul, autant que les absences individuelles&nbsp;: c'est réunis qu'ils les dépassent. Ce regroupement est le nôtre&nbsp;; la DEPP publie les quatre motifs séparément. Décomposer les motifs n'attribue de responsabilité à personne&nbsp;: c'est l'organisation du service que la mesure décrit.
+
+</div>
+<div>
 
 **Pourquoi le lycée ferme-t-il si longtemps&nbsp;?** Pour les examens, presque entièrement. En 2024-2025, un lycée général et technologique public a été fermé {{< lyc-val "ferm_j" >}}&nbsp;jours en moyenne, dont {{< lyc-val "ferm_j_exam" >}} pour les examens et leur préparation&nbsp;; ces fermetures pèsent {{< lyc-val "ferm_pt_exam" >}} sur les {{< lyc-val "h_ferm_pt" >}} de fermeture. L'enquête compte ces journées sans dire ce qui, dans l'organisation des examens, impose de fermer&nbsp;: elle ne permet pas d'estimer quelle part en serait évitable. Reste une question d'organisation que ces chiffres ne tranchent pas&nbsp;: quelles décisions sur le calendrier et les lieux des examens réduiraient ces fermetures, et les journées ainsi gagnées deviendraient-elles des heures de cours&nbsp;? C'est aussi là que le lycée se distingue du collège&nbsp;: au collège, les absences individuelles ({{< lyc-val "col_indiv" >}}&nbsp;points) et les trois autres motifs ({{< lyc-val "col_org" >}}) s'équilibrent, et l'écart tient surtout à la fermeture, {{< lyc-val "h_ferm" >}}&nbsp;points au lycée général et technologique contre {{< lyc-val "col_ferm" >}} au collège.
 
+</div>
+</div>
+
 **Une seule année permet ce constat au dixième.** En 2023-2024, l'enquête ne publiait ses résultats qu'à l'unité&nbsp;: {{< lyc-val "h3_org" >}}&nbsp;points pour les trois motifs contre {{< lyc-val "h3_indiv" >}} d'absences individuelles, même sens, à l'arrondi près. Ce sont les estimations d'une enquête menée sur un échantillon d'établissements, que la note publie sans marge d'erreur&nbsp;: l'écart entre {{< lyc-val "h_org" >}} et {{< lyc-val "h_indiv" >}} est une comparaison descriptive d'une année, pas une hiérarchie établie. Arrondies au dixième, les deux parts totalisent {{< lyc-val "h_somme" >}} pour {{< lyc-val "h_total" >}} publiés&nbsp;: la DEPP prévient que la somme des arrondis peut différer de l'arrondi de la somme.
+
+<div class="paire">
+<div>
 
 **D'un établissement à l'autre, les écarts sont grands.** Sur l'ensemble des établissements publics du second degré, collèges compris, les 10&nbsp;% les moins touchés perdent en moyenne {{< lyc-val "dec_moins" >}}&nbsp;% de leurs heures, les 10&nbsp;% les plus touchés {{< lyc-val "dec_plus" >}}&nbsp;%, environ six fois plus. Ce sont des moyennes de groupes, arrondies à l'unité&nbsp;: l'établissement le plus touché perd davantage. Dans les plus touchés, les absences individuelles non remplacées pèsent environ {{< lyc-val "dec_plus_indiv" >}}&nbsp;points, la fermeture environ {{< lyc-val "dec_plus_ferm" >}}, et la DEPP indique que ces écarts sont proches d'un type d'établissement à l'autre. La moyenne nationale et le vécu d'un établissement qui perd près d'une heure sur cinq sont donc vrais en même temps.
 
+</div>
+<div>
+
 Ce n'est pas dire que les absences sont rares. Dans l'ensemble du second degré public, {{< lyc-val "sd_indiv24" >}}&nbsp;% des heures prévues sont perdues parce que des enseignants absents pour raisons individuelles ne sont pas remplacés&nbsp;; avec les examens ({{< lyc-val "sd_nr_sys" >}}) et la formation ({{< lyc-val "sd_nr_form" >}}), le non-remplacement atteint {{< lyc-val "sd_nr" >}}&nbsp;%. Dans le second degré public, les journées non remplacées d'absences de plus de quinze jours ont augmenté de {{< lyc-val "e9_h" >}}&nbsp;% entre 2018-2019 et 2023-2024 ({{< lyc-val "e9_j" >}}&nbsp;journées, chiffres du ministère publiés par le Sénat), la seule série publique trouvée sur les absences longues.
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **On ne sait pas où ces heures se perdent.** Les heures non assurées ne sont publiées ni par académie, ni par établissement, ni selon la durée des absences&nbsp;: la statistique publique ne permet pas de dire dans quels territoires les lycéens perdent le plus de cours. La Cour des comptes publie, pour plusieurs académies, des taux d'efficacité du remplacement des absences longues&nbsp;; ce ne sont pas des heures perdues, et son étude porte sur le collège.
 
+</div>
+<div>
+
 Une heure non assurée n'est pas un poste vide. Les concours disent, eux, quelle part des postes ouverts au recrutement a été pourvue&nbsp;; ils ne recensent pas les postes restés sans enseignant dans les établissements, qui dépendent aussi des affectations, des contractuels et des remplacements.
+
+</div>
+</div>
 
 ## Les concours manquent-ils de candidats&nbsp;? {#concours}
 
@@ -142,9 +169,18 @@ Ils en comptent deux fois moins par poste qu'en {{< lyc-val "fx_a0" >}}. Les pro
   <figcaption>Part des postes offerts aux concours externes pourvus par des admis, enseignement public (DEPP, Repères et références statistiques 2026)&nbsp;; session 2026 à part (ministère, résultats par concours).</figcaption>
 </figure>
 
+<div class="paire">
+<div>
+
 Moins de candidats ne signifie pas, à lui seul, davantage de postes non pourvus aux concours&nbsp;: c'est la part des postes offerts pourvus par des admis qui le dit, et elle dépend de la discipline&nbsp;; elle mesure le résultat du recrutement par concours, non l'ensemble des besoins restés sans enseignant. Le CAPES de mathématiques pourvoyait presque tous ses postes jusqu'en 2010&nbsp;; il est tombé à {{< lyc-val "m11" >}}&nbsp;% en 2011 et n'a plus dépassé {{< lyc-val "m_max_11" >}}&nbsp;% depuis, avec un creux à {{< lyc-val "m22" >}}&nbsp;% en 2022. Celui de physique-chimie a pourvu presque tous les siens chaque année de 2008 à 2021, sauf en 2019 ({{< lyc-val "pc19" >}}&nbsp;%)&nbsp;; il est sous trois postes sur quatre depuis 2022 ({{< lyc-val "pc22" >}}&nbsp;% cette année-là). De 2023 à 2025, les deux sont restés sous quatre postes pourvus sur cinq&nbsp;: {{< lyc-val "m23" >}}, {{< lyc-val "m24" >}} et {{< lyc-val "m25" >}}&nbsp;% en mathématiques, {{< lyc-val "pc23" >}}, {{< lyc-val "pc24" >}} et {{< lyc-val "pc25" >}}&nbsp;% en physique-chimie. L'agrégation de mathématiques reste au-dessus ({{< lyc-val "agm_dern" >}}&nbsp;% en {{< lyc-val "agm_dern_an" >}}). Ces dates de rupture ne disent pas leur cause.
 
+</div>
+<div>
+
 **2026 ne prolonge pas cette série.** La session a changé de régime&nbsp;: deux concours, l'un ouvert à bac+3, l'autre à bac+5, et davantage de postes ({{< lyc-val "m26_postes" >}} aux deux concours externes du CAPES de mathématiques, contre {{< lyc-val "m25_postes" >}} en 2025, troisième concours compris&nbsp;: les deux nombres ne portent pas exactement sur les mêmes concours). Selon les résultats détaillés du ministère, les admis couvrent {{< lyc-val "m26" >}}&nbsp;% de ces postes en mathématiques et {{< lyc-val "pc26" >}}&nbsp;% en physique-chimie. La figure les place à part&nbsp;: un taux plus élevé sur un concours différent ne mesure ni un retour à la situation d'avant 2011, ni un besoin couvert. Le concours de mathématiques-physique-chimie des lycées professionnels (CAPLP) n'a couvert que {{< lyc-val "lp26" >}}&nbsp;% de ses {{< lyc-val "lp26_postes" >}}&nbsp;postes en 2026. En 2024 et 2025, d'autres concours de l'enseignement technologique et professionnel sont aussi restés sous 85&nbsp;% (sciences de l'ingénieur, mathématiques-physique en lycée professionnel)&nbsp;; la session 2023 n'a pas pu être relue de façon sûre pour eux.
+
+</div>
+</div>
 
 Le recours aux contractuels, enseignants employés sur contrat sans le statut de fonctionnaire que donne le concours, a augmenté&nbsp;: leur part parmi les enseignants du second degré public est passée de {{< lyc-val "contr_debut" >}}&nbsp;% en {{< lyc-val "contr_a0" >}} à {{< lyc-val "contr_fin" >}}&nbsp;% en {{< lyc-val "contr_a1" >}}. Ces séries ne permettent pas de dire quels postes non pourvus ils occupent, ni s'ils les occupent tous. Dans les formations générales et technologiques du lycée public, la part est plus faible&nbsp;: {{< lyc-val "en_pub_contr" >}}&nbsp;contractuels sur {{< lyc-val "en_pub" >}}&nbsp;enseignants à la rentrée 2025 ({{< lyc-val "en_pub_contr_pct" >}}&nbsp;%), contre {{< lyc-val "en_pro_contr_pct" >}}&nbsp;% dans les formations professionnelles et {{< lyc-val "en_tot_contr_pct" >}}&nbsp;% pour l'ensemble du second degré public, sur ce même décompte des enseignants devant élèves, qui n'est pas celui de la part de contractuels donnée plus haut.
 
@@ -253,9 +289,18 @@ Cette page mesure les moyens du lycée. La question qui vient ensuite est celle 
 
 **Dépense.** DEPP, compte de l'éducation (RERS 2026, fiche 10.05), euros de 2024 déflatés par le prix du PIB&nbsp;; [Note d'Information 26-42](https://www.education.gouv.fr/depp/en-2025-1992-milliards-d-euros-consacres-l-education-soit-67-du-pib-506005) (septembre 2026) pour l'année 2025, provisoire, et pour la comparaison de la DEPP avec l'OCDE (figure 8bis&nbsp;4)&nbsp;; OCDE, dépense publique des établissements par élève en équivalent temps plein, second cycle général, dollars en parité de pouvoir d'achat (base de données de *Regards sur l'éducation*, interrogée par son [interface officielle](https://data-explorer.oecd.org/)). La note pays 2026 de l'OCDE donne {{< lyc-val "c3_fra" >}}&nbsp;dollars pour la France&nbsp;; sa moyenne de l'OCDE diffère légèrement de l'agrégat de la base, car l'une est une moyenne de pays, l'autre un agrégat.
 
+<div class="paire">
+<div>
+
 **Bâti des lycées.** [Balances comptables des régions](https://data.economie.gouv.fr/explore/dataset/balances-comptables-des-collectivites-et-des-etablissements-publics-locaux-avec-la-presentation-croisee-nature-fonction-2024/) et de la Collectivité de Corse avec présentation croisée par nature et par fonction (DGFiP, data.economie.gouv.fr), rubrique 222 «&nbsp;Lycées publics&nbsp;», dépense réelle hors opérations d'ordre, budget principal, exercices 2019 et 2023 à 2025&nbsp;; investissement&nbsp;: comptes 20, 21 et 23&nbsp;; fonctionnement hors personnel&nbsp;: chapitres 60 à 63, 65 et 67. Lycéens et lycées publics&nbsp;: DEPP, effectifs par établissement (rentrées 2019 à 2025) et annuaire de l'éducation. Métropole seulement&nbsp;; la Corse comprise. Quatre protocoles ont été écrits, chacun avant le calcul qu'il gouverne et avec ses témoins (notamment les comptes financiers votés de trois collectivités, retrouvés au centime&nbsp;; l'effectif national publié par la DEPP&nbsp;; le nombre de lycées de l'annuaire). Des contre-analyses, réalisées par des modèles de langage et arbitrées par écrit, ont fait écarter deux conclusions que le calcul n'établissait pas, ainsi que tout classement des régions. Ces chiffres ne mesurent pas les recettes des régions&nbsp;: les dotations de l'État n'ont pas été examinées.
 
+</div>
+<div>
+
 **Énoncés.** Chaque énoncé a été relu à sa source primaire quand elle existe&nbsp;: SNES-FSU, «&nbsp;Rentrée 2026&nbsp;: toujours la pénurie&nbsp;» (7&nbsp;septembre 2026)&nbsp;; lettre du Premier ministre du 4&nbsp;octobre 2026 et dossier de presse du budget 2027 de l'Éducation nationale&nbsp;; réponse du ministère à la question écrite n°&nbsp;05531 (Sénat, *Journal officiel* du 20&nbsp;novembre 2025)&nbsp;; Cour des comptes, [*Le temps d'enseignement perdu par les élèves au collège*](https://www.ccomptes.fr/sites/default/files/2025-12/20251212-Temps-enseignement-perdu-par-eleves-au-college.pdf) (décembre 2025), p.&nbsp;47-48&nbsp;: le taux de remplacement de courte durée qu'elle cite porte sur le second degré public, France entière, bien que le rapport soit consacré au collège&nbsp;; DEPP, projections d'effectifs à l'horizon 2035 (avril 2026). SNPDEN-Unsa, «&nbsp;Rentrée 2026&nbsp;: Comment faire… avec rien&nbsp;?&nbsp;» (10&nbsp;septembre 2026)&nbsp;; ministère de l'Éducation nationale, communiqué du 26&nbsp;octobre 2026 sur les engagements du Gouvernement pour la jeunesse&nbsp;; OCDE, *Education at a Glance 2026*, note pays France (29&nbsp;septembre 2026). Les propos de l'Union syndicale lycéenne ne sont connus que par la presse. Indice des prix du PIB&nbsp;: Eurostat (comptes nationaux de l'Insee).
+
+</div>
+</div>
 
 Les chiffres de cette page viennent d'un calcul de l'auteur, dont l'extrait est archivé avec ses empreintes&nbsp;; l'estimation de l'OCDE, les annonces du 26&nbsp;octobre 2026 et l'enquête du SNPDEN-Unsa sont transcrites à la main et vérifiées contre leurs pièces archivées&nbsp;; le script qui écrit la page s'arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases. Les pourcentages annoncés par les syndicats et par le communiqué du ministère sont repris tels qu'ils ont été publiés. Le protocole a été écrit et soumis à une contre-analyse, réalisée par un modèle de langage, avant le premier calcul&nbsp;; chacun des contrôles bloquants soumis à une erreur introduite volontairement l'a détectée, sauf le bouclage des heures non assurées de 2023-2024&nbsp;: ces chiffres, publiés à l'unité, imposent une tolérance de deux points, qu'une erreur d'un point ne dépasse pas. D'autres contre-analyses ont suivi. Sur la page publiée, elles ont fait ajouter les résultats des concours 2026, la dépense de 2025 et les écarts entre établissements, et préciser plusieurs formulations&nbsp;; lors de sa refonte d'octobre 2026, corriger le périmètre de plusieurs chiffres et séparer la session 2026 de la série des concours&nbsp;; lors de sa reprise de novembre 2026, donner la valeur de l'estimation de la pénurie publiée par l'OCDE et distinguer les postes non pourvus aux concours des postes restés vacants.
 

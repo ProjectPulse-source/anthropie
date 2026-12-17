@@ -116,9 +116,18 @@ The sum of the debt outstanding of the four categories tracked by the OFGL, coun
 
 ## Two narratives, one series {#two-narratives}
 
+<div class="paire">
+<div>
+
 The Association of French Mayors (*Association des maires de France*), responding to the Court of Audit (*Cour des comptes*) in June 2025: “Treating local authorities as the adjustment variable for the executive's strategic errors only deepens the public deficit […]” (our translation). The Court of Audit (September 2025), “without ruling on the appropriateness of its amount”, calls for “organising, over time, local authorities' participation in the recovery of public finances” (our translation).
 
+</div>
+<div>
+
 The same series lends support to each reading. Local government spending rose from {{< coll-val "te_0" >}}% of GDP in {{< coll-val "te_a0" >}} to {{< coll-val "te_pic" >}}% in {{< coll-val "te_apic" >}}: that is the argument for local authorities sharing in the effort. It had come back down to {{< coll-val "ep_te_pc_a1" >}}% in {{< coll-val "ep_a1" >}}, at the end of the grant cuts, and stands at {{< coll-val "te_fin" >}}% in {{< coll-val "an_fin" >}}: that is the argument of authorities already called upon to contribute. Neither reading suffices on its own; the useful question is when, through which channel and in which unit a constraint can be seen.
+
+</div>
+</div>
 
 ## Why the debt is not enough to answer {#low-debt}
 
@@ -227,11 +236,20 @@ Comparisons here are made by statistical scope, not by responsibilities exercise
 
 {{< fig-actions id="europe" >}}
 
+<div class="paire">
+<div>
+
 **In Spain**, subnational debt went from {{< coll-val "es_dette_deb" >}}% of GDP in {{< coll-val "an_dette_deb" >}} to {{< coll-val "es_dette_fin" >}}% in {{< coll-val "an_dette_fin" >}}, driven by the autonomous communities, and subnational investment fell by {{< coll-val "es_inv_baisse_pct" >}}% between its peak in the 2000s and its low in the 2010s (table below). But this debt does not measure a constraint passed downwards: in {{< coll-val "an_ggd" >}}, {{< coll-val "es_detenu_etat" >}} points of GDP out of {{< coll-val "es_detenu_total" >}}, or {{< coll-val "es_part_etat_pct" >}}%, were held by the central State itself, notably through the Fondo de Liquidez Autonómico, through which the State lends to the autonomous communities. This fund, created in 2012 (Real Decreto-ley 21/2012, articles 9 and 14), became a compartment of the Fondo de Financiación a Comunidades Autónomas in 2015 (Real Decreto-ley 17/2014, article 6). The equivalent share is {{< coll-val "it_part_etat_pct" >}}% in Italy, {{< coll-val "fr_part_etat_pct" >}}% in France and {{< coll-val "de_part_etat_pct" >}}% in Germany. **Who carries a debt and who finances it are two distinct questions.**
+
+</div>
+<div>
 
 **In Italy**, the three indicators point the same way: subnational debt fell back from {{< coll-val "it_dette_pic" >}}% of GDP in {{< coll-val "it_dette_pic_annee" >}} to {{< coll-val "it_dette_fin" >}}% in {{< coll-val "an_dette_fin" >}}, the balance was in surplus in {{< coll-val "it_excedents" >}} years out of eight between 2012 and 2019 (France: {{< coll-val "fr_excedents" >}}), and investment halved between its peak in the 2000s and its low in the 2010s. These concomitant movements do not separate the effect of national rules — the internal stability pact, introduced in 1999 and abandoned for local authorities in 2016 — from that of the sovereign debt crisis.
 
 **In Germany**, subnational debt remains well below its {{< coll-val "de_dette_pic_annee" >}} peak ({{< coll-val "de_dette_pic" >}}%, {{< coll-val "de_dette_fin" >}}% in {{< coll-val "an_dette_fin" >}}), with a limited fall in investment ({{< coll-val "de_inv_baisse_pct" >}}% between its peak in the 2000s and its low in the 2010s); it is carried mainly by the Länder.
+
+</div>
+</div>
 
 The comparison yields no single ranking: debt, balance and investment order the four countries differently. It shows opposite configurations, consistent with a public finance constraint travelling between levels of government in different forms — a cut in grants, a fall in investment, debt, or the financing of the subnational tier by the centre.
 
@@ -329,11 +347,20 @@ This page shows through which channels a constraint can reach local finances and
 
 ## Where these figures come from {#sources}
 
+<div class="paire">
+<div>
+
 **National accounts** — Eurostat, general government by subsector, ESA 2010: annual accounts (`gov_10a_main`: gross fixed capital formation P51G, current transfers received D73REC, taxes D2, D5 and D91, revenue TR, expenditure TE, balance B9), quarterly debt (`gov_10q_ggdebt`), debt by holding sector (`gov_10dd_ggd`), nominal GDP and debt from the notification (`gov_10dd_edpt1`), GDP from the national accounts as a check on the denominator (`nama_10_gdp`). The points of GDP in the waterfall are computed on the GDP of the same annual accounts; the GDP growth quoted is that of the notification.
 
 **Management accounts** — OFGL, consolidated databases of municipalities, inter-municipal groupings, departments and regions (data.ofgl.fr, DGFiP data).
 
+</div>
+<div>
+
 **Texts** — General Code of Local Authorities, articles L. 1612-4 and L. 1613-1; Law no. 2018-32 of {{< coll-val "cahors_date_lpfp" >}} on public finance programming for 2018 to 2022, articles 13 and 29; Law no. 2020-290 of {{< coll-val "cahors_date_urgence" >}} on the emergency response to the covid-19 epidemic, article 12; budget acts for 2020 (art. 16), 2021 (art. 8 and 29), 2025 (art. 186) and 2026; draft budget bill tabled on {{< coll-val "plf_depot" >}} and opinion of the High Council of Public Finance on that bill; all read in the text, and archived with their hash except the budget acts for 2020, 2021 and 2026; Real Decreto-ley 21/2012 and Organic Law 2/2012 (Spain); Law no. 448/1998, art. 28, and Law no. 208/2015 (Italy, internal stability pact, then balanced-budget rule); Insee, *Les comptes des administrations publiques* [General government accounts] for 2010, 2014 and 2015 (in French); Court of Audit, *Les finances publiques locales 2025* [Local public finances 2025] and published responses (in French).
+
+</div>
+</div>
 
 The calculations, checks and figures are produced by a single script, rerun every week; amounts are read in Eurostat and OFGL series and in archived texts (Légifrance, budget bill). The script stops if a piece of data no longer supports one of the numerical sentences it checks, or if the page uses one of the wordings it forbids. The split of the DILICO repayment, taken from Article 186 of the 2025 Finance Act, is written into the text. **Download the data** (CC BY 4.0 licence): [CSV](/dette_collectivites.csv), in long format, readable in a spreadsheet; [JSON](/dette_collectivites.json), with the calculations, definitions and the report of the checks (variable names and labels in French).
 

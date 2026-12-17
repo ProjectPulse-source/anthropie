@@ -97,9 +97,18 @@ The **implicit interest rate** is a year's interest divided by the debt outstand
 {{< figure-svg fichier="charge-encours-taux-en" alt="Stacked bars by year since 2021, in billion euros: the contribution of the larger debt stock, in blue, and of the higher implicit rate, in orange, to the change in the interest burden; the 2022 bar is dominated by the implicit rate, the following years mostly by the stock." >}}Accounting decomposition of the annual change in the interest burden between the rise in the debt stock (blue) and in the implicit rate (orange), in billion euros; the black dot is the change. Computed on Eurostat and INSEE series.{{< /figure-svg >}}
 {{< fig-actions id="decomp" >}}
 
+<div class="paire">
+<div>
+
 From {{< dette-val "dec_a0" >}} to {{< dette-val "dec_a1" >}}, the interest burden rises by **{{< dette-val "dec_delta" >}} billion euros**. Since it is the product of the stock and the implicit rate, its rise splits, summing each year's contributions, into two parts: **{{< dette-val "dec_volume" >}} billion come from the larger stock, {{< dette-val "dec_taux" >}} from the higher implicit rate**, or {{< dette-val "dec_part_taux_pct" >}}% of the rise. That second figure measures the rise in the average cost of the stock, not the effect of market rates: it is an accounting split, which says how much each term weighed, not why the average cost rose.
 
+</div>
+<div>
+
 **The split depends on the starting year.** Since 2019, before the pandemic, the burden has risen by {{< dette-val "dec19_delta" >}} billion, of which {{< dette-val "dec19_volume" >}} from the stock and {{< dette-val "dec19_taux" >}} from the implicit rate: the stock then weighs most, because 2020, when the average cost fell, enters the calculation. Starting from the trough enlarges the rate's share; both bases are exact, and neither alone says what "drives" the rise.
+
+</div>
+</div>
 
 **The implicit rate made most of its move in a single year.** In {{< dette-val "dec_saut_annee" >}}, it goes from {{< dette-val "taux_saut_avant" >}}% to {{< dette-val "taux_saut_apres" >}}%, and the burden rises by {{< dette-val "dec_saut_delta" >}} billion, of which {{< dette-val "dec_saut_taux" >}} are attributed, in accounting terms, to the higher implicit rate. Inflation meanwhile raised the cost of the State's inflation-linked bonds, a cost recorded as soon as it accrues, as the [French Senate's report on that year's accounts](https://www.senat.fr/rap/l22-771-1/l22-771-17.html) notes. **But these series do not measure the share of indexation in those {{< dette-val "dec_saut_taux" >}} billion**, nor do they separate it from refinancing and other changes in the composition of the debt. For the central government alone, the Senate puts the cost of indexation at €{{< dette-val "idx_senat_22" >}}bn in 2022, against €{{< dette-val "idx_senat_21" >}}bn in 2021: an order of magnitude comparable to the 2022 jump, on a narrower scope.
 

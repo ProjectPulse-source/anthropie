@@ -86,15 +86,28 @@ France is a telling case. Its debt ratio doubled in thirty years, and Eurostat's
 **The result in one sentence.** Interest ({{< dyn-val "effet_interets" >}} points) and nominal GDP growth (−{{< dyn-val "effet_croissance" >}}) almost offset each other: their net effect is only {{< dyn-val "effet_net" >}} points over thirty years, but it is the sum of two opposite periods, {{< dyn-val "tc_avant" >}} points before {{< dyn-val "tc_bascule" >}} and {{< dyn-val "tc_apres" >}} since; stock-flow adjustments, which do not go through the deficit, add {{< dyn-val "flux_stock_nb" >}} points.
 
 </div>
+
+**How can interest that is paid "cancel out"?** It does not: it is a real charge; other things being equal, it raises the borrowing requirement and adds to the debt. But the page measures a ratio, debt relative to the wealth produced in the year, and that wealth grows too.
+
 </div>
 </div>
 
-**How can interest that is paid "cancel out"?** It does not: it is a real charge; other things being equal, it raises the borrowing requirement and adds to the debt. But the page measures a ratio, debt relative to the wealth produced in the year, and that wealth grows too. Take a debt equal to GDP and isolate interest, with no other spending, revenue or financial transaction, financing it with new borrowing: if the year's interest raises the debt by one fiftieth and GDP also rises by one fiftieth, the debt has risen in euros, but the ratio has not moved. The interest has not disappeared: it is the growth of the denominator that offsets its effect on the ratio.
+<div class="paire">
+<div>
+
+Take a debt equal to GDP and isolate interest, with no other spending, revenue or financial transaction, financing it with new borrowing: if the year's interest raises the debt by one fiftieth and GDP also rises by one fiftieth, the debt has risen in euros, but the ratio has not moved. The interest has not disappeared: it is the growth of the denominator that offsets its effect on the ratio.
+
+</div>
+<div>
 
 The {{< dyn-val "effet_interets" >}} points mostly "erased" by growth are therefore contributions, cumulated over thirty years, to the change in a ratio, not an amount paid equal to {{< dyn-val "effet_interets" >}}% of GDP. Who receives this interest and who bears what the debt costs is the subject of [Who really pays for public debt?](/en/who-really-pays-public-debt/)
 
+</div>
+</div>
+
 ## Year by year, which terms contribute to the change in the ratio? {#annee-par-annee}
 
+<div class="figure-lecture">
 <figure class="figure-ciseau">
   <picture>
     <source media="screen and (max-width: 899px)" srcset="/img/dette-dynamique-annuelle-en-m.svg" width="300" height="747">
@@ -102,18 +115,40 @@ The {{< dyn-val "effet_interets" >}} points mostly "erased" by growth are theref
   </picture>
   <figcaption>Annual contributions to the change in the debt-to-GDP ratio, France (Eurostat). The three bars add up to the change, marked by the black dot. Here the colours designate terms, not the direction of their effect as in the waterfall.</figcaption>
 </figure>
+<div class="figure-lecture__texte">
 
 Three periods stand out: the interest-growth effect dominates the first, primary deficits the next two, and in the last the interest-growth effect changes sign. The {{< dyn-val "tc_bascule" >}} turning point, which splits the series in two for the interest-growth effect, falls within the second period.
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **{{< dyn-val "p1_lib" >}}: the interest-growth effect.** The ratio gains {{< dyn-val "p1_hausse_abs" >}} points. The implicit interest rate on the debt, that is, the average rate on the debt as a whole, then exceeds nominal growth on average: the interest-growth effect adds {{< dyn-val "p1_taux_croissance_abs" >}} points, while the primary balance, close to equilibrium and sometimes in surplus, contributes {{< dyn-val "p1_deficits" >}}.
 
 **{{< dyn-val "p2_lib" >}}: primary deficits.** The ratio gains {{< dyn-val "p2_hausse_abs" >}} points, of which {{< dyn-val "p2_deficits" >}} come from primary deficits and {{< dyn-val "p2_taux_croissance" >}} from the interest-growth effect. The year 2009 alone accounts for {{< dyn-val "hausse_2009" >}} points: the primary deficit widens, GDP contracts and stock-flow adjustments weigh in too, three movements that coincide with the financial crisis.
 
+</div>
+<div>
+
 **{{< dyn-val "p3_lib" >}}: nominal growth holds the ratio back, deficits push it up.** The ratio gains {{< dyn-val "p3_hausse_abs" >}} points. In 2020 it jumps by {{< dyn-val "hausse_2020" >}} points, with the pandemic. From 2021 to 2023, strong nominal GDP growth, price rises included, brings the ratio down: the interest-growth effect takes {{< dyn-val "effet_2021_2023" >}} points off the ratio, more than primary deficits add ({{< dyn-val "deficits_2021_2023" >}}). This decomposition does not separate the share of prices from that of real growth; [Did inflation really ease France's debt burden?](/en/inflation-and-french-public-debt/) measures something else: what the unexpected inflation of 2021-2023 took from the real value of the payments promised on the government's fixed-rate debt. Since 2024, the ratio has been rising again.
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **The implicit interest rate has been rising since its low of {{< dyn-val "ti_creux_an" >}}, mostly through a jump in 2022.** After {{< dyn-val "ti_creux" >}}% in {{< dyn-val "ti_creux_an" >}}, it edges up in 2021 ({{< dyn-val "ti_2021" >}}%), jumps in 2022 ({{< dyn-val "ti_2022" >}}%), then rises more slowly. That jump does not come only from bonds being renewed at the new rates: in 2022, inflation also sharply raised the recorded cost of the State's inflation-linked bonds, according to the French Senate's report on that year's accounts. The accounts presented here do not make it possible to separate the share of each mechanism in the implicit rate of general government as a whole.
 
+</div>
+<div>
+
 **The {{< dyn-val "annee_fin" >}} accounts are still subject to revision.** Those on this page are the Eurostat series {{< dyn-val "maj_long" >}}. {{< dyn-val "insee_phrase" >}} That year, the implicit rate ({{< dyn-val "taux_implicite_dernier" >}}%) and nominal growth ({{< dyn-val "croissance_derniere" >}}%) are almost equal, and the interest-growth effect is close to zero: so narrow a gap does not say which way the effect will go next.
+
+</div>
+</div>
 
 Over the {{< dyn-val "annees_total" >}} years of the series, the primary balance was in surplus only {{< dyn-val "annees_excedent" >}} times. This count describes a recurrence; it does not say whether each of these deficits was desirable, avoidable or cyclical.
 
@@ -125,14 +160,24 @@ The primary deficit is the gap between spending excluding interest and public re
 - **From {{< dyn-val "tresor_debut" >}} to {{< dyn-val "tresor_fin" >}}**, the period chosen by the French Treasury: spending excluding interest changes by {{< dyn-val "tresor_dep_hi" >}} points, revenue by {{< dyn-val "tresor_rec" >}}. The rise in spending dominates.
 - **From {{< dyn-val "tresor_debut" >}} to {{< dyn-val "ofce_fin" >}}**, the window common to both: spending excluding interest changes by {{< dyn-val "croise_dep_hi" >}} points, revenue by {{< dyn-val "croise_rec" >}}. The fall in revenue dominates again.
 
+<div class="paire">
+<div>
+
 **The diagnosis depends on both ends.** It changes with the start year, but also with the end year: ending in {{< dyn-val "ofce_fin" >}} rather than {{< dyn-val "tresor_fin" >}}, the same start year gives the opposite conclusion. Two accurate comparisons over different periods can therefore lead to opposite descriptive findings — neither, on its own, establishes the causes of the deficits or identifies the policy that should have been pursued. The page measures one Eurostat indicator over these windows; it does not treat the OFCE's and the Treasury's work as equivalent, since they also differ in their definitions and questions. Faced with either, the first question to ask is "from which year to which year?". Yet two equally accurate windows are not equally relevant: a period is justified by the question asked (the effect of decisions taken since a given date, the situation before a crisis), not by the result it gives. 
 
+</div>
+<div>
+
 **What reverses the conclusion between the two windows starting in {{< dyn-val "tresor_debut" >}} is revenue.** Spending excluding interest changes by the same amount in both, to within rounding; revenue, by contrast, rises by {{< dyn-val "rec_fin_abs" >}} {{< dyn-val "rec_fin_pt" >}} of GDP in {{< dyn-val "tresor_fin" >}}. Over {{< dyn-val "tresor_debut" >}}-{{< dyn-val "tresor_fin" >}}, the rise in spending outweighs the fall in revenue by only {{< dyn-val "tresor_marge" >}} points: a revision of the accounts of that size would be enough to reverse the finding. The finding over {{< dyn-val "ofce_debut" >}}-{{< dyn-val "ofce_fin" >}}, which ends before {{< dyn-val "tresor_fin" >}}, does not depend on that revision. It is the easing of the fall in revenue, not a movement in spending, that tips their relative weight. These movements are measured as shares of GDP: they can come from the numerator, the denominator, or both. And a shrinking deficit has not disappeared: in {{< dyn-val "tresor_fin" >}}, the primary balance is still in deficit and the debt keeps rising. These comparisons, on accounts still subject to revision, do not say which decisions produced these movements, or what should be corrected. The conclusions the OFCE and the French Treasury draw from them, and the objects they examine, are compared below.
+
+</div>
+</div>
 
 ## Business cycle or structure? {#conjoncture}
 
 A deficit can stem from the business cycle: when activity stays below its potential level (the level it could sustain without pressure on prices), revenue weakens and some spending rises, then the deficit shrinks with the recovery. It can also be structural, and remain once the economy is back at its potential. Three institutions estimate this split, each with its own method: the European Commission, the IMF and the OECD.
 
+<div class="figure-lecture">
 <figure class="figure-ciseau">
   <picture>
     <source media="screen and (max-width: 899px)" srcset="/img/dette-dynamique-conjoncture-en-m.svg" width="300" height="744">
@@ -140,14 +185,27 @@ A deficit can stem from the business cycle: when activity stays below its potent
   </picture>
   <figcaption>Cyclically adjusted primary balance according to three estimates (IMF from 1996, Commission and OECD from 2010), and observed primary balance (Eurostat). The grey bands mark the two periods compared.</figcaption>
 </figure>
+<div class="figure-lecture__texte">
 
 **Over {{< dyn-val "cs_apres_lib" >}}, the deficit would not disappear with the business cycle alone.** Cyclically adjusted, the primary balance is lower over {{< dyn-val "cs_apres_lib" >}} than over {{< dyn-val "cs_avant_lib" >}} in all three estimates: by {{< dyn-val "cs_ce_saut_pt" >}} according to the Commission ({{< dyn-val "cs_ce_avant" >}}% then {{< dyn-val "cs_ce_apres" >}}% of potential GDP), by {{< dyn-val "cs_fmi_saut_pt" >}} according to the IMF ({{< dyn-val "cs_fmi_avant" >}}% then {{< dyn-val "cs_fmi_apres" >}}%) and by {{< dyn-val "cs_ocde_saut_pt" >}} according to the OECD ({{< dyn-val "cs_ocde_avant" >}}% then {{< dyn-val "cs_ocde_apres" >}}%). Over {{< dyn-val "cs_apres_lib" >}}, the gap, calculated here, between the observed and the cyclically adjusted balances that the IMF publishes in the same edition is {{< dyn-val "cs_fmi_conj_pt" >}}, one as a share of GDP, the other of potential GDP.
 
+</div>
+</div>
+
 **These are three estimates, and they do not coincide.** The Commission and the OECD also remove one-off measures (exceptional revenue or spending that does not recur), the IMF does not; and each relies on an estimate of potential output, which is not a measurement and gets revised. The page gives the three values, without averaging them.
+
+<div class="paire">
+<div>
 
 **On average over {{< dyn-val "cs_long_lib" >}}, the cyclically adjusted balance was close to zero.** Of the three balances in the chart, only the IMF's is plotted before 2010; the OECD publishes its underlying balance from 1995, and the Commission its cyclically adjusted balance from 1978. Its cyclically adjusted primary balance averages {{< dyn-val "cs_fmi_long" >}}% of potential GDP over {{< dyn-val "cs_long_lib" >}}, {{< dyn-val "cs_fmi_crise" >}}% over {{< dyn-val "cs_crise_lib" >}}, {{< dyn-val "cs_fmi_avant" >}}% over {{< dyn-val "cs_avant_lib" >}}, then {{< dyn-val "cs_fmi_apres" >}}% over {{< dyn-val "cs_apres_lib" >}}. That average combines surpluses in the late 1990s and deficits from 2002: the adjusted deficit predates the 2008 crisis; deepened after it, it was partly absorbed, and the one after 2020 has not been so far. This sequence dates the deteriorations; it is not enough to establish that the crises produced them.
 
+</div>
+<div>
+
 **Where: revenue over the recent period, spending over the long run.** The cyclically adjusted revenue and non-interest spending published by the Commission add up exactly to its adjusted balance. From {{< dyn-val "cs_avant_lib" >}} to {{< dyn-val "cs_apres_lib" >}}, that balance falls by {{< dyn-val "cs_ca_saut_pt" >}}: adjusted revenue falls by {{< dyn-val "cs_rec_pt" >}}, adjusted spending changes by {{< dyn-val "cs_dep" >}} points. The structural balance cited above falls by {{< dyn-val "cs_ce_saut_pt" >}}, a gap that may come from its also removing one-off measures, present above all in 2019. Since {{< dyn-val "cs_long_lib" >}}, by contrast, adjusted spending has risen by {{< dyn-val "cs_l_dep" >}} points of potential GDP and revenue by {{< dyn-val "cs_l_rec" >}}: over the long run, the rise in spending dominates. As with the OFCE and Treasury windows above, the answer depends on the years compared.
+
+</div>
+</div>
 
 **What this split does not say.** Cyclically adjusted revenue that falls mixes decided tax cuts and the spontaneous yield of taxes, which can grow more slowly than the economy. These series do not separate the two: they say where the deficit deepened, and that the business cycle alone does not explain it, not which decisions deepened it. The Court of Audit's accounts separate them; the next section sets them against the Eurostat and INSEE series, and shows that part of this fall in revenue has a counterpart in spending.
 
@@ -179,9 +237,20 @@ As % of potential GDP (% of GDP for the observed balance); a negative number is 
 
 ## Tax cuts, or revenue that slows down? {#mesures}
 
+<div class="paire">
+<div>
+
 Revenue can fall as a share of GDP because the law cut it, or because, with the law unchanged, it grows more slowly than the economy. Each year, the French Court of Audit (Cour des comptes) separates these two movements for compulsory levies (taxes and social contributions): their spontaneous growth, at constant legislation, and new measures, the increases or cuts that were decided, as costed by the administration. Accumulated since 2015 and set against the two periods of the previous section, its series make it possible to test one reading of the recent deficit: lasting tax cuts whose cost would have stayed hidden until 2023 behind buoyant revenue.
 
-**More than a third of the fall in observed revenue comes from how refundable tax credits are recorded, and it has a counterpart in spending.** These credits can be paid out beyond the tax due. Under European rules, Eurostat, like the Commission, therefore records taxes before these credits and classifies the credits as spending; INSEE and the Court of Audit compute compulsory levies net of them. The largest of them, the tax credit for competitiveness and employment (CICE), was replaced in 2019 by a permanent cut in employer social contributions: gross revenue fell, and so did tax-credit spending. The tax credits that Eurostat adds to revenue go from {{< dyn-val "mn_ptc_avant" >}}% of GDP over {{< dyn-val "cs_avant_lib" >}} to {{< dyn-val "mn_ptc_apres" >}}% over {{< dyn-val "cs_apres_lib" >}}. Net of these credits, compulsory levies fall by {{< dyn-val "mn_po" >}} {{< dyn-val "mn_po_pt" >}} of GDP, not by {{< dyn-val "mn_tr" >}} like total revenue, cyclically adjusted or not; the remainder, a reconciliation gap between these series, changes by {{< dyn-val "mn_hors_po" >}} {{< dyn-val "mn_hors_po_pt" >}}. Removed from observed spending excluding interest as well, the same series brings its rise to about {{< dyn-val "mn_dep_nette" >}} {{< dyn-val "mn_dep_nette_pt" >}} of GDP instead of {{< dyn-val "mn_dep" >}}. That figure remains an estimate: in its current accounts, on the 2020 base, INSEE records tax-credit spending in the year the entitlement arises, and the revenue in the year the credit is set against tax. The balance itself does not change: what changes is the split between revenue and spending.
+**More than a third of the fall in observed revenue comes from how refundable tax credits are recorded, and it has a counterpart in spending.** These credits can be paid out beyond the tax due. Under European rules, Eurostat, like the Commission, therefore records taxes before these credits and classifies the credits as spending; INSEE and the Court of Audit compute compulsory levies net of them.
+
+</div>
+<div>
+
+The largest of them, the tax credit for competitiveness and employment (CICE), was replaced in 2019 by a permanent cut in employer social contributions: gross revenue fell, and so did tax-credit spending. The tax credits that Eurostat adds to revenue go from {{< dyn-val "mn_ptc_avant" >}}% of GDP over {{< dyn-val "cs_avant_lib" >}} to {{< dyn-val "mn_ptc_apres" >}}% over {{< dyn-val "cs_apres_lib" >}}. Net of these credits, compulsory levies fall by {{< dyn-val "mn_po" >}} {{< dyn-val "mn_po_pt" >}} of GDP, not by {{< dyn-val "mn_tr" >}} like total revenue, cyclically adjusted or not; the remainder, a reconciliation gap between these series, changes by {{< dyn-val "mn_hors_po" >}} {{< dyn-val "mn_hors_po_pt" >}}. Removed from observed spending excluding interest as well, the same series brings its rise to about {{< dyn-val "mn_dep_nette" >}} {{< dyn-val "mn_dep_nette_pt" >}} of GDP instead of {{< dyn-val "mn_dep" >}}. That figure remains an estimate: in its current accounts, on the 2020 base, INSEE records tax-credit spending in the year the entitlement arises, and the revenue in the year the credit is set against tax. The balance itself does not change: what changes is the split between revenue and spending.
+
+</div>
+</div>
 
 **The measures alone take away more than this net fall.**
 
@@ -193,11 +262,22 @@ Revenue can fall as a share of GDP because the law cut it, or because, with the 
 | Spontaneous growth faster than GDP (accumulated elasticity effect) | {{< dyn-val "mn_el" >}} |
 | Closing gap | {{< dyn-val "mn_ecart" >}} |
 
+<div class="paire">
+<div>
+
 In this reconstruction, the accumulated measures take away {{< dyn-val "mn_mes_abs" >}} {{< dyn-val "mn_mes_abs_pt" >}}, nearly twice the observed fall: revenue that grew spontaneously faster than GDP still offsets {{< dyn-val "mn_el_abs" >}} of it. For 2017-2022, the Court of Audit publishes, on the 2020 base, measures of {{< dyn-val "mn_c_mes" >}} points and spontaneous growth of {{< dyn-val "mn_c_sp" >}}; dividing, as the Court does for 2018-2023, the cumulative measures in euros by the GDP of the last year, the same calculation gives {{< dyn-val "mn_tc_mes" >}} and {{< dyn-val "mn_tc_sp" >}} here. Each divided by the GDP of its own year, as in the table, these measures weigh {{< dyn-val "mn_t_mes" >}}. From one year to the next, the closing gap with the rate published by INSEE never exceeds {{< dyn-val "mn_ec_max" >}} {{< dyn-val "mn_ec_max_pt" >}}.
 
-**The masking, then the normalisation.** From 2017 to 2022, elasticity almost exactly offsets the cuts that were decided, whose amounts the Court of Audit details; among the largest: abolition of the housing tax (EUR {{< dyn-val "mn_th" >}} billion), cuts in production taxes (EUR {{< dyn-val "mn_ip" >}} billion) and in the corporate income tax rate (EUR {{< dyn-val "mn_is" >}} billion), reform of the income tax schedule (EUR {{< dyn-val "mn_ir" >}} billion). The 2022 levy rate, {{< dyn-val "mn_po2022" >}}% of GDP, is thus close to that of 2017, {{< dyn-val "mn_po2017" >}}%. Then elasticity turns and takes away {{< dyn-val "mn_el_2324" >}} {{< dyn-val "mn_el_2324_pt" >}} in 2023 and 2024: the decided cuts are then no longer offset in the levy rate. The Court of Audit wrote as early as July 2024 that this spontaneous buoyancy "was still masking, at the end of 2022, the effect of the cuts in compulsory levies made since 2018" (our translation). From 2024 to {{< dyn-val "mn_fin" >}}, new measures change direction and bring back {{< dyn-val "mn_mes_24fin" >}} {{< dyn-val "mn_mes_24fin_pt" >}}. Those of 2024 include a EUR {{< dyn-val "mn_fru" >}} billion cut in banks' contributions to the European Single Resolution Fund, with no effect on the government balance; excluding these levies earmarked for Europe, they reach EUR {{< dyn-val "mn_24_hors_ue" >}} billion. The total of measures since 2015 goes from {{< dyn-val "mn_cum_2023" >}} in 2023 to {{< dyn-val "mn_cum_fin" >}} in {{< dyn-val "mn_fin" >}}. Nearly EUR {{< dyn-val "mn_tempo_md" >}} billion of the 2025 increases, or {{< dyn-val "mn_tempo_pt" >}} {{< dyn-val "mn_tempo_pt_pt" >}} of GDP, come from schemes announced as temporary, two of which were extended in 2026.
+**The masking, then the normalisation.** From 2017 to 2022, elasticity almost exactly offsets the cuts that were decided, whose amounts the Court of Audit details; among the largest: abolition of the housing tax (EUR {{< dyn-val "mn_th" >}} billion), cuts in production taxes (EUR {{< dyn-val "mn_ip" >}} billion) and in the corporate income tax rate (EUR {{< dyn-val "mn_is" >}} billion), reform of the income tax schedule (EUR {{< dyn-val "mn_ir" >}} billion). The 2022 levy rate, {{< dyn-val "mn_po2022" >}}% of GDP, is thus close to that of 2017, {{< dyn-val "mn_po2017" >}}%. Then elasticity turns and takes away {{< dyn-val "mn_el_2324" >}} {{< dyn-val "mn_el_2324_pt" >}} in 2023 and 2024: the decided cuts are then no longer offset in the levy rate. The Court of Audit wrote as early as July 2024 that this spontaneous buoyancy "was still masking, at the end of 2022, the effect of the cuts in compulsory levies made since 2018" (our translation).
+
+</div>
+<div>
+
+From 2024 to {{< dyn-val "mn_fin" >}}, new measures change direction and bring back {{< dyn-val "mn_mes_24fin" >}} {{< dyn-val "mn_mes_24fin_pt" >}}. Those of 2024 include a EUR {{< dyn-val "mn_fru" >}} billion cut in banks' contributions to the European Single Resolution Fund, with no effect on the government balance; excluding these levies earmarked for Europe, they reach EUR {{< dyn-val "mn_24_hors_ue" >}} billion. The total of measures since 2015 goes from {{< dyn-val "mn_cum_2023" >}} in 2023 to {{< dyn-val "mn_cum_fin" >}} in {{< dyn-val "mn_fin" >}}. Nearly EUR {{< dyn-val "mn_tempo_md" >}} billion of the 2025 increases, or {{< dyn-val "mn_tempo_pt" >}} {{< dyn-val "mn_tempo_pt_pt" >}} of GDP, come from schemes announced as temporary, two of which were extended in 2026.
 
 **What this test establishes, and what it leaves open.** The mechanism is described by the Court of Audit itself: cuts in levies, mostly lasting, offset until 2022 by spontaneously buoyant revenue, whose effect appeared in 2023 and 2024. The test measures its scope between the two periods. Of the fall in observed revenue, {{< dyn-val "mn_tr" >}} {{< dyn-val "mn_tr_pt" >}}, {{< dyn-val "mn_ptc" >}} comes from the fall in refundable tax credits, mostly the end of the CICE, which has its counterpart in spending. Of the net fall of {{< dyn-val "mn_po" >}} {{< dyn-val "mn_po_pt" >}}, measures, the CICE and elasticity leave a closing gap of {{< dyn-val "mn_ecart" >}}. This is an accounting breakdown, not a causal attribution: the administration costs the measures mostly with behaviour unchanged, leaving out their effect on activity and on tax bases, and these effects blend into so-called spontaneous growth. Some measures are temporary, others have no effect on the government balance. Finally, the test describes a change between two periods; it does not say why the deficit was already high before.
+
+</div>
+</div>
 
 ## How the calculation works {#identite}
 
@@ -287,11 +367,20 @@ This page breaks down the rise since 1995 in accounting terms. *ANTHROPY* takes 
 
 ## Where these figures come from {#sources}
 
+<div class="paire">
+<div>
+
 Eurostat, general government (S.13), national accounts ESA 2010, in national currency: Maastricht debt ([`gov_10dd_edpt1`](https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en)), interest due ([`gov_10a_main`](https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en), D41PAY, recorded on an accrual basis), net lending or borrowing (B9), nominal GDP as published with the deficit and debt notification (`gov_10dd_edpt1`, B1GQ); spending (TE), revenue (TR) and balance as a share of GDP as Eurostat publishes them (`gov_10a_main`). The primary balance is the general government balance plus interest (D41PAY). Each year, the identity is applied as written above; stock-flow adjustments are the residual. The script then compares, year by year, the debt ratio and the primary balance it computes with those Eurostat publishes as a percentage of GDP, and stops beyond a gap of 0.11 points. The figures computed from Eurostat series all come from the same script, re-run with each release of the sources, which checks the main quantitative statements and stops if their conditions are no longer met; their wording is reviewed editorially. Figures attributed to other studies (CAE, OFCE, French Treasury) are given as they publish them. Indexation cost of State bonds in 2022: French Senate, [report on the 2022 budget settlement bill](https://www.senat.fr/rap/l22-771-1/l22-771-17.html) (in French).
+
+</div>
+<div>
 
 Section "Tax cuts, or revenue that slows down?": new measures, spontaneous growth and nominal GDP growth transcribed from the Court of Audit's reports on the state and outlook of public finances, using the latest vintage for each year, and checked against the archived reports; INSEE's rate of compulsory levies net of tax credits ([national accounts, base 2020](https://www.insee.fr/fr/statistiques/2381412), in French); Eurostat's payable tax credits (PTC) and total revenue (`gov_10a_main`). Each year, the Court's identity, Δτ = τ<sub>t−1</sub> × (s − g) / (1 + g) + new measures / GDP, with s the spontaneous growth and g GDP growth, is checked against the rate published by INSEE; the script stops if the gap exceeds 0.3 points in any year, or if the calculation strays more than 0.15 points from the breakdown the Court publishes for 2017-2022.
 
 The method behind this decomposition (the identity, the benchmark formed by the ratios Eurostat publishes, and the error it rejected) and its reconciliation with three public readings of the same debt (the 2014 citizens' audit, the iFRAP Foundation, the French Court of Audit) are set out in the working paper [AWP-09 — *What Public Accounts Can Establish about the Displacement of the Public Debt Burden*](/en/awp/awp-09/) (DOI: 10.5281/zenodo.23145963, open-access PDF).
+
+</div>
+</div>
 
 {{< dette-methode >}}
 

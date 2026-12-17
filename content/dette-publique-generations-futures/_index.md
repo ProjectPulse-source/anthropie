@@ -125,9 +125,18 @@ Avec pour référence chacune des {{< gen-val "inv_dec_n" >}} périodes de dix a
 
 </details>
 
+<div class="paire">
+<div>
+
 **Ce que cette part ne mesure pas.** Que {{< gen-val "part_k" >}}&nbsp;% seulement des déficits correspondent à des actifs comptabilisés ne veut pas dire que les {{< gen-val "part_hors_k" >}}&nbsp;% restants n'ont rien produit, ni que les actifs comptabilisés ont tous été utiles. Les comptes enregistrent des contreparties, non tous les bénéfices&nbsp;: l'éducation, la santé ou la recherche non capitalisée sont des dépenses courantes, qui peuvent laisser aux générations suivantes un capital humain que ces séries ne comptent pas. Ces parts ne disent pas non plus ce que les dépenses ont rapporté, ni si un déficit de récession, qui étale l'effort dans le temps, était justifié.
 
+</div>
+<div>
+
 **Ni universel ni exceptionnel.** Le même calcul, appliqué aux {{< gen-val "cp_n" >}} pays de l'Union sur une fenêtre commune de {{< gen-val "cp_a0" >}} à {{< gen-val "fin" >}}, place la France à {{< gen-val "cp_fr_part" >}}&nbsp;% (contre {{< gen-val "part_k" >}}&nbsp;% sur {{< gen-val "a0" >}}-{{< gen-val "fin" >}}&nbsp;: la différence tient à la fenêtre). Parmi les {{< gen-val "cp_groupe_n" >}} pays dont le besoin de financement cumulé a atteint {{< gen-val "cp_seuil" >}} points de PIB, la part des actifs a atteint au moins la moitié dans {{< gen-val "cp_sup_n" >}}, dont {{< gen-val "cp_cite_sup" >}}&nbsp;; elle a été plus faible qu'en France dans {{< gen-val "cp_inf_n" >}}, dont {{< gen-val "cp_cite_inf" >}}. La composition des déficits n'est donc pas une fatalité commune à tous les États.
+
+</div>
+</div>
 
 <details class="repli"><summary>Les {{< gen-val "cp_n" >}} pays, emploi par emploi</summary>
 
@@ -175,9 +184,18 @@ Sur le seul champ des titres négociables de l'État (ses obligations et bons du
 
 Le troisième argument tient la dette visible pour secondaire&nbsp;: le véritable fardeau viendrait du vieillissement. La Commission européenne permet de l'éprouver avec son indicateur S2&nbsp;: l'amélioration permanente du budget, hors intérêts de la dette, qui stabiliserait à long terme la dette rapportée au PIB, sans que la date ni le niveau de cette stabilisation soient fixés à l'avance. Pour stabiliser sa dette à long terme, la France devrait ainsi, selon les hypothèses de la Commission (*{{< gen-val "dsm_lib" >}}*), améliorer durablement son budget de {{< gen-val "s2_pt" >}} de PIB.
 
+<div class="paire">
+<div>
+
 Sur ces {{< gen-val "s2_pt" >}}, {{< gen-val "ibp_pt" >}} correspondent à la **position budgétaire de départ**, c'est-à-dire à l'écart entre le budget actuel et celui qui stabiliserait la dette, et {{< gen-val "coa_pt" >}} à l'effet des **variations futures des dépenses liées à l'âge** (retraites, santé, dépendance, éducation), que la Commission nomme *cost of ageing* (coût du vieillissement).
 
+</div>
+<div>
+
 **Un faible effet de l'évolution future ne dit pas que les retraites coûtent peu.** La dépense de retraite actuelle, {{< gen-val "cor_dep0" >}}&nbsp;% du PIB en {{< gen-val "cor_a0" >}} en dépense brute selon le Conseil d'orientation des retraites (COR), est déjà comptée dans la position de départ&nbsp;; le second terme ne mesure que son évolution projetée, ajoutée à celle des autres dépenses liées à l'âge.
+
+</div>
+</div>
 
 <figure class="figure-ciseau">
   <picture>
@@ -187,9 +205,18 @@ Sur ces {{< gen-val "s2_pt" >}}, {{< gen-val "ibp_pt" >}} correspondent à la **
   <figcaption>Ajustement qui stabiliserait la dette française (indicateur S2), partagé entre la position budgétaire de départ et l'effet des variations futures des dépenses liées à l'âge, selon la Commission européenne (trois scénarios et édition précédente).</figcaption>
 </figure>
 
+<div class="paire">
+<div>
+
 **Le résultat dépend des hypothèses.** Dans le scénario de risque où la Commission retient des dépenses de santé et de dépendance plus fortes, l'effet des variations futures des dépenses liées à l'âge atteint {{< gen-val "coa_risque_pt" >}}, contre {{< gen-val "coa_pt" >}} dans le scénario de base&nbsp;; S2 y atteint {{< gen-val "s2_risque_pt" >}}. La position de départ y reste pourtant le premier terme, comme dans le scénario d'une productivité plus faible. L'indicateur sait montrer l'inverse&nbsp;: dans {{< gen-val "pays_coa_n" >}} pays de l'Union sur {{< gen-val "pays_n" >}}, dont la Belgique, l'Espagne et le Luxembourg, l'évolution future des dépenses liées à l'âge pèse davantage que la position de départ.
 
+</div>
+<div>
+
 Le COR projette, lui, une dépense de retraite en hausse dans le PIB, là où la Commission en retient une baisse&nbsp;: les deux projections reposent sur des hypothèses différentes et ne se comparent pas directement. Selon le test fait pour cette page (détail ci-dessous), la position de départ reste le premier terme dans les scénarios centraux des deux institutions, pas dans le cumul de leurs hypothèses défavorables.
+
+</div>
+</div>
 
 <details class="repli"><summary>Définition technique de S2, et le second terme poste par poste</summary>
 
@@ -306,9 +333,18 @@ Cette page met trois arguments à l'épreuve des comptes&nbsp;: ce à quoi les d
 
 ## D'où viennent ces chiffres {#sources}
 
+<div class="paire">
+<div>
+
 **Emplois du besoin de financement.** Eurostat, administrations publiques (S.13), comptes SEC 2010, en monnaie nationale (`gov_10a_main`)&nbsp;: capacité ou besoin de financement (B9), épargne nette (B8N), formation brute de capital fixe (P51G), consommation de capital fixe (P51C), acquisitions moins cessions d'actifs non produits (NP), variation des stocks (P52_P53), transferts en capital versés et reçus (D9), dont aides à l'investissement versées (D92). Chaque année, besoin de financement = désépargne nette + acquisitions nettes d'actifs + transferts en capital nets&nbsp;; l'identité est vérifiée année par année, à 0,05 point près. Les ratios sont calculés sur le PIB publié avec la notification de déficit et de dette (`gov_10dd_edpt1`) et cumulés par période en points de PIB&nbsp;; la part en actifs calculée en euros courants donne {{< gen-val "part_k_eur" >}}&nbsp;%, contre {{< gen-val "part_k" >}}&nbsp;% en points de PIB. Sans les terrains ni les stocks, l'investissement net seul représente {{< gen-val "part_n" >}}&nbsp;% du besoin de financement.
 
+</div>
+<div>
+
 **Patrimoine.** Comptes des administrations publiques diffusés par Eurostat, dans leur millésime relevé le {{< gen-val "date_donnees" >}}&nbsp;: actifs non financiers produits et non produits (`nama_10_nfa_bs`, N1N et N2N, prix courants), dont terrains (N211N), établis par l'Insee, et valeur financière nette consolidée (`nasa_10_f_bs`, BF90), établie par la Banque de France, rapportés au PIB. La Banque de France révise chaque octobre les trois dernières années de ses comptes financiers&nbsp;: un même compte peut alors différer d'une source à l'autre. Témoin bloquant&nbsp;: la valeur financière nette annuelle égale celle du quatrième trimestre (`nasq_10_f_bs`). Témoin de millésime&nbsp;: le compte de patrimoine de l'Insee (tableau 8.204, corrigé le 30&nbsp;juillet 2026, fichier archivé avec son empreinte)&nbsp;; un écart n'y est accepté que dans la fenêtre de révision, si les années antérieures concordent et si la publication de l'Insee est la plus ancienne des deux, et il figure dans le [fichier des contrôles](/dette_generations_controles.csv). Les stocks d'actifs sont évalués aux prix courants&nbsp;: leurs variations mêlent flux et réévaluations.
+
+</div>
+</div>
 
 **Détention.** BCE, statistiques de finances publiques (GFS)&nbsp;: dette de Maastricht des administrations publiques (leur dette brute, hors dettes entre elles, en valeur nominale) par zone de contrepartie (reste du monde, résidents) et secteur détenteur (banque centrale). Contrôles&nbsp;: non-résidents et résidents égalent la dette totale chaque année&nbsp;; sur les années communes, les valeurs égalent celles d'Eurostat (`gov_10dd_ggd`), déclarées par la même administration, sauf, dans la fenêtre de révision de la Banque de France, un écart de millésime publié dans le [fichier des contrôles](/dette_generations_controles.csv). Témoin de périmètre&nbsp;: {{< gen-val "etat_lib" >}}, sur Webstat (part des titres négociables de l'État détenue par des non-résidents, en valeur de marché, fin de trimestre&nbsp;; fichier de la page publique de la série, dernière observation publiée le {{< gen-val "etat_maj" >}}, archivé avec son empreinte)&nbsp;; dernières observations&nbsp;: graphiques de l'Agence France Trésor (source Banque de France), relevés au plus tard le {{< gen-val "etat_der_lu" >}} avec l'empreinte de leur image. Le relevé est contrôlé contre la série DET de Webstat sur le seul trimestre commun, fin 2025&nbsp;; la Banque de France publie aussi, dans une autre série de Webstat (DET2), les deux premiers trimestres de 2026, qui concordent avec le relevé&nbsp;; sur d'autres trimestres, les valeurs de l'AFT et de Webstat diffèrent de quelques dixièmes de point. Le script s'arrête si les deux séries cessent de converger, ou si Webstat publie une période que le relevé ne dépasse plus.
 

@@ -961,6 +961,25 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-17 — « Une grille, deux compositions » : dossiers Dette (questions et prolongements, FR et EN) et École
+
+- Règle de l'auteur (pièce `ENTRANTE_2026-12-17_regle_cc_0a406aef.pdf`, maquette `…dette_pleine_largeur_ded15b53.html`),
+  écrite dans le `CLAUDE.md` (section du même nom). Classe `grille-donnees` (gabarit `_default/list.html`, blocs `dette`
+  et `ecole`), `_grille-donnees.scss` : bloc de 1 200 px par requête de conteneur ; paires 564 + 72 + 564 ; duo
+  792 + 40 + 368 ; empilé en dessous.
+- Paires déclarées dans les 27 pages (`<div class="paire">`), composées une à une, texte contrôlé identique au caractère
+  près (`paires_md.py`) ; page Dette FR et EN : composition de la maquette de l'auteur (3 coupes, 3 duos, 8 paires ; en
+  anglais, le duo Conjoncture garde un seul paragraphe, 181 px de dépassement sinon). Compositions et paires retirées
+  (écart de 3 lignes ou plus), avec leurs motifs : `06_PROMOTION/DIRECTION_ARTISTIQUE_2026-12-16/COMPOSITIONS/`.
+- Contrôles : `check-all --ci` 0 ; liens, rendu, dates, balisage visible 0 ; relecture attestée identique à la version en
+  ligne ; recette `mesurer_grille.py`, 27 pages × 11 formats (297 mesures : aucun débordement, aucun plafond, textes des
+  figures à 12,1 px au moins, écart des paires 2,7 lignes au plus ; trois paires anglaises retirées à 3 et 4 lignes) ;
+  zoom 200 %, clavier, impression A4 (empilé).
+- Défaut trouvé par la recette, ANTÉRIEUR et corrigé : la précision du troisième repère de la page Professeurs
+  (62 caractères, `white-space: nowrap`) sortait de sa colonne, et de l'écran entre 1 100 et 1 330 px (débordement
+  horizontal constaté sur la page en ligne) ; `.reperes-page__precision` en bloc en ligne (`_ressource-relief.scss`),
+  vérifié sur les huit pages à repères, 48 mesures.
+
 ### 2026-12-16 (soir) — Rubrique : mesure de lecture à 33,5 rem, vers, couverture ; arbitrage sur la largeur du texte
 
 - Compte exact des caractères par ligne (ligne par ligne) : escale 536 px médiane 74 ; rubrique 680 px 92,5 ; dette

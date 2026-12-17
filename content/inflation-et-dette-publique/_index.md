@@ -94,9 +94,18 @@ Pour le mesurer, on compare deux mondes. Dans le premier, l'inflation est celle 
 </div>
 </div>
 
+<div class="paire">
+<div>
+
 D'autres travaux trouvent davantage&nbsp;: Pallotti et al. obtiennent pour les administrations publiques françaises un montant équivalant à {{< infl-val "pal_rapport" >}}&nbsp;fois notre calcul en moyennes annuelles, avec un périmètre, une valorisation et un choc d'inflation différents. La confrontation à la recherche, plus bas, explique la majeure partie de cet écart, sans le réconcilier entièrement.
 
+</div>
+<div>
+
 Ce chiffre ne dit pas que la dette a diminué de {{< infl-val "t" >}}&nbsp;milliards&nbsp;: les montants dus restent les mêmes en euros. Il ne dit pas non plus que l'État a encaissé quoi que ce soit. La courbe montre pourquoi. Fin 2023, l'écart de prix était formé, mais {{< infl-val "part23" >}}&nbsp;% seulement de l'érosion s'était traduite dans des paiements effectifs, soit {{< infl-val "cum23" >}}&nbsp;milliards. Environ {{< infl-val "part27" >}}&nbsp;% le seront fin {{< infl-val "demi" >}}&nbsp;; le reste attend les échéances lointaines, jusqu'en {{< infl-val "fin" >}}. Le choc a duré trois ans&nbsp;; ses effets sur la dette héritée se paient sur plusieurs décennies.
+
+</div>
+</div>
 
 Les montants sont exprimés en euros de 2020 aux prix à la consommation français&nbsp;: ce que représentent ces paiements pour un ménage qui dépense en France. Ce chiffre n'est pas non plus celui du ratio de dette publié dans le dossier, qui mesure autre chose&nbsp;: [voir la section sur le ratio](#ratio).
 
@@ -116,15 +125,33 @@ La première raison est sur la courbe&nbsp;: l'érosion se réalise au rythme de
 
 **Parce que l'inflation a joué ailleurs dans le budget, hors de ce calcul.** Elle a pu gonfler des recettes exprimées en euros courants, la TVA par exemple&nbsp;; elle a aussi conduit à revaloriser les pensions et les prestations, et à prendre des mesures de soutien. Ce qui est démontré ici&nbsp;: la surprise d'inflation a réduit la valeur réelle de paiements déjà promis. Ce qui est possible&nbsp;: l'État a pu bénéficier d'autres canaux, notamment sur certaines recettes nominales. Ce qui n'est pas établi&nbsp;: le solde budgétaire total de la surprise d'inflation. L'effet net sur les recettes n'est pas chiffré ici, faute, dans les travaux lus, d'une estimation causale comparable&nbsp;: même périmètre, même choc imprévu, même période. L'avantage brut mesuré n'est donc pas un gain budgétaire net identifiable, ce qui ne veut pas dire qu'aucun gain n'a existé.
 
+<div class="paire">
+<div>
+
 **Parce que les titres indexés ont joué en sens inverse.** Fin 2020, {{< infl-val "idx_n" >}}&nbsp;titres indexés sur l'inflation, pour {{< infl-val "idx_encours" >}}&nbsp;milliards d'euros, échappaient à l'érosion. Si l'État les avait émis à taux fixe plutôt qu'indexés, l'érosion aurait été plus forte d'environ {{< infl-val "idx" >}}&nbsp;milliards&nbsp;: ces titres ont protégé leurs porteurs.
+
+</div>
+<div>
 
 **Parce que le montant dépend de l'unité de mesure.** Mesurée en unités de production intérieure (déflateur du PIB) plutôt qu'en pouvoir d'achat du consommateur, la même érosion est plus faible, de l'ordre de {{< infl-val "defl_bas" >}} à {{< infl-val "defl_haut" >}}&nbsp;milliards ([détail](#sensibilite))&nbsp;; aucune des deux unités ne mesure un gain budgétaire.
 
+</div>
+</div>
+
 ## La Banque de France&nbsp;: pourquoi les taux peuvent agir plus vite {#achats-banque-centrale}
+
+<div class="paire">
+<div>
 
 La banque centrale change la vitesse à laquelle une hausse des taux pèse sur les finances publiques. Une obligation à taux fixe ne coûte plus cher qu'au moment où elle est remplacée, à son échéance, parfois dix ans plus tard. Or, de 2015 à 2022, la Banque de France a acheté une partie de ces obligations et les a payées avec des réserves bancaires, l'argent que les banques déposent chez elle, dont la rémunération suit les taux du moment. Pour l'État et sa banque centrale pris ensemble, une hausse des taux pèse donc tout de suite sur cette part, au lieu d'attendre les échéances.
 
+</div>
+<div>
+
 Fin 2022, une hausse durable d'un point de toute la courbe des taux aurait relevé de {{< infl-val "qe_sc1" >}}&nbsp;milliards d'euros par an, au bout d'un an, la charge d'intérêts de l'ensemble formé par l'État et la Banque de France ({{< infl-val "qe_sc1_pib" >}}&nbsp;point de PIB), contre {{< infl-val "qe_sm1" >}}&nbsp;milliards pour la seule dette de marché&nbsp;: {{< infl-val "qe_r1" >}}&nbsp;fois plus. À cinq ans, l'écart n'est plus que de {{< infl-val "qe_r5" >}}&nbsp;fois ({{< infl-val "qe_sc5" >}} contre {{< infl-val "qe_sm5" >}}&nbsp;milliards)&nbsp;: les achats de la banque centrale ont surtout rapproché dans le temps la refixation des taux. Ce scénario mesure une exposition, il ne prévoit rien&nbsp;: une hausse des taux directeurs ne déplace pas nécessairement toute la courbe.
+
+</div>
+</div>
 
 <figure class="figure-ciseau">
   <picture>

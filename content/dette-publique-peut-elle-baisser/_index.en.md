@@ -137,9 +137,18 @@ Lowering the threshold to 80% brings {{< baisse-val "s80_ajouts" >}} into the gr
 
 ## What primary balance would stabilise the debt? {#solde-stabilisant}
 
+<div class="paire">
+<div>
+
 Two primary balances and one effort should be kept apart: the observed primary balance, the one recorded in the accounts; the stabilising primary balance, the one that would have left the ratio unchanged in the year, stock-flow adjustments aside; and the medium-term effort, which this page does not calculate: the multi-year adjustment that institutions estimate, under their assumptions, to reach a deficit or debt target.
 
+</div>
+<div>
+
 In a given year, and excluding other adjustments, the ratio does not move if the primary balance exactly offsets that year's interest-growth effect. This balance, called stabilising, is the grey line; the balance actually observed is the orange line.
+
+</div>
+</div>
 
 {{< figure-svg fichier="dette-baisse-stabilisant-en" alt="Two annual lines over thirty years, as a percentage of GDP: the observed primary balance and the balance that would have stabilised the debt ratio, which jumps in the year GDP fell and plunges in the year of the rebound; in the last year, a dotted line marks the gap between the two." >}}Observed primary balance and the primary balance that would have stabilised the debt ratio within the year, excluding other adjustments, France, in % of GDP (Eurostat, author's calculation).{{< /figure-svg >}}
 
@@ -161,9 +170,18 @@ The same calculation, run on the current members of the euro area, separates wha
 
 {{< figure-svg fichier="dette-baisse-zone-euro-en" alt="Three rows of dots, one per quantity, averaged over the last ten years: one dot per euro-area country, France in orange, the median marked by a line. Implicit interest rate on debt: France among the lowest. Nominal GDP growth: France among the weakest. Primary balance: France the lowest." >}}Implicit interest rate, nominal growth and primary balance, annual averages {{< baisse-val "ze_lib" >}}, euro-area countries (Eurostat, author's calculation).{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 **Among the lowest implicit interest rates.** On average over {{< baisse-val "ze_lib" >}}, French general government paid interest equal to {{< baisse-val "ze_fr_ti" >}}% of its debt, against a median of {{< baisse-val "ze_med_ti" >}}%; only {{< baisse-val "ze_ti_fin" >}}. This rate relates interest to the whole debt, issued over the years: it measures what the stock costs, not the rate at which the State borrows today.
 
+</div>
+<div>
+
 **Among the weakest nominal growth.** French nominal GDP grew by {{< baisse-val "ze_fr_g" >}}% a year, against a median of {{< baisse-val "ze_med_g" >}}%: {{< baisse-val "ze_g_fin" >}}. The primary balance that would have stabilised the ratio, excluding other adjustments, averaged {{< baisse-val "ze_fr_stab" >}}% of GDP, close to the median ({{< baisse-val "ze_med_stab" >}}%): it depends at once on the implicit rate, on nominal growth and on the level of debt.
+
+</div>
+</div>
 
 **The lowest primary balance.** The French primary balance averaged {{< baisse-val "ze_fr_pb" >}}% of GDP, against a median of {{< baisse-val "ze_med_pb" >}}%: no other country compared had so low an average primary balance over the period. {{< baisse-val "ze_reint" >}}
 

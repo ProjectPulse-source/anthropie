@@ -92,9 +92,18 @@ Le **taux implicite** est le rapport entre les intérêts d'une année et l'enco
 {{< figure-svg fichier="charge-encours-taux" alt="Barres empilées par année depuis 2021, en milliards d'euros : la contribution de la hausse de l'encours, en bleu, et celle du taux implicite, en orange, à la variation de la charge d'intérêts ; la barre de 2022 est dominée par le taux implicite, celles des années suivantes surtout par l'encours." >}}Décomposition comptable de la variation annuelle de la charge d'intérêts entre la hausse de l'encours (bleu) et celle du taux implicite (orange), en milliards d'euros&nbsp;; le point noir est la variation. Calcul sur séries Eurostat et INSEE.{{< /figure-svg >}}
 {{< fig-actions id="decomp" >}}
 
+<div class="paire">
+<div>
+
 De {{< dette-val "dec_a0" >}} à {{< dette-val "dec_a1" >}}, la charge d'intérêts augmente de **{{< dette-val "dec_delta" >}}&nbsp;milliards d'euros**. Puisqu'elle est le produit de l'encours et du taux implicite, sa hausse se décompose, en additionnant les contributions de chaque année, en deux parts&nbsp;: **{{< dette-val "dec_volume" >}}&nbsp;milliards tiennent à la hausse de l'encours, {{< dette-val "dec_taux" >}} à celle du taux implicite**, soit {{< dette-val "dec_part_taux_pct" >}}&nbsp;% de la hausse. Ce second chiffre mesure la hausse du coût moyen du stock, non l'effet des taux de marché&nbsp;: c'est un découpage comptable, qui dit combien chaque terme a pesé, pas pourquoi le coût moyen a augmenté.
 
+</div>
+<div>
+
 **Le partage dépend de l'année de départ.** Depuis 2019, avant la crise sanitaire, la charge augmente de {{< dette-val "dec19_delta" >}}&nbsp;milliards, dont {{< dette-val "dec19_volume" >}} au titre de l'encours et {{< dette-val "dec19_taux" >}} au titre du taux implicite&nbsp;: c'est alors l'encours qui pèse le plus, parce que 2020, où le coût moyen a baissé, entre dans le calcul. Partir du creux grossit la part du taux&nbsp;; les deux bases sont exactes, et aucune ne dit à elle seule ce qui «&nbsp;fait&nbsp;» la hausse.
+
+</div>
+</div>
 
 **Le taux implicite a fait l'essentiel de son chemin en une seule année.** En {{< dette-val "dec_saut_annee" >}}, il passe de {{< dette-val "taux_saut_avant" >}}&nbsp;% à {{< dette-val "taux_saut_apres" >}}&nbsp;%, et la charge augmente de {{< dette-val "dec_saut_delta" >}}&nbsp;milliards, dont {{< dette-val "dec_saut_taux" >}} attribués comptablement à la hausse du taux implicite. L'inflation a parallèlement renchéri la charge des obligations de l'État indexées sur les prix, comptée dès qu'elle est due, comme le relève le [rapport du Sénat sur les comptes de l'année](https://www.senat.fr/rap/l22-771-1/l22-771-17.html). **Mais ces séries ne mesurent pas la part de l'indexation dans ces {{< dette-val "dec_saut_taux" >}}&nbsp;milliards**, ni ne la distinguent de celle du refinancement et des autres changements de composition de la dette. Pour l'État seul, le Sénat chiffre le coût de l'indexation à {{< dette-val "idx_senat_22" >}}&nbsp;Md€ en 2022, contre {{< dette-val "idx_senat_21" >}} en 2021&nbsp;: un ordre de grandeur comparable au saut de 2022, sur un périmètre plus étroit.
 
@@ -192,9 +201,18 @@ D'où un paradoxe apparent&nbsp;: si les budgets montent, pourquoi l'hôpital, l
 
 </details>
 
+<div class="paire">
+<div>
+
 Ce que les données établissent est plus étroit&nbsp;: une charge d'intérêts plus élevée **augmente, par construction, le besoin de financement à politiques inchangées**&nbsp;; ses conséquences sur les dépenses, les prélèvements et le déficit dépendent ensuite des arbitrages, de la conjoncture et du financement disponible — ce n'est pas la même chose que de dire qu'elle manque euro pour euro à la santé ou à l'école. La question n'est donc pas «&nbsp;les budgets baissent-ils&nbsp;?&nbsp;» mais «&nbsp;**qui absorbera l'ajustement**&nbsp;»&nbsp;: impôts supplémentaires, réduction d'autres dépenses, déficit accru, inflation, ou générations futures. C'est l'objet de la page [Qui paie vraiment la dette publique&nbsp;?](/qui-paie-la-dette-publique/) et des scénarios 2025-2035 du livre [*Dette Publique&nbsp;: Qui paie vraiment&nbsp;?*](/livres/dette-publique-qui-paie-vraiment/) (2025, 225&nbsp;p.).
 
+</div>
+<div>
+
 **Une hypothèse interprétative de l'auteur, distincte des constats.** Dans le cadre de l'anthropie, que l'auteur développe dans le working paper [AWP-07 — *La boucle anthropique*](/awp/awp-07/) et applique à la dette dans [AWP-03](/awp/awp-03/), cette séquence peut être lue comme un coût déplacé dans le temps qui revient&nbsp;: déplacement, [saturation](/glossaire/#saturation), retour. Les séries de cette page établissent la baisse puis la remontée de la charge et de son coût moyen&nbsp;; elles ne testent pas cette lecture, ni ne disent que le retour était inévitable ou quelle sera son ampleur. La comparaison du coût des émissions nouvelles au coût moyen du stock, que propose le working paper [AWP-09](/awp/awp-09/), mesure la transmission différée&nbsp;; elle ne distingue pas à elle seule cette lecture d'une explication financière ordinaire, qui tient à la maturité de la dette. La mettre à l'épreuve demanderait une prédiction qui lui soit propre.
+
+</div>
+</div>
 
 {{< confrontation-recherche verifie="2026-09-30" publie="non" resume="la maturité de la dette et l'effet Baumol sont retrouvés comme mécanismes&nbsp;; « sans effort » et l'absence d'éviction sont mis en danger" >}}
 **Mesuré ici.** La charge d'intérêts, le taux implicite et son écart au taux à 10&nbsp;ans, pour la France depuis 1995&nbsp;: des séries officielles recalculées. La littérature éprouve les lectures que la page en tire, pas ces chiffres.

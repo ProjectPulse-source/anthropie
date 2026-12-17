@@ -101,9 +101,18 @@ Un taux d'accès de {{< psup-val "ex_taux" >}}&nbsp;% signifie que, sur cent can
 </div>
 </div>
 
+<div class="paire">
+<div>
+
 **Le taux d'accès donne donc une information sur une formation, une année passée&nbsp;; il ne donne pas de réponse sur votre candidature.** Pour s'en servir, il faut savoir à quel point il varie d'une année à l'autre, puis le rapporter à son propre profil. Nous avons comparé le taux d'accès de chaque formation d'une session à la suivante, sur les sessions {{< psup-val "sessions" >}}.
 
+</div>
+<div>
+
 Première réponse&nbsp;: les formations les plus accessibles une année tendent à le rester l'année suivante, comme les plus sélectives. Cette stabilité d'ensemble n'empêche pas certaines formations de varier fortement. **Et elle porte sur les formations&nbsp;: elle ne dit rien de l'issue d'une candidature.**
+
+</div>
+</div>
 
 ## Que deviennent les taux d'une année sur l'autre&nbsp;? {#d-une-annee-sur-l-autre}
 
@@ -157,9 +166,18 @@ Que sont devenues, un an plus tard, les formations dont le taux d'accès était 
 <div class="grille-reperes__rang" role="row"><span role="rowheader">ont perdu 20&nbsp;points ou plus</span> <span class="grille-reperes__val" role="cell"><b>{{< psup-val "p_t9099_b20_frac" >}}</b> <small>{{< psup-val "p_t9099_b20" >}}&nbsp;%, <span>soit {{< psup-val "p_t9099_b20_n" >}} sur {{< psup-val "p_t9099_n" >}}</span></small> <span class="barre-part barre-part--avant" style="--v:{{< psup-val "p_t9099_b20" "css" >}}" aria-hidden="true"><i></i></span></span> <span class="grille-reperes__val" role="cell"><b>{{< psup-val "d_t9099_b20_frac" >}}</b> <small>{{< psup-val "d_t9099_b20" >}}&nbsp;%, <span>soit {{< psup-val "d_t9099_b20_n" >}} sur {{< psup-val "d_t9099_n" >}}</span></small> <span class="barre-part" style="--v:{{< psup-val "d_t9099_b20" "css" >}}" aria-hidden="true"><i></i></span></span></div>
 </div>
 
+<div class="paire">
+<div>
+
 **Le seuil de 90&nbsp;% garde donc une valeur de repère, et il ne garantit rien.** Passer sous 90&nbsp;% ne veut pas dire tomber bas&nbsp;: de {{< psup-val "d_de" >}} à {{< psup-val "d_a" >}}, la moitié des formations de cette tranche étaient encore à {{< psup-val "d_t9099_med" >}}&nbsp;% ou plus, et neuf sur dix à {{< psup-val "d_t9099_d1" >}}&nbsp;% ou plus. Mais {{< psup-val "p_t9099_b20_frac" >}}, puis {{< psup-val "d_t9099_b20_frac" >}}, a perdu 20&nbsp;points ou plus. **Ces résultats décrivent des formations&nbsp;: ils ne disent pas si un vœu est réaliste pour un candidat donné**, ce qui dépend aussi de son dossier.
 
+</div>
+<div>
+
 Les formations à 100&nbsp;% bougent moins&nbsp;: {{< psup-val "p_t100_reste" >}}&nbsp;% puis {{< psup-val "d_t100_reste" >}}&nbsp;% sont restées à 90&nbsp;% ou plus, et {{< psup-val "p_t100_b20" >}}&nbsp;% puis {{< psup-val "d_t100_b20" >}}&nbsp;% ont perdu 20&nbsp;points ou plus. Selon la définition du ministère, un taux de 100&nbsp;% signifie qu'aucun candidat n'était encore en attente de proposition à la fin de la phase principale, ce qui ne veut pas dire que tous en ont reçu une&nbsp;: certains avaient pu y renoncer avant. Le taux baisse quand l'appel s'arrête avant le dernier candidat classé, ou quand des candidats ne sont pas classés.
+
+</div>
+</div>
 
 À l'autre bout, les formations très sélectives le restent&nbsp;: parmi celles dont le taux était inférieur à 20&nbsp;%, {{< psup-val "p_cp_n" >}} sur {{< psup-val "p_cp_tot" >}}, puis {{< psup-val "d_cp_n" >}} sur {{< psup-val "d_cp_tot" >}}, atteignaient 40&nbsp;% ou plus l'année suivante.
 
@@ -254,9 +272,18 @@ Les données sont celles que le ministère chargé de l'enseignement supérieur 
 
 **Les résultats portent sur ces formations comparées, pas sur toutes.**
 
+<div class="paire">
+<div>
+
 **Les intervalles d'une année ne se retrouvent qu'imparfaitement l'année suivante.** Appliqués aux formations de {{< psup-val "d_de" >}} à {{< psup-val "d_a" >}}, les intervalles mesurés de {{< psup-val "p_de" >}} à {{< psup-val "p_a" >}} contenaient de {{< psup-val "val_min" >}} à {{< psup-val "val_max" >}}&nbsp;% des formations selon la tranche, alors qu'ils en contenaient de {{< psup-val "val_ref_min" >}} à {{< psup-val "val_ref_max" >}}&nbsp;% l'année où ils ont été mesurés. Pour la tranche {{< psup-val "d_t9099_lib" >}}, par exemple&nbsp;: {{< psup-val "p_t9099_dans" >}}&nbsp;% puis {{< psup-val "d_t9099_val" >}}&nbsp;%.
 
+</div>
+<div>
+
 Trois contrôles en précisent la portée&nbsp;: la comparaison des mêmes formations sur les trois sessions, le retrait des petites formations, le retrait de celles dont le nombre de places a beaucoup changé. Ils déplacent peu les résultats, sauf pour les formations à 100&nbsp;%.
+
+</div>
+</div>
 
 <details class="repli"><summary>Le détail des contrôles</summary>
 

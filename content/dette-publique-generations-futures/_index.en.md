@@ -120,9 +120,18 @@ Taking as reference each of the {{< gen-val "inv_dec_n" >}} periods of ten conse
 
 </details>
 
+<div class="paire">
+<div>
+
 **What this share does not measure.** That only {{< gen-val "part_k" >}}% of deficits correspond to recorded assets does not mean that the remaining {{< gen-val "part_hors_k" >}}% produced nothing, nor that the recorded assets were all worthwhile. The accounts record counterparts, not all benefits: education, health and non-capitalised research are current spending, which may leave the following generations a human capital that these series do not count. Nor do these shares measure the return on spending, or whether a deficit run in a recession, which spreads the effort over time, was justified.
 
+</div>
+<div>
+
 **Neither universal nor exceptional.** The same calculation, applied to the {{< gen-val "cp_n" >}} EU countries over a common window from {{< gen-val "cp_a0" >}} to {{< gen-val "fin" >}}, puts France at {{< gen-val "cp_fr_part" >}}% (against {{< gen-val "part_k" >}}% over {{< gen-val "a0" >}}-{{< gen-val "fin" >}}: the difference comes from the window). Among the {{< gen-val "cp_groupe_n" >}} countries whose cumulated net borrowing reached {{< gen-val "cp_seuil" >}} points of GDP, the share in assets reached at least one half in {{< gen-val "cp_sup_n" >}}, including {{< gen-val "cp_cite_sup" >}}; it was lower than in France in {{< gen-val "cp_inf_n" >}}, including {{< gen-val "cp_cite_inf" >}}. The composition of deficits is therefore not a fate common to all states.
+
+</div>
+</div>
 
 <details class="repli"><summary>The {{< gen-val "cp_n" >}} countries, use by use</summary>
 
@@ -170,9 +179,18 @@ On the narrower scope of central-government marketable securities (central gover
 
 The third argument treats the visible debt as secondary: the real burden would come from ageing. The European Commission makes it possible to test this with its S2 indicator: the permanent improvement in the budget, excluding interest on the debt, that would stabilise debt relative to GDP in the long term, with neither the date nor the level of stabilisation set in advance. To stabilise its debt in the long term, France would thus have to durably improve its budget by {{< gen-val "s2_pt" >}} of GDP, under the Commission’s assumptions (*{{< gen-val "dsm_lib" >}}*).
 
+<div class="paire">
+<div>
+
 Of these {{< gen-val "s2_pt" >}}, {{< gen-val "ibp_pt" >}} correspond to the **initial budgetary position**, that is, the gap between the current budget and the one that would stabilise the debt, and {{< gen-val "coa_pt" >}} to the effect of **future changes in age-related spending** (pensions, health, long-term care, education), which the Commission labels the “cost of ageing”.
 
+</div>
+<div>
+
 **A small effect of the future change does not mean that pensions cost little.** Current pension spending, {{< gen-val "cor_dep0" >}}% of GDP in {{< gen-val "cor_a0" >}} in gross terms according to the Conseil d’orientation des retraites (COR), the French pensions advisory council, is already counted in the initial position; the second term measures only its projected change, added to that of other age-related spending.
+
+</div>
+</div>
 
 <figure class="figure-ciseau">
   <picture>
@@ -182,9 +200,18 @@ Of these {{< gen-val "s2_pt" >}}, {{< gen-val "ibp_pt" >}} correspond to the **i
   <figcaption>Adjustment that would stabilise French debt (S2 indicator), split between the initial budgetary position and the effect of future changes in age-related spending, according to the European Commission (three scenarios and previous edition).</figcaption>
 </figure>
 
+<div class="paire">
+<div>
+
 **The result depends on the assumptions.** In the risk scenario where the Commission assumes heavier health and long-term care spending, the effect of future changes in age-related spending reaches {{< gen-val "coa_risque_pt" >}}, against {{< gen-val "coa_pt" >}} in the baseline scenario; S2 then reaches {{< gen-val "s2_risque_pt" >}}. The initial position nevertheless remains the larger term there, as in the lower-productivity scenario. Yet the indicator can show the opposite: in {{< gen-val "pays_coa_n" >}} EU countries out of {{< gen-val "pays_n" >}}, including Belgium, Spain and Luxembourg, the future change in age-related spending weighs more than the initial position.
 
+</div>
+<div>
+
 The COR, for its part, projects pension spending rising as a share of GDP, where the Commission assumes a fall: the two projections rest on different assumptions and cannot be compared directly. According to the test made for this page (details below), the initial position remains the larger term in the central scenarios of both institutions, not in the combination of their unfavourable assumptions.
+
+</div>
+</div>
 
 <details class="repli"><summary>Technical definition of S2, and the second term item by item</summary>
 
@@ -305,9 +332,18 @@ This page puts three arguments to the test of the accounts: what deficits corres
 
 ## Where these figures come from {#sources}
 
+<div class="paire">
+<div>
+
 **Uses of net borrowing.** Eurostat, general government (S.13), ESA 2010 accounts, in national currency (`gov_10a_main`): net lending or borrowing (B9), net saving (B8N), gross fixed capital formation (P51G), consumption of fixed capital (P51C), acquisitions less disposals of non-produced assets (NP), changes in inventories (P52_P53), capital transfers paid and received (D9), of which investment grants paid (D92). Each year, net borrowing = net dissaving + net acquisitions of assets + net capital transfers; the identity is checked year by year, to within 0.05 points. Ratios are calculated on the GDP published with the deficit and debt notification (`gov_10dd_edpt1`) and cumulated by period in points of GDP; the share in assets calculated in current euros gives {{< gen-val "part_k_eur" >}}%, against {{< gen-val "part_k" >}}% in points of GDP. Excluding land and inventories, net investment alone represents {{< gen-val "part_n" >}}% of net borrowing.
 
+</div>
+<div>
+
 **Net worth.** General government accounts disseminated by Eurostat, in the vintage retrieved on {{< gen-val "date_donnees" >}}: produced and non-produced non-financial assets (`nama_10_nfa_bs`, N1N and N2N, current prices), of which land (N211N), compiled by Insee, and consolidated net financial worth (`nasa_10_f_bs`, BF90), compiled by the Banque de France, relative to GDP. Every October the Banque de France revises the last three years of its financial accounts, so the same account may then differ from one source to another. Blocking check: annual net financial worth equals the fourth-quarter value (`nasq_10_f_bs`). Vintage check: Insee's balance sheet (table 8.204, corrected on 30 July 2026, file archived with its hash); a gap is accepted only within the revision window, if earlier years agree and if Insee's release is the older of the two, and it is listed in the [checks file](/dette_generations_controles.csv). Asset stocks are valued at current prices: their changes mix flows and revaluations.
+
+</div>
+</div>
 
 **Holdings.** ECB, government finance statistics (GFS): Maastricht debt of general government (its gross debt, excluding debt between government units, at nominal value) by counterpart area (rest of the world, residents) and holding sector (central bank). Checks: non-residents and residents add up to total debt each year; over the common years, the values equal those of Eurostat (`gov_10dd_ggd`), reported by the same administration, except, within the Banque de France revision window, a vintage gap listed in the [checks file](/dette_generations_controles.csv). Scope witness: {{< gen-val "etat_lib" >}}, on Webstat (share of central-government marketable securities held by non-residents, at market value, end of quarter; file from the series’ public page, latest observation published on {{< gen-val "etat_maj" >}}, archived with its hash); latest observations: charts from Agence France Trésor (source Banque de France), read no later than {{< gen-val "etat_der_lu" >}} with the hash of their image. The reading is checked against Webstat's DET series over the only common quarter, end-2025; the Banque de France also publishes, in another Webstat series (DET2), the first two quarters of 2026, which match the reading; for other quarters, the AFT and Webstat values differ by a few tenths of a point. The script stops if the two series cease to converge, or if Webstat publishes a period that the reading no longer goes beyond.
 

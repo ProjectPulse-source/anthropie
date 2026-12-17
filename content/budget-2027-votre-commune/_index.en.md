@@ -129,9 +129,18 @@ That sum described the bill as tabled; it did not measure a net levy, and [the p
 
 **What it means for a municipality.** Nothing is owed as the text stands. The municipality and its inter-municipal body were targeted by two separate contributions; what the body's contribution would put on its members would depend on their financial relations, which the text does not settle.
 
+<div class="paire">
+<div>
+
 **What finance departments can check now.** The real operating revenue of the 2024 main budget, the year that would have served as the base, bearing in mind that the base provided for in the bill deducts revenue reductions, exceptional revenue and staff made available to the inter-municipal body and invoiced; the municipality's rankings for the urban solidarity grant and the targeted share of the rural solidarity grant, which opened an exemption.
 
+</div>
+<div>
+
 **What it would be misleading to quantify.** An amount: the rate depends on the municipality's rank among all the others. Associations of elected officials and consultancies have simulated it on the initial text; those simulations describe the initial article, not the one Parliament will retain. The associations that publish them contest the scheme; France urbaine asks for a different distribution and a smaller overall effort. Between 0.5% and 3% of the adjusted base is a static comparison, not a forecast.
+
+</div>
+</div>
 
 **For the 2027 budget.** Do not enter the contribution as a certain charge; keep it as a conditional scenario, computed on the adjusted 2024 base, to be reactivated if the article were adopted.
 
@@ -149,9 +158,18 @@ Municipalities are ranked on an index that weights their financial potential per
 
 **What it means for a municipality.** The measure bore on **payments made**, not on spending committed. Under article L. 1615-6 of the Code, the payments of a municipality under the standard regime relate to spending of the year before last: in {{< coll-val "plf_edition" >}}, spending of 2025, already carried out at the former rate. For some municipalities, payments relate to the previous year's spending; for new municipalities, to the current year's.
 
+<div class="paire">
+<div>
+
 **What finance departments can check now.** The municipality's payment regime, hence the year of spending concerned; the share of that spending recorded in ecological transition or road accounts.
 
+</div>
+<div>
+
 **What it would be misleading to quantify.** A loss: without the list of accounts at the maintained rate, the split of spending remains unknown. For the share alone that would have fallen under the reduced rate, {{< coll-val "plf_fctva_pts" >}} points out of 16.404 amount to a little under a third of the corresponding payment: a static comparison, not a forecast of the 2027 payment.
+
+</div>
+</div>
 
 **For the 2027 budget.** Enter the payment at the current standard rate, 16.404%, on the spending of the reference year; keep the cut as a conditional scenario.
 
@@ -163,9 +181,18 @@ Municipalities are ranked on an index that weights their financial potential per
 
 **What it means for a municipality.** A national amount is not shared out among municipalities in simple proportion: each grant follows its own criteria, and a municipality may see its lump-sum grant capped while its solidarity grant rises.
 
+<div class="paire">
+<div>
+
 **What finance departments can check now.** The make-up of the municipality's DGF in 2026: lump-sum grant and any capping, urban and rural solidarity grants, national equalisation grant.
 
+</div>
+<div>
+
 **What it would be misleading to quantify.** The municipality's DGF for 2027: it depends on the act as passed and on the Local Finance Committee's distribution.
+
+</div>
+</div>
 
 **For the 2027 budget.** Do not read the national rise as guaranteed revenue for the municipality; keep a prudent estimate until notification.
 
@@ -188,9 +215,18 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 **What it means for a municipality.** Only the 2025 DILICO concerns it directly; the 2026 one affects, where relevant, its inter-municipal body. For a municipality that contributed in 2025, the total returned does not change; its annual payments fall and are spread to 2031, which weighs on its cash flow and, if inflation continues, on the real value of the sums returned.
 
+<div class="paire">
+<div>
+
 **What finance departments can check now.** The amount the municipality placed in reserve in 2025, notified by order, and what it already received in 2026; for 2026, any contribution by its inter-municipal body. If the text is passed as it stands, the calculation above applies to these amounts.
 
+</div>
+<div>
+
 **What it would be misleading to quantify.** Anything beyond that calculation: it holds only for the bill as tabled.
+
+</div>
+</div>
 
 **For the 2027 budget.** Draw up the repayment schedule for the 2025 DILICO, one column under current law, one under the bill; use the second if article 84 is passed unamended; flag, in financial relations with the inter-municipal body, the spreading of its own 2026 DILICO.
 
@@ -202,9 +238,18 @@ The tax revenue smoothing mechanism placed in reserve, in 2025, part of the reve
 
 **What it means for a municipality.** Only authorities receiving such a share are concerned; if it is the inter-municipal body, the effect on the municipality would go through their financial relations.
 
+<div class="paire">
+<div>
+
 **What finance departments can check now.** Whether the municipality itself receives a share of VAT, or its inter-municipal body does.
 
+</div>
+<div>
+
 **What it would be misleading to quantify.** The effect: it would depend on VAT receipts and on inflation, unknown to date.
+
+</div>
+</div>
 
 **For the 2027 budget.** Enter the share under the current rules; keep the proposed capping as a conditional scenario.
 

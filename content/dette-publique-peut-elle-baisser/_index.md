@@ -142,9 +142,18 @@ Abaisser le seuil à 80&nbsp;% fait entrer dans le groupe {{< baisse-val "s80_aj
 
 ## Quel solde stabiliserait la dette&nbsp;? {#solde-stabilisant}
 
+<div class="paire">
+<div>
+
 Deux soldes primaires et un effort sont à distinguer&nbsp;: le solde primaire observé, celui que les comptes enregistrent&nbsp;; le solde primaire stabilisant, celui qui aurait laissé le ratio inchangé dans l'année, hors ajustements flux-stock&nbsp;; et l'effort de moyen terme, que cette page ne calcule pas, ajustement sur plusieurs années qu'estiment les institutions, sous leurs hypothèses, pour atteindre un objectif de déficit ou de dette.
 
+</div>
+<div>
+
 Une année donnée, et hors autres ajustements, le ratio ne bouge pas si le solde primaire compense exactement l'effet des taux et de la croissance de l'année. Ce solde, dit stabilisant, est la courbe grise&nbsp;; le solde réellement observé est la courbe orange.
+
+</div>
+</div>
 
 {{< figure-svg fichier="dette-baisse-stabilisant" alt="Deux courbes annuelles sur trente ans, en pourcentage du PIB : le solde primaire observé et le solde qui aurait stabilisé le ratio de dette, qui bondit l'année du recul du PIB et plonge l'année du rebond ; la dernière année, un pointillé marque l'écart entre les deux." >}}Solde primaire observé et solde primaire qui aurait stabilisé le ratio de dette dans l'année, hors autres ajustements, France, en&nbsp;% du PIB (Eurostat, calcul de l'auteur).{{< /figure-svg >}}
 
@@ -166,9 +175,18 @@ Le même calcul, mené sur les membres actuels de la zone euro, sépare ce que l
 
 {{< figure-svg fichier="dette-baisse-zone-euro" alt="Trois rangées de points, une par grandeur, en moyenne sur les dix dernières années : un point par pays de la zone euro, la France en orange, la médiane marquée d'un trait. Taux implicite de la dette : la France parmi les plus bas. Croissance du PIB nominal : la France parmi les plus faibles. Solde primaire : la France la plus basse." >}}Taux implicite, croissance nominale et solde primaire, moyennes annuelles {{< baisse-val "ze_lib" >}}, pays de la zone euro (Eurostat, calcul de l'auteur).{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 **Un taux implicite parmi les plus bas.** En moyenne sur {{< baisse-val "ze_lib" >}}, les administrations publiques françaises ont payé des intérêts égaux à {{< baisse-val "ze_fr_ti" >}}&nbsp;% de leur dette, contre une médiane de {{< baisse-val "ze_med_ti" >}}&nbsp;%&nbsp;; seuls {{< baisse-val "ze_ti_fin" >}}. Ce taux rapporte les intérêts à toute la dette, émise au fil des années&nbsp;: il dit ce que coûte le stock, pas le taux auquel l'État emprunte aujourd'hui.
 
+</div>
+<div>
+
 **Une croissance nominale parmi les plus faibles.** Le PIB nominal français a progressé de {{< baisse-val "ze_fr_g" >}}&nbsp;% par an, contre une médiane de {{< baisse-val "ze_med_g" >}}&nbsp;%&nbsp;: c'est {{< baisse-val "ze_g_fin" >}}. Le solde primaire qui aurait stabilisé le ratio, hors autres ajustements, est de {{< baisse-val "ze_fr_stab" >}}&nbsp;% du PIB en moyenne, proche de la médiane ({{< baisse-val "ze_med_stab" >}}&nbsp;%)&nbsp;: il dépend à la fois du taux implicite, de la croissance nominale et du niveau de la dette.
+
+</div>
+</div>
 
 **Le solde primaire le plus bas.** Le solde primaire français a été de {{< baisse-val "ze_fr_pb" >}}&nbsp;% du PIB en moyenne, contre une médiane de {{< baisse-val "ze_med_pb" >}}&nbsp;%&nbsp;: aucun autre des pays comparés n'a eu, sur la période, un solde primaire moyen aussi bas. {{< baisse-val "ze_reint" >}}
 

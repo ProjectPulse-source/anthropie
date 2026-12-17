@@ -273,9 +273,20 @@ In August 2026, Jean-Luc Mélenchon revived, for the government bonds held by th
 
 {{< figure-svg fichier="schema-emprunt-etat-en" alt="Two-part diagram. The path of a bond: the Agence France Trésor sells government bonds to primary dealers, who keep them or resell them to investors; from 2015 to 2022 (net purchases), the Banque de France bought some on that market, never from the State itself, paying with reserves credited to the seller's bank. Interest paid each year: the State pays it to every holder, the Banque de France included; the Banque de France pays the ECB deposit rate on reserves placed in its deposit facility and, since June 2026, on excess reserves that banks with access to it leave on current accounts, and passes profits on to the State depending on its results." >}}The path of a government bond, then the interest paid each year, and to whom. The numbers refer to the steps described under the diagram.{{< /figure-svg >}}
 
+<div class="paire">
+<div>
+
 **What cancellation would erase.** The Banque de France reports holding, on {{< annul-val "date_e" >}}, {{< annul-val "e" >}} billion euros of public debt bought for the Eurosystem, at amortised cost (the purchase price, brought closer to the redemption value over time), against {{< annul-val "e0" >}} on {{< annul-val "date_e0" >}}: the amount falls at each maturity, because repaid bonds are no longer replaced. Relative to GDP, this amount represents about {{< annul-val "pts" >}} percentage points. The actual fall in Maastricht debt (general government gross debt, excluding debt between government units, at nominal value) would depend on which French bonds were cancelled and on their nominal value, which this figure does not give, and would require the operation to be allowed and recognised by European statistics.
 
-**What it would not erase.** The Banque de France paid for these bonds with money it created and credited to banks' accounts with it: these are reserves (step 4 of the diagram). Cancelling the bonds does not remove these reserves. And they can carry a cost: the Banque de France pays the rate set by the ECB, known as the deposit rate ({{< annul-val "dfr" >}}% since {{< annul-val "date_dfr" >}}), on reserves that banks place in the deposit facility; this rate is the ECB's main monetary policy instrument. Minimum reserves (the amount each bank is required to hold on its current account at the Banque de France) have earned nothing since September 2023; since June 2026, excess reserves that banks with access to the deposit facility leave on their current accounts have been remunerated at the same rate. When it bought the bonds, the Banque de France exchanged reserves for government bonds; cancellation would make that exchange permanent.
+</div>
+<div>
+
+**What it would not erase.** The Banque de France paid for these bonds with money it created and credited to banks' accounts with it: these are reserves (step 4 of the diagram). Cancelling the bonds does not remove these reserves. And they can carry a cost: the Banque de France pays the rate set by the ECB, known as the deposit rate ({{< annul-val "dfr" >}}% since {{< annul-val "date_dfr" >}}), on reserves that banks place in the deposit facility; this rate is the ECB's main monetary policy instrument. Minimum reserves (the amount each bank is required to hold on its current account at the Banque de France) have earned nothing since September 2023; since June 2026, excess reserves that banks with access to the deposit facility leave on their current accounts have been remunerated at the same rate.
+
+</div>
+</div>
+
+When it bought the bonds, the Banque de France exchanged reserves for government bonds; cancellation would make that exchange permanent.
 
 **Two paths.** Without cancellation, each bond that matures is repaid, if need be by new borrowing on the market; other things being equal, that repayment removes the same amount of reserves. With cancellation, the State no longer has that amount to repay or refinance, but the reserves remain. As long as a bond is running, the interest the State would stop paying is income the Banque de France would lose, even if the two effects do not necessarily hit the budget in the same year: what it passes on to the State depends on its results.
 
@@ -324,8 +335,6 @@ The State and the Banque de France taken together are an analytical perimeter, n
 ## Frequently asked questions {#questions}
 
 {{< faq-visible colonnes="2" >}}
-
-
 
 {{< appel-livre slug="dette-publique-qui-paie-vraiment" sur="This analysis is developed in the book" avis="non" >}}
 This page sets out the method: one answer per decision, creditors traced as far as the data allow, and what would need to be observed to reach a conclusion. The book applies it to the French case — the transfer over time, creditors, public services — and extends it with scenarios for 2025-2035. The book exists in French only.
