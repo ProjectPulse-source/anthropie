@@ -125,9 +125,18 @@ Two checks are added. Session by session, from 2017-2018 to 2025-2026, the laws 
 
 ## How many private members' bills are debated in plenary? {#propositions-en-seance}
 
+<div class="paire">
+<div>
+
 Few. In each of the three completed legislatures, about {{< ado-val "Zdix" >}} in ten ordinary private members' bills tabled first in the National Assembly had not been debated in plenary by the end of the legislature, according to the Assembly's data: {{< ado-val "Z14" >}} out of {{< ado-val "NZ14" >}} during the 14th ({{< ado-val "Zpct14" >}}%), {{< ado-val "Z15" >}} out of {{< ado-val "NZ15" >}} during the 15th ({{< ado-val "Zpct15" >}}%), {{< ado-val "Z16" >}} out of {{< ado-val "NZ16" >}} during the 16th ({{< ado-val "Zpct16" >}}%). The ongoing 17th is not counted.
 
+</div>
+<div>
+
 Not being debated in plenary amounts neither to rejection nor to a ban, and the content of such a bill has not necessarily disappeared: it may be taken up in another text, or in an amendment. Nor can these fractions be compared from one legislature to the next as rates: the 16th, cut short by the dissolution, left texts less than half as much time to be considered (median time from tabling to the end of the legislature, calculated over all private members' bills tabled in the Assembly: {{< ado-val "med16" >}} days, compared with {{< ado-val "med14" >}} during the 14th).
+
+</div>
+</div>
 
 <details class="repli"><summary>Sensitivity test: removing the net difference between the bills in the Assembly's data and those in its bulletins</summary>
 
@@ -147,9 +156,20 @@ These figures count the bills tabled as recorded in the Assembly's open data. It
 
 ## Who decides what reaches the floor? {#ordre-du-jour}
 
+<div class="paire">
+<div>
+
 Each House, first: under article 48, "{{< ado-val "cit_art48a" >}}" The same article reserves two sitting weeks out of four for the Government, for the texts and debates it asks to have placed on the agenda, in the order it sets. The article also gives the Government priority, at its request, for certain texts, including the State and social security budget bills. And it guarantees one sitting day a month to opposition and minority groups.
 
-The agenda is therefore shared, and priority on the agenda does not guarantee that a text will be passed. Another rule limits what members of Parliament can propose: their bills and amendments are not admissible where their enactment would reduce public revenue, or create or increase public expenditure (art. 40). According to the National Assembly, article 40 does not allow new or increased expenditure to be offset, but allows a loss of revenue to be offset by another source of revenue (the "gage"). When a private member's bill is tabled, however, the Assembly's Bureau (its governing body) accepts that expenditure be offset; article 40 can then be raised against the text at any point in the debate. The data on this page do not say which of these filters set aside a given bill: they contain neither the decisions to place bills on the agenda nor the rulings of inadmissibility.
+The agenda is therefore shared, and priority on the agenda does not guarantee that a text will be passed.
+
+</div>
+<div>
+
+Another rule limits what members of Parliament can propose: their bills and amendments are not admissible where their enactment would reduce public revenue, or create or increase public expenditure (art. 40). According to the National Assembly, article 40 does not allow new or increased expenditure to be offset, but allows a loss of revenue to be offset by another source of revenue (the "gage"). When a private member's bill is tabled, however, the Assembly's Bureau (its governing body) accepts that expenditure be offset; article 40 can then be raised against the text at any point in the debate. The data on this page do not say which of these filters set aside a given bill: they contain neither the decisions to place bills on the agenda nor the rulings of inadmissibility.
+
+</div>
+</div>
 
 <details class="repli"><summary>The wording of articles 48 and 40</summary>
 
@@ -264,11 +284,20 @@ This page shows who tables laws, who brings them to the floor, who has the final
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **National Assembly**, open data on the legislative files of the 14th to 17th legislatures (version of {{< ado-val "releve" >}}); annual statistical bulletins; summary sheets no. 64 "La mise en cause de la responsabilité du Gouvernement" and no. 52 on the financial admissibility of parliamentary initiatives (in French).
+
+</div>
+<div>
 
 **Senate**, Dosleg database (version of {{< ado-val "releve" >}}); information report no. 802 (2025-2026) on the application of laws, p. 44 (in French).
 
 **Journal officiel**, DILA data; **Constitution**, arts. 11, 24, 39, 40, 44, 45, 46, 47, 47-1, 48, 49, 50, 61 and 89, read on Légifrance (API) in French and quoted in the English translation published by the Constitutional Council.
+
+</div>
+</div>
 
 The figures, quotations, checks and charts are produced by a single script. It reads the origin of laws, the private members' bills and the uses of article 49.3 in the data of the National Assembly, the Senate and the Journal officiel, and finds each quotation word for word in its archived document. The bills counted by the Assembly's statistical bulletins, mostly published as images, are transcribed by hand (one bulletin, being machine-readable, was read by text extraction, then checked) and are used for the sensitivity test removing the net difference and for the ratio of private members' bills to government bills; the bulletins' uses of article 49.3, read in their text, serve as a cross-check. The script stops if a value no longer meets the conditions on which the main sentences rest. **Download the data** (CC BY 4.0 licence): [CSV](/promesses_adopter.csv), long format; [JSON](/promesses_adopter.json), with definitions and the record of the checks (field names and some labels in French). This dataset is also archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: [doi:10.5281/zenodo.23212664](https://doi.org/10.5281/zenodo.23212664), shared by all versions, which leads to the most recent, that of 12 October 2026; the corrections made since are not yet included.
 

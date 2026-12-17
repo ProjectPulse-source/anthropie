@@ -512,9 +512,9 @@ a.dossier-dette__onglet:focus-visible { outline: 2px solid var(--color-pivot); o
 // projections… », générations futures) débordait de 47 px à 320 px (34 px en anglais). Passée à la ligne, elle portait
 // la barre collante à 137 px de haut (81 px ailleurs), un quart d'écran pendant toute la lecture : elle se tronque, la
 // source entière reste dans l'infobulle (title) et dans la section des sources de la page.
-@media (max-width: 600px) {
-  .dossier-entete__source { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
-}
+// Toutes largeurs (17/12/2026) : la règle valait sous 600 px seulement, et la source anglaise du budget communal
+// (« Source · draft budget bill 2027, latest… ») débordait de l'écran de 48 px à 601 px. Sans effet quand elle tient.
+.dossier-entete__source { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 // BLOC COLLANT (auteur, 06/10/2026 : « il faut qu'elle englobe l'étiquette en bleu marine ») : la pastille du dossier
 // et sa source collent AVEC les onglets. Le lecteur arrivé au milieu d'une page voit de quel dossier il lit un volet,
 // pas seulement le nom du volet. C'est l'enveloppe (partials/dossier-barre.html) qui colle et porte le fond ; la barre

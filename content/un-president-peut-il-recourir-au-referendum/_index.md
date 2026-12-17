@@ -124,9 +124,20 @@ La participation a varié de {{< ref-val "part_min" >}}&nbsp;% ({{< ref-val "par
 
 ## Le référendum d'initiative partagée a-t-il déjà abouti&nbsp;? {#initiative-partagee}
 
+<div class="paire">
+<div>
+
 Une autre modalité, créée par la révision de 2008, s'applique depuis le 1er&nbsp;janvier {{< ref-val "rip_depuis" >}}&nbsp;: un référendum peut être organisé «&nbsp;{{< ref-val "cit_art11_rip" >}}&nbsp;». Ce n'est pas une initiative des citoyens&nbsp;: le texte vient de parlementaires, les électeurs le soutiennent. C'est le référendum d'initiative partagée&nbsp;; les décisions du Conseil constitutionnel sur ces propositions portent le sigle «&nbsp;RIP&nbsp;».
 
-Le parcours s'est toujours arrêté avant le vote&nbsp;: de {{< ref-val "rip_depuis" >}} au {{< ref-val "arrete" >}}, {{< ref-val "S" >}} propositions ont été soumises au Conseil constitutionnel, {{< ref-val "C" >}} a été jugée conforme, aucune n'a réuni le soutien d'un dixième des inscrits, et aucune n'a donc été soumise au référendum. Ce seuil franchi, un dernier filtre resterait&nbsp;: un seul examen par chaque assemblée, même sans adoption, écarte le référendum. La procédure tient en quatre étapes.
+</div>
+<div>
+
+Le parcours s'est toujours arrêté avant le vote&nbsp;: de {{< ref-val "rip_depuis" >}} au {{< ref-val "arrete" >}}, {{< ref-val "S" >}} propositions ont été soumises au Conseil constitutionnel, {{< ref-val "C" >}} a été jugée conforme, aucune n'a réuni le soutien d'un dixième des inscrits, et aucune n'a donc été soumise au référendum. Ce seuil franchi, un dernier filtre resterait&nbsp;: un seul examen par chaque assemblée, même sans adoption, écarte le référendum.
+
+</div>
+</div>
+
+La procédure tient en quatre étapes.
 
 1. Un cinquième au moins des membres du Parlement dépose une proposition de loi&nbsp;: «&nbsp;{{< ref-val "cit_lo1" >}}&nbsp;» (loi organique du 6&nbsp;décembre 2013, art.&nbsp;1er).
 2. Le Conseil vérifie, «&nbsp;{{< ref-val "cit_o45_2_delai" >}}&nbsp;», que le cinquième est atteint, que l'objet relève de l'article&nbsp;11, que la proposition respecte deux délais, et qu'aucune disposition n'est contraire à la Constitution (ordonnance du 7&nbsp;novembre 1958, art.&nbsp;45-2). Les deux délais sont ceux de l'article&nbsp;11&nbsp;: la proposition «&nbsp;{{< ref-val "cit_art11_abrog" >}}&nbsp;», et, après un rejet par le peuple, «&nbsp;{{< ref-val "cit_art11_deux_ans" >}}&nbsp;».
@@ -156,9 +167,18 @@ De {{< ref-val "rip_depuis" >}} au {{< ref-val "arrete" >}}, le Conseil constitu
 
 Les {{< ref-val "non_conformes" >}} autres propositions ont été jugées non conformes. {{< ref-val "cond3_maj" >}} contenaient une disposition contraire à la Constitution (2021-2 et 2024-6 RIP). {{< ref-val "cond2_maj" >}} ne remplissaient pas la condition d'objet. Le Conseil dit pourquoi, et la page le cite sans juger ses raisons&nbsp;; le tableau ci-dessus donne, décision par décision, les motifs et leurs considérants.
 
+<div class="paire">
+<div>
+
 **Les propositions sur la retraite à 62&nbsp;ans.** À la date de la saisine, constate le Conseil, «&nbsp;{{< ref-val "m23_7" >}}&nbsp;» (décision 2023-4 RIP, consid.&nbsp;{{< ref-val "m23_7_n" >}}). La proposition, qui visait à interdire de fixer cet âge au-delà, «&nbsp;{{< ref-val "m23_8" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m23_8_n" >}}), et son adoption par référendum n'y changerait rien, car «&nbsp;{{< ref-val "m23_9" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m23_9_n" >}}). Le Conseil en conclut qu'«&nbsp;{{< ref-val "m23_10" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m23_10_n" >}}). La seconde proposition, déposée au Sénat (2023-5 RIP), est écartée pour la même raison&nbsp;; quant à la hausse de prélèvement qu'elle ajoutait sur des revenus du patrimoine et des produits de placement, le Conseil relève&nbsp;: «&nbsp;{{< ref-val "m235_10" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m235_10_n" >}}).
 
+</div>
+<div>
+
 **La proposition sur la fin de vie.** La décision 2026-7 RIP repose d'abord sur un autre motif, tiré de la genèse de la révision constitutionnelle de 1995&nbsp;: «&nbsp;{{< ref-val "m26_7" >}}. {{< ref-val "m26_7b" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m26_7_n" >}}). C'est l'interprétation que le Conseil donne de ces travaux&nbsp;; le texte de l'article&nbsp;11, lui, ne mentionne pas les «&nbsp;questions de société&nbsp;». La décision porte sur les objets que le premier alinéa de l'article&nbsp;11 ouvre au référendum&nbsp;; elle ne se prononce pas sur une révision de la Constitution (art.&nbsp;89). Puisque la proposition traite de la fin de vie, le Conseil juge qu'«&nbsp;{{< ref-val "m26_9" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m26_9_n" >}}). La décision ajoute ensuite le motif retenu pour les propositions sur la retraite&nbsp;: la proposition «&nbsp;{{< ref-val "m26_11" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m26_11_n" >}}), donc «&nbsp;{{< ref-val "m26_13" >}}&nbsp;» (consid.&nbsp;{{< ref-val "m26_13_n" >}}).
+
+</div>
+</div>
 
 **{{< ref-val "depots_sans_saisine_maj" >}} autres propositions** ont été déposées «&nbsp;en application de l'article 11&nbsp;» sans qu'aucune décision du Conseil constitutionnel ne les concerne dans le registre consulté&nbsp;: au Sénat, n°&nbsp;459 (20&nbsp;avril 2018, contrôle de l'immigration)&nbsp;; à l'Assemblée nationale, n°&nbsp;1749 (6&nbsp;mars 2019, mesures contre les djihadistes français ayant combattu en Irak et en Syrie) et n°&nbsp;5203 (5&nbsp;avril 2022, mauvais traitements envers les animaux). Elles ne sont pas comptées parmi les {{< ref-val "S" >}} saisines, que la page compte une par décision du Conseil. Leurs signataires étaient respectivement au nombre de {{< ref-val "depots_auteurs" >}}. La loi organique prévoit que la proposition est transmise au Conseil constitutionnel par le président de l'assemblée saisie, et c'est au Conseil de vérifier qu'elle est présentée par un cinquième au moins des membres du Parlement (ordonnance du 7&nbsp;novembre 1958, art.&nbsp;45-2, 1°)&nbsp;; les sources consultées ne permettent d'établir ni ce qu'il est advenu de ces textes, ni si le nombre de leurs signataires y a joué un rôle.
 
@@ -170,9 +190,18 @@ Le référendum tranche le texte soumis&nbsp;: adopté, un projet de loi de l'ar
 
 Le 29&nbsp;mai 2005, le projet de loi autorisant la ratification du traité établissant une Constitution pour l'Europe a été rejeté. En 2008, la ratification d'un autre traité, celui de Lisbonne, a été autorisée par une loi, après une révision de la Constitution approuvée par le Congrès&nbsp;; aucun référendum n'a eu lieu.
 
+<div class="paire">
+<div>
+
 Le traité de Lisbonne, signé après le rejet de 2005, est distinct du texte rejeté&nbsp;; son intitulé, «&nbsp;traité de Lisbonne modifiant le traité sur l'Union européenne et le traité instituant la Communauté européenne&nbsp;», dit qu'il modifie les traités existants. Le Conseil constitutionnel a jugé que l'autorisation de le ratifier «&nbsp;{{< ref-val "cit_2007_560" >}}&nbsp;» (décision n°&nbsp;2007-560&nbsp;DC du 20&nbsp;décembre 2007). Le 4&nbsp;février 2008, le Parlement réuni en Congrès a approuvé le projet de loi constitutionnelle modifiant le titre&nbsp;XV de la Constitution «&nbsp;{{< ref-val "cit_congres_2008" >}}&nbsp;» ([scrutin du Congrès](https://www.assemblee-nationale.fr/13/scrutins/jo9000.asp))&nbsp;; c'est la loi constitutionnelle n°&nbsp;2008-103 du même jour. La ratification du traité de Lisbonne a ensuite été autorisée par la loi n°&nbsp;2008-125 du 13&nbsp;février 2008.
 
+</div>
+<div>
+
 Trois plans se distinguent ici. **En droit**, l'article&nbsp;53 dispose que les traités qu'il énumère «&nbsp;{{< ref-val "cit_art53" >}}&nbsp;»&nbsp;; l'article&nbsp;11 permet de soumettre au référendum un projet de loi autorisant la ratification de certains traités, mais l'article dit que le président «&nbsp;peut&nbsp;» le faire, sans l'y obliger. **Sur le contenu**, l'intitulé établit la forme du traité de Lisbonne, pas le rapport entre son contenu et celui du texte rejeté&nbsp;; cette page ne compare pas les deux. **En politique**, la page s'en tient à deux votes publiés. Le {{< ref-val "congres_date" >}}, le Congrès a approuvé la révision par {{< ref-val "congres_pour" >}} voix contre {{< ref-val "congres_contre" >}}, pour une majorité requise de {{< ref-val "congres_majorite" >}}, les trois cinquièmes des suffrages exprimés. Le {{< ref-val "motion_date" >}}, l'Assemblée nationale a rejeté, par {{< ref-val "motion_contre" >}} voix contre {{< ref-val "motion_pour" >}}, une motion présentée par Jean-Marc Ayrault et plusieurs de ses collègues, tendant à soumettre au référendum le projet de loi autorisant la ratification ([scrutin n°&nbsp;82](https://www.assemblee-nationale.fr/13/scrutins/jo0082.asp)).
+
+</div>
+</div>
 
 **Une révision, et un référendum envisagé, en 2020 et 2021.** Le {{< ref-val "declaration_2020" >}}, devant la Convention citoyenne pour le climat, le président de la République s'est dit favorable à la réécriture de l'article&nbsp;1er de la Constitution que proposait la Convention, pour y introduire la biodiversité, l'environnement et la lutte contre le réchauffement climatique, et a déclaré&nbsp;: «&nbsp;{{< ref-val "cit_elysee" >}}&nbsp;» (texte publié par l'Élysée). Le projet de loi constitutionnelle complétant l'article&nbsp;1er et relatif à la préservation de l'environnement a été déposé à l'Assemblée nationale le {{< ref-val "e2021_depot" >}}. Adopté par l'Assemblée le {{< ref-val "e2021_an1" >}}, modifié par le Sénat le {{< ref-val "e2021_se1" >}}, adopté avec modifications par l'Assemblée le {{< ref-val "e2021_an2" >}}, il a été de nouveau modifié par le Sénat le {{< ref-val "e2021_se2" >}}&nbsp;: c'est la dernière étape du dossier législatif du Sénat. Les deux assemblées ne l'ont donc jamais voté en termes identiques, ce que l'article&nbsp;89 exige avant tout référendum.
 
@@ -218,9 +247,18 @@ Cette page montre que le référendum tranche un texte, pas ses suites. Le livre
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Constitution** du 4&nbsp;octobre 1958, art.&nbsp;3, 7, 11, 19, 53, 60, 61, 88-5 et 89, texte en vigueur (Légifrance). **Loi constitutionnelle** n°&nbsp;2008-724 du 23&nbsp;juillet 2008, art.&nbsp;47 (texte adopté par le Congrès le 21&nbsp;juillet 2008, publié par le Sénat)&nbsp;; **loi constitutionnelle** n°&nbsp;2008-103 du 4&nbsp;février 2008 (texte adopté par le Congrès le même jour, publié par le Sénat)&nbsp;; **loi** n°&nbsp;2008-125 du 13&nbsp;février 2008. **Ordonnance** n°&nbsp;58-1067 du 7&nbsp;novembre 1958, art.&nbsp;45-2&nbsp;; **loi organique** n°&nbsp;2013-1114 du 6&nbsp;décembre 2013 portant application de l'article&nbsp;11, art.&nbsp;1er, 4 et 9&nbsp;; **code civil**, art.&nbsp;1er.
 
+</div>
+<div>
+
 **Conseil constitutionnel**, décision n°&nbsp;2013-681 DC du 5&nbsp;décembre 2013, considérants 30, 31, 33 et 35&nbsp;; proclamations des résultats des référendums (décisions 61-4, 62-7, 62-9, 69-10, 72-11, 88-14, 92-19, 2000-29, 2005-38) et décisions sur les propositions de loi de l'article&nbsp;11 (2019-1 et 2019-1-8, 2021-2, 2022-3, 2023-4, 2023-5, 2024-6, 2026-7 RIP), lues dans le stock CONSTIT (fichiers ouverts) que publie la DILA (Direction de l'information légale et administrative), arrêté au {{< ref-val "arrete" >}}&nbsp;; décisions n°&nbsp;62-20&nbsp;DC et 2007-560&nbsp;DC.
+
+</div>
+</div>
 
 **Journal officiel** (Légifrance), décrets de soumission au référendum et lois adoptées par référendum&nbsp;; **Assemblée nationale**, données ouvertes des législatures XIV à XVII (dépôts au titre de l'article&nbsp;11), fiche de synthèse n°&nbsp;55 «&nbsp;La révision de la Constitution&nbsp;» (mars 2024), et analyses du scrutin du Congrès du 4&nbsp;février 2008 et du scrutin n°&nbsp;82 du 6&nbsp;février 2008 (XIIIe législature), consultées le 12&nbsp;octobre 2026&nbsp;; **Sénat**, export de la base Dosleg (dossiers déposés au titre de l'article&nbsp;11), proposition de loi n°&nbsp;459 (2017-2018) et dossier législatif du projet de loi constitutionnelle n°&nbsp;449 (2020-2021), consultés le 12&nbsp;octobre 2026&nbsp;; **EUR-Lex**, intitulé du traité de Lisbonne (Journal officiel de l'Union européenne C&nbsp;306 du 17&nbsp;décembre 2007)&nbsp;; **Présidence de la République**, discours du 29&nbsp;juin 2020 devant la Convention citoyenne pour le climat (elysee.fr), consulté le 12&nbsp;octobre 2026.
 

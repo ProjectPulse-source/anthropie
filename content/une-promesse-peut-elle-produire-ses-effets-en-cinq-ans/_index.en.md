@@ -115,9 +115,18 @@ No single signature sets this number. The Education Code (art. L631-1) divides t
 - **Each university** sets its multi-year admission targets: a number of students to admit to the first year of the second cycle. It does so on the binding opinion of the regional health agency and, since {{< del-val "d631_2025" >}}, of the territorial health councils.
 - **Each university**, again, votes on its intake capacities every year: places in the second and third years of the first cycle.
 
+<div class="paire">
+<div>
+
 **Three numbers not to be confused.** The State's national target counts professionals to be trained; the intake capacity voted on by the university counts places; admissions, an observation rather than a decision, recorded by the ONDPS, count the students who took those places. None of them counts qualified doctors, let alone consultations.
 
+</div>
+<div>
+
 This division dates from {{< del-val "d631_2020" >}}. Before that, the ministers for health and higher education themselves set, every year, the number of students allowed to continue after the first year: this was the numerus clausus.
+
+</div>
+</div>
 
 <details class="repli"><summary>Article L631-1 in its own words, and its versions since 2004</summary>
 
@@ -150,9 +159,18 @@ The ONDPS measures what followed this division. For 2021-2025, the national targ
 
 {{< fig-actions id="admissions" >}}
 
+<div class="paire">
+<div>
+
 **Do not mechanically shift these bars to infer a year of practice**: the rules on duration have changed, students provide care before the end of the curriculum, and this series does not follow students individually until they practise.
 
+</div>
+<div>
+
 Places filled under the numerus clausus fell by a factor of {{< del-val "rapport_baisse" >}} between 1972 and {{< del-val "an_min" >}}, then rose again. There were {{< del-val "places_1972" >}} places filled in 1972, {{< del-val "places_min" >}} in {{< del-val "an_min" >}}. According to the ONDPS, admissions in 2021-2025 exceed by {{< del-val "hausse_quinquennale" >}}% the total numerus clausus of 2016-2020, alternative-entry routes included.
+
+</div>
+</div>
 
 Two breaks can be seen in the figure. From 2011 (partly from 2010), the DREES series adds to the main numerus clausus the supplementary numerus clausus (extra places reserved for holders of nursing and other allied-health diplomas, or of a midwifery diploma, with work experience), the alternative-entry routes (passerelles) and reorientation entries (droit au remords). In 2021, the numerus clausus disappears and the numbers come from the ONDPS, which collects admissions data from the universities: this step is not a jump in one and the same measure.
 
@@ -160,9 +178,18 @@ Two breaks can be seen in the figure. From 2011 (partly from 2010), the DREES se
 
 Yes, from the second cycle onwards (the stage of medical studies that precedes residency): from the first year of the second cycle until their appointment as residents, hospital medical students take part in hospital and outpatient activity, and their hospital placements are carried out under the responsibility of doctors (Public Health Code, art. R6153-46 and R6153-51). Residency goes further: in the first year, residents do their placements in hospital and in ambulatory care, «&nbsp;{{< del-val "cit_instr_sup" >}}&nbsp;» [our translation: "{{< del-val "cit_instr_sup_tr" >}}"] (interministerial instruction of 21 May 2026); in the third year, they already do an ambulatory primary-care placement under supervised autonomy (same instruction).
 
+<div class="paire">
+<div>
+
 The last year of general practice goes further still. «&nbsp;{{< del-val "cit_supervision" >}}&nbsp;» [our translation: "{{< del-val "cit_supervision_tr" >}}"], in ambulatory practice alongside general practitioners, and as a priority in areas where the supply of care is insufficient or access to care difficult (Education Code, art. L632-2); a placement outside ambulatory practice, in hospital or elsewhere, is possible in that year only exceptionally.
 
+</div>
+<div>
+
 During this last year, the general practice resident works as a *docteur junior*, a resident in the final, supervised phase of training. «&nbsp;{{< del-val "cit_dj1" >}}&nbsp;» [our translation: "{{< del-val "cit_dj1_tr" >}}"] A practitioner can be called on at any time, and the *docteur junior* works by delegation and under the responsibility of the practitioner to whom they report: alone for the act, then, but never without recourse. The texts organise this care; they do not measure its share of all care. Supervised participation does not by itself prove a net increase in the capacity to provide care, nor better access to care.
+
+</div>
+</div>
 
 <details class="repli"><summary>The texts on residency and the docteur junior, quoted word for word</summary>
 
@@ -240,9 +267,18 @@ This page measures one clock: the time it takes to train a doctor. The book foll
 
 **DREES**, *Quelle démographie récente et à venir pour les professions médicales et pharmaceutique ?* [What recent and future demography for the medical and pharmaceutical professions?], Les Dossiers de la DREES no. 76, March 2021, chart 8 (source ONDPS); demography of health professionals, RPPS, published 2 July 2026 (in French).
 
+<div class="paire">
+<div>
+
 **Orders setting the number of third-cycle medical students who may be assigned, by specialty and by territorial subdivision**, extracts of the authenticated electronic *Journal officiel* (Légifrance, in French): orders of 31 July 2023 (with its amending orders of 23 August and 14 September 2023; academic year 2023-2024), 7 July 2024 (2024-2025), 30 July 2025 (2025-2026) and 4 August 2026 (2026-2027), annexes I and II.
 
+</div>
+<div>
+
 **Court of Audit** (Cour des comptes), *Le troisième cycle des études de médecine*, report to the Senate social affairs committee, 2026, pp. 62 (table no. 7) and 65 (table no. 10); *L'accès aux études de santé. Quatre ans après la réforme, une simplification indispensable*, report to the Senate social affairs committee, December 2024 (in French).
+
+</div>
+</div>
 
 **ONDPS**, review of the national multi-year targets 2021-2025 for the training of doctors, midwives, dentists and pharmacists, note of 19 December 2025 (in French).
 

@@ -94,17 +94,37 @@ Mais être au-dessus ou en dessous du seuil ne dit pas tout. Au-dessus du seuil,
 
 ## Ce que la comparaison permet&nbsp;— et ne permet pas&nbsp;— de dire {#test}
 
+<div class="paire">
+<div>
+
 Être au-dessus du seuil de pauvreté ne garantit pas de pouvoir absorber une dépense imprévue. Parmi les personnes situées au-dessus de ce seuil en France en {{< imp-val "annee" >}}, {{< imp-val "ps_dessus" >}}&nbsp;% de celles vivant dans un foyer d'un adulte avec un ou plusieurs enfants ne pourraient pas, selon la déclaration de leur ménage, faire face à une dépense de {{< imp-val "montant_question" >}}&nbsp;€, contre {{< imp-val "c1_dessus" >}}&nbsp;% de celles vivant dans un foyer de deux adultes avec un enfant. L'écart est de {{< imp-val "ecart_enf" >}}.
 
-Il décrit deux groupes&nbsp;: il ne mesure pas ce qui arriverait à une personne si son foyer passait de deux adultes à un seul. Ces groupes peuvent aussi différer par leur revenu exact au-dessus du seuil, le nombre et l'âge des enfants, l'emploi, les dépenses contraintes et les aides sociales reçues. Les données publiées ici ne permettent pas de départager ces explications. Au-dessus du seuil, la série permet d'autres comparaisons&nbsp;:
+</div>
+<div>
+
+Il décrit deux groupes&nbsp;: il ne mesure pas ce qui arriverait à une personne si son foyer passait de deux adultes à un seul. Ces groupes peuvent aussi différer par leur revenu exact au-dessus du seuil, le nombre et l'âge des enfants, l'emploi, les dépenses contraintes et les aides sociales reçues. Les données publiées ici ne permettent pas de départager ces explications.
+
+</div>
+</div>
+
+Au-dessus du seuil, la série permet d'autres comparaisons&nbsp;:
 
 - **Avec des enfants**, l'écart entre les foyers d'un adulte avec un ou plusieurs enfants et ceux de deux adultes avec un enfant est compris chaque année, depuis {{< imp-val "debut" >}}, entre {{< imp-val "plage_enf_bas" >}} et {{< imp-val "plage_enf_haut" >}}&nbsp;points.
 - **Sans enfant**, l'écart entre foyers d'un et de deux adultes n'est que de {{< imp-val "ecart_sans" >}} en {{< imp-val "annee" >}} (entre {{< imp-val "plage_sans_bas" >}} et {{< imp-val "plage_sans_haut" >}}&nbsp;points chaque année sur la même période).
 - **Comparé aux foyers de deux adultes avec deux enfants**, l'écart des foyers d'un adulte avec un ou plusieurs enfants est encore de {{< imp-val "ecart_enf2" >}} en {{< imp-val "annee" >}}. La comparaison ne mesure pas pour autant l'effet du nombre d'enfants&nbsp;: la catégorie d'Eurostat que la page appelle «&nbsp;foyer monoparental&nbsp;» réunit tout ménage d'un seul adulte avec un ou plusieurs enfants dépendants (moins de 18 ans, ou de 18 à 24 ans s'ils sont inactifs et vivent avec un parent), et celle des foyers de deux adultes, tout ménage de deux adultes, couple ou non.
 
+<div class="paire">
+<div>
+
 Au-dessus du seuil, l'écart entre foyers d'un et de deux adultes est donc deux à trois fois plus grand avec des enfants que sans. Il persiste chaque année depuis {{< imp-val "debut" >}}, mais il ne permet pas d'isoler l'effet propre de la composition du foyer&nbsp;: le nombre et l'âge des enfants, l'emploi, les dépenses contraintes et les aides sociales reçues peuvent aussi différer entre ces foyers.
 
+</div>
+<div>
+
 En dessous du seuil, l'écart entre foyers monoparentaux et foyers de deux adultes avec un enfant est plus étroit ({{< imp-val "ecart_enf_dessous" >}} en {{< imp-val "annee" >}})&nbsp;: dans les uns comme dans les autres, une grande majorité des personnes ne pourraient pas faire face à une dépense imprévue. Être au-dessus ou en dessous du seuil ne suffit donc pas à expliquer ces écarts.
+
+</div>
+</div>
 
 **Ce que la comparaison ne tranche pas.** Au-dessus du seuil, les foyers monoparentaux pourraient être en moyenne plus proches du seuil que les foyers de deux adultes avec un enfant. Le jeu d'Eurostat ne dit pas à quelle distance du seuil se situe le revenu de chaque foyer&nbsp;; il ne permet donc pas de séparer ce que pèse la composition du foyer de ce que pèse cette distance.
 

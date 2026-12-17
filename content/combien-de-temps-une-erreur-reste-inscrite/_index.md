@@ -125,7 +125,20 @@ La dernière colonne du tableau dit qui la fait cesser, et l'on y lit trois cas.
 
 Ces mentions sont radiées plus tôt si la personne justifie auprès de la Banque de France avoir réglé intégralement ses dettes envers tous les créanciers du plan ou du jugement, sur des attestations qu'ils doivent lui remettre dans le mois de sa demande (arrêté du 26&nbsp;octobre 2010 relatif au FICP, [art. 11](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041632009)).
 
-**Ce qui change le 20 novembre 2026.** La nouvelle rédaction de l'article L.&nbsp;752-1, en vigueur à compter de ce jour, garde la durée de cinq ans. Elle modifie la répartition des responsabilités quand le crédit a été cédé&nbsp;: le paiement est déclaré par l'entreprise qui a repris la créance, si elle est elle-même tenue de déclarer au fichier, ou par le gestionnaire de crédits quand la créance a été vendue à un acheteur de crédits&nbsp;; tout autre repreneur informe immédiatement du paiement l'entreprise responsable de l'inscription, qui le déclare ([version au 20 novembre 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052990053), issue des ordonnances n°&nbsp;2025-880 du 3&nbsp;septembre 2025 et n°&nbsp;2025-1154 du 2&nbsp;décembre 2025). L'arrêté du 11&nbsp;août 2026, qui entre en vigueur le même jour, en fixe les modalités&nbsp;; il ajoute que l'entreprise tenue de déclarer au fichier à laquelle un repreneur qui n'y est pas lui-même tenu confie le recouvrement devient responsable de l'inscription (arrêté du 26&nbsp;octobre 2010, art. 6-1, [arrêté du 11 août 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054734400)). Les droits de rectification et d'effacement d'une inscription due à un incident de remboursement s'exercent désormais auprès de ce responsable de l'inscription, qui n'est plus forcément l'entreprise qui avait déclaré l'incident (arrêté du 26&nbsp;octobre 2010, art. 15). La réforme désigne ainsi, pour les crédits cédés, qui doit déclarer le paiement, face à une forme de la faille que décrit le livre&nbsp;: une dette payée dont la trace demeure, faute que quelqu'un le déclare. Elle change une responsabilité juridique, sans établir à elle seule que ces traces deviendront plus rares ou plus courtes. Les contrats de crédit en cours au 20 novembre 2026 restent toutefois régis par les règles antérieures&nbsp;; les exceptions que l'ordonnance du 3 septembre 2025 prévoit pour les crédits à durée indéterminée en cours ne portent pas sur cet article (ordonnance n°&nbsp;2025-880, [art. 99](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052184230)&nbsp;; ordonnance n°&nbsp;2025-1154, art. 7). Cette réserve est celle du code&nbsp;: l'arrêté du 11&nbsp;août 2026 ne prévoit, lui, aucune disposition transitoire. Ces deux éléments ne suffisent pas à dire, dans tous les cas, quel régime de déclaration s'applique à un crédit conclu avant le 20&nbsp;novembre 2026 et cédé ensuite.
+<div class="paire">
+<div>
+
+**Ce qui change le 20 novembre 2026.** La nouvelle rédaction de l'article L.&nbsp;752-1, en vigueur à compter de ce jour, garde la durée de cinq ans. Elle modifie la répartition des responsabilités quand le crédit a été cédé&nbsp;: le paiement est déclaré par l'entreprise qui a repris la créance, si elle est elle-même tenue de déclarer au fichier, ou par le gestionnaire de crédits quand la créance a été vendue à un acheteur de crédits&nbsp;; tout autre repreneur informe immédiatement du paiement l'entreprise responsable de l'inscription, qui le déclare ([version au 20 novembre 2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052990053), issue des ordonnances n°&nbsp;2025-880 du 3&nbsp;septembre 2025 et n°&nbsp;2025-1154 du 2&nbsp;décembre 2025).
+
+</div>
+<div>
+
+L'arrêté du 11&nbsp;août 2026, qui entre en vigueur le même jour, en fixe les modalités&nbsp;; il ajoute que l'entreprise tenue de déclarer au fichier à laquelle un repreneur qui n'y est pas lui-même tenu confie le recouvrement devient responsable de l'inscription (arrêté du 26&nbsp;octobre 2010, art. 6-1, [arrêté du 11 août 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054734400)). Les droits de rectification et d'effacement d'une inscription due à un incident de remboursement s'exercent désormais auprès de ce responsable de l'inscription, qui n'est plus forcément l'entreprise qui avait déclaré l'incident (arrêté du 26&nbsp;octobre 2010, art. 15).
+
+</div>
+</div>
+
+La réforme désigne ainsi, pour les crédits cédés, qui doit déclarer le paiement, face à une forme de la faille que décrit le livre&nbsp;: une dette payée dont la trace demeure, faute que quelqu'un le déclare. Elle change une responsabilité juridique, sans établir à elle seule que ces traces deviendront plus rares ou plus courtes. Les contrats de crédit en cours au 20 novembre 2026 restent toutefois régis par les règles antérieures&nbsp;; les exceptions que l'ordonnance du 3 septembre 2025 prévoit pour les crédits à durée indéterminée en cours ne portent pas sur cet article (ordonnance n°&nbsp;2025-880, [art. 99](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052184230)&nbsp;; ordonnance n°&nbsp;2025-1154, art. 7). Cette réserve est celle du code&nbsp;: l'arrêté du 11&nbsp;août 2026 ne prévoit, lui, aucune disposition transitoire. Ces deux éléments ne suffisent pas à dire, dans tous les cas, quel régime de déclaration s'applique à un crédit conclu avant le 20&nbsp;novembre 2026 et cédé ensuite.
 
 **Pour les chèques**, la règle est voisine et l'initiative inverse. Après un chèque sans provision, la banque enjoint de ne plus émettre de chèques&nbsp;; la personne retrouve cette faculté dès qu'elle justifie avoir réglé le chèque ou constitué la provision, et, à défaut, «&nbsp;à l'issue d'un délai de cinq ans qui court à compter de l'injonction&nbsp;» (Code monétaire et financier, art. [L.&nbsp;131-73](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033679778) et [L.&nbsp;131-78](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022438686)). La banque avise ensuite la Banque de France de la régularisation «&nbsp;au plus tard le deuxième jour ouvré suivant la justification&nbsp;» ([art. R.&nbsp;131-31](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006678984))&nbsp;: même quand l'initiative revient à la personne, le dernier geste appartient à un intermédiaire.
 
@@ -151,9 +164,18 @@ Le casier compte trois bulletins.
 </ol>
 </div>
 
+<div class="paire">
+<div>
+
 Un emprisonnement exécuté sous bracelet électronique (Code pénal, [art. 132-25](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048442213)), ou assorti d'un sursis avec travail d'intérêt général, reste un emprisonnement&nbsp;: c'est sa durée qui fixe le délai.
 
+</div>
+<div>
+
 Pour une condamnation avec sursis, le délai court du jour où elle est «&nbsp;non avenue&nbsp;»&nbsp;: pour un sursis simple, cinq ans après la condamnation, si aucun crime ou délit commis pendant ces cinq ans n'en a fait révoquer totalement le sursis (Code pénal, [art. 132-35](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029370671)).
+
+</div>
+</div>
 
 Au-delà de ces trois cas — notamment réclusion criminelle, emprisonnement de plus de dix ans, emprisonnements cumulés de plus de cinq ans —, la loi ne prévoit pas de réhabilitation de plein droit&nbsp;; reste la réhabilitation judiciaire, que la personne condamnée doit demander ([Service-public, fiche F31802](https://www.service-public.fr/particuliers/vosdroits/F31802), pour ses conditions et ses délais). Ces délais sont doublés lorsque la condamnation a sanctionné des faits commis en état de récidive légale (Code pénal, [art. 133-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042342559), version en vigueur jusqu'au 31 décembre 2028).
 
@@ -189,9 +211,18 @@ Ces règles ne valent que pour un permis encore valide&nbsp;: «&nbsp;lorsque le
 
 ## Une maladie guérie peut-elle encore compter&nbsp;? {#droit-a-l-oubli}
 
+<div class="paire">
+<div>
+
 Pour l'assurance d'un prêt qui relève de la convention nationale prévue par le code, l'assureur ne peut plus recueillir aucune information médicale sur un cancer ou une hépatite virale C plus de cinq ans après la fin du protocole thérapeutique&nbsp;; cette convention peut fixer des délais plus courts pour certaines pathologies (Code de la santé publique, [art. L.&nbsp;1141-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045272010)). Avant la loi du 28&nbsp;février 2022, le code ne visait que les cancers et fixait ce délai à dix ans, et à cinq ans pour un cancer survenu avant dix-huit ans ([version de 2016 à 2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031923626))&nbsp;: le législateur s'y est repris à deux fois, en 2016 puis en 2022.
 
+</div>
+<div>
+
 Cette convention, dite AERAS («&nbsp;s'Assurer et Emprunter avec un Risque Aggravé de Santé&nbsp;»), en précise les conditions&nbsp;: aucune rechute constatée&nbsp;; un prêt immobilier, un prêt professionnel pour des locaux ou du matériel, ou un prêt à la consommation affecté ou dédié&nbsp;; et une assurance qui prend fin avant le 71<sup>e</sup>&nbsp;anniversaire. L'antécédent n'a alors plus à être déclaré ([convention AERAS, droit à l'oubli](https://www.aeras-infos.fr/sites/aeras/accueil/la-convention-aeras/le-cadre-de-la-convention-aeras/le-droit-a-loubli-et-la-grille-1/le-droit-a-loubli-1.html)).
+
+</div>
+</div>
 
 Depuis le 1<sup>er</sup>&nbsp;juin 2022, une règle va plus loin pour les crédits immobiliers&nbsp;: «&nbsp;aucune information relative à l'état de santé ni aucun examen médical de l'assuré ne peut être sollicité&nbsp;» quand la part assurée sur l'encours cumulé des crédits ne dépasse pas 200&nbsp;000&nbsp;€ par assuré et que le crédit est remboursé avant le 60<sup>e</sup>&nbsp;anniversaire de l'assuré (Code des assurances, [art. L.&nbsp;113-2-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045271000)). Les assureurs n'appréciaient pas tous ce seuil de la même façon&nbsp;; devant le Comité consultatif du secteur financier (CCSF), ils ont proposé de ne compter que les encours des crédits immobiliers, à partir du 1<sup>er</sup>&nbsp;septembre 2026 et au plus tard le 1<sup>er</sup>&nbsp;juin 2027&nbsp;; l'avis ne dit pas où en est chaque assureur ([avis du CCSF, communiqué du 24 juin 2026](https://www.banque-france.fr/system/files/2026-06/CP_CCSF_Avis_ADE_1_260526.pdf)). Là, le droit n'attend plus que le passé s'efface&nbsp;: il interdit de poser la question.
 

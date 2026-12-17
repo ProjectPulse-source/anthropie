@@ -91,9 +91,18 @@ Depuis, le volume a continué de croître&nbsp;: {{< dr-val "tot5" >}}&nbsp;mill
 
 ## Ce que le graphe montre, et ce qu'il ne montre pas {#lecture}
 
+<div class="paire">
+<div>
+
 Deux classements donnent des hiérarchies très différentes, et le graphe les place côte à côte&nbsp;: en volume, les déchets à vie courte et de très faible activité dominent&nbsp;; en radioactivité déclarée, la haute activité. Mais ni l'un ni l'autre ne mesure, à lui seul, les doses auxquelles une population peut être exposée, la durée pendant laquelle les déchets restent dangereux ou le coût des solutions de gestion.
 
+</div>
+<div>
+
 Le graphe montre aussi que la haute activité et les deux catégories à vie longue (moyenne et faible activité) n'ont pas encore de filière de stockage définitif en exploitation, y compris la faible activité à vie longue, qui ne porte que {{< dr-val "act_favl" >}}&nbsp;% de la radioactivité déclarée. Ce constat ne permet pas d'attribuer cette absence de filière à la seule durée de vie.
+
+</div>
+</div>
 
 La radioactivité de chaque catégorie figure dans {{< dr-val "nb_editions" >}} fichiers ({{< dr-val "editions" >}})&nbsp;: déclarée chaque année jusqu'aux données de fin 2016, elle ne l'est plus, depuis, pour l'essentiel du volume, qu'aux éditions de l'inventaire&nbsp;; les fichiers des autres années n'en donnent que pour moins d'un millième du volume. Dans chacun de ces cinq fichiers, la haute activité représente entre {{< dr-val "ha_ed_bas" >}} et {{< dr-val "ha_ed_haut" >}}&nbsp;% de la radioactivité recensée dans les cinq catégories des bilans, et la haute activité avec la moyenne activité à vie longue, au moins {{< dr-val "ha_mavl_ed_bas" >}}&nbsp;%. Les données disponibles ne permettent pas, sans harmonisation supplémentaire, de lire ces parts comme une évolution, ni d'expliquer la variation d'une édition à l'autre.
 
@@ -103,9 +112,18 @@ Une partie des volumes n'a pas de radioactivité déclarée&nbsp;; si l'on suppo
 
 ## Où sont ces déchets aujourd'hui&nbsp;? {#stockage}
 
+<div class="paire">
+<div>
+
 Fin {{< dr-val "an_vol" >}}, {{< dr-val "stocke_fmavc" >}}&nbsp;% du volume des déchets de faible et moyenne activité à vie courte est recensé dans les centres de stockage de l'Andra&nbsp;: dans celui de l'Aube, en service, et dans celui de la Manche, qui ne reçoit plus de déchets depuis 1994 et est en phase de fermeture. Au Cires, dans l'Aube, se trouvent {{< dr-val "stocke_tfa" >}}&nbsp;% des déchets de très faible activité.
 
+</div>
+<div>
+
 Les catégories qui concentrent la radioactivité n'ont pas encore de stockage définitif. Selon l'Andra, des déchets de haute activité et de moyenne activité à vie longue sont «&nbsp;produits et entreposés sur leurs sites de production, en attendant la création du centre de stockage destiné à les accueillir&nbsp;: Cigéo&nbsp;»&nbsp;; le stockage des déchets de faible activité à vie longue est à l'étude.
+
+</div>
+</div>
 
 Cigéo est un centre de stockage en couche géologique profonde prévu à Bure (Meuse). Il a été déclaré d'utilité publique par un décret du 7&nbsp;juillet 2022 (n°&nbsp;2022-993)&nbsp;; son autorisation de création relève d'une autre procédure.
 
@@ -123,9 +141,18 @@ Au 29&nbsp;novembre 2026, aucun décret d'autorisation de création n'avait ét�
 
 ## Ce qui reste hors des bilans {#hors-bilans}
 
+<div class="paire">
+<div>
+
 Certains déchets ne figurent pas dans les bilans de l'Andra. Parmi eux se trouvent les résidus historiques de conversion de l'uranium du site d'Orano à Malvési&nbsp;: l'Andra en publie environ {{< dr-val "malvesi" >}}&nbsp;m³ (installation ECRIN, bassins d'évaporation et de décantation), précise que ces volumes «&nbsp;ne sont pas comptabilisés dans les bilans&nbsp;» et que «&nbsp;la recherche d'une filière sûre de gestion à long terme sur le site de Malvési est en cours&nbsp;».
 
+</div>
+<div>
+
 Restent aussi hors des bilans, notamment, les résidus du traitement des minerais d'uranium des anciens sites miniers et des déchets à radioactivité naturelle élevée&nbsp;: l'Andra les compte en tonnes (des dizaines de millions), et ils ne s'additionnent donc pas à ces mètres cubes. Des stockages historiques, qui relèvent de leurs détenteurs, en sont également absents.
+
+</div>
+</div>
 
 ## Ce que ces données ne disent pas {#limites}
 

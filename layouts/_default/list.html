@@ -1,8 +1,10 @@
 {{ define "main" }}
 {{- $isEn := eq .Lang "en" -}}
-{{- /* « Une grille, deux compositions » (auteur, 17/12/2026) : les dossiers de données des blocs « dette » (questions et
-       prolongements) et « école » de l'index prennent la grille de 1 200 px (assets/scss/_grille-donnees.scss). */ -}}
-{{- $grille := false }}{{ with .Params.ressource }}{{ $grille = in (slice "dette" "ecole") (.bloc | default "") }}{{ end -}}
+{{- /* « Une grille, deux compositions » (auteur, 17/12/2026) : toute page de ressource rangée dans un bloc de l'index
+       prend la grille de 1 200 px (assets/scss/_grille-donnees.scss), sauf les pages littéraires (escales, rubrique
+       « D'une citation à l'autre ») qui gardent leur colonne. Dossiers Dette et École le 17/12, puis toutes les autres
+       ressources le même jour (« finir proprement ce chantier »). */ -}}
+{{- $grille := false }}{{ if not (or .Params.extrait .Params.colonne_lecture) }}{{ with .Params.ressource }}{{ with .bloc }}{{ $grille = not (in (slice "escales" "citation-a-l-autre") .) }}{{ end }}{{ end }}{{ end -}}
 <div class="home-section{{ if .Params.extrait }} page-escale{{ else if .Params.colonne_lecture }} page-lecture{{ end }}{{ if $grille }} grille-donnees{{ end }}">
   {{ if not (in (slice "awp" "serie-awp") .Section) }}
   <header class="page-header">

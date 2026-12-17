@@ -119,9 +119,18 @@ Deux contrôles s'y ajoutent. Session par session, de 2017-2018 à 2025-2026, le
 
 ## Combien de propositions de loi arrivent en séance&nbsp;? {#propositions-en-seance}
 
+<div class="paire">
+<div>
+
 Peu. Dans chacune des trois législatures closes, environ {{< ado-val "Zdix" >}} propositions de loi ordinaires sur dix déposées en premier lieu à l'Assemblée nationale n'avaient pas été examinées en séance à la fin de la législature, d'après les données de l'Assemblée&nbsp;: {{< ado-val "Z14" >}} sur {{< ado-val "NZ14" >}} sous la XIVe ({{< ado-val "Zpct14" >}}&nbsp;%), {{< ado-val "Z15" >}} sur {{< ado-val "NZ15" >}} sous la XVe ({{< ado-val "Zpct15" >}}&nbsp;%), {{< ado-val "Z16" >}} sur {{< ado-val "NZ16" >}} sous la XVIe ({{< ado-val "Zpct16" >}}&nbsp;%). La XVIIe, en cours, n'est pas comptée.
 
+</div>
+<div>
+
 L'absence d'examen en séance ne vaut ni rejet ni interdiction, et le contenu d'une telle proposition n'a pas forcément disparu&nbsp;: il peut être repris par un autre texte, ou par un amendement. Ces fractions ne se comparent pas non plus d'une législature à l'autre comme des taux&nbsp;: la XVIe, écourtée par la dissolution, a laissé aux textes moins de la moitié du temps d'examen de la XIVe (durée médiane entre dépôt et fin de législature, calculée sur l'ensemble des propositions de loi déposées à l'Assemblée&nbsp;: {{< ado-val "med16" >}} jours, contre {{< ado-val "med14" >}}).
+
+</div>
+</div>
 
 <details class="repli"><summary>Test de sensibilité&nbsp;: retirer l'écart net entre les dépôts des données de l'Assemblée et ceux de ses bulletins</summary>
 
@@ -141,9 +150,20 @@ Ces nombres comptent les dépôts dans les données ouvertes de l'Assemblée. Se
 
 ## Qui décide de ce qui vient en séance&nbsp;? {#ordre-du-jour}
 
+<div class="paire">
+<div>
+
 Chaque assemblée, d'abord&nbsp;: selon l'article&nbsp;48, «&nbsp;{{< ado-val "cit_art48a" >}}&nbsp;» Le même article réserve au Gouvernement deux semaines de séance sur quatre, pour les textes et les débats dont il demande l'inscription, dans l'ordre qu'il fixe. L'article lui donne aussi, à sa demande, une priorité pour certains textes, dont les projets de budget de l'État et de la sécurité sociale. Et il garantit un jour de séance par mois aux groupes d'opposition et aux groupes minoritaires.
 
-L'ordre du jour est donc partagé, et une priorité d'ordre du jour ne garantit pas l'adoption d'un texte. Une autre règle limite ce que les parlementaires peuvent proposer&nbsp;: leurs propositions et amendements ne sont pas recevables si leur adoption diminue les ressources publiques, ou crée ou aggrave une charge publique (art.&nbsp;40). Selon l'Assemblée nationale, l'article&nbsp;40 interdit de compenser une charge, mais permet de compenser une perte de recettes par une autre recette, le «&nbsp;gage&nbsp;». Au dépôt d'une proposition de loi, le Bureau de l'Assemblée admet toutefois qu'une charge soit compensée&nbsp;; l'article&nbsp;40 peut ensuite être opposé au texte à tout moment de la discussion. Les données de cette page ne disent pas lequel de ces filtres a écarté telle ou telle proposition&nbsp;: elles ne contiennent ni les décisions d'inscription à l'ordre du jour, ni les déclarations d'irrecevabilité.
+L'ordre du jour est donc partagé, et une priorité d'ordre du jour ne garantit pas l'adoption d'un texte.
+
+</div>
+<div>
+
+Une autre règle limite ce que les parlementaires peuvent proposer&nbsp;: leurs propositions et amendements ne sont pas recevables si leur adoption diminue les ressources publiques, ou crée ou aggrave une charge publique (art.&nbsp;40). Selon l'Assemblée nationale, l'article&nbsp;40 interdit de compenser une charge, mais permet de compenser une perte de recettes par une autre recette, le «&nbsp;gage&nbsp;». Au dépôt d'une proposition de loi, le Bureau de l'Assemblée admet toutefois qu'une charge soit compensée&nbsp;; l'article&nbsp;40 peut ensuite être opposé au texte à tout moment de la discussion. Les données de cette page ne disent pas lequel de ces filtres a écarté telle ou telle proposition&nbsp;: elles ne contiennent ni les décisions d'inscription à l'ordre du jour, ni les déclarations d'irrecevabilité.
+
+</div>
+</div>
 
 <details class="repli"><summary>La lettre des articles&nbsp;48 et 40</summary>
 
@@ -258,11 +278,20 @@ Cette page dit qui dépose les lois, qui les fait venir en séance, qui a le der
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Assemblée nationale**, données ouvertes des dossiers législatifs des XIVe à XVIIe législatures (version du {{< ado-val "releve" >}})&nbsp;; bulletins statistiques annuels&nbsp;; fiches de synthèse n°&nbsp;64 «&nbsp;La mise en cause de la responsabilité du Gouvernement&nbsp;» et n°&nbsp;52 sur la recevabilité financière des initiatives parlementaires.
+
+</div>
+<div>
 
 **Sénat**, base Dosleg (version du {{< ado-val "releve" >}})&nbsp;; rapport d'information n°&nbsp;802 (2025-2026) sur l'application des lois, p.&nbsp;44.
 
 **Journal officiel**, données de la DILA&nbsp;; **Constitution**, art.&nbsp;11, 24, 39, 40, 44, 45, 46, 47, 47-1, 48, 49, 50, 61 et 89, lus sur Légifrance (API).
+
+</div>
+</div>
 
 Les chiffres, les citations, les contrôles et les figures sont produits par un script unique. Il lit l'origine des lois, les propositions et les engagements dans les données de l'Assemblée nationale, du Sénat et du Journal officiel, et retrouve chaque citation mot pour mot dans son document archivé. Les dépôts comptés par les bulletins statistiques de l'Assemblée, publiés pour la plupart en image, sont transcrits à la main (un bulletin publié en texte a été lu par extraction, puis relu) et servent au test de sensibilité au retrait de l'écart net et au rapport des propositions aux projets&nbsp;; les engagements des bulletins, lus dans leur texte, servent de témoin. Le script s'arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases. **Télécharger les données** (licence CC BY 4.0)&nbsp;: [CSV](/promesses_adopter.csv), en format long&nbsp;; [JSON](/promesses_adopter.json), avec les définitions et le compte rendu des contrôles. Ce jeu est aussi archivé sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer&nbsp;: [doi:10.5281/zenodo.23212664](https://doi.org/10.5281/zenodo.23212664), commun à toutes les versions, qui mène à la plus récente, celle du 12&nbsp;octobre 2026&nbsp;; les corrections apportées depuis n'y figurent pas encore.
 

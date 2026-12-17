@@ -98,9 +98,18 @@ L'article&nbsp;19 pose la règle&nbsp;: «&nbsp;{{< pv-val "cit19" >}}&nbsp;» L
 
 **Sans contreseing ne veut pas dire sans condition.** Le texte peut exiger, avant l'acte, une proposition (pour le référendum), une consultation (pour la dissolution) ou l'acte d'un autre acteur (la démission que présente le Premier ministre). Il peut faire intervenir ensuite les électeurs, le Parlement ou le Conseil constitutionnel, parfois à titre seulement facultatif&nbsp;: une déclaration devant le Congrès, les deux assemblées réunies, peut être suivie d'un débat, sans vote. Il peut aussi reconnaître à d'autres autorités un pouvoir de même nature. Le texte peut enfin limiter l'acte dans le temps, dans son objet ou dans son effet. Ce sont les quatre colonnes du tableau ci-dessus&nbsp;; un même acte peut en remplir plusieurs.
 
+<div class="paire">
+<div>
+
 **Trois niveaux de lecture.** Le tableau et les comptes ne portent que sur le texte de l'article visé par l'article&nbsp;19. Les fiches ci-dessous ajoutent ce que disent d'autres articles, des lois organiques (prévues par la Constitution pour en préciser certaines règles) et trois décisions du Conseil d'État. La section sur la politique de la Nation traite enfin de la pratique. Ces deux derniers niveaux changent la portée d'un acte, jamais le contenu d'une case.
 
+</div>
+<div>
+
 Un exemple. Pour nommer le Premier ministre, l'article&nbsp;8 ne fait intervenir personne d'autre. Mais le Gouvernement nommé relève de l'article&nbsp;20&nbsp;: «&nbsp;{{< pv-val "cit20b" >}}&nbsp;». Si l'Assemblée nationale le censure, le Premier ministre doit remettre la démission du Gouvernement (article&nbsp;50).
+
+</div>
+</div>
 
 ## Quels actes le président signe-t-il sans contreseing&nbsp;? {#sans-contreseing}
 
@@ -128,9 +137,18 @@ Une promesse qui porte sur un impôt passe donc par le Parlement, mais pas toujo
 
 **Plus précisément, le Gouvernement répond devant l'Assemblée nationale.** Une motion de censure ne peut être adoptée qu'à la majorité des membres de l'Assemblée nationale (article&nbsp;49)&nbsp;; si elle l'est, «&nbsp;{{< pv-val "cit50" >}}&nbsp;» (article&nbsp;50). Le Gouvernement ne peut donc se maintenir ni contre une majorité absolue de députés qui vote sa censure, ni lorsque l'Assemblée désapprouve son programme ou une déclaration de politique générale (article&nbsp;50). Le Premier ministre peut aussi présenter sa démission sans avoir été censuré (article&nbsp;8).
 
+<div class="paire">
+<div>
+
 **Quand la majorité de l'Assemblée soutient le président**, le Gouvernement qu'il a nommé conduit la politique sur laquelle le président a été élu&nbsp;: c'est une explication plausible, non démontrée ici, de l'image d'un président qui décide de tout. Ce lien relève de l'exercice politique, que le texte ne décrit pas. Lorsqu'un Premier ministre part à la demande du président, ce qui relève de la même pratique, ses fonctions ne prennent fin, en droit, que sur la démission qu'il présente (article&nbsp;8). Le texte ne rend cette démission obligatoire qu'après un vote de l'Assemblée (article&nbsp;50).
 
+</div>
+<div>
+
 **Quand la majorité de l'Assemblée est opposée au président**, c'est-à-dire en cohabitation, le même texte donne une autre présidence&nbsp;: le Gouvernement, responsable devant cette majorité, détermine et conduit la politique de la Nation, et le président garde les actes dispensés de contreseing, avec leurs conditions. La dissolution lui permet de redemander une majorité aux électeurs&nbsp;; ce sont eux qui la donnent.
+
+</div>
+</div>
 
 **Ne pas être renversé n'est pas avoir une majorité.** Le texte n'exige pas que le Gouvernement dispose d'une majorité qui le soutienne&nbsp;: il tombe si une majorité absolue vote sa censure, ou si, ayant engagé sa responsabilité sur son programme ou sur une déclaration de politique générale, il est désapprouvé par l'Assemblée nationale (articles&nbsp;49 et 50). Le registre des scrutins de l'Assemblée nationale montre comment cette règle a joué. Sous les XIVe et XVe législatures (2012-2022), la plus forte motion de censure a réuni {{< pv-val "cens1415_max" >}}&nbsp;voix, pour {{< pv-val "cens1415_max_req" >}} requises. Sous la XVIe (2022-2024), {{< pv-val "cens16_n" >}}&nbsp;motions ont été mises aux voix et aucune n'a été adoptée, la plus forte à {{< pv-val "cens16_max" >}}&nbsp;voix pour {{< pv-val "cens16_max_req" >}} requises ({{< pv-val "cens16_max_date" >}}). Sous la XVIIe, au {{< pv-val "cens_releve" >}}, une motion a été adoptée le {{< pv-val "cens17_adopt_date" >}}, par {{< pv-val "cens17_adopt_voix" >}}&nbsp;voix pour {{< pv-val "cens17_adopt_req" >}} requises, et une déclaration de politique générale a été désapprouvée le {{< pv-val "dpg_ko_date" >}}, par {{< pv-val "dpg_ko_contre" >}}&nbsp;voix contre {{< pv-val "dpg_ko_pour" >}}&nbsp;: chaque fois, l'article&nbsp;50 obligeait le Premier ministre à remettre la démission du Gouvernement. Les {{< pv-val "cens17_rejet" >}} autres motions sont restées sous la majorité requise, la plus forte à {{< pv-val "cens17_max" >}}&nbsp;voix pour {{< pv-val "cens17_max_req" >}} ({{< pv-val "cens17_max_date" >}}).
 
@@ -183,9 +201,18 @@ Ces questions ne disent pas si une promesse est bonne ou mauvaise&nbsp;: elles d
 
 **Lecture documentaire de la Constitution, sans certification juridique.** Deux choses sont à distinguer. Que chaque citation figure mot pour mot dans le texte en vigueur&nbsp;: un script le vérifie à chaque génération des données, sur la réponse de Légifrance archivée pour chaque texte, et refuse d'écrire sinon. Que chaque citation soit rangée dans la bonne colonne&nbsp;: c'est une lecture, faite case par case par un modèle de langage sous la responsabilité de l'auteur&nbsp;; aucun juriste ne l'a relue à ce jour, et ce classement garde donc un statut exploratoire. Des contre-analyses, réalisées elles aussi par des modèles de langage et arbitrées par écrit, ont fait compléter plusieurs cases (notamment les limites des articles&nbsp;54, 56 et 61) et écrire le critère qui donne le compte par acte. Chaque classement porte sa justification, chaque case vide décisive aussi&nbsp;: ces justifications figurent dans le repli ci-dessous et dans les données.
 
+<div class="paire">
+<div>
+
 **Le critère.** Un acte est retenu quand le texte de sa disposition (pour l'article&nbsp;8, son premier alinéa, seul visé par l'article&nbsp;19) n'exige avant lui ni proposition, ni consultation, ni acte d'un autre acteur, et ne fait intervenir aucun autre acteur pour la suite, même de façon facultative. Les pouvoirs partagés et les autres encadrements écrits n'entrent pas dans le critère. Appliqué acte par acte, il retient {{< pv-val "n_seuls_acte" >}} actes sur {{< pv-val "n_actes" >}}. Le découpage en {{< pv-val "n_actes" >}} actes est celui de la page&nbsp;: un autre, qui compterait à part le message par lequel le président informe la Nation (article&nbsp;16) ou la promulgation de la loi adoptée par référendum (article&nbsp;11), changerait le nombre d'actes.
 
+</div>
+<div>
+
 **Autre acteur pour la suite**&nbsp;: institution, autorité ou corps électoral auquel l'article attribue une intervention distincte, postérieure à l'acte présidentiel, y compris facultative. Les simples modalités matérielles d'exécution de l'acte ne sont pas comptées. Le Conseil constitutionnel saisi d'un traité ou d'une loi statue&nbsp;: c'est une intervention distincte. La lecture du message que le président adresse aux assemblées n'est pas comptée&nbsp;: c'est la manière dont le message leur parvient, non une intervention distincte. Un acte retenu n'est donc pas un acte accompli sans personne&nbsp;; ainsi, la nomination du Premier ministre produit un Gouvernement responsable devant le Parlement.
+
+</div>
+</div>
 
 <details class="repli"><summary>Compté par disposition&nbsp;: pourquoi une version antérieure trouvait un autre nombre</summary>
 

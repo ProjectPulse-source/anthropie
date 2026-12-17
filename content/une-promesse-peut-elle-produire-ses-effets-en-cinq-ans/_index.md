@@ -110,9 +110,18 @@ Aucune signature ne fixe seule ce nombre. Le code de l'éducation (art.&nbsp;L63
 - **Chaque université** arrête ses objectifs pluriannuels d'admission&nbsp;: un nombre d'étudiants à admettre en première année du deuxième cycle. Elle le fait sur avis conforme de l'agence régionale de santé et, depuis le {{< del-val "d631_2025" >}}, des conseils territoriaux de santé&nbsp;: un avis qui la lie.
 - **Chaque université**, encore, vote chaque année ses capacités d'accueil&nbsp;: des places en deuxième et troisième années du premier cycle.
 
+<div class="paire">
+<div>
+
 **Trois nombres à ne pas confondre.** L'objectif national de l'État compte des professionnels à former&nbsp;; la capacité d'accueil votée par l'université compte des places&nbsp;; l'admission, constat et non décision, relevée par l'ONDPS, compte les étudiants entrés sur ces places. Aucun ne compte des médecins diplômés, encore moins des consultations.
 
+</div>
+<div>
+
 Ce partage date du {{< del-val "d631_2020" >}}. Auparavant, les ministres chargés de la santé et de l'enseignement supérieur fixaient eux-mêmes, chaque année, le nombre d'étudiants admis à poursuivre après la première année&nbsp;: c'était le numerus clausus.
+
+</div>
+</div>
 
 <details class="repli"><summary>L'article L631-1 dans le texte, et ses versions depuis 2004</summary>
 
@@ -145,9 +154,18 @@ Ce qui a suivi ce partage, l'ONDPS le mesure. Pour 2021-2025, l'objectif nationa
 
 {{< fig-actions id="admissions" >}}
 
+<div class="paire">
+<div>
+
 **Ne pas décaler mécaniquement ces barres pour en déduire une année d'exercice**&nbsp;: les règles de durée ont changé, les étudiants soignent avant la fin du cursus, et cette série ne suit pas individuellement les étudiants jusqu'à leur exercice.
 
+</div>
+<div>
+
 Les places pourvues du numerus clausus ont été divisées par {{< del-val "rapport_baisse" >}} entre 1972 et {{< del-val "an_min" >}}, puis sont remontées. On comptait {{< del-val "places_1972" >}} places pourvues en 1972, {{< del-val "places_min" >}} en {{< del-val "an_min" >}}. Selon l'ONDPS, les admissions de 2021-2025 dépassent de {{< del-val "hausse_quinquennale" >}}&nbsp;% le numerus clausus total de 2016-2020, passerelles comprises.
+
+</div>
+</div>
 
 Deux ruptures se lisent sur la figure. À partir de 2011 (en partie dès 2010), la série de la DREES ajoute au numerus clausus principal le numerus clausus complémentaire (des places en sus, réservées à des titulaires de diplômes paramédicaux ou de sage-femme ayant exercé), les passerelles et les droits au remords (des entrées par réorientation). En 2021, le numerus clausus disparaît et les nombres viennent de l'ONDPS, qui relève les admissions auprès des universités&nbsp;: ce passage n'est pas un saut d'une même mesure.
 
@@ -155,9 +173,18 @@ Deux ruptures se lisent sur la figure. À partir de 2011 (en partie dès 2010), 
 
 Oui, dès le deuxième cycle&nbsp;: de la première année du deuxième cycle jusqu'à leur nomination comme internes, les étudiants hospitaliers participent à l'activité hospitalière et ambulatoire, et leurs stages à l'hôpital se font sous la responsabilité de médecins (code de la santé publique, art.&nbsp;R6153-46 et R6153-51). L'internat va plus loin&nbsp;: en première année, l'interne fait ses stages à l'hôpital et en ambulatoire, «&nbsp;{{< del-val "cit_instr_sup" >}}&nbsp;» (instruction interministérielle du 21&nbsp;mai 2026)&nbsp;; en troisième année, il fait déjà un stage ambulatoire en soins primaires en autonomie supervisée (même instruction).
 
+<div class="paire">
+<div>
+
 La dernière année de médecine générale franchit un pas de plus. «&nbsp;{{< del-val "cit_supervision" >}}&nbsp;», en pratique ambulatoire auprès de médecins généralistes, et en priorité dans les zones où l'offre de soins est insuffisante ou l'accès aux soins difficile (code de l'éducation, art.&nbsp;L632-2)&nbsp;; un stage hors de la pratique ambulatoire, à l'hôpital ou ailleurs, n'y est possible qu'à titre exceptionnel.
 
+</div>
+<div>
+
 Pendant cette dernière année, l'interne de médecine générale exerce comme docteur junior. «&nbsp;{{< del-val "cit_dj1" >}}&nbsp;» Un praticien peut être appelé à tout moment, et le docteur junior exerce par délégation et sous la responsabilité du praticien dont il relève&nbsp;: seul pour l'acte, donc, mais jamais sans recours. Les textes organisent ces soins&nbsp;; ils n'en mesurent pas la part dans l'ensemble des soins. Une participation encadrée ne prouve pas, à elle seule, un gain net de capacité de soins, ni une amélioration de l'accès aux soins.
+
+</div>
+</div>
 
 <details class="repli"><summary>Les textes de l'internat et du docteur junior, cités mot pour mot</summary>
 
@@ -180,9 +207,18 @@ La quatrième année de médecine générale permet d'y répondre en dates exact
 
 ## Quand les patients verront-ils la différence&nbsp;? {#limites}
 
+<div class="paire">
+<div>
+
 Aucune série de cette page ne le dit. Le service statistique du ministère de la Santé (DREES) écrivait en 2021, à propos des capacités de formation, que «&nbsp;{{< del-val "cit_dd76_objet" >}}&nbsp;»&nbsp;: «&nbsp;{{< del-val "cit_dd76" >}}&nbsp;» (*Les Dossiers de la DREES* n°&nbsp;76). Ce délai porte sur l'effectif des médecins, la «&nbsp;situation démographique&nbsp;», non sur les soins&nbsp;: il ne contredit donc pas ce qui a été dit des soins donnés par les internes.
 
+</div>
+<div>
+
 Le nombre de médecins en activité dépend aussi des départs, des choix de spécialité, et des médecins diplômés à l'étranger, dont on compte l'effectif présent, non un flux d'arrivées&nbsp;: au 1er&nbsp;janvier 2026, selon la DREES, {{< del-val "etr_p26" >}}&nbsp;% des médecins actifs avaient obtenu leur diplôme à l'étranger, contre {{< del-val "etr_p12" >}}&nbsp;% en 2012. Soit {{< del-val "etr_26" >}} médecins sur {{< del-val "tot_26" >}}. Le lieu du diplôme ne dit pas la nationalité, et ce chiffre ne mesure aucune compensation des capacités de formation françaises. Le nombre de médecins qu'un patient trouve près de chez lui dépend en outre des lieux d'installation.
+
+</div>
+</div>
 
 {{< figure-svg fichier="delais-generalistes" alt="Deux courbes en indice, base 100 au 1er janvier 2012 : celle de l'ensemble des médecins actifs monte jusqu'en 2026 ; celle des généralistes actifs reste proche de son niveau de départ et finit un peu en dessous ; l'année 2024, reconstituée par la DREES, est marquée d'un cercle vide sur les deux courbes. Les valeurs sont dans le texte qui suit." >}}Médecins actifs inscrits au répertoire partagé des professionnels de santé (RPPS), ensemble et médecine générale, au 1er&nbsp;janvier de chaque année, en indice 100 en 2012 (DREES, publication du 2&nbsp;juillet 2026). Un effectif présent, non un flux.{{< /figure-svg >}}
 
@@ -235,9 +271,18 @@ Cette page mesure une horloge&nbsp;: le temps qu'il faut pour former un médecin
 
 **DREES**, *Quelle démographie récente et à venir pour les professions médicales et pharmaceutique&nbsp;?*, Les Dossiers de la DREES n°&nbsp;76, mars 2021, graphique&nbsp;8 (source ONDPS)&nbsp;; démographie des professionnels de santé, RPPS, publication du 2&nbsp;juillet 2026.
 
+<div class="paire">
+<div>
+
 **Arrêtés fixant le nombre d'étudiants de troisième cycle des études de médecine susceptibles d'être affectés, par spécialité et par subdivision territoriale**, extraits du *Journal officiel* électronique authentifié (Légifrance)&nbsp;: arrêtés du 31&nbsp;juillet 2023 (modifié les 23&nbsp;août et 14&nbsp;septembre 2023) pour l'année universitaire 2023-2024, du 7&nbsp;juillet 2024 pour 2024-2025, du 30&nbsp;juillet 2025 pour 2025-2026 et du 4&nbsp;août 2026 pour 2026-2027, annexes&nbsp;I et II.
 
+</div>
+<div>
+
 **Cour des comptes**, *Le troisième cycle des études de médecine*, communication à la commission des affaires sociales du Sénat, 2026, p.&nbsp;62 (tableau n°&nbsp;7) et 65 (tableau n°&nbsp;10)&nbsp;; *L'accès aux études de santé. Quatre ans après la réforme, une simplification indispensable*, communication à la commission des affaires sociales du Sénat, décembre 2024.
+
+</div>
+</div>
 
 **ONDPS**, note de bilan des objectifs nationaux pluriannuels 2021-2025, formation de médecins, sages-femmes, chirurgiens-dentistes et pharmaciens, 19&nbsp;décembre 2025.
 

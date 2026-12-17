@@ -68,9 +68,18 @@ reperes:  # three key results under the standfirst, from 600 px wide (partials/r
 
 In May 2026, according to RTE, France's transmission system operator, data centres had reserved nearly {{< dtc-val "res_mai2026" >}} gigawatts (GW) of connection capacity on its grid, for about {{< dtc-val "projets_2026" >}} projects. At end-2024, some forty projects totalled about {{< dtc-val "res_fin2024" >}} GW: in less than a year and a half, reserved capacity more than tripled. At end-November 2025, of the roughly {{< dtc-val "tot_nov2025" >}} GW of grid access rights (that is, reserved connection capacity) granted by RTE to large projects, data centres held {{< dtc-val "res_nov2025" >}} GW, ahead of hydrogen ({{< dtc-val "tot_h2" >}} GW) and industry ({{< dtc-val "tot_ind" >}} GW).
 
+<div class="paire">
+<div>
+
 Consumption, by contrast, is measured in terawatt-hours (TWh). Dedicated-site data centres connected to RTE's transmission grid consumed {{< dtc-val "rpt_2024" >}} TWh in 2024 and nearly {{< dtc-val "rpt_2025" >}} TWh in 2025; those on the distribution grid run by Enedis, {{< dtc-val "enedis_2024" >}} TWh in 2024. RTE estimates the consumption of all dedicated sites at {{< dtc-val "sd_bas" >}} to {{< dtc-val "sd_haut" >}} TWh in 2024, and at {{< dtc-val "int_bas" >}} to {{< dtc-val "int_haut" >}} TWh including the in-house data centres of companies and public bodies.
 
+</div>
+<div>
+
 The statistical service of the French ministry for the ecological transition (SDES), which counts the centres itself but takes their consumption figures primarily from the Enedis and RTE databases, reaches the same order of magnitude: {{< dtc-val "sdes_n" >}} centres using more than 1 GWh a year consumed nearly {{< dtc-val "sdes_twh" >}} TWh in 2024, and the total for all centres is estimated at {{< dtc-val "sdes_bas" >}} to {{< dtc-val "sdes_haut" >}} TWh. The two estimates do not cover exactly the same scope: they cross-check each other without being interchangeable.
+
+</div>
+</div>
 
 **Reserved capacity is not consumption.** A reservation guarantees access to the grid, under the terms of its contract and the connection rules; it guarantees neither that the site will be built, nor when it will be commissioned, nor at what power it will run. The chart places the two quantities one above the other, each on its own scale, without calculating any ratio between them.
 
@@ -97,9 +106,18 @@ From reservation to consumption, each step carries its own uncertainty: the proj
 
 The reservation figure lends itself to two readings. The first reads it as consumption that is announced, and imminent. The second reads it as an option on the grid, part of which will materialise slowly and part never, in proportions no one knows: this is the reading of RTE, which grants these reservations and warns that not all connection requests will materialise. This reading is not neutral, however: RTE uses it to argue for reforming the connection queue.
 
+<div class="paire">
+<div>
+
 The reservations themselves settle one point between the two readings: timing. On {{< dtc-val "date_fig23" >}}, of the capacity reserved by data centres (read off an RTE chart, to within 0.1 GW), {{< dtc-val "st_travaux" >}} GW was under construction, {{< dtc-val "st_2529" >}} GW signed for commissioning between 2025 and 2029, {{< dtc-val "st_2030" >}} GW for commissioning from 2030 and {{< dtc-val "st_suspendu" >}} GW suspended.
 
+</div>
+<div>
+
 More than half of the reserved capacity therefore targeted 2030 or later. And since 2023, reservations totalling about {{< dtc-val "st_abandon" >}} GW had been abandoned, against {{< dtc-val "st_raccorde" >}} GW of projects actually connected. According to RTE's web page updated on {{< dtc-val "date_web" >}}, the {{< dtc-val "sites_rte" >}} data centres directly connected to its grid, whatever their connection date, total {{< dtc-val "rac_mw" >}} megawatts.
+
+</div>
+</div>
 
 Three mechanisms, found in RTE's Bilan prévisionnel and on its web page, separate reservation from consumption.
 
@@ -115,17 +133,46 @@ Three mechanisms, found in RTE's Bilan prévisionnel and on its web page, separa
 
 ## What RTE projects {#pathways}
 
+<div class="paire">
+<div>
+
 In its Bilan prévisionnel 2025-2035, RTE adopts two pathways for the consumption of dedicated-site data centres: {{< dtc-val "l2030" >}} to {{< dtc-val "r2030" >}} TWh in 2030, {{< dtc-val "l2035" >}} to {{< dtc-val "r2035" >}} TWh in 2035. The higher one assumes that about {{< dtc-val "concret_r" >}}% of the projects that requested a transmission-grid connection for commissioning before 2030 materialise ({{< dtc-val "concret_r_gw" >}} GW), and that these sites use on average {{< dtc-val "util_2030" >}}% of their connection capacity by then; the lower one, a materialisation rate of about {{< dtc-val "concret_l" >}}%. These are assumptions, not measurements.
+
+</div>
+<div>
 
 RTE itself gives the order of magnitude of what these assumptions set aside: if all the roughly {{< dtc-val "tot_nov2025" >}} GW reserved by large projects (data centres, hydrogen and industry together) ran at full power all year, consumption would theoretically reach about {{< dtc-val "theo_twh" >}} TWh, “a level out of all proportion” to its assumptions.
 
-RTE's publications do not all give the same figures. The RTE web page “Les data centers en chiffres clés”, updated on {{< dtc-val "date_web" >}}, attributes to the same Bilan prévisionnel a consumption of {{< dtc-val "w30_bas" >}} to {{< dtc-val "w30_haut" >}} TWh in 2030 and {{< dtc-val "w35_bas" >}} to {{< dtc-val "w35_haut" >}} TWh in 2035 “in a rapid decarbonisation pathway”. Elsewhere, without referring to the Bilan prévisionnel, it puts the current consumption of data centres at about {{< dtc-val "web_conso" >}} TWh. The published document gives {{< dtc-val "r2030" >}} TWh in 2030 and {{< dtc-val "r2035" >}} TWh in 2035 for that pathway; for 2024, it gives {{< dtc-val "sd_bas" >}} to {{< dtc-val "sd_haut" >}} TWh for dedicated sites, and {{< dtc-val "int_bas" >}} to {{< dtc-val "int_haut" >}} TWh when in-house data centres are added. The web page does not say whether its {{< dtc-val "web_conso" >}} TWh covers dedicated sites only or in-house data centres as well, and does not explain the gap between its pathway figures and those of the published document. This page, by contrast, follows the published document.
+</div>
+</div>
+
+<div class="paire">
+<div>
+
+RTE's publications do not all give the same figures. The RTE web page “Les data centers en chiffres clés”, updated on {{< dtc-val "date_web" >}}, attributes to the same Bilan prévisionnel a consumption of {{< dtc-val "w30_bas" >}} to {{< dtc-val "w30_haut" >}} TWh in 2030 and {{< dtc-val "w35_bas" >}} to {{< dtc-val "w35_haut" >}} TWh in 2035 “in a rapid decarbonisation pathway”. Elsewhere, without referring to the Bilan prévisionnel, it puts the current consumption of data centres at about {{< dtc-val "web_conso" >}} TWh.
+
+</div>
+<div>
+
+The published document gives {{< dtc-val "r2030" >}} TWh in 2030 and {{< dtc-val "r2035" >}} TWh in 2035 for that pathway; for 2024, it gives {{< dtc-val "sd_bas" >}} to {{< dtc-val "sd_haut" >}} TWh for dedicated sites, and {{< dtc-val "int_bas" >}} to {{< dtc-val "int_haut" >}} TWh when in-house data centres are added. The web page does not say whether its {{< dtc-val "web_conso" >}} TWh covers dedicated sites only or in-house data centres as well, and does not explain the gap between its pathway figures and those of the published document. This page, by contrast, follows the published document.
+
+</div>
+</div>
 
 ## Does a reservation already commit the public? {#commitment}
 
+<div class="paire">
+<div>
+
 Not irreversibly yet. At the holder's request, typically when the project runs into difficulty obtaining its regulatory permits, a reservation can be suspended for one year, renewable once: the capacity remains guaranteed, but, according to RTE, the financial and timing conditions no longer apply and may be revised if the project is relaunched. A reservation can also be abandoned: this happened to about {{< dtc-val "st_abandon" >}} GW of data-centre reservations between 2023 and {{< dtc-val "date_fig23" >}}.
 
+</div>
+<div>
+
 What could commit the public for the long term lies elsewhere: in the grid infrastructure built to host these sites, and in how it is financed. This page measures neither. RTE itself calls the current reservation system “not very binding” for project developers: operating on a “first come, first served” basis, it can, in some areas, delay or block the connection of other projects; RTE has announced a reform based instead on “first ready, first served”.
+
+</div>
+</div>
 
 ## What these data do not say {#limits}
 

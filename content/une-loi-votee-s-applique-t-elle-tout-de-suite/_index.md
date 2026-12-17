@@ -169,9 +169,18 @@ Le Gouvernement s'est fixé un délai&nbsp;: lorsque la loi ne prévoit pas une 
 
 Sur les {{< app-val "e4_den" >}} mesures que ces lois appelaient, appliquées ou encore en attente au {{< app-val "releve" >}}, {{< app-val "e4_d6" >}} ont paru dans les six mois, soit {{< app-val "e4_pct6" >}}&nbsp;: environ une sur trois. Dans {{< app-val "e4_sous_moitie" >}} sessions sur {{< app-val "e4_nsessions" >}}, moins de la moitié ont paru dans ce délai&nbsp;; seule exception, {{< app-val "e4_exc_session" >}} ({{< app-val "e4_exc_pct" >}}). Un an après la loi, {{< app-val "e4_pct12" >}} avaient paru&nbsp;; deux ans après, {{< app-val "e4_pct24" >}}. La moitié des mesures prises ont attendu plus de {{< app-val "e4_med_mois" >}}&nbsp;mois ({{< app-val "e4_med_j" >}}&nbsp;jours en médiane, sur les {{< app-val "e4_n_delais" >}} mesures prises dont le délai est publié).
 
+<div class="paire">
+<div>
+
 **Ce que ce délai compte, et ce qu'il ne compte pas.** C'est le délai que publie le producteur, de la loi au référencement de l'acte dans l'échéancier, qui suit d'environ une semaine la publication de l'acte. Les mesures à entrée en vigueur différée, que la circulaire excepte, ne sont pas mises à part&nbsp;: {{< app-val "differ_A" >}} des {{< app-val "A" >}} mesures encore en attente portent cette mention et comptent comme non parues. Ces deux conventions, compter les mesures différées et arrêter le délai au référencement de l'acte, tirent la part vers le bas au regard de la règle que se fixe le Gouvernement&nbsp;; cette part n'est pas pour autant le taux de respect de la règle. Les mesures retirées de l'échéancier ou devenues «&nbsp;sans objet&nbsp;» en cours de route sortent du compte, dans un sens que le baromètre ne permet pas de connaître. Les sessions récentes ont moins de recul&nbsp;: une mesure de 2024-2025 qui paraîtra plus tard n'est pas encore comptée, et le délai médian n'y porte que sur les mesures déjà parues. Si l'on compte six mois et une semaine, pour tenir compte du délai de référencement, la part des mesures parues dans ce délai passe à {{< app-val "e4_pct6_189" >}}.
 
+</div>
+<div>
+
 **Le Sénat publie un autre délai, plus court.** Il donne, pour chaque session, un délai moyen de publication des mesures, de {{< app-val "sen_delai_1718" >}} pour 2017-2018 à {{< app-val "sen_delai_2324" >}} pour 2023-2024&nbsp;; pour 2024-2025, «&nbsp;{{< app-val "cit_delai_2425" >}}&nbsp;». Calculée de même, la moyenne du baromètre est plus longue&nbsp;: {{< app-val "e4_moy_1718" >}}&nbsp;jours pour 2017-2018, {{< app-val "e4_moy_2425" >}}&nbsp;jours pour 2024-2025. Le Sénat arrête ses comptes au 31&nbsp;mars qui suit la session, quand le baromètre compte les mesures prises jusqu'au relevé, parfois des années plus tard&nbsp;: les mesures les plus tardives n'entrent que dans le second compte, ce qui allonge les délais du baromètre. Le Sénat compte aussi les arrêtés, que le Gouvernement ne suit que depuis 2024&nbsp;: les deux délais ne mesurent pas la même chose et ne se contredisent pas.
+
+</div>
+</div>
 
 **La session 2025-2026 n'entre pas dans ces comptes.** Close le 30&nbsp;septembre 2026, elle compte {{< app-val "s2526_N" >}} lois hors conventions&nbsp;; au {{< app-val "releve" >}}, {{< app-val "s2526_att" >}} attendaient encore au moins une mesure, et {{< app-val "s2526_mes_att" >}} des {{< app-val "s2526_mes" >}} mesures de la session étaient en attente. Parmi les lois de la session, {{< app-val "s2526_moins6" >}} avaient moins de six mois&nbsp;: leur délai n'est pas encore mesurable.
 
@@ -229,9 +238,20 @@ Une mesure prévue n'est pas toujours due. En 2011, à propos d'un arrêté pré
 
 Parce que leurs conventions de calcul ont différé et diffèrent encore en partie, et que le Sénat et le Gouvernement n'apprécient pas toujours de la même façon si une loi est effectivement appliquée. L'écart a une histoire.
 
+<div class="paire">
+<div>
+
 **En 2012-2013, des taux qui coïncident.** Le Sénat écrit que, «&nbsp;{{< app-val "cit_1213" >}}&nbsp;». Cette coïncidence suivait un ajustement&nbsp;: le même rapport donne un «&nbsp;{{< app-val "cit_1213_brut" >}}&nbsp;», puis précise&nbsp;: «&nbsp;{{< app-val "cit_1213_ajuste" >}}&nbsp;».
 
-**En 2017-2019, un écart et ses raisons.** Pour 2017-2018, une fois les mesures différées écartées, les taux du Sénat et du Gouvernement se rapprochent, {{< app-val "s1718_hd" >}} pour le Sénat et {{< app-val "sgg1718" >}} pour le Gouvernement&nbsp;; les arrêtés, que seul le Sénat comptait, restent une différence de champ. Pour 2018-2019, le Sénat publie {{< app-val "senat_1819" >}} et rapporte que le Gouvernement parvient à {{< app-val "sgg_1819" >}}. En 2020, il donnait lui-même deux raisons techniques à l'écart, les arrêtés et les mesures différées, et un troisième motif, d'ordre politique, notamment quand il jugeait qu'un décret pris ne respectait pas la volonté du législateur&nbsp;: la mesure attendue comptait alors pour lui comme non prise. Un taux peut ainsi intégrer une appréciation, et non seulement un comptage. Le Sénat signalait aussi les mesures éventuelles&nbsp;: «&nbsp;{{< app-val "cit_eventuelles_37" >}}&nbsp;»
+</div>
+<div>
+
+**En 2017-2019, un écart et ses raisons.** Pour 2017-2018, une fois les mesures différées écartées, les taux du Sénat et du Gouvernement se rapprochent, {{< app-val "s1718_hd" >}} pour le Sénat et {{< app-val "sgg1718" >}} pour le Gouvernement&nbsp;; les arrêtés, que seul le Sénat comptait, restent une différence de champ. Pour 2018-2019, le Sénat publie {{< app-val "senat_1819" >}} et rapporte que le Gouvernement parvient à {{< app-val "sgg_1819" >}}. En 2020, il donnait lui-même deux raisons techniques à l'écart, les arrêtés et les mesures différées, et un troisième motif, d'ordre politique, notamment quand il jugeait qu'un décret pris ne respectait pas la volonté du législateur&nbsp;: la mesure attendue comptait alors pour lui comme non prise. Un taux peut ainsi intégrer une appréciation, et non seulement un comptage.
+
+</div>
+</div>
+
+Le Sénat signalait aussi les mesures éventuelles&nbsp;: «&nbsp;{{< app-val "cit_eventuelles_37" >}}&nbsp;»
 
 <details class="repli"><summary>Ce qu’écrivaient le Sénat et le Gouvernement en 2019 et 2020, mot pour mot</summary>
 
@@ -308,15 +328,33 @@ Cette page compte ce qu'une loi attend encore après son vote. Le livre suit neu
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Baromètre de l'application des lois**, Assemblée nationale et LexImpact, à partir des échéanciers que tient le Secrétariat général du Gouvernement et que publie la DILA&nbsp;: fichiers des lois et des mesures, version du {{< app-val "releve" >}}.
+
+</div>
+<div>
 
 **Sénat**, rapports annuels sur l'application des lois de 2012 à 2026, synthèses et communiqués de 2003 à 2011&nbsp;; le document et la page de chaque valeur et de chaque citation sont donnés dans le jeu de données.
 
+</div>
+</div>
+
 **Secrétariat général du Gouvernement**, bilan semestriel de l'application des lois au 30&nbsp;juin 2026, lu sur Légifrance par navigateur le 5&nbsp;novembre 2026.
+
+<div class="paire">
+<div>
 
 **Conseil d'État**, décisions du 27&nbsp;juillet 2005 (n°&nbsp;261694), du 29&nbsp;juin 2011 (n°&nbsp;343188), du 21&nbsp;janvier 2021 (n°&nbsp;429956), du 27&nbsp;mai 2021 (n°&nbsp;441660) et du 27&nbsp;septembre 2023 (n°&nbsp;471646), lues sur ArianeWeb.
 
+</div>
+<div>
+
 **Constitution**, art.&nbsp;10, 13, 21, 22 et 61, et **code civil**, art.&nbsp;1er, lus sur Légifrance (API).
+
+</div>
+</div>
 
 Les chiffres des comptes, des séries et des tableaux, les citations, les contrôles et les figures sont produits par un script unique, qui s'arrête si une donnée ne remplit plus les conditions dont dépendent les principales phrases. Chaque citation est vérifiée mot pour mot dans le document archivé dont elle est tirée&nbsp;: pages des rapports du Sénat, articles de la Constitution et du code civil, décisions du Conseil d'État&nbsp;; pour le bilan du Secrétariat général du Gouvernement, que Légifrance refuse aux scripts, dans un relevé de la page lue par navigateur, dont l'empreinte numérique (un code qui change si un seul caractère du texte change) est celle que le navigateur a calculée. Les comptes de lois et de mesures sont recalculés à partir des fichiers du baromètre&nbsp;; les taux du Sénat, transcrits dans le script, sont relus dans les pages archivées de ses rapports&nbsp;; le tri des observations «&nbsp;sans objet&nbsp;» suit des règles écrites dans le script. **Télécharger les données** (licence CC BY 4.0)&nbsp;: [CSV](/promesses_appliquer.csv), en format long&nbsp;; [JSON](/promesses_appliquer.json), avec les définitions, les règles du tri et le compte rendu des contrôles. La version du 12&nbsp;octobre 2026 de ce jeu de données est archivée sur Zenodo, avec les six autres de la même série et leur note de méthode, sous un identifiant permanent à citer&nbsp;: [doi:10.5281/zenodo.23307900](https://doi.org/10.5281/zenodo.23307900) (toutes versions&nbsp;: [doi:10.5281/zenodo.23212664](https://doi.org/10.5281/zenodo.23212664))&nbsp;; elle porte le bilan du Gouvernement au 31&nbsp;décembre 2025, et les ajouts et corrections faits depuis (bilan au 30&nbsp;juin 2026, répartition par commission, astreinte) n'y figurent pas encore.
 

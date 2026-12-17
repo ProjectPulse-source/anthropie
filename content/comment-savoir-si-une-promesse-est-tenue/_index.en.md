@@ -209,9 +209,18 @@ The label of the registrant series "{{< mes-val "cit_asp_2021" >}}". The decisio
 
 On the ILO measure, Insee quantifies the share of the groups targeted by the law in the rise in unemployment, as far as the survey can identify them (people living in a household where someone receives the RSA, young people aged 15 to 29 registered with France Travail): "{{< mes-val "cit_ir270" >}}" (*Informations rapides* No. 270, 10 November 2026). Insee attaches two caveats to this figure: "{{< mes-val "cit_ir270_prudence" >}}", and "{{< mes-val "cit_ir270_reserve" >}}". Three months earlier, it wrote that "{{< mes-val "cit_ir192" >}}" (No. 192, 7 August 2026). These figures cover France including Mayotte, whereas the cross-tabulation and the Dares series exclude Mayotte.
 
+<div class="paire">
+<div>
+
 **An accounting contribution is neither an effect of the law nor proof that there was no effect.** It says what share of the rise is found among these groups; it does not say what caused it, nor what unemployment would have been without the law.
 
+</div>
+<div>
+
 In its review of 2025, Insee devotes a box to the law, headed "{{< mes-val "cit_ve_titre" >}}". The heading speaks of effects; the figures presented are accounting contributions and changes in rates, not effects estimated against a scenario without the law.
+
+</div>
+</div>
 
 <details class="repli"><summary>What the Insee box says</summary>
 
@@ -267,9 +276,18 @@ This page shows that a promise cannot be judged without choosing its indicator a
 
 **Labour Code**, art. L5411-2 (renewal of registration on the list of jobseekers), version in force since 1 January 2025, read on Légifrance (API) on 6 November 2026, and versions in force from 2019 to 2024, read on 17 November 2026 (in French).
 
+<div class="paire">
+<div>
+
 **Insee**, *Emploi, chômage, revenus du travail* [Employment, unemployment, labour income], Insee Références, 2026 edition (published 2 July 2026): dossier 1, figures 1, 2 and 8, definitions, boxes and sources (Dares-Insee-France Travail matching of the Historical Statistical File and the Labour Force Survey); overview, box 5. *Informations rapides* No. 192, 7 August 2026, and No. 270, 10 November 2026 (in French).
 
+</div>
+<div>
+
 **Dares and France Travail**, registrants at France Travail, quarterly stock, France, seasonally and working-day adjusted data, and the dataset's metadata (updated 28 October 2026): procedural changes of 2022 and 2025, categories F and G, series excluding RSA recipients and young people in programmes. October-November 2024 updating form: warning of the fourth-quarter 2024 quarterly publication (regional labour directorate of Normandy, source France Travail-Dares) (in French).
+
+</div>
+</div>
 
 **Autorité de la statistique publique** (French Official Statistics Authority), decision of 14 November 2024 on labour market statistics. **Law** No. 2023-1196 of 18 December 2023 on full employment. **Unédic**, "Comprendre le chômage au sens du BIT" (in French), 4 September 2026. **Autorité de la statistique publique**, decision of 2 July 2026 on labour market statistics. **Dares**, *Dares Indicateurs* No. 47, October 2026. **Conseil national de l'information statistique**, report No. 108, June 2008.
 

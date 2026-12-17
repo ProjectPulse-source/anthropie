@@ -961,6 +961,26 @@ complète fonctionne sans attendre le prochain push naturel ou le 1er du mois.
 
 ## 0. Log chronologique
 
+### 2026-12-17 (suite) — Mise en page des ressources terminée : grille sur toutes les ressources, figures sur tablette
+
+- Consigne de l'auteur : « corrige le défaut tablette des figures et fais ce qu'il faut faire pour finir proprement ce
+  chantier ». Grille `grille-donnees` étendue à toute page de ressource rangée dans un bloc (Promesses, Chiffres et règles,
+  notions, Idées et méthode, Intelligence artificielle, Pour enseigner), sauf les pages littéraires (escales, rubrique) ;
+  paires composées dans les dossiers Promesses et Chiffres et règles (FR et EN) ; pages de texte en pleine largeur.
+- Tablette (601 à 899 px) : version téléphone des figures à 366 px (`--figure-tel-max`) au lieu de 460 : textes à
+  16,5 px au lieu de 20,7, cascade de la page Dette à 784 px de haut au lieu de 986. Bascule vers la version détaillée
+  inchangée à 900 px (786 px requis, 32 de moins dans un repli).
+- Motifs du fond masqués dans la zone du bloc de 1 200 px, comme dans la maquette de référence de l'auteur.
+- Paires : 79 en français, 50 en anglais sur l'ensemble des pages (compositions Promesses et Chiffres et règles par deux
+  agents Fable 5.2, relues ; 2 retirées sur le sens, les autres retirées au-delà de 2,7 lignes d'écart mesurées).
+  Outils rangés dans `scripts/` : `grille_paires.py`, `grille_transposer_en.py`, `grille_recette.py`.
+- Défauts antérieurs trouvés par la recette et corrigés à la racine : trois DOI de la page Intelligence artificielle
+  sortaient de l'écran à 320 px (`overflow-wrap: break-word` sur le texte des pages) ; la source anglaise de l'en-tête du
+  budget communal débordait à 601 px (troncature avec points de suspension à toutes largeurs, et non plus sous 600 px).
+- Recette finale : 80 pages × 13 formats (1 040 mesures) ; aucun débordement après correction, aucun plafond, textes des
+  figures de 12,1 à 16,5 px, paires à 2,7 lignes d'écart au plus, 76 caractères par ligne en médiane dans les paires ;
+  check-all --ci, liens, dates, balisage visible : 0.
+
 ### 2026-12-17 — « Une grille, deux compositions » : dossiers Dette (questions et prolongements, FR et EN) et École
 
 - Règle de l'auteur (pièce `ENTRANTE_2026-12-17_regle_cc_0a406aef.pdf`, maquette `…dette_pleine_largeur_ded15b53.html`),

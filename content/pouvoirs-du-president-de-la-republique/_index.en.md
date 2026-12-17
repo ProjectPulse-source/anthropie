@@ -104,9 +104,18 @@ Article 19 sets the rule: "{{< pv-val "cit19" >}}" The exceptions are therefore 
 
 **Without countersignature does not mean without condition.** The text may require, before the act, a recommendation (for the referendum), a consultation (for dissolution) or an act of another actor (the resignation the Prime Minister tenders). It may bring in afterwards the voters, Parliament or the Constitutional Council, sometimes merely as a possibility: a statement before Congress, both Houses sitting together, may be followed by a debate, without a vote. It may also confer a power of the same kind on other authorities. Finally, the text may limit the act in time, in subject or in effect. These are the four columns of the table above; a single act may fill several.
 
+<div class="paire">
+<div>
+
 **Three levels of reading.** The table and the counts read only the text of the article referred to in article 19. The entries below add what other articles, Institutional Acts (provided for by the Constitution to specify some of its rules) and three decisions of the Conseil d'État say. The section on the policy of the Nation then deals with practice. These last two levels change the scope of an act, never the content of a cell.
 
+</div>
+<div>
+
 An example. To appoint the Prime Minister, article 8 brings in no one else. But the Government appointed falls under article 20: "{{< pv-val "cit20b" >}}". If the National Assembly censures it, the Prime Minister must tender the resignation of the Government (article 50).
+
+</div>
+</div>
 
 ## Which acts does the president sign without countersignature? {#sans-contreseing}
 
@@ -189,9 +198,18 @@ These questions do not say whether a promise is good or bad: they say what its f
 
 **A documentary reading of the French Constitution, without legal certification.** Two things must be told apart. That each quotation appears word for word in the text in force: a script checks it at each generation of the data, against the archived Légifrance response for each text (and the English quotations against the translation published by the Conseil constitutionnel), and refuses to write otherwise. That each quotation sits in the right column: this is a classification, carried out cell by cell by a language model under the author's responsibility; no lawyer has reviewed it to date, so the classification remains exploratory. Counter-analyses, also carried out by language models and arbitrated in writing, led to several cells being completed (notably the limits in articles 54, 56 and 61) and to writing down the criterion that gives the count by act. Each classification carries its reason, as does each decisive empty cell: these reasons are in the dataset, in French.
 
+<div class="paire">
+<div>
+
 **The criterion.** An act is retained when the text of its provision (for article 8, its first paragraph, the only one article 19 refers to) requires before it no recommendation, no consultation and no act of another actor, and brings in no other actor afterwards, even optionally. Shared powers and other written limits are not part of the criterion. Applied act by act, it retains {{< pv-val "n_seuls_acte" >}} acts out of {{< pv-val "n_actes" >}}. The division into {{< pv-val "n_actes" >}} acts is the page's own: another, counting separately the message by which the president informs the Nation (article 16) or the promulgation of a statute adopted by referendum (article 11), would change the number of acts.
 
+</div>
+<div>
+
 **Another actor afterwards**: an institution, authority or electorate to which the article assigns a distinct intervention, after the president's act, including an optional one. Mere practical arrangements for carrying out the act are not counted. The Constitutional Council, when a treaty or a statute is referred to it, rules: that is a distinct intervention. The reading aloud of the message the president addresses to the Houses is not counted: it is the way the message reaches them, not a distinct intervention. A retained act is therefore not an act in which no one else takes part; thus, appointing the Prime Minister produces a Government accountable to Parliament.
+
+</div>
+</div>
 
 <details class="repli"><summary>Counted by provision: why an earlier version found a different number</summary>
 

@@ -90,17 +90,37 @@ But being above or below the threshold is not the whole story. Above the thresho
 
 ## What the comparison can — and cannot — tell us {#test}
 
+<div class="paire">
+<div>
+
 Being above the poverty threshold does not guarantee being able to absorb an unexpected expense. Among people above that threshold in France in {{< imp-val "annee" >}}, {{< imp-val "ps_dessus" >}}% of those in a household of one adult with one or more children could not, according to their household, face an expense of €{{< imp-val "montant_question" >}}, against {{< imp-val "c1_dessus" >}}% of those in two-adult households with one child. The gap is {{< imp-val "ecart_enf" >}}.
 
-It describes two groups: it does not measure what would happen to a person if their household went from two adults to one. These groups may also differ in their exact income above the threshold, the number and age of children, employment, committed expenses and the benefits they receive. The data published here cannot tell these explanations apart. Above the threshold, the series allows other comparisons:
+</div>
+<div>
+
+It describes two groups: it does not measure what would happen to a person if their household went from two adults to one. These groups may also differ in their exact income above the threshold, the number and age of children, employment, committed expenses and the benefits they receive. The data published here cannot tell these explanations apart.
+
+</div>
+</div>
+
+Above the threshold, the series allows other comparisons:
 
 - **With children**, the gap between households of one adult with one or more children and two-adult households with one child has stayed between {{< imp-val "plage_enf_bas" >}} and {{< imp-val "plage_enf_haut" >}} points every year since {{< imp-val "debut" >}}.
 - **Without children**, the gap between one- and two-adult households is only {{< imp-val "ecart_sans" >}} in {{< imp-val "annee" >}} (between {{< imp-val "plage_sans_bas" >}} and {{< imp-val "plage_sans_haut" >}} points each year over the same period).
 - **Compared with two-adult households with two children**, the gap for households of one adult with one or more children is still {{< imp-val "ecart_enf2" >}} in {{< imp-val "annee" >}}. The comparison does not, however, measure the effect of the number of children: the Eurostat category this page calls a single-parent household covers any household of one adult with one or more dependent children (under 18, or aged 18 to 24 if economically inactive and living with a parent), and the two-adult category any household of two adults, whether or not they are a couple.
 
+<div class="paire">
+<div>
+
 Above the threshold, the gap between one- and two-adult households is thus two to three times as wide with children as without. It has persisted every year since {{< imp-val "debut" >}}, but it does not isolate the effect of household composition itself: the number and age of children, employment, committed expenses and the benefits received may also differ between these households.
 
+</div>
+<div>
+
 Below the threshold, the gap between single-parent households and two-adult households with one child is smaller ({{< imp-val "ecart_enf_dessous" >}} in {{< imp-val "annee" >}}): in both, a large majority of people could not face an unexpected expense. Being above or below the threshold is therefore not enough to explain these gaps.
+
+</div>
+</div>
 
 **What the comparison does not settle.** Above the threshold, single-parent households might on average sit closer to the threshold than two-adult households with one child. The Eurostat dataset does not show how far each household's income lies above the threshold, so it cannot tell how much of the gap goes with household composition and how much with that distance.
 

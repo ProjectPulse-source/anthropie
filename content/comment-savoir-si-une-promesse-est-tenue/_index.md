@@ -203,9 +203,18 @@ La labellisation des séries d'inscrits «&nbsp;{{< mes-val "cit_asp_2021" >}}&n
 
 Sur la mesure au sens du BIT, l'Insee chiffre la place des publics visés par la loi dans la hausse du chômage, tels que l'enquête permet de les approcher (personnes vivant dans un ménage où quelqu'un perçoit le RSA, jeunes de 15 à 29&nbsp;ans inscrits à France Travail)&nbsp;: «&nbsp;{{< mes-val "cit_ir270" >}}&nbsp;» (*Informations rapides* n°&nbsp;270, 10&nbsp;novembre 2026). Il assortit ce chiffre de deux réserves&nbsp;: «&nbsp;{{< mes-val "cit_ir270_prudence" >}}&nbsp;», et «&nbsp;{{< mes-val "cit_ir270_reserve" >}}&nbsp;». Trois mois plus tôt, il écrivait que «&nbsp;{{< mes-val "cit_ir192" >}}&nbsp;» (n°&nbsp;192, 7&nbsp;août 2026). Ces chiffres portent sur la France y compris Mayotte, tandis que le croisement et les séries de la Dares excluent Mayotte.
 
+<div class="paire">
+<div>
+
 **Une contribution comptable n'est ni un effet de la loi, ni la preuve d'une absence d'effet.** Elle dit quelle part de la hausse se trouve chez ces publics&nbsp;; elle ne dit pas ce qui l'a provoquée, ni ce qu'aurait été le chômage sans la loi.
 
+</div>
+<div>
+
 Dans son bilan de l'année 2025, l'Insee consacre à la loi un encadré intitulé «&nbsp;{{< mes-val "cit_ve_titre" >}}&nbsp;». Le titre parle d'effets&nbsp;; les chiffres présentés sont des contributions comptables et des évolutions de taux, non des effets estimés par rapport à un scénario sans la loi.
+
+</div>
+</div>
 
 <details class="repli"><summary>Ce que dit l’encadré de l’Insee</summary>
 
@@ -261,9 +270,18 @@ Cette page montre qu'on ne juge pas une promesse sans choisir son indicateur ni 
 
 **Code du travail**, art.&nbsp;L5411-2 (renouvellement de l'inscription sur la liste des demandeurs d'emploi), version en vigueur depuis le 1er&nbsp;janvier 2025, lue sur Légifrance (API) le 6&nbsp;novembre 2026, et versions en vigueur de 2019 à 2024, lues le 17&nbsp;novembre 2026.
 
+<div class="paire">
+<div>
+
 **Insee**, *Emploi, chômage, revenus du travail*, Insee Références, édition 2026 (publiée le 2&nbsp;juillet 2026)&nbsp;: dossier&nbsp;1, figures&nbsp;1, 2 et 8, définitions, encadrés et sources (appariement Dares-Insee-France Travail du Fichier historique statistique et de l'enquête Emploi)&nbsp;; Vue d'ensemble, encadré&nbsp;5. *Informations rapides* n°&nbsp;192, 7&nbsp;août 2026, et n°&nbsp;270, 10&nbsp;novembre 2026.
 
+</div>
+<div>
+
 **Dares et France Travail**, inscrits à France Travail, stock trimestriel, France, données CVS-CJO, et métadonnées du jeu (mises à jour le 28&nbsp;octobre 2026)&nbsp;: changements de procédure de 2022 et de 2025, catégories F et G, série hors bénéficiaires du RSA et hors jeunes en parcours. Formulaire d'actualisation d'octobre-novembre 2024&nbsp;: avertissement de la publication trimestrielle du 4e&nbsp;trimestre 2024 (Dreets de Normandie, source France Travail-Dares).
+
+</div>
+</div>
 
 **Autorité de la statistique publique**, délibéré du 14&nbsp;novembre 2024 sur les statistiques du marché du travail. **Loi** n°&nbsp;2023-1196 du 18&nbsp;décembre 2023 pour le plein emploi. **Unédic**, «&nbsp;Comprendre le chômage au sens du BIT&nbsp;», 4&nbsp;septembre 2026. **Autorité de la statistique publique**, délibéré du 2&nbsp;juillet 2026 sur les statistiques du marché du travail. **Dares**, *Dares Indicateurs* n°&nbsp;47, octobre 2026. **Conseil national de l'information statistique**, rapport n°&nbsp;108, juin 2008.
 

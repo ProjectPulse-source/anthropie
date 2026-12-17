@@ -74,9 +74,18 @@ reperes:  # trois repères sous le chapô, à partir de 600 px de large (partial
 
 En mai 2026, selon RTE, gestionnaire du réseau de transport d'électricité, les data centers avaient réservé près de {{< dtc-val "res_mai2026" >}}&nbsp;gigawatts (GW) de puissance de raccordement à son réseau, pour environ {{< dtc-val "projets_2026" >}}&nbsp;projets. Fin 2024, une quarantaine de projets totalisaient environ {{< dtc-val "res_fin2024" >}}&nbsp;GW&nbsp;: en moins d'un an et demi, la puissance réservée a plus que triplé. Fin novembre 2025, les grands projets détenaient quelque {{< dtc-val "tot_nov2025" >}}&nbsp;GW de droits d'accès au réseau attribués par RTE, c'est-à-dire de puissance de raccordement réservée&nbsp;; les data centers en détenaient {{< dtc-val "res_nov2025" >}}&nbsp;GW, devant l'hydrogène ({{< dtc-val "tot_h2" >}}&nbsp;GW) et l'industrie ({{< dtc-val "tot_ind" >}}&nbsp;GW).
 
+<div class="paire">
+<div>
+
 La consommation, elle, se compte en térawattheures (TWh). Les data centers sur sites dédiés raccordés au réseau de transport de RTE ont consommé {{< dtc-val "rpt_2024" >}}&nbsp;TWh en 2024 et près de {{< dtc-val "rpt_2025" >}}&nbsp;TWh en 2025&nbsp;; ceux du réseau de distribution d'Enedis, {{< dtc-val "enedis_2024" >}}&nbsp;TWh en 2024. RTE estime la consommation de l'ensemble des sites dédiés entre {{< dtc-val "sd_bas" >}} et {{< dtc-val "sd_haut" >}}&nbsp;TWh en 2024, et entre {{< dtc-val "int_bas" >}} et {{< dtc-val "int_haut" >}}&nbsp;TWh avec les centres de données internes des entreprises et des administrations.
 
+</div>
+<div>
+
 Le service statistique du ministère de la Transition écologique (SDES) recense les centres eux-mêmes, mais tire en priorité leurs données de consommation des bases d'Enedis et de RTE. Il aboutit au même ordre de grandeur&nbsp;: {{< dtc-val "sdes_n" >}}&nbsp;centres de plus de 1&nbsp;GWh par an ont consommé près de {{< dtc-val "sdes_twh" >}}&nbsp;TWh en 2024, et l'ensemble est estimé entre {{< dtc-val "sdes_bas" >}} et {{< dtc-val "sdes_haut" >}}&nbsp;TWh. Les deux estimations ne portent pas exactement sur le même périmètre&nbsp;: elles se recoupent, sans se remplacer.
+
+</div>
+</div>
 
 **Une puissance réservée n'est pas une consommation.** Une réservation garantit un accès au réseau, dans les conditions de son contrat et des règles de raccordement&nbsp;; elle ne garantit ni que le site sera construit, ni la date de sa mise en service, ni la puissance à laquelle il fonctionnera. La figure place les deux grandeurs l'une sous l'autre, chacune sur son échelle, sans calculer de rapport entre elles.
 
@@ -103,9 +112,18 @@ Entre une réservation et une consommation, chaque étape a son incertitude&nbsp
 
 Le chiffre des réservations se prête à deux lectures. La première y voit une consommation annoncée, et prochaine. La seconde y voit une option sur le réseau, dont une part se réalisera lentement et une autre jamais, sans que l'on sache dans quelle proportion&nbsp;: c'est celle de RTE, qui attribue ces réservations et prévient que les demandes de raccordement ne se concrétiseront pas toutes. Elle n'est pas neutre pour autant&nbsp;: RTE en tire argument pour réformer la file d'attente des raccordements.
 
+<div class="paire">
+<div>
+
 Les réservations elles-mêmes permettent de départager les deux lectures sur un point&nbsp;: le calendrier. Au {{< dtc-val "date_fig23" >}}, les gigawatts réservés par les data centers se répartissaient ainsi (mesure sur une figure de RTE, au dixième de gigawatt près)&nbsp;: en travaux, {{< dtc-val "st_travaux" >}}&nbsp;GW&nbsp;; signés pour une mise en service entre 2025 et 2029, {{< dtc-val "st_2529" >}}&nbsp;GW&nbsp;; pour une mise en service à partir de 2030, {{< dtc-val "st_2030" >}}&nbsp;GW&nbsp;; suspendus, {{< dtc-val "st_suspendu" >}}&nbsp;GW.
 
+</div>
+<div>
+
 Plus de la moitié de la puissance réservée visait donc 2030 ou après. Et depuis 2023, des réservations totalisant environ {{< dtc-val "st_abandon" >}}&nbsp;GW avaient été abandonnées, contre {{< dtc-val "st_raccorde" >}}&nbsp;GW de projets effectivement raccordés. D'après la page de RTE mise à jour le {{< dtc-val "date_web" >}}, les {{< dtc-val "sites_rte" >}}&nbsp;data centers directement raccordés à son réseau, quelle que soit la date de leur raccordement, totalisent {{< dtc-val "rac_mw" >}}&nbsp;mégawatts.
+
+</div>
+</div>
 
 Trois mécanismes, relevés dans le Bilan prévisionnel et sur la page web de RTE, séparent la réservation de la consommation.
 
@@ -121,17 +139,46 @@ Trois mécanismes, relevés dans le Bilan prévisionnel et sur la page web de RT
 
 ## Ce que RTE projette {#trajectoires}
 
+<div class="paire">
+<div>
+
 Dans son Bilan prévisionnel 2025-2035, RTE retient deux trajectoires pour la consommation des data centers sur sites dédiés&nbsp;: {{< dtc-val "l2030" >}} à {{< dtc-val "r2030" >}}&nbsp;TWh en 2030, {{< dtc-val "l2035" >}} à {{< dtc-val "r2035" >}}&nbsp;TWh en 2035. La plus haute suppose qu'environ {{< dtc-val "concret_r" >}}&nbsp;% des projets ayant demandé un raccordement au réseau de transport pour une mise en service avant 2030 se concrétisent ({{< dtc-val "concret_r_gw" >}}&nbsp;GW), et que ces sites utilisent en moyenne {{< dtc-val "util_2030" >}}&nbsp;% de leur puissance de raccordement à cet horizon&nbsp;; la plus basse, une concrétisation d'environ {{< dtc-val "concret_l" >}}&nbsp;%. Ce sont des hypothèses, non des mesures.
+
+</div>
+<div>
 
 RTE donne lui-même l'ordre de grandeur de ce que ces hypothèses écartent&nbsp;: si l'ensemble des quelque {{< dtc-val "tot_nov2025" >}}&nbsp;GW réservés par les grands projets, data centers, hydrogène et industrie confondus, fonctionnait à pleine puissance toute l'année, la consommation atteindrait théoriquement environ {{< dtc-val "theo_twh" >}}&nbsp;TWh, «&nbsp;un niveau sans commune mesure&nbsp;» avec ses hypothèses.
 
-Les publications de RTE ne donnent pas toutes les mêmes chiffres. Sa page «&nbsp;Les data centers en chiffres clés&nbsp;», mise à jour le {{< dtc-val "date_web" >}}, attribue au même Bilan prévisionnel une consommation de {{< dtc-val "w30_bas" >}} à {{< dtc-val "w30_haut" >}}&nbsp;TWh en 2030 et de {{< dtc-val "w35_bas" >}} à {{< dtc-val "w35_haut" >}}&nbsp;TWh en 2035 «&nbsp;dans une trajectoire de décarbonation rapide&nbsp;»&nbsp;; elle estime ailleurs, sans renvoyer au Bilan prévisionnel, la consommation actuelle des data centers à environ {{< dtc-val "web_conso" >}}&nbsp;TWh. Le document publié donne {{< dtc-val "r2030" >}}&nbsp;TWh en 2030 et {{< dtc-val "r2035" >}}&nbsp;TWh en 2035 pour cette trajectoire&nbsp;; pour 2024, il donne {{< dtc-val "sd_bas" >}} à {{< dtc-val "sd_haut" >}}&nbsp;TWh pour les sites dédiés, et {{< dtc-val "int_bas" >}} à {{< dtc-val "int_haut" >}}&nbsp;TWh en y ajoutant les centres de données internes. La page web ne dit pas si ses {{< dtc-val "web_conso" >}}&nbsp;TWh couvrent les seuls sites dédiés ou aussi les centres internes, et n'explique pas l'écart entre ses chiffres de trajectoire et ceux du document publié. La présente page suit le document publié.
+</div>
+</div>
+
+<div class="paire">
+<div>
+
+Les publications de RTE ne donnent pas toutes les mêmes chiffres. Sa page «&nbsp;Les data centers en chiffres clés&nbsp;», mise à jour le {{< dtc-val "date_web" >}}, attribue au même Bilan prévisionnel une consommation de {{< dtc-val "w30_bas" >}} à {{< dtc-val "w30_haut" >}}&nbsp;TWh en 2030 et de {{< dtc-val "w35_bas" >}} à {{< dtc-val "w35_haut" >}}&nbsp;TWh en 2035 «&nbsp;dans une trajectoire de décarbonation rapide&nbsp;»&nbsp;; elle estime ailleurs, sans renvoyer au Bilan prévisionnel, la consommation actuelle des data centers à environ {{< dtc-val "web_conso" >}}&nbsp;TWh.
+
+</div>
+<div>
+
+Le document publié donne {{< dtc-val "r2030" >}}&nbsp;TWh en 2030 et {{< dtc-val "r2035" >}}&nbsp;TWh en 2035 pour cette trajectoire&nbsp;; pour 2024, il donne {{< dtc-val "sd_bas" >}} à {{< dtc-val "sd_haut" >}}&nbsp;TWh pour les sites dédiés, et {{< dtc-val "int_bas" >}} à {{< dtc-val "int_haut" >}}&nbsp;TWh en y ajoutant les centres de données internes. La page web ne dit pas si ses {{< dtc-val "web_conso" >}}&nbsp;TWh couvrent les seuls sites dédiés ou aussi les centres internes, et n'explique pas l'écart entre ses chiffres de trajectoire et ceux du document publié. La présente page suit le document publié.
+
+</div>
+</div>
 
 ## Une réservation engage-t-elle déjà la collectivité&nbsp;? {#engagement}
 
+<div class="paire">
+<div>
+
 Pas encore de façon irréversible. À la demande de son titulaire, typiquement quand l'obtention des autorisations réglementaires du projet pose difficulté, une réservation peut faire l'objet d'une suspension d'un an, reconductible une fois&nbsp;: la puissance reste garantie, mais, selon RTE, les conditions financières et de délai ne sont plus valables et peuvent être revues si le projet est relancé. Une réservation peut aussi être abandonnée&nbsp;: entre 2023 et le {{< dtc-val "date_fig23" >}}, des réservations de data centers totalisant environ {{< dtc-val "st_abandon" >}}&nbsp;GW l'ont été.
 
+</div>
+<div>
+
 Ce qui pourrait engager durablement la collectivité se trouve ailleurs&nbsp;: dans les ouvrages de réseau construits pour accueillir ces sites, et dans la façon dont ces ouvrages sont financés. Cette page ne les mesure pas. RTE juge d'ailleurs le système actuel de réservation «&nbsp;peu engageant&nbsp;» pour les porteurs de projet&nbsp;: fondé sur le principe du «&nbsp;premier arrivé, premier servi&nbsp;», il peut, dans certaines zones, retarder ou bloquer le raccordement d'autres projets&nbsp;; RTE a annoncé une réforme fondée plutôt sur celui du «&nbsp;premier prêt, premier servi&nbsp;».
+
+</div>
+</div>
 
 ## Ce que ces données ne disent pas {#limites}
 

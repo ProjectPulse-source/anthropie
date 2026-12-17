@@ -99,9 +99,18 @@ France decides alone in the areas the Treaties have not conferred on the Union, 
 
 </div>
 
+<div class="paire">
+<div>
+
 Whatever the Treaties have not entrusted to the Union remains with the Member States: this is the principle of conferral (Treaty on European Union, or TEU, art. 4 and 5). The Treaty itself names one matter that stays national: "{{< ue-val "cit_tue4_2" >}}" (TEU, art. 4(2)). In other areas, the law stays national and the Union only supports, coordinates or supplements the action of the Member States, without harmonising their laws: {{< ue-val "appui" >}} (Treaty on the Functioning of the European Union, or TFEU, art. 2(5) and art. 6).
 
+</div>
+<div>
+
 Holding a competence does not exempt a Member State from the common rules when it exercises it. Each Member State must ensure fulfilment of the obligations arising from the Treaties (sincere cooperation, TEU, art. 4(3)) and may not, within the scope of application of the Treaties, discriminate on grounds of nationality (TFEU, art. 18); a French law that affects trade may also come up against the freedoms of movement of the internal market. The same sector may also fall under several competences: supporting competence does not, on that basis alone, allow national laws to be harmonised, but in health, for example, the Treaty also allows the Union to set standards of quality and safety for organs, blood, medicinal products and medical devices (TFEU, art. 168(4)).
+
+</div>
+</div>
 
 <details class="repli"><summary>The articles quoted, word for word</summary>
 
@@ -175,11 +184,20 @@ Where the Union has competence, the question becomes who writes the text, and wh
 
 Three distinct powers are then at stake.
 
+<div class="paire">
+<div>
+
 **Proposing** falls, as a rule, to the Commission (TEU, art. 17(2); TFEU, art. 294(2)). A government may ask for a European text; it does not table it.
 
 **Putting a subject on the agenda** remains open to a government, acting with others. The Council may ask the Commission to submit proposals to it, and if the Commission does not, it must give the Council its reasons (TFEU, art. 241). In judicial cooperation in criminal matters and police cooperation, acts may also be adopted "{{< ue-val "cit_76" >}}" (art. 76).
 
+</div>
+<div>
+
 **Adopting** falls, under the ordinary legislative procedure, to the European Parliament and the Council of the European Union. Two institutions have similar names: in the Council of the European Union sits one minister from each Member State, depending on the subject (agriculture, finance, environment…); in the European Council sit the Heads of State or Government, who set the general political directions and do not vote on laws (TEU, art. 15(1): "{{< ue-val "cit_tue15" >}}"). The votes on this page are those of the Council of the European Union.
+
+</div>
+</div>
 
 **What the proposal changes for France.** Once the proposal has been tabled, the Council may amend it only unanimously, except in the cases the Treaty lists (conciliation with the European Parliament, budgetary and financial procedures); the Commission, for its part, may alter its proposal as long as the Council has not acted (TFEU, art. 293). Outside these exceptions, the Council cannot itself amend the proposal against France's vote, and a majority of Member States, France included, is not enough to amend it either. The text can still change without France's agreement: the Commission may alter its proposal and, under the ordinary legislative procedure, the Council may adopt by qualified majority the Parliament's amendments that the Commission has accepted, at first reading, or that have received its favourable opinion, at second reading (TEU, art. 16(3); TFEU, art. 293 and 294).
 
@@ -259,7 +277,6 @@ All {{< ue-val "n_actes" >}} texts were adopted. On the {{< ue-val "fr_c_l" >}} 
 
 **Two votes against that the Council's records do not confirm.** The second dataset, drawn from the Council's files by SWP, counts two additional votes against by France, dated {{< ue-val "ecart_date" >}}, with no title or subject. The author looked for them in the Council's publications: its summary of the month's acts mentions neither a meeting nor a legislative act on that day, and its voting-results search returns none between {{< ue-val "ecart_avant" >}} and {{< ue-val "ecart_apres" >}}. These two entries are therefore not counted. Not having found them does not prove that no vote took place: what they referred to remains unknown, and the details of the search are given further down, in the section "How the record was compiled and checked".
 
-
 {{< ue-tableau "etats" "Each Member State's votes in a table" >}}
 
 In the same record, Germany voted against {{< ue-val "de_c" >}} times and abstained {{< ue-val "de_a" >}} times. The Netherlands voted against {{< ue-val "nl_c" >}} times, Poland {{< ue-val "pl_c" >}} times. Hungary did so {{< ue-val "hu_c" >}} times.
@@ -307,7 +324,6 @@ A "yes" at this last step is compatible with three stories: the Member State obt
 - Hagemann, S., Bailer, S. and Herzog, A., "Signals to Their Parliaments? Governments' Use of Votes and Policy Statements in the EU Council", *Journal of Common Market Studies*, 57(3), 2019, accepted manuscript.
 - Novak, S., "L'opacité du consensus. La prise de décision au Conseil de l'Union européenne", *La Vie des idées*, 26 June 2009.
 {{< /confrontation-recherche >}}
-
 
 ## Does France transpose directives on time? {#transposition}
 
@@ -388,19 +404,46 @@ This page draws the boundary between what France decides alone, what it decides 
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Treaty on European Union**, consolidated version, Official Journal of the European Union C 202 of 7 June 2016 (EUR-Lex), art. 4, 5, 15, 16, 17, 19, 48 and 50; Declaration No 17 concerning primacy, annexed to the Final Act of the Intergovernmental Conference which adopted the Treaty of Lisbon, with the opinion of the Council Legal Service of 22 June 2007.
+
+</div>
+<div>
 
 **Treaty on the Functioning of the European Union**, same Official Journal, art. 2 to 6, 18, 76, 238, 241, 258 to 260, 263, 267, 288, 293 and 294, and the whole Treaty for the legal bases; Protocol No 36 on transitional provisions.
 
+</div>
+</div>
+
 **Primacy and the Constitution.** Court of Justice of the European Union, judgments of 15 July 1964, *Costa v E.N.E.L.*, case 6/64; of 17 December 1970, *Internationale Handelsgesellschaft*, case 11/70; of 24 June 2019, *Popławski*, case C-573/17, paragraphs 58 to 68; of 6 October 2020, *La Quadrature du Net and Others*, joined cases C-511/18, C-512/18 and C-520/18, paragraph 99 and operative part; of 18 December 2025, *Commission v Poland*, case C-448/23, paragraphs 229 and 230, and operative part (EUR-Lex). French Constitution of 4 October 1958, art. 54, 55 and 88-1. Constitutional Council, decisions No 92-308 DC of 9 April 1992, No 97-394 DC of 31 December 1997, No 2004-505 DC of 19 November 2004, No 2006-540 DC of 27 July 2006, No 2007-560 DC of 20 December 2007 and No 2021-940 QPC of 15 October 2021. Conseil d'État, Assembly, 20 October 1989, *Nicolo*, No 108243; 30 October 1998, *Sarran and Others*, No 200286; 21 April 2021, *French Data Network and Others*, No 393099; 17 December 2021, No 437125. Cour de cassation, mixed chamber, 24 May 1975, *Société des cafés Jacques Vabre*, No 73-13.556; plenary assembly, 2 June 2000, *Fraisse*, No 99-60.274. European Commission, December 2021 infringements package, 2 December 2021 (closure of the proceedings against Germany). German Federal Constitutional Court, judgment of 5 May 2020, 2 BvR 859/15 and others. Polish Constitutional Tribunal, judgment of 7 October 2021, K 3/21.
+
+<div class="paire">
+<div>
 
 **Council of the European Union**, search of voting results on legislative acts (recorded on {{< ue-val "releve" >}}); "voting result" notes of the public register of documents, linked to the five acts of the table; monthly summary of Council acts, May 2021 (ST 8962/21, 28 June 2021); General Secretariat of the Council, *Guide to the ordinary legislative procedure*, 2010, Annex III (doi 10.2860/74684).
 
+</div>
+<div>
+
 **Council of the European Union**, Council Decision (EU, Euratom) 2025/2427 of 17 November 2025 amending its Rules of Procedure, Annex III (population of each Member State for qualified majority, applicable in 2026), Official Journal of the European Union, L series, 27 November 2025 (EUR-Lex, CELEX 32025D2427).
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **Official Journal of the European Union** (EUR-Lex), the five acts of the table, linked row by row.
 
+</div>
+<div>
+
 **Ondarza, Nicolai von and Bochtler, Paul**, *Public Voting Data of the Council of the EU*, version 2.0.0, SWP, 2023, doi [10.7802/2560](https://doi.org/10.7802/2560), CC BY 4.0 licence.
+
+</div>
+</div>
 
 **European Commission**, Single Market and Competitiveness Scoreboard, transposition, edition as at {{< ue-val "tr_date" >}}.
 

@@ -94,9 +94,18 @@ La France décide seule dans les matières que les traités n'ont pas confiées 
 
 </div>
 
+<div class="paire">
+<div>
+
 Ce que les traités n'ont pas confié à l'Union reste aux États&nbsp;: c'est le principe d'attribution (traité sur l'Union européenne, ou TUE, art.&nbsp;4 et 5). Le traité nomme lui-même une matière qui reste nationale&nbsp;: «&nbsp;{{< ue-val "cit_tue4_2" >}}&nbsp;» (TUE, art.&nbsp;4, §&nbsp;2). Dans d'autres domaines, la loi reste nationale et l'Union ne fait qu'appuyer, coordonner ou compléter l'action des États, sans harmoniser leurs législations&nbsp;: {{< ue-val "appui" >}} (traité sur le fonctionnement de l'Union européenne, ou TFUE, art.&nbsp;2, §&nbsp;5, et art.&nbsp;6).
 
+</div>
+<div>
+
 Détenir une compétence ne dispense pas de respecter les règles communes en l'exerçant. Chaque État doit assurer l'exécution des obligations nées des traités (coopération loyale, TUE, art.&nbsp;4, §&nbsp;3) et ne peut pas, dans le domaine d'application des traités, discriminer en raison de la nationalité (TFUE, art.&nbsp;18)&nbsp;; une loi française qui touche aux échanges peut en outre rencontrer les libertés de circulation du marché intérieur. Un même secteur peut d'ailleurs relever de plusieurs compétences&nbsp;: la compétence d'appui ne permet pas, sur ce seul fondement, d'harmoniser les lois nationales, mais en santé, par exemple, le traité permet aussi à l'Union de fixer des normes de qualité et de sécurité pour les organes, le sang, les médicaments et les dispositifs médicaux (TFUE, art.&nbsp;168, §&nbsp;4).
+
+</div>
+</div>
 
 <details class="repli"><summary>Les articles cités, mot pour mot</summary>
 
@@ -170,11 +179,20 @@ Là où l'Union est compétente, reste à savoir qui écrit le texte, et qui le 
 
 Trois pouvoirs se distinguent.
 
+<div class="paire">
+<div>
+
 **Proposer** revient en règle générale à la Commission (TUE, art.&nbsp;17, §&nbsp;2&nbsp;; TFUE, art.&nbsp;294, §&nbsp;2). Un gouvernement peut demander un texte européen&nbsp;; il ne le dépose pas.
 
 **Mettre un sujet à l'agenda** lui reste ouvert, s'il agit avec d'autres. Le Conseil peut demander à la Commission de lui soumettre des propositions, et, si elle ne le fait pas, elle doit lui en donner les raisons (TFUE, art.&nbsp;241). Dans la coopération judiciaire en matière pénale et la coopération policière, les actes peuvent aussi être adoptés «&nbsp;{{< ue-val "cit_76" >}}&nbsp;» (art.&nbsp;76).
 
+</div>
+<div>
+
 **Adopter** revient, dans la procédure législative ordinaire, au Parlement européen et au Conseil de l'Union européenne. Deux institutions portent un nom voisin&nbsp;: au Conseil de l'Union européenne siège un ministre de chaque État, selon le sujet traité (agriculture, finances, environnement…)&nbsp;; au Conseil européen siègent les chefs d'État ou de gouvernement, qui fixent les orientations générales et ne votent pas les lois (TUE, art.&nbsp;15, §&nbsp;1&nbsp;: «&nbsp;{{< ue-val "cit_tue15" >}}&nbsp;»). Les votes de cette page sont ceux du Conseil de l'Union européenne.
+
+</div>
+</div>
 
 **Ce que la proposition change pour la France.** Une fois la proposition déposée, le Conseil ne peut l'amender qu'à l'unanimité, sauf dans les cas que le traité énumère (conciliation avec le Parlement européen, procédures budgétaires et financières)&nbsp;; la Commission, elle, peut modifier sa proposition tant que le Conseil n'a pas statué (TFUE, art.&nbsp;293). Hors ces exceptions, le Conseil ne peut pas amender lui-même la proposition contre le vote de la France, et une majorité d'États, la France comprise, ne suffit pas non plus à l'amender. Le texte peut pourtant changer sans son accord&nbsp;: la Commission peut modifier sa proposition et, dans la procédure législative ordinaire, le Conseil peut adopter à la majorité qualifiée les amendements du Parlement que la Commission a repris, en première lecture, ou qui ont reçu son avis favorable, en deuxième lecture (TUE, art.&nbsp;16, §&nbsp;3&nbsp;; TFUE, art.&nbsp;293 et 294).
 
@@ -254,7 +272,6 @@ Les {{< ue-val "n_actes" >}}&nbsp;textes ont tous été adoptés. Sur les {{< ue
 
 **Deux votes contre que le Conseil n'atteste pas.** Le second jeu de données, tiré des fichiers du Conseil par la SWP, compte deux votes contre supplémentaires de la France, datés du {{< ue-val "ecart_date" >}}, sans titre ni objet. L'auteur les a cherchés dans les publications du Conseil&nbsp;: son récapitulatif des actes du mois ne mentionne ni réunion ni acte législatif ce jour-là, et sa recherche des votes n'en rend aucun entre le {{< ue-val "ecart_avant" >}} et le {{< ue-val "ecart_apres" >}}. Ces deux entrées ne sont donc pas comptées. Ne pas les avoir retrouvées ne prouve pas qu'aucun vote n'ait eu lieu&nbsp;: ce qu'elles désignaient reste inconnu, et le détail de la recherche est donné plus bas, dans le bloc «&nbsp;Comment le relevé a été fait et contrôlé&nbsp;».
 
-
 {{< ue-tableau "etats" "Les votes de chaque État membre en tableau" >}}
 
 Sur le même relevé, l'Allemagne a voté contre {{< ue-val "de_c" >}}&nbsp;fois et s'est abstenue {{< ue-val "de_a" >}}&nbsp;fois. Les Pays-Bas ont voté contre {{< ue-val "nl_c" >}}&nbsp;fois, la Pologne {{< ue-val "pl_c" >}}&nbsp;fois. La Hongrie l'a fait {{< ue-val "hu_c" >}}&nbsp;fois.
@@ -303,7 +320,6 @@ Un «&nbsp;oui&nbsp;» à cette dernière étape est compatible avec trois histo
 - Novak, S., «&nbsp;L'opacité du consensus. La prise de décision au Conseil de l'Union européenne&nbsp;», *La Vie des idées*, 26&nbsp;juin 2009.
 {{< /confrontation-recherche >}}
 
-
 ## La France transpose-t-elle les directives à temps&nbsp;? {#transposition}
 
 <div class="figure-lecture">
@@ -327,9 +343,18 @@ Après le vote, la France doit appliquer les actes qui la lient, même si elle a
 
 Pour une directive, le traité dit&nbsp;: «&nbsp;{{< ue-val "cit_288" >}}&nbsp;» (TFUE, art.&nbsp;288)&nbsp;; chaque directive fixe la date avant laquelle la transposer. La Commission mesure chaque année, dans son tableau d'affichage du marché unique, la part des directives de ce marché qui ne sont pas transposées à temps&nbsp;: c'est le déficit de transposition.
 
+<div class="paire">
+<div>
+
 Au {{< ue-val "tr_date" >}}, ce déficit était de {{< ue-val "tr_def" >}}&nbsp;% en France, la même valeur que la moyenne de l'Union. Cela représente {{< ue-val "tr_retard" >}}&nbsp;directives sur {{< ue-val "tr_dues" >}}&nbsp;: celles dont la Commission n'avait pas reçu la notification complète au {{< ue-val "tr_notif" >}}, pour les directives arrivées à échéance au plus tard le {{< ue-val "tr_date" >}}&nbsp;; c'est un indicateur de notification, distinct du déficit de conformité, présenté ci-dessous. Cet indicateur ne dit ni combien de directives ont connu un retard depuis résorbé, ni si leur transposition est juridiquement correcte. La Commission compte aussi les directives qu'elle tient pour mal transposées, d'après ses procédures d'infraction&nbsp;: c'est le déficit de conformité, de {{< ue-val "tr_conf" >}}&nbsp;% pour la France. La moyenne de l'Union est de {{< ue-val "tr_conf_ue" >}}&nbsp;%. Une procédure engagée n'est pas un manquement constaté par la Cour. La Commission range la France parmi les {{< ue-val "tr_double" >}}&nbsp;États qui cumulent un déficit de transposition élevé et un déficit de conformité élevé.
 
+</div>
+<div>
+
 **La France perd son avance sur la moyenne européenne.** Entre l'édition précédente et la dernière, son déficit est passé de {{< ue-val "tr_prec" >}}&nbsp;% à {{< ue-val "tr_def" >}}&nbsp;%, celui de l'Union de {{< ue-val "tr_prec_ue" >}}&nbsp;% à {{< ue-val "tr_def_ue" >}}&nbsp;%&nbsp;; l'écart favorable à la France, de {{< ue-val "tr_ecart_prec" >}}&nbsp;{{< ue-val "tr_ecart_prec_pt" >}}, a disparu. La France rejoint donc une moyenne qui s'est elle-même dégradée de {{< ue-val "tr_hausse_pts_ue" >}}&nbsp;point, quand son propre déficit augmentait de {{< ue-val "tr_hausse_pts" >}}&nbsp;point. La même édition du tableau d'affichage cite la France parmi les États dont le déficit connaît, par rapport à l'édition précédente, une hausse que la Commission qualifie d'inquiétante («&nbsp;<span lang="en">worrying rise</span>&nbsp;»&nbsp;: «&nbsp;<span lang="en">France and Hungary ({{< ue-val "tr_hausse" >}}%)</span>&nbsp;»). Elle la compte aussi parmi ceux dont la durée moyenne de retard s'allonge le plus (+{{< ue-val "tr_mois_hausse" >}}&nbsp;mois&nbsp;: la plus forte des hausses que la Commission juge modérées&nbsp;; seule celle de la Hongrie est plus marquée).
+
+</div>
+</div>
 
 La série longue situe ce mouvement&nbsp;: sur {{< ue-val "tr_s_comp" >}}&nbsp;éditions comparées, la France a été sous la moyenne de l'Union dans {{< ue-val "tr_s_sous" >}}, à égalité dans {{< ue-val "tr_s_egal" >}} et au-dessus dans {{< ue-val "tr_s_dessus" >}}&nbsp;; son déficit a varié de {{< ue-val "tr_s_min" >}}&nbsp;% ({{< ue-val "tr_s_min_an" >}}) à {{< ue-val "tr_s_max" >}}&nbsp;% ({{< ue-val "tr_s_max_an" >}}), et n'a dépassé l'objectif de 1&nbsp;% que dans {{< ue-val "tr_s_sup1" >}}&nbsp;éditions. **Cette série situe la France par rapport à la moyenne à chaque date&nbsp;; elle ne mesure pas une évolution à périmètre constant**&nbsp;: l'auteur l'a reconstituée à partir de {{< ue-val "tr_s_n" >}}&nbsp;éditions du tableau d'affichage, entre lesquelles ont changé le nombre de directives suivies, le rythme de publication et la composition de l'Union.
 
@@ -383,19 +408,46 @@ Cette page trace la frontière entre ce que la France décide seule, ce qu'elle 
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Traité sur l'Union européenne**, version consolidée, Journal officiel de l'Union européenne C&nbsp;202 du 7&nbsp;juin 2016 (EUR-Lex), art.&nbsp;4, 5, 15, 16, 17, 19, 48 et 50&nbsp;; déclaration n°&nbsp;17 relative à la primauté, annexée à l'acte final de la conférence intergouvernementale qui a adopté le traité de Lisbonne, avec l'avis du Service juridique du Conseil du 22&nbsp;juin 2007.
+
+</div>
+<div>
 
 **Traité sur le fonctionnement de l'Union européenne**, même Journal officiel, art.&nbsp;2 à 6, 18, 76, 238, 241, 258 à 260, 263, 267, 288, 293 et 294, ensemble du traité pour les bases juridiques&nbsp;; protocole n°&nbsp;36 sur les dispositions transitoires.
 
+</div>
+</div>
+
 **Primauté et Constitution.** Cour de justice de l'Union européenne, arrêts du 15&nbsp;juillet 1964, *Costa contre E.N.E.L.*, affaire 6/64&nbsp;; du 17&nbsp;décembre 1970, *Internationale Handelsgesellschaft*, affaire 11/70&nbsp;; du 24&nbsp;juin 2019, *Popławski*, affaire C-573/17, points 58 à 68&nbsp;; du 6&nbsp;octobre 2020, *La Quadrature du Net e.a.*, affaires jointes C-511/18, C-512/18 et C-520/18, point&nbsp;99 et dispositif&nbsp;; du 18&nbsp;décembre 2025, *Commission contre Pologne*, affaire C-448/23, points 229 et 230, et dispositif (EUR-Lex). Constitution du 4&nbsp;octobre 1958, art.&nbsp;54, 55 et 88-1. Conseil constitutionnel, décisions n°&nbsp;92-308 DC du 9&nbsp;avril 1992, n°&nbsp;97-394 DC du 31&nbsp;décembre 1997, n°&nbsp;2004-505 DC du 19&nbsp;novembre 2004, n°&nbsp;2006-540 DC du 27&nbsp;juillet 2006, n°&nbsp;2007-560 DC du 20&nbsp;décembre 2007 et n°&nbsp;2021-940 QPC du 15&nbsp;octobre 2021. Conseil d'État, Assemblée, 20&nbsp;octobre 1989, *Nicolo*, n°&nbsp;108243&nbsp;; 30&nbsp;octobre 1998, *Sarran et autres*, n°&nbsp;200286&nbsp;; 21&nbsp;avril 2021, *French Data Network et autres*, n°&nbsp;393099&nbsp;; 17&nbsp;décembre 2021, n°&nbsp;437125. Cour de cassation, chambre mixte, 24&nbsp;mai 1975, *Société des cafés Jacques Vabre*, n°&nbsp;73-13.556&nbsp;; Assemblée plénière, 2&nbsp;juin 2000, *Fraisse*, n°&nbsp;99-60.274. Commission européenne, paquet d'infractions du 2&nbsp;décembre 2021 (clôture de la procédure engagée contre l'Allemagne). Cour constitutionnelle fédérale d'Allemagne, arrêt du 5&nbsp;mai 2020, 2 BvR 859/15 et autres. Tribunal constitutionnel de Pologne, arrêt du 7&nbsp;octobre 2021, K&nbsp;3/21.
+
+<div class="paire">
+<div>
 
 **Conseil de l'Union européenne**, recherche des résultats de vote sur les actes législatifs (relevé du {{< ue-val "releve" >}})&nbsp;; notes «&nbsp;résultat de vote&nbsp;» du registre public des documents, liées aux cinq actes du tableau&nbsp;; récapitulatif mensuel des actes du Conseil, mai 2021 (ST&nbsp;8962/21, 28&nbsp;juin 2021)&nbsp;; Secrétariat général du Conseil, *Guide to the ordinary legislative procedure*, 2010, annexe&nbsp;III (doi 10.2860/74684).
 
+</div>
+<div>
+
 **Conseil de l'Union européenne**, décision (UE, Euratom) 2025/2427 du 17&nbsp;novembre 2025 modifiant son règlement intérieur, annexe&nbsp;III (population de chaque État membre pour la majorité qualifiée, applicable en 2026), Journal officiel de l'Union européenne, série&nbsp;L, 27&nbsp;novembre 2025 (EUR-Lex, CELEX 32025D2427).
+
+</div>
+</div>
+
+<div class="paire">
+<div>
 
 **Journal officiel de l'Union européenne** (EUR-Lex), les cinq actes du tableau, liés ligne par ligne.
 
+</div>
+<div>
+
 **Ondarza, Nicolai von et Bochtler, Paul**, *Public Voting Data of the Council of the EU*, version 2.0.0, SWP, 2023, doi [10.7802/2560](https://doi.org/10.7802/2560), licence CC BY 4.0.
+
+</div>
+</div>
 
 **Commission européenne**, tableau d'affichage du marché unique et de la compétitivité, transposition, édition arrêtée au {{< ue-val "tr_date" >}}.
 

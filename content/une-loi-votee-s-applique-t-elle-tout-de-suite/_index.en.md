@@ -175,9 +175,18 @@ The Government has set itself a deadline: where the law does not provide for a d
 
 Of the {{< app-val "e4_den" >}} measures these laws called for, applied or still pending on {{< app-val "releve" >}}, {{< app-val "e4_d6" >}} were published within six months, that is {{< app-val "e4_pct6" >}}: about one in three. In {{< app-val "e4_sous_moitie" >}} sessions out of {{< app-val "e4_nsessions" >}}, less than half were published within that time; the only exception is {{< app-val "e4_exc_session" >}} ({{< app-val "e4_exc_pct" >}}). One year after the law, {{< app-val "e4_pct12" >}} had been published; two years after, {{< app-val "e4_pct24" >}}. Half of the measures adopted waited more than {{< app-val "e4_med_mois" >}} months (a median of {{< app-val "e4_med_j" >}} days, calculated on the {{< app-val "e4_n_delais" >}} measures adopted whose time is published).
 
+<div class="paire">
+<div>
+
 **What this time counts, and what it does not.** It is the time the producer publishes, from the law to the listing of the instrument in the schedule, which follows the publication of the instrument by about a week. Measures with a deferred entry into force, which the circular exempts, are not set apart: {{< app-val "differ_A" >}} of the {{< app-val "A" >}} measures still pending carry the word “deferred” and count as not published. These two conventions, counting deferred measures and stopping the clock when the instrument is listed, pull the share down relative to the rule the Government sets itself; even so, the share is not the rate of compliance with that rule. Measures removed from the schedule or reclassified as “not applicable” along the way drop out of the count, in a direction the barometer does not allow us to know. For recent sessions, less time has elapsed: a 2024-2025 measure that will be published later is not yet counted, and the median there covers only the measures already published. If one counts six months and one week, to allow for listing, the share of measures published within that time rises to {{< app-val "e4_pct6_189" >}}.
 
+</div>
+<div>
+
 **The Senate publishes another, shorter time.** It gives, for each session, an average time to publish the measures, from {{< app-val "sen_delai_1718" >}} for 2017-2018 to {{< app-val "sen_delai_2324" >}} for 2023-2024; for 2024-2025, «&nbsp;{{< app-val "cit_delai_2425" >}}&nbsp;» [our translation: "{{< app-val "cit_delai_2425_tr" >}}"]. Calculated in the same way, the barometer's average is longer: {{< app-val "e4_moy_1718" >}} days for 2017-2018, {{< app-val "e4_moy_2425" >}} days for 2024-2025. The Senate closes its count on the 31 March following the session, whereas the barometer counts the measures adopted up to the date of its reading, sometimes years later: the latest measures enter only the second count, which lengthens the barometer's times. The Senate also counts ministerial orders, which the Government has monitored only since 2024: the two times do not measure the same thing and do not contradict each other.
+
+</div>
+</div>
 
 **The 2025-2026 session is not included in these counts.** Closed on 30 September 2026, it has {{< app-val "s2526_N" >}} laws excluding treaties; on {{< app-val "releve" >}}, {{< app-val "s2526_att" >}} were still waiting for at least one measure, and {{< app-val "s2526_mes_att" >}} of the session’s {{< app-val "s2526_mes" >}} measures were pending. Of the session’s laws, {{< app-val "s2526_moins6" >}} were less than six months old: their time to publication cannot yet be measured.
 
@@ -237,7 +246,9 @@ Because their counting conventions have differed and still differ in part, and b
 
 **In 2012-2013, rates that matched.** The Senate writes that, «&nbsp;{{< app-val "cit_1213" >}}&nbsp;» [our translation: "{{< app-val "cit_1213_tr" >}}"]. That coincidence followed an adjustment: the same report gives a «&nbsp;{{< app-val "cit_1213_brut" >}}&nbsp;» [our translation: "{{< app-val "cit_1213_brut_tr" >}}"], then states: «&nbsp;{{< app-val "cit_1213_ajuste" >}}&nbsp;» [our translation: "{{< app-val "cit_1213_ajuste_tr" >}}"].
 
-**In 2017-2019, a gap and its reasons.** For 2017-2018, once deferred measures are set aside, the Senate's and the Government's rates come closer, {{< app-val "s1718_hd" >}} for the Senate and {{< app-val "sgg1718" >}} for the Government; ministerial orders, which only the Senate counted, remain a difference of scope. For 2018-2019, the Senate publishes {{< app-val "senat_1819" >}} and reports that the Government reaches {{< app-val "sgg_1819" >}}. In 2020, the Senate itself gave two technical reasons for the gap, ministerial orders and deferred measures, and a third ground, of a political nature, in particular when it considered that a decree adopted did not respect the legislature's intent: the Senate then counted the expected measure as not taken. A rate can thus include a judgement, and not only a count. The Senate also pointed to optional measures: «&nbsp;{{< app-val "cit_eventuelles_37" >}}&nbsp;» [our translation: "{{< app-val "cit_eventuelles_37_tr" >}}"]
+**In 2017-2019, a gap and its reasons.** For 2017-2018, once deferred measures are set aside, the Senate's and the Government's rates come closer, {{< app-val "s1718_hd" >}} for the Senate and {{< app-val "sgg1718" >}} for the Government; ministerial orders, which only the Senate counted, remain a difference of scope. For 2018-2019, the Senate publishes {{< app-val "senat_1819" >}} and reports that the Government reaches {{< app-val "sgg_1819" >}}. In 2020, the Senate itself gave two technical reasons for the gap, ministerial orders and deferred measures, and a third ground, of a political nature, in particular when it considered that a decree adopted did not respect the legislature's intent: the Senate then counted the expected measure as not taken. A rate can thus include a judgement, and not only a count.
+
+The Senate also pointed to optional measures: «&nbsp;{{< app-val "cit_eventuelles_37" >}}&nbsp;» [our translation: "{{< app-val "cit_eventuelles_37_tr" >}}"]
 
 <details class="repli"><summary>What the Senate and the Government wrote in 2019 and 2020, word for word</summary>
 
@@ -314,15 +325,33 @@ This page counts what a law still waits for after the vote. The book follows nin
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Barometer of the application of laws**, National Assembly and LexImpact, from the implementation schedules kept by the General Secretariat of the Government and published by DILA: files of laws and of measures, version of {{< app-val "releve" >}}.
+
+</div>
+<div>
 
 **French Senate**, annual reports on the application of laws from 2012 to 2026, summaries and press releases from 2003 to 2011 (in French); the document and page of each value and each quotation are given in the dataset.
 
+</div>
+</div>
+
 **General Secretariat of the Government**, half-yearly report on the application of laws at 30 June 2026, read on Légifrance, the French government’s legal database, through a browser on 5 November 2026 (in French).
+
+<div class="paire">
+<div>
 
 **Conseil d'État**, decisions of 27 July 2005 (no. 261694), 29 June 2011 (no. 343188), 21 January 2021 (no. 429956), 27 May 2021 (no. 441660) and 27 September 2023 (no. 471646), read on ArianeWeb, the Conseil d'État’s case-law database (in French).
 
+</div>
+<div>
+
 **Constitution**, arts. 10, 13, 21, 22 and 61, quoted in the English translation published by the Constitutional Council; **Civil Code**, art. 1, read on Légifrance (API).
+
+</div>
+</div>
 
 The numbers of the counts, series and tables, the quotations, checks and charts are produced by a single script, which stops if a piece of data no longer meets the conditions on which the main sentences rest. Each quotation is checked word for word in the archived document it comes from: pages of the Senate's reports, articles of the Constitution and of the Civil Code, decisions of the Conseil d'État; for the report of the General Secretariat of the Government, which Légifrance does not serve to scripts, in an extract of the page read through a browser, whose fingerprint (a code that changes if a single character of the text changes) is the one the browser computed. Counts of laws and measures are recalculated from the barometer's files; the Senate's rates, transcribed in the script, are reread in the archived pages of its reports; the sorting of the “not applicable” observations follows rules written in the script. **Download the data** (CC BY 4.0 licence): [CSV](/promesses_appliquer.csv), long format; [JSON](/promesses_appliquer.json), with definitions, the sorting rules and the record of the checks (field names and some labels in French). The 12 October 2026 version of this dataset is archived on Zenodo, with the six others of the same series and their methods note, under a permanent identifier for citation: [doi:10.5281/zenodo.23307900](https://doi.org/10.5281/zenodo.23307900) (all versions: [doi:10.5281/zenodo.23212664](https://doi.org/10.5281/zenodo.23212664)); it carries the Government's report at 31 December 2025, and the additions and corrections made since (report at 30 June 2026, breakdown by committee, penalty payment) are not yet included.
 

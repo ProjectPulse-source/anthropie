@@ -783,15 +783,21 @@ maquettes : `D:\PRO\06_PROMOTION\MAQUETTES_IMAGES_ESCALES_2026-12-11\`.
 
 Pièce de l'auteur : `D:\PRO\.claude\external-audits\INBOX\ENTRANTE_2026-12-17_regle_cc_0a406aef.pdf` (« Règle à
 inscrire dans les consignes permanentes du projet ») ; référence visuelle : `ENTRANTE_2026-12-17_dette_pleine_largeur_ded15b53.html`
-(page Dette, section « Ce qu'il faut retenir »). Portée décidée par l'auteur le même jour : les pages des blocs « dette »
-(questions et prolongements, FR et EN) et « école » de l'index des ressources.
+(page Dette, section « Ce qu'il faut retenir »). Portée : les blocs « dette » (questions et prolongements, FR et EN) et
+« école » le 17/12 ; le même jour, sur la consigne de l'auteur de finir proprement le chantier de la mise en page, toutes
+les pages de ressources rangées dans un bloc de l'index, sauf les pages littéraires (escales, rubrique « D'une citation à
+l'autre »), qui gardent leur colonne. Paires composées dans les dossiers de données (Dette, École, Promesses, Chiffres et
+règles) ; les pages de texte (notions, Idées et méthode, Intelligence artificielle, Pour enseigner) ont leurs blocs en
+pleine largeur (décision du 02/11 : le texte occupe toute la largeur disponible).
 
 > « Sur grand écran, associer par deux les blocs de texte qui se répondent. Tout bloc qui reste seul occupe la pleine
 > largeur de la grille, jusqu'au texte qu'il contient. Les bords extérieurs restent ceux de l'ensemble graphique et
 > commentaire. »
 
-- **Organe** : classe `grille-donnees` posée par `layouts/_default/list.html` quand `ressource.bloc` vaut `dette` ou
-  `ecole` ; styles `assets/scss/_grille-donnees.scss`. Le seuil se lit sur la **place disponible** (requête de conteneur
+- **Organe** : classe `grille-donnees` posée par `layouts/_default/list.html` sur toute page qui déclare
+  `ressource.bloc`, sauf `escales`, `citation-a-l-autre`, `extrait:` et `colonne_lecture:` ; styles
+  `assets/scss/_grille-donnees.scss` (une page neuve d'un bloc prend la grille d'elle-même ; ses paires se déclarent).
+  Motifs du fond masqués dans la zone du bloc (fondu de 50 px au-delà de 610 px du centre), comme dans la référence. Le seuil se lit sur la **place disponible** (requête de conteneur
   sur la colonne, 1 200 px), jamais sur la fenêtre : une barre de défilement classique retire 17 px.
 - **À 1 200 px utiles** : un bloc seul s'étend sur les 1 200 px, texte compris (aucun plafond intérieur : un cadre large
   contenant des paragraphes plafonnés est un défaut ; encadrés et notes ouvertes compris) ; paire : deux colonnes de
@@ -807,13 +813,19 @@ inscrire dans les consignes permanentes du projet ») ; référence visuelle : `
   devant une phrase, à une articulation du sens, sans changer un caractère. Écart de hauteur au-delà de deux lignes
   environ : revoir la coupe ; sinon les blocs restent en pleine largeur (seuil appliqué le 17/12 : 2,7 lignes, l'écart
   le plus grand de la référence de l'auteur).
-- **Outils** (dossier `D:\PRO\06_PROMOTION\DIRECTION_ARTISTIQUE_2026-12-16\`) : `outils\paires_md.py lister|appliquer`
-  (coupes, duos et paires écrits dans la source ; refuse d'écrire si le texte de la page change d'un caractère) ;
-  compositions page par page, avec le motif de chaque paire et des paires retirées, dans `COMPOSITIONS\` ;
-  `outils\mesurer_grille.py` (recette : débordement, plafonds, écarts des paires, dépassement des lectures, plus petit
-  texte des figures, caractères par ligne).
+- **Outils** (`scripts/`) : `grille_paires.py lister|appliquer <page> [composition.json]` (coupes, duos et paires écrits
+  dans la source ; refuse d'écrire si le texte de la page change d'un caractère) ; `grille_transposer_en.py` (composition
+  française reportée sur la page anglaise, paire par paire, à relire) ; `grille_recette.py` (recette : débordement,
+  plafonds, écarts des paires, dépassement des lectures, plus petit texte des figures, caractères par ligne ; organes à
+  disposition propre exclus). Compositions des pages du 17/12, avec le motif de chaque paire et des paires retirées :
+  `D:\PRO\06_PROMOTION\DIRECTION_ARTISTIQUE_2026-12-16\COMPOSITIONS\` (puis `_ARCHIVE\` à la clôture du chantier). Une
+  paire anglaise se mesure à part : la traduction change les longueurs (dix paires retirées en anglais le 17/12).
 - **Recette avant déploiement** : 320, 390, 768, 1 024, 1 263, 1 264, 1 440, 1 920, 2 560 et 3 440 px et une fenêtre
   peu haute ; zoom à 200 %, notes ouvertes, clavier, impression ; français et anglais séparément.
+- **Tablette (601 à 899 px)** : la version téléphone des figures, servie jusqu'à 899 px (la version détaillée demande
+  786 px pour ses textes de 11 px sur 720, et une figure dans un repli en perd 32), s'affiche à sa taille de téléphone,
+  366 px (`--figure-tel-max`, `_components.scss`) : textes à 16,5 px. Plafonnée à 460 px jusqu'au 17/12, elle était
+  agrandie 1,53 fois (textes à 20,7 px, cascade de la page Dette haute de 986 px).
 - **Préservés** : pages littéraires (escales, rubrique « D'une citation à l'autre »), commentaires latéraux, et tout
   organe à disposition propre (onglets, FAQ en colonnes, cartes, matrices, listes en colonnes, tableaux).
 

@@ -1,6 +1,7 @@
 // =======================================================================
-// Une grille, deux compositions (auteur, 17/12/2026) : dossiers de données des blocs « dette » (questions et
-// prolongements) et « école » de l'index des ressources. Classe .grille-donnees posée par layouts/_default/list.html.
+// Une grille, deux compositions (auteur, 17/12/2026) : toutes les pages de ressources rangées dans un bloc de l'index,
+// sauf les pages littéraires (escales, rubrique « D'une citation à l'autre »). Classe .grille-donnees posée par
+// layouts/_default/list.html ; paires composées dans les dossiers de données (Dette, École, Promesses, Chiffres et règles).
 // Règle : .claude/external-audits/INBOX/ENTRANTE_2026-12-17_regle_cc_0a406aef.pdf (dépôt D:\PRO) ; maquette de
 // référence : ENTRANTE_2026-12-17_dette_pleine_largeur_ded15b53.html.
 //
@@ -38,4 +39,12 @@
   .grille-donnees .paire > div { min-width: 0; }
   .grille-donnees .paire > div > :first-child { margin-top: 0; }
   .grille-donnees .paire > div > :last-child { margin-bottom: 0; }
+}
+
+// Motifs du fond hors de la zone du texte, comme dans la maquette de référence de l'auteur : visibles seulement dans les
+// marges extérieures au bloc de 1 200 px (fondu de 50 px), donc absents sous 1 220 px de fenêtre. Les cercles qui
+// croisent la colonne étaient déjà masqués par script ; les traits, eux, passaient derrière le texte.
+body:has(.home-section.grille-donnees) .anthropie-bg {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 660px), transparent calc(50% - 610px), transparent calc(50% + 610px), #000 calc(50% + 660px), #000 100%);
+          mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 660px), transparent calc(50% - 610px), transparent calc(50% + 610px), #000 calc(50% + 660px), #000 100%);
 }

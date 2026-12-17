@@ -69,9 +69,18 @@ reperes:  # three key results under the standfirst, from 600 px wide (partials/r
 
 ## Intensity falls, consumption rises {#paradox}
 
+<div class="paire">
+<div>
+
 From {{< dc-val "an0" >}} to {{< dc-val "an1" >}}, world GDP, measured at purchasing power parity in constant prices, rose by {{< dc-val "dy_pct" >}}%. The energy used per unit of that GDP — energy intensity — fell by {{< dc-val "di_pct" >}}%. And world primary energy consumption went from {{< dc-val "e0" >}} to {{< dc-val "e1" >}} exajoules (one exajoule is 10¹⁸ joules): {{< dc-val "de_pct" >}}% more.
 
+</div>
+<div>
+
 The world economy has therefore decoupled from energy in the relative sense: its energy consumption grows more slowly than its output. It has not decoupled in the absolute sense, in which consumption falls while the economy grows.
+
+</div>
+</div>
 
 <div class="figure-lecture">
 <figure class="figure-ciseau">
@@ -94,9 +103,18 @@ The world economy has therefore decoupled from energy in the relative sense: its
 
 One might think that energy consumption rises mainly because the world's population is growing. An accounting decomposition separates the population effect from the GDP-per-head effect.
 
+<div class="paire">
+<div>
+
 Energy consumption is the product of three quantities: population, GDP per head and the energy used per unit of GDP. From {{< dc-val "an0" >}} to {{< dc-val "an1" >}}, the decomposition attributes {{< dc-val "pop_ej" >}} exajoules to the population effect, {{< dc-val "rev_ej" >}} to the GDP-per-head effect and −{{< dc-val "int_ej" >}} to the intensity effect: {{< dc-val "tot_ej" >}} exajoules more in all.
 
+</div>
+<div>
+
 With GDP at purchasing power parity, the GDP-per-head effect therefore weighs {{< dc-val "ratio_rp" >}} times as much as the population effect. That ranking holds for every starting year tested: in each of the windows (starting in {{< dc-val "fenetres" >}}, all ending in {{< dc-val "an1" >}}), the GDP-per-head effect exceeds the population effect, and consumption rises.
+
+</div>
+</div>
 
 <details class="repli">
 <summary>The five windows, in exajoules</summary>
@@ -153,9 +171,18 @@ These figures count the energy consumed on EU territory, not the energy used to 
 
 ## Comparison with the research {#research}
 
+<div class="paire">
+<div>
+
 In 2021, Paul Brockway and four co-authors, researchers in energy economics and engineering (universities of Leeds, Sussex and Massachusetts, SOAS University of London, Calvin University, IFP Energies nouvelles), reviewed thirty-three studies that estimate the rebound effect for a whole economy, twenty-one based on general equilibrium models and twelve on other methods. They conclude that these effects may erode more than half of the energy savings expected from efficiency improvements, and that global energy scenarios, which take too little account of them, may underestimate future demand.
 
+</div>
+<div>
+
 On what is observed, our figures agree with theirs: from 1971 to 2018, they write, the world experienced no absolute decoupling, only a few short-lived national cases, achieved in part, they note, by offshoring production to other countries; from {{< dc-val "an0" >}} to {{< dc-val "an1" >}}, the EIA series likewise shows no absolute decoupling at world level. On the explanation, this page does not test theirs. The same authors stress that an improvement in efficiency, measured in one way or at one level, does not necessarily bring an improvement measured in another way or at another level. An aggregate energy intensity therefore does not measure efficiency, and no rebound rate can be derived from a decomposition like this one.
+
+</div>
+</div>
 
 The result also depends on the vintage of the GDP data. In 2024, Gregor Semieniuk, an economist at the University of Massachusetts Amherst, compared ten successive vintages of the International Energy Agency's world indicators, from 2013 to 2023: from one vintage to the next, the annual fall in world energy intensity from 1971 to 2010 ranges from 0.76% to 0.94% with GDP at market exchange rates, and from 1.08% to 1.21% at purchasing power parity. Energy consumption changes little from one vintage to another: it is the revision of GDP that shifts the result. This page varies the GDP conversion on a single vintage of the EIA series; it does not test sensitivity to the vintage, and the balance between the intensity effect and the population effect, which reverses at market exchange rates, could be sensitive to it.
 

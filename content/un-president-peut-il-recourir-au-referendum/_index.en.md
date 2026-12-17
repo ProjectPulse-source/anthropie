@@ -130,9 +130,20 @@ Turnout ranged from {{< ref-val "part_min" >}}% ({{< ref-val "part_min_an" >}}) 
 
 ## Has the shared-initiative referendum ever succeeded? {#initiative-partagee}
 
+<div class="paire">
+<div>
+
 The shared-initiative referendum (*référendum d'initiative partagée*, RIP), another procedure created by the 2008 constitutional amendment, has applied since 1 January {{< ref-val "rip_depuis" >}}: a referendum may be held "{{< ref-val "cit_art11_rip" >}}". It is not a citizens' initiative: the text comes from members of Parliament, and voters support it.
 
-The process has always stopped short of a vote: from {{< ref-val "rip_depuis" >}} to {{< ref-val "arrete" >}}, {{< ref-val "S" >}} bills were referred to the Conseil constitutionnel, {{< ref-val "C" >}} was found to meet the statutory conditions, none gathered the support of one tenth of registered voters, and none was therefore put to a referendum. Even past that threshold, a last filter would remain: a single consideration by each House, even without passing the bill, rules out a referendum. The procedure has four steps.
+</div>
+<div>
+
+The process has always stopped short of a vote: from {{< ref-val "rip_depuis" >}} to {{< ref-val "arrete" >}}, {{< ref-val "S" >}} bills were referred to the Conseil constitutionnel, {{< ref-val "C" >}} was found to meet the statutory conditions, none gathered the support of one tenth of registered voters, and none was therefore put to a referendum. Even past that threshold, a last filter would remain: a single consideration by each House, even without passing the bill, rules out a referendum.
+
+</div>
+</div>
+
+The procedure has four steps.
 
 1. At least one fifth of the members of Parliament table a bill: «&nbsp;{{< ref-val "cit_lo1" >}}&nbsp;» (institutional act of 6 December 2013, art. 1; our translation: "{{< ref-val "cit_lo1_tr" >}}").
 2. The Conseil constitutionnel checks, «&nbsp;{{< ref-val "cit_o45_2_delai" >}}&nbsp;» (our translation: "{{< ref-val "cit_o45_2_delai_tr" >}}"), that the one-fifth threshold is met, that the subject falls under article 11, that the bill respects two time limits, and that no provision is contrary to the Constitution (ordinance of 7 November 1958, art. 45-2). The two time limits are those of article 11: the bill "{{< ref-val "cit_art11_abrog" >}}", and, after a rejection by the people, "{{< ref-val "cit_art11_deux_ans" >}}".
@@ -176,9 +187,18 @@ A referendum settles the text put to the vote: once adopted, an article 11 Bill 
 
 On 29 May 2005, the Bill authorising the ratification of the Treaty establishing a Constitution for Europe was rejected. In 2008, the ratification of another treaty, the Treaty of Lisbon, was authorised by an act, after an amendment to the Constitution approved by Congress; no referendum was held.
 
+<div class="paire">
+<div>
+
 The Treaty of Lisbon, signed after the 2005 rejection, is distinct from the rejected text; its title ("Treaty of Lisbon amending the Treaty on European Union and the Treaty establishing the European Community") says that it amends the existing treaties. The Conseil constitutionnel held that the authorisation to ratify it «&nbsp;{{< ref-val "cit_2007_560" >}}&nbsp;» (decision No. 2007-560 DC of 20 December 2007; our translation: "can take place only after the Constitution has been amended"). On 4 February 2008, Parliament convened in Congress approved the Bill amending Title XV of the Constitution «&nbsp;{{< ref-val "cit_congres_2008" >}}&nbsp;» (our translation: "under the conditions laid down in article 89, paragraph 3, of the Constitution"; [Congress vote](https://www.assemblee-nationale.fr/13/scrutins/jo9000.asp)); this is Constitutional Act No. 2008-103 of the same day. The ratification of the Treaty of Lisbon was then authorised by Act No. 2008-125 of 13 February 2008.
 
+</div>
+<div>
+
 Three levels need to be kept apart here. **In law**, article 53 provides that the treaties it lists "{{< ref-val "cit_art53" >}}" (French text: «&nbsp;en vertu d'une loi&nbsp;», by an act); article 11 allows a Bill authorising the ratification of certain treaties to be put to a referendum, but the article says that the president "may" do so, without obliging him to. **On content**, the title establishes the form of the Treaty of Lisbon, not how its content relates to that of the rejected text; this page does not compare the two. **In politics**, the page keeps to two published votes. On {{< ref-val "congres_date" >}}, Congress approved the amendment by {{< ref-val "congres_pour" >}} votes to {{< ref-val "congres_contre" >}}, with a required majority of {{< ref-val "congres_majorite" >}}, three fifths of the votes cast. On {{< ref-val "motion_date" >}}, the National Assembly rejected, by {{< ref-val "motion_contre" >}} votes to {{< ref-val "motion_pour" >}}, a motion tabled by Jean-Marc Ayrault and several of his colleagues to put the Bill authorising ratification to a referendum ([vote No. 82](https://www.assemblee-nationale.fr/13/scrutins/jo0082.asp)).
+
+</div>
+</div>
 
 **An amendment and a contemplated referendum, in 2020 and 2021.** On {{< ref-val "declaration_2020" >}}, before the Citizens' Convention for Climate, the President of the Republic said he was in favour of the rewriting of article 1 of the Constitution that the Convention proposed, to introduce biodiversity, the environment and the fight against global warming, and declared: «&nbsp;{{< ref-val "cit_elysee" >}}&nbsp;» (text published by the Élysée; our translation: "I am ready to resort to a referendum if it were then constitutionally possible after the vote of the Houses, strictly within the framework of our Constitution"). The Government Bill to amend the Constitution supplementing article 1 and concerning the preservation of the environment was tabled in the National Assembly on {{< ref-val "e2021_depot" >}}. Passed by the Assembly on {{< ref-val "e2021_an1" >}}, amended by the Senate on {{< ref-val "e2021_se1" >}}, passed with amendments by the Assembly on {{< ref-val "e2021_an2" >}}, it was amended again by the Senate on {{< ref-val "e2021_se2" >}}: this is the last step in the Senate's legislative file. The two Houses therefore never passed it in identical terms, which article 89 requires before any referendum.
 
@@ -224,9 +244,18 @@ This page shows that a referendum settles a text, not what follows from it. The 
 
 ## Sources {#sources}
 
+<div class="paire">
+<div>
+
 **Constitution** of 4 October 1958, art. 3, 7, 11, 19, 53, 60, 61, 88-5 and 89, text in force (Légifrance; English translation published by the Conseil constitutionnel). **Constitutional act** No. 2008-724 of 23 July 2008, art. 47 (text adopted by Congress on 21 July 2008, published by the Senate); **constitutional act** No. 2008-103 of 4 February 2008 (text adopted by Congress the same day, published by the Senate); **act** No. 2008-125 of 13 February 2008. **Ordinance** No. 58-1067 of 7 November 1958, art. 45-2; **institutional act** No. 2013-1114 of 6 December 2013 implementing article 11, art. 1, 4 and 9; **Civil Code**, art. 1.
 
+</div>
+<div>
+
 **Conseil constitutionnel**, decision No. 2013-681 DC of 5 December 2013, recitals 30, 31, 33 and 35; proclamations of referendum results (decisions 61-4, 62-7, 62-9, 69-10, 72-11, 88-14, 92-19, 2000-29, 2005-38) and decisions on bills under article 11 (2019-1 and 2019-1-8, 2021-2, 2022-3, 2023-4, 2023-5, 2024-6, 2026-7 RIP), read in the CONSTIT database published by the DILA (the French official publications office), as at {{< ref-val "arrete" >}}; decisions Nos. 62-20 DC and 2007-560 DC.
+
+</div>
+</div>
 
 **Journal officiel** (Légifrance), decrees putting texts to a referendum and acts adopted by referendum; **National Assembly**, open data of the 14th to 17th parliamentary terms (bills under article 11), summary sheet No. 55 "La révision de la Constitution" (March 2024), and analyses of the Congress vote of 4 February 2008 and of vote No. 82 of 6 February 2008 (13th parliamentary term), consulted on 12 October 2026; **Senate**, export of the Dosleg database (bills tabled under article 11), bill No. 459 (2017-2018) and legislative file of the Government Bill to amend the Constitution No. 449 (2020-2021), consulted on 12 October 2026; **EUR-Lex**, title of the Treaty of Lisbon (Official Journal of the European Union C 306 of 17 December 2007); **Presidency of the Republic**, speech of 29 June 2020 to the Citizens' Convention for Climate (elysee.fr), consulted on 12 October 2026.
 

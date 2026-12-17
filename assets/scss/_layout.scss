@@ -37,6 +37,11 @@
 .home-section > :is(p, ul, ol, h2, h3, details, .resultat-phrase, .retenir, .faq-visible),
 .article__body > :is(p, ul, ol, h2, h3, details, .notions, .trois-questions) { max-width: var(--largeur-texte); }
 
+// Une chaîne sans espace plus longue que la colonne (DOI, adresse) passe à la ligne au lieu de sortir de l'écran
+// (17/12/2026 : trois DOI de la page Intelligence artificielle débordaient de 21 px à 320 px). Sans effet ailleurs :
+// « break-word » ne coupe qu'un mot qui ne tiendrait pas, et ne change pas la largeur minimale des tableaux.
+.home-section :is(p, li, dd, td, figcaption) { overflow-wrap: break-word; }
+
 .section-title {
   font-family: var(--font-serif);
   font-size: var(--fs-h2);

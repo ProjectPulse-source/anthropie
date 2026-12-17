@@ -73,9 +73,18 @@ reperes:  # trois repères sous le chapô, à partir de 600 px de large (partial
 
 ## L'intensité baisse, la consommation monte {#paradoxe}
 
+<div class="paire">
+<div>
+
 De {{< dc-val "an0" >}} à {{< dc-val "an1" >}}, le PIB mondial, mesuré en parité de pouvoir d'achat à prix constants, a augmenté de {{< dc-val "dy_pct" >}}&nbsp;%. L'énergie consommée par unité de ce PIB, l'intensité énergétique, a baissé de {{< dc-val "di_pct" >}}&nbsp;%. Et la consommation mondiale d'énergie primaire est passée de {{< dc-val "e0" >}} à {{< dc-val "e1" >}}&nbsp;exajoules (un exajoule vaut un milliard de milliards de joules)&nbsp;: {{< dc-val "de_pct" >}}&nbsp;% de plus.
 
+</div>
+<div>
+
 L'économie mondiale s'est donc découplée de l'énergie au sens relatif&nbsp;: sa consommation d'énergie croît moins vite que sa production. Elle ne s'en est pas découplée au sens absolu, où la consommation baisserait pendant que l'économie croît.
+
+</div>
+</div>
 
 <div class="figure-lecture">
 <figure class="figure-ciseau">
@@ -98,9 +107,18 @@ L'économie mondiale s'est donc découplée de l'énergie au sens relatif&nbsp;:
 
 On pourrait croire que la consommation d'énergie augmente d'abord parce que la population mondiale augmente. Une décomposition comptable sépare l'effet de la population de celui du PIB par habitant.
 
+<div class="paire">
+<div>
+
 La consommation d'énergie est le produit de trois grandeurs&nbsp;: la population, le PIB par habitant et l'énergie consommée par unité de PIB. De {{< dc-val "an0" >}} à {{< dc-val "an1" >}}, la décomposition attribue {{< dc-val "pop_ej" >}}&nbsp;exajoules à l'effet de la population, {{< dc-val "rev_ej" >}} à celui du PIB par habitant et −{{< dc-val "int_ej" >}} à celui de l'intensité&nbsp;: au total, {{< dc-val "tot_ej" >}}&nbsp;exajoules de plus.
 
+</div>
+<div>
+
 Avec un PIB en parité de pouvoir d'achat, l'effet du PIB par habitant pèse donc {{< dc-val "ratio_rp" >}}&nbsp;fois plus que celui de la population. Ce rang tient pour chaque année de départ testée&nbsp;: dans chacune des fenêtres, qui partent de {{< dc-val "fenetres" >}} et s'arrêtent en {{< dc-val "an1" >}}, l'effet du PIB par habitant dépasse celui de la population, et la consommation a augmenté.
+
+</div>
+</div>
 
 <details class="repli">
 <summary>Les cinq fenêtres, en exajoules</summary>
@@ -157,9 +175,18 @@ Ces chiffres comptent l'énergie consommée sur le territoire de l'Union, pas ce
 
 ## Confrontation à la recherche {#recherche}
 
+<div class="paire">
+<div>
+
 Paul Brockway et quatre coauteurs, chercheurs en économie et en ingénierie de l'énergie (universités de Leeds, du Sussex et du Massachusetts, SOAS de l'université de Londres, université Calvin, IFP Énergies nouvelles), ont passé en revue en 2021 trente-trois études qui estiment l'effet rebond à l'échelle d'une économie entière, vingt et une fondées sur des modèles d'équilibre général et douze sur d'autres méthodes. Ils concluent que ces effets pourraient effacer plus de la moitié des économies d'énergie attendues de l'efficacité, et que les scénarios énergétiques mondiaux, qui en tiennent trop peu compte, pourraient sous-estimer la demande future.
 
+</div>
+<div>
+
 Sur le constat, nos chiffres concordent avec le leur&nbsp;: de 1971 à 2018, écrivent-ils, le monde n'a connu aucun découplage absolu, seulement des cas nationaux, peu nombreux, de courte durée et obtenus en partie, notent-ils, en délocalisant des productions vers d'autres pays&nbsp;; de {{< dc-val "an0" >}} à {{< dc-val "an1" >}}, la série de l'EIA ne montre pas non plus de découplage absolu à l'échelle mondiale. Sur l'explication, cette page ne teste pas la leur. Les mêmes auteurs soulignent qu'une amélioration de l'efficacité, mesurée d'une façon ou à un niveau, n'entraîne pas nécessairement une amélioration mesurée d'une autre façon ou à un autre niveau. Une intensité énergétique agrégée ne mesure donc pas l'efficacité, et aucun taux de rebond ne se déduit d'une décomposition comme celle-ci.
+
+</div>
+</div>
 
 Le résultat dépend aussi de l'édition des données de PIB. Gregor Semieniuk, économiste à l'université du Massachusetts à Amherst, a comparé en 2024 dix éditions successives des indicateurs mondiaux de l'Agence internationale de l'énergie, de 2013 à 2023&nbsp;: d'une édition à l'autre, la baisse annuelle de l'intensité énergétique mondiale de 1971 à 2010 va de 0,76&nbsp;% à 0,94&nbsp;% avec un PIB aux taux de change de marché, et de 1,08&nbsp;% à 1,21&nbsp;% en parité de pouvoir d'achat. La consommation d'énergie, elle, change peu d'une édition à l'autre&nbsp;: c'est la révision du PIB qui déplace le résultat. Cette page fait varier la conversion du PIB sur une seule édition des séries de l'EIA&nbsp;; elle ne teste pas la sensibilité à l'édition, et le rapport entre l'effet de l'intensité et celui de la population, qui s'inverse aux taux de change de marché, pourrait y être sensible.
 
