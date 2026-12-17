@@ -1,5 +1,15 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-17 — Veille du projet de loi de finances : échecs répétés corrigés (`plf-veille.yml`, `veille_plf.py`)
+
+- **Cause** : senat.fr injoignable depuis une partie des machines de GitHub (du 13 au 17/12 : 7 passages sur 8 chez AWS,
+  1 sur 8 chez Azure ; jamais depuis le poste). Le témoin en ligne arrêtait alors toute la veille.
+- **Correction** : étape « Joindre le Senat » ; Sénat injoignable = Assemblée lue seule, passage réussi, aucun ticket ouvert
+  ni fermé ; échec seulement si le Sénat n'est pas lu depuis 36 h ; six passages par jour au lieu de trois.
+- **Second défaut, silencieux** : frontière de lecture figée au 27/11 depuis le 30/11 (l'index du Sénat porte deux n° 31) ;
+  elle passe au 08/12. Essais ajoutés, chacun vu échouer sans sa correction ; `check-all --ci` à 0.
+- **Reste, à la main** (`/suivi-plf-2027`) : les pages en sont au 2/12.
+
 ## 2026-12-15 (suite) — `/livres/` refondue en maquette A « La une » (FR et EN), décisions de l'auteur du 15/12
 
 - *L'Odyssée des idées* à la une (question, thèse, extrait vérifié à déplier, note relevée, six escales en accès libre) ;

@@ -4,6 +4,8 @@
     python scripts/sources_collectivites/veille_plf.py releve      # lit les seances nouvelles, n'ecrit rien
     python scripts/sources_collectivites/veille_plf.py integrer    # ecrit le registre si un resultat est sans ambiguite
     python scripts/sources_collectivites/veille_plf.py temoin      # temoins : Assemblee (19/10/2026), Senat (03/12/2025)
+    python scripts/sources_collectivites/veille_plf.py joindre     # senat.fr joignable d'ici ? sortie 0 (oui) ou 3 (non)
+    --sans-senat (temoin, integrer, releve) : senat.fr injoignable de cette machine, sa lecture attend le passage suivant
 
 Decision de l'auteur (05/11/2026) : « pour la mise a jour des donnees du site il faut une surveillance et une mise a
 jour automatisee ». Lancee par .github/workflows/plf-veille.yml. Etendue au Senat le 19/11/2026 (auteur : « la mise a
@@ -62,6 +64,7 @@ import html
 import io
 import json
 import re
+import socket
 import sys
 import time
 import urllib.error
@@ -96,6 +99,26 @@ def lire_url(url: str) -> bytes:
                 raise
             print("  reseau : %s -- nouvelle tentative dans %d s (%s)" % (e, (5, 20)[essai], url))
             time.sleep((5, 20)[essai])
+
+
+def joindre_senat() -> str | None:
+    """None si www.senat.fr accepte une connexion (trois essais de 15 s au plus), sinon le motif, adresse par adresse.
+    17/12/2026 : du 13 au 17/12, senat.fr est reste injoignable dans 7 passages sur 8 des machines de GitHub hebergees chez
+    AWS et 1 sur 8 chez Azure ; un passage ulterieur, sur une autre machine, le joint le plus souvent. « Network is
+    unreachable » n'en disait rien : c'est l'echec de l'adresse IPv6, que ces machines n'ont pas, et urllib ne montre que
+    lui ; le vrai motif est l'expiration de l'adresse IPv4."""
+    motif = ""
+    for essai in range(3):
+        try:
+            socket.create_connection(("www.senat.fr", 443), timeout=15, all_errors=True).close()
+            return None
+        except ExceptionGroup as g:
+            motif = " ; ".join(str(e) for e in g.exceptions)
+        except OSError as e:
+            motif = str(e)
+        if essai < 2:
+            time.sleep((5, 20)[essai])
+    return motif
 
 
 def texte(brut: str) -> str:
@@ -621,8 +644,11 @@ def amendements_commission(brut: bytes, suivis_: set[int]) -> list[dict]:
 def frontiere(listing: list[dict], lues: set, depuis: str) -> str | None:
     """Derniere date de seance telle que toutes les seances du Senat, de la premiere posterieure a la frontiere de
     lecture jusqu'a elle, sont publiees (numeros consecutifs dans l'index) ET lues ; None si rien n'avance."""
-    avant = [s["numero"] for s in listing if s["date"] < depuis]
-    attendu = (max(avant) + 1) if avant else None
+    # Le numero attendu suit celui de la DERNIERE seance anterieure, non le plus grand : l'index du Senat donne le n° 31 a
+    # la seance du 4/11/2026 (entre les n° 14 et 16) comme a celle du 28/11, et la frontiere est restee au 27/11 du 30/11
+    # au 17/12 alors que les seances suivantes etaient lues.
+    avant = [s for s in listing if s["date"] < depuis]
+    attendu = (max(avant, key=lambda s: s["date"])["numero"] + 1) if avant else None
     f = None
     for s in [s for s in listing if s["date"] >= depuis]:
         if attendu is not None and s["numero"] != attendu:
@@ -807,19 +833,25 @@ def passer_senat(v: dict, tech: dict, ecrire: bool, tickets: list, aujourdhui: d
     return change
 
 
-def passer_tout(v: dict, t: dict, ecrire: bool, aujourdhui: dt.date | None = None) -> tuple[bool, list]:
+def passer_tout(v: dict, t: dict, ecrire: bool, aujourdhui: dt.date | None = None, senat: bool = True) -> tuple[bool, list]:
     """Une veille complete sur les registres en memoire : rend (fait, tickets). Un fait integre fait avancer `etat_au` a
-    la date de la derniere evolution integree ; une lecture sans fait ne change que le registre technique t."""
-    tickets, an = [], []
+    la date de la derniere evolution integree ; une lecture sans fait ne change que le registre technique t.
+    `senat` faux (senat.fr injoignable) : l'Assemblee seule, sans avancer la frontiere commune aux deux chambres, sinon
+    les seances du Senat non lues passeraient derriere elle et ne le seraient jamais."""
+    tickets, an, frontiere_avant = [], [], t["frontiere"]
     fait = passer_an(v, t, ecrire, an)
     tickets += [(x.split(" : ")[0], x, False) for x in an]
-    fait = passer_senat(v, t, ecrire, tickets, aujourdhui) or fait
+    if senat:
+        fait = passer_senat(v, t, ecrire, tickets, aujourdhui) or fait
+    else:
+        t["frontiere"] = frontiere_avant
+        print("Senat : non lu a ce passage (senat.fr injoignable) ; sa lecture attend le passage suivant")
     if fait:
         v["etat_au"] = date_evolution(v)
     return fait, tickets
 
 
-def passer(ecrire: bool) -> int:
+def passer(ecrire: bool, senat: bool = True) -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     v = json.loads(REGISTRE.read_text(encoding="utf-8"))
     if v.get("termine"):
@@ -827,7 +859,7 @@ def passer(ecrire: bool) -> int:
         return 0
     t = json.loads(TECHNIQUE.read_text(encoding="utf-8"))
     lecture_avant = (t["frontiere"], sorted(t["seances_lues"]))
-    fait, tickets = passer_tout(v, t, ecrire)
+    fait, tickets = passer_tout(v, t, ecrire, senat=senat)
     for titre, detail, bloquant in tickets:
         # Titre (unique : un ticket par fait) puis detail, separes par une tabulation (format de maj-sources.yml).
         sys.stdout.buffer.write(("VEILLE\tProjet de loi de finances : %s\t%s%s\n" % (
@@ -899,9 +931,10 @@ def temoin_senat(source: str = "archive") -> int:
     return 0 if ok and mord and complet else 1
 
 
-def temoin() -> int:
+def temoin(senat: bool = True) -> int:
     """Le releve doit retrouver, dans le compte rendu archive du 19/10, les decisions deja au registre (Assemblee) ;
-    et, au Senat, les decisions connues du 3/12/2025 (archive du depot, puis page en ligne)."""
+    et, au Senat, les decisions connues du 3/12/2025 (archive du depot, puis page en ligne). `senat` faux : la page en
+    ligne n'est pas relue, et le Senat ne l'est pas non plus a ce passage (integrer --sans-senat)."""
     sys.stdout.reconfigure(encoding="utf-8")
     v = json.loads(REGISTRE.read_text(encoding="utf-8"))
     attendu = {(a["article"], a["statut"]) for a in v["articles"] if a["seance"].startswith("AN-2026-10-19")}
@@ -914,7 +947,11 @@ def temoin() -> int:
     print("Temoin veille PLF : attendu %d, retrouve %d, manquant %s, en trop %s" % (len(attendu), len(trouve & attendu),
                                                                                    sorted(manque), sorted(trop)))
     an = 1 if manque or trop else 0
-    return max(an, temoin_senat("archive"), temoin_senat("ligne"))
+    archive = temoin_senat("archive")
+    if not senat:
+        print("Temoin Senat (ligne) : non rejoue, senat.fr injoignable")
+        return max(an, archive)
+    return max(an, archive, temoin_senat("ligne"))
 
 
 if __name__ == "__main__":
@@ -922,4 +959,10 @@ if __name__ == "__main__":
     if cmd == "temoin-senat":
         sys.stdout.reconfigure(encoding="utf-8")
         sys.exit(temoin_senat(sys.argv[2] if len(sys.argv) > 2 else "archive"))
-    sys.exit(temoin() if cmd == "temoin" else passer(cmd == "integrer"))
+    if cmd == "joindre":
+        sys.stdout.reconfigure(encoding="utf-8")
+        motif = joindre_senat()
+        print("senat.fr : %s" % ("joignable" if motif is None else "injoignable de cette machine (%s)" % motif))
+        sys.exit(0 if motif is None else 3)
+    avec_senat = "--sans-senat" not in sys.argv[2:]
+    sys.exit(temoin(avec_senat) if cmd == "temoin" else passer(cmd == "integrer", avec_senat))

@@ -9,22 +9,31 @@ name: Veille du projet de loi de finances (etat au Parlement)
 # Publier seulement ce qui change (decision de l'auteur du 30/11/2026, « C renforce ») : un fait nouveau confirme
 # change plf_votes.json (registre des faits) et seul il fait regenerer et publier ; une lecture sans fait ne change que
 # plf_veille.json (registre technique : frontiere de lecture, seances lues), consigne seul, sans regenerer ni deployer.
+# senat.fr injoignable (17/12/2026) : du 13 au 17/12, 7 passages sur 8 ont echoue sur les machines que GitHub loue chez AWS,
+# 1 sur 8 chez Azure ; la machine ne se choisit pas, la cause n'est pas connue. Un tel passage lit l'Assemblee
+# seule et reussit, sans ouvrir ni fermer de ticket ; la lecture du Senat attend le passage suivant (six par jour au lieu
+# de trois). Le flux n'echoue que si le Senat n'a pas ete lu depuis SENAT_MUET_H heures : une panne durable se signale.
 # Condition de mort : veille_plf.py ne fait plus rien quand plf_votes.json porte "termine": true (loi de finances
 # promulguee) ; ce fichier se retire dans le meme commit que ce drapeau.
 
 on:
   schedule:
     - cron: '30 6 * * *'     # 07:30 a Paris : seances de la veille au soir
+    - cron: '30 9 * * *'
     - cron: '30 12 * * *'    # 13:30 a Paris
+    - cron: '30 16 * * *'
     - cron: '30 19 * * *'    # 20:30 a Paris
+    - cron: '30 23 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
   issues: write
+  actions: read    # dernier passage qui a lu le Senat
 
 env:
   HUGO_VERSION: 0.147.0
+  SENAT_MUET_H: 36
 
 # 30/11/2026 (verification contradictoire, n. 14) : shell explicite = bash -eo pipefail. Sans lui (bash -e), un plantage
 # de la veille dans « veille_plf.py integrer | tee » etait masque par le succes de tee : la veille mourait en silence.
@@ -42,16 +51,28 @@ jobs:
     outputs:
       changed: ${{ steps.diff.outputs.changed }}
       sha: ${{ steps.push.outputs.sha }}
+      senat: ${{ steps.senat.outputs.joint }}
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
+      - name: Joindre le Senat
+        id: senat
+        run: |
+          code=0
+          python3 scripts/sources_collectivites/veille_plf.py joindre || code=$?
+          case "$code" in
+            0) echo "joint=true" >> "$GITHUB_OUTPUT" ;;
+            3) echo "joint=false" >> "$GITHUB_OUTPUT" ;;
+            *) exit "$code" ;;   # plantage du script : jamais pris pour une panne de reseau
+          esac
+
       - name: Temoins de l'extracteur (Assemblee, 19/10/2026 ; Senat, 03/12/2025, archive et en ligne, et temoin negatif), essais et gardes du generateur
         run: |
           python3 scripts/sources_collectivites/test_veille_plf.py
-          python3 scripts/sources_collectivites/veille_plf.py temoin
+          python3 scripts/sources_collectivites/veille_plf.py temoin ${{ steps.senat.outputs.joint == 'false' && '--sans-senat' || '' }}
           # 30/11/2026 (releve des tournures, G2-1) : chaque garde du generateur qui protege une phrase du projet de loi
           # doit mordre a chaque passage, sinon la veille s'arrete avant de rien lire. Mordre = sortie en echec, message
           # ARRET, et ni « controle ABSENT » (le generateur s'arrete aussi quand AUCUNE garde n'a mordu) ni « mutation
@@ -67,8 +88,14 @@ jobs:
             echo "Temoin $m : la garde mord."
           done
 
+      # Le nom de cette etape sert de preuve a la derniere etape (dernier passage qui a lu le Senat) : les changer ensemble.
       - name: Lire les seances nouvelles et integrer les resultats sans ambiguite
+        if: steps.senat.outputs.joint == 'true'
         run: python3 scripts/sources_collectivites/veille_plf.py integrer | tee "${{ runner.temp }}/veille.txt"
+
+      - name: Lire l'Assemblee seule (Senat injoignable)
+        if: steps.senat.outputs.joint == 'false'
+        run: python3 scripts/sources_collectivites/veille_plf.py integrer --sans-senat | tee "${{ runner.temp }}/veille.txt"
 
       - name: Detecter un fait nouveau (registre des faits) ou une lecture nouvelle (registre technique)
         id: diff
@@ -173,6 +200,22 @@ jobs:
                   'Le qualifier dans scripts/sources_collectivites/plf_votes.json (citation verbatim), puis verifier_plf_votes.py.' });
             }
 
+      - name: Senat injoignable, depuis quand n'a-t-il pas ete lu ?
+        if: ${{ !cancelled() && steps.senat.outputs.joint == 'false' }}
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const LU = 'Lire les seances nouvelles et integrer les resultats sans ambiguite';
+            const seuil = Number(process.env.SENAT_MUET_H), o = { owner: context.repo.owner, repo: context.repo.repo };
+            const heures = d => (Date.now() - new Date(d)) / 3.6e6;
+            const { data } = await github.rest.actions.listWorkflowRuns({ ...o, workflow_id: 'plf-veille.yml', branch: 'main', status: 'completed', per_page: 50 });
+            for (const r of data.workflow_runs.filter(r => heures(r.created_at) <= seuil)) {
+              const { data: j } = await github.rest.actions.listJobsForWorkflowRun({ ...o, run_id: r.id });
+              const lu = j.jobs.flatMap(x => x.steps || []).find(s => s.name === LU && s.conclusion === 'success');
+              if (lu) { core.notice('senat.fr injoignable de cette machine ; Senat lu il y a ' + heures(lu.completed_at).toFixed(1) + ' h : lecture reportee au passage suivant.'); return; }
+            }
+            core.setFailed('senat.fr injoignable, et Senat non lu depuis plus de ' + seuil + ' h : panne durable.');
+
   deploy:
     needs: update
     if: needs.update.outputs.changed == 'true'
@@ -187,11 +230,12 @@ jobs:
 
   alerte:
     needs: [update, deploy]
-    if: ${{ !cancelled() }}
+    # Lecture du Senat reportee : ce passage ne prouve rien, il n'ouvre ni ne ferme le ticket.
+    if: ${{ !cancelled() && !(needs.update.result == 'success' && needs.update.outputs.senat == 'false' && needs.deploy.result != 'failure') }}
     permissions:
       issues: write
     uses: ./.github/workflows/ticket-flux.yml
     with:
       titre: 'Veille du projet de loi de finances : echec du workflow'
       resultat: ${{ (needs.update.result == 'failure' || needs.deploy.result == 'failure') && 'failure' || 'success' }}
-      corps: "La veille du projet de loi de finances a echoue (temoin, lecture de l Assemblee ou du Senat, verification des citations, garde du generateur, controles ou push). Repli : `python scripts/sources_collectivites/veille_plf.py integrer` en local, puis verifier_plf_votes.py et update_dette_collectivites.py."
+      corps: "La veille du projet de loi de finances a echoue (temoin, lecture de l Assemblee ou du Senat, Senat non lu depuis plus de 36 h, verification des citations, garde du generateur, controles ou push). Repli : `python scripts/sources_collectivites/veille_plf.py integrer` en local, puis verifier_plf_votes.py et update_dette_collectivites.py."

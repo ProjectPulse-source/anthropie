@@ -136,6 +136,11 @@ def main():
     lst[2]["numero"] = 23
     ok(V.frontiere(lst, {"SENAT-2026-11-19", "SENAT-2026-11-23"}, "2026-11-19") == "2026-11-23", "Senat : frontiere sans trou")
     ok(V.frontiere(lst, {"SENAT-2026-11-23"}, "2026-11-19") is None, "Senat : seance non lue")
+    # 17/12/2026 : numero en double dans l'index (n° 31 au 4/11 et au 28/11) : la frontiere n'avancait plus.
+    lst = [{"date": "2026-11-26", "numero": 29}, {"date": "2026-11-27", "numero": 30}, {"date": "2026-11-28", "numero": 31},
+           {"date": "2026-11-04", "numero": 31}, {"date": "2026-11-29", "numero": 32}]
+    ok(V.frontiere(lst, {"SENAT-2026-11-27", "SENAT-2026-11-28", "SENAT-2026-11-29"}, "2026-11-27") == "2026-11-29",
+       "Senat : numero en double dans l'index -> la frontiere avance")
     # 30/11/2026 : page publiee par morceaux (seance du 28/11 : « (À suivre) », sans intitule de point ni navigation).
     ok(V.incomplet([("P", "Sommaire"), ("ART", "Article 35"), ("P", "(À suivre)")]), "Senat : morceau « (À suivre) » -> incomplet")
     ok(V.incomplet([("P", "(La séance est levée à minuit.)")]), "Senat : page sans signature -> incomplet")
@@ -296,6 +301,41 @@ def main():
     finally:
         urllib.request.urlopen, V.time.sleep = vraie, attente
     ok(lu == b"page" and http_relu == "1 appel(s)", "lire_url : panne passagere retentee, 404 jamais retente (%s)" % http_relu)
+    # 17/12/2026 : senat.fr injoignable de certaines machines de GitHub. L'Assemblee se lit seule, le Senat n'est pas appele,
+    # et la frontiere commune ne bouge pas, meme quand il n'est plus saisi (etape « senat_ensemble ») : sinon ses seances non
+    # lues passeraient derriere elle.
+    demandees = []
+    V.seances_listees = lambda page, ed: [("2026-12-15", "seance/temoin", 1)]
+    V.lire_url = lambda url: (demandees.append(url), b"" if url == V.LISTE else ("Sommaire " + TETE + FIN).encode("utf-8"))[1]
+    try:
+        v, t = copy.deepcopy(reg), {"frontiere": "2026-11-27", "seances_lues": []}
+        v["etapes"].append({"etape": "senat_ensemble", "seance": "x"})
+        avant = copy.deepcopy(v)
+        fait, tick = V.passer_tout(v, t, False, dt_.date(2026, 12, 16), senat=False)
+    finally:
+        V.seances_listees, V.lire_url = listees, reel
+    ok(not fait and v == avant and not tick and t == {"frontiere": "2026-11-27", "seances_lues": ["AN-2026-12-15-1"]}
+       and not any("senat.fr" in u for u in demandees), "Senat injoignable : Assemblee lue seule, frontiere inchangee")
+    # joindre_senat : panne qui dure -> motif des deux adresses (l'IPv6 seule masquait l'expiration de l'IPv4) ; panne
+    # passagere -> joignable au troisieme essai.
+    appels, vraie, attente = [], V.socket.create_connection, V.time.sleep
+
+    def connexion(adresse, timeout=None, all_errors=False):
+        appels.append(adresse)
+        if len(appels) < reussite:
+            raise ExceptionGroup("create_connection failed", [OSError(101, "Network is unreachable"), TimeoutError("timed out")])
+        return io.BytesIO()
+    V.socket.create_connection, V.time.sleep = connexion, (lambda s: None)
+    try:
+        reussite = 9
+        dure, n_dure = V.joindre_senat(), len(appels)
+        appels.clear()
+        reussite = 3
+        passagere = V.joindre_senat()
+    finally:
+        V.socket.create_connection, V.time.sleep = vraie, attente
+    ok(n_dure == 3 and "timed out" in (dure or "") and "unreachable" in dure and passagere is None,
+       "joindre_senat : panne qui dure -> motif complet ; panne passagere -> joignable (%s)" % dure)
     print("Veille PLF : %d essai(s) en echec%s" % (len(echecs), (" : " + ", ".join(echecs)) if echecs else ". OK"))
     return 1 if echecs else 0
 
