@@ -1,14 +1,15 @@
-# relu le 2026-11-30 ; texte servi de /en/why-does-public-debt-rise/ ; empreinte fbbf020e4d4cc7c1 (530 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /en/why-does-public-debt-rise/ ; empreinte 08b5c39851fc3b1b (530 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Why does French public debt rise?
+By Stéphane Lalut, economist and essayist.
 Between 1995 and 2025, French public debt went from 57.8% to 115.7% of GDP: it doubled as a share of the wealth produced.
 Of these 57.9 points of GDP, public deficits excluding interest, known as primary deficits, contributed 50.5.
 This balance shows which terms drove the debt up, not why the deficits existed.
-Page updated 17 November 2026
+Page updated 17 December 2026
 Public debt dossier
 Data · Eurostat 2025
 ↓ Charts, data and citations to reuseReuse this page
-Data last updated 7 November 2026 France, general government, Eurostat series from 1995 to 2025.
+Data last updated 17 December 2026 France, general government, Eurostat series from 1995 to 2025.
 Download: CSV · JSON · method
 France is a telling case.
 Its debt ratio doubled in thirty years, and Eurostat’s harmonised series allow that rise to be split, year by year, into the terms of a standard accounting identity.
@@ -86,7 +87,7 @@ Three institutions estimate this split, each with its own method: the European C
 Cyclically adjusted primary balance according to three estimates (IMF from 1996, Commission and OECD from 2010), and observed primary balance (Eurostat).
 The grey bands mark the two periods compared.
 Over 2022-2025, the deficit would not disappear with the business cycle alone.
-Cyclically adjusted, the primary balance is lower over 2022-2025 than over 2015-2019 in all three estimates: by 1.9 points according to the Commission (−1.1% then −3.0% of potential GDP), by 2.6 points according to the IMF (−0.5% then −3.1%) and by 1.6 points according to the OECD (−1.8% then −3.4%).
+Cyclically adjusted, the primary balance is lower over 2022-2025 than over 2015-2019 in all three estimates: by 2.0 points according to the Commission (−1.0% then −3.0% of potential GDP), by 2.6 points according to the IMF (−0.5% then −3.1%) and by 1.6 points according to the OECD (−1.8% then −3.4%).
 Over 2022-2025, the gap, calculated here, between the observed and the cyclically adjusted balances that the IMF publishes in the same edition is 0.23 points, one as a share of GDP, the other of potential GDP.
 These are three estimates, and they do not coincide.
 The Commission and the OECD also remove one-off measures (exceptional revenue or spending that does not recur), the IMF does not; and each relies on an estimate of potential output, which is not a measurement and gets revised.
@@ -98,8 +99,8 @@ That average combines surpluses in the late 1990s and deficits from 2002: the ad
 This sequence dates the deteriorations; it is not enough to establish that the crises produced them.
 Where: revenue over the recent period, spending over the long run.
 The cyclically adjusted revenue and non-interest spending published by the Commission add up exactly to its adjusted balance.
-From 2015-2019 to 2022-2025, that balance falls by 1.70 points: adjusted revenue falls by 1.62 points, adjusted spending changes by +0.09 points.
-The structural balance cited above falls by 1.9 points, a gap that may come from its also removing one-off measures, present above all in 2019.
+From 2015-2019 to 2022-2025, that balance falls by 1.75 points: adjusted revenue falls by 1.59 points, adjusted spending changes by +0.15 points.
+The structural balance cited above falls by 2.0 points, a gap that may come from its also removing one-off measures, present above all in 2019.
 Since 1996-2007, by contrast, adjusted spending has risen by 3.9 points of potential GDP and revenue by 0.9: over the long run, the rise in spending dominates.
 As with the OFCE and Treasury windows above, the answer depends on the years compared.
 What this split does not say.
@@ -113,52 +114,52 @@ IMF, cyclically adjusted
 OECD, underlying
 Observed (Eurostat)
 2015
-−1.0
+−0.9
 −0.5
 −2.1
 −1.9
 2016
-−1.0
+−0.9
 −0.3
 −1.7
 −1.9
 2017
-−1.4
+−1.3
 −0.7
 −2.3
 −1.6
 2018
-−1.0
+−0.9
 −0.1
 −1.4
 −0.6
 2019
-−1.1
+−1.0
 −0.9
 −1.6
 −0.9
 2020
-−3.3
+−3.2
 −4.7
 −2.8
 −7.7
 2021
-−4.1
+−4.0
 −3.9
 −4.3
 −5.2
 2022
-−2.7
+−2.5
 −2.4
 −2.9
 −2.8
 2023
-−3.3
+−3.2
 −3.5
 −4.0
 −3.5
 2024
-−3.5
+−3.6
 −3.8
 −4.0
 −3.7
@@ -178,7 +179,7 @@ This page’s primary balance excludes interest paid; the IMF’s excludes net i
 The gap between the two is therefore the interest received by general government: 0.37 points of GDP on average over 1996-2007 and 0.13 points over 2022-2025, to within a few hundredths.
 It is essentially a difference of definition.
 Editions.
-European Commission, AMECO, spring 2026; IMF, Fiscal Monitor, October 2026; OECD, Economic Outlook No.
+European Commission, AMECO, autumn 2026; IMF, Fiscal Monitor, October 2026; OECD, Economic Outlook No.
 119.
 The three were published on different dates and will be revised.
 Tax cuts, or revenue that slows down?
@@ -335,9 +336,9 @@ ANTHROPY – A Big History of Civilization’s Hidden Costs
 Seven ages of history for a single hypothesis: disorder is never resolved, only displaced.
 This page breaks down the rise since 1995 in accounting terms.
 ANTHROPY takes the long view: how crises, from the 2008 bank bailouts to the pandemic, ended up on public balance sheets, and who then carried them.
-$29.99paperback, 644 pagesKindle
+$29.99paperback, 644 pagesKindle: available
 Buy the paperback — $29.99Kindle edition
-Contents, excerpts and reviews →
+Contents and excerpts →
 Where these figures come from
 Eurostat, general government (S.13), national accounts ESA 2010, in national currency: Maastricht debt (gov_10dd_edpt1), interest due (gov_10a_main, D41PAY, recorded on an accrual basis), net lending or borrowing (B9), nominal GDP as published with the deficit and debt notification (gov_10dd_edpt1, B1GQ); spending (TE), revenue (TR) and balance as a share of GDP as Eurostat publishes them (gov_10a_main).
 The primary balance is the general government balance plus interest (D41PAY).
@@ -414,13 +415,13 @@ Cyclically adjusted, the primary deficit of 2022-2025 remains deeper than in 201
 Interpretive caveat.
 Three methods: the Commission and the OECD also remove one-off measures, the IMF does not.
 Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
-IMF, Fiscal Monitor, October 2026; European Commission, AMECO, spring 2026; OECD, Economic Outlook No.
+IMF, Fiscal Monitor, October 2026; European Commission, AMECO, autumn 2026; OECD, Economic Outlook No.
 119; Eurostat gov_10a_main, release of 21 October 2026
 Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Why does French public debt rise?” Eurostat, INSEE, Court of Audit, European Commission (AMECO), IMF and OECD data, retrieved 7 November 2026. https://stephane-lalut.com/en/why-does-public-debt-rise/
+“Why does French public debt rise?” Eurostat, INSEE, Court of Audit, European Commission (AMECO), IMF and OECD data, retrieved 17 December 2026. https://stephane-lalut.com/en/why-does-public-debt-rise/
 Copy citation
 In three sentences
 From end-1995 to end-2025, the French debt-to-GDP ratio went from 57.8% to 115.7%.
@@ -447,7 +448,7 @@ Cumulative accounting contributions, not amounts paid.
 Stacked bars by year, from 1996 to 2025, in points of GDP: primary deficits in orange, the interest-growth effect in blue, stock-flow adjustments in grey, the change in the ratio as a black dot.
 Two peaks, 2009 (+14.2 points) and 2020 (+16.7); an interest-growth effect of −16.8 points in 2021-2023.
 Lines of the cyclically adjusted primary balance, as % of potential GDP: IMF since 1996, Commission and OECD since 2010, and the observed balance in grey.
-Over 2015-2019 then 2022-2025: Commission −1.1 then −3.0, IMF −0.5 then −3.1, OECD −1.8 then −3.4.
+Over 2015-2019 then 2022-2025: Commission −1.0 then −3.0, IMF −0.5 then −3.1, OECD −1.8 then −3.4.
 Cover — ANTHROPY – A Big History of Civilization's Hidden Costs
 Why the debt doubled: from 57.8% to 115.7% of GDP, 1995-2025
 Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025
@@ -466,7 +467,8 @@ Eurostat gov_10dd_edpt1 (debt), gov_10a_main (B9, D41PAY), notification GDP, Fra
 Eurostat release of 21 October 2026
 Cumulative contributions to the ratio, in points of GDP: neither amounts paid nor causes.
 Totals computed before rounding, hence a possible gap of a tenth.
-Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Compiled by Stéphane Lalut,
+CC BY 4.0 · stephane-lalut.com
 Why the debt doubled: from 57.8% to 115.7% of GDP, 1995-2025
 Debt, end 1995
 Interest effect
@@ -488,7 +490,8 @@ change in the ratio
 Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025;
 Eurostat release of 21 October 2026
 Points of GDP per year; primary balance: a deficit counts as positive, a surplus as negative; the three bars add up to the change (black dot), to within a hundredth.
-Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Compiled by Stéphane Lalut,
+CC BY 4.0 · stephane-lalut.com
 Year by year: what pushed the debt-to-GDP ratio up or down, 1996-2025
 primary balance contribution
 interest-growth effect
@@ -503,29 +506,26 @@ Commission, structural
 OECD, underlying
 observed (Eurostat)
 averages 2015-2019 then 2022-2025, as % of potential GDP
-Commission: −1.1, then −3.0
+Commission: −1.0, then −3.0
 IMF: −0.5, then −3.1
 OECD: −1.8, then −3.4
 IMF, Fiscal Monitor, October 2026;
-European Commission, AMECO, spring 2026; OECD, Economic Outlook No.
+European Commission, AMECO, autumn 2026; OECD, Economic Outlook No.
 119;
 Eurostat gov_10a_main, release of 21 October 2026
 Three methods: the Commission and the
 OECD also remove one-off measures, the
 IMF does not.
 Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
-Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Compiled by Stéphane Lalut,
+CC BY 4.0 · stephane-lalut.com
 The cyclically adjusted primary deficit, according to three estimates, 1996-2025
 IMF, cyclically adjusted
 Commission, structural
 OECD, underlying
 observed (Eurostat)
-IMF, Fiscal Monitor, October 2026; European Commission, AMECO, spring 2026; OECD, Economic Outlook No.
+IMF, Fiscal Monitor, October 2026; European Commission, AMECO, autumn 2026; OECD, Economic Outlook No.
 119; Eurostat gov_10a_main, release of 21 October 2026
 Three methods: the Commission and the OECD also remove one-off measures, the IMF does not.
 Estimates based on potential output, not observed values; grey bands: 2015-2019 and 2022-2025.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/why-does-public-debt-rise/
-By Stéphane Lalut, economist and independent researcher.
-Contents and excerpts →
-$29.99paperback, 644 pagesKindle: available
-By Stéphane Lalut, economist and essayist.

@@ -236,12 +236,13 @@
   },
   {
    "id": "ameco-structurel", "producteur": "Commission européenne, DG ECFIN",
-   "objet": "AMECO, solde structurel hors intérêts (1.0.319.0.UBLGBPS), 27 pays : témoin de la section #zone-euro",
-   "mode": "manuel", "pages": ["/dette-publique-peut-elle-baisser/", "/en/can-public-debt-come-down/"],
-   "generateurs": ["update_dette_baisse.py"], "jeu": "data/dette_baisse.json",
+   "objet": "AMECO, solde structurel hors intérêts (1.0.319.0.UBLGBPS), pays de l'Union (26 dans l'édition d'automne 2026, sans la Roumanie) : témoin de la section #zone-euro ; et, pour la France, soldes corrigés du cycle (URTGAP, UUTGBP, UBLGBP) de la page sur la hausse de la dette",
+   "mode": "manuel", "pages": ["/dette-publique-peut-elle-baisser/", "/en/can-public-debt-come-down/",
+             "/pourquoi-la-dette-publique-augmente/", "/en/why-does-public-debt-rise/"],
+   "generateurs": ["update_dette_baisse.py", "update_dette_dynamique.py"], "jeu": "data/dette_baisse.json",
    "cadence": "deux éditions par an (prévisions de printemps en mai-juin, d'automne en novembre)",
-   "nature": "deux éditions par an : télécharger ameco0.zip, refaire l'extrait scripts/sources_dette/ameco_ublgbps_<date>.csv, mettre à jour AMECO, AMECO_SHA, AMECO_EDITION et SHA256SUMS",
-   "revoir_avant": "2026-11-30"
+   "nature": "deux éditions par an : télécharger ameco0.zip, refaire les deux extraits scripts/sources_dette/ameco_ublgbps_<date>.csv et ameco_fr_corrige_<date>.csv, mettre à jour AMECO, AMECO_SHA, AMECO_EDITION (update_dette_baisse.py), PIECES_CS et EDITIONS_CS (update_dette_dynamique.py) et SHA256SUMS",
+   "revoir_avant": "2027-06-15"
   },
   {
    "id": "insee-patrimoine-apu", "producteur": "Insee",

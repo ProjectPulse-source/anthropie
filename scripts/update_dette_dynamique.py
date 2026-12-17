@@ -24,7 +24,7 @@ porte les mêmes clés que `affichage`, au format anglais (point décimal, virgu
 reprennent le même dessin, textes traduits dans l'image. Les gardes de prose ne regardent que les nombres : une seule
 passe vaut pour les deux langues.
 
-Usage : python scripts/update_dette_dynamique.py [--check] [--mutation=fmi_signe|sfa_2009]
+Usage : python scripts/update_dette_dynamique.py [--check] [--mutation=fmi_signe|sfa_2009|conjoncture|prelevements]
 Sorties : data/ et static/dette_dynamique.json (blocs affichage et affichage_en), static/dette_dynamique.csv,
           data/figures_dynamique.json (clés fr et en),
           static/img/dette-dynamique-{cascade,annuelle}{,-en}.svg + .png
@@ -202,11 +202,11 @@ def depenses_recettes():
 # (2) l'écart entre le solde primaire d'Eurostat (intérêts VERSÉS déduits) et celui du FMI (intérêts NETS déduits, selon
 # la définition de l'indicateur) égale les intérêts reçus (Eurostat D41REC), à 0,1 point près chaque année.
 SOURCES_DETTE = ROOT / "scripts" / "sources_dette"
-PIECES_CS = {"ameco": "ameco_fr_corrige_2026-06-02.csv", "fmi_ca": "fmi_FM2026-10_GGCBP.json",
+PIECES_CS = {"ameco": "ameco_fr_corrige_2026-11-24.csv", "fmi_ca": "fmi_FM2026-10_GGCBP.json",
              "fmi_obs": "fmi_FM2026-10_GGXONLB.json", "ocde": "ocde_EO119_NLGXQU.csv"}
-EDITIONS_CS = {"fr": dict(ameco="AMECO, printemps 2026", fmi="Moniteur des finances publiques d’octobre 2026",
+EDITIONS_CS = {"fr": dict(ameco="AMECO, automne 2026", fmi="Moniteur des finances publiques d’octobre 2026",
                           ocde="Perspectives économiques n° 119"),
-               "en": dict(ameco="AMECO, spring 2026", fmi="Fiscal Monitor, October 2026", ocde="Economic Outlook No. 119")}
+               "en": dict(ameco="AMECO, autumn 2026", fmi="Fiscal Monitor, October 2026", ocde="Economic Outlook No. 119")}
 FEN_CS = {"avant": (2015, 2019), "apres": (2022, None), "long": (1996, 2007), "crise": (2010, 2014)}
 
 
@@ -1239,6 +1239,8 @@ def mutation(rows, cs) -> str | None:
         cs[2003]["fmi_ca"] = 0.1
     elif m == "sfa_2009":      # ajustements flux-stock de 2009 presque nuls : « pèsent aussi » serait faux
         next(r for r in rows if r["annee"] == 2009)["flux_stock"] = 0.2
+    elif m in ("conjoncture", "prelevements"):   # appliquées à la lecture des pièces (17/12/2026 : « conjoncture » finissait ici
+        pass                                      # en « mutation inconnue » avant que la garde ait pu mordre)
     elif m is not None:
         fail("mutation inconnue : %s" % m)
     return m

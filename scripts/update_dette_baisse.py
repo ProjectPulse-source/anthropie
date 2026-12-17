@@ -73,9 +73,10 @@ ZONE_EURO = ("AT", "BE", "BG", "CY", "DE", "EE", "EL", "ES", "FI", "FR", "HR", "
 # Témoin indépendant : solde primaire structurel de la Commission (AMECO 1.0.319.0.UBLGBPS, % du PIB potentiel), autre producteur,
 # corrigé du cycle, qui n'entre pas dans le calcul. Extrait archivé ; l'empreinte change avec l'édition (geste manuel, deux fois
 # par an : registre data/sources_maj.json, id « ameco-structurel »).
-AMECO = ROOT / "scripts" / "sources_dette" / "ameco_ublgbps_2026-06-02.csv"
-AMECO_SHA = "8f48c054cff8786b9a018f29553fa82330848d5b4d1cfe3992b84a237d10fd92"
-AMECO_EDITION = {"fr": "printemps 2026", "en": "spring 2026"}
+AMECO = ROOT / "scripts" / "sources_dette" / "ameco_ublgbps_2026-11-24.csv"
+AMECO_SHA = "08eaa21379078e64c5cdd630c0150767b61af66d96af829f5d0a0f14992b6c13"
+# fr : avec sa préposition, que la page n'écrit pas (« édition de printemps », « édition d'automne ») ; 17/12/2026, « édition de automne »
+AMECO_EDITION = {"fr": "d'automne 2026", "en": "autumn 2026"}
 API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/%s?format=JSON&%s"
 
 W = 720
@@ -300,6 +301,9 @@ def ameco() -> dict:
         S.setdefault(r["pays"], {})[int(r["annee"])] = float(r["solde_primaire_structurel"])
     if set(ZONE_EURO) - set(S):
         fail("AMECO : pays de la zone euro absents de l'extrait : %s" % sorted(set(ZONE_EURO) - set(S)))
+    if "--mutation-sps" in sys.argv:   # témoin positif : trois pays, dont la France, perdent 2018 ; la garde du périmètre doit arrêter
+        for p in ("FR", "DE", "IT"):
+            S[p].pop(2018, None)
     return S
 
 
@@ -380,7 +384,10 @@ def zone_euro(R: dict, fin: int, S: dict, sauf: tuple = ()) -> dict:
         med = {k: statistics.median(d[k] for d in L) for k in ("solde_primaire", "solde_stabilisant", "ecart", "taux_implicite", "croissance_nominale")}
         sl = [d for d in L if d["solde_structurel"] is not None]
         med["solde_structurel"] = statistics.median(d["solde_structurel"] for d in sl) if sl else None
-        out[cle] = dict(debut=a0, fin=a1, n=len(L), n_structurel=len(sl), pays=sorted(L, key=lambda d: d["solde_primaire"]),
+        # 17/12/2026 (édition d'automne 2026) : la Commission ne publie plus le solde structurel de la Croatie de 2014 à 2017 ;
+        # un pays sans la série sur toute la fenêtre est exclu du rang structurel, et la page dit lequel et pour quelles années.
+        sans = {d["pays"]: [a for a in range(a0, a1 + 1) if S[d["pays"]].get(a) is None] for d in L if d["solde_structurel"] is None}
+        out[cle] = dict(debut=a0, fin=a1, n=len(L), n_structurel=len(sl), sans_structurel=sans, pays=sorted(L, key=lambda d: d["solde_primaire"]),
                         ecartes=ecartes, medianes=med)
     return out
 
@@ -774,7 +781,10 @@ def gardes(fin, dec, annees, cmp_, europe, haut, bas, exc_ans):
 
 
 def rang_bas(f: dict, cle: str, dec: int = 1) -> tuple[int, list]:
-    """Rang de la France du plus bas au plus haut, à la précision affichée, et ses ex aequo."""
+    """Rang de la France du plus bas au plus haut, à la précision affichée, et ses ex aequo. Sans valeur française (série
+    structurelle absente), la France est classée après tous les pays : les gardes échouent en le disant, sans planter."""
+    if ze_fr(f)[cle] is None:
+        return (len(f["pays"]) + 1, [])
     return lg.rang({d["pays"]: d[cle] for d in f["pays"] if d[cle] is not None}, "FR", dec, decroissant=False)
 
 
@@ -818,6 +828,39 @@ def affichage_ze(ze: dict, V: dict, T: dict) -> dict:
         A[p + "sps"] = sz(x["solde_structurel"]) if x["solde_structurel"] is not None else "—"
         A[p + "sps_rang"] = rang_txt(f, "solde_structurel") if x["solde_structurel"] is not None else "—"
     f = ze["dix"]; x = ze_fr(f); m = f["medianes"]
+    # Pays comparés pour le rang structurel (17/12/2026) : tous, ou ceux pour lesquels la Commission publie la série sur
+    # toute la période ; la phrase suivante nomme les autres et les années qui leur manquent.
+    sans = f["sans_structurel"]
+    def annees(l):
+        if len(l) == 1:
+            return ("en %d" if LANG == "fr" else "in %d") % l[0]
+        if l == list(range(l[0], l[-1] + 1)) and len(l) > 2:
+            return ("de %d à %d" if LANG == "fr" else "from %d to %d") % (l[0], l[-1])
+        return ("en " if LANG == "fr" else "in ") + enumere([str(a) for a in l])
+    noms = enumere([art(p) if LANG == "fr" else PAYS_EN[p] for p in sorted(sans)])
+    quand = enumere(["%s %s" % (art(p), annees(a)) for p, a in sorted(sans.items())])
+    if not sans:
+        A["ze_sps_compares"] = "des pays comparés" if LANG == "fr" else "of the countries compared"
+        A["ze_sps_note"] = ""
+    elif LANG == "fr":
+        A["ze_sps_compares"] = "des pays comparés autres que %s" % noms
+        A["ze_sps_note"] = " La Commission ne publie pas cet indicateur pour %s." % quand
+    else:
+        A["ze_sps_compares"] = "of the countries compared other than %s" % noms
+        A["ze_sps_note"] = " The Commission does not publish this indicator for %s." % quand
+    # Note du tableau : le rang structurel de chaque période se compte parmi les pays qui ont la série sur toute la période.
+    manque = {}
+    for g in ze.values():
+        for p, l in g["sans_structurel"].items():
+            manque.setdefault(p, set()).update(l)
+    if not manque:
+        A["ze_tab_sps"] = ""
+    elif LANG == "fr":
+        A["ze_tab_sps"] = (" ; le rang du solde structurel se compte parmi les pays pour lesquels la Commission le publie sur toute la "
+                           "période, ce qu'elle ne fait pas pour %s" % enumere(["%s %s" % (art(p), annees(sorted(l))) for p, l in sorted(manque.items())]))
+    else:
+        A["ze_tab_sps"] = ("; the rank of the structural balance is counted among the countries for which the Commission publishes it "
+                           "over the whole period, which it does not do for %s" % enumere(["%s %s" % (art(p), annees(sorted(l))) for p, l in sorted(manque.items())]))
     A["ze_lib"] = A["ze_dix_lib"]; A["ze_n"] = lettres(f["n"]); A["ze_total"] = lettres(len(ZONE_EURO))
     # « 21 des 21 pays » (02/11/2026) : quand aucun pays n'est écarté, la proposition le dit autrement.
     tous = f["n"] == len(ZONE_EURO)
@@ -830,7 +873,9 @@ def affichage_ze(ze: dict, V: dict, T: dict) -> dict:
     A["ze_fr_g"] = fr(x["croissance_nominale"]); A["ze_med_g"] = fr(m["croissance_nominale"])
     A["ze_fr_stab"] = sz(x["solde_stabilisant"]); A["ze_med_stab"] = sz(m["solde_stabilisant"])
     A["ze_fr_pb"] = signe(x["solde_primaire"]); A["ze_med_pb"] = signe(m["solde_primaire"])
-    A["ze_fr_sps"] = signe(x["solde_structurel"]); A["ze_med_sps"] = signe(m["solde_structurel"])
+    # Sans valeur française, « — » : l'affichage précède les gardes, qui arrêtent alors le calcul en disant pourquoi (17/12/2026).
+    A["ze_fr_sps"] = signe(x["solde_structurel"]) if x["solde_structurel"] is not None else "—"
+    A["ze_med_sps"] = signe(m["solde_structurel"]) if m["solde_structurel"] is not None else "—"
     # Pays écartés par le témoin : les phrases qui les nomment sont des jetons entiers, écrits aussi pour le cas où aucun
     # pays n'est écarté (édition Eurostat du 21/10/2026 : tous retrouvent les ratios publiés ; enumere([]) plantait).
     n_ex = len(f["ecartes"])
@@ -922,7 +967,8 @@ def gardes_ze(ze: dict, V: dict, T: dict) -> int:
         ("zone euro, dix ans : repère « proche du pays médian » (moins d'un point d'écart)", abs(xd["solde_stabilisant"] - d["medianes"]["solde_stabilisant"]) < 1),
         ("zone euro, dix ans : solde primaire français inférieur d'au moins un point à la médiane", xd["solde_primaire"] < d["medianes"]["solde_primaire"] - 1),
         ("témoin AMECO, dix ans : solde primaire structurel le plus bas, sans ex aequo", xd["solde_structurel"] is not None and rb(d, "solde_structurel") == (1, [])),
-        ("témoin AMECO, dix ans : tous les pays comparés ont leur solde structurel", d["n_structurel"] == d["n"]),
+        ("témoin AMECO, dix ans : au plus deux pays sans la série sur toute la période, nommés par la page, la France n'en est pas",
+         d["n"] - 2 <= d["n_structurel"] and "FR" not in d["sans_structurel"]),
         ("cinq ans : solde primaire toujours le plus bas, sans ex aequo", rb(c, "solde_primaire") == (1, [])),
         ("cinq ans : « la France n'est plus en moyenne sous son repère » (écart affiché positif ou nul) et au moins deux pays ont un écart plus défavorable",
          rb(c, "ecart")[0] >= 3 and 0 <= lg.affichee(xc["ecart"]) < 2),   # < 2 : « point » au singulier dans la page

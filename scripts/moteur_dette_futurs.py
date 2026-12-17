@@ -18,7 +18,7 @@ import openpyxl
 
 ICI = Path(__file__).resolve().parent
 F = ICI / "sources_generations" / "dsm2025_country_fiches.xlsx"
-AMECO = ICI / "sources_dette" / "ameco_ublgbps_2026-06-02.csv"
+AMECO = ICI / "sources_dette" / "ameco_ublgbps_2026-11-24.csv"
 _sums = {}
 for _l in (ICI / "sources_generations" / "SHA256SUMS").read_text(encoding="utf-8").splitlines():
     if _l.strip():

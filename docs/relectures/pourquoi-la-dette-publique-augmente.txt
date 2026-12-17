@@ -1,14 +1,15 @@
-# relu le 2026-11-30 ; texte servi de /pourquoi-la-dette-publique-augmente/ ; empreinte 72314fc1fb12707c (516 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /pourquoi-la-dette-publique-augmente/ ; empreinte 737291d5d4f51cf8 (518 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Pourquoi la dette publique augmente-t-elle ?
+Par Stéphane Lalut, économiste et essayiste.
 Entre 1995 et 2025, la dette publique française est passée de 57,8 % à 115,7 % du PIB : elle a doublé en part de la richesse produite.
 Sur ces 57,9 points de PIB, les déficits publics hors intérêts, dits primaires, en apportent 50,5.
 Ce bilan dit par où la dette a augmenté, pas pourquoi les déficits ont existé.
-Page mise à jour le 17 novembre 2026
+Page mise à jour le 17 décembre 2026
 Dossier dette publique
 Données · Eurostat 2025
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-Données mises à jour le 7 novembre 2026 France, administrations publiques, séries Eurostat de 1995 à 2025.
+Données mises à jour le 17 décembre 2026 France, administrations publiques, séries Eurostat de 1995 à 2025.
 Télécharger : CSV · JSON · méthode
 Comment se décompose la hausse du ratio dette/PIB ?
 Décomposition cumulée de la variation du ratio dette/PIB, France, 1995-2025, en points de PIB (Eurostat).
@@ -82,7 +83,7 @@ Trois institutions estiment ce partage, chacune avec sa méthode : la Commission
 Solde primaire corrigé du cycle selon trois estimations (FMI depuis 1996, Commission et OCDE depuis 2010), et solde primaire observé (Eurostat).
 Les zones grises marquent les deux périodes comparées.
 Sur 2022-2025, le déficit ne se résorberait pas avec la seule conjoncture.
-Corrigé du cycle, le solde primaire est plus bas sur 2022-2025 que sur 2015-2019 dans les trois estimations : de 1,9 point selon la Commission (−1,1 % puis −3,0 % du PIB potentiel), de 2,6 points selon le FMI (−0,5 % puis −3,1 %) et de 1,6 point selon l’OCDE (−1,8 % puis −3,4 %).
+Corrigé du cycle, le solde primaire est plus bas sur 2022-2025 que sur 2015-2019 dans les trois estimations : de 2,0 points selon la Commission (−1,0 % puis −3,0 % du PIB potentiel), de 2,6 points selon le FMI (−0,5 % puis −3,1 %) et de 1,6 point selon l’OCDE (−1,8 % puis −3,4 %).
 Sur 2022-2025, l’écart, calculé ici, entre le solde observé et le solde corrigé du cycle que le FMI publie dans la même édition est de 0,23 point, l’un rapporté au PIB, l’autre au PIB potentiel.
 Ce sont trois estimations, et elles ne coïncident pas.
 La Commission et l’OCDE retirent aussi les mesures ponctuelles (recettes ou dépenses exceptionnelles, sans lendemain), le FMI non ; et chacune repose sur une estimation de la production potentielle, qui n’est pas une mesure et se révise.
@@ -94,8 +95,8 @@ Cette moyenne réunit des excédents à la fin des années 1990 et des déficits
 Cette succession date les dégradations ; elle ne suffit pas à établir que les crises les ont produites.
 Par où : les recettes sur la période récente, les dépenses sur la longue.
 Les recettes et les dépenses hors intérêts corrigées du cycle que publie la Commission redonnent exactement son solde corrigé.
-De 2015-2019 à 2022-2025, ce solde baisse de 1,70 point : les recettes corrigées reculent de 1,62 point, les dépenses corrigées varient de +0,09 point.
-Le solde structurel cité plus haut baisse de 1,9 point, un écart qui peut tenir à ce qu’il retire aussi les mesures ponctuelles, surtout présentes en 2019.
+De 2015-2019 à 2022-2025, ce solde baisse de 1,75 point : les recettes corrigées reculent de 1,59 point, les dépenses corrigées varient de +0,15 point.
+Le solde structurel cité plus haut baisse de 2,0 points, un écart qui peut tenir à ce qu’il retire aussi les mesures ponctuelles, surtout présentes en 2019.
 Depuis 1996-2007 en revanche, les dépenses corrigées ont augmenté de 3,9 points de PIB potentiel et les recettes de 0,9 : sur la longue période, la hausse des dépenses domine.
 Comme pour les fenêtres de l’OFCE et du Trésor plus haut, la réponse dépend des années comparées.
 Ce que ce partage ne dit pas.
@@ -109,52 +110,52 @@ FMI, corrigé du cycle
 OCDE, sous-jacent
 Observé (Eurostat)
 2015
-−1,0
+−0,9
 −0,5
 −2,1
 −1,9
 2016
-−1,0
+−0,9
 −0,3
 −1,7
 −1,9
 2017
-−1,4
+−1,3
 −0,7
 −2,3
 −1,6
 2018
-−1,0
+−0,9
 −0,1
 −1,4
 −0,6
 2019
-−1,1
+−1,0
 −0,9
 −1,6
 −0,9
 2020
-−3,3
+−3,2
 −4,7
 −2,8
 −7,7
 2021
-−4,1
+−4,0
 −3,9
 −4,3
 −5,2
 2022
-−2,7
+−2,5
 −2,4
 −2,9
 −2,8
 2023
-−3,3
+−3,2
 −3,5
 −4,0
 −3,5
 2024
-−3,5
+−3,6
 −3,8
 −4,0
 −3,7
@@ -174,7 +175,7 @@ Le solde primaire de cette page est calculé hors intérêts versés ; celui du 
 L’écart entre les deux égale donc les intérêts reçus par les administrations publiques : 0,37 point de PIB en moyenne sur 1996-2007 et 0,13 point sur 2022-2025, à quelques centièmes près.
 C’est pour l’essentiel une différence de définition.
 Éditions.
-Commission européenne, AMECO, printemps 2026 ; FMI, Moniteur des finances publiques d’octobre 2026 ; OCDE, Perspectives économiques n° 119.
+Commission européenne, AMECO, automne 2026 ; FMI, Moniteur des finances publiques d’octobre 2026 ; OCDE, Perspectives économiques n° 119.
 Les trois ont été publiées à des dates différentes et seront révisées.
 Baisses d’impôts ou recettes qui ralentissent ?
 Une recette peut reculer en part de PIB parce que la loi l’a réduite, ou parce qu’à législation inchangée elle croît moins vite que l’économie.
@@ -408,11 +409,11 @@ Corrigé du cycle, le déficit primaire de 2022-2025 reste plus creusé qu’en 
 Précaution d’interprétation.
 Trois méthodes : la Commission et l’OCDE retirent aussi les mesures ponctuelles, le FMI non.
 Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
-FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, printemps 2026 ; OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
+FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, automne 2026 ; OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
 Télécharger en PNG
 SVG
 Citer cette page
-Lalut, Stéphane (2026). « Pourquoi la dette publique augmente-t-elle ? » Données Eurostat, INSEE, Cour des comptes, Commission européenne (AMECO), FMI et OCDE, relevé du 7 novembre 2026. https://stephane-lalut.com/pourquoi-la-dette-publique-augmente/
+Lalut, Stéphane (2026). « Pourquoi la dette publique augmente-t-elle ? » Données Eurostat, INSEE, Cour des comptes, Commission européenne (AMECO), FMI et OCDE, relevé du 17 décembre 2026. https://stephane-lalut.com/pourquoi-la-dette-publique-augmente/
 Copier la citation
 En trois phrases
 De fin 1995 à fin 2025, le ratio dette/PIB français est passé de 57,8 % à 115,7 %.
@@ -441,7 +442,7 @@ Contributions comptables cumulées, non des sommes versées.
 Barres empilées par année, de 1996 à 2025, en points de PIB : déficits primaires en orange, effet taux-croissance en bleu, ajustements flux-stock en gris, variation du ratio en point noir.
 Deux pics, 2009 (+14,2 points) et 2020 (+16,7) ; un effet taux-croissance de −16,8 points en 2021-2023.
 Courbes du solde primaire corrigé du cycle, en % du PIB potentiel : FMI depuis 1996, Commission et OCDE depuis 2010, et solde observé en gris.
-Sur 2015-2019 puis 2022-2025 : Commission −1,1 puis −3,0, FMI −0,5 puis −3,1, OCDE −1,8 puis −3,4.
+Sur 2015-2019 puis 2022-2025 : Commission −1,0 puis −3,0, FMI −0,5 puis −3,1, OCDE −1,8 puis −3,4.
 Couverture — Dette Publique : Qui paie vraiment ?
 Pourquoi la dette a doublé : de 57,8 % à 115,7 % du PIB, 1995-2025
 Année par année : ce qui a fait monter ou baisser le ratio dette/PIB, 1996-2025
@@ -459,7 +460,8 @@ Dette fin 2025
 Eurostat gov_10dd_edpt1 (dette), gov_10a_main (B9, D41PAY), PIB de la notification, France, 1996-2025 ; mise à jour Eurostat du 21/10/2026
 Contributions cumulées au ratio, en points de PIB : ni des sommes versées, ni des causes.
 Totaux calculés avant arrondi, d'où un dixième d'écart possible.
-Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Compilation Stéphane Lalut,
+CC BY 4.0 · stephane-lalut.com
 Pourquoi la dette a doublé : de 57,8 % à 115,7 % du PIB, 1995-2025
 Dette fin 1995
 Effet des intérêts
@@ -481,7 +483,8 @@ variation du ratio
 2009 : +14,2 points 2020 : +16,7 points 2021-2023 : effet taux-croissance −16,8
 Eurostat gov_10dd_edpt1, gov_10a_main (B9, D41PAY), France, 1996-2025 ; mise à jour Eurostat du 21/10/2026
 Points de PIB par an ; solde primaire : un déficit compte en plus, un excédent en moins ; la somme des trois barres égale la variation (point noir), au centième près.
-Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Compilation Stéphane Lalut,
+CC BY 4.0 · stephane-lalut.com
 Année par année : ce qui a fait monter ou baisser le ratio dette/PIB, 1996-2025
 contribution du solde primaire
 effet taux-croissance
@@ -496,22 +499,21 @@ Commission, structurel
 OCDE, sous-jacent
 observé (Eurostat)
 moyennes 2015-2019 puis 2022-2025, en % du PIB potentiel
-Commission : −1,1, puis −3,0
+Commission : −1,0, puis −3,0
 FMI : −0,5, puis −3,1
 OCDE : −1,8, puis −3,4
-FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, printemps 2026 ;
+FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, automne 2026 ;
 OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
 Trois méthodes : la Commission et l'OCDE retirent aussi les mesures ponctuelles, le FMI non.
 Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
-Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com
+Compilation Stéphane Lalut,
+CC BY 4.0 · stephane-lalut.com
 Le déficit primaire corrigé du cycle, selon trois estimations, 1996-2025
 FMI, corrigé du cycle
 Commission, structurel
 OCDE, sous-jacent
 observé (Eurostat)
-FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, printemps 2026 ; OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
+FMI, Moniteur des finances publiques d’octobre 2026 ; Commission européenne, AMECO, automne 2026 ; OCDE, Perspectives économiques n° 119 ; Eurostat gov_10a_main, mise à jour du 21/10/2026
 Trois méthodes : la Commission et l'OCDE retirent aussi les mesures ponctuelles, le FMI non.
 Estimations fondées sur la production potentielle, non des valeurs observées ; zones grises : 2015-2019 et 2022-2025.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pourquoi-la-dette-publique-augmente/
-Par Stéphane Lalut, économiste et chercheur indépendant.
-Par Stéphane Lalut, économiste et essayiste.

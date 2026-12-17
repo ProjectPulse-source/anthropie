@@ -1,15 +1,16 @@
-# relu le 2026-11-30 ; texte servi de /en/can-public-debt-come-down/ ; empreinte c795bfec1e77cd94 (780 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /en/can-public-debt-come-down/ ; empreinte a15d77910b6898f7 (780 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 Can public debt come down?
+By Stéphane Lalut, economist and essayist.
 Yes.
 The weight of debt in GDP can fall, even while its amount rises.
 In Portugal, public debt went from 235 to 275 billion euros from end-2015 to end-2025, and its weight from 131.0% to 89.2% of GDP.
 In France, it rose by 18.7 points over the same period: general government spent more than it took in, even leaving interest aside, and that deficit weighed more than the help from interest rates and growth.
-Page updated 17 November 2026
+Page updated 17 December 2026
 Public debt dossier
 Data · Eurostat 2025
 ↓ Charts, data and citations to reuseReuse this page
-Data last updated 2 November 2026 General government, Eurostat series from 1996 to 2025.
+Data last updated 17 December 2026 General government, Eurostat series from 1996 to 2025.
 Download: CSV · JSON · method
 The weight of debt, not its amount
 The debt ratio sets what general government owes against the wealth produced in a year, gross domestic product (GDP), measured in current euros, known as nominal GDP.
@@ -267,7 +268,8 @@ What is not.
 Whether the gap comes from spending rather than revenue, or the reverse: the primary balance does not separate them.
 Nor which adjustment would be desirable, nor whether it would have changed the rates paid.
 With the Commission’s structural indicator, the ranking is the same.
-France’s structural primary balance, which the European Commission computes net of estimated cyclical effects and of one-off measures, is also the lowest of the countries compared over the same period: −2.4% of potential GDP on average, against a median of −0.8% (AMECO database, spring 2026 edition).
+France’s structural primary balance, which the European Commission computes net of estimated cyclical effects and of one-off measures, is also the lowest of the countries compared other than Croatia over the same period: −2.3% of potential GDP on average, against a median of −0.7% (AMECO database, autumn 2026 edition).
+The Commission does not publish this indicator for Croatia in 2016 and 2017.
 This check plays no part in the calculation, without being fully independent of it: the Commission starts from the same public accounts, and its adjustment rests on an estimate of potential GDP that it revises from one edition to the next.
 The OECD, which makes its own estimate of potential output, also gives France the lowest structural balance of the countries it covers over the period; the IMF, whose indicator adjusts for the cycle without removing one-off measures, places it level with Finland and Slovakia.
 The structural ranking therefore depends on the estimate used; the ranking of the observed balance does not.
@@ -287,7 +289,7 @@ Structural balance, AMECO (rank from lowest)
 −3.1 (1)
 −1.5
 −1.6 (1)
-−2.4 (1)
+−2.3 (1)
 2021-2025
 21
 −3.6 (1)
@@ -299,20 +301,20 @@ Structural balance, AMECO (rank from lowest)
 −2.9 (3 to 4)
 +0.1
 −3.0 (1)
-−2.5 (4)
+−2.5 (4 to 5)
 2015-2019
 21
 −1.3 (1)
 −0.5
 −0.8 (1)
-−1.1 (1)
+−1.0 (1)
 2010-2019
 21
 −2.1 (3)
 0.0
 −2.2 (3 to 4)
 −1.5 (1)
-Annual averages, in % of GDP (of potential GDP for the structural balance); ranks read at the displayed precision; when several countries are displayed as equal, the rank gives the places they share.
+Annual averages, in % of GDP (of potential GDP for the structural balance); ranks read at the displayed precision; when several countries are displayed as equal, the rank gives the places they share; the rank of the structural balance is counted among the countries for which the Commission publishes it over the whole period, which it does not do for Croatia from 2014 to 2017.
 Over 2016-2025 without the year 2020, France keeps the lowest primary and structural balances, and the second weakest nominal growth, after that of Finland.
 What the average gap does not add.
 Over a period, the average gap between the observed balance and the marker equals, up to its sign and by construction, the rise in the ratio excluding other adjustments, divided by the number of years: it restates the change in debt, it does not confirm it.
@@ -480,7 +482,7 @@ The primary balance is the general government balance plus interest paid.
 The identity is the one set out in Why does French public debt rise?; annual terms are cumulated over ten years, from the end of the year before the decade to the end of its last year.
 A year’s stabilising balance is that year’s interest-growth effect, excluding other adjustments.
 Changes and totals are computed before rounding: displayed figures may differ by 0.1 points.
-Structural primary balance: European Commission, AMECO database, series UBLGBPS (general government balance excluding interest, adjusted for the cycle and one-off measures, in % of potential GDP), spring 2026 edition, an extract archived with its hash; it serves as a check and enters no calculation.
+Structural primary balance: European Commission, AMECO database, series UBLGBPS (general government balance excluding interest, adjusted for the cycle and one-off measures, in % of potential GDP), autumn 2026 edition, an extract archived with its hash; it serves as a check and enters no calculation.
 The same applies to the two other checks on the structural ranking: OECD, Economic Outlook No.
 119, series NLGXQU (underlying primary balance, excluding the cycle and one-off measures, in % of potential GDP, euro-area members that belong to the OECD); IMF, Fiscal Monitor, October 2026, series GGCBP_G01_PGDP_PT (cyclically adjusted primary balance only, in % of potential GDP).
 Check: for each country and each year, the calculated debt ratio and primary balance are compared with those Eurostat publishes as a percentage of GDP, which the calculation does not use.
@@ -570,7 +572,7 @@ Download PNG
 SVG
 Cite this page
 Lalut, Stéphane (2026).
-“Can public debt come down?” Eurostat and European Commission (AMECO) data, retrieved 2 November 2026. https://stephane-lalut.com/en/can-public-debt-come-down/
+“Can public debt come down?” Eurostat and European Commission (AMECO) data, retrieved 17 December 2026. https://stephane-lalut.com/en/can-public-debt-come-down/
 Copy citation
 In three sentences
 From 2016 to 2025, primary deficits added 30.6 points of GDP to the French debt ratio, the interest-growth effect, concentrated in 2021-2023, took off 15.0, and other adjustments added 3.1: a rise of 18.7 points.
@@ -777,5 +779,3 @@ Eurostat gov_10dd_edpt1 (debt, GDP), gov_10a_main (B9, D41PAY), 2016-2025
 An accounting comparison: it says neither whether the gap comes from spending or revenue, nor which adjustment would be desirable.
 Implicit rate = interest paid / debt at the end of the previous year.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/can-public-debt-come-down/
-By Stéphane Lalut, economist and independent researcher.
-By Stéphane Lalut, economist and essayist.

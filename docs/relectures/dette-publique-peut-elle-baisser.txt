@@ -1,15 +1,16 @@
-# relu le 2026-11-30 ; texte servi de /dette-publique-peut-elle-baisser/ ; empreinte 0b53d62db24ca0da (781 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /dette-publique-peut-elle-baisser/ ; empreinte 8e4c46617d7bd27b (781 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 La dette publique peut-elle baisser ?
+Par Stéphane Lalut, économiste et essayiste.
 Oui.
 Le poids de la dette dans le PIB peut baisser, même quand son montant augmente.
 Au Portugal, la dette publique est passée de 235 à 275 milliards d’euros de fin 2015 à fin 2025, et son poids de 131,0 % à 89,2 % du PIB.
 En France, il a augmenté de 18,7 points sur la même période : les administrations ont dépensé plus qu’elles n’encaissaient, même sans compter les intérêts, et ce déficit a pesé plus lourd que l’aide des taux et de la croissance.
-Page mise à jour le 17 novembre 2026
+Page mise à jour le 17 décembre 2026
 Dossier dette publique
 Données · Eurostat 2025
 ↓ Graphiques, données et citations à réutiliserRéutiliser cette page
-Données mises à jour le 2 novembre 2026 Administrations publiques, séries Eurostat de 1996 à 2025.
+Données mises à jour le 17 décembre 2026 Administrations publiques, séries Eurostat de 1996 à 2025.
 Télécharger : CSV · JSON · méthode
 Le poids de la dette, pas son montant
 Le ratio de dette rapporte ce que doivent les administrations publiques à la richesse produite en un an, le produit intérieur brut (PIB), mesuré en euros courants, dit nominal.
@@ -267,7 +268,8 @@ Ce qui ne l’est pas.
 Que l’écart vienne des dépenses plutôt que des recettes, ou l’inverse : le solde primaire ne les sépare pas.
 Ni quel ajustement serait souhaitable, ni s’il aurait changé les taux payés.
 Avec l’indicateur structurel de la Commission, le classement est le même.
-Le solde primaire structurel de la France, que la Commission européenne calcule hors effets estimés du cycle et hors mesures ponctuelles, est lui aussi le plus bas des pays comparés sur la même période : −2,4 % du PIB potentiel en moyenne, contre une médiane de −0,8 % (base AMECO, édition de printemps 2026).
+Le solde primaire structurel de la France, que la Commission européenne calcule hors effets estimés du cycle et hors mesures ponctuelles, est lui aussi le plus bas des pays comparés autres que la Croatie sur la même période : −2,3 % du PIB potentiel en moyenne, contre une médiane de −0,7 % (base AMECO, édition d’automne 2026).
+La Commission ne publie pas cet indicateur pour la Croatie en 2016 et 2017.
 Ce témoin ne sert pas au calcul, sans en être tout à fait indépendant : la Commission part des mêmes comptes publics, et sa correction repose sur une estimation du PIB potentiel qu’elle révise d’une édition à l’autre.
 L’OCDE, qui estime elle-même ce potentiel, donne aussi à la France le solde structurel le plus bas des pays qu’elle couvre sur la période ; le FMI, dont l’indicateur corrige le cycle sans retirer les mesures ponctuelles, la place à égalité avec la Finlande et la Slovaquie.
 Le rang structurel dépend donc de l’estimation retenue ; celui du solde observé n’en dépend pas.
@@ -287,7 +289,7 @@ Solde structurel, AMECO (rang du plus bas)
 −3,1 (1)
 −1,5
 −1,6 (1)
-−2,4 (1)
+−2,3 (1)
 2021-2025
 21
 −3,6 (1)
@@ -299,20 +301,20 @@ Solde structurel, AMECO (rang du plus bas)
 −2,9 (3 à 4)
 +0,1
 −3,0 (1)
-−2,5 (4)
+−2,5 (4 à 5)
 2015-2019
 21
 −1,3 (1)
 −0,5
 −0,8 (1)
-−1,1 (1)
+−1,0 (1)
 2010-2019
 21
 −2,1 (3)
 0,0
 −2,2 (3 à 4)
 −1,5 (1)
-Moyennes annuelles, en % du PIB (du PIB potentiel pour le solde structurel) ; rangs lus à la précision affichée ; quand plusieurs pays s’affichent à égalité, le rang donne les places qu’ils occupent ensemble.
+Moyennes annuelles, en % du PIB (du PIB potentiel pour le solde structurel) ; rangs lus à la précision affichée ; quand plusieurs pays s’affichent à égalité, le rang donne les places qu’ils occupent ensemble ; le rang du solde structurel se compte parmi les pays pour lesquels la Commission le publie sur toute la période, ce qu’elle ne fait pas pour la Croatie de 2014 à 2017.
 Sur 2016-2025 sans l’année 2020, la France garde le solde primaire et le solde structurel les plus bas, et la deuxième croissance nominale la plus faible, après celle de la Finlande.
 Ce que l’écart moyen n’ajoute pas.
 Sur une période, l’écart moyen entre le solde observé et le repère est égal, au signe près et par construction, à la hausse du ratio hors autres ajustements, divisée par le nombre d’années : il redit la variation de la dette, il ne la confirme pas.
@@ -480,7 +482,7 @@ Le solde primaire est le solde des administrations publiques augmenté des inté
 L’identité est celle du volet Pourquoi la dette publique augmente-t-elle ? ; les termes annuels sont cumulés sur dix ans, de la fin de l’année qui précède la décennie à la fin de sa dernière année.
 Le solde stabilisant d’une année est l’effet taux-croissance de cette année, hors autres ajustements.
 Les variations et totaux sont calculés avant arrondi : les nombres affichés peuvent présenter un écart de 0,1 point.
-Solde primaire structurel : Commission européenne, base AMECO, série UBLGBPS (solde des administrations publiques hors intérêts, corrigé du cycle et des mesures ponctuelles, en % du PIB potentiel), édition de printemps 2026, extrait archivé avec son empreinte ; il sert de témoin et n’entre dans aucun calcul.
+Solde primaire structurel : Commission européenne, base AMECO, série UBLGBPS (solde des administrations publiques hors intérêts, corrigé du cycle et des mesures ponctuelles, en % du PIB potentiel), édition d’automne 2026, extrait archivé avec son empreinte ; il sert de témoin et n’entre dans aucun calcul.
 Mêmes réserves pour les deux autres témoins du rang structurel : OCDE, Perspectives économiques n° 119, série NLGXQU (solde primaire sous-jacent, hors cycle et mesures ponctuelles, en % du PIB potentiel, membres de la zone euro qui sont membres de l’OCDE) ; FMI, Moniteur des finances publiques d’octobre 2026, série GGCBP_G01_PGDP_PT (solde primaire corrigé du cycle seulement, en % du PIB potentiel).
 Contrôle : pour chaque pays et chaque année, le ratio de dette et le solde primaire calculés sont comparés à ceux qu’Eurostat publie en pourcentage du PIB, que le calcul n’utilise pas.
 Au-delà de 0,11 point d’écart, l’année est écartée ; une année dont Eurostat ne publie pas le ratio ne peut pas être contrôlée et l’est aussi.
@@ -568,7 +570,7 @@ Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025
 Télécharger en PNG
 SVG
 Citer cette page
-Lalut, Stéphane (2026). « La dette publique peut-elle baisser ? » Données Eurostat et Commission européenne (AMECO), relevé du 2 novembre 2026. https://stephane-lalut.com/dette-publique-peut-elle-baisser/
+Lalut, Stéphane (2026). « La dette publique peut-elle baisser ? » Données Eurostat et Commission européenne (AMECO), relevé du 17 décembre 2026. https://stephane-lalut.com/dette-publique-peut-elle-baisser/
 Copier la citation
 En trois phrases
 De 2016 à 2025, les déficits primaires ont ajouté 30,6 points de PIB au ratio de dette français, l’effet des taux et de la croissance, concentré en 2021-2023, en a retiré 15,0, et les autres ajustements en ont ajouté 3,1 : une hausse de 18,7 points.
@@ -778,5 +780,3 @@ Eurostat gov_10dd_edpt1 (dette, PIB), gov_10a_main (B9, D41PAY), 2016-2025
 Comparaison comptable : elle ne dit ni si l'écart vient des dépenses ou des recettes, ni quel ajustement serait souhaitable.
 Taux implicite = intérêts payés / dette de fin d'année précédente.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/dette-publique-peut-elle-baisser/
-Par Stéphane Lalut, économiste et chercheur indépendant.
-Par Stéphane Lalut, économiste et essayiste.

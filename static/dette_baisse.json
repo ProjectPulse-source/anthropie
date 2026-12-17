@@ -1,8 +1,8 @@
 {
- "releve_le": "2026-11-02",
+ "releve_le": "2026-12-17",
  "_licence": "CC BY 4.0 — compilation Stéphane Lalut ; sources Eurostat, Commission européenne (AMECO), OCDE, FMI",
  "meta": {
-  "releve_le": "2026-11-02",
+  "releve_le": "2026-12-17",
   "page": "https://stephane-lalut.com/dette-publique-peut-elle-baisser/",
   "licence": "CC BY 4.0",
   "perimetre": "administrations publiques (S.13), SEC 2010, monnaie nationale, PIB de la notification de déficit et de dette",
@@ -12,7 +12,7 @@
    "deficits_primaires": "déficits hors intérêts cumulés, en points de PIB (négatif : excédents)",
    "flux_stock": "variation de dette qui ne passe pas par le déficit ; résidu de l'identité",
    "solde_stabilisant": "solde primaire qui aurait laissé le ratio inchangé cette année-là, hors flux-stock : (i - g)/(1 + g) x d(t-1)",
-   "zone_euro": "membres de la zone euro au 1er janvier 2026 ; moyennes annuelles par fenêtre ; solde_structurel = AMECO UBLGBPS (Commission européenne, édition printemps 2026, % du PIB potentiel), témoin indépendant non utilisé dans le calcul",
+   "zone_euro": "membres de la zone euro au 1er janvier 2026 ; moyennes annuelles par fenêtre ; solde_structurel = AMECO UBLGBPS (Commission européenne, édition d'automne 2026, % du PIB potentiel), témoin indépendant non utilisé dans le calcul",
    "temoin": "ratios de dette et de solde primaire comparés à ceux publiés par Eurostat en % du PIB ; tolérance 0.11 point"
   }
  },
@@ -821,6 +821,7 @@
    "fin": 2025,
    "n": 21,
    "n_structurel": 21,
+   "sans_structurel": {},
    "pays": [
     {
      "pays": "BG",
@@ -829,7 +830,7 @@
      "ecart": -1.7081894861,
      "taux_implicite": 3.63696055155,
      "croissance_nominale": 10.7044139857,
-     "solde_structurel": -3.32404
+     "solde_structurel": -3.40518
     },
     {
      "pays": "BE",
@@ -838,7 +839,7 @@
      "ecart": -1.72946655592,
      "taux_implicite": 2.25328922341,
      "croissance_nominale": 3.46876058538,
-     "solde_structurel": -2.64783
+     "solde_structurel": -2.63358
     },
     {
      "pays": "SK",
@@ -847,7 +848,7 @@
      "ecart": -1.58538738353,
      "taux_implicite": 2.74379182845,
      "croissance_nominale": 5.07719364152,
-     "solde_structurel": -2.71167
+     "solde_structurel": -2.81345
     },
     {
      "pays": "FR",
@@ -856,7 +857,7 @@
      "ecart": -2.96615189127,
      "taux_implicite": 1.98786986479,
      "croissance_nominale": 1.90172102005,
-     "solde_structurel": -2.49595
+     "solde_structurel": -2.49415
     },
     {
      "pays": "AT",
@@ -865,7 +866,7 @@
      "ecart": -1.34210976422,
      "taux_implicite": 2.07249020052,
      "croissance_nominale": 3.64960569049,
-     "solde_structurel": -1.95832
+     "solde_structurel": -1.84162
     },
     {
      "pays": "FI",
@@ -874,7 +875,7 @@
      "ecart": -2.16481481883,
      "taux_implicite": 2.00173873336,
      "croissance_nominale": 2.03946391648,
-     "solde_structurel": -0.2536
+     "solde_structurel": -0.71967
     },
     {
      "pays": "DE",
@@ -883,7 +884,7 @@
      "ecart": -0.98061887457,
      "taux_implicite": 1.81945756619,
      "croissance_nominale": 3.25443247457,
-     "solde_structurel": -0.69038
+     "solde_structurel": -0.75173
     },
     {
      "pays": "HR",
@@ -892,7 +893,7 @@
      "ecart": 1.05797866065,
      "taux_implicite": 2.63691313161,
      "croissance_nominale": 7.75506508777,
-     "solde_structurel": -2.29031
+     "solde_structurel": -2.52495
     },
     {
      "pays": "EE",
@@ -901,7 +902,7 @@
      "ecart": -0.8881509702,
      "taux_implicite": 2.15946488866,
      "croissance_nominale": 4.99410776521,
-     "solde_structurel": -0.30729
+     "solde_structurel": -0.21642
     },
     {
      "pays": "LU",
@@ -910,7 +911,7 @@
      "ecart": -0.614216219934,
      "taux_implicite": 1.39339121832,
      "croissance_nominale": 4.60662988234,
-     "solde_structurel": 0.11074
+     "solde_structurel": -0.04104
     },
     {
      "pays": "LV",
@@ -919,7 +920,7 @@
      "ecart": 0.174801711728,
      "taux_implicite": 2.52821093962,
      "croissance_nominale": 6.18006227498,
-     "solde_structurel": -1.41309
+     "solde_structurel": -1.20416
     },
     {
      "pays": "SI",
@@ -928,7 +929,7 @@
      "ecart": 0.895509677317,
      "taux_implicite": 2.00870962192,
      "croissance_nominale": 5.47276289387,
-     "solde_structurel": -1.33655
+     "solde_structurel": -1.21296
     },
     {
      "pays": "NL",
@@ -937,7 +938,7 @@
      "ecart": 0.467774924851,
      "taux_implicite": 1.72946212832,
      "croissance_nominale": 4.96094156298,
-     "solde_structurel": -0.42602
+     "solde_structurel": -0.13687
     },
     {
      "pays": "LT",
@@ -946,7 +947,7 @@
      "ecart": 0.599282088234,
      "taux_implicite": 2.55587130014,
      "croissance_nominale": 6.66691731679,
-     "solde_structurel": -0.68415
+     "solde_structurel": -0.72872
     },
     {
      "pays": "MT",
@@ -955,7 +956,7 @@
      "ecart": 0.906500817355,
      "taux_implicite": 2.80008662003,
      "croissance_nominale": 6.86632610174,
-     "solde_structurel": -0.60367
+     "solde_structurel": -0.19581
     },
     {
      "pays": "ES",
@@ -964,7 +965,7 @@
      "ecart": 3.07930399371,
      "taux_implicite": 2.49491261697,
      "croissance_nominale": 5.71904705903,
-     "solde_structurel": -0.7625
+     "solde_structurel": -0.71524
     },
     {
      "pays": "IT",
@@ -973,7 +974,7 @@
      "ecart": 0.146099923563,
      "taux_implicite": 2.93675563742,
      "croissance_nominale": 2.46122909822,
-     "solde_structurel": 0.20936
+     "solde_structurel": 0.26744
     },
     {
      "pays": "IE",
@@ -982,7 +983,7 @@
      "ecart": 4.3495714733,
      "taux_implicite": 1.35834786453,
      "croissance_nominale": 7.20723991241,
-     "solde_structurel": -0.27514
+     "solde_structurel": 0.50505
     },
     {
      "pays": "PT",
@@ -991,7 +992,7 @@
      "ecart": 5.90494685269,
      "taux_implicite": 2.22558518433,
      "croissance_nominale": 5.97122885303,
-     "solde_structurel": 2.55651
+     "solde_structurel": 2.61114
     },
     {
      "pays": "CY",
@@ -1000,7 +1001,7 @@
      "ecart": 6.7122272557,
      "taux_implicite": 1.93365606777,
      "croissance_nominale": 5.55400971401,
-     "solde_structurel": 3.02369
+     "solde_structurel": 2.81304
     },
     {
      "pays": "EL",
@@ -1009,7 +1010,7 @@
      "ecart": 9.36618956949,
      "taux_implicite": 2.14872862779,
      "croissance_nominale": 5.05666663862,
-     "solde_structurel": 3.64353
+     "solde_structurel": 3.8985
     }
    ],
    "ecartes": [],
@@ -1019,7 +1020,7 @@
     "ecart": 0.174801711728,
     "taux_implicite": 2.15946488866,
     "croissance_nominale": 5.07719364152,
-    "solde_structurel": -0.68415
+    "solde_structurel": -0.71967
    }
   },
   "cinq": {
@@ -1027,6 +1028,7 @@
    "fin": 2025,
    "n": 21,
    "n_structurel": 21,
+   "sans_structurel": {},
    "pays": [
     {
      "pays": "FR",
@@ -1035,7 +1037,7 @@
      "ecart": 0.066031054578,
      "taux_implicite": 1.76790712498,
      "croissance_nominale": 5.25224872731,
-     "solde_structurel": -3.223798
+     "solde_structurel": -3.169048
     },
     {
      "pays": "MT",
@@ -1044,7 +1046,7 @@
      "ecart": 0.506751471413,
      "taux_implicite": 2.45414517714,
      "croissance_nominale": 11.4915251235,
-     "solde_structurel": -3.137826
+     "solde_structurel": -3.12445
     },
     {
      "pays": "SK",
@@ -1053,7 +1055,7 @@
      "ecart": -0.0814487826566,
      "taux_implicite": 2.30593993459,
      "croissance_nominale": 8.01036703684,
-     "solde_structurel": -3.30358
+     "solde_structurel": -3.319374
     },
     {
      "pays": "LV",
@@ -1062,7 +1064,7 @@
      "ecart": -0.232946738816,
      "taux_implicite": 1.88676463441,
      "croissance_nominale": 8.39895918654,
-     "solde_structurel": -2.97363
+     "solde_structurel": -2.838028
     },
     {
      "pays": "AT",
@@ -1071,7 +1073,7 @@
      "ecart": 0.74070335839,
      "taux_implicite": 1.6746291208,
      "croissance_nominale": 6.41090419686,
-     "solde_structurel": -2.663396
+     "solde_structurel": -2.64769
     },
     {
      "pays": "BG",
@@ -1080,7 +1082,7 @@
      "ecart": -0.400285075113,
      "taux_implicite": 2.55930628338,
      "croissance_nominale": 13.5265324005,
-     "solde_structurel": -2.933274
+     "solde_structurel": -2.744316
     },
     {
      "pays": "BE",
@@ -1089,7 +1091,7 @@
      "ecart": 2.13568206901,
      "taux_implicite": 1.94600845048,
      "croissance_nominale": 6.7309923052,
-     "solde_structurel": -2.488404
+     "solde_structurel": -2.510786
     },
     {
      "pays": "IT",
@@ -1098,7 +1100,7 @@
      "ecart": 2.46554066804,
      "taux_implicite": 2.84175055328,
      "croissance_nominale": 6.38035497351,
-     "solde_structurel": -2.919608
+     "solde_structurel": -2.905816
     },
     {
      "pays": "FI",
@@ -1107,7 +1109,7 @@
      "ecart": -0.225195169417,
      "taux_implicite": 1.44169318083,
      "croissance_nominale": 3.59663306575,
-     "solde_structurel": -0.674138
+     "solde_structurel": -0.676016
     },
     {
      "pays": "DE",
@@ -1116,7 +1118,7 @@
      "ecart": 0.773869244842,
      "taux_implicite": 1.4116574909,
      "croissance_nominale": 5.44620209336,
-     "solde_structurel": -1.316952
+     "solde_structurel": -1.199312
     },
     {
      "pays": "ES",
@@ -1125,7 +1127,7 @@
      "ecart": 4.58403852067,
      "taux_implicite": 2.29877269351,
      "croissance_nominale": 8.41637895006,
-     "solde_structurel": -1.702082
+     "solde_structurel": -1.664092
     },
     {
      "pays": "EE",
@@ -1134,7 +1136,7 @@
      "ecart": -0.47545626136,
      "taux_implicite": 1.6477254128,
      "croissance_nominale": 8.59726443668,
-     "solde_structurel": -1.068034
+     "solde_structurel": -1.184676
     },
     {
      "pays": "SI",
@@ -1143,7 +1145,7 @@
      "ecart": 3.19812537703,
      "taux_implicite": 1.85637582769,
      "croissance_nominale": 8.8158638743,
-     "solde_structurel": -2.395556
+     "solde_structurel": -2.136394
     },
     {
      "pays": "LT",
@@ -1152,7 +1154,7 @@
      "ecart": 2.83512224799,
      "taux_implicite": 1.73729359767,
      "croissance_nominale": 10.729172879,
-     "solde_structurel": -0.444826
+     "solde_structurel": -0.365806
     },
     {
      "pays": "HR",
@@ -1161,7 +1163,7 @@
      "ecart": 6.46743758563,
      "taux_implicite": 2.45447580725,
      "croissance_nominale": 13.1753275708,
-     "solde_structurel": -1.264456
+     "solde_structurel": -1.345474
     },
     {
      "pays": "NL",
@@ -1170,7 +1172,7 @@
      "ecart": 2.42185875582,
      "taux_implicite": 1.44281602557,
      "croissance_nominale": 7.49918742325,
-     "solde_structurel": -0.419592
+     "solde_structurel": -0.452184
     },
     {
      "pays": "LU",
@@ -1179,7 +1181,7 @@
      "ecart": 1.621374012,
      "taux_implicite": 1.08918913229,
      "croissance_nominale": 7.25136628865,
-     "solde_structurel": 1.057824
+     "solde_structurel": 1.088082
     },
     {
      "pays": "EL",
@@ -1188,7 +1190,7 @@
      "ecart": 12.6067461098,
      "taux_implicite": 1.83077317572,
      "croissance_nominale": 8.34356173112,
-     "solde_structurel": 1.256728
+     "solde_structurel": 1.36845
     },
     {
      "pays": "PT",
@@ -1197,7 +1199,7 @@
      "ecart": 9.18319252702,
      "taux_implicite": 2.03468514625,
      "croissance_nominale": 8.97220406856,
-     "solde_structurel": 2.057894
+     "solde_structurel": 2.08928
     },
     {
      "pays": "IE",
@@ -1206,7 +1208,7 @@
      "ecart": 5.87586903156,
      "taux_implicite": 1.45271920438,
      "croissance_nominale": 9.822833869,
-     "solde_structurel": 0.328524
+     "solde_structurel": -0.040594
     },
     {
      "pays": "CY",
@@ -1215,7 +1217,7 @@
      "ecart": 11.0981895519,
      "taux_implicite": 1.73337193405,
      "croissance_nominale": 11.4196436726,
-     "solde_structurel": 1.829578
+     "solde_structurel": 2.043086
     }
    ],
    "ecartes": [],
@@ -1225,14 +1227,20 @@
     "ecart": 2.13568206901,
     "taux_implicite": 1.83077317572,
     "croissance_nominale": 8.39895918654,
-    "solde_structurel": -1.316952
+    "solde_structurel": -1.345474
    }
   },
   "dix": {
    "debut": 2016,
    "fin": 2025,
    "n": 21,
-   "n_structurel": 21,
+   "n_structurel": 20,
+   "sans_structurel": {
+    "HR": [
+     2016,
+     2017
+    ]
+   },
    "pays": [
     {
      "pays": "FR",
@@ -1241,7 +1249,7 @@
      "ecart": -1.55978848904,
      "taux_implicite": 1.73740536304,
      "croissance_nominale": 3.16822421549,
-     "solde_structurel": -2.391589
+     "solde_structurel": -2.32014
     },
     {
      "pays": "SK",
@@ -1250,7 +1258,7 @@
      "ecart": -0.341351028633,
      "taux_implicite": 2.55328543745,
      "croissance_nominale": 5.66311885022,
-     "solde_structurel": -2.083476
+     "solde_structurel": -2.093357
     },
     {
      "pays": "ES",
@@ -1259,7 +1267,7 @@
      "ecart": 0.353800155955,
      "taux_implicite": 2.37663842763,
      "croissance_nominale": 4.66693693392,
-     "solde_structurel": -1.453586
+     "solde_structurel": -1.416118
     },
     {
      "pays": "BE",
@@ -1268,7 +1276,7 @@
      "ecart": 0.656218085388,
      "taux_implicite": 2.1034683059,
      "croissance_nominale": 4.49498057607,
-     "solde_structurel": -1.462986
+     "solde_structurel": -1.481399
     },
     {
      "pays": "LV",
@@ -1277,7 +1285,7 @@
      "ecart": 0.118416542158,
      "taux_implicite": 2.11427769038,
      "croissance_nominale": 6.34008481762,
-     "solde_structurel": -1.82239
+     "solde_structurel": -1.730766
     },
     {
      "pays": "AT",
@@ -1286,7 +1294,7 @@
      "ecart": 0.268013920455,
      "taux_implicite": 1.91699681527,
      "croissance_nominale": 4.29998993571,
-     "solde_structurel": -1.354055
+     "solde_structurel": -1.3464
     },
     {
      "pays": "EE",
@@ -1295,7 +1303,7 @@
      "ecart": -0.646509826967,
      "taux_implicite": 1.08229484368,
      "croissance_nominale": 7.24460226391,
-     "solde_structurel": -1.408801
+     "solde_structurel": -1.472815
     },
     {
      "pays": "FI",
@@ -1304,7 +1312,7 @@
      "ecart": -0.299927569118,
      "taux_implicite": 1.43789353905,
      "croissance_nominale": 2.99406549985,
-     "solde_structurel": -0.785685
+     "solde_structurel": -0.806789
     },
     {
      "pays": "IT",
@@ -1313,7 +1321,7 @@
      "ecart": -0.574994818486,
      "taux_implicite": 2.76580303397,
      "croissance_nominale": 3.26087263541,
-     "solde_structurel": -0.689306
+     "solde_structurel": -0.686462
     },
     {
      "pays": "MT",
@@ -1322,7 +1330,7 @@
      "ecart": 1.71041486168,
      "taux_implicite": 2.94634247219,
      "croissance_nominale": 9.33542294981,
-     "solde_structurel": -1.051813
+     "solde_structurel": -1.125388
     },
     {
      "pays": "BG",
@@ -1331,7 +1339,7 @@
      "ecart": 0.737415097062,
      "taux_implicite": 2.76061164471,
      "croissance_nominale": 9.90318136344,
-     "solde_structurel": -0.795963
+     "solde_structurel": -0.75811
     },
     {
      "pays": "SI",
@@ -1340,7 +1348,7 @@
      "ecart": 2.26239849784,
      "taux_implicite": 2.41602112,
      "croissance_nominale": 6.41920249957,
-     "solde_structurel": -0.879782
+     "solde_structurel": -0.708677
     },
     {
      "pays": "DE",
@@ -1349,7 +1357,7 @@
      "ecart": 1.29146932552,
      "taux_implicite": 1.42763128591,
      "croissance_nominale": 3.91919308638,
-     "solde_structurel": -0.09462
+     "solde_structurel": -0.062498
     },
     {
      "pays": "LT",
@@ -1358,7 +1366,7 @@
      "ecart": 2.07311059721,
      "taux_implicite": 2.31222090944,
      "croissance_nominale": 8.63138344669,
-     "solde_structurel": -0.634065
+     "solde_structurel": -0.606632
     },
     {
      "pays": "HR",
@@ -1367,7 +1375,7 @@
      "ecart": 3.24230160676,
      "taux_implicite": 2.84725121889,
      "croissance_nominale": 7.68633261003,
-     "solde_structurel": 0.069688
+     "solde_structurel": null
     },
     {
      "pays": "NL",
@@ -1376,7 +1384,7 @@
      "ecart": 2.21831623709,
      "taux_implicite": 1.56002709216,
      "croissance_nominale": 5.34040297866,
-     "solde_structurel": 0.445262
+     "solde_structurel": 0.433498
     },
     {
      "pays": "LU",
@@ -1385,7 +1393,7 @@
      "ecart": 1.8029890432,
      "taux_implicite": 1.35667396336,
      "croissance_nominale": 5.40712112276,
-     "solde_structurel": 1.443446
+     "solde_structurel": 1.484187
     },
     {
      "pays": "IE",
@@ -1394,7 +1402,7 @@
      "ecart": 4.50296167333,
      "taux_implicite": 2.00790852797,
      "croissance_nominale": 8.41483307775,
-     "solde_structurel": 0.955046
+     "solde_structurel": 1.043452
     },
     {
      "pays": "EL",
@@ -1403,7 +1411,7 @@
      "ecart": 4.65058885032,
      "taux_implicite": 1.76314612437,
      "croissance_nominale": 3.77022037522,
-     "solde_structurel": 4.112062
+     "solde_structurel": 4.218075
     },
     {
      "pays": "PT",
@@ -1412,7 +1420,7 @@
      "ecart": 4.9366578144,
      "taux_implicite": 2.39642504971,
      "croissance_nominale": 5.68637254063,
-     "solde_structurel": 2.093762
+     "solde_structurel": 2.104259
     },
     {
      "pays": "CY",
@@ -1421,7 +1429,7 @@
      "ecart": 7.25065025763,
      "taux_implicite": 2.06858222304,
      "croissance_nominale": 8.01658827883,
-     "solde_structurel": 2.584392
+     "solde_structurel": 2.623675
     }
    ],
    "ecartes": [],
@@ -1431,14 +1439,21 @@
     "ecart": 1.29146932552,
     "taux_implicite": 2.1034683059,
     "croissance_nominale": 5.66311885022,
-    "solde_structurel": -0.785685
+    "solde_structurel": -0.7333935
    }
   },
   "av20": {
    "debut": 2015,
    "fin": 2019,
    "n": 21,
-   "n_structurel": 21,
+   "n_structurel": 20,
+   "sans_structurel": {
+    "HR": [
+     2015,
+     2016,
+     2017
+    ]
+   },
    "pays": [
     {
      "pays": "FR",
@@ -1447,7 +1462,7 @@
      "ecart": -0.796238260411,
      "taux_implicite": 1.88961639965,
      "croissance_nominale": 2.46371649905,
-     "solde_structurel": -1.082112
+     "solde_structurel": -1.003176
     },
     {
      "pays": "ES",
@@ -1456,7 +1471,7 @@
      "ecart": 0.13108317465,
      "taux_implicite": 2.65903885245,
      "croissance_nominale": 3.83068484016,
-     "solde_structurel": -0.596868
+     "solde_structurel": -0.558726
     },
     {
      "pays": "FI",
@@ -1465,7 +1480,7 @@
      "ecart": 0.632050497241,
      "taux_implicite": 1.61528115415,
      "croissance_nominale": 2.99154921052,
-     "solde_structurel": -0.062088
+     "solde_structurel": -0.102938
     },
     {
      "pays": "SK",
@@ -1474,7 +1489,7 @@
      "ecart": 0.395338328738,
      "taux_implicite": 3.00315925681,
      "croissance_nominale": 4.28979058857,
-     "solde_structurel": -0.38528
+     "solde_structurel": -0.38986
     },
     {
      "pays": "EE",
@@ -1483,7 +1498,7 @@
      "ecart": 0.427772769481,
      "taux_implicite": 0.483579560763,
      "croissance_nominale": 6.95594719608,
-     "solde_structurel": -0.912632
+     "solde_structurel": -0.92951
     },
     {
      "pays": "LV",
@@ -1492,7 +1507,7 @@
      "ecart": 1.40979211742,
      "taux_implicite": 2.59782763274,
      "croissance_nominale": 5.35287124807,
-     "solde_structurel": -0.365646
+     "solde_structurel": -0.330652
     },
     {
      "pays": "BE",
@@ -1501,7 +1516,7 @@
      "ecart": 1.69290918241,
      "taux_implicite": 2.44531405284,
      "croissance_nominale": 3.43615073651,
-     "solde_structurel": 0.447594
+     "solde_structurel": 0.430596
     },
     {
      "pays": "LT",
@@ -1510,7 +1525,7 @@
      "ecart": 2.40251077725,
      "taux_implicite": 3.28795402283,
      "croissance_nominale": 6.40723508111,
-     "solde_structurel": 0.39028
+     "solde_structurel": 0.41129
     },
     {
      "pays": "IE",
@@ -1519,7 +1534,7 @@
      "ecart": 8.56937853637,
      "taux_implicite": 2.86850584234,
      "croissance_nominale": 13.2242191815,
-     "solde_structurel": 1.542474
+     "solde_structurel": 2.05063
     },
     {
      "pays": "AT",
@@ -1528,7 +1543,7 @@
      "ecart": 2.51176259721,
      "taux_implicite": 2.36586823558,
      "croissance_nominale": 3.69207384624,
-     "solde_structurel": 1.296074
+     "solde_structurel": 1.287418
     },
     {
      "pays": "IT",
@@ -1537,7 +1552,7 @@
      "ecart": 0.373942697727,
      "taux_implicite": 2.83492502959,
      "croissance_nominale": 1.96906577301,
-     "solde_structurel": 2.42852
+     "solde_structurel": 2.415604
     },
     {
      "pays": "BG",
@@ -1546,7 +1561,7 @@
      "ecart": 2.54069932178,
      "taux_implicite": 3.15956355019,
      "croissance_nominale": 7.29938741207,
-     "solde_structurel": 1.652524
+     "solde_structurel": 1.59308
     },
     {
      "pays": "NL",
@@ -1555,7 +1570,7 @@
      "ecart": 2.94259029049,
      "taux_implicite": 1.80288116653,
      "croissance_nominale": 4.10786253596,
-     "solde_structurel": 1.448604
+     "solde_structurel": 1.460138
     },
     {
      "pays": "PT",
@@ -1564,7 +1579,7 @@
      "ecart": 3.41669126202,
      "taux_implicite": 3.00972325783,
      "croissance_nominale": 4.37203388924,
-     "solde_structurel": 2.33169
+     "solde_structurel": 2.32834
     },
     {
      "pays": "SI",
@@ -1573,7 +1588,7 @@
      "ecart": 3.21057753942,
      "taux_implicite": 3.34572421432,
      "croissance_nominale": 5.26764736913,
-     "solde_structurel": 2.15632
+     "solde_structurel": 2.200236
     },
     {
      "pays": "HR",
@@ -1582,7 +1597,7 @@
      "ecart": 2.38725855796,
      "taux_implicite": 3.56143799452,
      "croissance_nominale": 4.2781784756,
-     "solde_structurel": 2.07694
+     "solde_structurel": null
     },
     {
      "pays": "DE",
@@ -1591,7 +1606,7 @@
      "ecart": 3.63772863043,
      "taux_implicite": 1.61369118651,
      "croissance_nominale": 3.54921604906,
-     "solde_structurel": 2.029248
+     "solde_structurel": 1.972372
     },
     {
      "pays": "CY",
@@ -1600,7 +1615,7 @@
      "ecart": 5.79608519354,
      "taux_implicite": 2.54746809496,
      "croissance_nominale": 6.01936637407,
-     "solde_structurel": 4.854958
+     "solde_structurel": 4.624046
     },
     {
      "pays": "LU",
@@ -1609,7 +1624,7 @@
      "ecart": 2.86882958128,
      "taux_implicite": 1.77295337086,
      "croissance_nominale": 3.80289816635,
-     "solde_structurel": 2.553994
+     "solde_structurel": 2.539334
     },
     {
      "pays": "EL",
@@ -1618,7 +1633,7 @@
      "ecart": 1.20441389228,
      "taux_implicite": 1.79411060606,
      "croissance_nominale": 1.02161484287,
-     "solde_structurel": 8.642154
+     "solde_structurel": 8.7376
     },
     {
      "pays": "MT",
@@ -1627,7 +1642,7 @@
      "ecart": 6.12633018955,
      "taux_implicite": 3.69354381,
      "croissance_nominale": 10.3419272969,
-     "solde_structurel": 1.825566
+     "solde_structurel": 1.696244
     }
    ],
    "ecartes": [],
@@ -1637,14 +1652,22 @@
     "ecart": 2.40251077725,
     "taux_implicite": 2.59782763274,
     "croissance_nominale": 4.2781784756,
-    "solde_structurel": 1.542474
+    "solde_structurel": 1.526609
    }
   },
   "d2010": {
    "debut": 2010,
    "fin": 2019,
    "n": 21,
-   "n_structurel": 21,
+   "n_structurel": 20,
+   "sans_structurel": {
+    "HR": [
+     2014,
+     2015,
+     2016,
+     2017
+    ]
+   },
    "pays": [
     {
      "pays": "IE",
@@ -1653,7 +1676,7 @@
      "ecart": -0.23307487093,
      "taux_implicite": 3.3944869707,
      "croissance_nominale": 8.35106911889,
-     "solde_structurel": -0.943184
+     "solde_structurel": -0.583579
     },
     {
      "pays": "ES",
@@ -1662,7 +1685,7 @@
      "ecart": -4.56334535789,
      "taux_implicite": 3.27128493212,
      "croissance_nominale": 1.59945029374,
-     "solde_structurel": -0.597324
+     "solde_structurel": -0.569401
     },
     {
      "pays": "FR",
@@ -1671,7 +1694,7 @@
      "ecart": -2.18561025065,
      "taux_implicite": 2.3757653345,
      "croissance_nominale": 2.3117635747,
-     "solde_structurel": -1.537513
+     "solde_structurel": -1.476922
     },
     {
      "pays": "SK",
@@ -1680,7 +1703,7 @@
      "ecart": -1.29393545583,
      "taux_implicite": 3.43432020359,
      "croissance_nominale": 3.97077443519,
-     "solde_structurel": -1.294868
+     "solde_structurel": -1.31148
     },
     {
      "pays": "CY",
@@ -1689,7 +1712,7 @@
      "ecart": -1.96566469938,
      "taux_implicite": 3.11329204899,
      "croissance_nominale": 2.3962805516,
-     "solde_structurel": 1.835151
+     "solde_structurel": 1.695676
     },
     {
      "pays": "SI",
@@ -1698,7 +1721,7 @@
      "ecart": -1.37638813154,
      "taux_implicite": 4.04970130582,
      "croissance_nominale": 3.03867085111,
-     "solde_structurel": 0.400923
+     "solde_structurel": 0.373204
     },
     {
      "pays": "EL",
@@ -1707,7 +1730,7 @@
      "ecart": -8.91840269497,
      "taux_implicite": 2.5686637254,
      "croissance_nominale": -2.24408634995,
-     "solde_structurel": 7.13873
+     "solde_structurel": 7.229677
     },
     {
      "pays": "LV",
@@ -1716,7 +1739,7 @@
      "ecart": -0.123619692441,
      "taux_implicite": 3.30908333341,
      "croissance_nominale": 4.87547265959,
-     "solde_structurel": -0.073693
+     "solde_structurel": -0.07432
     },
     {
      "pays": "PT",
@@ -1725,7 +1748,7 @@
      "ecart": -2.24394185601,
      "taux_implicite": 3.41845365208,
      "croissance_nominale": 2.07511233746,
-     "solde_structurel": 0.923504
+     "solde_structurel": 0.92531
     },
     {
      "pays": "HR",
@@ -1734,7 +1757,7 @@
      "ecart": -1.8400129841,
      "taux_implicite": 4.08767509708,
      "croissance_nominale": 2.15509567293,
-     "solde_structurel": 0.410421
+     "solde_structurel": null
     },
     {
      "pays": "FI",
@@ -1743,7 +1766,7 @@
      "ecart": -0.188997601933,
      "taux_implicite": 2.19607302008,
      "croissance_nominale": 2.7632406143,
-     "solde_structurel": 0.114599
+     "solde_structurel": 0.085157
     },
     {
      "pays": "LT",
@@ -1752,7 +1775,7 @@
      "ecart": 0.219608454737,
      "taux_implicite": 4.3775270566,
      "croissance_nominale": 6.32124532716,
-     "solde_structurel": 0.221415
+     "solde_structurel": 0.245976
     },
     {
      "pays": "NL",
@@ -1761,7 +1784,7 @@
      "ecart": 0.061159801539,
      "taux_implicite": 2.33845058007,
      "croissance_nominale": 2.80134216514,
-     "solde_structurel": 0.351274
+     "solde_structurel": 0.362936
     },
     {
      "pays": "BG",
@@ -1770,7 +1793,7 @@
      "ecart": 0.244824505565,
      "taux_implicite": 4.1182130295,
      "croissance_nominale": 5.0860077886,
-     "solde_structurel": 0.402624
+     "solde_structurel": 0.370966
     },
     {
      "pays": "EE",
@@ -1779,7 +1802,7 @@
      "ecart": 0.574130344307,
      "taux_implicite": 0.824886986498,
      "croissance_nominale": 7.2915914694,
-     "solde_structurel": -0.190611
+     "solde_structurel": -0.19882
     },
     {
      "pays": "BE",
@@ -1788,7 +1811,7 @@
      "ecart": 0.445937836944,
      "taux_implicite": 2.97929435582,
      "croissance_nominale": 3.26776509872,
-     "solde_structurel": 0.170777
+     "solde_structurel": 0.155382
     },
     {
      "pays": "AT",
@@ -1797,7 +1820,7 @@
      "ecart": 1.11211766029,
      "taux_implicite": 2.89183691915,
      "croissance_nominale": 3.29419863818,
-     "solde_structurel": 1.194679
+     "solde_structurel": 1.178626
     },
     {
      "pays": "IT",
@@ -1806,7 +1829,7 @@
      "ecart": -1.09778940368,
      "taux_implicite": 3.33966948213,
      "croissance_nominale": 1.29583810854,
-     "solde_structurel": 2.650836
+     "solde_structurel": 2.651641
     },
     {
      "pays": "LU",
@@ -1815,7 +1838,7 @@
      "ecart": 2.17275175966,
      "taux_implicite": 2.16702270474,
      "croissance_nominale": 4.8110897759,
-     "solde_structurel": 2.209792
+     "solde_structurel": 2.093638
     },
     {
      "pays": "MT",
@@ -1824,7 +1847,7 @@
      "ecart": 4.08625880367,
      "taux_implicite": 4.18520273568,
      "croissance_nominale": 8.84506722342,
-     "solde_structurel": 1.064445
+     "solde_structurel": 0.967248
     },
     {
      "pays": "DE",
@@ -1833,7 +1856,7 @@
      "ecart": 2.74667382822,
      "taux_implicite": 2.22553948563,
      "croissance_nominale": 3.6204426965,
-     "solde_structurel": 1.880358
+     "solde_structurel": 1.858981
     }
    ],
    "ecartes": [],
@@ -1843,7 +1866,7 @@
     "ecart": -0.188997601933,
     "taux_implicite": 3.27128493212,
     "croissance_nominale": 3.26776509872,
-    "solde_structurel": 0.400923
+    "solde_structurel": 0.366951
    }
   }
  },
@@ -2209,7 +2232,7 @@
   "ze_an_ecart": "−3,0",
   "ze_an_ecart_rang": "1",
   "ze_an_sps": "−2,5",
-  "ze_an_sps_rang": "4",
+  "ze_an_sps_rang": "4 à 5",
   "ze_cinq_lib": "2021-2025",
   "ze_cinq_n": "21",
   "ze_cinq_n_sps": "21",
@@ -2222,27 +2245,27 @@
   "ze_cinq_sps_rang": "2",
   "ze_dix_lib": "2016-2025",
   "ze_dix_n": "21",
-  "ze_dix_n_sps": "21",
+  "ze_dix_n_sps": "20",
   "ze_dix_pb": "−3,1",
   "ze_dix_pb_rang": "1",
   "ze_dix_stab": "−1,5",
   "ze_dix_ecart": "−1,6",
   "ze_dix_ecart_rang": "1",
-  "ze_dix_sps": "−2,4",
+  "ze_dix_sps": "−2,3",
   "ze_dix_sps_rang": "1",
   "ze_av20_lib": "2015-2019",
   "ze_av20_n": "21",
-  "ze_av20_n_sps": "21",
+  "ze_av20_n_sps": "20",
   "ze_av20_pb": "−1,3",
   "ze_av20_pb_rang": "1",
   "ze_av20_stab": "−0,5",
   "ze_av20_ecart": "−0,8",
   "ze_av20_ecart_rang": "1",
-  "ze_av20_sps": "−1,1",
+  "ze_av20_sps": "−1,0",
   "ze_av20_sps_rang": "1",
   "ze_d2010_lib": "2010-2019",
   "ze_d2010_n": "21",
-  "ze_d2010_n_sps": "21",
+  "ze_d2010_n_sps": "20",
   "ze_d2010_pb": "−2,1",
   "ze_d2010_pb_rang": "3",
   "ze_d2010_stab": "0,0",
@@ -2250,6 +2273,9 @@
   "ze_d2010_ecart_rang": "3 à 4",
   "ze_d2010_sps": "−1,5",
   "ze_d2010_sps_rang": "1",
+  "ze_sps_compares": "des pays comparés autres que la Croatie",
+  "ze_sps_note": " La Commission ne publie pas cet indicateur pour la Croatie en 2016 et 2017.",
+  "ze_tab_sps": " ; le rang du solde structurel se compte parmi les pays pour lesquels la Commission le publie sur toute la période, ce qu'elle ne fait pas pour la Croatie de 2014 à 2017",
   "ze_lib": "2016-2025",
   "ze_n": "21",
   "ze_total": "21",
@@ -2263,11 +2289,11 @@
   "ze_med_stab": "−1,8",
   "ze_fr_pb": "−3,1",
   "ze_med_pb": "−0,8",
-  "ze_fr_sps": "−2,4",
-  "ze_med_sps": "−0,8",
+  "ze_fr_sps": "−2,3",
+  "ze_med_sps": "−0,7",
   "ze_hors": "aucun n'est écarté par le contrôle : chaque année de chaque pays retrouve les ratios publiés par Eurostat à la marge d'arrondi près",
   "ze_reint": "Ce classement porte donc sur tous les membres actuels de la zone euro.",
-  "ze_edition": "printemps 2026",
+  "ze_edition": "d'automne 2026",
   "ze_s20_g": "la deuxième croissance nominale la plus faible, après celle de la Finlande",
   "ze_cinq_tous": "tous les pays sauf l'Irlande",
   "ze_cinq_pire_n": "cinq",
@@ -2604,7 +2630,7 @@
   "ze_an_ecart": "−3.0",
   "ze_an_ecart_rang": "1",
   "ze_an_sps": "−2.5",
-  "ze_an_sps_rang": "4",
+  "ze_an_sps_rang": "4 to 5",
   "ze_cinq_lib": "2021-2025",
   "ze_cinq_n": "21",
   "ze_cinq_n_sps": "21",
@@ -2617,27 +2643,27 @@
   "ze_cinq_sps_rang": "2",
   "ze_dix_lib": "2016-2025",
   "ze_dix_n": "21",
-  "ze_dix_n_sps": "21",
+  "ze_dix_n_sps": "20",
   "ze_dix_pb": "−3.1",
   "ze_dix_pb_rang": "1",
   "ze_dix_stab": "−1.5",
   "ze_dix_ecart": "−1.6",
   "ze_dix_ecart_rang": "1",
-  "ze_dix_sps": "−2.4",
+  "ze_dix_sps": "−2.3",
   "ze_dix_sps_rang": "1",
   "ze_av20_lib": "2015-2019",
   "ze_av20_n": "21",
-  "ze_av20_n_sps": "21",
+  "ze_av20_n_sps": "20",
   "ze_av20_pb": "−1.3",
   "ze_av20_pb_rang": "1",
   "ze_av20_stab": "−0.5",
   "ze_av20_ecart": "−0.8",
   "ze_av20_ecart_rang": "1",
-  "ze_av20_sps": "−1.1",
+  "ze_av20_sps": "−1.0",
   "ze_av20_sps_rang": "1",
   "ze_d2010_lib": "2010-2019",
   "ze_d2010_n": "21",
-  "ze_d2010_n_sps": "21",
+  "ze_d2010_n_sps": "20",
   "ze_d2010_pb": "−2.1",
   "ze_d2010_pb_rang": "3",
   "ze_d2010_stab": "0.0",
@@ -2645,6 +2671,9 @@
   "ze_d2010_ecart_rang": "3 to 4",
   "ze_d2010_sps": "−1.5",
   "ze_d2010_sps_rang": "1",
+  "ze_sps_compares": "of the countries compared other than Croatia",
+  "ze_sps_note": " The Commission does not publish this indicator for Croatia in 2016 and 2017.",
+  "ze_tab_sps": "; the rank of the structural balance is counted among the countries for which the Commission publishes it over the whole period, which it does not do for Croatia from 2014 to 2017",
   "ze_lib": "2016-2025",
   "ze_n": "21",
   "ze_total": "21",
@@ -2658,11 +2687,11 @@
   "ze_med_stab": "−1.8",
   "ze_fr_pb": "−3.1",
   "ze_med_pb": "−0.8",
-  "ze_fr_sps": "−2.4",
-  "ze_med_sps": "−0.8",
+  "ze_fr_sps": "−2.3",
+  "ze_med_sps": "−0.7",
   "ze_hors": "none is set aside by the check: every year of every country matches the ratios published by Eurostat within the rounding margin",
   "ze_reint": "This ranking therefore covers all current members of the euro area.",
-  "ze_edition": "spring 2026",
+  "ze_edition": "autumn 2026",
   "ze_s20_g": "the second weakest nominal growth, after that of Finland",
   "ze_cinq_tous": "every country except Ireland",
   "ze_cinq_pire_n": "five",
