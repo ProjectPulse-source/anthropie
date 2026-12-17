@@ -1,7 +1,7 @@
-# relu le 2026-12-13 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte 13f683d7d63c09a8 (1222 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /pouvoirs-du-president-de-la-republique/ ; empreinte 83d8c2076a847bb7 (1220 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 ENCette page existe aussi en anglais — English version
 Que peut décider le président de la République seul ?
-Par Stéphane Lalut, économiste et chercheur indépendant.
+Par Stéphane Lalut, économiste et essayiste.
 Le président nomme le Premier ministre.
 Peut-il le révoquer ?
 En droit, non : la Constitution de 1958 prévoit qu’il ne met fin à ses fonctions que sur la présentation, par le Premier ministre, de la démission du Gouvernement.
@@ -958,7 +958,7 @@ Journalistes, enseignants, chercheurs, responsables publics ou associatifs
 Exemplaire numérique de consultation offert, sans contrepartie, dans la limite du stock ; compte Amazon.fr requis.
 Votre exemplaire, disponible immédiatement →
 Version papier : 19,90 € · Kindle : 9,99 €
-Sommaire, extraits et recensions →
+Sommaire et extraits →
 Questions fréquentes
 Que peut décider le président de la République seul ?
 La Constitution ne parle pas de décider seul.
@@ -1072,7 +1072,7 @@ LinkedIn
 X
 E-mail
 Copier le lien
-Tableau de douze lignes regroupées par article, une par acte que contiennent les huit dispositions visées par l’article 19, qui dispense ces actes de contreseing, et de quatre colonnes : exigé avant l’acte (proposition, consultation ou acte d’un autre acteur), autre acteur pour la suite, pouvoir de même nature détenu par d’autres, autre encadrement écrit.
+Tableau de douze lignes regroupées par article, une par acte que la page distingue dans les huit dispositions visées par l’article 19, qui dispense ces actes de contreseing, et de quatre colonnes : exigé avant l’acte (proposition, consultation ou acte d’un autre acteur), autre acteur pour la suite, pouvoir de même nature détenu par d’autres, autre encadrement écrit.
 Trois actes seulement n’ont ni élément exigé avant l’acte ni autre acteur pour la suite : nommer le Premier ministre, adresser un message au Parlement et désigner le président du Conseil constitutionnel ; les neuf autres font intervenir quelqu’un d’autre.
 Les cases pleines sont énumérées, citation par citation, dans la section sur la méthode.
 Couverture — Un président peut-il tenir ses promesses ?
@@ -1219,5 +1219,3 @@ Constitution du 4 octobre 1958, art.
 Case pleine : citation exacte de l’article (liste et justification sur la page).
 Case vide : rien dans cet article ; ne dit rien des autres articles ni de la pratique. « Exigé avant » : proposition, consultation ou acte d’un autre acteur ; « autre acteur » : institution, autorité ou corps électoral à qui l’article attribue une intervention distincte après l’acte, même facultative ; les modalités matérielles d’exécution ne comptent pas. « Pouvoir de même nature détenu par d’autres » : d’autres autorités, nommées par l’article, détiennent un pouvoir de même nature, qu’elles exercent séparément ; « autre encadrement écrit » : limite de temps, d’objet ou d’effet que l’article fixe à l’acte.
 Compilation Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/pouvoirs-du-president-de-la-republique/
-Sommaire et extraits →
-Par Stéphane Lalut, économiste et essayiste.

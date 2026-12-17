@@ -173,7 +173,6 @@
    "generateurs": ["update_pouvoirs_president.py"], "jeu": "data/pouvoirs_president_donnees.json",
    "cadence": "juridique (relire les textes cités sur Légifrance)", "nature": "juridique (relire les textes cités sur Légifrance)", "revoir_avant": "2027-01-11",
   "echeances": [
-   {"date": "2026-12-05", "etape": "fin de l'envoi PROMESSES-SUITE du 02-04/12 : reformuler la famille des « douze actes » (PV-4a, PV-6, G-1 : la convention de la page, non une propriété de l'article 19) ; 06_PROMOTION\\INTELLIGIBILITE_RESSOURCES_2026-11-11\\POINTS_OUVERTS_APRES_FINIR_RESSOURCES.md"},
    {"date": "2027-01-11", "etape": "relire les textes cités sur Légifrance"}
   ]
   },

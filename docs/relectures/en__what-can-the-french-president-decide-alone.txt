@@ -1,7 +1,7 @@
-# relu le 2026-12-13 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte 930a3ca04e15f2ff (1188 phrases) ; une phrase par ligne (scripts/check-relecture.py)
+# relu le 2026-12-17 ; texte servi de /en/what-can-the-french-president-decide-alone/ ; empreinte 1222ad29007a06dc (1187 phrases) ; une phrase par ligne (scripts/check-relecture.py)
 FRThis page is also available in French — version française
 What can the French president decide alone?
-By Stéphane Lalut, economist and independent researcher.
+By Stéphane Lalut, economist and essayist.
 The president appoints the Prime Minister.
 Can he dismiss him?
 In law, no: the 1958 Constitution provides that he terminates the Prime Minister’s appointment only when the latter tenders the resignation of the Government.
@@ -1030,7 +1030,7 @@ LinkedIn
 X
 Email
 Copy link
-Table of twelve rows grouped by article, one per act contained in the eight provisions referred to in article 19, which exempts these acts from countersignature, and four columns: required before the act (recommendation, consultation or act of another actor), another actor afterwards, power of the same kind held by others, other written limit.
+Table of twelve rows grouped by article, one per act this page distinguishes within the eight provisions referred to in article 19, which exempts these acts from countersignature, and four columns: required before the act (recommendation, consultation or act of another actor), another actor afterwards, power of the same kind held by others, other written limit.
 Only three acts have neither an element required before the act nor another actor afterwards: appointing the Prime Minister, addressing Parliament by message and appointing the President of the Constitutional Council; the other nine bring in someone else.
 The filled cells are listed, quotation by quotation, in the section on method.
 The eight provisions referred to in article 19 of the French Constitution, act by act: what the text of each article requires beforehand, whom it brings in afterwards
@@ -1186,4 +1186,3 @@ Empty cell: nothing in that article; says nothing of other articles or of practi
 “Required before”: recommendation, consultation or act of another actor; “another actor”: an institution, authority or electorate to which the article assigns a distinct intervention after the act, even an optional one; practical arrangements for carrying out the act are not counted.
 “Power of the same kind held by others”: other authorities, named by the article, hold a power of the same kind, which they exercise separately; “other written limit”: a limit of time, subject or effect that the article places on the act.
 Compiled by Stéphane Lalut, CC BY 4.0 · stephane-lalut.com/en/what-can-the-french-president-decide-alone/
-By Stéphane Lalut, economist and essayist.
