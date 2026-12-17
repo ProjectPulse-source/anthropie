@@ -1,5 +1,14 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — À propos : une feuille blanche par objet (maquette A)
+
+- Demande de l'auteur : « le même fond blanc » pour À propos. Deux maquettes (A, une feuille par objet ; B, une feuille par
+  section) ; A appliquée, même grammaire que l'accueil, /publications/ et /livres/ : les six textes choisis (fond bleuté et
+  filet retirés), les six livres (filet et arrondi retirés), le registre des working papers sur une feuille (filets entre les
+  lignes gardés). Au survol, l'ombre se creuse. `_murs-a-propos.scss`, `_home.scss` (blocs employés par À propos seule). FR et EN.
+- Recette 320 à 1 600 px, FR et EN : 0 défaut sur les 13 feuilles ; livres, accueil, publications sans régression ; témoin sur
+  le site servi : 208 défauts avant publication. `check-all --ci` à 0.
+
 ## 2026-12-18 (suite) — `/livres/` : la suite d'un titre à sous-titre, plus petite
 
 - Demande de l'auteur : « le sous-titre A Big History… doit avoir une police plus petite que le titre ANTHROPY ». Partiel
