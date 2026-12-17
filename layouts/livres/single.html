@@ -12,7 +12,7 @@
   <div class="book-single">
     <header class="book-single__head content-narrow">
       {{ with .Params.surtitre }}<p class="book-single__kicker">{{ partial "fr-typo.html" . }}</p>{{ end }}
-      <h1>{{ partial "fr-typo.html" .Title }}</h1>
+      <h1>{{ partial "titre-livre.html" (dict "titre" .Title "classe" "book-single__titre-suite") }}</h1>
       {{- /* Sous-titre éditorial, même idiome que les AWP (titre médian : H1 court +
              sous-titre). Rendu si le champ existe — anthropie et dette n'en ont pas. */ -}}
       {{ with .Params.subtitle }}<p class="book-single__subtitle">{{ partial "fr-typo.html" . }}</p>{{ end }}
@@ -118,7 +118,7 @@
     <aside class="book-single__sidebar" aria-label="{{ if $isEn }}The book{{ else }}Le livre{{ end }}">
       {{ partial "book-cover.html" (dict "slug" .File.ContentBaseName "alt" (printf (cond $isEn "Cover — %s" "Couverture — %s") .Title) "wrapClass" "book-single__cover" "sizes" "180px" "lang" .Lang) }}
       <div class="book-single__actions" id="book-actions">
-        <p class="book-single__fiche-titre">{{ partial "fr-typo.html" .Title }}</p>
+        <p class="book-single__fiche-titre">{{ partial "titre-livre.html" (dict "titre" .Title "classe" "book-single__titre-suite") }}</p>
         {{- /* Prix visible (broché). Doit refléter le schema.org Offer pour rester conforme.
                `price` est stocké au format schema.org (point décimal) : virgule hors anglais à l'affichage. */ -}}
         {{ with $price }}<p class="book-single__price">{{ . | safeHTML }}<span class="book-single__price-note">{{ if $isEn }}Paperback{{ else }}Broché{{ end }}{{ with $.Params.pages }} · {{ . }}&nbsp;p.{{ end }}</span></p>{{ end }}

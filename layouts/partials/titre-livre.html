@@ -1,0 +1,12 @@
+{{- /* titre-livre.html — titre d'un livre à sous-titre (« ANTHROPY – A Big History… », « ANTHROPIE – Ordre ici. Dette
+       ailleurs ») : le nom du livre à sa taille, la suite du tiret dans un span de la classe donnée, que la feuille de style
+       met à la ligne et plus petite (auteur, 18/12/2026 : page /livres/, puis la fiche du livre). Le tiret reste pour les
+       lecteurs d'écran et le copier-coller (.sr-only). Un titre sans « – » passe tel quel par fr-typo.
+       Entrée : dict { titre, classe }. Appelé par livre-porte.html et livres/single.html. */ -}}
+{{- $t := .titre -}}
+{{- if findRE ` – ` $t 1 -}}
+{{- $parts := split $t " – " -}}
+{{- partial "fr-typo.html" (index $parts 0) }}<span class="sr-only"> – </span><span class="{{ .classe }}">{{ partial "fr-typo.html" (delimit (after 1 $parts) " – ") }}</span>
+{{- else -}}
+{{- partial "fr-typo.html" $t -}}
+{{- end -}}
