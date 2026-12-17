@@ -1,5 +1,14 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-17 (nuit, suite) — Accueil : une feuille blanche par enquête (maquette A de l'auteur)
+
+- Demande de l'auteur : les trois enquêtes de l'accueil « sous fond blanc comme les textes » des escales, « pour donner un peu
+  de structuration ». Deux maquettes sur la vraie page (A, trois feuilles ; B, une feuille), l'auteur a choisi A.
+  `_accueil-e.scss` : `.acc-porte` sur la surface des escales (#fff, ombre très douce), marges et ombre gardées au téléphone ;
+  la colonne « Recherche » garde son fond bleuté. FR et EN (Public finances, President, Radioactive waste).
+- Recette 320 à 1 600 px, FR et EN : 0 défaut (débordement, fond, chevauchement, hauteurs d'une rangée) ; témoin sur le site
+  servi : 48 défauts attendus. `check-all --ci` à 0. Dossier : `D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\`.
+
 ## 2026-12-17 (nuit) — Data centers : relevé d'octobre 2026 de RTE (21 GW), arrêt silencieux corrigé
 
 - Page FR et EN, figure (quatre relevés, échelle à 25 GW), jeu et CSV ; relevé de mai lu dans la copie archivée.
