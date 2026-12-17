@@ -1,5 +1,17 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-17 (nuit, fin, suite) — `/livres/` : la une en trois feuilles blanches
+
+- Demande de l'auteur : « le même fond blanc », « uniquement À la une », puis « fais 3 blocs » : le livre (couverture et
+  corps, enveloppe `livre-porte__livre` ajoutée dans `livre-porte.html`), « En revue », « En accès libre » (chaque
+  `.livre-preuve` de la une a sa feuille ; la dernière s'allonge pour que les deux colonnes finissent ensemble). Les autres
+  livres inchangés. FR et EN.
+- Recette 320 à 1 600 px : 0 défaut ; couverture de la une toujours la plus grande (263 px contre 138 sur ordinateur, 150
+  contre 111 au téléphone) ; accueil et publications sans régression. `check-all --ci` à 0.
+- Constat antérieur, non corrigé (décision de l'auteur attendue) : sur `/en/books/`, la une n'a que « In journals » ; le bloc
+  « Free to read » du gabarit reste vide, car `escales-du-livre.html` cherche les escales dans `site.Pages`, donc parmi les
+  pages anglaises, où il n'y en a pas.
+
 ## 2026-12-17 (nuit, fin) — `/publications/` : une feuille blanche par titre de la une
 
 - Demande de l'auteur : « le même fond blanc » que les enquêtes de l'accueil pour « À la une ». Deux maquettes (A, une feuille

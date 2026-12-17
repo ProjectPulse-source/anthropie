@@ -995,8 +995,16 @@ a.livre-porte__btn--fiche { display: inline-flex; align-items: center; min-heigh
 a.livre-porte__btn--fiche:hover { background: var(--color-accent-hover); color: #fff; }
 a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weight: 600; color: var(--color-accent); }
 
-// La une : couverture | corps | preuves
-.livre-porte--une { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 4fr); gap: 0 2.25rem; align-items: start; }
+// La une : [couverture | corps] | preuves, une feuille blanche par bloc (auteur, 17/12/2026 : « le même fond blanc », comme
+// l'accueil et la une des publications, puis « fais 3 blocs ») : le livre ; puis chaque preuve (« En revue », « En accès
+// libre », « En ligne » selon le livre). Surface des escales, blanc et ombre très douce, ni bordure ni arrondi ; la dernière
+// preuve s'allonge pour que les deux colonnes finissent ensemble ; marges et ombre gardées au téléphone. Les autres livres
+// restent sans feuille.
+.livre-porte--une { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; }
+.livre-porte--une .livre-porte__livre { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); gap: 0 2.25rem; align-items: start;
+  min-width: 0; padding: 28px 30px 30px; }
+.livre-porte--une .livre-porte__livre, .livre-porte--une .livre-preuve { background: #fff;
+  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); }
 .livre-porte--une .livre-porte__question { font-size: 19px; margin-bottom: 0.45rem; }
 .livre-porte--une .livre-porte__titre { font-size: clamp(2.4rem, 4.2vw, 3.4rem); line-height: 1.04; letter-spacing: -0.01em; }
 .livre-porte--une .livre-porte__st { font-size: 1.2rem; }
@@ -1007,8 +1015,9 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
   p { color: var(--color-text-muted); margin: 0.5rem 0 0; } }
 .livre-porte__extrait-source { font-family: var(--font-sans); font-size: 13px; color: var(--color-text-subtle); margin-top: 0.3rem; }
 .livre-porte--une .livre-porte__infos { margin-top: 1rem; }
-.livre-porte--une .livre-porte__preuves { border-left: 1px solid var(--color-rule-soft); padding-left: 1.5rem;
-  > .livre-preuve:first-child { margin-top: 0; padding-top: 0; border-top: 0; } }
+.livre-porte--une .livre-porte__preuves { min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.livre-porte--une .livre-preuve { margin: 0; padding: 22px 24px 24px; border-top: 0;
+  &:last-child { flex-grow: 1; } }
 
 // Les autres livres : deux colonnes ; question, puis couverture et titre côte à côte
 .livres-portes { display: grid; gap: 0 2.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1018,18 +1027,21 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
 .livre-porte__pied { padding-top: 0.75rem; }
 
 @media (max-width: 1080px) {
-  .livre-porte--une { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
-  .livre-porte--une .livre-porte__preuves { grid-column: 1 / -1; border-left: 0; padding: 1.1rem 0 0; margin-top: 1.25rem; border-top: 1px solid var(--color-rule-soft); }
+  .livre-porte--une { grid-template-columns: minmax(0, 1fr); }
+  .livre-porte--une .livre-porte__livre { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
 }
 @media (max-width: 860px) {
   .livres-portes { grid-template-columns: minmax(0, 1fr); }
   // 150 px comme au téléphone : à 120 px, la une passait sous les autres couvertures (138 px), 521-860 px (15/12/2026).
-  .livre-porte--une { grid-template-columns: 150px minmax(0, 1fr); gap: 0 1.1rem; }
+  .livre-porte--une { gap: 16px; }
+  .livre-porte--une .livre-porte__livre { grid-template-columns: 150px minmax(0, 1fr); gap: 0 1.1rem; padding: 18px 16px 20px; }
+  .livre-porte--une .livre-porte__preuves { gap: 16px; }
+  .livre-porte--une .livre-preuve { padding: 16px 16px 18px; }
   .livre-porte--une .livre-porte__titre { font-size: 2.1rem; }
   .livre-porte--une .livre-porte__voix { font-size: 1.25rem; }
 }
 @media (max-width: 520px) {
-  .livre-porte--une { grid-template-columns: minmax(0, 1fr); }
+  .livre-porte--une .livre-porte__livre { grid-template-columns: minmax(0, 1fr); }
   .livre-porte--une .livre-porte__couv { max-width: 150px; margin-bottom: 1rem; }
   .livre-porte__g { grid-template-columns: 111px minmax(0, 1fr); gap: 0.9rem; }
   .livre-porte__question { font-size: 15.5px; }

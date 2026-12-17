@@ -43,6 +43,8 @@
 
 <article class="livre-porte{{ if $une }} livre-porte--une{{ end }}"{{ if $repli }} lang="fr"{{ end }}>
   {{- if $une }}
+  {{- /* Feuilles blanches de la une (auteur, 17/12/2026, « fais 3 blocs ») : le livre (couverture et corps) ici, puis une par preuve (_components.scss). */}}
+  <div class="livre-porte__livre">
   <a class="livre-porte__couv" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
     {{- partial "book-cover.html" (dict "slug" $p.File.ContentBaseName "alt" "" "wrapClass" "livre-porte__cover-wrap" "class" "livre-porte__cover" "sizes" "(max-width: 860px) 150px, 300px" "lang" $p.Lang) -}}
   </a>
@@ -55,6 +57,7 @@
     <details class="livre-porte__extrait"><summary>{{ if $isEn }}An excerpt from the book{{ else }}Un extrait du livre{{ end }}</summary><p>{{ index . 0 | markdownify | partial "fr-typo.html" }}</p>{{ with $v.source }}<div class="livre-porte__extrait-source">{{ partial "fr-typo.html" . }}</div>{{ end }}</details>
     {{- end }}{{ end }}
     {{ partial "inline/livre-porte-pied.html" (dict "p" $p "isEn" $isEn "repli" $repli "price" $price "achat" $achat) }}
+  </div>
   </div>
   <div class="livre-porte__preuves">{{ partial "livre-preuves.html" (dict "page" $p "isEn" $isEn "escales" true) }}</div>
   {{- else }}
