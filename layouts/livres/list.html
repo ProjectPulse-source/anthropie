@@ -22,7 +22,8 @@
   {{- else }}
   {{/* Page refaite le 15/12/2026 : maquette A « La une », retenue par l'auteur (dossier
        D:\PRO\06_PROMOTION\MAQUETTES_PAGE_LIVRES_2026-12-15\ ; avant : L2+ du 07/11/2026, arbitrage Audit-08). Un livre à la
-       une (`une` de l'index français, lu aussi par la page anglaise), puis les autres sous leur question, chacun avec ses
+       une (`une` de l'index de la langue ; page anglaise : obligatoirement un livre en anglais, auteur, 17/12/2026, sinon le
+       build s'arrête), puis les autres sous leur question, chacun avec ses
        preuves (partials/livre-preuves.html) ; « Ce qui relie ces livres » replié ; « Prolonger la lecture ».
        Fusion FR/EN sans doublon (fiche native de la langue, sinon repli FR). Ordre ÉDITORIAL : celui de `commencer`
        (indexé par slug). La présence vient du dépôt : un livre absent de `commencer` s'affiche quand même, à la suite, et
@@ -41,10 +42,12 @@
     {{- range $.Params.commencer }}{{ if eq .livre $slug }}{{ $vu = true }}{{ end }}{{ end -}}
     {{- if not $vu }}{{ warnf "livres : %q absent de `commencer` (%s) — affiché sans porte" $slug $.File.Path }}{{ $ordre = $ordre | append (dict "page" . "porte" nil) }}{{ end -}}
   {{- end }}
-  {{- $uneSlug := "" }}{{ with (index site.Sites 0).GetPage "/livres" }}{{ $uneSlug = .Params.une | default "" }}{{ end -}}
+  {{- $uneSlug := .Params.une | default "" -}}
+  {{- if and $isEn (not $uneSlug) }}{{ errorf "livres : la page anglaise doit déclarer `une` (livre en anglais, auteur 17/12/2026) (%s)" $.File.Path }}{{ end -}}
   {{- $une := false -}}
   {{- range $ordre }}{{ if eq .page.File.ContentBaseName $uneSlug }}{{ $une = . }}{{ else }}{{ $autres = $autres | append . }}{{ end }}{{ end -}}
   {{- if and $uneSlug (not $une) }}{{ errorf "livres : `une` cite %q, absent de la page (%s)" $uneSlug $.File.Path }}{{ end -}}
+  {{- if and $isEn $une (ne $une.page.Lang "en") }}{{ errorf "livres : la une de la page anglaise doit être un livre en anglais ; %q n'a pas d'édition anglaise (auteur, 17/12/2026) (%s)" $uneSlug $.File.Path }}{{ end -}}
 
   {{- with $une }}
   <section class="livres-une" aria-labelledby="livres-une-titre">

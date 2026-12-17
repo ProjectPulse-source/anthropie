@@ -997,9 +997,9 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
 
 // La une : [couverture | corps] | preuves, une feuille blanche par bloc (auteur, 17/12/2026 : « le même fond blanc », comme
 // l'accueil et la une des publications, puis « fais 3 blocs ») : le livre ; puis chaque preuve (« En revue », « En accès
-// libre », « En ligne » selon le livre). Surface des escales, blanc et ombre très douce, ni bordure ni arrondi ; la dernière
-// preuve s'allonge pour que les deux colonnes finissent ensemble ; marges et ombre gardées au téléphone. Les autres livres
-// restent sans feuille.
+// libre », « En ligne » selon le livre). Surface des escales, blanc et ombre très douce, ni bordure ni arrondi ; chaque
+// preuve à la hauteur de son contenu (allongée, la dernière faisait une feuille presque vide quand un livre a peu de
+// preuves : ANTHROPY, page anglaise, 18/12/2026) ; marges et ombre gardées au téléphone. Les autres livres restent sans feuille.
 .livre-porte--une { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; }
 .livre-porte--une .livre-porte__livre { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); gap: 0 2.25rem; align-items: start;
   min-width: 0; padding: 28px 30px 30px; }
@@ -1016,8 +1016,7 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
 .livre-porte__extrait-source { font-family: var(--font-sans); font-size: 13px; color: var(--color-text-subtle); margin-top: 0.3rem; }
 .livre-porte--une .livre-porte__infos { margin-top: 1rem; }
 .livre-porte--une .livre-porte__preuves { min-width: 0; display: flex; flex-direction: column; gap: 20px; }
-.livre-porte--une .livre-preuve { margin: 0; padding: 22px 24px 24px; border-top: 0;
-  &:last-child { flex-grow: 1; } }
+.livre-porte--une .livre-preuve { margin: 0; padding: 22px 24px 24px; border-top: 0; }
 
 // Les autres livres : deux colonnes ; question, puis couverture et titre côte à côte
 .livres-portes { display: grid; gap: 0 2.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }

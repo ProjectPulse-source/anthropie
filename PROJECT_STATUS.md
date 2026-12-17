@@ -1,5 +1,18 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 — `/en/books/` : ANTHROPY à la une, obligatoirement un livre en anglais
+
+- Décision de l'auteur : la une de la page anglaise est « obligatoirement un livre en anglais » (ANTHROPY, seul à cette date ;
+  ses escales se feront dans une autre session) ; « la mise en page est commune même si le livre à la une est différent ».
+  `une:` propre à chaque index (`_index.en.md` : `anthropie-ordre-ici-dette-ailleurs`) ; `livres/list.html` arrête le build si
+  la page anglaise n'en déclare pas ou si ce livre n'a pas d'édition anglaise (témoin : `lodyssee-des-idees` → arrêt).
+  Règle écrite dans le `CLAUDE.md` du site.
+- Preuves de la une à la hauteur de leur contenu : allongée, la dernière faisait une feuille presque vide avec ANTHROPY
+  (un seul lien « Online »).
+- Recette 320 à 1 600 px, FR et EN : 0 défaut (trois feuilles dans chaque langue, couverture de la une la plus grande) ;
+  accueil et publications sans régression. `check-all --ci` à 0. Le constat du 17/12 (« Free to read » vide en anglais) est
+  sans objet tant que la une anglaise n'a pas d'escales en anglais.
+
 ## 2026-12-17 (nuit, fin, suite) — `/livres/` : la une en trois feuilles blanches
 
 - Demande de l'auteur : « le même fond blanc », « uniquement À la une », puis « fais 3 blocs » : le livre (couverture et

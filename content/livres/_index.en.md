@@ -6,6 +6,9 @@ aliases:
   - /en/livres/
 # Doors of the page (L2+ mockup, author, 07/11/2026): one entry per book, in display order. Mirror of the French index.
 chapo: "Six books, each readable on its own. Start from the question on your mind."
+# Featured book of the English page: always a book with an English edition (author, 17/12/2026); ANTHROPY is the only one
+# on that date. Same layout as the French page; the build stops if this book has no English edition.
+une: "anthropie-ordre-ici-dette-ailleurs"
 commencer:
   - livre: "anthropie-ordre-ici-dette-ailleurs"
     pour: "How do our societies produce order — and at what cost?"  # Audit-10, 07/11/2026

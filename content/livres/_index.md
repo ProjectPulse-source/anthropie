@@ -5,7 +5,7 @@ description: "Les ouvrages de Stéphane Lalut : la série anthropique et autres 
 # d'affichage. `pour` = la question du lecteur ; `pourquoi` (facultatif) remplace le sous-titre sous le titre. Titre,
 # lien, prix, note et voix viennent de la fiche. Les questions ne disent rien de plus que la fiche du livre.
 chapo: "Six livres, qui se lisent chacun indépendamment. Partez de la question qui vous occupe."
-une: "lodyssee-des-idees"  # livre à la une (maquette A, auteur, 15/12/2026) ; lu aussi par la page anglaise
+une: "lodyssee-des-idees"  # livre à la une (maquette A, auteur, 15/12/2026) ; la page anglaise a le sien (_index.en.md)
 # `en_ligne` (facultatif) : la page du site qui prolonge le livre, quand sa fiche ne déclare pas `ressources_livre`.
 commencer:
   - livre: "anthropie-ordre-ici-dette-ailleurs"
