@@ -1,6 +1,6 @@
 {
  "_role": "Registre TECHNIQUE de la veille du projet de loi de finances (decision de l'auteur du 30/11/2026, « C renforce ») : frontiere de lecture (toutes les seances jusqu'a elle publiees et lues), seances lues, heure de la derniere lecture qui a fait avancer la lecture. Il ne fait jamais publier ; les pages lisent plf_votes.json, registre des faits.",
- "frontiere": "2026-12-08",
+ "frontiere": "2026-12-15",
  "seances_lues": [
   "AN-2026-11-09-1",
   "AN-2026-11-09-2",
@@ -62,7 +62,10 @@
   "SENAT-2026-12-06",
   "SENAT-2026-12-07",
   "SENAT-2026-12-08",
-  "SENAT-2026-12-09"
+  "SENAT-2026-12-09",
+  "SENAT-2026-12-10",
+  "SENAT-2026-12-14",
+  "SENAT-2026-12-15"
  ],
- "derniere_lecture": "2026-12-17T19:43:39+00:00"
+ "derniere_lecture": "2026-12-18T02:32:57+00:00"
 }
