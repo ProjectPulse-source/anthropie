@@ -270,7 +270,7 @@ h2.acc-fp__h2 { font: 500 12px/1.3 var(--font-sans); letter-spacing: 0.18em; tex
   margin: 0 0 12px; padding: 0 0 8px; border: 0; border-bottom: 1px solid var(--color-rule-soft); }
 .acc-portes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
   @media (max-width: 860px) { grid-template-columns: 1fr; gap: 16px; } }
-// Une feuille blanche par enquête (auteur, 17/12/2026, maquette A : D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) :
+// Une feuille blanche par enquête (auteur, 17/12/2026, maquette A : D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) :
 // la surface de lecture des escales (_escale.scss, .escale-texte), blanc et ombre très douce, ni bordure ni arrondi. Au
 // téléphone, la feuille garde ses marges et son ombre : le blanc seul sur #FAFAF6 ne se voit pas, et les trois enquêtes
 // empilées se confondraient.

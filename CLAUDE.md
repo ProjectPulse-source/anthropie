@@ -643,7 +643,7 @@ publications, index d'une série) ; les pages de ressource gardent leur méthode
 
 Demande de l'auteur (17/12) : les trois enquêtes de l'accueil « sous fond blanc comme les textes exemple » (l'escale
 Jules César), « pour donner un peu de structuration » ; étendue page par page le 18/12, la maquette choisie par l'auteur
-à chaque fois. Maquettes, captures et arbitrages : `D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\`
+à chaque fois. Maquettes, captures et arbitrages : `D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\`
 (`00_LISEZMOI.md`).
 
 - **La surface** : celle des escales, blanc et ombre très douce, ni bordure, ni filet, ni arrondi. **Source unique** :
@@ -662,7 +662,15 @@ Jules César), « pour donner un peu de structuration » ; étendue page par pag
 - **Un contenu en pleine largeur** dans une feuille (figure au téléphone) s'arrête aux bords de la feuille.
 - **Page courte** : le voile blanc du fond (`body::before`, `_anthropie-bg.scss`) couvre alors tout l'écran et efface la
   feuille ; il se retire sur cette page (Contact : `body:has(.contact-form)::before { display: none; }`).
-- **Méthode**, celle des pages vitrines (règle 9) : deux maquettes sur les données réelles, l'auteur choisit ; recette
+- **Toute page neuve se construit avec sa surface**, en plus des autres consignes de construction (auteur, 18/12/2026 :
+  « on appliquera le template en plus des autres consignes de construction sur les prochaines pages »). Une page d'une
+  famille couverte (liste en fin de section) la reçoit de son gabarit, sans rien écrire : sa recette se lance quand même
+  (`page=pages-ressources` pour une ressource, qui y entre d'elle-même). Une famille nouvelle, ou un gabarit neuf, la pose
+  par `@include feuille;` selon les règles ci-dessus, s'inscrit dans la table `PAGES` de la recette et dans la liste des
+  pages couvertes, et suit la méthode qui suit.
+- **Méthode**, celle des pages vitrines (règle 9) : deux maquettes sur les données réelles
+  (`scripts/maquettes_page.py <sortie> <nom> <chemin fr> <chemin en|-> <variantes.css> <marqueur> "<A>" "<B>"`, dans un
+  dossier de chantier `D:\PRO\06_PROMOTION\MAQUETTES_<SUJET>_<date>\`), l'auteur choisit ; recette
   `scripts/recette_feuilles.py <build> page=<nom>` (la page s'ajoute à sa table `PAGES`), 320 à 1 600 px, FR et EN ;
   témoin `--servi` qui doit échouer avant publication ; « pousse » ; attestation `--servi` à 0.
 - **Pages de ressources : une feuille par section** (auteur, 18/12/2026 : « une feuille par section pour les dossiers »,

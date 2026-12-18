@@ -117,7 +117,8 @@ porte) ou écarté (avec son motif).
 
 À REMPLIR — une ligne par étape, « fait (date, preuve) » ou « non fait (motif) » : plan d'outils
 (`outils_du_produit.py ressource`), protocole du type, scénarios d'architecture, panel avant, contre-expertise de phase A,
-gardes vues mordre, figures téléphone, relecture de langue, recette 320-1280 (`recette.py`), panel après, gate
+gardes vues mordre, figures téléphone, relecture de langue, recette 320-1280 (`recette.py`), feuilles blanches
+(`recette_feuilles.py <build> page=pages-ressources`, la page y entre d'elle-même ; depuis le 18/12/2026), panel après, gate
 éditorial, relecture phrase à phrase FR et EN, instantané de relecture, contre-expertise de la page, accord de l'auteur,
 ligne du registre des ressources (sujets) et ligne du domaine dans la carte des compétences ; depuis le 12/12/2026 : premier
 écran à 390 px, impression réelle, clavier, cas limites fictifs des gardes de seuil, cohérence des versions (FR, EN, dépôt

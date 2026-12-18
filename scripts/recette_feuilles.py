@@ -17,7 +17,7 @@ publication, `--servi` doit passer à 0 : c'est l'attestation de la version serv
 
 Une page neuve sous la règle s'ajoute à PAGES : chemins FR et EN, sélecteur des feuilles, nombre attendu (None : relevé
 au build), bloc capturé. Sortie 1 si un défaut est trouvé.
-Origine : D:\\PRO\\06_PROMOTION\\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\\ (maquettes, captures, arbitrages page par page).
+Origine : D:\\PRO\\06_PROMOTION\\_ARCHIVE\\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\\ (maquettes, captures, arbitrages page par page).
 """
 import mimetypes, re, sys
 from pathlib import Path

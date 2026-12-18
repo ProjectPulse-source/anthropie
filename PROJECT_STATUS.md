@@ -1,5 +1,19 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Chantier « fond blanc » clos et archivé ; la surface entre dans la construction des pages
+
+- Demande de l'auteur : « Archive le dossier des maquettes du fond blanc, on range proprement et on appliquera le template
+  en plus des autres consignes de construction sur les prochaines pages ». Dossier déplacé dans
+  `D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\` (422 fichiers, hors git ; « Où est quoi » en
+  tête de son `00_LISEZMOI.md`) ; les 12 renvois du dépôt suivent (commentaires SCSS et de gabarit, CLAUDE.md, ce journal,
+  `recette_feuilles.py`).
+- Outil de maquettes promu dans le dépôt : `scripts/maquettes_page.py` (réunit `construire.py` et `construire_page.py`
+  du chantier ; sortie en argument) ; essai sur la série AWP : six maquettes identiques à l'octet à celles de l'ancien
+  outil, garde du marqueur vue refuser une mauvaise page.
+- Règle : « Toute page neuve se construit avec sa surface » (CLAUDE.md, section « Surface ») ; étape « feuilles blanches »
+  dans le gabarit de fiche de conception ; recette dans les contrôles du skill `ressource-site` ; renvoi dans le CLAUDE.md
+  de `D:\PRO`. Rien de servi ne change (commentaires seuls : feuille de style et pages construites identiques).
+
 ## 2026-12-18 (suite) — Offre culturelle : une feuille blanche par objet (maquette A)
 
 - Demande de l'auteur : « le même fond blanc aux pages de l'offre culturelle ». Deux maquettes (A, une feuille par objet ;
@@ -95,7 +109,7 @@
   Anthropie, et la carte du vocabulaire mène par ancre à une entrée bornée. `_components.scss`, `.glossaire-entry`. FR et EN.
 - La carte du vocabulaire garde son fond : c'est une figure, ses cartes sont déjà blanches (même choix que la colonne
   « Recherche » de l'accueil).
-- Recette (`06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\outils\recette.py page=glossaire`) : 22 feuilles, 320 à
+- Recette (`06_PROMOTION\_ARCHIVE\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\outils\recette.py page=glossaire`) : 22 feuilles, 320 à
   1 600 px, FR et EN, 0 défaut ; témoin sur le site servi avant publication : 352 défauts ; les huit autres pages de la série
   à 0 ; `check-all --ci` à 0.
 
@@ -203,7 +217,7 @@
   `_accueil-e.scss` : `.acc-porte` sur la surface des escales (#fff, ombre très douce), marges et ombre gardées au téléphone ;
   la colonne « Recherche » garde son fond bleuté. FR et EN (Public finances, President, Radioactive waste).
 - Recette 320 à 1 600 px, FR et EN : 0 défaut (débordement, fond, chevauchement, hauteurs d'une rangée) ; témoin sur le site
-  servi : 48 défauts attendus. `check-all --ci` à 0. Dossier : `D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\`.
+  servi : 48 défauts attendus. `check-all --ci` à 0. Dossier : `D:\PRO\06_PROMOTION\_ARCHIVE\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\`.
 
 ## 2026-12-17 (nuit) — Data centers : relevé d'octobre 2026 de RTE (21 GW), arrêt silencieux corrigé
 
