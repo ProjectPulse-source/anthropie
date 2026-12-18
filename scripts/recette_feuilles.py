@@ -90,6 +90,9 @@ def fiches_livres() -> tuple:
 
 PAGES["fiches-livres"] = {"chemins": "fiches", "n": None, "bloc": ".book-single__main",
                           "sel": ".feuille-section, .book-single__main :is(.book-voix, .book-faq, a.book-carte, .book-others__item)"}
+PAGES["working-papers"] = {"chemins": tuple((lg, f"{'/en' if lg == 'en' else ''}/awp/awp-{n:02d}/") for n in range(1, 10) for lg in ("fr", "en")),
+                            "n": None, "bloc": ".awp-article__main",
+                            "sel": ".awp-article :is(.feuille-section, .awp-article__abstract, .awp-article__biblio, .how-to-cite, .related-awp, .awp-in-press), .awp-article__main > .faq-section"}
 PAGES["pages-ressources"] = {"chemins": None, "n": None, "bloc": ".grille-donnees",
                              "sel": ".feuille-section, .grille-donnees :is(.retenir, .appel-livre, .exemplaire, .reutiliser__carte, .reutiliser__bloc)"}
 
@@ -114,7 +117,7 @@ MESURE = """(sel) => {
   // Règle 4 des pages vitrines : la couverture de la une reste la plus grande à toutes les largeurs.
   const cu = document.querySelector('.livre-porte--une .livre-porte__cover');
   const ca = [...document.querySelectorAll('.livres-portes .livre-porte__cover')].map(e => e.getBoundingClientRect().width);
-  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, h2_hors: document.querySelectorAll('.grille-donnees > h2, .book-single__main > h2').length, voile: getComputedStyle(document.body, '::before').display,
+  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, h2_hors: document.querySelectorAll('.grille-donnees > h2, .book-single__main > h2, .awp-article__content > h2').length, voile: getComputedStyle(document.body, '::before').display,
           couv: cu ? {une: Math.round(cu.getBoundingClientRect().width), autres: Math.round(Math.max(0, ...ca))} : null};
 }"""
 

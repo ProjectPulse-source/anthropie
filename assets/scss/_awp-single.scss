@@ -386,3 +386,46 @@
   .awp-article__header .awp-lire--tete { display: block; margin: 1.5rem 0 0; padding: 0; border: 0; max-width: 26rem; }
   .awp-article__sidebar .awp-lire { display: none; }
 }
+
+// ----- Surface « feuille blanche » des working papers (auteur, 18/12/2026, maquette A ; règle « Surface » du CLAUDE.md) -----
+// Une feuille par objet et par section : résumé, abstract, chaque section du texte (partials/feuilles-sections.html),
+// informations bibliographiques, citation, papiers liés (une liste de lignes), presse, questions fréquentes. Débord vers
+// l'extérieur (--feuille-deb) et marges intérieures recalculées : aucun texte ne bouge (mesuré sur la maquette, 0 sur 68).
+// Sélecteurs séparés à dessein : dans un :is(), la spécificité est celle de l'argument le plus fort, et la maquette avait
+// perdu ainsi la marge haute de deux blocs.
+.awp-article .awp-article__abstract {
+  background: $feuille-fond; border-left: 0; box-shadow: $feuille-ombre;
+  margin-left: calc(-1 * var(--feuille-deb)); margin-right: calc(-1 * var(--feuille-deb));
+  padding-left: calc(27px + var(--feuille-deb)); padding-right: calc(24px + var(--feuille-deb));
+}
+.awp-article .awp-article__biblio,
+.awp-article .related-awp {
+  @include feuille; border-top: 0;
+  margin: 28px calc(-1 * var(--feuille-deb)) 0; padding: 22px var(--feuille-deb) 26px;
+}
+.awp-article .awp-in-press,
+.awp-article__main > .faq-section {
+  @include feuille;
+  margin: 28px calc(-1 * var(--feuille-deb)) 0; padding: 2px var(--feuille-deb) 26px;
+}
+.awp-article .feuille-section > h2:first-child,
+.awp-article .awp-in-press > h2:first-child,
+.awp-article__main > .faq-section > h2:first-child { margin-top: 0; padding-top: 22px; border-top: 0; }
+.awp-article .how-to-cite {
+  background: $feuille-fond; border-left: 0; box-shadow: $feuille-ombre; margin-top: 28px;
+  margin-left: calc(-1 * var(--feuille-deb)); margin-right: calc(-1 * var(--feuille-deb));
+  padding-left: calc(35px + var(--feuille-deb)); padding-right: calc(32px + var(--feuille-deb));
+}
+.awp-article .how-to-cite__citation { background: var(--color-bg); }  // le champ de la référence reste visible sur le blanc
+.awp-article .related-awp__list { gap: 0; }
+.awp-article .related-awp__list a { background: transparent; border-radius: 0; border-bottom: 1px solid var(--color-rule-ghost); padding-left: 0; padding-right: 0; }
+.awp-article .related-awp__list a:hover { background: transparent; }
+@media (max-width: 600px) {
+  .awp-article .feuille-section > h2:first-child,
+  .awp-article .awp-in-press > h2:first-child,
+  .awp-article__main > .faq-section > h2:first-child { padding-top: 18px; }
+}
+@media print {
+  .awp-article :is(.awp-article__abstract, .awp-article__biblio, .related-awp, .awp-in-press, .how-to-cite),
+  .awp-article__main > .faq-section { box-shadow: none; margin-left: 0; margin-right: 0; }
+}

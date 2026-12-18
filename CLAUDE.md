@@ -685,11 +685,16 @@ Jules César), « pour donner un peu de structuration » ; étendue page par pag
   section, l'extrait n'est plus une boîte mais une citation à filet. L'appel d'achat bleu nuit et la marge d'achat gardent
   leur forme. Styles en fin de `_book-single.scss` ; `--feuille-deb` vit dans `_variables.scss`. Recette :
   `page=fiches-livres` (liste lue dans `content/livres/`).
+- **Working papers : la même règle** (auteur, 18/12/2026, maquette A) : `awp/single.html` passe son texte par le même
+  organe ; résumé, abstract, chaque section, informations bibliographiques, citation, papiers liés (une liste de lignes),
+  presse et questions fréquentes en feuilles ; marges intérieures recalculées, aucun texte ne bouge ; le bandeau de
+  langue et la marge latérale gardent leur forme. Styles en fin de `_awp-single.scss` (`.how-to-cite`, commun aux escales,
+  n'y change que sous `.awp-article`). Recette : `page=working-papers`.
 - **Pages couvertes au 18/12/2026** : accueil, Publications, Livres (la une), À propos, Ressources (index), Série AWP,
   Anthropie, Contact, Glossaire, toutes les pages de ressources à grille (dossiers de données et pages de texte) ;
-  fiches des livres ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une
+  fiches des livres, working papers ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une
   de ces pages prend sa feuille de lui-même. Les fiches des publications sont des renvois (section `publications`
-  ci-dessus), sans surface. **Pas encore** : working papers, offre culturelle,
+  ci-dessus), sans surface. **Pas encore** : offre culturelle,
   « Lire en français », ressources offertes.
 
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection

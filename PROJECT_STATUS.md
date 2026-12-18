@@ -1,5 +1,16 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Working papers : une feuille blanche par section et par objet (maquette A)
+
+- Demande de l'auteur : « le même fond blanc aux working papers ». Deux maquettes (A, une feuille par section et par
+  objet ; B, une feuille pour toute la colonne), A appliquée : `awp/single.html` passe son texte par
+  `feuilles-sections.html` ; résumé, abstract, informations, citation, papiers liés (lignes), presse, FAQ en feuilles.
+- Mesures : 18 pages (9 FR, 9 EN), 3 à 10 sections ; structure validée, texte identique, 0 autre fichier construit modifié
+  (BibTeX, RIS, EndNote compris) ; position, largeur, taille et interligne de chaque texte, lien, bouton et image
+  identiques avant/après (390, 1 024, 1 440 px) ; recette `page=working-papers` 320-1 600 px : 0 défaut ; témoin servi :
+  392 défauts, 18 pages sur 18 ; `check-all --ci` et contrôles du build à 0. La maquette avait perdu la marge haute de
+  deux blocs (spécificité d'un `:is()`) : sélecteurs séparés, 22 px mesurés.
+
 ## 2026-12-18 (suite) — Fiches des publications : renvois vers le catalogue ; flux principal vers l'article
 
 - Demande de l'auteur : « le même fond blanc aux fiches des publications ». Constat : les 21 fiches sont vides (titre et
