@@ -679,10 +679,16 @@ Jules César), « pour donner un peu de structuration » ; étendue page par pag
   (aucun `##` de premier niveau) : le glossaire (une feuille par entrée) et les pages de thème des enseignants, bâties en
   fiches. Recette : `recette_feuilles.py <build> page=pages-ressources [larg=390,1440]`, liste des pages lue dans
   `content/`.
+- **Fiches des livres : la même règle** (auteur, 18/12/2026, maquette A des fiches) : `livres/single.html` passe son
+  contenu par le même organe ; une feuille par section de la présentation, une pour l'ouverture (voix du livre, son texte
+  à la même place), une pour les questions fréquentes, une par carte (ressources du livre, « Du même auteur ») ; dans sa
+  section, l'extrait n'est plus une boîte mais une citation à filet. L'appel d'achat bleu nuit et la marge d'achat gardent
+  leur forme. Styles en fin de `_book-single.scss` ; `--feuille-deb` vit dans `_variables.scss`. Recette :
+  `page=fiches-livres` (liste lue dans `content/livres/`).
 - **Pages couvertes au 18/12/2026** : accueil, Publications, Livres (la une), À propos, Ressources (index), Série AWP,
   Anthropie, Contact, Glossaire, toutes les pages de ressources à grille (dossiers de données et pages de texte) ;
-  escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une de ces pages prend
-  sa feuille de lui-même. **Pas encore** : fiches des livres et des publications, working papers, offre culturelle,
+  fiches des livres ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une
+  de ces pages prend sa feuille de lui-même. **Pas encore** : fiches des publications, working papers, offre culturelle,
   « Lire en français », ressources offertes.
 
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection

@@ -73,6 +73,23 @@ def pages_ressources() -> tuple:
     return tuple(out)
 
 
+def fiches_livres() -> tuple:
+    """Fiches des livres (18/12/2026) : content/livres/<slug>.md et <slug>.en.md, adresse lue (url:) ou déduite."""
+    import yaml
+    racine = Path(__file__).resolve().parent.parent / "content" / "livres"
+    out = []
+    for f in sorted(racine.glob("*.md")):
+        if f.name.startswith("_index"):
+            continue
+        fm = yaml.safe_load(f.read_text(encoding="utf-8").split("---", 2)[1]) or {}
+        lg = "en" if f.name.endswith(".en.md") else "fr"
+        slug = f.name.split(".")[0]
+        out.append((lg, fm.get("url") or (f"/en/livres/{slug}/" if lg == "en" else f"/livres/{slug}/")))
+    return tuple(out)
+
+
+PAGES["fiches-livres"] = {"chemins": "fiches", "n": None, "bloc": ".book-single__main",
+                          "sel": ".feuille-section, .book-single__main :is(.book-voix, .book-faq, a.book-carte, .book-others__item)"}
 PAGES["pages-ressources"] = {"chemins": None, "n": None, "bloc": ".grille-donnees",
                              "sel": ".feuille-section, .grille-donnees :is(.retenir, .appel-livre, .exemplaire, .reutiliser__carte, .reutiliser__bloc)"}
 
@@ -97,7 +114,7 @@ MESURE = """(sel) => {
   // Règle 4 des pages vitrines : la couverture de la une reste la plus grande à toutes les largeurs.
   const cu = document.querySelector('.livre-porte--une .livre-porte__cover');
   const ca = [...document.querySelectorAll('.livres-portes .livre-porte__cover')].map(e => e.getBoundingClientRect().width);
-  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, h2_hors: document.querySelectorAll('.grille-donnees > h2').length, voile: getComputedStyle(document.body, '::before').display,
+  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, h2_hors: document.querySelectorAll('.grille-donnees > h2, .book-single__main > h2').length, voile: getComputedStyle(document.body, '::before').display,
           couv: cu ? {une: Math.round(cu.getBoundingClientRect().width), autres: Math.round(Math.max(0, ...ca))} : null};
 }"""
 
@@ -168,6 +185,8 @@ def main() -> int:
     cfg = dict(PAGES[nom])
     if cfg["chemins"] is None:
         cfg["chemins"] = pages_ressources()
+    elif cfg["chemins"] == "fiches":
+        cfg["chemins"] = fiches_livres()
     largeurs = [int(x) for x in opts["larg"].split(",")] if "larg" in opts else LARGEURS
     n = 0
     with sync_playwright() as pw:

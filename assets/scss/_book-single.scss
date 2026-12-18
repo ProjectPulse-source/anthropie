@@ -897,3 +897,34 @@ main .book-sommaire ol > li { padding-left: 2rem !important; }
   @media (max-width: 767px) { padding: 22px 20px; }
 }
 
+// ----- Surface « feuille blanche » de la fiche (auteur, 18/12/2026, maquette A ; règle « Surface » du CLAUDE.md) -----
+// Une feuille par section de la présentation (partials/feuilles-sections.html), une pour l'ouverture (voix du livre), une
+// pour les questions fréquentes, une par carte. Feuilles en débord extérieur (--feuille-deb) : texte et figures gardent
+// leurs largeurs ; la voix garde la position de son texte (marge intérieure d'origine + bordure retirée + débord).
+// L'appel d'achat (bleu nuit) et la marge d'achat gardent leur forme.
+.book-single__main .book-voix {
+  border: 0; box-shadow: $feuille-ombre;
+  margin-left: calc(-1 * var(--feuille-deb)); margin-right: calc(-1 * var(--feuille-deb));
+  padding-left: calc(43px + var(--feuille-deb)); padding-right: calc(43px + var(--feuille-deb));
+  @media (max-width: 767px) { padding-left: calc(21px + var(--feuille-deb)); padding-right: calc(21px + var(--feuille-deb)); }
+}
+.book-single__main .book-faq {
+  @include feuille; border-top: 0;
+  margin: 28px calc(-1 * var(--feuille-deb)) 0; padding: 2px var(--feuille-deb) 26px;
+}
+.home-section .book-faq > h2:first-child:not(.page-header__title):not(.section-title) { margin-top: 0; padding-top: 22px; border-top: 0; }
+@media (max-width: 600px) {
+  .home-section .book-faq > h2:first-child:not(.page-header__title):not(.section-title) { padding-top: 18px; }
+  .book-single__main .book-faq { padding-bottom: 20px; }
+}
+// Dans sa feuille, l'extrait n'est plus une boîte : un filet à gauche, comme une citation.
+.feuille-section .book-extrait { background: transparent; border: 0; border-left: 3px solid var(--color-accent-rule); box-shadow: none; padding: 0.2rem 0 0.2rem 1.4rem; }
+// Cartes : spécificité au-dessus de `.book-others__list--grille .book-others__item` et de `a.book-carte:first-child`
+// (filet bleu de la première ressource), mesurée par la recette : sans elle, les bords restaient.
+.book-single :is(a.book-carte, a.book-carte:first-child, .book-others__list--grille .book-others__item) {
+  background: $feuille-fond; border: 0; border-radius: 0; box-shadow: $feuille-ombre;
+}
+.book-single a.book-carte:is(:hover, :focus-visible) { box-shadow: $feuille-ombre-survol; }
+@media print {
+  .book-single__main :is(.book-voix, .book-faq) { box-shadow: none; margin-left: 0; margin-right: 0; }
+}

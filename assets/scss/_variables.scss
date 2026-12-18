@@ -86,3 +86,7 @@ $feuille-fond: #fff;
 $feuille-ombre: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
 $feuille-ombre-survol: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14);
 @mixin feuille { background: $feuille-fond; box-shadow: $feuille-ombre; }
+// Débord d'une feuille de section vers l'extérieur de sa colonne (pages de ressources, fiches des livres) : la feuille
+// encadre sans rien rétrécir, sa marge intérieure latérale vaut ce débord.
+:root { --feuille-deb: 24px; }
+@media (max-width: 600px) { :root { --feuille-deb: 12px; } }

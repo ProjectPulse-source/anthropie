@@ -1,5 +1,17 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Fiches des livres : une feuille blanche par section (maquette A)
+
+- Demande de l'auteur : « le même fond blanc aux fiches des livres ». Deux maquettes (A, une feuille par section ; B, une
+  feuille pour toute la présentation), A appliquée : `livres/single.html` passe son contenu par `feuilles-sections.html` ;
+  ouverture (voix), questions fréquentes et cartes en feuilles ; l'extrait devient une citation à filet dans sa section ;
+  appel d'achat et marge d'achat inchangés. `--feuille-deb` déplacé dans `_variables.scss`, règles `.feuille-section`
+  rendues communes (ressources et fiches).
+- Mesures : 7 fiches (6 FR, 1 EN), 4 à 6 sections ; structure validée, texte identique, 0 autre page modifiée ; mise en
+  page comparée avant/après (390, 1 024, 1 440 px) : seul le cadre de la voix change (feuille élargie, texte en place) ;
+  recette `page=fiches-livres` 320-1 600 px : 0 défaut (elle avait trouvé le filet bleu des cartes, corrigé par
+  spécificité) ; témoin sur le site servi : 520 défauts, 7 fiches sur 7.
+
 ## 2026-12-18 (suite) — Pages de ressources : une feuille blanche par section (maquette A du dossier dette)
 
 - Décision de l'auteur : « une feuille par section pour les dossiers », maquette `dette_fr_a.html`, « à toutes les pages
