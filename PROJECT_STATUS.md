@@ -1,5 +1,13 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — `/serie-awp/` : une feuille blanche par working paper (maquette A, choix de l'auteur)
+
+- Demande de l'auteur : « le même fond blanc » pour la page Série AWP. Deux maquettes (A, une feuille par working paper ; B, une
+  feuille par étape de l'arc, recommandée) ; l'auteur retient A. Chaque papier sur sa feuille, l'en-tête de chaque étape reste
+  sur le fond. `_serie-awp.scss`. FR et EN.
+- Recette 320 à 1 600 px, FR et EN : 0 défaut (9 feuilles) ; ressources, À propos, livres, accueil, publications sans
+  régression ; témoin sur le site servi avant publication. `check-all --ci` à 0.
+
 ## 2026-12-18 (suite) — `/ressources/` : feuilles blanches (maquette A, tout blanc)
 
 - Demande de l'auteur : « le même fond blanc » pour la page Ressources. Deux maquettes (A, tout blanc ; B, feuilles avec la
