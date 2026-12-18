@@ -6,11 +6,14 @@
 .ressources-index__intro { max-width: 42rem; margin-bottom: 1.5rem; }
 
 // Trois entrées par usage : Découvrir, Chercher, Réutiliser (auteur, 02/11/2026).
-.ressources-parcours { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 1.75rem; }
+// Feuilles blanches (auteur, 18/12/2026 : « le même fond blanc » que l'accueil, /publications/, /livres/ et À propos ;
+// maquette A, D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) : surface des escales, blanc et ombre très douce,
+// ni bordure ni arrondi ; au survol, l'ombre se creuse. Vaut pour ces trois entrées, les cartes et les encarts de l'index.
+.ressources-parcours { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 0 0 1.75rem; }
 .ressources-parcours__entree {
   display: flex; flex-direction: column; gap: 0.35rem; padding: 0.9rem 1rem;
-  background: var(--color-dossier-tint); border-left: 3px solid var(--color-accent); text-decoration: none;
-  &:hover, &:focus-visible { background: var(--color-dossier-tint-hover); }
+  background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); text-decoration: none; transition: box-shadow 0.25s ease;
+  &:hover, &:focus-visible { box-shadow: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14); }
 }
 .ressources-parcours__titre { font-family: var(--font-serif); font-size: 1.25rem; font-weight: 500; line-height: 1.2; color: var(--color-text); }
 .ressources-parcours__texte { flex: 1; font-size: .93rem; line-height: 1.45; color: var(--color-text-muted); }
@@ -114,16 +117,15 @@ main .ressources-index__liste--dossier {
   &:focus-within { outline: 2px solid var(--color-pivot); outline-offset: 2px; }
 }
 .ressources-index__texte { padding: 0.85rem 0; }
-// Carte du dossier de données : le seul « plein » de la page — fond blanc comme la vignette
-// (même dessin sur fond blanc, scripts/og_dossier_dette.py), filet bleu, partie texte teintée plus bas.
+// Carte à vignette (toutes les ressources depuis le 02/11/2026) : une feuille blanche, vignette et texte (18/12/2026 ; avant :
+// filet bleu à gauche et partie texte teintée, variante C du 01/10/2026). Le filet clair sous la vignette sépare l'image du texte.
 .ressources-index__entree--vignette {
-  background: var(--color-bg-elevated);
+  background: #fff;
   border-bottom: 0;
-  border-left: 3px solid var(--color-accent);
-  box-shadow: 0 0 0 1px var(--color-accent-soft);
-  transition: box-shadow 0.2s ease;
-  &:hover { box-shadow: 0 0 0 1px var(--color-accent); }
-  &:focus-within { outline: 0; box-shadow: 0 0 0 2px var(--color-pivot); }
+  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
+  transition: box-shadow 0.25s ease;
+  &:hover { box-shadow: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14); }
+  &:focus-within { outline: 2px solid var(--color-pivot); outline-offset: 2px; box-shadow: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14); }
   .ressources-index__texte { padding: 1rem 1.15rem; }
 }
 .ressources-index__vignette-cadre { display: block; }  // <picture> de la vignette téléphone (escales, 11/12/2026)
@@ -131,11 +133,7 @@ main .ressources-index__liste--dossier {
   display: block; width: 100%; height: auto; aspect-ratio: 720 / 378;
   border-bottom: 1px solid var(--color-rule-ghost);
 }
-// Partie texte teintée (variante C, auteur, 01/10/2026) : la vignette reste blanche, le texte prend le bleu des liens
-// éclairci. Il distingue le dossier de données des cartes crème des analyses. Vaut pour toute carte à vignette, donc
-// pour toute ressource de données à venir (check-ressource-modele.py exige sa vignette).
-.ressources-index__entree--vignette .ressources-index__texte { flex: 1; background: var(--color-dossier-tint); }
-.ressources-index__entree--vignette:hover .ressources-index__texte { background: var(--color-dossier-tint-hover); }
+.ressources-index__entree--vignette .ressources-index__texte { flex: 1; }
 
 // Étiquette de format, dérivée de `ressource.type` (auteur, 02/11/2026) ; la provenance suit, en petites capitales.
 .ressources-index__format {
@@ -155,8 +153,8 @@ main .ressources-index__liste--dossier {
 .ressources-index__encart {
   display: grid; grid-template-columns: 277px minmax(0, 1fr); gap: 22px; align-items: start;  // 277 px : vignette téléphone à 12 px
   margin: 1rem 0 0; padding: 22px;
-  background: var(--color-bg-elevated);
-  border: 1px solid var(--color-accent-soft);
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
   img { display: block; width: 100%; height: auto; border: 1px solid var(--color-rule-ghost); }
   h3 { font-size: 1.15rem; line-height: 1.35; margin: .25rem 0 .5rem; }
   .btn { margin-top: .9rem; white-space: normal; }
@@ -165,7 +163,7 @@ main .ressources-index__liste--dossier {
 // Disciplines annoncées, pas encore construites (03/10/2026) : côte à côte, grisées, sans lien ni bouton.
 .ressources-index__avenir { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1rem; }
 .ressources-index__encart--avenir {
-  margin: 0; padding: 14px 22px; background: transparent;
+  margin: 0; padding: 14px 22px; background: transparent; box-shadow: none;
   border: 1px dashed var(--color-rule-medium); color: var(--color-text-subtle);
   h3 { margin: 0 0 .15rem; color: var(--color-text-subtle); }
   .ressources-index__nature { margin: 0; }

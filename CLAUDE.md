@@ -166,8 +166,9 @@ Cette règle prime sur la phrase « cartes crème » ci-dessous. Garanties commu
 date, appartenance, sommaire dès 5 sections, sources nommées, retour à l'index. FAQ, livre, révisions restent conditionnels.
 
 **Présentation dans l'index `/ressources/`** (auteur, 01/10/2026 ; vaut pour toutes les ressources, y compris celles à
-créer) : dans un bloc, les pages qui déclarent `donnees:` forment « le dossier » — grande grille, vignette sur fond
-blanc, partie texte teintée (`--color-dossier-tint`) ; les autres pages du bloc suivent en cartes crème ; une page qui
+créer) : dans un bloc, les pages qui déclarent `donnees:` forment « le dossier » — grande grille, chaque carte sur
+une feuille blanche, vignette et texte, ombre très douce, ni filet ni bord bleu (auteur, 18/12/2026, « le même fond blanc »
+que l'accueil et les pages vitrines ; la partie texte teintée du 01/10 est retirée) ; les autres pages du bloc suivent en cartes crème ; une page qui
 déclare `ressource.encart: true` s'affiche en encart avec bouton (`ressource.bouton`) ; une page de données qui traite un
 cas particulier du dossier déclare `ressource.prolongement: true` et s'affiche sous la grille, dans « Prolongements du
 dossier » (option B, 01/10/2026 : elle garde `donnees:`, donc les critères bloquants). **Barre du dossier A+ v2

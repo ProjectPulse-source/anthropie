@@ -1,5 +1,16 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — `/ressources/` : feuilles blanches (maquette A, tout blanc)
+
+- Demande de l'auteur : « le même fond blanc » pour la page Ressources. Deux maquettes (A, tout blanc ; B, feuilles avec la
+  partie texte bleutée du 01/10 gardée) ; A appliquée, comme À propos : les cartes à vignette (bord bleu, filet et partie
+  texte teintée retirés), les trois entrées « Découvrir / Chercher / Réutiliser », les encarts de « Pour enseigner » (les
+  disciplines « à venir » gardent leur pointillé). `_ressources-index.scss`, employé par l'index seul ; règle « Présentation
+  dans l'index » du `CLAUDE.md` mise à jour. FR et EN.
+- Recette 320 à 1 600 px, FR et EN : 0 défaut (fond, ombre, aucun bord gauche, texte non teinté, débordement, chevauchement) ;
+  À propos, livres, accueil, publications sans régression ; témoin sur le site servi : 1 552 défauts avant publication.
+  `check-all --ci` à 0.
+
 ## 2026-12-18 (suite) — À propos : une feuille blanche par objet (maquette A)
 
 - Demande de l'auteur : « le même fond blanc » pour À propos. Deux maquettes (A, une feuille par objet ; B, une feuille par
