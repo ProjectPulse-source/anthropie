@@ -1,5 +1,16 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — `/glossaire/` : une feuille blanche par entrée (maquette A)
+
+- Demande de l'auteur : « le même fond blanc » pour la page Glossaire. Deux maquettes (A, une feuille par entrée ; B, une
+  feuille pour toutes les entrées, filets entre elles), A appliquée : même grammaire que À propos, Ressources, Série AWP et
+  Anthropie, et la carte du vocabulaire mène par ancre à une entrée bornée. `_components.scss`, `.glossaire-entry`. FR et EN.
+- La carte du vocabulaire garde son fond : c'est une figure, ses cartes sont déjà blanches (même choix que la colonne
+  « Recherche » de l'accueil).
+- Recette (`06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\outils\recette.py page=glossaire`) : 22 feuilles, 320 à
+  1 600 px, FR et EN, 0 défaut ; témoin sur le site servi avant publication : 352 défauts ; les huit autres pages de la série
+  à 0 ; `check-all --ci` à 0.
+
 ## 2026-12-18 (suite) — `/contact/` : le formulaire sur une feuille blanche ; espacements du formulaire réguliers
 
 - Demande de l'auteur : « le même fond blanc » pour la page Contact. Une seule transposition (un seul objet) : le formulaire

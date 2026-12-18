@@ -591,10 +591,15 @@ body.menu-open { overflow: hidden; position: fixed; width: 100%; }
 // Publication card styles moved to _publication-card.scss
 
 // ----- Glossaire -----
-.glossaire-entry { margin-bottom: 2rem; }
+// Une feuille blanche par entrée (surface des escales, 18/12/2026) ; la carte du vocabulaire garde son fond.
+.glossaire-entry {
+  margin-bottom: 20px; padding: 22px 28px 24px;
+  background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
+}
 .glossaire-entry dt { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; color: var(--color-accent); margin-bottom: 0.3rem; }
-.glossaire-entry dd { margin-left: 0; line-height: 1.7; color: var(--color-text-muted); }
+.glossaire-entry dd { margin-left: 0; margin-bottom: 0; line-height: 1.7; color: var(--color-text-muted); }
 .glossaire-entry dd a { color: var(--color-accent); }
+@media (max-width: 600px) { .glossaire-entry { margin-bottom: 16px; padding: 16px 16px 18px; } }
 
 // ----- Registre des coûts déportés (page /registre-des-couts-deportes/) -----
 .registre { margin-top: 0.5rem; }
