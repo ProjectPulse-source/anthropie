@@ -1,5 +1,19 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — `/contact/` : le formulaire sur une feuille blanche ; espacements du formulaire réguliers
+
+- Demande de l'auteur : « le même fond blanc » pour la page Contact. Une seule transposition (un seul objet) : le formulaire
+  sur la surface des escales, la phrase d'introduction sur le fond (`_components.scss`, `.contact-form`). FR et EN.
+- Défaut antérieur trouvé et corrigé : les lignes vides à l'intérieur du `<form>` (contenu FR et EN) faisaient envelopper par
+  Markdown une partie des champs dans des `<p>` ; « E-mail » collait au champ du dessus, « Message » flottait. Lignes vides
+  retirées, aucun mot changé ; le formulaire ne contient plus de `<p>`.
+- Puis, sur la remarque de l'auteur (« la partie blanche sur le formulaire contact et pas sur la page entière ») : le voile
+  blanc du fond (`body::before`, `_anthropie-bg.scss`, dégradé radial à 78 %) couvrait tout l'écran de cette page courte ; le
+  fond y valait 254 contre 255 pour la feuille. Voile retiré sur la seule page Contact (`body:has(.contact-form)::before`) :
+  fond crème (250, 250, 246) avec ses motifs, formulaire seul en blanc. Les autres pages gardent leur voile.
+- Recette 320 à 1 600 px, FR et EN : 0 défaut (contrôle « pas de voile » ajouté) ; sept autres pages sans régression ; témoin
+  sur le site servi : 26 défauts avant publication. `check-all --ci` à 0.
+
 ## 2026-12-18 (suite) — `/quest-ce-que-lanthropie/` : une feuille blanche par section (maquette A)
 
 - Demande de l'auteur : « le même fond blanc » pour la page Anthropie. Deux maquettes (A, une feuille par section ; B, une

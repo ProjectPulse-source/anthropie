@@ -33,3 +33,8 @@ body::before {
   .anthropie-bg { display: none; }
   body::before { display: none; }
 }
+
+// Page Contact : pas de voile (auteur, 18/12/2026 : « la partie blanche sur le formulaire contact et pas sur la page
+// entière »). La page est courte : le voile couvrait tout l'écran, le fond y valait 254 sur 255 et la feuille du formulaire
+// ne s'en distinguait plus. Sans voile, le fond reste crème, ses motifs à 38 %, et seul le formulaire est blanc.
+body:has(.contact-form)::before { display: none; }
