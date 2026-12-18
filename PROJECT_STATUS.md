@@ -1,5 +1,17 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Fiches des publications : renvois vers le catalogue ; flux principal vers l'article
+
+- Demande de l'auteur : « le même fond blanc aux fiches des publications ». Constat : les 21 fiches sont vides (titre et
+  bouton « Transmettre »), noindex, hors sitemap, sans lien interne ; seul le flux principal (`/index.xml`, gabarit
+  embarqué de Hugo) y menait, sans description. Décision de l'auteur : « fais les deux, le flux et les renvois ».
+- `layouts/home.rss.xml` : dérivé du gabarit embarqué ; une publication renvoie à l'article chez la revue (titre + revue,
+  chapô) ; guid inchangé (pas de faux éléments nouveaux chez les abonnés). Mesure : en-tête identique, 36 éléments,
+  exactement les 21 publications changées ; flux anglais et flux des publications inchangés.
+- `layouts/publications/single.html` : chaque fiche est un renvoi vers `/publications/#<slug>` (canonique, noindex,
+  rafraîchissement, lien). Mesure : 42 arrivées sur 42 (21 fiches, 390 et 1 440 px) sur l'entrée visible ; aucun autre
+  fichier construit modifié ; `audit-liens-build` 0 ancre cassée ; `check-all --ci` et contrôles du build à 0.
+
 ## 2026-12-18 (suite) — Fiches des livres : une feuille blanche par section (maquette A)
 
 - Demande de l'auteur : « le même fond blanc aux fiches des livres ». Deux maquettes (A, une feuille par section ; B, une

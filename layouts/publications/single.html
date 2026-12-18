@@ -1,0 +1,8 @@
+{{- /* Fiche interne d'une publication — un RENVOI (auteur, 18/12/2026). La fiche ne portait rien (titre et bouton
+       « Transmettre ») : ses données servent au catalogue /publications/ et au mur presse d'À propos. Elle renvoie
+       désormais à son entrée du catalogue, /publications/#<slug> (ancre de partials/publication-entree.html, déjà
+       employée par le mur presse), sur le modèle d'une page d'alias de Hugo : canonique, noindex, rafraîchissement
+       immédiat, et un lien pour qui ne suit pas le rafraîchissement. Le flux principal (layouts/home.rss.xml) et celui
+       des publications renvoient directement à l'article chez la revue. */ -}}
+{{- $cible := printf "%s#%s" (site.GetPage "/publications").Permalink .File.ContentBaseName -}}
+<!DOCTYPE html><html lang="{{ site.Language.Lang }}"><head><title>{{ .Title }}</title><link rel="canonical" href="{{ $cible }}"><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={{ $cible }}"></head><body><p><a href="{{ $cible }}">{{ .Title }}</a></p></body></html>

@@ -16,7 +16,7 @@ Menu : la rubrique en cours se calcule dans `partials/menu-actif.html` (sous-pag
 
 Section `publications` : tuile de revue **160×107** (`.pub-thumb`, `_publication-card.scss`) que réemploie le mur presse de `/a-propos/` (`partials/presse-wall.html`, liens `/publications/#<slug>`).
 
-Page `/publications/` (maquette A « La une », retenue par l'auteur le 15/12/2026 ; arbitrage `D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\ARBITRAGE.md`) : signature, accroche de l'auteur, revues en toutes lettres (chacune filtre le catalogue), la une, « Explorer par sujet », catalogue, « Prolonger la lecture ». **Une publication nouvelle = une fiche** avec `genre` et `sujets:` (ids de `data/sujets_publications.yaml`, plusieurs possibles ; fiche sans sujet ou sujet inconnu = construction arrêtée). La une est la liste `une:` de `content/publications/_index.md` (lue aussi par la page anglaise ; complétée par les plus récentes si elle est courte) : la changer est le seul geste pour renouveler la une. Aucun compte affiché (auteur, 26/11). Entrée du catalogue : `partials/publication-entree.html` (« Pour aller plus loin » et DOI dans le repli).
+Page `/publications/` (maquette A « La une », retenue par l'auteur le 15/12/2026 ; arbitrage `D:\PRO\06_PROMOTION\MAQUETTES_PUBLICATIONS_2026-12-15\ARBITRAGE.md`) : signature, accroche de l'auteur, revues en toutes lettres (chacune filtre le catalogue), la une, « Explorer par sujet », catalogue, « Prolonger la lecture ». **Une publication nouvelle = une fiche** avec `genre` et `sujets:` (ids de `data/sujets_publications.yaml`, plusieurs possibles ; fiche sans sujet ou sujet inconnu = construction arrêtée). **La fiche d'une publication ne se lit pas** (auteur, 18/12/2026) : sa page est un renvoi vers son entrée du catalogue, `/publications/#<slug>` (`layouts/publications/single.html`, sur le modèle d'une page d'alias), et le flux principal (`layouts/home.rss.xml`) comme celui des publications renvoient à l'article chez la revue, avec la revue dans le titre et le chapô ; avant, le flux principal menait à une fiche vide. La une est la liste `une:` de `content/publications/_index.md` (lue aussi par la page anglaise ; complétée par les plus récentes si elle est courte) : la changer est le seul geste pour renouveler la une. Aucun compte affiché (auteur, 26/11). Entrée du catalogue : `partials/publication-entree.html` (« Pour aller plus loin » et DOI dans le repli).
 
 ⚠ `assets/js/hero-flowfield.js` existe dans le dépôt mais n'est plus chargé (canvas supprimé lors du redesign home).
 
@@ -688,7 +688,8 @@ Jules César), « pour donner un peu de structuration » ; étendue page par pag
 - **Pages couvertes au 18/12/2026** : accueil, Publications, Livres (la une), À propos, Ressources (index), Série AWP,
   Anthropie, Contact, Glossaire, toutes les pages de ressources à grille (dossiers de données et pages de texte) ;
   fiches des livres ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une
-  de ces pages prend sa feuille de lui-même. **Pas encore** : fiches des publications, working papers, offre culturelle,
+  de ces pages prend sa feuille de lui-même. Les fiches des publications sont des renvois (section `publications`
+  ci-dessus), sans surface. **Pas encore** : working papers, offre culturelle,
   « Lire en français », ressources offertes.
 
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection

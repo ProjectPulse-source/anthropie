@@ -1,0 +1,40 @@
+{{- /* Flux principal du site (accueil, FR et EN). Dérivé du gabarit embarqué de Hugo 0.147 (sortie identique pour tout
+       ce qui n'est pas une publication) ; un seul changement, décidé par l'auteur le 18/12/2026 : une publication (type
+       publications avec url_externe) renvoie à l'ARTICLE chez la revue, titre suivi de la revue, description = chapô dans
+       la langue du flux, comme layouts/publications/rss.xml. Avant, l'abonné arrivait sur la fiche interne, vide.
+       Le guid reste l'adresse de la fiche (devenue un renvoi vers /publications/#<slug>) : un lecteur de flux ne voit pas
+       reparaître ces éléments comme nouveaux. */ -}}
+{{- $isEn := eq site.Language.Lang "en" -}}
+{{- $pctx := .Site -}}
+{{- $pages := $pctx.RegularPages -}}
+{{- $limit := .Site.Config.Services.RSS.Limit -}}
+{{- if ge $limit 1 }}{{ $pages = $pages | first $limit }}{{ end -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ if eq .Title .Site.Title }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{ . }} on {{ end }}{{ .Site.Title }}{{ end }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>Recent content {{ if ne .Title .Site.Title }}{{ with .Title }}in {{ . }} {{ end }}{{ end }}on {{ .Site.Title }}</description>
+    <generator>Hugo</generator>
+    <language>{{ site.Language.LanguageCode }}</language>{{ with .Site.Copyright }}
+    <copyright>{{ . }}</copyright>{{ end }}{{ if not .Date.IsZero }}
+    <lastBuildDate>{{ (index $pages.ByLastmod.Reverse 0).Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>{{ end }}
+    {{- with .OutputFormats.Get "RSS" }}
+    {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
+    {{- end }}
+    {{- range $pages }}
+    {{- $pub := and (eq .Type "publications") .Params.url_externe }}
+    <item>
+      <title>{{ .Title }}{{ if $pub }}{{ with .Params.revue }} — {{ . }}{{ end }}{{ end }}</title>
+      <link>{{ if $pub }}{{ .Params.url_externe }}{{ else }}{{ .Permalink }}{{ end }}</link>
+      <pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      <guid>{{ .Permalink }}</guid>
+      {{- if $pub }}
+      <description>{{ (cond (and $isEn (ne .Params.chapo_en nil)) .Params.chapo_en .Params.chapo) | plainify | transform.XMLEscape | safeHTML }}</description>
+      {{- else }}
+      <description>{{ .Summary | transform.XMLEscape | safeHTML }}</description>
+      {{- end }}
+    </item>
+    {{- end }}
+  </channel>
+</rss>
