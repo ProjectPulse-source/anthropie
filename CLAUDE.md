@@ -695,15 +695,17 @@ Jules César), « pour donner un peu de structuration » ; étendue page par pag
   invitation, confidentialité. Étagère, couverture et bandeau d'appel bleu clair gardent leur forme ; les cadres existants
   gardent leur place (bordure rendue transparente, que la recette ne compte pas). Styles en fin de
   `_ressources-offertes.scss`. Recette : `page=ressources-offertes`.
-- **« Lire en français »** (auteur, 18/12/2026, maquette A) : pages pays seulement ; chacune des deux étapes et chacune
-  des six cartes est une feuille ; le bandeau bleu nuit et la mention de l'auteur restent sur le fond ; bordure rendue
-  transparente, arrondi retiré. Styles en fin de `_offre-culturelle.scss`, sous `.oc--pays` : les pages de l'offre
-  culturelle partagent ces classes et ne changent pas. Recette : `page=lire-en-francais`.
+- **« Lire en français » et offre culturelle** (auteur, 18/12/2026, maquette A pour chacune) : une feuille par objet ;
+  pages pays : chacune des deux étapes et des six cartes ; pages partenaires, en plus : le compteur (filet bleu gardé en
+  haut), l'invitation à partager, chaque maillon de la chaîne, « Pour aller plus loin » et « Bon à savoir » (titre
+  compris). Bandeau bleu nuit, bandeau du magasin, aide bleu clair, état de l'offre et mention de l'auteur gardent leur
+  forme ; bordure rendue transparente, arrondi retiré. Styles en fin de `_offre-culturelle.scss`, sous `.oc` (classes
+  communes aux deux familles). Recettes : `page=lire-en-francais`, `page=offre-culturelle`.
 - **Pages couvertes au 18/12/2026** : accueil, Publications, Livres (la une), À propos, Ressources (index), Série AWP,
   Anthropie, Contact, Glossaire, toutes les pages de ressources à grille (dossiers de données et pages de texte) ;
-  fiches des livres, working papers, ressources offertes, « Lire en français » ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une
+  fiches des livres, working papers, ressources offertes, « Lire en français », offre culturelle ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une
   de ces pages prend sa feuille de lui-même. Les fiches des publications sont des renvois (section `publications`
-  ci-dessus), sans surface. **Pas encore** : offre culturelle.
+  ci-dessus), sans surface. Toutes les familles de pages du site ont désormais leur surface.
 
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection
 

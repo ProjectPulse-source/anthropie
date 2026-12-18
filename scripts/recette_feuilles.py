@@ -19,7 +19,7 @@ Une page neuve sous la règle s'ajoute à PAGES : chemins FR et EN, sélecteur d
 au build), bloc capturé. Sortie 1 si un défaut est trouvé.
 Origine : D:\\PRO\\06_PROMOTION\\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\\ (maquettes, captures, arbitrages page par page).
 """
-import mimetypes, sys
+import mimetypes, re, sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -95,10 +95,14 @@ PAGES["working-papers"] = {"chemins": tuple((lg, f"{'/en' if lg == 'en' else ''}
                             "sel": ".awp-article :is(.feuille-section, .awp-article__abstract, .awp-article__biblio, .how-to-cite, .related-awp, .awp-in-press), .awp-article__main > .faq-section"}
 PAGES["ressources-offertes"] = {"chemins": "offertes", "n": None, "bloc": ".home-section.ressources",
                                  "sel": ".home-section.ressources :is(.ro-fiche, .ro-voix__carte, .ro-etapes ol > li, .ressources-why, .ressources-transmit__inner, .ressources-legal__block, .ro-chemins)"}
-# « Lire en français » (18/12) : pages pays seulement ; deux étapes et six cartes par page ; l'offre culturelle, qui partage
-# ces classes, n'est pas couverte (styles sous .oc--pays)
+# « Lire en français » (18/12) : pages pays ; deux étapes et six cartes par page (styles communs avec l'offre culturelle,
+# sous .oc ; recette propre ci-dessous)
 PAGES["lire-en-francais"] = {"chemins": "pays", "n": 8, "bloc": ".oc-grille",
                              "sel": ".oc--pays :is(.oc-etapes li, .oc-livre--carte)"}
+# Offre culturelle (18/12) : compteur, invitation à partager, étapes, cartes, maillons, « Pour aller plus loin », « Bon à
+# savoir » ; toutes les pages de content/offre-culturelle/ ; nombre relevé au build (variantes : magasin, essai, sobre…)
+PAGES["offre-culturelle"] = {"chemins": "oc", "n": None, "bloc": ".oc-grille",
+                             "sel": ".oc :is(.oc-compteur:not([hidden]), .oc-partage, .oc-etapes li, .oc-livre--carte, .oc-chaine__maillons li, .oc-plus, .oc-conditions)"}
 PAGES["pages-ressources"] = {"chemins": None, "n": None, "bloc": ".grille-donnees",
                              "sel": ".feuille-section, .grille-donnees :is(.retenir, .appel-livre, .exemplaire, .reutiliser__carte, .reutiliser__bloc)"}
 
@@ -202,6 +206,12 @@ def main() -> int:
     elif cfg["chemins"] == "pays":  # une page par pays (content/lire-en-francais/), sans l'index, qui n'est pas rendu
         racine = Path(__file__).resolve().parent.parent / "content" / "lire-en-francais"
         cfg["chemins"] = tuple(("fr", f"/lire-en-francais/{f.stem}/") for f in sorted(racine.glob("[a-z]*.md")))
+    elif cfg["chemins"] == "oc":  # une page par partenaire (content/offre-culturelle/), sans l'index, qui n'est pas rendu
+        racine = Path(__file__).resolve().parent.parent / "content" / "offre-culturelle"
+        def adresse(f):  # `url:` du front matter quand la page en déclare une (/liseuse/, /offre-lecteurs/)
+            m = re.search(r"^url:\s*\"?(/[^\"\s]+)", f.read_text(encoding="utf-8"), re.M)
+            return m.group(1) if m else f"/offre-culturelle/{f.stem}/"
+        cfg["chemins"] = tuple(("fr", adresse(f)) for f in sorted(racine.glob("[a-z]*.md")))
     largeurs = [int(x) for x in opts["larg"].split(",")] if "larg" in opts else LARGEURS
     n = 0
     with sync_playwright() as pw:

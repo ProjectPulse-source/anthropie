@@ -1,5 +1,18 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Offre culturelle : une feuille blanche par objet (maquette A)
+
+- Demande de l'auteur : « le même fond blanc aux pages de l'offre culturelle ». Deux maquettes (A, une feuille par objet ;
+  B, une feuille sous tout ce qui suit le bandeau), sur l'Académie de Caen (compteur) et le magasin de démonstration
+  (bandeau du magasin, invitation à partager). A appliquée : la règle des pages pays passe de `.oc--pays` à `.oc` et
+  s'étend au compteur (filet bleu gardé en haut), à l'invitation, aux maillons de la chaîne, à « Pour aller plus loin »
+  et « Bon à savoir » (titre compris). Bandeau bleu nuit, bandeau du magasin, aide bleu clair, état de l'offre et mention
+  de l'auteur gardent leur forme.
+- Mesures : 36 pages (dont /liseuse/ et /offre-lecteurs/, à adresse propre, que la recette lit dans `url:`) ; recette
+  `page=offre-culturelle` 320-1 600 px : 0 défaut (288 mesures) ; témoin servi : 1 940 défauts, 36 pages sur 36. Pages
+  pays, ressources offertes et Livres restent à 0 ; `check-all --ci` et contrôles du build à 0. Toutes les familles de
+  pages du site ont désormais leur surface.
+
 ## 2026-12-18 (suite) — « Lire en français » : une feuille blanche par objet (maquette A)
 
 - Demande de l'auteur : « le même fond blanc aux pages Lire en français ». Deux maquettes (A, une feuille par objet ; B,

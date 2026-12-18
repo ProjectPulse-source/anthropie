@@ -310,12 +310,24 @@
 // Pages pays : le lien du message ouvre la page sur la carte du livre ; elle doit s'arreter sous l'en-tete collant.
 .oc--pays .oc-livre--carte { scroll-margin-top: 5rem; }
 
-// Surface : la feuille blanche (auteur, 18/12/2026, maquette A) — pages pays « Lire en français » seulement : chacune des
-// deux étapes et chacune des six cartes est une feuille. Le bandeau bleu nuit et la mention de l'auteur restent sur le
-// fond. Les cadres gardent leur place (bordure rendue transparente, arrondi retiré). Les pages de l'offre culturelle,
-// qui partagent ces classes, ne changent pas : pour les couvrir, retirer `.oc--pays` des sélecteurs ci-dessous.
-.oc--pays {
-  .oc-etapes li, .oc-livre--carte { border-color: transparent; border-radius: 0; box-shadow: $feuille-ombre; }
+// Surface : la feuille blanche (auteur, 18/12/2026, maquette A) — pages pays « Lire en français » puis pages de l'offre
+// culturelle : une feuille par objet. Compteur (filet bleu gardé en haut), invitation à partager, chaque étape, chaque
+// carte, chaque maillon de la chaîne ; « Pour aller plus loin » et « Bon à savoir », titre compris. Bandeau bleu nuit,
+// bandeau du magasin, aide bleu clair, état de l'offre et mention de l'auteur gardent leur forme. Les cadres gardent leur
+// place : bordure rendue transparente, arrondi retiré.
+.oc {
+  .oc-partage, .oc-etapes li, .oc-livre--carte, .oc-chaine__maillons li { border-color: transparent; border-radius: 0; box-shadow: $feuille-ombre; }
+  .oc-compteur { border-color: var(--oc-bleu) transparent transparent; border-radius: 0; box-shadow: $feuille-ombre; }
   .oc-etapes ol, .oc-grille { gap: 20px; }
+  .oc-chaine__maillons { gap: 12px; }
+  .oc-plus, .oc-conditions { background: $feuille-fond; box-shadow: $feuille-ombre; padding: 2px 24px 20px; margin-top: 24px; }
+  .oc-conditions { margin-bottom: 32px; }
+  .oc-plus > .oc-sec:first-child, .oc-conditions > .oc-sec:first-child { margin-top: 18px; }
+  .oc-plus p:last-child { margin-bottom: 0; }
 }
-@media (max-width: 599.98px) { .oc--pays { .oc-etapes ol, .oc-grille { gap: 16px; } } }
+@media (max-width: 599.98px) {
+  .oc {
+    .oc-etapes ol, .oc-grille { gap: 16px; }
+    .oc-plus, .oc-conditions { padding: 2px 16px 16px; }
+  }
+}
