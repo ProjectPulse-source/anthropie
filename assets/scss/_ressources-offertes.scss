@@ -877,3 +877,30 @@
 
 // « Pourquoi ce dispositif ? » en pleine largeur (préférence constante de l'auteur, redite le 23/11/2026).
 .ressources-how.ressources-why { max-width: none; }
+
+// ----- Surface « feuille blanche » des ressources offertes (auteur, 18/12/2026, maquette A ; règle « Surface ») -----
+// Une feuille par objet : fiche du livre choisi, chaque étape, « Pourquoi ce dispositif », l'invitation, chaque mention
+// (index) ; voix du livre, chemins de lecture, invitation, confidentialité (page d'un livre). Étagère, couverture et
+// bandeau d'appel bleu clair gardent leur forme. Les cadres existants gardent leur place (bordure rendue transparente).
+.home-section.ressources :is(.ro-fiche, .ro-voix__carte) { border-color: transparent; box-shadow: $feuille-ombre; }
+.home-section.ressources .ro-etapes ol { border-top: 0; gap: 20px; }
+.home-section.ressources .ro-etapes ol > li { @include feuille; border: 0; padding: 18px 20px 20px; }
+.home-section.ressources .ressources-why {
+  @include feuille; border-left-color: transparent; padding-top: 20px; padding-bottom: 20px; padding-right: 26px;
+}
+.home-section.ressources .ressources-transmit__inner { box-shadow: $feuille-ombre; }
+.home-section.ressources .ressources-legal:not(.ressources-legal--single) { gap: 20px; }
+.home-section.ressources .ressources-legal__block,
+.home-section.ressources .ressources-transmit--single .ressources-transmit__inner,
+.home-section.ressources .ro-chemins { @include feuille; border-top: 0; padding: 18px 20px 20px; }
+.home-section.ressources .ro-chemins ol { border-top: 0; }
+@media (max-width: 600px) {
+  .home-section.ressources .ro-etapes ol > li,
+  .home-section.ressources .ressources-legal__block,
+  .home-section.ressources .ro-chemins,
+  .home-section.ressources .ressources-transmit--single .ressources-transmit__inner { padding: 16px 16px 18px; }
+}
+@media print {
+  .home-section.ressources :is(.ro-fiche, .ro-voix__carte, .ro-etapes ol > li, .ressources-why, .ressources-transmit__inner,
+    .ressources-legal__block, .ro-chemins) { box-shadow: none; }
+}

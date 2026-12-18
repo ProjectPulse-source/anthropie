@@ -1,5 +1,14 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Ressources offertes : une feuille blanche par objet (maquette A)
+
+- Demande de l'auteur : « le même fond blanc aux ressources offertes ». Deux maquettes (A, une feuille par objet ; B, une
+  feuille sous l'étagère ou la couverture), A appliquée en fin de `_ressources-offertes.scss` (index et 10 pages).
+- Mesures : 11 pages ; seules les pages des ressources offertes changent ; recette `page=ressources-offertes` 320-1 600 px :
+  0 défaut ; témoin servi : 116 défauts, 11 pages sur 11. La recette ne compte plus une bordure transparente comme un
+  bord (cadre gardé à sa place) ; témoin par mutation : un bord gauche visible reste signalé. Les autres pages de la
+  série restent à 0 ; `check-all --ci` et contrôles du build à 0.
+
 ## 2026-12-18 (suite) — Working papers : une feuille blanche par section et par objet (maquette A)
 
 - Demande de l'auteur : « le même fond blanc aux working papers ». Deux maquettes (A, une feuille par section et par

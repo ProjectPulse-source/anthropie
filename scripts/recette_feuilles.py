@@ -93,6 +93,8 @@ PAGES["fiches-livres"] = {"chemins": "fiches", "n": None, "bloc": ".book-single_
 PAGES["working-papers"] = {"chemins": tuple((lg, f"{'/en' if lg == 'en' else ''}/awp/awp-{n:02d}/") for n in range(1, 10) for lg in ("fr", "en")),
                             "n": None, "bloc": ".awp-article__main",
                             "sel": ".awp-article :is(.feuille-section, .awp-article__abstract, .awp-article__biblio, .how-to-cite, .related-awp, .awp-in-press), .awp-article__main > .faq-section"}
+PAGES["ressources-offertes"] = {"chemins": "offertes", "n": None, "bloc": ".home-section.ressources",
+                                 "sel": ".home-section.ressources :is(.ro-fiche, .ro-voix__carte, .ro-etapes ol > li, .ressources-why, .ressources-transmit__inner, .ressources-legal__block, .ro-chemins)"}
 PAGES["pages-ressources"] = {"chemins": None, "n": None, "bloc": ".grille-donnees",
                              "sel": ".feuille-section, .grille-donnees :is(.retenir, .appel-livre, .exemplaire, .reutiliser__carte, .reutiliser__bloc)"}
 
@@ -110,7 +112,7 @@ MESURE = """(sel) => {
       deb = Math.max(deb, e.right - d, g - e.left); }
     return {id: a.id || a.className, cls: a.className, l: r.left, t: r.top, r: r.right, b: r.bottom, w: Math.round(r.width), h: Math.round(r.height),
             fond: cs.backgroundColor, ombre: cs.boxShadow !== 'none', debord: Math.round(deb),
-            bord: parseFloat(cs.borderLeftWidth) || 0,
+            bord: (cs.borderLeftStyle !== 'none' && cs.borderLeftColor !== 'rgba(0, 0, 0, 0)') ? (parseFloat(cs.borderLeftWidth) || 0) : 0,  // une bordure transparente (cadre gardé à sa place) ne se voit pas
             texte_fond: (t => t ? getComputedStyle(t).backgroundColor : null)(a.querySelector('.ressources-index__texte'))};
   });
   const s = document.scrollingElement;
@@ -190,6 +192,9 @@ def main() -> int:
         cfg["chemins"] = pages_ressources()
     elif cfg["chemins"] == "fiches":
         cfg["chemins"] = fiches_livres()
+    elif cfg["chemins"] == "offertes":  # l'index et une page par livre (content/ressources-offertes/)
+        racine = Path(__file__).resolve().parent.parent / "content" / "ressources-offertes"
+        cfg["chemins"] = (("fr", "/ressources-offertes/"),) + tuple(("fr", f"/ressources-offertes/{f.stem}/") for f in sorted(racine.glob("[a-z]*.md")))
     largeurs = [int(x) for x in opts["larg"].split(",")] if "larg" in opts else LARGEURS
     n = 0
     with sync_playwright() as pw:
