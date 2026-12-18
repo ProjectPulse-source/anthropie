@@ -41,15 +41,15 @@
   padding: 16px 18px;
   text-decoration: none;
   color: inherit;
-  background: #fff;
-  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
+  background: $feuille-fond;
+  box-shadow: $feuille-ombre;
   perspective: 900px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 
   &:hover,
   &:focus-visible {
     transform: translateY(-3px);
-    box-shadow: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14);
+    box-shadow: $feuille-ombre-survol;
   }
   &:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
 }
@@ -226,9 +226,9 @@
   @media (max-width: 600px) { grid-template-columns: 1fr; }
 }
 .textes-choisis__carte {
-  display: block; padding: 16px 18px 18px; background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
+  display: block; padding: 16px 18px 18px; background: $feuille-fond; box-shadow: $feuille-ombre;
   color: var(--color-text-body); text-decoration: none; transition: box-shadow 0.25s ease;
-  &:hover, &:focus-visible { box-shadow: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14); }
+  &:hover, &:focus-visible { box-shadow: $feuille-ombre-survol; }
 }
 .textes-choisis__source { display: block; margin-bottom: 4px; font-size: 0.85rem; color: var(--color-text-muted); i { color: var(--color-accent); } }
 .textes-choisis__titre { display: block; margin-bottom: 6px; font-family: var(--font-serif, "Source Serif 4", Georgia, serif); font-weight: 600; line-height: 1.25; color: var(--color-accent); }

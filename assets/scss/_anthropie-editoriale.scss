@@ -42,7 +42,7 @@ $dz-filet: rgba(15, 15, 18, 0.18);
 // Une feuille blanche par section (auteur, 18/12/2026 : « le même fond blanc » que l'accueil et les pages vitrines ;
 // maquette A, D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) : chaque rang, chaque objection et la figure de la
 // boucle sur la surface des escales, blanc et ombre très douce, ni bordure ni arrondi ; titre et définition sur le fond.
-.dz-rang, .dz-boucle { background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); padding: 28px 32px 30px; }
+.dz-rang, .dz-boucle { background: $feuille-fond; box-shadow: $feuille-ombre; padding: 28px 32px 30px; }
 .dz-rang { margin-top: 24px; }
 @media (max-width: 768px) { .dz-rang, .dz-boucle { padding: 18px 16px 20px; } }
 .dz-texte > :first-child, .dz-duo__col > :first-child { margin-top: 0; }

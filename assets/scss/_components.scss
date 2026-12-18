@@ -594,7 +594,7 @@ body.menu-open { overflow: hidden; position: fixed; width: 100%; }
 // Une feuille blanche par entrée (surface des escales, 18/12/2026) ; la carte du vocabulaire garde son fond.
 .glossaire-entry {
   margin-bottom: 20px; padding: 22px 28px 24px;
-  background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
+  background: $feuille-fond; box-shadow: $feuille-ombre;
 }
 .glossaire-entry dt { font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; color: var(--color-accent); margin-bottom: 0.3rem; }
 .glossaire-entry dd { margin-left: 0; margin-bottom: 0; line-height: 1.7; color: var(--color-text-muted); }
@@ -746,7 +746,7 @@ main .registre-frise__liste li::before { content: none !important; }
 // Le formulaire sur une feuille blanche (auteur, 18/12/2026 : « le même fond blanc » que les autres pages ; une seule
 // transposition, la page n'ayant qu'un objet) : surface des escales, ni bordure ni arrondi ; la phrase d'introduction reste
 // sur le fond. Les champs gardent leur filet, qui les dessine sur le blanc.
-.contact-form { max-width: 720px; margin: 0; padding: 24px 28px 28px; background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); }
+.contact-form { max-width: 720px; margin: 0; padding: 24px 28px 28px; background: $feuille-fond; box-shadow: $feuille-ombre; }
 .contact-form label { display: block; font-weight: 600; margin-bottom: 0.3rem; margin-top: 1rem; }
 .contact-form label:first-child { margin-top: 0; }
 @media (max-width: 600px) { .contact-form { padding: 18px 16px 20px; } }
@@ -1017,8 +1017,8 @@ a.livre-porte__achat { font-family: var(--font-sans); font-size: 14px; font-weig
 .livre-porte--une { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 20px; }
 .livre-porte--une .livre-porte__livre { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr); gap: 0 2.25rem; align-items: start;
   min-width: 0; padding: 28px 30px 30px; }
-.livre-porte--une .livre-porte__livre, .livre-porte--une .livre-preuve { background: #fff;
-  box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); }
+.livre-porte--une .livre-porte__livre, .livre-porte--une .livre-preuve { background: $feuille-fond;
+  box-shadow: $feuille-ombre; }
 .livre-porte--une .livre-porte__question { font-size: 19px; margin-bottom: 0.45rem; }
 .livre-porte--une .livre-porte__titre { font-size: clamp(2.4rem, 4.2vw, 3.4rem); line-height: 1.04; letter-spacing: -0.01em; }
 .livre-porte--une .livre-porte__st { font-size: 1.2rem; }

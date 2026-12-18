@@ -78,3 +78,11 @@
   --book-emblem-shadow: 5px 5px 0 0 var(--color-accent-soft);
   --book-emblem-shadow-hover: 6px 7px 0 0 var(--color-accent-soft);
 }
+
+// ----- Surface « feuille blanche » (auteur, 17-18/12/2026 ; règle « Surface : la feuille blanche » du CLAUDE.md du site) -----
+// Source unique : toute feuille du site prend ces valeurs. Changer ici change toutes les pages. Une feuille neuve s'écrit
+// `@include feuille;` (fond et ombre) ; le survol, quand la feuille est un lien, prend `$feuille-ombre-survol`.
+$feuille-fond: #fff;
+$feuille-ombre: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08);
+$feuille-ombre-survol: 0 2px 4px rgba(27, 42, 78, .07), 0 12px 32px rgba(27, 42, 78, .14);
+@mixin feuille { background: $feuille-fond; box-shadow: $feuille-ombre; }

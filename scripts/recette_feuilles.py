@@ -1,0 +1,166 @@
+"""Recette de la règle « Surface : la feuille blanche » (auteur, 17-18/12/2026 ; CLAUDE.md du site), FR et EN, 320 à 1 600 px.
+
+    python scripts/recette_feuilles.py <build>|--servi page=<nom> [captures=<dossier>]
+
+<build> : site construit comme la CI (hugo --minify -d <build>, puis scripts/typo_build.py <build>). Le HTML construit
+appelle ses ressources à l'adresse de production : toute requête vers https://stephane-lalut.com/ est servie depuis le
+build (interception du navigateur), rien ne part sur le réseau pour ce domaine.
+
+Pour chaque langue et largeur : débordement de la page ; nombre de feuilles attendu ; fond blanc et ombre de chaque
+feuille ; ni bord gauche ni partie texte teintée ; aucun élément qui franchit le bord extérieur de sa feuille ;
+chevauchement de deux feuilles ; même hauteur pour les feuilles d'une même rangée ; options par page (couverture de la
+une la plus grande, colonnes qui finissent ensemble, absence du voile blanc du fond).
+
+Témoin, OBLIGATOIRE avant publication : `--servi` mesure le site en ligne ; tant que la nouvelle version n'est pas
+publiée, il doit trouver des défauts (feuilles absentes), sinon la recette ne regarde pas ce qui change. Après
+publication, `--servi` doit passer à 0 : c'est l'attestation de la version servie.
+
+Une page neuve sous la règle s'ajoute à PAGES : chemins FR et EN, sélecteur des feuilles, nombre attendu (None : relevé
+au build), bloc capturé. Sortie 1 si un défaut est trouvé.
+Origine : D:\\PRO\\06_PROMOTION\\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\\ (maquettes, captures, arbitrages page par page).
+"""
+import mimetypes, sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+LARGEURS = [320, 390, 768, 1024, 1100, 1280, 1440, 1600]
+PAGES = {"accueil": {"chemins": (("fr", "/"), ("en", "/en/")), "sel": ".acc-porte", "n": 3, "bloc": ".acc-fp"},
+         "publications": {"chemins": (("fr", "/publications/"), ("en", "/en/publications/")),
+                          "sel": ".pubs-princ, .pubs-sec, .pubs-rang", "n": 7, "bloc": ".pubs-une"},
+         "livres": {"chemins": (("fr", "/livres/"), ("en", "/en/livres/")), "sel": ".livre-porte__livre, .livre-porte--une .livre-preuve",
+                    # page anglaise : ANTHROPY à la une depuis le 18/12 (« In journals », « Online ») ; avant, 2 feuilles
+                    "n": {"fr": 3, "en": 3}, "bloc": ".livres-une"},  # fin commune retirée le 18/12 : preuves à leur hauteur
+         # À propos (18/12) : six textes choisis, six livres, le registre des working papers
+         "apropos": {"chemins": (("fr", "/a-propos/"), ("en", "/en/a-propos/")),
+                     "sel": ".textes-choisis__carte, .wall-tile, main .awp-registre", "n": 13, "bloc": ".home-section"},
+         # Ressources (18/12) : trois entrées, toutes les cartes à vignette, les encarts (hors « à venir ») ; nombre relevé au build
+         "ressources": {"chemins": (("fr", "/ressources/"), ("en", "/en/resources/")),
+                        "sel": ".ressources-parcours__entree, .ressources-index__entree--vignette, .ressources-index__encart:not(.ressources-index__encart--avenir)",
+                        "n": None, "bloc": ".ressources-parcours"},
+         # Série AWP (18/12) : une feuille par working paper (9), maquette A retenue par l'auteur
+         "awp": {"chemins": (("fr", "/serie-awp/"), ("en", "/en/serie-awp/")), "sel": ".awp-entree", "n": 9, "bloc": ".awp-arc"},
+         # Anthropie (18/12) : une feuille par rang (sections, objections) et la figure de la boucle ; nombre relevé au build
+         "anthropie": {"chemins": (("fr", "/quest-ce-que-lanthropie/"), ("en", "/en/quest-ce-que-lanthropie/")),
+                       "sel": ".dz > .dz-rang, .dz > .dz-boucle", "n": None, "bloc": ".dz-ouv"},
+         # Contact (18/12) : le formulaire sur une feuille
+         "contact": {"chemins": (("fr", "/contact/"), ("en", "/en/contact/")), "sel": ".contact-form", "n": 1, "bloc": ".contact-form",
+                     "sans_voile": True},  # 18/12 : le voile blanc du fond retiré sur cette page (seul le formulaire est blanc)
+         # Glossaire (18/12) : une feuille par entrée (22 en FR et en EN) ; la carte du vocabulaire garde son fond
+         "glossaire": {"chemins": (("fr", "/glossaire/"), ("en", "/en/glossaire/")), "sel": ".glossaire-entry", "n": 22,
+                       "bloc": ".glossaire-carte"}}
+MESURE = """(sel) => {
+  const P = [...document.querySelectorAll(sel)];
+  const res = P.map(a => {
+    const r = a.getBoundingClientRect(), cs = getComputedStyle(a);
+    // « Sortir de la feuille » = franchir son bord extérieur (18/12 : une figure en pleine largeur s'étend volontairement sur
+    // la marge intérieure, une couverture inclinée y empiète de 2 px ; ni l'une ni l'autre ne sort de la feuille).
+    const g = r.left - 0.5, d = r.right + 0.5;
+    let deb = 0;
+    for (const el of a.querySelectorAll('*')) { const e = el.getBoundingClientRect(); if (!e.width) continue;
+      deb = Math.max(deb, e.right - d, g - e.left); }
+    return {id: a.id || a.className, cls: a.className, l: r.left, t: r.top, r: r.right, b: r.bottom, w: Math.round(r.width), h: Math.round(r.height),
+            fond: cs.backgroundColor, ombre: cs.boxShadow !== 'none', debord: Math.round(deb),
+            bord: parseFloat(cs.borderLeftWidth) || 0,
+            texte_fond: (t => t ? getComputedStyle(t).backgroundColor : null)(a.querySelector('.ressources-index__texte'))};
+  });
+  const s = document.scrollingElement;
+  // Règle 4 des pages vitrines : la couverture de la une reste la plus grande à toutes les largeurs.
+  const cu = document.querySelector('.livre-porte--une .livre-porte__cover');
+  const ca = [...document.querySelectorAll('.livres-portes .livre-porte__cover')].map(e => e.getBoundingClientRect().width);
+  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, voile: getComputedStyle(document.body, '::before').display,
+          couv: cu ? {une: Math.round(cu.getBoundingClientRect().width), autres: Math.round(Math.max(0, ...ca))} : null};
+}"""
+
+
+BASE = "https://stephane-lalut.com"
+
+
+def servir_local(build: Path):
+    def h(route):
+        chemin = route.request.url[len(BASE):].split("?")[0].split("#")[0].lstrip("/")
+        f = build / chemin
+        if f.is_dir() or not chemin:
+            f = f / "index.html"
+        if not f.is_file():
+            return route.fulfill(status=404, body="")
+        route.fulfill(status=200, body=f.read_bytes(), content_type=mimetypes.guess_type(str(f))[0] or "application/octet-stream")
+    return h
+
+
+def defauts(m, n_attendu: int, fin_commune: bool = False, sans_voile: bool = False) -> list:
+    d = []
+    if sans_voile and m.get("voile") not in (None, "none"):
+        d.append("voile blanc du fond présent")
+    if m["page_debord"] > 0:
+        d.append(f"page déborde de {m['page_debord']} px")
+    P = m["portes"]
+    if m.get("couv") and m["couv"]["une"] <= m["couv"]["autres"]:
+        d.append(f"couverture de la une ({m['couv']['une']} px) pas plus grande que les autres ({m['couv']['autres']} px)")
+    if n_attendu is not None and len(P) != n_attendu:
+        d.append(f"{len(P)} feuilles au lieu de {n_attendu}")
+    for p in P:
+        if p["fond"] != "rgb(255, 255, 255)" or not p["ombre"]:
+            d.append(f"{p['id']} : fond {p['fond']}, ombre {p['ombre']}")
+        if p.get("bord", 0) > 0:
+            d.append(f"{p['id']} : bord gauche de {p['bord']} px")
+        if p.get("texte_fond") not in (None, "rgba(0, 0, 0, 0)", "rgb(255, 255, 255)"):
+            d.append(f"{p['id']} : partie texte sur fond {p['texte_fond']}")
+        if p["debord"] > 0:
+            d.append(f"{p['id']} : un élément sort de la feuille de {p['debord']} px")
+    for i, a in enumerate(P):
+        for b in P[i + 1:]:
+            if a["l"] < b["r"] - 1 and b["l"] < a["r"] - 1 and a["t"] < b["b"] - 1 and b["t"] < a["b"] - 1:
+                d.append(f"{a['id']} et {b['id']} se chevauchent")
+    rangees = {}
+    for p in P:
+        rangees.setdefault((round(p["t"]), p["cls"]), []).append(p["h"])
+    for t, hs in rangees.items():
+        if len(hs) > 1 and max(hs) - min(hs) > 1:
+            d.append(f"hauteurs inégales sur une rangée : {hs}")
+    # Livres : quand le livre et ses preuves sont côte à côte, les deux colonnes finissent ensemble.
+    if fin_commune and len(P) > 1 and abs(P[0]["t"] - P[1]["t"]) < 1 and P[1]["l"] > P[0]["r"]:
+        fin = max(p["b"] for p in P[1:])
+        if abs(P[0]["b"] - fin) > 1:
+            d.append(f"colonnes qui ne finissent pas ensemble : {round(P[0]['b'])} et {round(fin)}")
+    return d
+
+
+def main() -> int:
+    servi = sys.argv[1] == "--servi"
+    build = None if servi else Path(sys.argv[1])
+    opts = dict(a.split("=", 1) for a in sys.argv[2:] if "=" in a)
+    captures = Path(opts["captures"]) if "captures" in opts else None
+    nom = opts.get("page")
+    if nom not in PAGES:
+        sys.exit(f"page=<nom> obligatoire, parmi : {', '.join(PAGES)}")
+    cfg = PAGES[nom]
+    n = 0
+    with sync_playwright() as pw:
+        b = pw.chromium.launch()
+        for lg, chemin in cfg["chemins"]:
+            for w in LARGEURS:
+                p = b.new_page(viewport={"width": w, "height": 900 if w > 600 else 844})
+                if build:
+                    p.route(BASE + "/**", servir_local(build))
+                    p.route(BASE, servir_local(build))
+                p.goto(BASE + chemin); p.wait_for_load_state("networkidle"); p.evaluate("document.fonts.ready")
+                m = p.evaluate(MESURE, cfg["sel"])
+                n_att = cfg["n"][lg] if isinstance(cfg["n"], dict) else cfg["n"]
+                d = defauts(m, n_att, cfg.get("fin_commune", False), cfg.get("sans_voile", False))
+                n += len(d)
+                larg = "/".join(str(x["w"]) for x in m["portes"]) + (f" couv {m['couv']['une']}>{m['couv']['autres']}" if m.get("couv") else "")
+                print(f"{nom} {lg} {w:>5} px  feuilles {larg:<30} {'OK' if not d else 'DÉFAUT : ' + ' ; '.join(d)}")
+                if captures and w in (390, 1024, 1440):
+                    captures.mkdir(parents=True, exist_ok=True)
+                    p.screenshot(path=str(captures / f"recette_{nom}_{lg}_{w}_ecran.png"))
+                    p.query_selector(cfg["bloc"]).screenshot(path=str(captures / f"recette_{nom}_{lg}_{w}_bloc.png"))
+                p.close()
+        b.close()
+    print(f"{n} défaut(s)")
+    return 1 if n else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -637,6 +637,39 @@ publications, index d'une série) ; les pages de ressource gardent leur méthode
 9. **Méthode** : au moins deux maquettes HTML réellement distinctes sur les données réelles, avant toute mise en ligne ;
    l'auteur choisit ; construction, contrôles de la CI, recette de 320 à 1 600 px FR et EN ; « pousse » ; attestation de
    la version servie avec un témoin qui doit échouer.
+10. **Surface** : une feuille blanche par objet, section « Surface : la feuille blanche » ci-dessous.
+
+## Surface : la feuille blanche (auteur, 17-18/12/2026) — RÈGLE DU SITE
+
+Demande de l'auteur (17/12) : les trois enquêtes de l'accueil « sous fond blanc comme les textes exemple » (l'escale
+Jules César), « pour donner un peu de structuration » ; étendue page par page le 18/12, la maquette choisie par l'auteur
+à chaque fois. Maquettes, captures et arbitrages : `D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\`
+(`00_LISEZMOI.md`).
+
+- **La surface** : celle des escales, blanc et ombre très douce, ni bordure, ni filet, ni arrondi. **Source unique** :
+  `$feuille-fond`, `$feuille-ombre`, `$feuille-ombre-survol` et `@mixin feuille` (`assets/scss/_variables.scss`) ; une
+  feuille neuve s'écrit `@include feuille;`, jamais avec des valeurs recopiées.
+- **Une feuille par objet** : enquête, publication, livre et chacune de ses preuves, texte choisi, carte, working paper,
+  section d'un article, entrée du glossaire, formulaire. Pas de boîte dans une boîte : une liste d'éléments brefs (le
+  registre des working papers d'À propos) tient sur une seule feuille, filets entre les lignes.
+- **Reste sur le fond** : titre et chapô de la page, en-têtes de groupe (« Fonder », « Appliquer »…), introductions.
+- **Garde son fond** ce qui a un autre rôle : la colonne « Recherche : l'hypothèse de l'auteur » de l'accueil, la carte du
+  vocabulaire du glossaire (une figure, aux cases déjà blanches). Un encart « à venir » garde son pointillé, sans ombre.
+- **Espacement** : 20 px entre les feuilles (16 au téléphone) ; marge intérieure de 18 à 28 px selon l'objet (16 au
+  téléphone). Au téléphone, les feuilles gardent marges et ombre (le blanc seul sur `#FAFAF6` ne se voit pas), sauf la
+  feuille de lecture des escales, de bord à bord.
+- **Survol** : une feuille qui est un lien creuse son ombre (`$feuille-ombre-survol`).
+- **Un contenu en pleine largeur** dans une feuille (figure au téléphone) s'arrête aux bords de la feuille.
+- **Page courte** : le voile blanc du fond (`body::before`, `_anthropie-bg.scss`) couvre alors tout l'écran et efface la
+  feuille ; il se retire sur cette page (Contact : `body:has(.contact-form)::before { display: none; }`).
+- **Méthode**, celle des pages vitrines (règle 9) : deux maquettes sur les données réelles, l'auteur choisit ; recette
+  `scripts/recette_feuilles.py <build> page=<nom>` (la page s'ajoute à sa table `PAGES`), 320 à 1 600 px, FR et EN ;
+  témoin `--servi` qui doit échouer avant publication ; « pousse » ; attestation `--servi` à 0.
+- **Pages couvertes au 18/12/2026** : accueil, Publications, Livres (la une), À propos, Ressources (index), Série AWP,
+  Anthropie, Contact, Glossaire ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément
+  ajouté à l'une de ces pages prend sa feuille de lui-même. **Pas encore** : dossiers de données (essai en cours sur
+  `/pourquoi-la-dette-publique-augmente/`), pages de texte, fiches des livres et des publications, working papers,
+  offre culturelle, « Lire en français », ressources offertes.
 
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection
 

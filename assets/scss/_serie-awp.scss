@@ -80,7 +80,7 @@
 // arrondi ; l'en-tête de chaque étape reste sur le fond.
 .awp-entree {
   display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); gap: 0.25rem 1.1rem;
-  padding: 20px 24px 22px; background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); scroll-margin-top: 5rem;
+  padding: 20px 24px 22px; background: $feuille-fond; box-shadow: $feuille-ombre; scroll-margin-top: 5rem;
 }
 .awp-entree + .awp-entree { margin-top: 20px; }
 .awp-entree__num { font-family: var(--font-serif); font-size: 30px; font-weight: 600; line-height: 1; color: var(--color-accent); }
