@@ -1,5 +1,15 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — `/quest-ce-que-lanthropie/` : une feuille blanche par section (maquette A)
+
+- Demande de l'auteur : « le même fond blanc » pour la page Anthropie. Deux maquettes (A, une feuille par section ; B, une
+  feuille de lecture pour tout l'article) ; A appliquée : chaque rang (`dz-rang`), chaque objection et la figure de la boucle
+  sur la surface des escales ; titre et définition sur le fond ; 24 px entre les feuilles. Au téléphone et sur tablette, la
+  figure en pleine largeur s'arrête aux bords de sa feuille (elle en débordait). `_anthropie-editoriale.scss` (page seule ;
+  la règle commune de la figure, employée aussi par /boucle-anthropique/, n'est pas touchée). Aucun texte modifié. FR et EN.
+- Recette 320 à 1 600 px, FR et EN : 0 défaut ; six autres pages sans régression ; témoin sur le site servi avant
+  publication. `check-all --ci` à 0.
+
 ## 2026-12-18 (suite) — `/serie-awp/` : une feuille blanche par working paper (maquette A, choix de l'auteur)
 
 - Demande de l'auteur : « le même fond blanc » pour la page Série AWP. Deux maquettes (A, une feuille par working paper ; B, une

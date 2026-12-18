@@ -39,9 +39,12 @@ $dz-filet: rgba(15, 15, 18, 0.18);
 .dz .page-header__date { font: 13px/1.4 var(--font-sans); color: $dz-gris; margin: 0; }
 
 // ----- rangées -----
-.dz-rang { margin-top: 72px; }
-.dz-rang--obj { margin-top: 34px; }
-.dz-ouv + .dz-rang { margin-top: 0; }
+// Une feuille blanche par section (auteur, 18/12/2026 : « le même fond blanc » que l'accueil et les pages vitrines ;
+// maquette A, D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) : chaque rang, chaque objection et la figure de la
+// boucle sur la surface des escales, blanc et ombre très douce, ni bordure ni arrondi ; titre et définition sur le fond.
+.dz-rang, .dz-boucle { background: #fff; box-shadow: 0 1px 2px rgba(27, 42, 78, .05), 0 6px 28px rgba(27, 42, 78, .08); padding: 28px 32px 30px; }
+.dz-rang { margin-top: 24px; }
+@media (max-width: 768px) { .dz-rang, .dz-boucle { padding: 18px 16px 20px; } }
 .dz-texte > :first-child, .dz-duo__col > :first-child { margin-top: 0; }
 @media (min-width: 980px) {
   .dz-ouv__pied { margin-left: $dz-marge + $dz-goutt; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; align-items: start; }
@@ -122,7 +125,10 @@ main .dz ol.trois-questions li:nth-child(3) { padding-left: 18% !important; }
 }
 
 // ----- la boucle, pièce maîtresse : de l'air, aucune retouche -----
-.dz-boucle { margin: 64px 0 8px; padding-top: 40px; border-top: 1px solid $dz-filet; }
+.dz-boucle { margin: 24px 0 0; }
+// Dans la feuille, la figure en pleine largeur du téléphone et de la tablette (_figure-boucle-anthropique.scss) s'arrête aux
+// bords de la feuille, non à ceux de l'écran : elle en débordait de 4 px à 320 px et de 36 px à 768 px (mesuré le 18/12/2026).
+@media (max-width: 768px) { .dz-boucle .figure-boucle-anthropique picture { margin-left: -16px; margin-right: -16px; } }
 
 // ----- deux colonnes -----
 @media (min-width: 980px) {
