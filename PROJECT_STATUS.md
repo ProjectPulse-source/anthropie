@@ -1,5 +1,15 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — « Lire en français » : une feuille blanche par objet (maquette A)
+
+- Demande de l'auteur : « le même fond blanc aux pages Lire en français ». Deux maquettes (A, une feuille par objet ; B,
+  une feuille sous tout ce qui suit le bandeau), A appliquée en fin de `_offre-culturelle.scss`, sous `.oc--pays` :
+  chacune des deux étapes et chacune des six cartes est une feuille (bordure rendue transparente, arrondi retiré, écart
+  de 20 px, 16 au téléphone) ; bandeau bleu nuit et mention de l'auteur sur le fond.
+- Mesures : 15 pages pays ; aucune des 35 pages de l'offre culturelle ne porte `.oc--pays` (elles partagent les classes
+  `oc-*` et ne changent pas) ; recette `page=lire-en-francais` 320-1 600 px : 0 défaut ; témoin servi : 480 défauts,
+  15 pages sur 15. Ressources offertes et Livres restent à 0 ; `check-all --ci` et contrôles du build à 0.
+
 ## 2026-12-18 (suite) — Ressources offertes : une feuille blanche par objet (maquette A)
 
 - Demande de l'auteur : « le même fond blanc aux ressources offertes ». Deux maquettes (A, une feuille par objet ; B, une

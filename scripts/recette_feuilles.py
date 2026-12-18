@@ -95,6 +95,10 @@ PAGES["working-papers"] = {"chemins": tuple((lg, f"{'/en' if lg == 'en' else ''}
                             "sel": ".awp-article :is(.feuille-section, .awp-article__abstract, .awp-article__biblio, .how-to-cite, .related-awp, .awp-in-press), .awp-article__main > .faq-section"}
 PAGES["ressources-offertes"] = {"chemins": "offertes", "n": None, "bloc": ".home-section.ressources",
                                  "sel": ".home-section.ressources :is(.ro-fiche, .ro-voix__carte, .ro-etapes ol > li, .ressources-why, .ressources-transmit__inner, .ressources-legal__block, .ro-chemins)"}
+# « Lire en français » (18/12) : pages pays seulement ; deux étapes et six cartes par page ; l'offre culturelle, qui partage
+# ces classes, n'est pas couverte (styles sous .oc--pays)
+PAGES["lire-en-francais"] = {"chemins": "pays", "n": 8, "bloc": ".oc-grille",
+                             "sel": ".oc--pays :is(.oc-etapes li, .oc-livre--carte)"}
 PAGES["pages-ressources"] = {"chemins": None, "n": None, "bloc": ".grille-donnees",
                              "sel": ".feuille-section, .grille-donnees :is(.retenir, .appel-livre, .exemplaire, .reutiliser__carte, .reutiliser__bloc)"}
 
@@ -195,6 +199,9 @@ def main() -> int:
     elif cfg["chemins"] == "offertes":  # l'index et une page par livre (content/ressources-offertes/)
         racine = Path(__file__).resolve().parent.parent / "content" / "ressources-offertes"
         cfg["chemins"] = (("fr", "/ressources-offertes/"),) + tuple(("fr", f"/ressources-offertes/{f.stem}/") for f in sorted(racine.glob("[a-z]*.md")))
+    elif cfg["chemins"] == "pays":  # une page par pays (content/lire-en-francais/), sans l'index, qui n'est pas rendu
+        racine = Path(__file__).resolve().parent.parent / "content" / "lire-en-francais"
+        cfg["chemins"] = tuple(("fr", f"/lire-en-francais/{f.stem}/") for f in sorted(racine.glob("[a-z]*.md")))
     largeurs = [int(x) for x in opts["larg"].split(",")] if "larg" in opts else LARGEURS
     n = 0
     with sync_playwright() as pw:
