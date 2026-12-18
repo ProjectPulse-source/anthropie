@@ -1,5 +1,26 @@
 # Project Status — stephane-lalut.com
 
+## 2026-12-18 (suite) — Pages de ressources : une feuille blanche par section (maquette A du dossier dette)
+
+- Décision de l'auteur : « une feuille par section pour les dossiers », maquette `dette_fr_a.html`, « à toutes les pages
+  de ressources ». Organe `layouts/partials/feuilles-sections.html`, appelé par `_default/list.html` sur toute page à
+  grille : chaque section de premier niveau (d'un `##` au suivant) dans `div.feuille-section` ; profondeur comptée sur
+  les conteneurs (le titre de la synthèse, écrit dans `div.retenir`, n'ouvre rien) ; synthèse, encart du livre,
+  exemplaire et « Réutiliser » ferment la section et ont leur feuille. Styles en fin de `_grille-donnees.scss` : la
+  feuille déborde vers l'extérieur (24 px, 12 au téléphone), rien ne rétrécit ; la figure de la boucle s'arrête aux
+  bords de sa feuille au téléphone. `_layout.scss` (plafond de texte aussi dans une section) et `_enseignants.scss`
+  (impression d'une fiche dans une section) suivent.
+- Mesures : 80 pages à grille (FR et EN), 74 avec sections ; structure validée (aucune section imbriquée ni hors de la
+  grille, aucun titre de premier niveau hors section, texte de la grille identique à l'octet près des espaces) ; 0 page
+  hors grille modifiée ; mise en page comparée élément par élément avant et après à 390, 1 024 et 1 440 px : aucun texte
+  ni figure changé en largeur, taille ou interligne (seule la hauteur des titres qui ouvrent une feuille change) ;
+  impression des trois fiches élève de `/enseignants/` identique. Recette `recette_feuilles.py page=pages-ressources`
+  (liste lue dans `content/`, cadres défilants exclus du débord, règle « aucun titre de section hors feuille ») : 80 pages
+  × 7 largeurs de 320 à 1 600 px, 0 défaut ; témoin sur le site servi avant publication, 390 px : 634 défauts, 78 pages
+  sur 80 (les deux autres sont sans section) ; témoin par mutation (figure poussée de 8 px hors de sa feuille : signalée).
+  `check-all --ci` à 0, contrôles du build (rendu, relecture, balisage, dates) à 0.
+- Sans section : glossaire (une feuille par entrée) et pages de thème des enseignants (en fiches, aucun `##` de premier niveau).
+
 ## 2026-12-18 (suite) — `/glossaire/` : une feuille blanche par entrée (maquette A)
 
 - Demande de l'auteur : « le même fond blanc » pour la page Glossaire. Deux maquettes (A, une feuille par entrée ; B, une

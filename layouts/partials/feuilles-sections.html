@@ -1,0 +1,40 @@
+{{- /* feuilles-sections.html — une feuille blanche par section (règle « Surface : la feuille blanche », auteur,
+       18/12/2026, maquette A du dossier dette : D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\).
+       Reçoit le HTML rendu d'une page de ressource (.Content) et rend le même HTML, où chaque section de premier niveau
+       (d'un <h2> au suivant) est enveloppée dans <div class="feuille-section">. Seuls les <h2> de PREMIER NIVEAU
+       ouvrent une section : la profondeur se compte sur les conteneurs (div, section, details, aside…), donc le titre
+       d'une synthèse écrite dans <div class="retenir"> ou celui de « Réutiliser cette page » n'ouvrent rien.
+       Arrêts : la synthèse, l'encart du livre, l'exemplaire de consultation et « Réutiliser » ferment la section en
+       cours ; ils ont leur propre surface. Ce qui précède le premier <h2> reste sur le fond.
+       Garde : si les conteneurs ne s'équilibrent pas (HTML malformé dans le contenu), la page est rendue telle quelle,
+       sans feuille, avec un avertissement au build ; scripts/recette_feuilles.py le signale (feuilles manquantes). */ -}}
+{{- $sep := "\x1e" -}}
+{{- $h := replaceRE `(</?(?:div|section|details|aside|figure|nav|blockquote|article|header|footer|table|ul|ol|dl|form)\b|<h2\b)` (printf "%s$1" $sep) (string .html) -}}
+{{- $arret := `^<(?:div|aside|section)\b[^>]*\bclass="[^"]*\b(?:retenir|appel-livre|appel-livre-ligne|exemplaire|reutiliser)\b` -}}
+{{- $parts := slice -}}
+{{- $d := 0 -}}
+{{- $ouverte := false -}}
+{{- range $i, $t := split $h $sep -}}
+  {{- /* Le morceau 0 précède la première balise repérée : il peut commencer par <p>, qui n'est pas un conteneur compté. */ -}}
+  {{- $balise := gt $i 0 -}}
+  {{- $ferme := and $balise (hasPrefix $t "</") -}}
+  {{- $h2 := and $balise (hasPrefix $t "<h2") -}}
+  {{- $ouvre := and $balise (not $ferme) (not $h2) -}}
+  {{- if and (eq $d 0) $h2 -}}
+    {{- if $ouverte }}{{ $parts = $parts | append "</div>" }}{{ end -}}
+    {{- $parts = $parts | append `<div class="feuille-section">` -}}
+    {{- $ouverte = true -}}
+  {{- else if and (eq $d 0) $ouvre (findRE $arret $t 1) -}}
+    {{- if $ouverte }}{{ $parts = $parts | append "</div>" }}{{ $ouverte = false }}{{ end -}}
+  {{- end -}}
+  {{- $parts = $parts | append $t -}}
+  {{- if $ouvre }}{{ $d = add $d 1 }}{{ else if $ferme }}{{ $d = sub $d 1 }}{{ end -}}
+{{- end -}}
+{{- if $ouverte }}{{ $parts = $parts | append "</div>" }}{{ end -}}
+{{- $res := .html -}}
+{{- if eq $d 0 -}}
+  {{- $res = delimit $parts "" | safeHTML -}}
+{{- else -}}
+  {{- warnf "feuilles-sections : conteneurs déséquilibrés (%d) sur %s ; page rendue sans feuilles" $d .page.RelPermalink -}}
+{{- end -}}
+{{- return $res -}}

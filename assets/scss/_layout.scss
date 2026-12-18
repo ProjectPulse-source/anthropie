@@ -35,6 +35,7 @@
 
 .site-main :is(p, li, blockquote),
 .home-section > :is(p, ul, ol, h2, h3, details, .resultat-phrase, .retenir, .faq-visible),
+.feuille-section > :is(p, ul, ol, h2, h3, details, .resultat-phrase, .retenir, .faq-visible),
 .article__body > :is(p, ul, ol, h2, h3, details, .notions, .trois-questions) { max-width: var(--largeur-texte); }
 
 // Une chaîne sans espace plus longue que la colonne (DOI, adresse) passe à la ligne au lieu de sortir de l'écran

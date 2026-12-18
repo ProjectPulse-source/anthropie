@@ -1,6 +1,6 @@
 """Recette de la règle « Surface : la feuille blanche » (auteur, 17-18/12/2026 ; CLAUDE.md du site), FR et EN, 320 à 1 600 px.
 
-    python scripts/recette_feuilles.py <build>|--servi page=<nom> [captures=<dossier>]
+    python scripts/recette_feuilles.py <build>|--servi page=<nom> [captures=<dossier>] [larg=390,1440]
 
 <build> : site construit comme la CI (hugo --minify -d <build>, puis scripts/typo_build.py <build>). Le HTML construit
 appelle ses ressources à l'adresse de production : toute requête vers https://stephane-lalut.com/ est servie depuis le
@@ -50,6 +50,32 @@ PAGES = {"accueil": {"chemins": (("fr", "/"), ("en", "/en/")), "sel": ".acc-port
          # Glossaire (18/12) : une feuille par entrée (22 en FR et en EN) ; la carte du vocabulaire garde son fond
          "glossaire": {"chemins": (("fr", "/glossaire/"), ("en", "/en/glossaire/")), "sel": ".glossaire-entry", "n": 22,
                        "bloc": ".glossaire-carte"}}
+def pages_ressources() -> tuple:
+    """Pages de ressources à feuilles par section (18/12/2026) : celles qui prennent la grille, comme le calcule
+    layouts/_default/list.html (ressource.bloc hors escales et citation-a-l-autre, ni extrait ni colonne_lecture), FR
+    et EN, lues dans content/ : la recette suit d'elle-même toute page neuve d'un bloc."""
+    import yaml
+    racine = Path(__file__).resolve().parent.parent / "content"
+    out = []
+    for f in sorted(racine.rglob("_index*.md")):
+        t = f.read_text(encoding="utf-8")
+        if not t.startswith("---"):
+            continue
+        fm = yaml.safe_load(t.split("---", 2)[1]) or {}
+        bloc = (fm.get("ressource") or {}).get("bloc")
+        if not bloc or bloc in ("escales", "citation-a-l-autre") or fm.get("extrait") or fm.get("colonne_lecture"):
+            continue
+        lg = "en" if f.name.endswith(".en.md") else "fr"
+        rel = f.parent.relative_to(racine).as_posix()
+        if (racine.parent / "layouts" / rel.split("/")[0] / "list.html").exists():
+            continue  # gabarit propre (ex. /quest-ce-que-lanthropie/, feuilles par rang : page « anthropie »)
+        out.append((lg, fm.get("url") or (f"/en/{rel}/" if lg == "en" else f"/{rel}/")))
+    return tuple(out)
+
+
+PAGES["pages-ressources"] = {"chemins": None, "n": None, "bloc": ".grille-donnees",
+                             "sel": ".feuille-section, .grille-donnees :is(.retenir, .appel-livre, .exemplaire, .reutiliser__carte, .reutiliser__bloc)"}
+
 MESURE = """(sel) => {
   const P = [...document.querySelectorAll(sel)];
   const res = P.map(a => {
@@ -58,7 +84,9 @@ MESURE = """(sel) => {
     // la marge intérieure, une couverture inclinée y empiète de 2 px ; ni l'une ni l'autre ne sort de la feuille).
     const g = r.left - 0.5, d = r.right + 0.5;
     let deb = 0;
-    for (const el of a.querySelectorAll('*')) { const e = el.getBoundingClientRect(); if (!e.width) continue;
+    // Un élément rogné par un cadre défilant (tableau large dans son cadre) ne sort pas de la feuille : seul son cadre compte.
+    const rogne = el => { for (let x = el.parentElement; x && x !== a; x = x.parentElement) if (getComputedStyle(x).overflowX !== 'visible') return true; return false; };
+    for (const el of a.querySelectorAll('*')) { const e = el.getBoundingClientRect(); if (!e.width || rogne(el)) continue;
       deb = Math.max(deb, e.right - d, g - e.left); }
     return {id: a.id || a.className, cls: a.className, l: r.left, t: r.top, r: r.right, b: r.bottom, w: Math.round(r.width), h: Math.round(r.height),
             fond: cs.backgroundColor, ombre: cs.boxShadow !== 'none', debord: Math.round(deb),
@@ -69,7 +97,7 @@ MESURE = """(sel) => {
   // Règle 4 des pages vitrines : la couverture de la une reste la plus grande à toutes les largeurs.
   const cu = document.querySelector('.livre-porte--une .livre-porte__cover');
   const ca = [...document.querySelectorAll('.livres-portes .livre-porte__cover')].map(e => e.getBoundingClientRect().width);
-  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, voile: getComputedStyle(document.body, '::before').display,
+  return {portes: res, page_debord: s.scrollWidth - s.clientWidth, h2_hors: document.querySelectorAll('.grille-donnees > h2').length, voile: getComputedStyle(document.body, '::before').display,
           couv: cu ? {une: Math.round(cu.getBoundingClientRect().width), autres: Math.round(Math.max(0, ...ca))} : null};
 }"""
 
@@ -93,6 +121,8 @@ def defauts(m, n_attendu: int, fin_commune: bool = False, sans_voile: bool = Fal
     d = []
     if sans_voile and m.get("voile") not in (None, "none"):
         d.append("voile blanc du fond présent")
+    if m.get("h2_hors"):
+        d.append(f"{m['h2_hors']} titre(s) de section hors d'une feuille")  # pages de ressources : une feuille par section
     if m["page_debord"] > 0:
         d.append(f"page déborde de {m['page_debord']} px")
     P = m["portes"]
@@ -135,12 +165,15 @@ def main() -> int:
     nom = opts.get("page")
     if nom not in PAGES:
         sys.exit(f"page=<nom> obligatoire, parmi : {', '.join(PAGES)}")
-    cfg = PAGES[nom]
+    cfg = dict(PAGES[nom])
+    if cfg["chemins"] is None:
+        cfg["chemins"] = pages_ressources()
+    largeurs = [int(x) for x in opts["larg"].split(",")] if "larg" in opts else LARGEURS
     n = 0
     with sync_playwright() as pw:
         b = pw.chromium.launch()
         for lg, chemin in cfg["chemins"]:
-            for w in LARGEURS:
+            for w in largeurs:
                 p = b.new_page(viewport={"width": w, "height": 900 if w > 600 else 844})
                 if build:
                     p.route(BASE + "/**", servir_local(build))
@@ -151,7 +184,7 @@ def main() -> int:
                 d = defauts(m, n_att, cfg.get("fin_commune", False), cfg.get("sans_voile", False))
                 n += len(d)
                 larg = "/".join(str(x["w"]) for x in m["portes"]) + (f" couv {m['couv']['une']}>{m['couv']['autres']}" if m.get("couv") else "")
-                print(f"{nom} {lg} {w:>5} px  feuilles {larg:<30} {'OK' if not d else 'DÉFAUT : ' + ' ; '.join(d)}")
+                print(f"{nom} {lg} {chemin} {w:>5} px  feuilles {larg:<30} {'OK' if not d else 'DÉFAUT : ' + ' ; '.join(d)}")
                 if captures and w in (390, 1024, 1440):
                     captures.mkdir(parents=True, exist_ok=True)
                     p.screenshot(path=str(captures / f"recette_{nom}_{lg}_{w}_ecran.png"))

@@ -665,11 +665,25 @@ Jules César), « pour donner un peu de structuration » ; étendue page par pag
 - **Méthode**, celle des pages vitrines (règle 9) : deux maquettes sur les données réelles, l'auteur choisit ; recette
   `scripts/recette_feuilles.py <build> page=<nom>` (la page s'ajoute à sa table `PAGES`), 320 à 1 600 px, FR et EN ;
   témoin `--servi` qui doit échouer avant publication ; « pousse » ; attestation `--servi` à 0.
+- **Pages de ressources : une feuille par section** (auteur, 18/12/2026 : « une feuille par section pour les dossiers »,
+  maquette A de `/pourquoi-la-dette-publique-augmente/`, « à toutes les pages de ressources »). Organe :
+  `partials/feuilles-sections.html`, appelé par `_default/list.html` sur toute page à grille (`grille-donnees`) : chaque
+  section de premier niveau, d'un `##` au suivant, est enveloppée dans `div.feuille-section`. **Une page neuve d'un bloc
+  la reçoit d'elle-même** ; rien à écrire dans la page. La profondeur se compte sur les conteneurs : un titre écrit dans
+  la synthèse (`div.retenir`) ou dans « Réutiliser » n'ouvre rien ; synthèse, encart du livre, exemplaire et
+  « Réutiliser » ferment la section en cours et ont leur propre feuille ; ce qui précède le premier `##` reste sur le
+  fond. HTML déséquilibré dans une page : elle est rendue sans feuilles, avec un avertissement au build. La feuille
+  **encadre sans rien rétrécir** : elle déborde vers l'extérieur de la colonne (`--feuille-deb`, 24 px, 12 au téléphone),
+  sa marge intérieure latérale vaut ce débord ; texte, paires et figures gardent leurs largeurs (règle « Une grille, deux
+  compositions » : figure de 792 px, figures téléphone inchangées). Styles : fin de `_grille-donnees.scss`. Sans section
+  (aucun `##` de premier niveau) : le glossaire (une feuille par entrée) et les pages de thème des enseignants, bâties en
+  fiches. Recette : `recette_feuilles.py <build> page=pages-ressources [larg=390,1440]`, liste des pages lue dans
+  `content/`.
 - **Pages couvertes au 18/12/2026** : accueil, Publications, Livres (la une), À propos, Ressources (index), Série AWP,
-  Anthropie, Contact, Glossaire ; escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément
-  ajouté à l'une de ces pages prend sa feuille de lui-même. **Pas encore** : dossiers de données (essai en cours sur
-  `/pourquoi-la-dette-publique-augmente/`), pages de texte, fiches des livres et des publications, working papers,
-  offre culturelle, « Lire en français », ressources offertes.
+  Anthropie, Contact, Glossaire, toutes les pages de ressources à grille (dossiers de données et pages de texte) ;
+  escales et rubrique « D'une citation à l'autre », qui ont servi de modèle. Un élément ajouté à l'une de ces pages prend
+  sa feuille de lui-même. **Pas encore** : fiches des livres et des publications, working papers, offre culturelle,
+  « Lire en français », ressources offertes.
 
 ## Escales de *L'Odyssée des idées* en accès libre (auteur, 08/12/2026) — modèle de la collection
 

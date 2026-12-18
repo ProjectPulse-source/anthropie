@@ -48,3 +48,44 @@ body:has(.home-section.grille-donnees) .anthropie-bg {
   -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 660px), transparent calc(50% - 610px), transparent calc(50% + 610px), #000 calc(50% + 660px), #000 100%);
           mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 660px), transparent calc(50% - 610px), transparent calc(50% + 610px), #000 calc(50% + 660px), #000 100%);
 }
+
+// ----- Une feuille blanche par section (auteur, 18/12/2026 : « une feuille par section pour les dossiers », appliquée à
+// toutes les pages de ressources ; maquette A, D:\PRO\06_PROMOTION\MAQUETTES_ACCUEIL_FOND_BLANC_2026-12-17\) -----
+// Les sections sont posées par partials/feuilles-sections.html. La feuille ENCADRE sans rien rétrécir : elle déborde vers
+// l'extérieur de la colonne (24 px, 12 au téléphone) et sa marge intérieure latérale vaut ce débord ; texte, paires et
+// figures gardent exactement leurs largeurs (figure de 792 px au-delà de 1 200 px utiles, figures téléphone inchangées).
+// La synthèse, l'encart du livre, l'exemplaire et les cartes de « Réutiliser » ont leur propre feuille.
+.grille-donnees { --feuille-deb: 24px; }
+@media (max-width: 600px) { .grille-donnees { --feuille-deb: 12px; } }
+.grille-donnees .feuille-section {
+  @include feuille;
+  margin: 28px calc(-1 * var(--feuille-deb)) 0; padding: 2px var(--feuille-deb) 28px;
+}
+.home-section .feuille-section > h2:first-child:not(.page-header__title):not(.section-title) { margin-top: 0; padding-top: 22px; border-top: 0; }
+.grille-donnees :is(.retenir, .appel-livre, .exemplaire) {
+  border: 0; box-shadow: $feuille-ombre;
+  margin-left: calc(-1 * var(--feuille-deb)); margin-right: calc(-1 * var(--feuille-deb));
+  padding-left: var(--feuille-deb); padding-right: var(--feuille-deb);
+}
+.grille-donnees .retenir { margin-top: 28px; margin-bottom: 0; }
+.grille-donnees :is(.appel-livre, .exemplaire) { margin-top: 28px; }
+.grille-donnees .reutiliser__carte { background: $feuille-fond; box-shadow: $feuille-ombre; border-radius: 0; }
+.grille-donnees .reutiliser__bloc { border: 0; @include feuille; }
+// Une figure qui va d'un bord à l'autre de l'écran au téléphone (la boucle anthropique, jusqu'à 768 px) s'arrête aux bords
+// de sa feuille (même règle que /quest-ce-que-lanthropie/, _anthropie-editoriale.scss) ; les figures composées pour le
+// téléphone, à 12 px du bord de l'écran, tiennent déjà dans la feuille (8 px du bord) et ne changent pas.
+@media (max-width: 768px) {
+  .feuille-section .figure-boucle-anthropique picture { margin-left: calc(-1 * var(--feuille-deb)); margin-right: calc(-1 * var(--feuille-deb)); }
+}
+// La barre collante du dossier couvre aussi le débord des feuilles qui passent dessous.
+.grille-donnees .dossier-collant {
+  box-shadow: calc(-1 * var(--feuille-deb)) 0 0 0 rgba(250, 250, 246, .94), var(--feuille-deb) 0 0 0 rgba(250, 250, 246, .94);
+}
+@media (max-width: 600px) {
+  .grille-donnees .feuille-section { margin-top: 20px; padding-bottom: 20px; }
+  .home-section .feuille-section > h2:first-child:not(.page-header__title):not(.section-title) { padding-top: 18px; }
+  .grille-donnees .retenir { margin-top: 20px; padding-top: 22px; }
+}
+@media print {
+  .grille-donnees :is(.feuille-section, .retenir, .appel-livre, .exemplaire) { box-shadow: none; margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+}

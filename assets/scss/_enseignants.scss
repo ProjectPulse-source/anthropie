@@ -44,7 +44,10 @@ main .fiche h4 {
   .licence-tableau { display: none !important; }
 
   // Bouton « Imprimer la fiche élève » : une seule fiche, sans corrigé ni le reste de la page.
-  body.imprime-une-fiche .home-section > *:not(.imprime-cible) { display: none !important; }
+  // Une fiche peut vivre dans une section enveloppée d'une feuille (feuilles-sections.html, 18/12/2026) : on garde la section
+  // qui la contient, et l'on masque ses voisines dans la section.
+  body.imprime-une-fiche .home-section > *:not(.imprime-cible):not(:has(.imprime-cible)),
+  body.imprime-une-fiche .home-section > .feuille-section > *:not(.imprime-cible):not(:has(.imprime-cible)) { display: none !important; }
   body.imprime-une-fiche .imprime-cible { break-before: auto; }
   body.imprime-une-fiche .imprime-cible .fiche__corrige { display: none !important; }
   body.imprime-une-fiche .site-header,

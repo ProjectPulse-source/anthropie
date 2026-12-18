@@ -41,7 +41,8 @@
   {{- partial "constellation-idees.html" . }}
   {{- partial "sommaire-ressource.html" . }}
 
-  {{ .Content }}
+  {{- /* Une feuille blanche par section sur les pages de ressources (auteur, 18/12/2026) : partials/feuilles-sections.html. */}}
+  {{ if $grille }}{{ partial "feuilles-sections.html" (dict "html" .Content "page" .) }}{{ else }}{{ .Content }}{{ end }}
 
   {{ if eq .Section "livres" }}
     {{/* Handled by layouts/livres/list.html */}}
